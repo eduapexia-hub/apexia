@@ -160,3 +160,16 @@ Exact candidate `bd2a5daca723a70e2de4769fa7441b53412c8e31`; Actions run `4757634
 ### Session 248 addendum — exact revision audit binding
 
 Review approval/publication events now carry the exact approved revision hash. Initial approval/publication bind to the original revision; correction review/approval/publication bind to the proposed revision; correction rejection records the rejected proposed hash while preserving the prior published revision. Exact candidate `71990f4227372f33162af0111cc81643931798d8`; Actions run `47576704621` / run 93 **SUCCESS**, 75/75 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`; artifact `15956239275`. Actor authentication and durable audit/evidence storage remain open.
+
+
+### Session 251 addendum — multiply encoded transport path traversal
+
+Independent review found that the offline transport policy decoded requested URL paths and configured path prefixes only once, leaving a multi-decoding traversal edge case. The policy now performs bounded repeated decoding and rejects decoded dot segments/backslashes plus residual encoded slash/backslash markers. Adversarial tests cover double-encoded dot segments, separators and backslashes in both requested paths and configured prefixes.
+
+- Implementation commit: `03f4a0219029385f1e115c749cca2d913b107889`.
+- Exact test candidate: `f585de57d72af9937770db1b1d6f71b1685db77c`.
+- Actions run **47577027460** / run 95: **SUCCESS**, **75/75 Python tests**, full B2G-4.6 acceptance PASS.
+- Generated-output commit: `582e1981b127cf71e030394914a12ae8e0c25366`.
+- Artifact: `15956651171`.
+
+This is offline policy validation only. It does not provide a real HTTP client, DNS resolution/peer pinning, streaming/decompression caps or production SSRF defense. B2G-5.3 remains NOT PRODUCTION SAFE; 5.1 scope, 5.5 live atomicity, 5.7 account headroom and broader 5.8 closure remain open.
