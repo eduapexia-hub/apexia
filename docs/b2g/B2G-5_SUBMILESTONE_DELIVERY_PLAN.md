@@ -113,3 +113,10 @@ Exact candidate `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; Actions run `4757416
 The B2G-5.8 vertical slice now uses existing `family_reader.build_cards` to create Stage 1/Stage 2 output. A complete paginated reader fixture emits one verified card/enrichment; an incomplete-pagination fixture remains PARTIAL with zero emitted cards. The workflow includes existing `test_family_reader` and `test_source_capture` suites.
 
 Exact candidate `1a81b4507cf524015fb9d85248b63d22ae34f941`; Actions run `47574501264` / run 78 **SUCCESS**, 68/68 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `a67066350231f79dd71fd87a6be5814c872c3fcd`; artifact `15955079694`. This is offline reuse of the existing M5 publication gate, not scheduled transport, persistence or public publishing.
+
+
+### Session 248 addendum — same-process batch concurrency test
+
+The in-memory ledger now serializes prepare/commit/recover/visibility/state operations with a re-entrant lock. A 32-worker same-process prepare/commit replay test verifies convergence to one committed batch and one visible record set. This is not cross-process or DB concurrency proof.
+
+Exact candidate `21550c7bba8f33f6f34f15b39afe77f56828eab8`; Actions run `47574816241` / run 80 **SUCCESS**, 69/69 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `2e0eaf5003c706de0ec9993dee89c314702ee41d`; artifact `15955298730`. PR #15 remains OPEN/DRAFT/UNMERGED.
