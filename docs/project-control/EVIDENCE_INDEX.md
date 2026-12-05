@@ -1451,3 +1451,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Artifact `15955618233`, SHA-256 `2cdf1e956a2130be56c60eb98c412b822e8c6a72ffa41616ed7053ec5c7e19b7`.
 - Offline fake-REST failure injection against M5SupabasePersister proves sequential Stage 1/Stage 2 writes can leave a partial logical batch; retry resumes idempotently. COMPLETE_EMPTY is a no-op without a durable poll manifest.
 - Analysis: `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md`. No live Supabase/network/schema/write.
+
+
+### Session 248 addendum — canonical correction revision hash
+- Exact candidate `bd2a5daca723a70e2de4769fa7441b53412c8e31`; Actions run `47576342976` / run 90 SUCCESS.
+- 74/74 Python tests; full B2G-4.6 workflow PASS; generated output `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
+- Artifact `15956323104`, SHA-256 `70eef3a7a5e1bdbf90875549301b549cc94d6801f5058d52a895fa8e0a2e3505`.
+- Correction revision hash with surrounding whitespace is rejected before state mutation.
