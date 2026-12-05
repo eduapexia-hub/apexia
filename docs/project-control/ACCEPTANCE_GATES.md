@@ -1,3 +1,9 @@
+## B2G-5 final stabilized acceptance — Session 251 / run 98
+
+Exact tested candidate `92b051bbbcbf2899dad7fd1a9c46be78b06568a5`: Actions run **47577660903** / run 98 **SUCCESS**, **75/75 Python tests**, all full B2G-4.6 acceptance steps PASS, including generated-output push. Generated output `dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f`; artifact `15956966989`. Includes multiply and six-layer nested encoded traversal rejection in URL paths and configured path prefixes. Run 97's non-fast-forward push failure was superseded by this stable successful rerun.
+
+5.3 remains offline policy only and NOT PRODUCTION SAFE. 5.1 scope direction, 5.5 live atomicity, 5.7 account headroom and broader 5.8 closure remain open. PR #15 OPEN/DRAFT/UNMERGED; B2G-5 not sealed; M5 not accepted; G6/M6 not started.
+
 ## B2G-5.3 follow-up — deeper nested URL encoding (Session 251)
 
 The offline path validator now rejects residual percent-encoded octets after bounded repeated decoding; tests include a six-layer nested dot-segment in requested paths and configured path prefixes. Candidate `4461fa0609b91992b60b987a867d46db3a01f851`: Python **75/75 PASS** and all validation steps passed in Actions run **47577387231** / run 97, but the overall workflow **FAILED only at the generated-output push** because the branch advanced concurrently. Artifact `15957475265`. Do not count run 97 as full workflow acceptance; no force-push. Latest full SUCCESS remains run 95 on candidate `f585de5...`, with generated-output commit `582e198...`.
