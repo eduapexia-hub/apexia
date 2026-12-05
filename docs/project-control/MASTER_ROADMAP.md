@@ -1,3 +1,11 @@
+## Senior Session 233 — B2G-4.2 technical pass, owner acceptance pending (2026-12-05)
+
+B2G-4.2's defined technical exit gate passed on GitHub Actions run 47552213792. Source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; generated output publication advanced PR #15 head to f47f5267702384ff6f11c21b4faf26d9928b8271. Full evidence: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md. **Owner acceptance remains pending; do not seal B2G-4.2 yet.**
+
+Owner authorized GitHub Actions as the routine development/testing environment. Dedicated workflow .github/workflows/b2g42-acceptance.yml uses Node 22/Python 3.12, no secrets/database, and commits generated public/jobs output to the candidate PR branch only after successful validation. Repository remains private.
+
+Next sequence remains B2G-4.3 Authority Profiles, B2G-4.4 Exam/Post Details, B2G-4.5 Shared Detail States and B2G-4.6 Cross-route Integration/qualified seal. B2G-5 follows overall B2G-4 closure unless the owner explicitly re-scopes. Browser/device/live HTTP and snapshot atomicity qualifications remain visible.
+
 ## Senior Session 222 — B2G-4.2 first implementation checkpoint (2026-12-04)
 
 B2G-4.2 remains IN PROGRESS / NOT SEALED. First code increment adds conservative HTTPS source-link projection for both vacancy source_url and paired notice href, separate raw recorded notice state, snapshot/live-status disclosure and ten fixture assertions. Implementation report: `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`. Runtime and generator validation are pending; next is exact-candidate syntax/fixture/regression and safe Jobs-then-Life generation/output validation. Do not seal or claim PASS before that evidence.

@@ -1,3 +1,12 @@
+## Session 233 — B2G-4.2 GitHub-hosted acceptance and generated output (2026-12-05)
+
+- Full report: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
+- Workflow .github/workflows/b2g42-acceptance.yml; final successful run 47552213792; source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; final PR head after generated-output publication f47f5267702384ff6f11c21b4faf26d9928b8271.
+- Artifact b2g42-acceptance ID 15945768125; 14-day retention through 2026-12-19.
+- Evidence: 124 Node tests + 33 M2B break-it assertions + 10 B2G-4.2 fixtures; token contract 65/10/min contrast 8.45:1; 13,843 internal links zero broken; 688 expected/generated/sitemap routes; seven notice fragments; frozen snapshot before/after; protected inputs unchanged; diff-check PASS.
+- Generated Jobs/Life pages committed only after all workflow gates passed. PR #15 remains OPEN/DRAFT/UNMERGED.
+- Qualifications: no physical Android/browser/keyboard/screen-reader/200% zoom or live HTTP checks; snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. B2G-4.2 technical pass awaits owner acceptance.
+
 ## Session 222 focused runtime addendum
 
 - Exact remote helper and fixture test contents copied to isolated temporary validation directory; Node v22.16.0; helper/test syntax checks PASS; focused fixture suite 10 assertions PASS.

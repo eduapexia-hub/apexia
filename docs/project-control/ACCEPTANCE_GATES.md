@@ -1,3 +1,27 @@
+## Session 233 — B2G-4.2 GitHub Actions acceptance (2026-12-05)
+
+**Disposition: TECHNICAL PASS — OWNER ACCEPTANCE PENDING; NOT SEALED.**
+
+Source candidate tested: 428fb4da5daa911955c3baafae6b2853f24a5936. GitHub Actions run 47552213792: SUCCESS. Generated output publication advanced PR #15 to f47f5267702384ff6f11c21b4faf26d9928b8271. PR remains OPEN/DRAFT/UNMERGED.
+
+| Gate | Result |
+|---|---|
+| Node 22 / Python 3.12 syntax + npm ci | PASS |
+| Design-token contract | PASS — 65 tokens, 10 status pairs, min contrast 8.45:1 |
+| B2G-4.2 fixtures | PASS — 10 assertions |
+| B2G-2 core / M2B composites / shared layout | PASS — 12/12; 33/33; 6/6 |
+| Life Engine / domain / accessibility | PASS — 58/58; 8/8; 9/9 |
+| M4 vacancy detail incl. B2G-4.2 output assertions / feeds | PASS — 8/8; 23/23 |
+| Internal links | PASS — 13,843; zero broken; zero missing fragments |
+| Route/sitemap reconciliation | PASS — 688 expected = generated = sitemap; 7 notice fragments |
+| Frozen snapshot before/after generation | PASS |
+| Protected canonical inputs | unchanged |
+| Generated-output git diff --check | PASS |
+
+Jobs generator ran immediately before Life Engine generator. Generated public/jobs output was committed to PR #15 only after successful validation. Artifact b2g42-acceptance ID 15945768125, retained until 2026-12-19. Full report: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
+
+Qualifications: physical Android/browser/keyboard/screen-reader/200% zoom and live HTTP checks remain unrun; snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. These are disclosed, not misrepresented as PASS.
+
 ## Session 222 validation addendum (2026-12-04)
 
 Focused helper/test copied from exact remote source contents into isolated local validation workspace; Node v22.16.0 syntax checks for both files PASS; fixture suite 10/10 PASS. Full repo checkout/generator integration not validated: build.mjs syntax, Jobs/Life generation, output/routes/sitemap/links, frozen hashes and broader regressions remain NOT RUN. This is a bounded fixture PASS only, not B2G-4.2 technical acceptance. Report addendum in Session 222.

@@ -1,3 +1,12 @@
+## D-B2G-015 — Owner-authorized GitHub Actions as the normal development and test environment
+
+- **Date:** 2026-12-05
+- **Authority:** Owner explicitly directed that GitHub Actions may be used for Apexia development/testing and that Termux should no longer be involved in routine validation.
+- **Decision:** Use GitHub-hosted Actions workflows as the normal automated test environment for repository work. Owner accepts use within the available free allowance and says public visibility may be considered if the private allowance becomes a constraint.
+- **Controls:** Keep the repository private for now. Do not change visibility automatically. Do not enable paid runners, billing, paid services or future charges. If GitHub presents a quota/billing limitation, stop and report it. No production deployment, database access/writes/migrations, secrets, canonical-data mutation, PR merge/closure or main-branch change without separate explicit authorization.
+- **Implementation:** Session 233 introduced an offline B2G-4.2 workflow using Node 22/Python 3.12. Its narrowly scoped contents:write permission commits generated public/jobs output to the candidate PR branch only after all checks pass. It uses no secrets or database.
+- **Status:** OWNER-AUTHORIZED for routine repository development/testing; does not authorize paid usage or production operations.
+
 ## D-B2G-014 — Owner-approved B2G-2 qualified acceptance and seal
 
 - **Date:** 2026-12-03

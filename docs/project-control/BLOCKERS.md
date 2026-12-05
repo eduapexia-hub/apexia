@@ -1,3 +1,16 @@
+## Session 233 — B2G-4.2 technical blockers cleared; owner acceptance pending (2026-12-05)
+
+The prior environment blocker is resolved by owner authorization to use GitHub Actions. Dedicated workflow .github/workflows/b2g42-acceptance.yml runs on GitHub-hosted Node 22/Python 3.12. Final run 47552213792 is SUCCESS; see Session 233 report.
+
+No remaining code/test blocker is known for the defined B2G-4.2 technical exit gate. Vacancy/notice fixtures, generated output, Jobs/Life generation, M4 and B2G-2 regressions, route/sitemap/link checks, frozen-input checks and whitespace check passed. PR #15 final head: f47f5267702384ff6f11c21b4faf26d9928b8271; OPEN/DRAFT/UNMERGED.
+
+Remaining qualifications:
+- Owner acceptance is pending; do not seal B2G-4.2 without explicit approval.
+- Physical Android/browser/keyboard/screen-reader/200% zoom and live HTTP/unknown-route tests were not run.
+- Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC as a separate pipeline qualification.
+- Cloudflare Pages preview is separate from Actions; no production deployment was initiated.
+- B2G-4.3, 4.4, 4.5 and 4.6 remain planned; B2G-4 overall is not closed.
+
 ## B2G-4.2 Session 231 — owner-approved acceptance gate attempt
 
 Current PR #15 exact head `869568a62d7ba2eb41ba7a028d1a74e676336552`, OPEN/DRAFT/UNMERGED. Exact-head Actions runs/status both empty; no dispatch. Fresh shallow clone into disposable `/tmp/apexia-b2g42-acceptance` failed with `Could not resolve host: github.com`. Individual source inspection is available, but no full repo runtime checkout. This is an environment blocker, not a technical pass. Isolated helper 10-assertion PASS and source review remain narrow evidence. Required next: owner-run exact SHA disposable checkout; freeze JSON/CSV/NUMBERS hashes; syntax/focused/M4/Life/Jobs/B2G2-M2B suites; Jobs generator immediately followed by Life generator; route/sitemap/internal-link/seven-detail/output checks; data parity and complete clean diff. B2G-4.2 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Report Session 231. No Actions, merge, push, deploy, data/output/production/archive mutation.

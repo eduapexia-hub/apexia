@@ -1,3 +1,15 @@
+## Senior Session 233 — B2G-4.2 GitHub-hosted technical acceptance (2026-12-05)
+
+**B2G-4.2: TECHNICAL PASS — OWNER ACCEPTANCE PENDING.** PR #15 OPEN / DRAFT / UNMERGED. Source candidate tested: 428fb4da5daa911955c3baafae6b2853f24a5936. Generated-output publication advanced the PR head to f47f5267702384ff6f11c21b4faf26d9928b8271.
+
+GitHub Actions run 47552213792 completed SUCCESS. Node 22.23.5 / npm 10.9.9 / Python 3.12.16. Syntax, token contract, B2G-4.2 fixtures, B2G-2 core/layout/domain/accessibility, M2B, Life Engine, M4 vacancy/feed, routes, links and frozen-input checks passed. Evidence: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; 13,843 internal links with zero broken/missing fragments; 688 expected/generated/sitemap routes; seven notice fragments; snapshot checks before/after; protected canonical inputs unchanged; git diff --check PASS. Full report: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
+
+Owner authorized GitHub Actions as the routine environment; Termux is no longer required for routine validation. Workflow .github/workflows/b2g42-acceptance.yml uses no secrets/database and commits generated public/jobs output to this PR branch only after all checks pass. Repository remains private; no paid resource or visibility change.
+
+Qualifications: physical Android/browser/keyboard/screen-reader/200% zoom and live HTTP/unknown-route checks remain unrun; snapshot atomicity remains a separate NOT_PROVEN_NON_ATOMIC qualification. No production deployment, main change, DB/data/secrets/billing/merge occurred.
+
+Next: explicit owner acceptance is required before sealing B2G-4.2. Continue B2G-4.3 through 4.6 per roadmap; do not claim overall B2G-4 closure yet.
+
 ## Session 231 — acceptance gate attempt and exact-head blocker (2026-12-04)
 
 Owner approved proceeding to the B2G-4.2 acceptance gate. Current live PR #15 head is `869568a62d7ba2eb41ba7a028d1a74e676336552`, OPEN/DRAFT/UNMERGED. Exact-head Actions query returned 0 runs and combined status 0 statuses; no dispatch. A disposable shallow clone attempt failed before checkout because container could not resolve github.com. GitHub connector permits individual source inspection but not full local test/generator execution. Therefore the decisive full runtime gate remains NOT RUN, not passed. Session 231 report records exact acceptance contract, failure evidence, safety boundaries and owner-run next step. B2G-4.2 IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED. No app/data/output/production/archive mutation, merge, push, deploy, billing or Actions.

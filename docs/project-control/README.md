@@ -1,3 +1,14 @@
+## Current project checkpoint — Senior Session 233 (2026-12-05)
+
+- **B2G-4.1:** owner-accepted qualified closure (Session 221).
+- **B2G-4.2:** TECHNICAL PASS — OWNER ACCEPTANCE PENDING; NOT SEALED. GitHub Actions run 47552213792 passed fixtures, generated-output integration, Jobs/Life generation, M4/B2G-2 regressions, routes, links, frozen-input checks and whitespace check.
+- **Final PR head:** f47f5267702384ff6f11c21b4faf26d9928b8271; PR #15 OPEN/DRAFT/UNMERGED. Generated public/jobs output is committed to the PR branch after successful workflow validation.
+- **Evidence:** 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; 13,843 links zero broken; 688 expected/generated/sitemap routes; seven notice fragments.
+- **Workflow:** .github/workflows/b2g42-acceptance.yml; owner authorized GitHub Actions as the routine development/test environment. Termux is no longer required. Repository remains private; no paid resources, secrets or database used.
+- **Qualifications:** physical Android/browser/keyboard/screen-reader/200% zoom and live HTTP checks remain unrun; snapshot atomicity remains separate.
+- **Next:** obtain explicit owner acceptance for B2G-4.2. Then continue B2G-4.3 through 4.6 per roadmap; B2G-5 follows the overall B2G-4 gate.
+- **Full report:** docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
+
 ## Current project checkpoint — Senior Session 222 (2026-12-04)
 
 - **B2G-4.1:** owner-accepted qualified closure (Session 221).

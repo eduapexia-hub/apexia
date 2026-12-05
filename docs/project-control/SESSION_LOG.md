@@ -1,3 +1,9 @@
+## Senior Session 233 — B2G-4.2 GitHub Actions acceptance and generated-output publication (2026-12-05)
+
+Owner explicitly authorized GitHub Actions as the normal repository development/testing environment; Termux is no longer required for routine validation. Added .github/workflows/b2g42-acceptance.yml and corrected the design-token false positive, generated authority-page whitespace and generated-dependent test ordering. Added B2G-4.2 generated-output assertions to the M4 vacancy-detail suite.
+
+Final run 47552213792 on source candidate 428fb4da5daa911955c3baafae6b2853f24a5936 completed SUCCESS. 124 Node tests, 33 M2B break-it assertions and 10 B2G-4.2 fixtures passed; token contract 65 tokens/10 status pairs/minimum contrast 8.45:1; 13,843 links zero broken; 688 expected/generated/sitemap routes; seven notice fragments; frozen snapshot before/after and protected canonical inputs unchanged; git diff --check PASS. The workflow committed generated public/jobs output only after all tests passed. Final PR head f47f5267702384ff6f11c21b4faf26d9928b8271; PR #15 OPEN/DRAFT/UNMERGED. Artifact ID 15945768125. Browser/device/live HTTP and snapshot atomicity qualifications remain. B2G-4.2 TECHNICAL PASS — OWNER ACCEPTANCE PENDING; NOT SEALED. Full report: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
+
 
 
 ## Senior Session 231 — B2G-4.2 acceptance gate attempt and exact-head blocker (2026-12-04)
