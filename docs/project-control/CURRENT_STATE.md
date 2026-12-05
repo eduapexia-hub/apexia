@@ -1,3 +1,27 @@
+# Current Project State — verified Session 247 handover (2026-12-06)
+
+**B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
+**B2G-5:** IN PROGRESS — offline contracts, simulations and readiness only. No scheduled runtime or live persistence.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Tested candidate SHA `55f535642b3e2f1a36b3d07e8b1d96417a91d220`; generated-output commit `7a84a2a12c317e074977495ec3c86be061c2669f`; later commits update only control records. Verify live head before next edit.  
+**B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
+
+| Gate | Current disposition |
+|---|---|
+| 5.1 Scope/architecture | IN PROGRESS; owner direction unresolved; runtime BLOCKED |
+| 5.2 Identity/provenance/completeness | Offline contract implemented; 37/37 combined Python tests PASS |
+| 5.3 Secure transport | Offline policy prototype only; no real connection-bound transport |
+| 5.4 Snapshot diff | Hardened offline prototype; tests PASS; integration open |
+| 5.5 Batch manifest/recovery | In-memory simulation; tests PASS; live atomicity NOT PROVEN |
+| 5.6 Human review lifecycle | In-memory state machine; tests PASS; no auth/storage/publishing integration |
+| 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
+| 5.8 End-to-end acceptance | NOT STARTED |
+
+**Latest combined acceptance:** GitHub Actions run `47571371947` SUCCESS on exact tested SHA `55f535642b3e2f1a36b3d07e8b1d96417a91d220`; 37/37 Python tests and all full B2G-4.6 acceptance steps PASS. Generated output push succeeded at `7a84a2a...`; artifact `15953593006`. Prior non-fast-forward output-push blocker is resolved for this candidate; cross-run reproducibility remains unproven.
+
+**Safety:** $0 budget; no paid services/billing/payment method/paid compute. No network source polling, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Do not infer runtime authorization from approval to continue offline development.
+
+---
+
 ## Session 244 validation addendum — Actions run 47567825180 (2026-12-06)
 
 The exact-candidate B2G-4.6 acceptance workflow ran after the Python B2G-5 tests were added. New transport-policy and snapshot-diff unittest step: **SUCCESS**. Existing acceptance steps through B2G-4.2–4.6, Node regressions, Jobs→Life generation, domain/accessibility, feeds, 13,843 internal links, 688 route reconciliation, frozen canonical inputs and diff check all completed SUCCESS. Artifact 15953091620 uploaded.
