@@ -1,0 +1,132 @@
+"""Offline human-review lifecycle contract for B2G-5.6.
+
+Pure state machine only: no user accounts, persistence, publication endpoint or automatic actions.
+Every transition is explicit and carries actor, reason, timestamp and relevant evidence reference.
+"""
+from dataclasses import dataclass
+from enum import Enum
+
+
+class ReviewError(ValueError):
+    """Invalid lifecycle transition or missing audit evidence."""
+
+
+class ReviewState(str, Enum):
+    DISCOVERED = "DISCOVERED"
+    READY_FOR_REVIEW = "READY_FOR_REVIEW"
+    IN_REVIEW = "IN_REVIEW"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    PUBLISHED = "PUBLISHED"
+    CORRECTION_REVIEW = "CORRECTION_REVIEW"
+    CORRECTION_APPROVED = "CORRECTION_APPROVED"
+    WITHDRAWAL_REVIEW = "WITHDRAWAL_REVIEW"
+    WITHDRAWN = "WITHDRAWN"
+    SUPERSESSION_REVIEW = "SUPERSESSION_REVIEW"
+    SUPERSEDED = "SUPERSEDED"
+
+
+TRANSITIONS = {
+    ReviewState.DISCOVERED: {ReviewState.READY_FOR_REVIEW},
+    ReviewState.READY_FOR_REVIEW: {ReviewState.IN_REVIEW},
+    ReviewState.IN_REVIEW: {ReviewState.APPROVED, ReviewState.REJECTED},
+    ReviewState.REJECTED: {ReviewState.READY_FOR_REVIEW},
+    ReviewState.APPROVED: {ReviewState.PUBLISHED},
+    ReviewState.PUBLISHED: {
+        ReviewState.CORRECTION_REVIEW,
+        ReviewState.WITHDRAWAL_REVIEW,
+        ReviewState.SUPERSESSION_REVIEW,
+    },
+    ReviewState.CORRECTION_REVIEW: {ReviewState.CORRECTION_APPROVED, ReviewState.REJECTED},
+    ReviewState.CORRECTION_APPROVED: {ReviewState.PUBLISHED},
+    ReviewState.WITHDRAWAL_REVIEW: {ReviewState.WITHDRAWN, ReviewState.REJECTED},
+    ReviewState.SUPERSESSION_REVIEW: {ReviewState.SUPERSEDED, ReviewState.REJECTED},
+    ReviewState.WITHDRAWN: set(),
+    ReviewState.SUPERSEDED: set(),
+}
+
+
+@dataclass(frozen=True)
+class ReviewEvent:
+    from_state: str
+    to_state: str
+    actor: str
+    reason: str
+    occurred_at: str
+    evidence_ref: str | None = None
+    revision_hash: str | None = None
+    replacement_id: str | None = None
+
+
+class ReviewLifecycle:
+    """Append-only in-memory transition log for one candidate/revision chain."""
+
+    def __init__(self, candidate_id, source_id, item_id, revision_hash):
+        values = (candidate_id, source_id, item_id, revision_hash)
+        if not all(isinstance(value, str) and value.strip() for value in values):
+            raise ReviewError("candidate, source, item and revision identity are required")
+        self.candidate_id = candidate_id
+        self.source_id = source_id
+        self.item_id = item_id
+        self.original_revision_hash = revision_hash
+        self.state = ReviewState.DISCOVERED
+        self.events = []
+        self.pending_revision_hash = None
+        self.last_approval_event = None
+
+    def transition(self, target, *, actor, reason, occurred_at,
+                   evidence_ref=None, revision_hash=None, replacement_id=None):
+        try:
+            target = ReviewState(target)
+        except (ValueError, TypeError) as exc:
+            raise ReviewError("unknown target state") from exc
+        if target not in TRANSITIONS[self.state]:
+            raise ReviewError(f"transition not allowed: {self.state.value} -> {target.value}")
+        if not all(isinstance(value, str) and value.strip()
+                   for value in (actor, reason, occurred_at)):
+            raise ReviewError("actor, reason and timestamp are mandatory for every transition")
+        if target == ReviewState.CORRECTION_REVIEW:
+            if not isinstance(revision_hash, str) or not revision_hash.strip():
+                raise ReviewError("correction review requires the proposed revision hash")
+            if revision_hash == self.original_revision_hash:
+                raise ReviewError("correction must identify a different revision")
+            self.pending_revision_hash = revision_hash
+        elif revision_hash is not None:
+            raise ReviewError("revision_hash is only valid when opening correction review")
+        if target == ReviewState.SUPERSESSION_REVIEW:
+            if not isinstance(replacement_id, str) or not replacement_id.strip():
+                raise ReviewError("supersession review requires a replacement candidate ID")
+        elif replacement_id is not None:
+            raise ReviewError("replacement_id is only valid for supersession review")
+        if target in (ReviewState.APPROVED, ReviewState.CORRECTION_APPROVED,
+                      ReviewState.WITHDRAWN, ReviewState.SUPERSEDED):
+            if not isinstance(evidence_ref, str) or not evidence_ref.strip():
+                raise ReviewError("approval/terminal decision requires an evidence reference")
+        if target == ReviewState.PUBLISHED and self.last_approval_event is None:
+            raise ReviewError("publication requires a recorded human approval event")
+        event = ReviewEvent(
+            from_state=self.state.value,
+            to_state=target.value,
+            actor=actor.strip(),
+            reason=reason.strip(),
+            occurred_at=occurred_at.strip(),
+            evidence_ref=evidence_ref.strip() if isinstance(evidence_ref, str) and evidence_ref.strip() else None,
+            revision_hash=revision_hash.strip() if isinstance(revision_hash, str) and revision_hash.strip() else None,
+            replacement_id=replacement_id.strip() if isinstance(replacement_id, str) and replacement_id.strip() else None,
+        )
+        self.events.append(event)
+        self.state = target
+        if target in (ReviewState.APPROVED, ReviewState.CORRECTION_APPROVED):
+            self.last_approval_event = event
+        if target == ReviewState.PUBLISHED:
+            self.last_approval_event = None
+            if event.from_state == ReviewState.CORRECTION_APPROVED.value:
+                self.original_revision_hash = self.pending_revision_hash
+                self.pending_revision_hash = None
+        if target in (ReviewState.REJECTED, ReviewState.WITHDRAWN, ReviewState.SUPERSEDED):
+            self.last_approval_event = None
+        return event
+
+    def audit_trail(self):
+        """Immutable ordered event view; source/item identity remains attached to the candidate."""
+        return tuple(self.events)
