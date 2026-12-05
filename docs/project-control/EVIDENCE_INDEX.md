@@ -1458,3 +1458,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 74/74 Python tests; full B2G-4.6 workflow PASS; generated output `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
 - Artifact `15956323104`, SHA-256 `70eef3a7a5e1bdbf90875549301b549cc94d6801f5058d52a895fa8e0a2e3505`.
 - Correction revision hash with surrounding whitespace is rejected before state mutation.
+
+
+### Session 248 addendum — exact revision-bound review audit
+- Exact candidate `71990f4227372f33162af0111cc81643931798d8`; Actions run `47576704621` / run 93 SUCCESS.
+- 75/75 Python tests; full B2G-4.6 workflow PASS; generated output `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`.
+- Artifact `15956239275`, SHA-256 `ccafb9297a345cff3b07f3eb46a21b398cf56f4454d27756185114f6c3a8878d`.
+- Approval, correction approval and publication events bind to exact revision hashes; correction rejection records the rejected proposed revision.
