@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 251)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-251-senior-B2G5-multiply-encoded-path-hardening.md](SESSION-2026-12-06-251-senior-B2G5-multiply-encoded-path-hardening.md) | Sole Senior — B2G-5 offline transport path hardening | Fixes multi-decoding traversal gap in offline transport policy; adds double-encoded dot/separator/backslash adversarial cases. Actions 47577027460 SUCCESS on exact candidate f585de5: 75/75 Python tests and full B2G-4.6 workflow PASS; generated output 582e198; artifact 15956651171. No live transport/runtime. |
+
 ## New report — 2026-12-06 (Session 250)
 
 | Report | Agent / task | Summary |
