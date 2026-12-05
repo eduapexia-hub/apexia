@@ -790,3 +790,7 @@ Actions run 47573230257 on exact candidate 656a1a0 completed SUCCESS with 50/50 
 
 ### Session 248 addendum — capture provenance acceptance
 Actions run 47573556142 on candidate bb6b9e8 completed SUCCESS with 50/50 Python tests and full B2G-4.6 acceptance PASS; generated output commit e185fbc. The vertical slice now validates poll completeness and deterministic capture provenance before batch commit. See Session 248 report addendum.
+
+
+### Session 248 addendum — capture-linked review audit
+Actions run 47573804016 on candidate 61e6bba completed SUCCESS with 50/50 Python tests and full B2G-4.6 acceptance PASS; generated output commit 397c5e2. Review approval/correction audit now retains capture-linked evidence references in the in-memory model. See Session 248 report.
