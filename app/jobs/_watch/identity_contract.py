@@ -172,6 +172,36 @@ def capture_identity(source_id: str, requested_url: str, captured_at: str,
     })
 
 
+def poll_state_from_family_reader(result: dict) -> PollState:
+    """Map only verified M5 family-reader terminal states into poll completeness."""
+    if not isinstance(result, dict):
+        return PollState.MALFORMED
+    state = result.get("state")
+    if state == "ITEMS":
+        cards = result.get("stage1_cards")
+        enrichments = result.get("stage2_records")
+        count = result.get("emitted_count")
+        if (result.get("reason_code") != "COMPLETE_BATCH_EMITTED"
+                or not isinstance(cards, list) or not isinstance(enrichments, list)
+                or isinstance(count, bool) or not isinstance(count, int)
+                or count <= 0 or count != len(cards) or count != len(enrichments)):
+            return PollState.MALFORMED
+        try:
+            return validate_poll(PollState.COMPLETE_ITEMS, count)
+        except IdentityError:
+            return PollState.MALFORMED
+    if state == "EMPTY":
+        if (result.get("reason_code") != "COMPLETE_EMPTY_LISTING"
+                or result.get("emitted_count") != 0
+                or result.get("stage1_cards") != []
+                or result.get("stage2_records") != []):
+            return PollState.MALFORMED
+        return PollState.COMPLETE_EMPTY
+    if state in ("PARTIAL", "BLOCKED_ROBOTS", "BLOCKED_POLICY", "FETCH_ERROR", "RATE_LIMITED"):
+        return PollState.PARTIAL if state == "PARTIAL" else PollState(state)
+    return PollState.MALFORMED
+
+
 def capture_identity_from_record(source_id: str, capture_record: dict) -> str:
     """Derive the stable capture key from the existing M5 source_capture record shape."""
     if not isinstance(capture_record, dict):
