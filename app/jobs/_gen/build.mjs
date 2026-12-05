@@ -296,7 +296,8 @@ const examNotices = (slug) => {
 const LIFE_LINK = (slug, name) => `<a href="/jobs/life/exam/${esc(slug)}/">Check your eligibility for ${esc(name)} in the Life Engine</a>`;
 // ---------------------------------------------------------------- row components
 function authRow(a) {
-  return C.authorityRow({ slug: a.slug, name: a.name, category: a.category, host: a.host, roles: a.roles.split(",").map((t) => t.trim()).filter(Boolean), sourceUrl: a.source_url, roleLabels: ROLE_LABEL, officialLinkHtml: (u) => officialLink(u) });
+  const sourceLabel = /(?:web\\.)?archive\\.org\\/web\\//i.test(a.source_url ?? "") ? "Historical source snapshot" : "Recorded website/source";
+  return C.authorityRow({ slug: a.slug, name: a.name, category: a.category, host: a.host, roles: a.roles.split(",").map((t) => t.trim()).filter(Boolean), sourceUrl: a.source_url, roleLabels: ROLE_LABEL, officialLinkHtml: (u) => officialLink(u, sourceLabel) });
 }
 function letterGroups(list, idPrefix) {
   const groups = new Map();
