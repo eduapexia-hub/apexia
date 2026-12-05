@@ -23,6 +23,7 @@ import {
   renderDataCoverageDisclosure,
 } from "./exam-contract.mjs";
 import { vacancyNoticeSourceLinks, recordedNoticeState } from "./vacancy-notice-detail.mjs";
+import { renderAuthorityIdentity, renderAuthorityContacts, AUTHORITY_PROFILE_ROLE_LABELS } from "./authority-profile.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -442,29 +443,22 @@ for (const a of A) {
   const verifiedCycleRoles = cycleRolesForAuthority(a.slug);
   const posts = REL.authority_post.filter((r) => r.authority_slug === a.slug).map((r) => postBy.get(r.post_slug)).sort(byName);
   const vacs = REL.vacancy.filter((v) => v.authority_slug === a.slug);
-  const origin = a.origin === "corpus" ? "Named in the corpus"
-    : a.origin === "named-no-URL" ? "Named in the corpus; official site not provided"
-    : "Added by Apexia";
   const evidence = REL.research_added_evidence.find((e) => e.slug === a.slug)?.evidence_url;
   const basis = conductsBasis(a.slug);
-  const site = a.source_url
-    ? `<p>${officialLink(a.source_url, "Open the official site")}</p>`
-    : `<p class="jb-sub">Named in the corpus; official site not provided.</p>`;
+  const recordedRoles = a.roles.split(",").map((t) => t.trim()).filter(Boolean);
   const body = `
 ${a.name_bn ? `<p class="jb-bn" lang="bn">${esc(a.name_bn)}</p>` : ""}
-${site}
+${renderAuthorityIdentity({ authority: a, evidenceUrl: evidence })}
 <dl class="jb-facts">
   <dt>Category</dt><dd>${esc(a.category)}</dd>
-  <dt>Roles</dt><dd><span class="jb-pills">${a.roles.split(",").map((t) => tag(ROLE_LABEL[t.trim()] ?? t.trim())).join("")}</span></dd>
-  <dt>Status</dt><dd>${tag(STATUS_LABEL[a.status] ?? a.status)}</dd>
-  <dt>Record</dt><dd>${esc(origin)}${evidence ? ` · <a href="${esc(evidence)}" rel="noopener noreferrer" target="_blank">evidence page<span class="vh"> (opens in a new tab)</span></a>` : ""}</dd>
-${a.host ? `  <dt>Website</dt><dd>${esc(a.host)}</dd>` : ""}
-${basis ? `  <dt>Conducts exams</dt><dd>Yes: ${esc(basis)}</dd>` : ""}
+  <dt>Roles in the source record</dt><dd><span class="jb-pills">${recordedRoles.map((role) => C.tag(AUTHORITY_PROFILE_ROLE_LABELS[role] ?? `Role in source record: ${role}`)).join("")}</span></dd>
+  <dt>Record status</dt><dd>${C.tag(STATUS_LABEL[a.status] ?? a.status)}</dd>
 </dl>
-${C.contactBlock({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source, name: a.name })}
+${renderAuthorityContacts({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source, name: a.name })}
+${basis ? `<h2>Verified exam-conducting role</h2><p>${esc(basis)}</p>` : ""}
 ${verifiedCycleRoles.length ? `<h2>Verified cycle-scoped roles (${verifiedCycleRoles.length})</h2><ul class="jb-list">${verifiedCycleRoles.map((edge) => { const cycle = CYCLE_BY_ID.get(edge.cycle_id); return `<li class="jb-row">${examLink(cycle.exam_slug)} — ${esc(cycle.cycle_label)} — ${esc(EXAM_AUTHORITY_ROLE_LABELS[edge.role])} ${officialLink(edge.source_url, "Evidence source")}</li>`; }).join("")}</ul>` : ""}
 ${legacyExamAssociations.length ? `<h2>Legacy exam associations — role not verified (${legacyExamAssociations.length})</h2><p class="jb-sub">These older links are retained for compatibility. They do not establish that this body conducted or recruited for each examination.</p><ul class="jb-list">${legacyExamAssociations.map((e) => `<li class="jb-row">${examLink(e.slug)}</li>`).join("")}</ul>` : ""}
-${regs.length ? `<h2>Registers</h2><ul class="jb-list">${regs.map((t) => `<li class="jb-row">${esc(t)}</li>`).join("")}</ul>` : ""}
+${regs.length ? `<h2>Registers (${regs.length})</h2><ul class="jb-list">${regs.map((t) => `<li class="jb-row">${esc(t)}</li>`).join("")}</ul>` : ""}
 ${vacs.length ? `<h2>Notices and windows (${vacs.length})</h2>${vacs.map((v) => vacCard(v)).join("")}` : ""}
 <h2>Posts linked in the database (${posts.length})</h2>
 ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a class="jb-name" href="/jobs/post/${esc(p.slug)}/">${esc(p.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No post in the database is linked to this body.</p>`}
@@ -472,7 +466,7 @@ ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a 
   layout({
     file: `authority/${a.slug}/index.html`,
     title: a.name,
-    desc: `${a.name}: category, official site, examinations and posts in the Jobs database.`,
+    desc: `${a.name}: authority identity, recorded website, roles, contacts and linked records in the Jobs database.`,
     h1: a.name,
     crumbs: [["/jobs/sites/", "Job websites"], [`/jobs/authority/${a.slug}/`, a.name]],
     current: "/jobs/sites/",
