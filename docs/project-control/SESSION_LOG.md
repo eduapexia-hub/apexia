@@ -1,3 +1,11 @@
+## Senior Session 250 — B2G-5 review/publication revision binding (2026-12-06)
+
+PR #15 was OPEN/DRAFT/UNMERGED. Exact source/test candidate `71990f4227372f33162af0111cc81643931798d8`; Actions run **47576704621** / run 93 completed SUCCESS with **75/75 Python offline tests** and all full B2G-4.6 acceptance steps PASS. Added exact revision-hash assertions for initial approval/publication and correction approval/republication. Generated-output commit **02bba010d17fa3087e9bf9f7e3925e8a67db76e1**; artifact **15956239275**. See Session 250 report. Runtime, whole-batch atomicity, 5.1 scope and 5.7 account headroom remain blocked.
+
+## Senior Session 249 — B2G-5 relay verification and handover (2026-12-06)
+
+Recovered ApexJobMasterGPT operating agreement, Sessions 247–248, milestone plan and control-centre records. Reconciled 70/70 vs later 73/73 evidence and identified later exact-head drift; PR #15 OPEN/DRAFT/UNMERGED. Session 250 subsequently extended the review and exact acceptance. See Session 249 report.
+
 ## Senior Session 241 — B2G-5 fetch security, source diff and review contract (2026-12-06)
 
 Start PR #15 head `1abaaca91114347efa98ec366846281831b83490`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR OPEN/DRAFT/UNMERGED. Static review of discovery, WordPress/custom capture, REST, source provenance, persistence, Stage1/2 and M5 tests. Added shared SSRF/DNS-rebinding-safe transport requirements, stable identity and complete-snapshot diff contract, append-only review/publication lifecycle, and batch commit/recovery specification. No tests/network/DB/runtime/resource/secret/Actions/deployment/billing changes. See Session 241 report.
