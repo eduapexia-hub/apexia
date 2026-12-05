@@ -108,8 +108,10 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
             evidence_ref=f"evidence://capture/{capture_id}",
         )
         self.assertEqual(approval_event.evidence_ref, f"evidence://capture/{capture_id}")
+        self.assertEqual(approval_event.revision_hash, revision)
         self.assertEqual(review.state, ReviewState.APPROVED)
-        transition(review, ReviewState.PUBLISHED, actor="publisher-1")
+        publication_event = transition(review, ReviewState.PUBLISHED, actor="publisher-1")
+        self.assertEqual(publication_event.revision_hash, revision)
         self.assertEqual(review.state, ReviewState.PUBLISHED)
         self.assertEqual(review.audit_trail()[-1].to_state, "PUBLISHED")
 
@@ -156,7 +158,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
             evidence_ref=f"evidence://capture/{correction_capture}",
         )
         self.assertEqual(correction_event.evidence_ref, f"evidence://capture/{correction_capture}")
-        transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
+        self.assertEqual(correction_event.revision_hash, new_hash)
+        correction_publication = transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
+        self.assertEqual(correction_publication.revision_hash, new_hash)
         self.assertEqual(flow.original_revision_hash, new_hash)
 
     def test_complete_empty_family_reader_result_is_an_explicit_empty_batch(self):
