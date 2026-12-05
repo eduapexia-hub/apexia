@@ -1,3 +1,14 @@
+## D-B2G-016 — Authority profile provenance and relationship presentation (Senior implementation decision, 2026-12-06)
+
+- **Authority:** B2G-4.3 scope and exit gate in `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`; owner authorized B2G-4.3 after Session 234. This is an implementation decision within that scope, not a new owner approval for data changes.
+- **Decision:** Keep identity origin, corpus designation, website host, recorded URL and supporting evidence separate. A recorded URL is not proof of current official-domain ownership or availability; Wayback links are historical archive snapshots. Contact-review state is explicit; published contact values stay paired with their recorded source.
+- **Relationship semantics:** Corpus role strings are not cycle-scoped proof. Legacy `exam_authority` edges remain compatibility-only. Only exact verified cycle-authority relations may support verified cycle roles; post/register/vacancy profile content comes from explicit committed edges.
+- **Status semantics:** Legacy domains are retained for historical reference with a clear warning; merger-pending is not treated as a completed successor relationship.
+- **Data boundary:** Rendering-only. No `public/data/jobs/**`, `docs/NUMBERS.json`, DB/schema/SQL, secrets, production or main changes.
+- **Evidence:** Session 235 report and B2G-4.3 contract. Actions run 47556941873 SUCCESS; 2,419 profile assertions across 268 routes.
+- **Limit:** This decision applies to B2G-4.3 profile presentation only. It does not authorize unsupported source additions or canonical data mutation.
+
+
 ## D-B2G-015 — Owner-authorized GitHub Actions as the normal development and test environment
 
 - **Date:** 2026-12-05
