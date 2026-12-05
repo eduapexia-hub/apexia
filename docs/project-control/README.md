@@ -1,3 +1,14 @@
+## Current project checkpoint — Senior Session 237 (2026-12-06)
+
+- **B2G-4.2:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.
+- **B2G-4.3 and B2G-4.4:** TECHNICAL PASS.
+- **B2G-4.5:** TECHNICAL PASS WITH MANUAL ACCESSIBILITY/HTTP QUALIFICATIONS. Actions run 47560950846 SUCCESS; 4,640 assertions across 658 detail routes; full Jobs/Life, route/link and frozen-input regressions passed.
+- **Next:** B2G-4.6 cross-route integration and exact-SHA validation. Overall B2G-4 remains open; explicit owner acceptance is required before its seal and B2G-5.
+- **PR:** #15 OPEN/DRAFT/UNMERGED; generated-output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`.
+- **Qualifications:** manual Android/browser/keyboard/screen-reader/200% zoom/live HTTP/unknown-route checks unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED.
+- **Full report:** docs/project-control/session-reports/SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md.
+
 ## Current project checkpoint — Senior Session 233 (2026-12-05)
 
 - **B2G-4.1:** owner-accepted qualified closure (Session 221).

@@ -1,3 +1,9 @@
+## Senior Session 237 — B2G-4.5 technical pass; B2G-4.6 next (2026-12-06)
+
+B2G-4.5 shared detail states passed its automated exact-candidate technical gate. Actions run 47560950846 SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. The seven-state renderer and freshness disclosure are covered by 4,640 assertions across 658 detail routes. Full regression, Jobs/Life generation, route/link and frozen-input checks passed. See Session 237 report.
+
+**Next: B2G-4.6 Cross-route integration, exact-SHA validation and qualified seal.** Manual device/browser/keyboard/screen-reader/200% zoom/live HTTP checks remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC. Obtain explicit owner acceptance before overall B2G-4 closure and B2G-5. B2F G-11 remains deferred.
+
 ## Senior Session 236 — B2G-4.4 technical pass; B2G-4.5 next (2026-12-06)
 
 B2G-4.4 TECHNICAL PASS. Actions run 47559031311 SUCCESS on source candidate aaef783f772295e2b1c301867fae5015756ab8f8; generated output head at acceptance f82d3c9d31e7b40f01bf2435ed69bb0a3dea144f. PR #15 OPEN/DRAFT/UNMERGED. B2G-4.4 suite: 6,531 assertions across 35 exam-family and 348 post routes; B2G-4.3 regression 2,419 assertions; 124 Node tests + 33 M2B + 10 B2G-4.2 fixtures; token contract 65 tokens/10 status pairs/min contrast 8.45:1; Jobs 688 pages; Life 38 pages/30 rules/8 windows; 13,843 links zero broken/missing; 688 expected/generated/sitemap routes; seven notice fragments; ten frozen snapshot artifacts exact before/after; protected canonical inputs unchanged; diff-check PASS. Artifact 15948774199, SHA-256 206e2a5b526f3279e44fa4548ea854dcc589b2e30a05fda998459a327fbd4afb. Full report: docs/project-control/session-reports/SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md.

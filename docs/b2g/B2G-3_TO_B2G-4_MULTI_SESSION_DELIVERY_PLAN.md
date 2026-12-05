@@ -1,3 +1,9 @@
+## Session 237 status update — 2026-12-06
+
+B2G-4.5 Shared Detail States, Policy, Saved and Not-Found behavior passed its automated technical exit gate. Actions run 47560950846 SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. The seven-state renderer and shared freshness disclosure are covered by 4,640 assertions across 658 detail routes; no unsupported save/offline affordance is exposed. Full regressions, Jobs/Life generation, route/link and frozen-input checks passed. Manual browser/device/keyboard/screen-reader/200% zoom/live HTTP checks remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+
+**Next: B2G-4.6** cross-route integration, exact-SHA validation and explicit owner acceptance. Overall B2G-4 remains open; do not begin B2G-5 until 4.6 is completed and owner accepts the overall seal.
+
 # B2G-3 and B2G-4 Delivery Plan — Multi-session Execution Contract
 
 **Prepared:** 2026-12-03  

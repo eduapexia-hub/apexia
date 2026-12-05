@@ -1,3 +1,13 @@
+## Session 237 — B2G-4.5 shared detail-state technical pass (2026-12-06)
+
+- Report: docs/project-control/session-reports/SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md.
+- Actions run 47560950846 (run #32) SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated-output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`.
+- Artifact `b2g45-shared-detail-state-acceptance` ID 15948604932, 1,489,758 bytes.
+- B2G-4.5: 4,640 assertions across 658 canonical detail routes; seven state renderers; unknown-state rejection and escaped text; shared snapshot freshness disclosure with export/NUMBERS/build dates distinct; labelled breadcrumbs and return shelves; no fake saved-item persistence or offline claim; site not-found includes Jobs link.
+- Regressions: 124 Node tests + 33 M2B + 10 B2G-4.2 fixtures; B2G-4.3 2,419; B2G-4.4 6,531; design-token contract 65/10/min contrast 8.45:1; Life 58/58; domain 8/8; accessibility source contract 9/9; vacancy 8/8; feeds 23/23.
+- Jobs 688 pages; Life 38 pages/30 rules/8 windows; 13,843 links zero broken/missing; 688 expected/generated/sitemap; seven notice fragments. Ten frozen snapshot artifacts matched before/after; protected inputs unchanged; diff-check PASS.
+- Manual device/browser/keyboard/screen-reader/200% zoom/live HTTP/unknown-route and Cloudflare preview remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC. B2G-4.6 next; overall B2G-4 not closed.
+
 ## Session 236 — B2G-4.4 Exam/Post Detail technical pass (2026-12-06)
 
 - Report: docs/project-control/session-reports/SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md.

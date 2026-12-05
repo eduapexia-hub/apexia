@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 237)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md](SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md) | Sole Senior — B2G-4.5 shared detail-state technical pass and B2G-4.6 handover | Records seven shared states, freshness disclosure across 658 detail routes, honest saved/offline boundary, Jobs not-found link, 4,640 assertions, full regressions, Jobs/Life generation, route/link and frozen-input evidence, and B2G-4.6 continuation. |
+
 ## New report — 2026-12-06 (Session 236)
 
 | Report | Agent / task | Summary |
