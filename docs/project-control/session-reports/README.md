@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 248)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-248-senior-B2G5-offline-transport-recovery-hardening.md](SESSION-2026-12-06-248-senior-B2G5-offline-transport-recovery-hardening.md) | Sole Senior — B2G-5 offline transport/recovery hardening | Hardens offline URL/redirect policy, batch manifest/recovery and review audit validation; adds identity-to-publication vertical slice. Actions 47572825137: 50/50 Python tests and full B2G-4.6 workflow PASS; generated output commit b583a8c. Runtime remains blocked. |
+
 ## New report — 2026-12-06 (Session 244)
 
 | Report | Agent / task | Summary |
