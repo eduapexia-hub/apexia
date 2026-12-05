@@ -4,13 +4,14 @@
 - **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** in-memory manifest/recovery and crash-replay model pass; no DB transaction, durable journal, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
 - **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** offline URL/path/redirect/DNS-answer policy hardened and threat model documented; no HTTP client, DNS resolution, socket pinning, peer validation, streamed caps, timeout, robots or rate enforcement.
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier matrix exists; owner account usage/headroom and source workload inputs remain unknown.
-- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUNS 47572825137 AND 47573230257:** both exact-SHA runs fast-forward-pushed generated output commits b583a8c... and 785a632...; no force-push. Two successful runs are useful evidence but do not prove indefinite cross-run determinism.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUNS 47572825137, 47573230257 AND 47573556142:** three exact-SHA runs fast-forward-pushed generated output commits b583a8c..., 785a632... and e185fbc...; no force-push. Three successes do not prove indefinite cross-run determinism.
 - **B2G5-B06 Durable review/publication integration — OPEN:** in-memory state machine has timezone-aware audit input validation; authentication, reviewer permissions, durable audit and publication UI/API remain unimplemented.
-- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice covers identity, complete snapshot, prepared batch, crash recovery, idempotent replay, human approval, correction review, incomplete-poll fail-closed and missing candidate not auto-withdrawal. No production integration.
+- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice covers source/item identity, poll completeness, capture provenance, snapshot diff, batch prepare/crash/recovery/idempotent replay, human approval, correction review and publication state. No production integration.
 
-Latest combined evidence: Actions run **47573230257** SUCCESS on tested SHA **656a1a0eda6a5bfb8f35d49150cad5d596974f63**; **50/50 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **785a632d10f74b4f75aa9b75e1af5066405f96d4**; artifact **15953914632**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
+Latest combined evidence: Actions run **47573556142** SUCCESS on tested SHA **bb6b9e8b157adfeb1e19a43fe1272a6886c3560c**; **50/50 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **e185fbc946b15e3c19ebc19649c72fd98a29b82d**; artifact **15954968070**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
 
 ---
+
 
 
 
