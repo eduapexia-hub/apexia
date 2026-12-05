@@ -1,3 +1,18 @@
+## B2G-5 acceptance update — Session 250 (2026-12-06)
+
+| Gate | Current evidence / disposition |
+|---|---|
+| 5.1 Scope/architecture | IN PROGRESS; runtime BLOCKED pending owner decision on B2G-0 Worker/Cron vs M5 v2 M6/M7 boundary |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS; existing source_capture and family_reader integrated |
+| 5.3 Secure transport | OFFLINE POLICY ONLY; NOT PRODUCTION SAFE; no DNS/socket/peer pinning/HTTP client |
+| 5.4 Snapshot diff | OFFLINE CONTRACT PASS; incomplete fail-closed; missing candidate only |
+| 5.5 Batch/recovery | OFFLINE MODEL PASS; LIVE ATOMICITY BLOCKED; fake-REST failure test proves existing persister may leave partial Stage 1/2 rows; no durable commit marker |
+| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS; approval/publication events now bind exact revision hash, including correction revision; no auth, durable audit/evidence or publishing API |
+| 5.7 Zero-cost feasibility | PUBLISHED-LIMITS MATRIX RECORDED; account/workload headroom NOT ESTABLISHED |
+| 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; 75/75 Python tests plus full B2G-4.6 workflow pass on exact candidate; broader integration/seal open |
+
+Exact tested candidate: `71990f4227372f33162af0111cc81643931798d8`. Actions run **47576704621** / run 93: **SUCCESS**, **75/75 Python tests**, all full B2G-4.6 acceptance steps PASS. Generated-output commit `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`; artifact `15956239275`. Later control documentation commits do not change this exact tested source candidate. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 not sealed; M5 not accepted; G6/M6 not started.
+
 ## Current B2G-5 acceptance status — Session 248 (2026-12-06)
 
 | Gate | Status | Evidence / limitation |
