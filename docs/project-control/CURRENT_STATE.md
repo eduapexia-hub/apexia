@@ -1,3 +1,16 @@
+## Senior Session 235 — B2G-4.3 technical pass; B2G-4.4 in progress (2026-12-06)
+
+**B2G-4.3: TECHNICAL PASS.** GitHub Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated-output commit/current application head at acceptance `938cfb432a37c0977dac341443a36e18d65904ad`. PR #15 OPEN/DRAFT/UNMERGED.
+
+Evidence: 2,419 authority-profile assertions across 268 routes; 124 Node tests + 33 M2B assertions + 10 B2G-4.2 regression fixtures; design-token contract 65/10/min contrast 8.45:1; Jobs generator 688 pages; Life generator 38 pages/30 rules/8 windows; 13,843 internal links zero broken/missing; 688 expected/generated/sitemap routes; seven notice fragments; ten frozen snapshot artifacts exact before/after; protected canonical inputs unchanged; diff-check PASS. Artifact 15948107816. Full record: `docs/project-control/session-reports/SESSION-2026-12-06-235-senior-B2G4-3-authority-profiles-technical-pass-and-B2G4-4-handover.md`.
+
+The profile tests cover all 72 published contact sources, all 14 research-added identities, legacy exam-association authority pages, 380 authority-post edges, 70 register memberships and seven vacancy records. Six legacy-domain records and the merger-pending record carry explicit warnings. No canonical input changed.
+
+**Next:** B2G-4.4 Exam and post detail experience is now IN PROGRESS; B2G-4.5 and 4.6 remain sequential requirements. Overall B2G-4 is NOT CLOSED; owner acceptance is required at 4.6 before B2G-5. B2G-4.2 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+Retained qualifications: no physical Android/browser inspection, manual keyboard/screen-reader review, 200% zoom/reflow, live HTTP/unknown-route or Cloudflare preview/deployment check; snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. No merge, main change, production deploy, DB/schema/SQL/data/secrets, billing/paid service or visibility change.
+
+
 ## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
 
 **B2G-4.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner explicitly accepted the technical completion on 2026-12-06 and requested closure only; B2G-4.3 is deferred to a new session/agent. Final Actions run 47552213792 SUCCESS; source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; generated-output commit f47f5267702384ff6f11c21b4faf26d9928b8271. Evidence: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; token contract 65/10/min contrast 8.45:1; 13,843 links zero broken/missing fragments; 688 route/sitemap parity; seven notice fragments; frozen snapshot before/after; protected canonical inputs unchanged; diff-check PASS. Jobs then Life generation order preserved. Full acceptance evidence: Session 233 report.
