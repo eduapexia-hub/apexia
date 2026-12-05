@@ -1,3 +1,13 @@
+## D-B2G-018 — Overall B2G-4 owner-accepted qualified seal and B2G-5 Tier 1 release (2026-12-06)
+
+- **Approver:** Project owner, explicit instruction in ChatGPT on 2026-12-06.
+- **Decision:** Accept overall B2G-4 as **SEALED WITH QUALIFICATIONS** and authorise proceeding to B2G-5.
+- **Five retained qualifications:** (1) physical Android/browser testing not performed; (2) manual keyboard/screen-reader testing not performed; (3) 200% zoom/reflow testing not performed; (4) live HTTP and Cloudflare preview validation not performed; (5) snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`.
+- **Interpretation:** This is acceptance of the milestone despite disclosed limitations, not a statement that the limitations have been resolved or waived as facts. Reopen only for a concrete defect, regression, changed scope or new evidence under existing governance.
+- **B2G-5 scope:** Start Watchdog Tier 1 architecture/security/zero-cost feasibility review. First map existing `app/jobs/_watch/` and M5 persistence; avoid duplicate infrastructure. No Worker, cron, Supabase resource/schema/write, credential, deployment, Actions dispatch, paid service or billing action is authorised. Any such action needs separate explicit approval.
+- **Unchanged:** B2F G-11 DEFERRED / OPEN / NOT SEALED; PR #15 OPEN/DRAFT/UNMERGED; no M6/B2 completion implied.
+- **Evidence:** Session 238 report and Session 239 owner-acceptance report.
+
 ## D-B2G-017 — Exam-family versus cycle and post-detail relationship presentation (Senior implementation decision, 2026-12-06)
 
 - **Authority:** B2G-4.4 scope/exit gate in the B2G-3/B2G-4 delivery plan.
