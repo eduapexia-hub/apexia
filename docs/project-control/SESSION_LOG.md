@@ -1521,3 +1521,7 @@ Added poll_state_from_family_reader to map verified M5 reader outputs to COMPLET
 
 ### Session 248 addendum — existing M5 persister partial-write simulation
 Added fake-REST tests around M5SupabasePersister. Failure after the first Stage 2 insert leaves both Stage 1 rows and one Stage 2 row stored; replay completes remaining Stage 2 row idempotently. PARTIAL/malformed input rejected before writes; COMPLETE_EMPTY is a no-op without durable poll marker. Actions run **47575898265** on candidate **e632c808bde641c1e61bf0665cb7aa883ddc3294** completed SUCCESS: 73/73 Python tests and full B2G-4.6 acceptance PASS; generated output **d6cf8c68e28c52abba916a1cbddc505a4af3c5dd**; artifact **15955618233**. See B2G-5.5 failure analysis; no network/DB/schema/write.
+
+
+### Session 248 addendum — correction revision canonicalization
+ReviewLifecycle now rejects correction revision hashes with surrounding whitespace; regression verifies invalid transition leaves the published candidate unchanged. Actions run **47576342976** on candidate **bd2a5daca723a70e2de4769fa7441b53412c8e31** completed SUCCESS: 74/74 Python tests and full B2G-4.6 acceptance PASS; generated output **c54a75d2e24695ee2259aa27ac07db66407e5fcb**; artifact **15956323104**.
