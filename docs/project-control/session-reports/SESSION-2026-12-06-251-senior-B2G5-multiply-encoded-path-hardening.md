@@ -1,0 +1,52 @@
+# Senior Session 251 — multiply encoded path traversal hardening (2026-12-06)
+
+**Scope:** Independent review of the offline transport policy found a multi-decoding path traversal gap. Implemented a bounded defensive correction and adversarial regression coverage; ran exact-SHA acceptance.
+
+## Verified repository state
+
+- PR #15: **OPEN / DRAFT / UNMERGED**.
+- Source implementation commit: `03f4a0219029385f1e115c749cca2d913b107889`.
+- Test commit / exact tested candidate: `f585de57d72af9937770db1b1d6f71b1685db77c`.
+- Actions run **47577027460** / run 95: **COMPLETED / SUCCESS** on exact candidate `f585de57...`.
+- Python offline suite: **75/75 PASS** (existing test count retained; new adversarial cases are subtests).
+- Full B2G-4.6 acceptance workflow: all steps **SUCCESS**.
+- Generated-output fast-forward commit: `582e1981b127cf71e030394914a12ae8e0c25366`.
+- Artifact: `b2g46-cross-route-integration-acceptance`, ID not re-read in this session; latest artifact from prior successful run is not reused as evidence for this run. Query run 47577027460 if artifact ID is needed.
+- An intermediate workflow run **47577015414** on implementation-only commit `03f4a021...` was cancelled after the test commit arrived. Do not count it as a failure or acceptance.
+
+## Defect and correction
+
+The offline `transport_policy.py` previously decoded URL paths only once. A path such as `/career/%252e%252e/admin` becomes `/career/%2e%2e/admin` after one decode and can become a dot-segment after a second decode by a downstream proxy/framework. The old validator therefore did not reject all multiply encoded traversal/separator forms.
+
+The correction:
+- Decodes source path prefixes and requested paths repeatedly (bounded to five rounds).
+- Rejects decoded backslashes and dot segments.
+- Rejects residual encoded slash/backslash markers after decoding.
+- Adds adversarial tests for double-encoded dot segments, separators and backslashes in requested URLs and configured path prefixes.
+
+This is a policy-helper hardening only. It does **not** prove production security: no actual DNS resolution, socket, peer pinning, redirect-following client, streaming/decompression limit or live source request was introduced.
+
+## Acceptance workflow details
+
+Run 47577027460 confirms:
+- B2G-5 transport/snapshot-diff Python test step **SUCCESS**.
+- Python suite log: **Ran 75 tests — OK**.
+- Existing B2G-4.2–4.6 regression contracts all PASS.
+- Jobs→Life generation, domain/accessibility, vacancy/feed, internal links, route/sitemap reconciliation and frozen canonical input checks PASS.
+- Generated Jobs/Life output commit/push PASS.
+- Acceptance artifact upload PASS.
+
+## B2G-5 disposition
+
+- 5.3 remains **OFFLINE POLICY HARDENED / NOT PRODUCTION SAFE**.
+- 5.1 scope decision remains open (B2G-0 Worker/Cron proposal vs M5 v2 M6/M7 scheduling boundary).
+- 5.5 remains offline model/test pass; existing M5 persister partial-write behavior means live whole-batch atomicity is unproven.
+- 5.6 remains offline/in-memory only, with exact revision-bound audit assertions; no auth/durable evidence/publishing API.
+- 5.7 published quota matrix exists; owner account/workload headroom remains not established.
+- 5.8 remains offline vertical slice; broader integration and owner seal remain open.
+
+No live network, DNS/socket/HTTP, Worker/Cron, DB/schema/SQL/migration/write, secrets, deployment, billing, paid service, provisioning, force-push, PR merge or production change. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 not accepted; G6/M6 not started.
+
+## Next action
+
+Continue exact-source review for transport edge cases, batch-manifest invariants and vertical-slice integration; add only offline tests. Reconcile the B2G-5 plan/control-centre handover. Do not infer a 5.1 scope amendment or 5.7 account headroom from general engineering approval; obtain the required owner decision/evidence before a B2G-5 seal proposal.
