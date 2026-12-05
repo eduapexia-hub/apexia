@@ -1458,3 +1458,8 @@ Created eight dependency-gated sub-milestones and synchronized project-control r
 ## Senior Session 246 — B2G-5.1 scope reconciliation and identity contract (2026-12-06)
 
 Start SHA `0e5fbad348f026791a2a4e8c3784d2fb4b9d8123`; PR #15 OPEN/DRAFT/UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`. Read operating agreement, Session 245, B2G-5 plan, architecture review, B2G-0 and M5 v2/persistence authority records. Created scope reconciliation memo; M5 v2 scheduling/Worker/Cron is M6/M7, B2G-0 Tier 1 runtime remains proposal-only. Added offline `identity_contract.py` and 7-case `test_identity_contract.py`, and included suite in existing acceptance workflow with transport/diff tests. No local test or runtime execution. Actions run 47570362874 (run 45) queued at last check, not yet PASS. Report: Session 246. Next: check run/logs, then continue offline identity/completeness/diff and batch recovery work. Runtime remains blocked pending scope/security/atomicity/zero-cost gates; no live resource/DB/schema/write/secret/deploy/paid service. B2F G-11 deferred; M5 not accepted.
+
+
+### Session 246 Actions test follow-up
+
+Actions run `47570362874` failed one identity fixture expectation: `FETCH_ERROR` with zero items is valid incomplete/error state, not an exception. Transport-policy/snapshot-diff tests and other identity cases passed. Corrected test at `8ed6721d0722e1eeaab74f311872a6b7322c3f56`; rerun result not found at last check. No test PASS claim. Latest PR #15 head to verify after docs commit. See Session 246 report addendum.
