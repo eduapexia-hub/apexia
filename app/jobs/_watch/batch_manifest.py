@@ -57,7 +57,8 @@ def _validated_records(records):
         revision = record.get("revision_hash")
         if (not isinstance(identity, str) or not identity.strip()
                 or identity != identity.strip()
-                or not isinstance(revision, str) or not revision.strip()):
+                or not isinstance(revision, str) or not revision.strip()
+                or revision != revision.strip()):
             raise BatchError("each record requires a stable identity and revision_hash")
         if identity in seen:
             raise BatchError("duplicate identity in batch")
@@ -104,6 +105,18 @@ class InMemoryBatchLedger:
     def _verify(manifest, records):
         if not isinstance(manifest, BatchManifest):
             raise BatchError("BatchManifest required")
+        if (not isinstance(manifest.source_id, str) or not manifest.source_id.strip()
+                or manifest.source_id != manifest.source_id.strip()
+                or not isinstance(manifest.poll_id, str) or not manifest.poll_id.strip()
+                or manifest.poll_id != manifest.poll_id.strip()):
+            raise BatchError("manifest source and poll IDs must be stable nonempty strings")
+        if (not isinstance(manifest.batch_id, str) or not manifest.batch_id
+                or isinstance(manifest.record_count, bool)
+                or not isinstance(manifest.record_count, int) or manifest.record_count < 0
+                or not isinstance(manifest.records_sha256, str)
+                or len(manifest.records_sha256) != 64
+                or any(ch not in "0123456789abcdef" for ch in manifest.records_sha256)):
+            raise BatchError("manifest fields are malformed")
         normalized = _validated_records(records)
         expected_id = "batch_" + _digest(_canonical({
             "source_id": manifest.source_id, "poll_id": manifest.poll_id
@@ -152,10 +165,12 @@ class InMemoryBatchLedger:
         del self._prepared[batch_id]
         return BatchState.COMMITTED
 
-    def recover(self):
-        """Idempotently finish every valid prepared batch after a simulated interruption."""
+    def recover(self, *, fail_before_batch_id=None):
+        """Idempotently finish prepared batches; optional fault injection models interruption."""
         recovered = []
         for batch_id in sorted(tuple(self._prepared)):
+            if batch_id == fail_before_batch_id:
+                raise SimulatedCrash("injected recovery interruption before selected batch")
             self.commit(batch_id)
             recovered.append(batch_id)
         return tuple(recovered)
@@ -166,7 +181,9 @@ class InMemoryBatchLedger:
         for manifest, records in self._committed.values():
             if source_id is None or manifest.source_id == source_id:
                 rows.extend(records)
-        return tuple(sorted(rows, key=lambda item: (item.get("identity", ""), item.get("revision_hash", ""))))
+        ordered = sorted(rows, key=lambda item: (item.get("identity", ""), item.get("revision_hash", "")))
+        # Do not expose mutable references to the ledger's internal committed records.
+        return tuple(json.loads(_canonical(row)) for row in ordered)
 
     def batch_state(self, batch_id):
         if batch_id in self._committed:
