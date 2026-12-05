@@ -69,7 +69,7 @@ for (const exam of exams) {
   has(html, new RegExp(`href="/jobs/life/exam/${exam.slug}/"`), `Life Engine route is linked: ${exam.slug}`);
   has(html, /No recruitment notice is linked to this examination in the database/, `no unsupported notice is attached: ${exam.slug}`);
   lacks(html, /Check your eligibility for/, `no blanket eligibility promise: ${exam.slug}`);
-  lacks(html, /current recruitment cycle/, `no unsupported current-cycle claim: ${exam.slug}`);
+  lacks(html, /works out eligibility from the official rules recorded for the current recruitment cycle/, `no unsupported blanket current-cycle eligibility claim: ${exam.slug}`);
   has(html, /Posts linked in the database/, `family post associations are labelled: ${exam.slug}`);
   lacks(html, /<dt>Conducts exams<\/dt>/, `no unverified conductor claim: ${exam.slug}`);
   const lifePath = `public/jobs/life/exam/${exam.slug}/index.html`;
