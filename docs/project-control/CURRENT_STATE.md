@@ -1,3 +1,9 @@
+## Senior Session 242 — B2G-5 offline transport policy prototype (2026-12-06)
+
+B2G-5 remains IN PROGRESS / DESIGN REVIEW; no runtime implementation or test PASS claimed. Added `app/jobs/_watch/transport_policy.py` and adversarial fixtures `app/jobs/_tests/m5/test_transport_policy.py` for offline HTTPS/source-host/path/redirect/DNS-address/MIME/body-size policy validation. Tests are NOT RUN. This is not a network transport; connection-time DNS pinning, peer validation, streamed/decompressed bounds, TLS/proxy, robots and rate enforcement remain absent. Session report indexed: `docs/project-control/session-reports/SESSION-2026-12-06-242-senior-B2G5-offline-transport-policy-prototype.md`.
+
+Next: run exact-candidate Python unittest in disposable checkout, review and fix evidence; then implement pure deterministic snapshot diff + adversarial fixtures. B2G-0 Worker/Cron vs M5 v2/M6 scope conflict remains unresolved; free-tier workload/account headroom NOT ESTABLISHED. No source network, DB/schema/write, secret, Worker/Cron, deployment, Actions dispatch, billing or paid resource. B2G-4 remains owner-accepted sealed with qualifications; B2F G-11 deferred/open/not sealed.
+
 ## Senior Session 241 — B2G-5 security/diff/review design advanced (2026-12-06)
 
 B2G-5 architecture review now specifies a mandatory shared HTTPS-only, source-allowlisted, SSRF/DNS-rebinding-resistant fetch boundary; stable source/item/revision/capture identity layers; explicit poll states; safe snapshot diff semantics; append-only observation/review/publication lifecycle; and a batch manifest/commit/replay contract. Exact source review found capture origin validation does not block private IPs or DNS rebinding; generic injected fetchers do not enforce a shared transport boundary; some response paths lack byte/MIME bounds; and the persistence adapter accepts any HTTPS Supabase destination for its service-role key. The source review was static; no tests or network calls were run.
