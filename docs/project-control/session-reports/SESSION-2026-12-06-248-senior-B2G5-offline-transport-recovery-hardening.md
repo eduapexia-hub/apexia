@@ -258,3 +258,16 @@ Added `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md` wit
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`.
 
 No Supabase URL was contacted; no database, schema, SQL, migration, credential, secret or live write was used.
+
+
+## Session 248 addendum — correction revision canonicalization
+
+The review lifecycle now rejects proposed correction revision hashes with leading/trailing whitespace, preventing the pending revision value from diverging from the normalized immutable audit event. Added a regression that proves the invalid correction transition leaves a published candidate unchanged.
+
+- Final tested candidate SHA: `bd2a5daca723a70e2de4769fa7441b53412c8e31`.
+- Actions run **47576342976** / run 90: **SUCCESS**.
+- Python offline suite: **74/74 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
+- Artifact: `15956323104` (1.49 MB), SHA-256 `70eef3a7a5e1bdbf90875549301b549cc94d6801f5058d52a895fa8e0a2e3505`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
