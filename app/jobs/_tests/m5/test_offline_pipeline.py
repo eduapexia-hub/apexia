@@ -9,7 +9,7 @@ import unittest
 WATCH = pathlib.Path(__file__).resolve().parents[2] / "_watch"
 sys.path.insert(0, str(WATCH))
 
-from identity_contract import (PollState, capture_identity_from_record, item_identity, revision_hash, source_identity, validate_poll)
+from identity_contract import (PollState, capture_identity_from_record, item_identity, poll_state_from_family_reader, revision_hash, source_identity, validate_poll)
 from snapshot_diff import SnapshotItem, compare_snapshots
 from source_capture import build_capture_record
 from contract import verify_stage1
@@ -68,7 +68,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         stage2 = reader_batch["stage2_records"][0]
         self.assertTrue(verify_stage1(stage1))
         revision = revision_hash(stage1)
-        poll_state = validate_poll(PollState.COMPLETE_ITEMS, 1)
+        poll_state = poll_state_from_family_reader(reader_batch)
+        self.assertEqual(poll_state, PollState.COMPLETE_ITEMS)
+        self.assertEqual(validate_poll(poll_state, reader_batch["emitted_count"]), PollState.COMPLETE_ITEMS)
 
         diff = compare_snapshots(
             None, (), "COMPLETE_ITEMS",
@@ -176,7 +178,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         )
         self.assertEqual(empty_result["state"], "EMPTY")
         self.assertEqual(empty_result["reason_code"], "COMPLETE_EMPTY_LISTING")
-        self.assertEqual(validate_poll(PollState.COMPLETE_EMPTY, 0), PollState.COMPLETE_EMPTY)
+        empty_poll_state = poll_state_from_family_reader(empty_result)
+        self.assertEqual(empty_poll_state, PollState.COMPLETE_EMPTY)
+        self.assertEqual(validate_poll(empty_poll_state, 0), PollState.COMPLETE_EMPTY)
         manifest, records = build_batch_manifest(
             source.value, "poll:empty:2026-12-06T00:10:00Z", "COMPLETE_EMPTY", [],
         )
@@ -216,6 +220,10 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual(rejected_reader_batch["state"], "PARTIAL")
         self.assertEqual(rejected_reader_batch["stage1_cards"], [])
         self.assertEqual(rejected_reader_batch["reason_code"], "PAGINATION_NOT_COMPLETE")
+        self.assertEqual(poll_state_from_family_reader(rejected_reader_batch), PollState.PARTIAL)
+        malformed_reader_batch = dict(reader_batch)
+        malformed_reader_batch["emitted_count"] = True
+        self.assertEqual(poll_state_from_family_reader(malformed_reader_batch), PollState.MALFORMED)
 
 
 if __name__ == "__main__":
