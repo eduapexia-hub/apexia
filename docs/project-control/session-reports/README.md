@@ -810,3 +810,7 @@ Actions run 47574816241 on candidate 21550c7 completed SUCCESS with 69/69 Python
 
 ### Session 248 addendum — complete-empty batch path
 Actions run 47575104888 on candidate 93f7bbc completed SUCCESS with 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output commit 45975b7. Complete EMPTY now flows through the existing family-reader gate and explicit empty batch manifest without visible item rows. See Session 248 report.
+
+
+### Session 248 addendum — family-reader poll-state adapter
+Actions run 47575522035 on candidate 83073c2 completed SUCCESS with 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output commit 8d4ed98. Verified family-reader ITEMS/EMPTY/PARTIAL/MALFORMED mapping now feeds completeness before diff/batch. See Session 248 report.
