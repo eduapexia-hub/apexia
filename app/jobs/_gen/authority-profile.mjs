@@ -78,7 +78,7 @@ export function renderAuthorityRecordStatus({ status, label } = {}) {
     return `${display}<p class="jb-sub" role="note">This record is marked as a legacy domain in the source data. It is retained for historical reference and is not a current recruitment destination claim.</p>`;
   }
   if (status === "merger-pending") {
-    return `${display}<p class="jb-sub" role="note">The source data marks this authority as merger-pending. No successor identity or completed merger is inferred here.</p>`;
+    return `${display}<p class="jb-sub" role="note">The source data marks this authority's merger as pending. No successor identity or completed merger is inferred here.</p>`;
   }
   return display;
 }
