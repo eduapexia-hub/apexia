@@ -1,6 +1,7 @@
 // APEXIA · M5 — one break-it per composite (M2b). For each composite: the invariant check must PASS on the
 // real module and FAIL on a copy where that composite's one key line is mutated. Run: node app/jobs/_tests/m2b/composites.mjs
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -8,7 +9,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const GEN = resolve(here, "../../_gen");
 const REAL = join(GEN, "composites.mjs");
 const src = readFileSync(REAL, "utf8");
-const TMP = "/tmp/m2b-comp";
+const TMP = mkdtempSync(join(tmpdir(), "apexia-m2b-comp-"));
 
 const load = async (file) => import(pathToFileURL(file).href + "?v=" + Math.random());
 const TODAY = "2026-11-19";
@@ -102,6 +103,7 @@ async function main() {
   const bad = rows.filter((r) => !r.real_pass || !r.mutation_applied || !r.caught);
   for (const r of rows) console.log(`${r.real_pass && r.caught ? "PASS" : "FAIL"}  ${r.name}${r.caught ? "" : "  (real " + r.real_pass + ", mutation applied " + r.mutation_applied + ")"}`);
   console.log(`M5 composites: ${rows.length - bad.length}/${rows.length} break-its caught`);
+  rmSync(TMP, { recursive: true, force: true });
   process.exit(bad.length ? 1 : 0);
 }
 main();
