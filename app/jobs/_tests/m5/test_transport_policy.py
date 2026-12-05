@@ -60,6 +60,45 @@ class TransportPolicyTests(unittest.TestCase):
                                     "https://jobs.example.org/notice/2",
                                     "https://jobs.example.org/notice/3"], POLICY)
 
+    def test_policy_rejects_ambiguous_hosts_and_traversal_scopes(self):
+        for hostname in ("127.0.0.1", "jobs.example.org:443", "jobs.example.org/path",
+                         "bad host.example", "https://jobs.example.org"):
+            with self.subTest(hostname=hostname), self.assertRaises(PolicyError):
+                SourcePolicy("source", hostname, ("/career/",))
+        for prefix in ("/career/../admin", "/career/%2e%2e/admin", "career/"):
+            with self.subTest(prefix=prefix), self.assertRaises(PolicyError):
+                SourcePolicy("source", "jobs.example.org", (prefix,))
+
+    def test_destination_rejects_encoded_traversal_separators_and_backslashes(self):
+        for url in (
+            "https://jobs.example.org/career/../admin",
+            "https://jobs.example.org/career/%2e%2e/admin",
+            "https://jobs.example.org/career%2f..%2fadmin",
+            "https://jobs.example.org\\\\@evil.example/career/list",
+            "https://jobs.example.org/career/list%5c..%5cadmin",
+            "https://jobs.example.org:443/career/list#fragment",
+        ):
+            with self.subTest(url=url), self.assertRaises(PolicyError):
+                validate_destination(url, POLICY)
+
+    def test_idna_hostname_and_default_port_are_canonicalized(self):
+        policy = SourcePolicy("unicode-source", "bücher.example", ("/career/",))
+        self.assertEqual(policy.hostname, "xn--bcher-kva.example")
+        self.assertEqual(
+            validate_destination("https://xn--bcher-kva.example:443/career/list", policy),
+            "https://xn--bcher-kva.example/career/list",
+        )
+
+    def test_dns_and_redirect_inputs_are_bounded_and_loops_rejected(self):
+        for value in ("8.8.8.8", None, []):
+            with self.subTest(value=value), self.assertRaises(PolicyError):
+                validate_resolved_addresses(value)
+        with self.assertRaises(PolicyError):
+            validate_redirect_chain("https://jobs.example.org/career/list",
+                                    ["https://jobs.example.org/career/list"], POLICY)
+        with self.assertRaises(PolicyError):
+            validate_redirect_chain("https://jobs.example.org/career/list", "not-a-list", POLICY)
+
     def test_body_and_mime_bounds(self):
         self.assertEqual(validate_response(b"ok", "text/html; charset=utf-8", POLICY), b"ok")
         with self.assertRaises(PolicyError):
@@ -68,6 +107,8 @@ class TransportPolicyTests(unittest.TestCase):
             validate_response(b"ok", "application/octet-stream", POLICY)
         with self.assertRaises(PolicyError):
             validate_response("text", "text/html", POLICY)
+        with self.assertRaises(PolicyError):
+            validate_response(b"ok", "text/html\\r\\nX-Evil: yes", POLICY)
 
 
 if __name__ == "__main__":
