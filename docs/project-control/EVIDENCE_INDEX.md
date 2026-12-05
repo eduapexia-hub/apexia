@@ -1350,3 +1350,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`: canonical 5.1–5.8 sequence, dependencies, status, exit criteria and next-senior handover. Planning, not runtime acceptance.
 - Actions run 47567825180: Python 3.12 transport-policy/snapshot-diff offline unittest PASS; validation through regressions, Jobs→Life generation, route/link/frozen-input/diff checks passed; overall workflow failed only final non-fast-forward generated-output push. Artifact 15953091620; three Life generated files differ in runner; remote unchanged. Reconcile before push.
 - Sessions 242–243 modules remain offline prototypes. No network client, DNS pinning, persistence atomicity, Worker/Cron or publication runtime proof.
+
+
+## Session 246 — B2G-5.1/5.2 offline scope and identity evidence (2026-12-06)
+
+- Scope authority comparison: `docs/b2g/B2G-5.1_SCOPE_HIERARCHY_RECONCILIATION_2026-12-06.md`; source M5 v2 baseline, B2G-0 adoption, M5 Stage 1/2 proposal, Stage 2 schema reconciliation and B2G-5 architecture review. Decision unresolved; runtime remains blocked.
+- Offline implementation: `app/jobs/_watch/identity_contract.py`; tests: `app/jobs/_tests/m5/test_identity_contract.py` (seven cases: source/item determinism, conservative URL handling, provisional fallback, revision/capture hashes, complete/incomplete state validation).
+- Workflow: `.github/workflows/b2g42-acceptance.yml` Python unittest step now includes identity alongside transport-policy and snapshot-diff. Actions run `47570362874` / commit `f8609902b8a68af2c56fcd67ae545345ac712430` queued at last lookup; PASS pending.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md`. No runtime/network/live DB/resource evidence.
