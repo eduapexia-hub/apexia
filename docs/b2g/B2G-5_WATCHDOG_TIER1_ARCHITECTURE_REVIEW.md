@@ -131,3 +131,125 @@ Official documentation checked 2026-12-06:
 **Current verdict:** B2G-5 architecture review IN PROGRESS; runtime implementation BLOCKED pending scope, security and zero-cost gates. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
 
 ---
+
+
+## 9. Deeper exact-source security review (Session 241)
+
+Reviewed the following exact files at PR #15 head `1abaaca91114347efa98ec366846281831b83490`: `discovery.py`, `wp_capture_probe.py`, `wp_rest.py`, `custom_host_capture_probe.py`, `source_capture.py`, `persistence.py`, `contract.py`, `family_reader.py`, and existing M5 tests.
+
+### Confirmed strengths
+
+- `custom_host_capture_probe.validate_assignments` validates configured route IDs, duplicate assignments, register host/root host equality and same-origin route equality before capture.
+- The shared WordPress `CaptureRunner` is public-GET-only, uses default TLS verification, disables environment proxies, checks robots before listed routes, limits timeout to 20 seconds, caps stored body at 2 MiB, uses one attempt and minimum 1.05-second pacing. Its redirect handler rejects cross-origin hops.
+- `wp_rest._resolve_one_media_relation` validates API-root/relation/next-link origin, validates any reported final URL and every reported redirect hop, checks page/record totals, and retains partial outcomes.
+- `source_capture.py` allowlists response headers and truncates individual values to 4,096 characters; it records exact byte hashes when the fetcher supplies bytes and labels text re-encoding separately.
+- `family_reader.py` refuses to emit cards for partial or malformed results; `contract.py` verifies immutable Stage 1 checksums and deterministic additive Stage 2.
+
+### Security gaps and boundaries (do not overstate the protections)
+
+1. **SSRF / destination policy:** `wp_capture_probe.origin_key` accepts both HTTP and HTTPS and validates syntax/origin only; it does not resolve and reject loopback, private, link-local, multicast, reserved or cloud metadata addresses. Fixed checked-in assignments reduce arbitrary-target exposure for this probe but are not a complete network egress boundary. DNS rebinding is not prevented.
+2. **Redirect DNS policy:** same-origin redirect checking constrains URL origin but does not pin DNS answers or re-check the resolved peer address at connection time. Same hostname can resolve to a prohibited IP.
+3. **Transport not universal:** `discovery.py` receives an injected `fetch(url)`; same-netloc next-link validation is not a substitute for a secure transport. WordPress REST readers also receive injected fetchers. Their protections depend on the caller and are not enforced by the pure reader contract.
+4. **Protocol policy:** `origin_key` accepts HTTP as well as HTTPS. The custom assignment list is HTTPS today, but generic helper acceptance is broader than a production watchdog should permit.
+5. **Response bounds / content types:** the capture probe caps body bytes but stores an unknown content type as `.bin`; it does not reject an unexpected MIME type. Pure injected readers cannot establish byte limits or decompression limits. Persistence `_request` reads the full response body without a byte cap before JSON parsing.
+6. **Redirect metadata contract:** `source_capture.unpack_fetch_response` accepts optional final URL/redirect chain, but 2-/3-field fetcher forms provide no redirect evidence. The media resolver checks only evidence the fetcher supplies; absent redirect metadata is not proof that no redirect occurred.
+7. **Error-data minimisation:** `discovery.py` records exception text in a page reason. The capture probe sanitises/bounds error detail to 300 characters; the pure REST reader records exception class only. A future common boundary should not persist arbitrary exception text or remote response bodies in logs.
+8. **Credential destination pinning:** `persistence.py` requires HTTPS except localhost, but accepts any HTTPS `SUPABASE_URL` and sends the service-role key to that host. There is no hard project-ref/environment allowlist in the adapter. A misconfigured environment can therefore send the secret to an unintended HTTPS endpoint. The response body is unbounded on success; HTTP error detail is capped at 2,048 characters.
+9. **Secret privilege:** service-role access is server-only by convention, but service_role is a high-privilege credential that bypasses RLS. The current adapter requires broad table-level INSERT/SELECT for its flow; it is not a narrow per-operation security boundary.
+10. **Concurrency and global rate:** the capture runner paces requests within one process, not across multiple workers/processes. It has no shared host-level concurrency lease or global request budget. It is a research capture tool, not a distributed scheduler.
+
+### Mandatory shared transport contract before any scheduled runtime
+
+- Source ID and exact origin/path scope must come from a senior-adjudicated registry; callers cannot submit arbitrary URLs.
+- HTTPS only; reject URL userinfo, fragments where not meaningful, invalid ports, IP-literal hosts unless explicitly approved, non-allowlisted host/path, scheme downgrade and cross-origin redirects.
+- Resolve all A/AAAA answers before connection and reject any prohibited address range; connect to the validated address while preserving TLS SNI/Host, and verify peer address to mitigate DNS rebinding. Revalidate each redirect target and DNS answer.
+- No environment proxy; verified TLS only; bounded redirect count; per-request deadline; bounded compressed and decompressed bytes; MIME allowlist by reader; bounded JSON depth/item count/page count/attachment count.
+- One request in flight per host initially; global and per-host budgets; obey robots and Retry-After; exponential backoff with jitter only for explicitly retryable transient states; circuit-break repeated failures. No CAPTCHA, login, anti-bot or robots bypass.
+- Transport returns a typed result including requested/final URL, every redirect hop, resolved/peer address metadata (not secrets), status, safe headers, byte count, exact body hash, MIME, timing, and explicit failure state. Pure reader functions consume only this result and cannot make network calls.
+- Never parse/emit a body when size, content encoding, MIME, redirect or peer validation fails. Failure is PARTIAL/BLOCKED, never EMPTY.
+
+## 10. Change detection and identity contract (design proposal)
+
+The existing `card_sha256` is a content-integrity hash for one immutable Stage 1 card. It is **not** a stable notice identity, source identity, lifecycle ID or deduplication key. Do not overload it.
+
+### Identity layers
+
+- **Source identity:** existing adjudicated assignment/source-route identity. A source route must distinguish separate notice, career, result and tender lists; a host alone is not enough.
+- **Native item identity:** publisher-provided stable ID when present, namespaced by source-route ID and publisher/platform. Example: `source_route_id + native_type + native_id`.
+- **Fallback item identity:** only when no native ID exists, use a canonicalised publisher detail URL scoped to source-route ID. Preserve original URL and observed redirects; canonicalisation rules must be explicit, reversible and conservative. Do not merge www/bare host, query variants, aliases or paths merely because they look similar.
+- **Content revision identity:** immutable Stage 1 `card_sha256`; a changed hash means content differs, not necessarily a new business notice.
+- **Capture identity:** unique poll/capture attempt ID plus a deterministic idempotency key derived from source-route ID, run ID and response/evidence digest. Retries of the same run must not create duplicate observation events.
+
+### Snapshot state and diff rules
+
+Every source poll ends in an explicit state: `COMPLETE_ITEMS`, `COMPLETE_EMPTY`, `PARTIAL`, `BLOCKED_ROBOTS`, `BLOCKED_POLICY`, `FETCH_ERROR`, `RATE_LIMITED`, `UNRECOGNISED`, or `MALFORMED`. Only complete states can become a baseline for comparison.
+
+- First complete poll: emit baseline observations; do not claim new notices without prior baseline semantics.
+- Same item identity + same card hash: `UNCHANGED` observation.
+- Same item identity + changed card hash: append a new revision and `CONTENT_CHANGED_CANDIDATE`; never overwrite the prior Stage 1 card.
+- New identity in a complete snapshot: `FIRST_SEEN_CANDIDATE`; human review before publication.
+- Identity absent from a later complete snapshot: `MISSING_FROM_COMPLETE_SNAPSHOT` candidate only. Do not call it withdrawn, cancelled or deleted. Require a second consecutive complete snapshot or direct authoritative withdrawal evidence before escalation; keep it reviewable.
+- Identity absent from PARTIAL/BLOCKED/ERROR/UNRECOGNISED/MALFORMED poll: emit no disappearance/removal event. Preserve the failed poll separately.
+- Duplicate identity within one snapshot, conflicting native IDs, unstable URLs, parser drift or incomplete pagination: fail the snapshot as PARTIAL or QUARANTINED; do not choose a winner silently.
+- Similar title, same PDF bytes, memo number, or content hash alone never proves business-level identity or correction/supersession.
+
+### Append-only observation model (logical, not migration)
+
+Reuse current Stage 1 and Stage 2 records where their approved contract fits. Any new lifecycle persistence requires a separately reviewed schema and owner approval. The logical entities are:
+1. `source_poll`: source-route, attempt/run ID, start/end, poll state, completeness evidence, safe error code.
+2. `source_snapshot_member`: poll ID, stable item identity, Stage 1 hash, ordinal/source page evidence.
+3. `notice_revision`: identity, Stage 1 hash, first/last observed timestamps, provenance links; immutable.
+4. `notice_observation_event`: FIRST_SEEN, UNCHANGED, CONTENT_CHANGED_CANDIDATE, MISSING_FROM_COMPLETE_SNAPSHOT, and explicit source withdrawal evidence; append-only and idempotent.
+5. `review_decision`: reviewer, decision, reason, evidence, timestamp and target event/revision; append-only.
+6. `publication_event`: only after explicit human approval; append-only record of publication/unpublication and the approved revision. No automatic publisher in Tier 1.
+
+This is a logical contract proposal, not a claim that these tables exist.
+
+## 11. Batch atomicity and recovery contract (design proposal)
+
+The current adapter validates all card/enrichment pairs in memory, then makes separate Stage 1 and Stage 2 REST calls. That is **preflight batch validation plus per-row idempotency**, not atomic persistence.
+
+Preferred future boundary, subject to approved schema/runtime design:
+- A complete poll is assigned a stable `batch_id` and stored with expected item count, manifest digest and source-poll state `PREPARING`.
+- Every row is staged idempotently under `batch_id`; each Stage 1 hash and Stage 2 enrichment version is checked against its immutable key.
+- A single database transaction validates expected counts, unique identities, all Stage 1/2 references, source poll completeness and manifest digest, then changes the batch state to `COMMITTED`.
+- Consumers can read only batches whose commit state is `COMMITTED`; staged or failed batches remain invisible to publication.
+- If the database cannot provide a transaction boundary, use an explicit append-only batch manifest/commit marker and ensure every consumer filters strictly to committed manifests. This is weaker operationally and must be tested against concurrent readers/retries.
+- On failure, preserve the batch as `INCOMPLETE`; retry the same batch idempotently or abandon it with a recorded reason. Never delete or mutate immutable source evidence to simulate rollback.
+- A retry must verify identical payload for every reused idempotency key; conflicting content is a hard conflict/quarantine, never overwrite.
+- Failure-injection tests must cover crash after any individual insert, duplicate delivery, retry after partial Stage 1, retry after partial Stage 2, concurrent retry, missing Stage 2, manifest count/hash mismatch, and consumer reads during PREPARING/INCOMPLETE.
+
+No SQL, RPC, table, migration, live write or production access is authorised or performed by this proposal.
+
+## 12. Human review and publication lifecycle (design proposal)
+
+Default state is `PENDING_REVIEW`. Review decisions are separate immutable events:
+- `APPROVE_CANDIDATE`: accept a specific candidate revision for public use.
+- `REJECT_CANDIDATE`: retain evidence and reason; do not erase it.
+- `NEEDS_MORE_EVIDENCE`: retain pending status and explicit missing evidence.
+- `DEFER`: do not publish; specify review trigger/date.
+- `MARK_CORRECTION_OF` / `MARK_SUPERSEDES`: require direct source evidence and reviewer; create a relationship event, never mutate the earlier notice.
+- `MARK_WITHDRAWN`: require direct authoritative withdrawal/cancellation evidence; absence from a listing is insufficient.
+
+Publication is a separate action and a separate append-only event. Only an explicitly approved revision may be published. A correction/supersession does not automatically unpublish or replace its predecessor until the reviewer makes that decision. No confidence score, classifier output, source diff or absence check can auto-approve or auto-publish.
+
+Every reviewer decision retains reviewer identity, timestamp, reason, evidence reference, source poll, item identity and Stage 1 hash. Public projections must be derived from approved publication events only.
+
+## 13. Revised B2G-5 gates and current disposition
+
+- [x] Existing watcher/persistence source inventory.
+- [x] Detailed source-level fetch/security review (Session 241); controls and gaps are explicitly separated.
+- [x] Stable source/item/revision/capture identity proposal and safe snapshot diff semantics.
+- [x] Append-only observation, review and publication logical lifecycle proposal.
+- [x] Batch atomicity and crash/retry/visibility contract proposal.
+- [ ] Resolve B2G-0 Worker/Cron vs M5 v2 M6/M7 scope hierarchy.
+- [ ] Implement and adversarially test one shared SSRF-safe transport boundary (offline tests first; no live runtime).
+- [ ] Implement and test pure source-snapshot diff engine against deterministic fixtures, after scope/contract review.
+- [ ] Design stable item identity mapping for each reader family and explicit fallback handling.
+- [ ] Design transaction/commit-marker mechanism and failure-injection tests.
+- [ ] Define reviewer identity/permissions and public projection boundary.
+- [ ] Measure representative source fan-out, body sizes, CPU, subrequests, storage growth and egress.
+- [ ] Verify account-specific free-tier headroom without billing changes.
+- [ ] Obtain separate approval before any live resource, database/schema/write, secret, cron or deployment action.
+
+**Session 241 verdict:** architecture specification materially advanced; B2G-5 remains IN PROGRESS / DESIGN REVIEW. No runtime implementation or external side effect. Zero-cost feasibility remains NOT ESTABLISHED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
