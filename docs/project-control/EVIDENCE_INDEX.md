@@ -1443,3 +1443,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 70/70 Python tests; full B2G-4.6 workflow PASS; generated output `8d4ed98476423b016ad5b467e5fe315d211b9e6d`.
 - Artifact `15955278342`, SHA-256 `b055a64cf992cde03c7acfce343f4631c53b149ac62c426ad54709a1197b6510`.
 - family_reader terminal-state adapter maps only validated ITEMS and EMPTY results to complete poll states; PARTIAL stays partial; unknown/inconsistent results and bool counts become MALFORMED.
+
+
+### Session 248 addendum — existing M5 persistence partial-write risk
+- Exact candidate `e632c808bde641c1e61bf0665cb7aa883ddc3294`; Actions run `47575898265` / run 88 SUCCESS.
+- 73/73 Python tests; full B2G-4.6 workflow PASS; generated output `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`.
+- Artifact `15955618233`, SHA-256 `2cdf1e956a2130be56c60eb98c412b822e8c6a72ffa41616ed7053ec5c7e19b7`.
+- Offline fake-REST failure injection against M5SupabasePersister proves sequential Stage 1/Stage 2 writes can leave a partial logical batch; retry resumes idempotently. COMPLETE_EMPTY is a no-op without a durable poll manifest.
+- Analysis: `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md`. No live Supabase/network/schema/write.
