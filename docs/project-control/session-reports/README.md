@@ -806,3 +806,7 @@ Actions run 47574501264 on candidate 1a81b45 completed SUCCESS with 68/68 Python
 
 ### Session 248 addendum — batch same-process concurrency
 Actions run 47574816241 on candidate 21550c7 completed SUCCESS with 69/69 Python tests and full B2G-4.6 acceptance PASS; generated output commit 2e0eaf5. In-memory ledger operations are serialized and 32-worker replay converges; no DB/distributed concurrency claim. See Session 248 report.
+
+
+### Session 248 addendum — complete-empty batch path
+Actions run 47575104888 on candidate 93f7bbc completed SUCCESS with 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output commit 45975b7. Complete EMPTY now flows through the existing family-reader gate and explicit empty batch manifest without visible item rows. See Session 248 report.
