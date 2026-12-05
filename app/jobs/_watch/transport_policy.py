@@ -66,7 +66,7 @@ class SourcePolicy:
                 decoded_prefix = next_prefix
             if ("\\" in decoded_prefix
                     or any(part in (".", "..") for part in decoded_prefix.split("/"))
-                    or re.search(r"%(?:2f|5c)", decoded_prefix, re.IGNORECASE)):
+                    or re.search(r"%[0-9a-f]{2}", decoded_prefix, re.IGNORECASE)):
                 raise PolicyError("path prefixes must be absolute and traversal-free")
         if (isinstance(self.max_body_bytes, bool) or not isinstance(self.max_body_bytes, int)
                 or self.max_body_bytes <= 0 or isinstance(self.max_redirects, bool)
@@ -119,7 +119,7 @@ def validate_destination(url: str, policy: SourcePolicy) -> str:
         decoded_path = next_path
     if ("\\" in decoded_path
             or any(part in (".", "..") for part in decoded_path.split("/"))
-            or re.search(r"%(?:2f|5c)", decoded_path, re.IGNORECASE)):
+            or re.search(r"%[0-9a-f]{2}", decoded_path, re.IGNORECASE)):
         raise PolicyError("encoded separator or path traversal prohibited")
     if not any(path == prefix or path.startswith(prefix.rstrip("/") + "/")
                or (prefix.endswith("/") and path.startswith(prefix))
