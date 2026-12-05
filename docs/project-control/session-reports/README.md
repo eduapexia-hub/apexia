@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 241)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-241-senior-B2G5-fetch-security-diff-and-review-contract.md](SESSION-2026-12-06-241-senior-B2G5-fetch-security-diff-and-review-contract.md) | Sole Senior — B2G-5 fetch security, source diff and review contract | Performs exact-source security review, specifies a shared SSRF-resistant fetch boundary, stable identity and complete-snapshot diff rules, append-only review/publication lifecycle and batch recovery contract. Runtime remains blocked. |
+
 ## New report — 2026-12-06 (Session 240)
 
 | Report | Agent / task | Summary |
