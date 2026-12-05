@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 236)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md](SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md) | Sole Senior — B2G-4.4 Exam/Post Detail technical pass and B2G-4.5 handover | Records 6,531 assertions across 35 exam-family and 348 post routes; 2,419 B2G-4.3 regressions; family/cycle separation; Group D correction; source/syllabus/department/vacancy states; 145 exam-post and 380 authority-post edges; full regression, generation, link/route and frozen-input evidence. |
+
 ## New report — 2026-12-06 (Session 235)
 
 | Report | Agent / task | Summary |
