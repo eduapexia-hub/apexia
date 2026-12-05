@@ -124,3 +124,18 @@ A further integration test now injects a crash before batch visibility, verifies
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `785a632d10f74b4f75aa9b75e1af5066405f96d4`.
 
 This is a second successful exact-SHA run, now explicitly exercising crash recovery and idempotent replay inside the identity→snapshot→batch→review vertical slice. It remains entirely offline/in-memory; it does not prove external DB atomicity, concurrency, authentication, transport security or account capacity.
+
+
+## Session 248 addendum — capture provenance included in the vertical slice
+
+Extended the offline pipeline test to validate a complete poll, derive a deterministic capture identity from source/requested URL/timestamp/response hash, include the capture reference in the committed record, and verify that an incomplete FETCH_ERROR poll with items is rejected.
+
+- Final tested candidate SHA: `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`.
+- Actions run **47573556142** / run 71: **SUCCESS**.
+- Python offline suite: **50/50 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `e185fbc946b15e3c19ebc19649c72fd98a29b82d`.
+- Artifact: `15954968070` (1.49 MB), SHA-256 `6379549d6d46881c7a6d29b33120972c1f99c6a0ce3e55a105cb7ab029b89118`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `e185fbc946b15e3c19ebc19649c72fd98a29b82d`.
+
+The vertical slice now exercises source identity, item identity, poll completeness, capture provenance, complete snapshot baseline/diff, batch manifest, injected crash/recovery/idempotent replay, explicit review/correction and publication-state transitions. Still offline/in-memory only; no real network, DB, authentication or production publication.
