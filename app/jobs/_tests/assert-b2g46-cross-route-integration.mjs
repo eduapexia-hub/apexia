@@ -47,6 +47,7 @@ const postShelf = read("public/jobs/posts/index.html");
 const notices = read("public/jobs/notices/index.html");
 const registersShelf = read("public/jobs/registers/index.html");
 const searchPage = read("public/jobs/search/index.html");
+const searchJs = read("public/jobs/assets/search.js");
 const css = read("app/jobs/pages/jobs.css");
 
 const sitemapPaths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1], "https://apexiawb.pages.dev").pathname);
@@ -63,7 +64,8 @@ const expectedSearch = { authority: authorities.length, exam: exams.length, post
 const searchCounts = Object.fromEntries(Object.keys(expectedSearch).map((kind) => [kind, search.filter((item) => item.k === kind).length]));
 for (const [kind, count] of Object.entries(expectedSearch)) equal(searchCounts[kind], count, "search " + kind + " population matches canonical source");
 equal(search.length, Object.values(expectedSearch).reduce((sum, count) => sum + count, 0), "search result population has no unclassified extras");
-ok(searchPage.includes("/jobs/search.json"), "search page loads the committed search result feed");
+ok(searchPage.includes("/jobs/assets/search.js"), "search page loads its progressive-enhancement script");
+ok(searchJs.includes('fetch("/jobs/search.json"'), "search script loads the committed search result feed");
 
 const detailHrefs = [];
 for (const group of expected) {
