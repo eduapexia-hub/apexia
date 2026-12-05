@@ -802,3 +802,7 @@ Actions run 47574165059 on candidate 2a8a910 completed SUCCESS with 58/58 Python
 
 ### Session 248 addendum — M5 family-reader gate integration
 Actions run 47574501264 on candidate 1a81b45 completed SUCCESS with 68/68 Python tests (including existing source_capture and family_reader suites) and full B2G-4.6 acceptance PASS; generated output commit a670663. The vertical slice now reuses family_reader.build_cards and proves incomplete pagination emits no cards. See Session 248 report.
+
+
+### Session 248 addendum — batch same-process concurrency
+Actions run 47574816241 on candidate 21550c7 completed SUCCESS with 69/69 Python tests and full B2G-4.6 acceptance PASS; generated output commit 2e0eaf5. In-memory ledger operations are serialized and 32-worker replay converges; no DB/distributed concurrency claim. See Session 248 report.
