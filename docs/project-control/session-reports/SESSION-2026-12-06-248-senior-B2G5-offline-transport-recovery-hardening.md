@@ -154,3 +154,18 @@ The vertical-slice approval and correction-approval events now reference the det
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`.
 
 The review/audit vertical slice now connects approval and correction evidence to the exact capture identity. This remains a pure in-memory test model: the evidence URI is a reference string, not proof that a durable evidence object exists or that reviewer permissions are enforced.
+
+
+## Session 248 addendum — existing M5 Stage 1 and capture contract integration
+
+The B2G-5 identity helper now adapts the existing M5 source-capture record shape through `capture_identity_from_record`, requiring the record's requested URL, timestamp and lowercase SHA-256 body digest. The offline vertical slice now builds and verifies a real M5 Stage 1 card with `build_stage1` / `verify_stage1`, derives Stage 2 enrichment with `build_stage2`, uses the Stage 1 revision hash in snapshot diff and batch staging, and ties review evidence references to the capture identity. The existing `test_source_capture` suite is now included in the workflow.
+
+- Final tested candidate SHA: `2a8a9102b11c5487e8b3c9dcaa0133410e756105`.
+- Actions run **47574165059** / run 76: **SUCCESS**.
+- Python offline suite: **58/58 PASS**, including existing source-capture tests and the new vertical slice.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `8dc0a816cee3807a6032c1314fe3d9f30891956d`.
+- Artifact: `15954994251` (1.49 MB), SHA-256 `18e403f782791a7e76c2057fbecf90b6216d1c7ba0946f503881bd18fda10161`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `8dc0a816cee3807a6032c1314fe3d9f30891956d`.
+
+This improves reuse of the existing M5 source-capture and Stage 1/Stage 2 contract rather than creating a parallel capture/card format. It remains an offline fixture; no actual source request, persistence, DB transaction, reviewer authorization or public publication occurred.
