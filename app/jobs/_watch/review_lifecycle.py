@@ -121,8 +121,25 @@ class ReviewLifecycle:
                       ReviewState.WITHDRAWN, ReviewState.SUPERSEDED):
             if not isinstance(evidence_ref, str) or not evidence_ref.strip():
                 raise ReviewError("approval/terminal decision requires an evidence reference")
-        if target == ReviewState.PUBLISHED and self.last_approval_event is None:
-            raise ReviewError("publication requires a recorded human approval event")
+        if target == ReviewState.PUBLISHED:
+            if self.last_approval_event is None or not self.last_approval_event.revision_hash:
+                raise ReviewError("publication requires a recorded approval bound to a revision")
+            if self.state == ReviewState.CORRECTION_APPROVED:
+                if self.last_approval_event.revision_hash != self.pending_revision_hash:
+                    raise ReviewError("correction approval is not bound to the pending revision")
+            elif self.last_approval_event.revision_hash != self.original_revision_hash:
+                raise ReviewError("approval is not bound to the current published revision")
+
+        audit_revision_hash = self.original_revision_hash
+        if target == ReviewState.CORRECTION_REVIEW:
+            audit_revision_hash = revision_hash
+        elif target == ReviewState.CORRECTION_APPROVED:
+            audit_revision_hash = self.pending_revision_hash
+        elif target == ReviewState.REJECTED and self.state == ReviewState.CORRECTION_REVIEW:
+            audit_revision_hash = self.pending_revision_hash
+        elif target == ReviewState.PUBLISHED:
+            audit_revision_hash = self.last_approval_event.revision_hash
+
         event = ReviewEvent(
             from_state=self.state.value,
             to_state=target.value,
@@ -130,7 +147,7 @@ class ReviewLifecycle:
             reason=reason.strip(),
             occurred_at=occurred_at.strip(),
             evidence_ref=evidence_ref.strip() if isinstance(evidence_ref, str) and evidence_ref.strip() else None,
-            revision_hash=revision_hash.strip() if isinstance(revision_hash, str) and revision_hash.strip() else None,
+            revision_hash=audit_revision_hash,
             replacement_id=replacement_id.strip() if isinstance(replacement_id, str) and replacement_id.strip() else None,
         )
         self.events.append(event)
