@@ -1,3 +1,14 @@
+## Senior Session 235 — B2G-4.3 technical pass; B2G-4.4 next (2026-12-06)
+
+B2G-4.3 Authority Profiles met its defined technical exit gate. GitHub Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated output advanced PR #15 to `938cfb432a37c0977dac341443a36e18d65904ad`. Profile test: 2,419 assertions across all 268 routes, including 72 published contact sources, all 14 research-added identities, legacy associations, 380 authority-post edges, 70 register memberships and seven vacancy records. Full regressions: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 regression fixtures; 13,843 links zero broken/missing; 688 route/sitemap parity; seven notice fragments; frozen inputs unchanged; diff-check PASS. See Session 235 report.
+
+**Next work: B2G-4.4 Exam and post detail experience.** B2G-4.5 Shared Detail States and B2G-4.6 Cross-route Integration/exact-SHA validation/qualified seal remain mandatory. Overall B2G-4 is not closed; B2G-5 must not begin until 4.3–4.6 are completed and owner accepts the 4.6 closure. B2G-4.2 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. PR #15 remains OPEN/DRAFT/UNMERGED. No production, main, database, canonical-data, secrets, billing, paid-service, merge or deployment action.
+
+## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+Owner accepted Session 233's technical pass. B2G-4.2 is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; its browser/device/live HTTP and snapshot-atomicity qualifications remain. Session 234 report is authoritative for the acceptance. B2G-4.3 was the next milestone and has now passed its technical exit gate in Session 235.
+
+
 ## Senior Session 233 — B2G-4.2 technical pass, owner acceptance pending (2026-12-05)
 
 B2G-4.2's defined technical exit gate passed on GitHub Actions run 47552213792. Source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; generated output publication advanced PR #15 head to f47f5267702384ff6f11c21b4faf26d9928b8271. Full evidence: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md. **Owner acceptance remains pending; do not seal B2G-4.2 yet.**
