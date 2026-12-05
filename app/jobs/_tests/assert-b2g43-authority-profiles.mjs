@@ -6,6 +6,7 @@ import {
   renderAuthorityIdentity,
   renderAuthorityContacts,
   AUTHORITY_PROFILE_ROLE_LABELS,
+  renderAuthorityRecordStatus,
 } from "../_gen/authority-profile.mjs";
 
 const root = resolve(import.meta.dirname ?? new URL(".", import.meta.url).pathname, "../../..");
@@ -78,6 +79,9 @@ lacks(renderAuthorityContacts({ state: "PUBLISHED", phone: "123", source: "javas
 has(renderAuthorityContacts({ state: "PUBLISHED", phone: "123", source: "javascript:alert(1)" }), /Contact source not recorded/, "unsafe contact source is disclosed as unavailable");
 has(AUTHORITY_PROFILE_ROLE_LABELS.employer, /corpus role/, "corpus role labels remain qualified");
 has(AUTHORITY_PROFILE_ROLE_LABELS.conducts, /not cycle-verified/, "corpus conducts label is not cycle proof");
+has(renderAuthorityRecordStatus({ status: "legacy", label: "Retired domain" }), /marked as a legacy domain/, "legacy domains receive a clear warning");
+has(renderAuthorityRecordStatus({ status: "merger-pending", label: "Merger pending" }), /merger as pending/, "pending mergers are not presented as completed");
+lacks(renderAuthorityRecordStatus({ status: "active", label: "Active" }), /legacy domain|merger as pending/, "ordinary active status has no false legacy warning");
 
 ok(authorities.length === 268, "the committed authority population remains 268");
 ok(relations.authority_contact.length === authorities.length, "each authority has one contact-review row");
@@ -110,6 +114,13 @@ ok(Boolean(researchArchive), "research-added archive fixture exists");
 has(researchArchive.html, /Historical archive snapshot/, "generated research-added profile labels archive URL");
 lacks(researchArchive.html, /Open the official site/, "generated archive profile does not claim official site");
 has(researchArchive.html, /Supporting identity evidence/, "generated archive profile separates identity evidence");
+
+const legacyRecord = pages.find(({ authority }) => authority.status === "legacy");
+ok(Boolean(legacyRecord), "legacy authority fixture exists");
+has(legacyRecord.html, /marked as a legacy domain/, "generated legacy profile includes a historical-reference warning");
+const mergerRecord = pages.find(({ authority }) => authority.status === "merger-pending");
+ok(Boolean(mergerRecord), "merger-pending authority fixture exists");
+has(mergerRecord.html, /merger as pending/, "generated merger-pending profile does not imply completion");
 
 const namedWithUrlRecord = pages.find(({ authority }) => authority.origin === "named-no-URL" && authority.source_url);
 ok(Boolean(namedWithUrlRecord), "named-no-URL record with a separate URL exists");
