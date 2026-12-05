@@ -134,3 +134,12 @@ Exact candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; Actions run `4757510
 Added poll_state_from_family_reader: only consistent ITEMS/COMPLETE_BATCH_EMITTED and EMPTY/COMPLETE_EMPTY_LISTING results become complete poll states; PARTIAL stays partial; unknown/inconsistent reader output becomes MALFORMED; bool counts are rejected. The offline pipeline derives poll state from the actual family_reader result.
 
 A first run (47575409114) found a test fixture-scope NameError; fixed before final acceptance. Exact candidate `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`; Actions run `47575522035` / run 86 **SUCCESS**, 70/70 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `8d4ed98476423b016ad5b467e5fe315d211b9e6d`; artifact `15955278342`.
+
+
+### Session 248 addendum — existing M5 persistence failure characterization
+
+Added an offline fake-REST suite around the existing M5SupabasePersister. Injected response loss after the first Stage 2 insert proves the existing adapter can leave all Stage 1 rows and a partial Stage 2 set stored; replay completes missing rows idempotently. PARTIAL/malformed input is rejected before writes; COMPLETE_EMPTY is currently a no-op without a durable empty-poll record.
+
+Analysis: `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md`.
+
+Exact candidate `e632c808bde641c1e61bf0665cb7aa883ddc3294`; Actions run `47575898265` / run 88 **SUCCESS**, 73/73 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`; artifact `15955618233`. This confirms per-row retry safety but not batch atomicity. No network, DB, SQL, schema, migration, credential or live write.
