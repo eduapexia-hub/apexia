@@ -62,3 +62,17 @@ The five-round decoder was further hardened to reject **any residual percent-enc
 - Therefore run 97 is **not** a full workflow acceptance. Run 95 on `f585de5...` remains the latest complete workflow SUCCESS and generated-output commit `582e198...` remains the latest successful output publication.
 
 The repository/control-centre records now preserve this distinction. A later exact-head acceptance rerun is required after the branch stabilizes; do not claim the failed push was successful.
+
+
+## Final stabilized exact-head acceptance — run 98
+
+After the control-record updates stopped racing with generated-output publication, the same code/test state was validated on the latest source/test commit `92b051bbbcbf2899dad7fd1a9c46be78b06568a5` (a test-comment clarification on the six-layer regression).
+
+- Actions run **47577660903** / run 98: **COMPLETED / SUCCESS**.
+- Python offline suite: **75/75 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps **SUCCESS**, including route/sitemap, frozen inputs, Jobs→Life generation and generated-output push.
+- Generated-output commit: `dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f`.
+- Artifact: `15956966989` (1,489,753 bytes).
+- PR #15 rechecked: **OPEN / DRAFT / UNMERGED**; live head after generated-output push: `dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f`.
+
+Run 97 remains accurately recorded as Python 75/75 plus all validation steps passing but its generated-output push failing non-fast-forward. Run 98 supersedes that operational result with a complete successful run; no force-push was used. B2G-5 is still not sealed and no runtime/DB/transport/owner-scope/account-headroom blockers are waived.
