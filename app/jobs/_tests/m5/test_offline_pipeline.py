@@ -11,7 +11,7 @@ sys.path.insert(0, str(WATCH))
 
 from identity_contract import item_identity, revision_hash, source_identity
 from snapshot_diff import SnapshotItem, compare_snapshots
-from batch_manifest import BatchState, InMemoryBatchLedger, build_batch_manifest
+from batch_manifest import BatchState, InMemoryBatchLedger, SimulatedCrash, build_batch_manifest
 from review_lifecycle import ReviewLifecycle, ReviewState
 
 
@@ -46,6 +46,12 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         ledger = InMemoryBatchLedger()
         self.assertEqual(ledger.prepare(manifest, records), BatchState.PREPARED)
         self.assertEqual(ledger.visible_records(), ())
+        with self.assertRaises(SimulatedCrash):
+            ledger.commit(manifest.batch_id, fail_before_visibility=True)
+        self.assertEqual(ledger.visible_records(), ())
+        self.assertEqual(ledger.batch_state(manifest.batch_id), BatchState.PREPARED)
+        self.assertEqual(ledger.recover(), (manifest.batch_id,))
+        self.assertEqual(ledger.prepare(manifest, records), BatchState.COMMITTED)
         self.assertEqual(ledger.commit(manifest.batch_id), BatchState.COMMITTED)
         self.assertEqual(len(ledger.visible_records(source.value)), 1)
 
