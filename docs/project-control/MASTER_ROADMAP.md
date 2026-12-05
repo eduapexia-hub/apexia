@@ -1,3 +1,7 @@
+## Senior Session 241 — B2G-5 source security and lifecycle specification (2026-12-06)
+
+B2G-5 architecture advanced with exact-source security findings and specifications for a shared SSRF/DNS-rebinding-safe fetch boundary, stable identity layers, safe complete-snapshot diff, append-only observations/review/publication, and batch commit/recovery. These are design contracts only, not implementation. Scope conflict B2G-0 Worker/Cron vs M5 v2 M6/M7 remains unresolved; runtime blocked; zero-cost feasibility NOT ESTABLISHED. See Session 241 report and architecture review. B2G-4 remains owner-accepted qualified seal; B2F G-11 deferred.
+
 ## Senior Session 240 — B2G-5 Tier 1 architecture review checkpoint (2026-12-06)
 
 B2G-5 remains IN PROGRESS for architecture/security/zero-cost feasibility only; runtime implementation is BLOCKED. A material hierarchy conflict exists: B2G-0's Tier 1 proposal names Worker/Cron, while M5 v2 places scheduling/Worker/Cron in M6/M7 and marks the older M5 runtime definition superseded. Reconcile before any scheduled runtime. Existing M5 reader/persistence must be reused and hardened, not duplicated. See `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md` and Session 240. B2G-4 stays owner-accepted qualified seal; B2F G-11 deferred.
