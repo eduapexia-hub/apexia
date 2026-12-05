@@ -40,3 +40,8 @@ Read `ApexJobMasterGPT.md`, control-centre README/current state/roadmap/work reg
 ## Global acceptance
 
 No incomplete poll can infer deletion/withdrawal; source content is untrusted; identity/provenance is reproducible; whole batch atomic or tested recovery/visibility protocol; human approval before publication/correction/withdrawal; free-tier feasibility demonstrated rather than assumed; exact SHA/full diff/tests/review/control records and owner acceptance recorded. B2G-5 seal does not imply M5 acceptance or authorize M6.
+
+
+## Session 246 — B2G-5.1 reconciliation checkpoint
+
+Scope hierarchy and source inventory are recorded in `docs/b2g/B2G-5.1_SCOPE_HIERARCHY_RECONCILIATION_2026-12-06.md`. Existing M5 v2 explicitly places scheduling/Worker/Cron in M6/M7, while B2G-0 describes Tier 1 runtime as a proposal and forbids runtime resource changes under its own adoption. Recommendation: continue offline reusable contracts/prototypes under B2G-5; do not silently activate scheduled runtime. This is not an owner-approved scope amendment. **5.1 remains IN PROGRESS / runtime BLOCKED pending owner direction.** Offline 5.2/5.4 work may proceed. No tests or runtime executed in Session 246.
