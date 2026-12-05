@@ -79,7 +79,7 @@ export function renderAuthorityContacts({ state, phone, email, address, source, 
     return `<section aria-labelledby="authority-contact-heading"><h2 id="authority-contact-heading">Contact information</h2><p>No contact details were found on the reviewed page.</p></section>`;
   }
   if (state === "NAMED-NO-URL") {
-    return `<section aria-labelledby="authority-contact-heading"><h2 id="authority-contact-heading">Contact information</h2><p>No current authority website URL is recorded for ${esc(name || "this identity")}; contact details are not published here.</p></section>`;
+    return `<section aria-labelledby="authority-contact-heading"><h2 id="authority-contact-heading">Contact information</h2><p>The contact review record has no authority web address recorded for ${esc(name || "this identity")}; no contact details are published here.</p></section>`;
   }
   if (state === "PUBLISHED") {
     const rows = [["Phone", phone], ["Email", email], ["Address", address]].filter(([, value]) => value);
