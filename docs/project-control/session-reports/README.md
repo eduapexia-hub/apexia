@@ -782,3 +782,7 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 ### Session 247 addendum — B2G-5.7 capacity review
 The published free-tier workload matrix is also recorded at `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Account-specific headroom remains NOT ESTABLISHED; no runtime approval inferred.
+
+
+### Session 248 addendum — final recovery replay validation
+Actions run 47573230257 on exact candidate 656a1a0 completed SUCCESS with 50/50 Python tests and full B2G-4.6 acceptance PASS; generated-output commit 785a632. The offline vertical slice now covers injected pre-commit crash, recovery and idempotent replay before explicit review/publication. See the Session 248 report addendum.
