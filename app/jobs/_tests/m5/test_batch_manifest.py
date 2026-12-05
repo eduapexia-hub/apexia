@@ -2,6 +2,7 @@
 import pathlib
 import sys
 import unittest
+from dataclasses import replace
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
 from batch_manifest import (
@@ -71,6 +72,43 @@ class BatchManifestTests(unittest.TestCase):
         self.assertEqual(conflicting.batch_id, manifest.batch_id)
         with self.assertRaises(BatchError):
             ledger.prepare(conflicting, changed_rows)
+
+    def test_manifest_metadata_tampering_and_boolean_counts_fail_closed(self):
+        manifest, records = build_batch_manifest("source-a", "poll-1", "COMPLETE_ITEMS", rows())
+        ledger = InMemoryBatchLedger()
+        for tampered in (
+            replace(manifest, record_count=True),
+            replace(manifest, source_id=" source-a"),
+            replace(manifest, records_sha256="z" * 64),
+        ):
+            with self.subTest(tampered=tampered), self.assertRaises(BatchError):
+                ledger.prepare(tampered, records)
+        with self.assertRaises(BatchError):
+            build_batch_manifest("source-a", "poll-2", "COMPLETE_ITEMS",
+                                 [{"identity": "item-a", "revision_hash": " rev-1"}])
+
+    def test_recovery_can_resume_after_interruption_between_batches(self):
+        ledger = InMemoryBatchLedger()
+        first, first_rows = build_batch_manifest("source-a", "poll-a", "COMPLETE_ITEMS", rows())
+        second, second_rows = build_batch_manifest("source-b", "poll-b", "COMPLETE_ITEMS", rows())
+        ledger.prepare(first, first_rows)
+        ledger.prepare(second, second_rows)
+        later_id = max(first.batch_id, second.batch_id)
+        with self.assertRaises(SimulatedCrash):
+            ledger.recover(fail_before_batch_id=later_id)
+        self.assertEqual(ledger.batch_state(later_id), BatchState.PREPARED)
+        self.assertEqual(len(ledger.visible_records()), 2)
+        self.assertEqual(ledger.recover(), (later_id,))
+        self.assertEqual(len(ledger.visible_records()), 4)
+
+    def test_visible_records_do_not_expose_mutable_ledger_state(self):
+        manifest, records = build_batch_manifest("source-a", "poll-1", "COMPLETE_ITEMS", rows())
+        ledger = InMemoryBatchLedger()
+        ledger.prepare(manifest, records)
+        ledger.commit(manifest.batch_id)
+        visible = ledger.visible_records()
+        visible[0]["title"] = "mutated by caller"
+        self.assertNotEqual(ledger.visible_records()[0].get("title"), "mutated by caller")
 
     def test_empty_complete_poll_is_an_idempotent_batch_record(self):
         manifest, records = build_batch_manifest("source-a", "poll-empty", "COMPLETE_EMPTY", [])
