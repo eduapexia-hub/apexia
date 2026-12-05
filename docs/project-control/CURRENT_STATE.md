@@ -2,25 +2,26 @@
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
-**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `61e6bbaf704e2a02206dceac791e574476c26263`; latest generated-output commit at verification `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`. Verify live PR head before next edit.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; latest generated-output commit at verification `8dc0a816cee3807a6032c1314fe3d9f30891956d`. Verify live PR head before next edit.  
 **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
 
 | Gate | Current disposition |
 |---|---|
 | 5.1 Scope/architecture | IN PROGRESS; owner direction unresolved; runtime BLOCKED |
-| 5.2 Identity/provenance/completeness | Offline contract implemented; combined acceptance PASS |
+| 5.2 Identity/provenance/completeness | Offline contract implemented; combined acceptance PASS; adapts existing M5 capture record |
 | 5.3 Secure transport | Offline URL/redirect policy hardened + threat model; no actual transport; NOT PRODUCTION SAFE |
 | 5.4 Snapshot diff | Hardened offline prototype; incomplete fail-closed; missing candidate only |
 | 5.5 Batch manifest/recovery | In-memory model; metadata tamper, defensive reads, interruption recovery and replay tests PASS; DB atomicity NOT PROVEN |
 | 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; capture-linked approval references; no auth/storage/publishing integration |
 | 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
-| 5.8 End-to-end integration | Offline vertical slice includes capture provenance, capture-linked review evidence, poll completeness, crash recovery/idempotent replay; exact-SHA acceptance PASS; broader integration/seal open |
+| 5.8 End-to-end integration | Reuses existing M5 source_capture and Stage 1/Stage 2 contracts; includes capture provenance, capture-linked review evidence, poll completeness, crash recovery/idempotent replay; 58-test exact-SHA acceptance PASS; broader integration/seal open |
 
-**Latest combined acceptance:** GitHub Actions run `47573804016` (run 72) SUCCESS on tested SHA `61e6bbaf704e2a02206dceac791e574476c26263`; 50/50 offline Python tests and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`; artifact `15955028291`. Four successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
+**Latest combined acceptance:** GitHub Actions run `47574165059` (run 76) SUCCESS on tested SHA `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; 58/58 offline Python tests (including existing source_capture suite) and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `8dc0a816cee3807a6032c1314fe3d9f30891956d`; artifact `15954994251`. Five successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016, 47574165059) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
 
 **Safety:** $0 budget; no paid services/billing/payment method/paid compute. No source network polling, DNS/socket/HTTP, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Continue offline-only. Owner scope direction, live transaction proof, real transport security and account headroom are separate blockers.
 
 ---
+
 
 
 
