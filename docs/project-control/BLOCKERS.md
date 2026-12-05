@@ -1,3 +1,7 @@
+## Session 234 — B2G-4.2 closed with owner acceptance (2026-12-06)
+
+No remaining code/test blocker is known for B2G-4.2's defined technical exit gate. Owner accepted the technical pass; B2G-4.2 is SEALED WITH QUALIFICATIONS. Retained qualifications: physical Android/browser/keyboard/screen-reader/200% zoom/reflow and live HTTP/unknown-route checks not run; snapshot atomicity NOT_PROVEN_NON_ATOMIC. PR #15 remains OPEN/DRAFT/UNMERGED. B2G-4.3–4.6 remain planned; overall B2G-4 is not closed. B2G-4.3 is explicitly deferred to the next session/agent.
+
 ## Session 233 — B2G-4.2 technical blockers cleared; owner acceptance pending (2026-12-05)
 
 The prior environment blocker is resolved by owner authorization to use GitHub Actions. Dedicated workflow .github/workflows/b2g42-acceptance.yml runs on GitHub-hosted Node 22/Python 3.12. Final run 47552213792 is SUCCESS; see Session 233 report.
