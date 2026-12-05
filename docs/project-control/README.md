@@ -1,3 +1,14 @@
+## Current project checkpoint — Senior Session 238 (2026-12-06)
+
+- **B2G-4.2:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.
+- **B2G-4.3, 4.4 and 4.5:** TECHNICAL PASS; qualifications remain documented.
+- **B2G-4.6:** TECHNICAL PASS WITH QUALIFICATIONS — OWNER ACCEPTANCE PENDING. Actions run 47562112030 SUCCESS; 7,727 cross-route assertions across 658 detail routes, 662 search results and 732 sitemap paths; 688 route/sitemap parity; 13,843 links zero broken/missing; frozen inputs unchanged.
+- **Overall B2G-4:** NOT YET SEALED. Explicit owner acceptance required before B2G-5.
+- **PR #15:** OPEN / DRAFT / UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`; source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; current generated-output HEAD `71008b781c8cf5ff33c050db32268fd39a07b303`.
+- **Qualifications:** manual Android/browser/keyboard/screen-reader/200% zoom/live HTTP/unknown-route/Cloudflare checks not run; snapshot atomicity `NOT_PROVEN_NON_ATOMIC`.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED.
+- **Full report:** `docs/project-control/session-reports/SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md`.
+
 ## Current project checkpoint — Senior Session 237 (2026-12-06)
 
 - **B2G-4.2:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.
