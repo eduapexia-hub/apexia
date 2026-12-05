@@ -848,3 +848,14 @@ Qualification: existing domain factories were reused; no new dependency or data/
 | B2G-2.6 accessibility and responsive hardening | **PASS WITH VALIDATION QUALIFICATION** | `B2G-2.6_ACCESSIBILITY_RESPONSIVE_CONTRACT.md`; nine Node source-contract tests; `npm run test:b2g2-accessibility`; Session 208 two-pass source check 10 PASS / 0 FAIL |
 
 Qualification: Node runner and actual browser, Android, keyboard-only, screen-reader, 200% zoom and viewport rendering were not executed. Historical M4 axe/no-JS results are baseline only. B2G-2.8 exact-SHA/runtime validation remains mandatory. Next: B2G-2.7 controlled integration; no generated-output regeneration before a clean/disposable checkout.
+
+
+## Senior Session 232 — B2G-4.2 harness repair checkpoint (2026-12-05)
+| Gate | Disposition | Evidence |
+|---|---|---|
+| Design-token assertion syntax defect | **SOURCE REPAIRED / RUNTIME NOT RUN** | Updated source blob `f61f60aa384a03a7bc830f526f425a023dbd6f13`; removed literal escaped newline and duplicate assertions |
+| M2B temp path portability | **SOURCE REPAIRED / RUNTIME NOT RUN** | Updated source blob `54d72c53a44d76a9abd6dd6e2ea50f5cecc72cf5`; Node OS temp dir + cleanup |
+| Exact-head full B2G-4.2 acceptance | **OPEN / NOT RUN** | Session 232 report; disposable Termux checkout, full regression, Jobs→Life generation, routes/sitemap/links/data parity/output diff still required |
+| Snapshot atomicity | **NOT PROVEN** | Remains separate architecture/data governance prerequisite; no snapshot refresh attempted |
+
+Candidate head at end of Session 232: `2f21224f3e1131088af5ec56a6e38a389cca61c4`. Source checks via GitHub fetch confirm changed files and hashes only; no Node/runtime/build/generator PASS is claimed. Do not seal B2G-4.2 or start G5 until exact-head technical gate, explicit qualifications and owner acceptance are recorded.
