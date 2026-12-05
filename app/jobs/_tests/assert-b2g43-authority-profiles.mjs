@@ -13,6 +13,7 @@ const root = resolve(import.meta.dirname ?? new URL(".", import.meta.url).pathna
 const read = (path) => readFileSync(resolve(root, path), "utf8");
 const authorities = JSON.parse(read("public/data/jobs/authorities.json"));
 const relations = JSON.parse(read("public/data/jobs/relations.json"));
+const registers = JSON.parse(read("public/data/jobs/registers.json"));
 const build = read("app/jobs/_gen/build.mjs");
 const sitesPage = read("public/jobs/sites/index.html");
 let checks = 0;
@@ -108,6 +109,55 @@ const pages = authorities.map((authority) => {
   return { authority, html };
 });
 ok(pages.length === 268, "all 268 authority profiles are represented");
+const pageBySlug = new Map(pages.map(({ authority, html }) => [authority.slug, html]));
+const authorityBySlug = new Map(authorities.map((authority) => [authority.slug, authority]));
+const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+})[char]);
+
+const publishedRows = relations.authority_contact.filter((row) => row.contact_state === "PUBLISHED");
+ok(publishedRows.length === 72, "all 72 published contact rows are accounted for");
+for (const row of publishedRows) {
+  const authority = authorityBySlug.get(row.slug);
+  const html = pageBySlug.get(row.slug);
+  ok(Boolean(authority?.contact_source), `published contact has a recorded source: ${row.slug}`);
+  has(html, /Contact source page/, `published contact source is rendered: ${row.slug}`);
+}
+
+const researchRows = authorities.filter((authority) => authority.origin === "research-added");
+ok(researchRows.length === 14, "all 14 research-added identities are accounted for");
+for (const authority of researchRows) {
+  const html = pageBySlug.get(authority.slug);
+  has(html, /Research-added identity \(Apexia\)/, `research-added identity origin is visible: ${authority.slug}`);
+  if (authority.source_url?.includes("web.archive.org/web/")) {
+    has(html, /Historical archive snapshot/, `archive URL is qualified: ${authority.slug}`);
+    lacks(html, /Open the official site/, `archive URL is not described as official: ${authority.slug}`);
+  } else if (authority.source_url) {
+    has(html, /Recorded website\/source URL/, `non-archive URL remains a recorded reference: ${authority.slug}`);
+  }
+  const evidence = relations.research_added_evidence.find((row) => row.slug === authority.slug)?.evidence_url;
+  if (evidence) has(html, /Supporting identity evidence/, `supporting identity evidence is separate: ${authority.slug}`);
+}
+
+const legacyAuthoritySlugs = new Set(relations.exam_authority.map((row) => row.authority_slug));
+for (const slug of legacyAuthoritySlugs) {
+  has(pageBySlug.get(slug), /Legacy exam associations — role not verified/, `legacy association remains qualified: ${slug}`);
+}
+for (const edge of relations.authority_post) {
+  has(pageBySlug.get(edge.authority_slug), new RegExp(`href="/jobs/post/${edge.post_slug}/"`), `authority-post link is relation-derived: ${edge.authority_slug} -> ${edge.post_slug}`);
+}
+const registerByKey = new Map(registers.map((register) => [register.key, register.title]));
+for (const edge of relations.register_member) {
+  const title = registerByKey.get(edge.register_key);
+  ok(Boolean(title), `register relation resolves to a register title: ${edge.register_key}`);
+  ok(pageBySlug.get(edge.authority_slug).includes(escapeHtml(title)), `register membership is rendered from its explicit edge: ${edge.authority_slug} -> ${edge.register_key}`);
+}
+for (const vacancy of relations.vacancy) {
+  const html = pageBySlug.get(vacancy.authority_slug);
+  has(html, /Notices and windows/, `authority vacancy section is relation-derived: ${vacancy.slug}`);
+  ok(html.includes(escapeHtml(vacancy.title)), `authority vacancy title is rendered: ${vacancy.slug}`);
+}
+
 
 const researchArchive = pages.find(({ authority }) => authority.origin === "research-added" && /web\.archive\.org\/web\//.test(authority.source_url ?? ""));
 ok(Boolean(researchArchive), "research-added archive fixture exists");
