@@ -59,6 +59,42 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual(review.state, ReviewState.PUBLISHED)
         self.assertEqual(review.audit_trail()[-1].to_state, "PUBLISHED")
 
+    def test_missing_from_complete_snapshot_is_candidate_not_automatic_withdrawal(self):
+        source = source_identity("registry:authority-a", "jobs.example.org")
+        item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
+        old_hash = "a" * 64
+        diff = compare_snapshots(
+            "COMPLETE_ITEMS", (SnapshotItem(item.value, old_hash),),
+            "COMPLETE_EMPTY", (),
+        )
+        self.assertEqual([event.kind for event in diff.events],
+                         ["MISSING_FROM_COMPLETE_SNAPSHOT"])
+        candidate = ReviewLifecycle(item.value, source.value, item.value, old_hash)
+        # Diff output is only a review candidate; it does not mutate lifecycle state.
+        self.assertEqual(candidate.state, ReviewState.DISCOVERED)
+        self.assertFalse(any(event.to_state == "WITHDRAWN" for event in candidate.audit_trail()))
+
+    def test_changed_revision_requires_correction_review_before_republication(self):
+        source = source_identity("registry:authority-a", "jobs.example.org")
+        item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
+        old_card = {"title": "Junior Engineer", "closing_date": "2027-01-15"}
+        new_card = {"title": "Junior Engineer", "closing_date": "2027-01-20"}
+        old_hash, new_hash = revision_hash(old_card), revision_hash(new_card)
+        diff = compare_snapshots(
+            "COMPLETE_ITEMS", (SnapshotItem(item.value, old_hash),),
+            "COMPLETE_ITEMS", (SnapshotItem(item.value, new_hash),),
+        )
+        self.assertEqual([event.kind for event in diff.events], ["CONTENT_CHANGED_CANDIDATE"])
+        flow = ReviewLifecycle(item.value, source.value, item.value, old_hash)
+        transition(flow, ReviewState.READY_FOR_REVIEW, actor="submitter-1")
+        transition(flow, ReviewState.IN_REVIEW, actor="reviewer-1")
+        transition(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/old")
+        transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
+        transition(flow, ReviewState.CORRECTION_REVIEW, revision_hash=new_hash)
+        transition(flow, ReviewState.CORRECTION_APPROVED, evidence_ref="evidence://approval/correction")
+        transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
+        self.assertEqual(flow.original_revision_hash, new_hash)
+
     def test_incomplete_poll_cannot_generate_events_or_a_batch(self):
         source = source_identity("registry:authority-a", "jobs.example.org")
         item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
