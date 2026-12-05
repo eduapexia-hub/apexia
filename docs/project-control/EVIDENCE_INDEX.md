@@ -1,3 +1,12 @@
+## Session 240 — B2G-5 Watchdog Tier 1 source/security/cost evidence (2026-12-06)
+
+- Architecture review: `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`.
+- Reviewed 14 `app/jobs/_watch/` modules, key `app/jobs/_tests/m5/` suites, `docs/m5/M5_BASELINE.md`, M5 persistence proposal/schema reconciliation/decisions, validation-only migration `20261129125309_m5_stage1_stage2_persistence.sql`, and B2G-0 blueprint.
+- Key finding: `family_reader.py` in-memory complete-batch rejection is not DB atomicity; `persistence.py` sequential REST Stage1/Stage2 requests allow partial batch persistence after later failure.
+- Key scope conflict: B2G-0 Tier1 Worker/Cron proposal vs M5 v2 boundary placing scheduling/Worker/Cron in M6/M7.
+- Official free-tier references checked 2026-12-06: Cloudflare limits https://developers.cloudflare.com/workers/platform/limits/ ; Cron UTC https://developers.cloudflare.com/workers/configuration/cron-triggers/ ; Supabase pricing https://supabase.com/pricing ; free project pause https://supabase.com/docs/guides/platform/free-project-pausing ; egress restriction https://supabase.com/kb/faqs/platform/exceed-egress-quota . Account-specific quota not inspected; feasibility NOT ESTABLISHED.
+- No tests/runtime/Actions/live Supabase/resource/deployment/billing changes. Full report: `docs/project-control/session-reports/SESSION-2026-12-06-240-senior-B2G5-watchdog-tier1-source-and-cost-review.md`.
+
 ## Session 239 — owner acceptance and B2G-5 architecture bootstrap
 
 - Owner decision: overall B2G-4 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; five limitations enumerated in D-B2G-018 and Session 239 report.
