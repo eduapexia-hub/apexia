@@ -1,3 +1,17 @@
+## Session 240 — B2G-5 Tier 1 entry and architecture gates (2026-12-06)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-4 owner acceptance | **PASS — OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** | D-B2G-018 / Session 239; all five limitations retained |
+| B2G-5 source inventory | **PASS — SOURCE REVIEW ONLY** | All 14 `app/jobs/_watch/` modules and key M5 tests reviewed; no runtime execution |
+| B2G-5 scope reconciliation | **BLOCKED** | B2G-0 Worker/Cron Tier 1 proposal conflicts with M5 v2 M6/M7 scheduling boundary |
+| B2G-5 persistence atomicity | **BLOCKED** | Existing adapter uses sequential REST requests; no whole-batch transaction proof |
+| B2G-5 transport threat model | **IN PROGRESS** | Reader-specific controls found; uniform SSRF/redirect/size/rate boundary not demonstrated |
+| B2G-5 free-tier feasibility | **NOT ESTABLISHED** | Official limits documented; representative workload and account-specific quota headroom unmeasured |
+| B2G-5 runtime/resources | **NOT AUTHORIZED** | No Worker/Cron/Supabase resource/schema/write/secret/deployment/paid service until separate approval |
+
+See `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md` and Session 240 report.
+
 ## Session 239 — B2G-4 owner acceptance and B2G-5 entry (2026-12-06)
 
 | Gate | Disposition | Evidence |
