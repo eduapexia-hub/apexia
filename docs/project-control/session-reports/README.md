@@ -794,3 +794,7 @@ Actions run 47573556142 on candidate bb6b9e8 completed SUCCESS with 50/50 Python
 
 ### Session 248 addendum — capture-linked review audit
 Actions run 47573804016 on candidate 61e6bba completed SUCCESS with 50/50 Python tests and full B2G-4.6 acceptance PASS; generated output commit 397c5e2. Review approval/correction audit now retains capture-linked evidence references in the in-memory model. See Session 248 report.
+
+
+### Session 248 addendum — existing M5 capture and Stage 1/2 reuse
+Actions run 47574165059 on candidate 2a8a910 completed SUCCESS with 58/58 Python tests (including existing source_capture suite) and full B2G-4.6 acceptance PASS; generated output commit 8dc0a81. Offline vertical slice now builds/verifies existing M5 Stage 1 and derives Stage 2. See Session 248 report.
