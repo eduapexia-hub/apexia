@@ -1,7 +1,7 @@
 // B2G-4.3 — authority identity, source and contact presentation.
 // Pure rendering helpers for the existing static authority-profile routes.
 // Origin, URL presence and evidence provenance are intentionally separate dimensions.
-import { esc } from "./composites.mjs";
+import { esc, tag } from "./composites.mjs";
 
 const ORIGIN_LABEL = {
   corpus: "Present in the source corpus",
@@ -69,6 +69,18 @@ export function renderAuthorityIdentity({ authority = {}, evidenceUrl = null } =
   </dl>
   <p class="jb-sub">These are recorded references. A website or archive link alone does not confirm current domain ownership, availability or recruitment activity.</p>
 </section>`;
+}
+
+/** Record status is descriptive metadata; legacy and pending states must not imply current operation or a completed successor. */
+export function renderAuthorityRecordStatus({ status, label } = {}) {
+  const display = tag(label ?? status ?? "Not stated");
+  if (status === "legacy") {
+    return `${display}<p class="jb-sub" role="note">This record is marked as a legacy domain in the source data. It is retained for historical reference and is not a current recruitment destination claim.</p>`;
+  }
+  if (status === "merger-pending") {
+    return `${display}<p class="jb-sub" role="note">The source data marks this authority as merger-pending. No successor identity or completed merger is inferred here.</p>`;
+  }
+  return display;
 }
 
 /** Render every contact-review state without implying that an unreviewed page had no details. */
