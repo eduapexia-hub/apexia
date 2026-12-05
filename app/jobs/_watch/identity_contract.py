@@ -172,6 +172,19 @@ def capture_identity(source_id: str, requested_url: str, captured_at: str,
     })
 
 
+def capture_identity_from_record(source_id: str, capture_record: dict) -> str:
+    """Derive the stable capture key from the existing M5 source_capture record shape."""
+    if not isinstance(capture_record, dict):
+        raise IdentityError("capture record must be an object")
+    requested_url = capture_record.get("requested_url")
+    captured_at = capture_record.get("captured_at")
+    response_hash = capture_record.get("body_sha256")
+    if (not isinstance(response_hash, str) or len(response_hash) != 64
+            or any(ch not in "0123456789abcdef" for ch in response_hash)):
+        raise IdentityError("capture record must contain a lowercase SHA-256 body digest")
+    return capture_identity(source_id, requested_url, captured_at, response_hash)
+
+
 def validate_poll(state: PollState | str, item_count: int) -> PollState:
     """Enforce explicit poll completeness; caller must not map errors/partial to empty."""
     try:
