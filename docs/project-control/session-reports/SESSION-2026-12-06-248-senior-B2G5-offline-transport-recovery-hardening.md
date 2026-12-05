@@ -184,3 +184,18 @@ The offline vertical slice now invokes the existing `family_reader.build_cards` 
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `a67066350231f79dd71fd87a6be5814c872c3fcd`.
 
 This confirms the B2G-5 offline model is reusing the existing M5 family-reader gate and its completeness rule. It does not establish scheduled transport, durable persistence, authentication or publication API integration.
+
+
+## Session 248 addendum — same-process batch concurrency hardening
+
+The in-memory batch ledger now serializes prepare, commit, recovery, visibility reads and state reads with a re-entrant lock. Added a 32-worker same-process prepare/commit replay test; all callers converge on one committed batch and exactly one visible record set. This is strictly a thread-level test of the in-memory model, not cross-process or database concurrency proof.
+
+- Final tested candidate SHA: `21550c7bba8f33f6f34f15b39afe77f56828eab8`.
+- Actions run **47574816241** / run 80: **SUCCESS**.
+- Python offline suite: **69/69 PASS** (includes 32-worker same-process batch replay plus existing M5 source_capture and family_reader suites).
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `2e0eaf5003c706de0ec9993dee89c314702ee41d`.
+- Artifact: `15955298730` (1.49 MB), SHA-256 `06a6029b2a0a79a39ff249e4d36da34538e9305ed5431d242d5d98333b1cea7a`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `2e0eaf5003c706de0ec9993dee89c314702ee41d`.
+
+No production DB transaction, distributed lock, cross-process concurrency or live write is claimed.
