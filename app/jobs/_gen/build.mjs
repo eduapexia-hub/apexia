@@ -23,7 +23,7 @@ import {
   renderDataCoverageDisclosure,
 } from "./exam-contract.mjs";
 import { vacancyNoticeSourceLinks, recordedNoticeState } from "./vacancy-notice-detail.mjs";
-import { renderAuthorityIdentity, renderAuthorityContacts, AUTHORITY_PROFILE_ROLE_LABELS } from "./authority-profile.mjs";
+import { renderAuthorityIdentity, renderAuthorityContacts, renderAuthorityRecordStatus, AUTHORITY_PROFILE_ROLE_LABELS } from "./authority-profile.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -453,7 +453,7 @@ ${renderAuthorityIdentity({ authority: a, evidenceUrl: evidence })}
 <dl class="jb-facts">
   <dt>Category</dt><dd>${esc(a.category)}</dd>
   <dt>Roles in the source record</dt><dd><span class="jb-pills">${recordedRoles.map((role) => C.tag(AUTHORITY_PROFILE_ROLE_LABELS[role] ?? `Role in source record: ${role}`)).join("")}</span></dd>
-  <dt>Record status</dt><dd>${C.tag(STATUS_LABEL[a.status] ?? a.status)}</dd>
+  <dt>Record status</dt><dd>${renderAuthorityRecordStatus({ status: a.status, label: STATUS_LABEL[a.status] ?? a.status })}</dd>
 </dl>
 ${renderAuthorityContacts({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source, name: a.name })}
 ${basis ? `<h2>Verified exam-conducting role</h2><p>${esc(basis)}</p>` : ""}
