@@ -1493,3 +1493,7 @@ Added crash-before-visibility and idempotent recovery/replay to the end-to-end o
 
 ### Session 248 addendum — capture provenance vertical slice
 Added source-scoped capture identity and poll completeness validation to the offline identity→snapshot→batch→review pipeline. Actions run **47573556142** on candidate SHA **bb6b9e8b157adfeb1e19a43fe1272a6886c3560c** completed SUCCESS: 50/50 Python tests and all full B2G-4.6 acceptance steps PASS; generated output pushed at **e185fbc946b15e3c19ebc19649c72fd98a29b82d**; artifact **15954968070**. PR #15 remains OPEN/DRAFT/UNMERGED.
+
+
+### Session 248 addendum — capture-linked review evidence
+Review approval and correction-approval events now reference the deterministic capture IDs supporting their revisions, with audit-event assertions. Actions run **47573804016** on candidate SHA **61e6bbaf704e2a02206dceac791e574476c26263** completed SUCCESS: 50/50 Python tests and full B2G-4.6 acceptance PASS; generated output pushed at **397c5e2607f7ca5900ed7fbc68d18bbf088af6e9**; artifact **15955028291**. Still in-memory only; no durable evidence storage or reviewer authorization.
