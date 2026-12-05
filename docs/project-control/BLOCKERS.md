@@ -1,3 +1,11 @@
+## Session 239 — B2G-4 qualified acceptance; B2G-5 constraints (2026-12-06)
+
+B2G-4 no longer has an owner-acceptance blocker. It is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. The five unresolved limitations remain visible: physical Android/browser; manual keyboard/screen-reader; 200% zoom/reflow; live HTTP/Cloudflare preview; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+
+B2G-5's immediate design blockers/constraints are: (1) existing `app/jobs/_watch/` and M5 persistence overlap must be mapped before proposing components; (2) current Supabase adapter's service-role and multi-request/partial-failure behaviour requires threat-model and transaction/idempotency review; (3) Worker/cron/Supabase cost and free-tier feasibility is unverified for the owner's account; (4) source-fetching SSRF, redirect, response-size, parser and untrusted-content boundaries need explicit design. No live resource, credential, DB/schema/write, scheduled job or deployment until separate owner approval. Strict zero-budget boundary. B2F G-11 remains deferred.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md`.
+
 ## Session 238 — B2G-4.6 technical gate disposition (2026-12-06)
 
 No remaining automated code/test blocker is known for the defined B2G-4.6 technical gate. Actions run 47562112030 (run #35) SUCCESS on exact source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current head `71008b781c8cf5ff33c050db32268fd39a07b303`. Cross-route suite 7,727 assertions; 658 detail routes; 662 search results; 732 sitemap paths; route reconciliation 688/688/688; seven notice fragments; 13,843 links zero broken/missing; frozen manifest 10/10 before/after; protected inputs unchanged; diff-check PASS. See Session 238 report.
