@@ -1,3 +1,15 @@
+## Session 235 — B2G-4.3 Authority Profiles technical pass (2026-12-06)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-06-235-senior-B2G4-3-authority-profiles-technical-pass-and-B2G4-4-handover.md`.
+- Exact Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; final generated-output head at acceptance `938cfb432a37c0977dac341443a36e18d65904ad`.
+- Artifact `b2g43-authority-profile-acceptance` ID 15948107816; SHA-256 `f966dd1606b4ea13ed79f580b57a7dea4dfc737ab6044f9b72cfe18af2699252`; expires 2026-12-19.
+- B2G-4.3: 2,419 assertions across all 268 authority routes; all 72 published contact sources, 14 research-added identities, legacy authority profiles, 380 authority-post edges, 70 register memberships and seven vacancy records checked.
+- Regressions: 124 Node tests, 33 M2B assertions, ten B2G-4.2 fixture assertions (regression only); token contract 65 tokens / 10 status pairs / minimum contrast 8.45:1.
+- Jobs 688 pages; Life 38 pages / 30 rules / 8 windows. Internal links 13,843, zero broken/missing; 688 expected/generated/sitemap routes; seven notice fragments.
+- Frozen snapshot manifest: ten committed artifacts match exact Git blob hashes before and after generation; protected canonical inputs unchanged; `git diff --check` PASS.
+- No canonical data, database, main, production, secrets, billing, paid resource, deployment, merge or visibility mutation. B2G-4.3 technical pass; B2G-4.4 next; overall B2G-4 not closed.
+
+
 ## Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
 
 - Owner explicitly accepted the Session 233 technical pass; B2G-4.2 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**.
