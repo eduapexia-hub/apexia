@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 242)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-242-senior-B2G5-offline-transport-policy-prototype.md](SESSION-2026-12-06-242-senior-B2G5-offline-transport-policy-prototype.md) | Sole Senior — B2G-5 offline transport policy prototype | Adds offline HTTPS/source/path/redirect/DNS-address/response-MIME/byte-limit policy primitives and adversarial unittest fixtures. Test execution NOT RUN; no network transport or runtime integration. Scope conflict and free-tier feasibility remain unresolved. |
+
 ## New report — 2026-12-06 (Session 241)
 
 | Report | Agent / task | Summary |
