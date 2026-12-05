@@ -1,3 +1,7 @@
+## Senior Session 240 — B2G-5 Tier 1 architecture review checkpoint (2026-12-06)
+
+B2G-5 remains IN PROGRESS for architecture/security/zero-cost feasibility only; runtime implementation is BLOCKED. A material hierarchy conflict exists: B2G-0's Tier 1 proposal names Worker/Cron, while M5 v2 places scheduling/Worker/Cron in M6/M7 and marks the older M5 runtime definition superseded. Reconcile before any scheduled runtime. Existing M5 reader/persistence must be reused and hardened, not duplicated. See `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md` and Session 240. B2G-4 stays owner-accepted qualified seal; B2F G-11 deferred.
+
 ## Senior Session 239 — B2G-4 qualified seal and B2G-5 kickoff (2026-12-06)
 
 B2G-4 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** by explicit owner decision. Preserve all five limitations (physical Android/browser; manual keyboard/screen-reader; 200% zoom/reflow; live HTTP/Cloudflare preview; snapshot atomicity NOT_PROVEN_NON_ATOMIC). They remain unresolved qualifications, not waived test requirements.
