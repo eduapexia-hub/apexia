@@ -149,9 +149,10 @@ for (const vacancy of relations.vacancy) {
   if (vacancy.authority_slug) ok(authoritySlugs.has(vacancy.authority_slug), "vacancy authority endpoint exists: " + vacancy.slug);
   for (const slug of vacancy.posts ?? []) ok(postSlugs.has(slug), "vacancy post endpoint exists: " + vacancy.slug + " -> " + slug);
 }
-for (const exam of exams) {
-  for (const slug of exam.authority_slugs ?? []) ok(authoritySlugs.has(slug), "exam authority endpoint exists: " + exam.slug + " -> " + slug);
-}
+// Family-level authority_slugs is a legacy corpus string, not a verified cycle edge.
+equal(relations.exam_cycles.length, 0, "no recruitment-cycle records are inferred from family-level authority strings");
+equal(relations.exam_cycle_authority.length, 0, "no cycle-scoped authority edges are inferred");
+equal(relations.exam_authority.length, 59, "legacy exam-authority associations remain compatibility-only");
 
 ok(/:focus-visible/.test(css), "shared route styles retain visible keyboard focus");
 ok(/min-height:\s*var\(--tap\)/.test(css), "shared route links retain the design-system tap target");
