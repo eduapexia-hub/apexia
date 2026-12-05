@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 244)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-244-senior-B2G5-exact-candidate-test-integration.md](SESSION-2026-12-06-244-senior-B2G5-exact-candidate-test-integration.md) | Sole Senior — B2G-5 exact-candidate test integration | Adds Python unittest step for transport-policy and snapshot-diff prototypes to existing exact-candidate acceptance workflow. Commit verified; Actions run lookup empty at check; test execution NOT CONFIRMED. |
+
 ## New report — 2026-12-06 (Session 243)
 
 | Report | Agent / task | Summary |
