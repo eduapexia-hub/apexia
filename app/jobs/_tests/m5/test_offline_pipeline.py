@@ -12,7 +12,8 @@ sys.path.insert(0, str(WATCH))
 from identity_contract import (PollState, capture_identity_from_record, item_identity, revision_hash, source_identity, validate_poll)
 from snapshot_diff import SnapshotItem, compare_snapshots
 from source_capture import build_capture_record
-from contract import build_stage1, build_stage2, verify_stage1
+from contract import verify_stage1
+from family_reader import build_cards
 from batch_manifest import BatchState, InMemoryBatchLedger, SimulatedCrash, build_batch_manifest
 from review_lifecycle import ReviewLifecycle, ReviewState
 
@@ -47,17 +48,25 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
             "attachments": [],
             "source_url": "https://jobs.example.org/career/notice-1",
         }
-        stage1 = build_stage1(
-            source_item,
+        reader_batch = build_cards(
+            {
+                "state": "ITEMS",
+                "listing_url": listing_url,
+                "items": [source_item],
+                "pagination_complete": True,
+            },
             authority_slug="authority-a",
             host="jobs.example.org",
-            source_url=source_item["source_url"],
-            listing_url=listing_url,
             capture=capture_record,
             origin="fixture",
+            reader_family="table",
         )
+        self.assertEqual(reader_batch["state"], "ITEMS")
+        self.assertEqual(reader_batch["reason_code"], "COMPLETE_BATCH_EMITTED")
+        self.assertEqual(reader_batch["emitted_count"], 1)
+        stage1 = reader_batch["stage1_cards"][0]
+        stage2 = reader_batch["stage2_records"][0]
         self.assertTrue(verify_stage1(stage1))
-        stage2 = build_stage2(stage1)
         revision = revision_hash(stage1)
         poll_state = validate_poll(PollState.COMPLETE_ITEMS, 1)
 
@@ -160,6 +169,22 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual(validate_poll(PollState.FETCH_ERROR, 0), PollState.FETCH_ERROR)
         with self.assertRaises(ValueError):
             validate_poll(PollState.FETCH_ERROR, 1)
+        rejected_reader_batch = build_cards(
+            {
+                "state": "ITEMS",
+                "listing_url": "https://jobs.example.org/career/list",
+                "items": [{"title": "Incomplete pagination"}],
+                "pagination_complete": False,
+            },
+            authority_slug="authority-a",
+            host="jobs.example.org",
+            capture={"body_sha256": "a" * 64},
+            origin="fixture",
+            reader_family="table",
+        )
+        self.assertEqual(rejected_reader_batch["state"], "PARTIAL")
+        self.assertEqual(rejected_reader_batch["stage1_cards"], [])
+        self.assertEqual(rejected_reader_batch["reason_code"], "PAGINATION_NOT_COMPLETE")
 
 
 if __name__ == "__main__":
