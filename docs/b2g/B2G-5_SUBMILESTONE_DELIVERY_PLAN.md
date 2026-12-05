@@ -155,3 +155,8 @@ Existing M5 persistence failure analysis: `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE
 The review lifecycle now rejects proposed correction revision hashes with leading/trailing whitespace so the pending revision cannot diverge from the normalized audit event. Added a regression verifying the invalid transition leaves the published candidate unchanged.
 
 Exact candidate `bd2a5daca723a70e2de4769fa7441b53412c8e31`; Actions run `47576342976` / run 90 **SUCCESS**, 74/74 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `c54a75d2e24695ee2259aa27ac07db66407e5fcb`; artifact `15956323104`.
+
+
+### Session 248 addendum — exact revision audit binding
+
+Review approval/publication events now carry the exact approved revision hash. Initial approval/publication bind to the original revision; correction review/approval/publication bind to the proposed revision; correction rejection records the rejected proposed hash while preserving the prior published revision. Exact candidate `71990f4227372f33162af0111cc81643931798d8`; Actions run `47576704621` / run 93 **SUCCESS**, 75/75 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`; artifact `15956239275`. Actor authentication and durable audit/evidence storage remain open.
