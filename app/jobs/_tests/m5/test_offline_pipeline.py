@@ -9,7 +9,7 @@ import unittest
 WATCH = pathlib.Path(__file__).resolve().parents[2] / "_watch"
 sys.path.insert(0, str(WATCH))
 
-from identity_contract import item_identity, revision_hash, source_identity
+from identity_contract import (PollState, capture_identity, item_identity, revision_hash, source_identity, validate_poll)
 from snapshot_diff import SnapshotItem, compare_snapshots
 from batch_manifest import BatchState, InMemoryBatchLedger, SimulatedCrash, build_batch_manifest
 from review_lifecycle import ReviewLifecycle, ReviewState
@@ -31,6 +31,11 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
         card = {"title": "Junior Engineer", "closing_date": "2027-01-15"}
         revision = revision_hash(card)
+        poll_state = validate_poll(PollState.COMPLETE_ITEMS, 1)
+        capture_id = capture_identity(
+            source.value, "https://jobs.example.org/career/list",
+            "2026-12-06T00:00:00Z", "b" * 64,
+        )
 
         diff = compare_snapshots(
             None, (), "COMPLETE_ITEMS",
@@ -40,8 +45,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual([event.kind for event in diff.events], ["BASELINE_OBSERVED"])
 
         manifest, records = build_batch_manifest(
-            source.value, "poll:2026-12-06T00:00:00Z", "COMPLETE_ITEMS",
-            [{"identity": item.value, "revision_hash": revision, "card": card}],
+            source.value, "poll:2026-12-06T00:00:00Z", poll_state.value,
+            [{"identity": item.value, "revision_hash": revision,
+              "capture_id": capture_id, "card": card}],
         )
         ledger = InMemoryBatchLedger()
         self.assertEqual(ledger.prepare(manifest, records), BatchState.PREPARED)
@@ -113,6 +119,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_batch_manifest(source.value, "poll:failed", "FETCH_ERROR", [])
         self.assertEqual(diff.reason, "current poll is not a complete baseline")
+        self.assertEqual(validate_poll(PollState.FETCH_ERROR, 0), PollState.FETCH_ERROR)
+        with self.assertRaises(ValueError):
+            validate_poll(PollState.FETCH_ERROR, 1)
 
 
 if __name__ == "__main__":
