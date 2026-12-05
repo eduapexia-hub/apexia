@@ -127,3 +127,10 @@ Exact candidate `21550c7bba8f33f6f34f15b39afe77f56828eab8`; Actions run `4757481
 Added a B2G-5.8 offline scenario using existing family_reader.build_cards for a complete EMPTY result, validating COMPLETE_EMPTY poll semantics, staging/committing an explicit empty batch manifest and confirming no item rows become visible. This is distinct from partial/error polls and does not infer withdrawal.
 
 Exact candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; Actions run `47575104888` / run 81 **SUCCESS**, 70/70 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `45975b7a9a23e85790b32a057e119db218ff76c1`; artifact `15955183555`. PR #15 remains OPEN/DRAFT/UNMERGED.
+
+
+### Session 248 addendum — family-reader terminal state to poll completeness
+
+Added poll_state_from_family_reader: only consistent ITEMS/COMPLETE_BATCH_EMITTED and EMPTY/COMPLETE_EMPTY_LISTING results become complete poll states; PARTIAL stays partial; unknown/inconsistent reader output becomes MALFORMED; bool counts are rejected. The offline pipeline derives poll state from the actual family_reader result.
+
+A first run (47575409114) found a test fixture-scope NameError; fixed before final acceptance. Exact candidate `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`; Actions run `47575522035` / run 86 **SUCCESS**, 70/70 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `8d4ed98476423b016ad5b467e5fe315d211b9e6d`; artifact `15955278342`.
