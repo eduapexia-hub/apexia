@@ -70,9 +70,10 @@ class IdentityContractTests(unittest.TestCase):
     def test_complete_and_incomplete_poll_contract(self):
         self.assertEqual(validate_poll(PollState.COMPLETE_ITEMS, 2), PollState.COMPLETE_ITEMS)
         self.assertEqual(validate_poll(PollState.COMPLETE_EMPTY, 0), PollState.COMPLETE_EMPTY)
+        self.assertEqual(validate_poll(PollState.FETCH_ERROR, 0), PollState.FETCH_ERROR)
+        self.assertEqual(validate_poll(PollState.BLOCKED_ROBOTS, 0), PollState.BLOCKED_ROBOTS)
         for state, count in ((PollState.COMPLETE_ITEMS, 0), (PollState.COMPLETE_EMPTY, 1),
-                             (PollState.PARTIAL, 1), (PollState.FETCH_ERROR, 0),
-                             ("UNKNOWN", 0), (PollState.PARTIAL, -1)):
+                             (PollState.PARTIAL, 1), ("UNKNOWN", 0), (PollState.PARTIAL, -1)):
             with self.subTest(state=state, count=count), self.assertRaises(IdentityError):
                 validate_poll(state, count)
 
