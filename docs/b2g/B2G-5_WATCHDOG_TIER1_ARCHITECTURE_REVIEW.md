@@ -264,3 +264,12 @@ Added a deliberately network-free policy layer and adversarial unittest fixtures
 - Test source was committed, but execution was unavailable in this session: **NOT RUN; no PASS claim**. Next owner-run check: `python -m unittest app.jobs._tests.m5.test_transport_policy -v` from repo root (or run from the app/jobs tree with the project’s established test conventions).
 
 B2G-5 remains IN PROGRESS / DESIGN REVIEW; scope conflict and free-tier feasibility remain unresolved. No network requests, live database, Worker/Cron, secrets, deployment, Actions dispatch or billing changes.
+
+
+## 15. Session 243 — pure snapshot-diff engine prototype (2026-12-06)
+
+Added:
+- `app/jobs/_watch/snapshot_diff.py`: deterministic, side-effect-free comparison over explicit poll states and supplied identity/hash items. Complete snapshots distinguish `BASELINE_OBSERVED`, `UNCHANGED`, `CONTENT_CHANGED_CANDIDATE`, `FIRST_SEEN_CANDIDATE` and `MISSING_FROM_COMPLETE_SNAPSHOT`. Incomplete current polls return no item events; an incomplete previous poll followed by a complete poll establishes a new baseline rather than making unsupported change claims. Duplicate/empty identity or hash and COMPLETE_ITEMS/COMPLETE_EMPTY mismatches are rejected.
+- `app/jobs/_tests/m5/test_snapshot_diff.py`: fixtures for first baseline, unchanged/changed/new/missing item events, incomplete current/previous polls, duplicate/invalid identities, complete-state consistency and unknown states.
+
+The engine is a prototype over already-identified items and hashes. It does not derive publisher identity, read persisted history, validate capture completeness, or write events. Missing-from-complete is only a review candidate, not withdrawal/deletion. Python execution remains **NOT RUN**; no PASS claim. Exact test command: `python -m unittest app.jobs._tests.m5.test_snapshot_diff app.jobs._tests.m5.test_transport_policy -v` from repository root in a verified disposable checkout.
