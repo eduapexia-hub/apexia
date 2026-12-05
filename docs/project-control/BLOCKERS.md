@@ -1,15 +1,17 @@
-# Current B2G-5 blockers — Session 247
+# Current B2G-5 blockers — Session 248
 
 - **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** M5 v2 places Worker/Cron scheduling in M6/M7; B2G-0 Tier 1 runtime remains a proposal. Owner scope direction unresolved.
-- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** offline in-memory manifest/recovery model passes, but existing sequential REST adapter has no whole-batch transaction/visibility proof. No live DB/schema/write.
-- **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** policy prototype and tests pass, but no actual connection-bound DNS pinning/peer validation/streamed transport enforcement.
+- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** hardened in-memory manifest/recovery model and 50-test acceptance pass, but no DB transaction, durable journal, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
+- **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** offline URL/path/redirect/DNS-answer policy hardened and threat model documented; no HTTP client, DNS resolution, socket pinning, peer validation, streamed caps, timeout, robots or rate enforcement.
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier matrix exists; owner account usage/headroom and source workload inputs remain unknown.
-- **B2G5-B05 Generated-output push drift — RESOLVED FOR CURRENT ACCEPTANCE:** Actions runs 47570981167, 47571158454 and 47571371947 fast-forward-pushed generated output commits; no force-push. Cross-run determinism remains unproven.
-- **B2G5-B06 Durable review/publication integration — OPEN:** offline state machine passes; auth, durable audit and publication UI/API remain unimplemented.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUN 47572825137:** final exact-SHA run fast-forward-pushed generated output commit b583a8c6a5e20ba7c35223ad2a2dad555f170d88; no force-push. Cross-run generated-output determinism remains unproven.
+- **B2G5-B06 Durable review/publication integration — OPEN:** in-memory state machine has timezone-aware audit input validation; authentication, reviewer permissions, durable audit and publication UI/API remain unimplemented.
+- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice covers identity, complete snapshot, batch commit, human approval, correction review, incomplete-poll fail-closed and missing candidate not auto-withdrawal. No production integration.
 
-Latest combined evidence: Actions run 47571371947 SUCCESS; 37/37 Python tests; full B2G-4.6 acceptance job PASS; generated output commit 7a84a2a12c317e074977495ec3c86be061c2669f. PR #15 remains OPEN/DRAFT/UNMERGED. No network polling, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
+Latest combined evidence: Actions run **47572825137** SUCCESS on tested SHA **30747f7ecdb753b28ff7d0a393a1c6a6fea4b120**; **50/50 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **b583a8c6a5e20ba7c35223ad2a2dad555f170d88**; artifact **15954822626**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
 
 ---
+
 
 ## Session 241 — additional B2G-5 design blockers (2026-12-06)
 
