@@ -1,3 +1,15 @@
+## New report — 2026-12-06 (Session 250)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-250-senior-B2G5-revision-bound-acceptance.md](SESSION-2026-12-06-250-senior-B2G5-revision-bound-acceptance.md) | Sole Senior — B2G-5 review/publication revision binding | Verifies exact candidate 71990f4 and Actions run 47576704621 SUCCESS: 75/75 offline Python tests and full B2G-4.6 workflow PASS; generated output commit 02bba01; artifact 15956239275. Revision-specific approval/publication audit is tested; all runtime, persistence, scope and account-headroom blockers remain. |
+
+## New report — 2026-12-06 (Session 249)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-249-senior-B2G5-relay-verification-and-handover.md](SESSION-2026-12-06-249-senior-B2G5-relay-verification-and-handover.md) | Sole Senior — B2G-5 relay recovery and acceptance evidence reconciliation | Recovered Sessions 247–248, verified PR #15 and historical exact-SHA Actions evidence, identified stale handover language and documented next exact-head review. Session 250 continues with later code/test acceptance. |
+
 ## New report — 2026-12-06 (Session 248)
 
 | Report | Agent / task | Summary |
