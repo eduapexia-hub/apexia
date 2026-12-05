@@ -1,3 +1,15 @@
+## Session 244 — B2G-5 prototype offline tests / exact-candidate Actions (2026-12-06)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| Offline transport-policy unittest | **PASS** | Actions run 47567825180, Python step completed successfully |
+| Snapshot-diff unittest | **PASS** | Same exact candidate Python unittest step completed successfully |
+| Existing B2G-4.6 full acceptance checks | **PASS THROUGH VALIDATION STEPS** | 4.2–4.6, Node regression suites, Jobs→Life generation, links/routes/frozen inputs/diff checks all completed successfully in run 47567825180 |
+| Workflow overall | **FAIL — generated-output push only** | final commit/push step rejected non-fast-forward after remote branch advanced concurrently; artifact 15953091620 uploaded |
+| Generated Life Engine outputs | **LOCAL RUNNER DIFF ONLY / REMOTE NOT UPDATED** | build-report.json, catalogue.json and sw.js changed; reconcile exact head/date drift before publishing |
+| Runtime transport / persistence | **NOT IMPLEMENTED / BLOCKED** | Offline policy primitives only; DNS peer pinning, actual network client, batch persistence and live runtime remain out of scope |
+
+Report Session 244. No force push, PR merge, deployment, database/schema/write, secrets or billing.
 ## Session 241 — B2G-5 design gates (2026-12-06)
 
 | Gate | Disposition | Evidence |
