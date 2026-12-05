@@ -1,3 +1,9 @@
+## Senior Session 241 — B2G-5 security/diff/review design advanced (2026-12-06)
+
+B2G-5 architecture review now specifies a mandatory shared HTTPS-only, source-allowlisted, SSRF/DNS-rebinding-resistant fetch boundary; stable source/item/revision/capture identity layers; explicit poll states; safe snapshot diff semantics; append-only observation/review/publication lifecycle; and a batch manifest/commit/replay contract. Exact source review found capture origin validation does not block private IPs or DNS rebinding; generic injected fetchers do not enforce a shared transport boundary; some response paths lack byte/MIME bounds; and the persistence adapter accepts any HTTPS Supabase destination for its service-role key. The source review was static; no tests or network calls were run.
+
+B2G-5 remains IN PROGRESS / DESIGN REVIEW; runtime blocked. B2G-0 Worker/Cron vs M5 v2 M6/M7 scope conflict unresolved; free-tier workload/account headroom NOT ESTABLISHED. No code, tests, DB, resources, secrets, Actions, deployment or billing changes. Architecture: `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-241-senior-B2G5-fetch-security-diff-and-review-contract.md`.
+
 ## Senior Session 240 — B2G-5 Watchdog Tier 1 architecture/security/zero-cost review (2026-12-06)
 
 **B2G-5: IN PROGRESS — ARCHITECTURE REVIEW ONLY; RUNTIME IMPLEMENTATION BLOCKED.** Reviewed all 14 `app/jobs/_watch/` modules, key M5 tests, M5 v2 baseline, Stage 1/2 persistence proposal, validation-only migration and B2G-0 blueprint. Existing reader stack is substantial; reuse it. The current server-only persistence adapter makes sequential REST requests and cannot guarantee atomicity across a complete batch. Its validation migration is not production-state proof. Some capture probes have bounded safeguards, but transport/SSRF/redirect/response limits are not a uniform shared contract.
