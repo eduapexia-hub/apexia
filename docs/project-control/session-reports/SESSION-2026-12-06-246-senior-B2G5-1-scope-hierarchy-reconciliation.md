@@ -49,3 +49,8 @@ End Session 246.
 Actions run `47570362874` / run 45 on commit `f8609902b8a68af2c56fcd67ae545345ac712430` completed **FAIL** at the new combined offline Python unittest step. Existing transport-policy and snapshot-diff cases passed; identity suite had one failure: test expected `FETCH_ERROR` with zero items to raise, but zero items is a valid incomplete/error poll state and should be recorded as failed, not converted into a complete-empty state. This was a fixture expectation defect, not a contract code defect. Corrected `test_identity_contract.py` to accept empty `FETCH_ERROR`/`BLOCKED_ROBOTS` states and keep malformed state/item combinations rejected; correction commit `8ed6721d0722e1eeaab74f311872a6b7322c3f56`. A new Actions run for that exact commit was not returned at last lookup; rerun/test confirmation remains pending. Do not claim suite PASS yet.
 
 Latest verified PR #15 head at this report update: `8ed6721d0722e1eeaab74f311872a6b7322c3f56`; OPEN/DRAFT/UNMERGED. No generated-output or production changes claimed.
+
+
+## Session 247 follow-up — corrected exact acceptance evidence
+
+The corrected identity contract and subsequent 5.5/5.6 offline suites were validated in Actions run `47571371947` on candidate `55f535642b3e2f1a36b3d07e8b1d96417a91d220`: 37/37 Python tests PASS and the complete acceptance workflow PASS. This supersedes the Session 246 report's last-known pending rerun note. Final generated-output commit `7a84a2a12c317e074977495ec3c86be061c2669f`. See Session 247 report for exact scope and limitations.
