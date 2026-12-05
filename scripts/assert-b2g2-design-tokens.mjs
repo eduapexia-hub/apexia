@@ -15,10 +15,10 @@ assert.ok(rootBlock, "base :root token block");
 const declarations = [...rootBlock[1].matchAll(/--([a-z0-9-]+)\s*:\s*([^;]+);/gi)];
 const vars = new Map();
 for (const [, name, value] of declarations) {
-  assert.equal(vars.has(name), false, `duplicate token --${name}`);
+  assert.equal(vars.has(name), false, \`duplicate token --\${name}\`);
   vars.set(name, value.trim());
 }
-const token = (name, expected) => assert.equal(vars.get(name), expected, `--${name}`);
+const token = (name, expected) => assert.equal(vars.get(name), expected, \`--\${name}\`);
 const required = [
   "gold","cream","ink","amber800","paper","surface-input","paper-2","paper-3",
   "rule","rule-strong","ink-2","ink-3","ink-on-gold","ink-inverse",
@@ -31,7 +31,7 @@ const required = [
   "d-fast","d-base","d-slow","ease-out","ease-in",
   "focus-w","focus-style","focus-offset","tap","measure","gutter","maxw","header-h"
 ];
-for (const name of required) assert.ok(vars.has(name), `missing token --${name}`);
+for (const name of required) assert.ok(vars.has(name), \`missing token --\${name}\`);
 token("gold","#FFC400"); token("cream","#FFFDF5"); token("ink","#451A03"); token("amber800","#92400E");
 token("surface-input","#FFFFFF");
 token("ink-on-gold","var(--ink)"); token("ink-inverse","var(--cream)");
@@ -41,7 +41,7 @@ token("tap","44px"); token("measure","68ch"); token("maxw","1120px"); token("hea
 
 function rgb(hex) {
   const raw = hex.replace(/^#/,"");
-  assert.ok(raw.length === 3 || raw.length === 6, `invalid hex ${hex}`);
+  assert.ok(raw.length === 3 || raw.length === 6, \`invalid hex \${hex}\`);
   const s = raw.length === 3 ? [...raw].map(x=>x+x).join("") : raw;
   return [0,2,4].map(i=>parseInt(s.slice(i,i+2),16)/255)
     .map(c=>c<=0.04045?c/12.92:((c+0.055)/1.055)**2.4);
@@ -64,8 +64,8 @@ for (const [name,fg,bg] of status) {
   token("st-"+name,"#"+fg); token("st-"+name+"-bg","#"+bg);
   const own=contrast("#"+fg,"#"+bg), onCream=contrast("#"+fg,cream);
   minStatus=Math.min(minStatus,own,onCream);
-  assert.ok(own>=4.5,`status ${name} contrast on own background: ${own.toFixed(2)}`);
-  assert.ok(onCream>=4.5,`status ${name} contrast on cream: ${onCream.toFixed(2)}`);
+  assert.ok(own>=4.5,\`status \${name} contrast on own background: \${own.toFixed(2)}\`);
+  assert.ok(onCream>=4.5,\`status \${name} contrast on cream: \${onCream.toFixed(2)}\`);
 }
 assert.ok(contrast(vars.get("ink"),vars.get("gold"))>=4.5,"ink text on gold");
 assert.ok(contrast(vars.get("amber800"),cream)>=4.5,"amber text on cream");
@@ -75,10 +75,11 @@ assert.ok(contrast(vars.get("ink"),vars.get("surface-input"))>=4.5,"input text c
 assert.ok(contrast(vars.get("ink-3"),vars.get("surface-input"))>=4.5,"input metadata contrast");
 
 const componentCss=stripComments(primitives+"\n"+pages);
-const literalColor=/(?:#[0-9a-f]{3,8}\b|\b(?:white|\bwhite(?!-)\|black)\b)/i;
+// Exclude the CSS property keyword white-space while still catching actual white/black colour values.
+const literalColor=/(?:#[0-9a-f]{3,8}\b|\b(?:white|black)(?![\w-]))/i;
 for (const [i,line] of componentCss.split("\n").entries()) {
   if (/\b(?:color|background(?:-color)?|border(?:-[a-z-]+)?)\s*:/.test(line))
-    assert.equal(literalColor.test(line),false,`raw colour literal in component CSS line ${i+1}: ${line.trim()}`);
+    assert.equal(literalColor.test(line),false,\`raw colour literal in component CSS line \${i+1}: \${line.trim()}\`);
 }
 assert.equal(/font-weight\s*:\s*\d{3}\b|font\s*:\s*\d{3}\s+/.test(componentCss),false,"numeric font weight bypasses weight tokens");
 assert.ok(tokens.includes("@media (prefers-reduced-motion: reduce)"),"reduced-motion support");
@@ -86,4 +87,4 @@ assert.ok(tokens.includes("@media print"),"print support");
 assert.ok(primitives.includes(":focus-visible") && pages.includes(":focus-visible"),"visible keyboard focus");
 assert.ok(pages.includes("@media (min-width: 560px)") && pages.includes("@media (min-width: 768px)"),"documented responsive breakpoints");
 
-console.log(`B2G-2.2 token contract PASS — ${required.length} required tokens, ${status.length} status pairs, minimum status contrast ${minStatus.toFixed(2)}:1; source CSS uses semantic colour and font-weight tokens.`);
+console.log(\`B2G-2.2 token contract PASS — \${required.length} required tokens, \${status.length} status pairs, minimum status contrast \${minStatus.toFixed(2)}:1; source CSS uses semantic colour and font-weight tokens.\`);

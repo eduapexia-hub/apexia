@@ -1,0 +1,115 @@
+name: B2G-4.2 exact-candidate acceptance
+
+on:
+  push:
+    branches:
+      - senior/b2g-1-data-foundation-2026-12-01
+    paths:
+      - ".github/workflows/b2g42-acceptance.yml"
+      - "app/jobs/**"
+      - "scripts/assert-b2g2-design-tokens.mjs"
+      - "docs/NUMBERS.json"
+      - "docs/m3/rules/**"
+      - "docs/f1/syllabus_completeness.csv"
+      - "public/data/jobs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g42-acceptance
+  cancel-in-progress: true
+
+jobs:
+  exact-candidate:
+    name: Offline B2G-4.2 acceptance and regressions
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Syntax checks
+        run: |
+          node --check scripts/assert-b2g2-design-tokens.mjs
+          node --check app/jobs/_tests/m2b/composites.mjs
+          node --check app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs
+      - name: B2G-2 design-token contract
+        run: npm run check:b2g2-tokens
+      - name: B2G-4.2 vacancy and notice fixtures
+        run: node app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs
+      - name: B2G-2 component and M2B composite regressions
+        run: npm run test:b2g2-components
+      - name: B2G-2 shared layout regressions
+        run: npm run test:b2g2-layout
+      - name: B2G-2 domain regressions
+        run: npm run test:b2g2-domain
+      - name: B2G-2 accessibility and responsive contracts
+        run: npm run test:b2g2-accessibility
+      - name: Life Engine unit regressions
+        run: node --test app/jobs/life/_tests/engine.test.mjs
+      - name: Verify frozen snapshot before generation
+        run: npm run check:b2g1-snapshot
+      - name: Generate Jobs then Life Engine (required order)
+        shell: bash
+        run: |
+          set -euo pipefail
+          node app/jobs/_gen/build.mjs
+          node app/jobs/life/_gen/build-life.mjs
+      - name: Vacancy detail and feed regressions on generated output
+        run: |
+          node --test app/jobs/_tests/m4/vacancy_detail.test.mjs
+          node --test app/jobs/_tests/m4/feeds.test.mjs
+      - name: Internal links and local route/sitemap reconciliation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python app/jobs/_tests/m4/links_check.py public
+          python app/jobs/_tests/m4/route_reconcile.py https://offline.invalid public b2g42-route-audit.json --no-fetch
+          python - <<'PY'
+          import json
+          p = json.load(open("b2g42-route-audit.json", encoding="utf-8"))
+          keys = [
+              "notice_fragments_missing_anchor",
+              "expected_missing_from_generated",
+              "generated_not_expected",
+              "expected_not_in_sitemap",
+          ]
+          bad = {k: p[k] for k in keys if p[k]}
+          print(json.dumps({k: p[k] for k in ("expected_routes", "generated_routes", "sitemap_jobs_routes", "notice_fragments_checked")}, indent=2))
+          if bad:
+              raise SystemExit("Route reconciliation failed: " + json.dumps(bad, ensure_ascii=False))
+          if p["expected_routes"] != p["generated_routes"]:
+              raise SystemExit("Expected/generated route counts differ")
+          PY
+      - name: Verify frozen canonical inputs unchanged
+        run: |
+          git diff --exit-code -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv
+          test -z "$(git status --porcelain -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv)"
+          npm run check:b2g1-snapshot
+      - name: Final whitespace and generated-output summary
+        run: |
+          git diff --check
+          git status --short
+          git diff --stat -- public/jobs
+      - name: Preserve acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2g42-acceptance
+          path: |
+            b2g42-route-audit.json
+            public/jobs/
+          if-no-files-found: warn
+          retention-days: 14
