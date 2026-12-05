@@ -55,12 +55,12 @@ Updated the existing workflow `.github/workflows/b2g42-acceptance.yml` for the B
 ## 4. Exact-candidate validation
 
 Final successful GitHub Actions run:
-- Workflow run: **47556481967 — SUCCESS**
+- Workflow run: **47556941873 — SUCCESS**
 - Job: 145787779166 — SUCCESS
-- Source candidate tested: `9fa710faccfeae4c54ecdcf39f4cb717d6a8e610`
-- Generated-output commit: `bb9178a831ff4ec40f1105c66061ef14ffecc103`
-- Final live PR #15 head: `bb9178a831ff4ec40f1105c66061ef14ffecc103`
-- Artifact: `b2g43-authority-profile-acceptance`, ID `15948460570`, SHA-256 `90a62f5d4c7ee3e8653d8431ba5552671028934bd7a5d545c8e13f86e49f8324`, retained until 2026-12-19.
+- Source candidate tested: `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`
+- Generated-output commit: `938cfb432a37c0977dac341443a36e18d65904ad`
+- Live PR #15 application/generated-output head at acceptance: `938cfb432a37c0977dac341443a36e18d65904ad`
+- Artifact: `b2g43-authority-profile-acceptance`, ID `15948107816`, SHA-256 `f966dd1606b4ea13ed79f580b57a7dea4dfc737ab6044f9b72cfe18af2699252`, retained until 2026-12-19.
 
 Environment: Node v22.23.5 / npm 10.9.9 / Python 3.12.16.
 
@@ -73,7 +73,7 @@ Environment: Node v22.23.5 / npm 10.9.9 / Python 3.12.16.
 | M2B composite assertions | PASS — 33/33 |
 | B2G-2 shared layout | PASS — 6/6 |
 | Life Engine unit tests | PASS — 58/58 |
-| B2G-4.3 profile contract | PASS — **1,668 assertions across 268 routes** |
+| B2G-4.3 profile contract | PASS — **2,419 assertions across 268 routes** |
 | Generated domain regressions | PASS — 8/8 |
 | Accessibility/responsive contract tests | PASS — 9/9 (automated contract only) |
 | Vacancy detail and feed tests | PASS — 8/8 and 23/23 |
@@ -86,9 +86,9 @@ Environment: Node v22.23.5 / npm 10.9.9 / Python 3.12.16.
 | Protected canonical inputs | unchanged |
 | `git diff --check` | PASS |
 
-The first profile run exposed a test expectation mismatch (“Identity origin” versus “Record origin”), which was corrected. A subsequent run exposed wording mismatch in the new merger-status assertion; the helper wording was clarified and the final exact-candidate run passed. One intermediate run completed tests but its generated-output push raced a newer branch commit and was rejected; the final run was launched against the latest candidate and published successfully. These were corrected test/branch-timing issues, not waived failures.
+The first profile run exposed a test expectation mismatch (“Identity origin” versus “Record origin”), which was corrected. A later run exposed wording mismatch in the new merger-status assertion; the helper wording was clarified. One intermediate run completed tests but its generated-output push raced a newer branch commit and was rejected. The final exact-candidate run expanded relationship/source coverage to 2,419 assertions and published successfully. These were corrected test/branch-timing issues, not waived failures.
 
-The final generated-output publication commit `bb9178a...` changed 11 generated files: seven legacy authority profiles, the merger-pending profile, and Jobs/Life build outputs. The earlier first-pass generated publication `d86de114...` had updated the 268 authority profile routes and associated generated output; the final run regenerated and verified the complete tree.
+The first-pass generated publication `d86de114...` updated the 268 authority profile routes and associated generated output. Follow-up generated publication `bb9178a...` updated seven legacy authority profiles, the merger-pending profile and build outputs. The final exact-candidate run `938cfb4...` regenerated and verified the complete tree; its final publication commit changed the three Life build-output files because Jobs output was already current. The final profile test additionally checks all 72 published contact sources, all 14 research-added identities, all legacy-associated authority profiles, all 380 authority-post edges, all 70 register memberships and all seven vacancy records.
 
 ## 5. Acceptance disposition and qualifications
 
