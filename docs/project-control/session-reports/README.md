@@ -760,3 +760,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-245-senior-B2G5-submilestone-control-centre-plan.md](SESSION-2026-12-06-245-senior-B2G5-submilestone-control-centre-plan.md) | Sole Senior — B2G-5 decomposition and control-centre sync | Defines eight gates 5.1–5.8, dependencies/status/exit criteria and handover; updates roadmap/current state/work register/decisions/blockers/acceptance/evidence/architecture records; corrects Session 244 Actions evidence. No runtime/resources. |
+
+## New report — 2026-12-06 (Session 246)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md](SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md) | Sole Senior — B2G-5.1 scope hierarchy reconciliation | Verifies Session 245/live PR continuity, maps M5 v2 vs B2G-0 Worker/Cron scope conflict and existing watcher/persistence components, recommends offline B2G-5 contract/prototype work pending owner scope direction. Runtime remains blocked; no tests/resources. |
