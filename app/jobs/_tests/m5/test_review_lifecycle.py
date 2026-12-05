@@ -43,6 +43,19 @@ class ReviewLifecycleTests(unittest.TestCase):
             with self.subTest(kwargs=kwargs), self.assertRaises(ReviewError):
                 move(flow, ReviewState.READY_FOR_REVIEW, **kwargs)
 
+    def test_timestamp_requires_iso8601_timezone_and_evidence_is_typed(self):
+        flow = lifecycle()
+        for timestamp in ("not-a-time", "2026-12-06T00:00:00"):
+            with self.subTest(timestamp=timestamp), self.assertRaises(ReviewError):
+                move(flow, ReviewState.READY_FOR_REVIEW, occurred_at=timestamp)
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.READY_FOR_REVIEW, evidence_ref=123)
+        self.assertEqual(flow.audit_trail(), ())
+
+    def test_candidate_identity_must_be_canonical(self):
+        with self.assertRaises(ReviewError):
+            ReviewLifecycle(" candidate-1", "source-1", "item-1", "revision-a")
+
     def test_invalid_transition_and_terminal_reopen_rejected(self):
         flow = lifecycle()
         with self.assertRaises(ReviewError):
