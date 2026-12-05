@@ -253,3 +253,14 @@ Every reviewer decision retains reviewer identity, timestamp, reason, evidence r
 - [ ] Obtain separate approval before any live resource, database/schema/write, secret, cron or deployment action.
 
 **Session 241 verdict:** architecture specification materially advanced; B2G-5 remains IN PROGRESS / DESIGN REVIEW. No runtime implementation or external side effect. Zero-cost feasibility remains NOT ESTABLISHED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+
+## 14. Session 242 — offline transport-policy prototype (2026-12-06)
+
+Added a deliberately network-free policy layer and adversarial unittest fixtures:
+- `app/jobs/_watch/transport_policy.py`: source-ID/host/path allowlist policy, HTTPS-only URL validation, URL userinfo/fragment/nonstandard-port/IP-literal rejection, explicit redirect-chain validation, public-address validation using Python's `ipaddress`, response byte cap and MIME allowlist.
+- `app/jobs/_tests/m5/test_transport_policy.py`: fixtures for valid scoped URL, HTTP/private/IP literal/userinfo/port/fragment/wrong-host/out-of-scope path rejection, mixed/private/empty DNS answer rejection, valid public DNS answers, off-host/excess redirects, byte cap, MIME rejection and non-bytes input.
+- This is **policy validation over inputs/metadata**, not an HTTP client. It does not resolve DNS, pin a connection to validated addresses, inspect actual peer IP, stream-cap a response, or enforce proxy/TLS/robots/rate behavior. It must not be represented as production SSRF protection or wired into runtime until a real transport adapter and connection-boundary tests exist.
+- Test source was committed, but execution was unavailable in this session: **NOT RUN; no PASS claim**. Next owner-run check: `python -m unittest app.jobs._tests.m5.test_transport_policy -v` from repo root (or run from the app/jobs tree with the project’s established test conventions).
+
+B2G-5 remains IN PROGRESS / DESIGN REVIEW; scope conflict and free-tier feasibility remain unresolved. No network requests, live database, Worker/Cron, secrets, deployment, Actions dispatch or billing changes.
