@@ -184,6 +184,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         empty_poll_state = poll_state_from_family_reader(empty_result)
         self.assertEqual(empty_poll_state, PollState.COMPLETE_EMPTY)
         self.assertEqual(validate_poll(empty_poll_state, 0), PollState.COMPLETE_EMPTY)
+        malformed_empty = dict(empty_result)
+        malformed_empty["emitted_count"] = True
+        self.assertEqual(poll_state_from_family_reader(malformed_empty), PollState.MALFORMED)
         manifest, records = build_batch_manifest(
             source.value, "poll:empty:2026-12-06T00:10:00Z", "COMPLETE_EMPTY", [],
         )
