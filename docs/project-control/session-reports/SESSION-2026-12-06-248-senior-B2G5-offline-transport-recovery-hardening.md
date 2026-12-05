@@ -235,3 +235,26 @@ The offline vertical slice now derives poll state from the real family-reader re
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `8d4ed98476423b016ad5b467e5fe315d211b9e6d`.
 
 This keeps complete ITEMS, complete EMPTY, PARTIAL and malformed-reader states distinct before snapshot or batch processing.
+
+
+## Session 248 addendum — existing sequential M5 persistence failure simulation
+
+Added `app/jobs/_tests/m5/test_persistence_offline.py`, which exercises the real `M5SupabasePersister.persist_batch` logic with an in-memory fake REST transport and no network. The test injects response loss after a Stage 2 row is accepted for a two-card batch:
+- Both Stage 1 rows are already present.
+- Only one of two Stage 2 rows is present.
+- The operation raises a transport error.
+- Replaying the same batch verifies existing immutable rows, inserts the missing Stage 2 row and returns PERSISTED.
+
+This confirms per-row idempotent retry but demonstrates that the existing adapter has no whole-batch transaction/commit marker. COMPLETE_EMPTY currently returns a no-op with no durable empty-poll manifest. PARTIAL/malformed results are rejected before writes.
+
+Added `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md` with exact behavior, risk, evidence and future design gates (transaction/RPC or committed-manifest visibility protocol; no schema change authorized).
+
+- Final tested candidate SHA: `e632c808bde641c1e61bf0665cb7aa883ddc3294`.
+- Actions run **47575898265** / run 88: **SUCCESS**.
+- Python offline suite: **73/73 PASS** (including fake-REST persistence failure/retry tests).
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`.
+- Artifact: `15955618233` (1.49 MB), SHA-256 `2cdf1e956a2130be56c60eb98c412b822e8c6a72ffa41616ed7053ec5c7e19b7`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`.
+
+No Supabase URL was contacted; no database, schema, SQL, migration, credential, secret or live write was used.
