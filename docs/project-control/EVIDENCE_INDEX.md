@@ -1358,3 +1358,12 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Offline implementation: `app/jobs/_watch/identity_contract.py`; tests: `app/jobs/_tests/m5/test_identity_contract.py` (seven cases: source/item determinism, conservative URL handling, provisional fallback, revision/capture hashes, complete/incomplete state validation).
 - Workflow: `.github/workflows/b2g42-acceptance.yml` Python unittest step now includes identity alongside transport-policy and snapshot-diff. Actions run `47570362874` / commit `f8609902b8a68af2c56fcd67ae545345ac712430` queued at last lookup; PASS pending.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md`. No runtime/network/live DB/resource evidence.
+
+
+## Senior Session 247 — B2G-5 offline contract integration (2026-12-06)
+
+PR #15 remains OPEN/DRAFT/UNMERGED. Tested code/workflow candidate `55f535642b3e2f1a36b3d07e8b1d96417a91d220`; final verified branch head after Actions-generated output commit: `7a84a2a12c317e074977495ec3c86be061c2669f`.
+
+B2G-5.2 identity/provenance/completeness and B2G-5.4 snapshot diff are hardened offline contracts. Added B2G-5.5 deterministic batch manifest/idempotency/prepared-commit/recovery in-memory simulation and B2G-5.6 explicit human-review/correction/supersession/withdrawal lifecycle model. Five Python suites ran **37/37 PASS** in Actions run `47571371947`; the complete B2G-4.6 acceptance workflow also passed all steps. Generated-output push succeeded as commit `7a84a2a...`; artifact `15953593006`. The previous non-fast-forward output-push blocker is resolved for this candidate; cross-run reproducibility is still not independently proven.
+
+Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no auth/durable audit/publication integration. 5.1 owner scope direction remains unresolved; 5.3 real transport security is not implemented; 5.7 account-specific zero-cost headroom NOT ESTABLISHED; 5.8 not started. No network fetch, Worker/Cron, live DB/schema/write, secret, deployment, paid resource or billing action. B2G-4 remains accepted sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. See Session 247 report.
