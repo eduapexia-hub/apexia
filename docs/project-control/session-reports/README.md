@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 243)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-243-senior-B2G5-snapshot-diff-engine-prototype.md](SESSION-2026-12-06-243-senior-B2G5-snapshot-diff-engine-prototype.md) | Sole Senior — B2G-5 pure snapshot-diff engine prototype | Adds deterministic offline diff states and adversarial fixtures for baseline, unchanged, changed, first-seen, missing-from-complete, incomplete polls and duplicate/invalid identities. Tests NOT RUN; no persistence or runtime. |
+
 ## New report — 2026-12-06 (Session 242)
 
 | Report | Agent / task | Summary |
