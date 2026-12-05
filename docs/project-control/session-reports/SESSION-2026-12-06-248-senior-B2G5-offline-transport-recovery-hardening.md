@@ -109,3 +109,18 @@ B2G-4 remains owner-accepted SEALED WITH QUALIFICATIONS (all five retained). B2F
 
 ---
 End Session 248.
+
+
+## Session 248 addendum — recovery replay included in the end-to-end slice
+
+A further integration test now injects a crash before batch visibility, verifies no rows are visible while the batch remains PREPARED, recovers the batch, and verifies repeated prepare/commit is idempotent before the explicit review/publication path proceeds.
+
+- Final tested candidate SHA: `656a1a0eda6a5bfb8f35d49150cad5d596974f63`.
+- GitHub Actions run **47573230257** / run 70: **SUCCESS**.
+- Python offline suite: **50/50 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `785a632d10f74b4f75aa9b75e1af5066405f96d4`.
+- Artifact: `15953914632` (1.49 MB), SHA-256 `b49e1f43a370cca83cc10f2f16f24956600fcb92fa74010c6bfca7825b8dacb4`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `785a632d10f74b4f75aa9b75e1af5066405f96d4`.
+
+This is a second successful exact-SHA run, now explicitly exercising crash recovery and idempotent replay inside the identity→snapshot→batch→review vertical slice. It remains entirely offline/in-memory; it does not prove external DB atomicity, concurrency, authentication, transport security or account capacity.
