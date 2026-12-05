@@ -1,3 +1,13 @@
+## D-B2G-017 — Exam-family versus cycle and post-detail relationship presentation (Senior implementation decision, 2026-12-06)
+
+- **Authority:** B2G-4.4 scope/exit gate in the B2G-3/B2G-4 delivery plan.
+- **Exam family:** stages, subjects and post coverage are family-level corpus facts, not cycle dates, eligibility, scheme, results, vacancies or conducting authority. Life Engine links open recorded coverage/source/verification status; no blanket eligibility/current-cycle promise.
+- **Syllabus:** no topic-level entries exist in the 35-row completeness register. Jobs states not published; no topic link is fabricated; B2G-7 owns deeper learning handoff.
+- **Post detail:** Group D is a valid group. Twelve HTTPS URLs are neutral recorded references; missing sources remain explicit. Department/post mapping stays withheld (238 DB edges, zero public relation).
+- **Relationships:** 145 exam-post and 380 authority-post edges are qualified database associations; 59 legacy exam-authority edges remain compatibility-only; zero vacancy-post edges means no vacancy claim.
+- **Boundary:** rendering/tests only; no canonical data, Life rules, syllabus, DB/schema/SQL, secrets, production or main change.
+- **Evidence:** Session 236; Actions run 47559031311 SUCCESS; 6,531 assertions across 383 detail routes. Does not authorize B2G-5; 4.5 and 4.6 remain mandatory.
+
 ## D-B2G-016 — Authority profile provenance and relationship presentation (Senior implementation decision, 2026-12-06)
 
 - **Authority:** B2G-4.3 scope and exit gate in `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`; owner authorized B2G-4.3 after Session 234. This is an implementation decision within that scope, not a new owner approval for data changes.
