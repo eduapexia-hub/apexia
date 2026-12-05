@@ -1387,3 +1387,12 @@ Next: verify run completion and logs; fix/rework if needed; continue offline 5.2
 ### Session 246 Actions follow-up
 
 Run `47570362874` failed in the identity test only: fixture incorrectly expected `FETCH_ERROR` with zero items to raise. The transport-policy and snapshot-diff suites passed; identity's other cases passed. Corrected fixture at commit `8ed6721d0722e1eeaab74f311872a6b7322c3f56` to treat zero-item error/blocked poll as valid incomplete state. New run/result not found at last lookup; identity suite PASS pending. Latest report addendum records exact evidence. Do not claim pass until rerun or independent exact-SHA evidence.
+
+
+## Senior Session 247 — B2G-5 offline contract integration (2026-12-06)
+
+PR #15 remains OPEN/DRAFT/UNMERGED. Tested code/workflow candidate `55f535642b3e2f1a36b3d07e8b1d96417a91d220`; final verified branch head after Actions-generated output commit: `7a84a2a12c317e074977495ec3c86be061c2669f`.
+
+B2G-5.2 identity/provenance/completeness and B2G-5.4 snapshot diff are hardened offline contracts. Added B2G-5.5 deterministic batch manifest/idempotency/prepared-commit/recovery in-memory simulation and B2G-5.6 explicit human-review/correction/supersession/withdrawal lifecycle model. Five Python suites ran **37/37 PASS** in Actions run `47571371947`; the complete B2G-4.6 acceptance workflow also passed all steps. Generated-output push succeeded as commit `7a84a2a...`; artifact `15953593006`. The previous non-fast-forward output-push blocker is resolved for this candidate; cross-run reproducibility is still not independently proven.
+
+Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no auth/durable audit/publication integration. 5.1 owner scope direction remains unresolved; 5.3 real transport security is not implemented; 5.7 account-specific zero-cost headroom NOT ESTABLISHED; 5.8 not started. No network fetch, Worker/Cron, live DB/schema/write, secret, deployment, paid resource or billing action. B2G-4 remains accepted sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. See Session 247 report.
