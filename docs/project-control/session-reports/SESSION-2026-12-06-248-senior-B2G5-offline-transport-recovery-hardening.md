@@ -214,3 +214,24 @@ Added a vertical-slice scenario for a complete EMPTY result from the existing fa
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `45975b7a9a23e85790b32a057e119db218ff76c1`.
 
 The offline vertical slice now distinguishes complete-empty from incomplete and proves that a complete-empty poll is recorded as an empty batch without publishing rows or auto-withdrawing existing notices.
+
+
+## Session 248 addendum — family-reader to poll-state adapter
+
+Added `poll_state_from_family_reader` so only verified M5 family-reader terminal results map to complete poll states:
+- ITEMS requires COMPLETE_BATCH_EMITTED, matching positive integer emitted count, Stage 1 cards and Stage 2 records.
+- EMPTY requires COMPLETE_EMPTY_LISTING, integer zero count and empty Stage 1/Stage 2 arrays.
+- PARTIAL remains PARTIAL; unknown or structurally inconsistent reader results become MALFORMED.
+- Boolean counts are explicitly rejected rather than accepted as integers.
+
+The offline vertical slice now derives poll state from the real family-reader result instead of manually asserting a state. The first run (47575409114) exposed a test fixture-scope NameError; the fixture assertion was moved to the correct test, and a boolean empty-count adversarial case was added.
+
+- Final tested candidate SHA: `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`.
+- Actions run **47575522035** / run 86: **SUCCESS**.
+- Python offline suite: **70/70 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `8d4ed98476423b016ad5b467e5fe315d211b9e6d`.
+- Artifact: `15955278342` (1.49 MB), SHA-256 `b055a64cf992cde03c7acfce343f4631c53b149ac62c426ad54709a1197b6510`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `8d4ed98476423b016ad5b467e5fe315d211b9e6d`.
+
+This keeps complete ITEMS, complete EMPTY, PARTIAL and malformed-reader states distinct before snapshot or batch processing.
