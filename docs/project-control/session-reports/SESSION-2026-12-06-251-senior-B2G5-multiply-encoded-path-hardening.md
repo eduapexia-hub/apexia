@@ -50,3 +50,15 @@ No live network, DNS/socket/HTTP, Worker/Cron, DB/schema/SQL/migration/write, se
 ## Next action
 
 Continue exact-source review for transport edge cases, batch-manifest invariants and vertical-slice integration; add only offline tests. Reconcile the B2G-5 plan/control-centre handover. Do not infer a 5.1 scope amendment or 5.7 account headroom from general engineering approval; obtain the required owner decision/evidence before a B2G-5 seal proposal.
+
+
+## Follow-up — deeper nested encoding boundary
+
+The five-round decoder was further hardened to reject **any residual percent-encoded octet** after the bounded decode loop, closing a deeper nested encoding case beyond the original double-encoded examples. Added a six-layer nested dot-segment regression for both destination URLs and configured path prefixes.
+
+- Follow-up implementation commit: `5d96454b06c3842412fb3fbcbd7510efe1fb7c49`.
+- Follow-up test candidate: `4461fa0609b91992b60b987a867d46db3a01f851`.
+- Actions run `47577387231` / run 97: **75/75 Python tests PASS**; every validation step passed, including route/sitemap and frozen-input checks. Overall workflow **FAILED only at the generated-output push** because the PR branch advanced concurrently during the run. Artifact `15957475265`. No force-push.
+- Therefore run 97 is **not** a full workflow acceptance. Run 95 on `f585de5...` remains the latest complete workflow SUCCESS and generated-output commit `582e198...` remains the latest successful output publication.
+
+The repository/control-centre records now preserve this distinction. A later exact-head acceptance rerun is required after the branch stabilizes; do not claim the failed push was successful.
