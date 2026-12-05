@@ -1,3 +1,11 @@
+## Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+**Disposition: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner explicitly accepted the Session 233 technical pass. Scope closed is B2G-4.2 only. B2G-4.3 is intentionally deferred to a new session/agent.
+
+Evidence remains the successful GitHub Actions run 47552213792 and Session 233 report: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; 65 design tokens / 10 status pairs / minimum contrast 8.45:1; 13,843 links with zero broken/missing fragments; 688 route parity; seven notice fragments; frozen snapshot checks and protected canonical inputs unchanged; diff-check PASS. Jobs then Life generation order was followed.
+
+Qualifications retained: physical Android/browser/keyboard/screen-reader/200% zoom/reflow and live HTTP/unknown-route checks not run; snapshot atomicity NOT_PROVEN_NON_ATOMIC. PR #15 remains OPEN/DRAFT/UNMERGED. No production deploy, merge, DB/data/secrets/billing or paid service.
+
 ## Session 233 — B2G-4.2 GitHub Actions acceptance (2026-12-05)
 
 **Disposition: TECHNICAL PASS — OWNER ACCEPTANCE PENDING; NOT SEALED.**
