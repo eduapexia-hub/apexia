@@ -19,14 +19,11 @@ class SnapshotDiffTests(unittest.TestCase):
                          [("BASELINE_OBSERVED", "a")])
 
     def test_unchanged_changed_added_and_missing_are_distinct(self):
-        result = compare_snapshots("COMPLETE_ITEMS", items(("a", "h1"), ("b", "h2")),
+        result = compare_snapshots("COMPLETE_ITEMS", items(("a", "h1"), ("b", "h2"), ("d", "h5")),
                                    "COMPLETE_ITEMS", items(("a", "h1"), ("b", "h3"), ("c", "h4")))
         self.assertEqual([(e.kind, e.identity) for e in result.events], [
             ("UNCHANGED", "a"), ("CONTENT_CHANGED_CANDIDATE", "b"),
-            ("FIRST_SEEN_CANDIDATE", "c"), ("MISSING_FROM_COMPLETE_SNAPSHOT", "none")
-        ] if False else [
-            ("UNCHANGED", "a"), ("CONTENT_CHANGED_CANDIDATE", "b"),
-            ("FIRST_SEEN_CANDIDATE", "c")
+            ("FIRST_SEEN_CANDIDATE", "c"), ("MISSING_FROM_COMPLETE_SNAPSHOT", "d")
         ])
 
     def test_missing_candidate_only_after_complete_snapshot(self):
