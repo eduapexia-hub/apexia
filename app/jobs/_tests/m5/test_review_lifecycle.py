@@ -77,7 +77,7 @@ class ReviewLifecycleTests(unittest.TestCase):
             move(flow, ReviewState.SUPERSEDED)
         move(flow, ReviewState.SUPERSEDED, evidence_ref="evidence://supersession/1")
         self.assertEqual(flow.state, ReviewState.SUPERSEDED)
-        self.assertEqual(flow.audit_trail()[-1].replacement_id, None)
+        self.assertEqual(flow.audit_trail()[-1].replacement_id, "candidate-2")
 
     def test_rejection_requires_resubmission_path(self):
         flow = lifecycle()
