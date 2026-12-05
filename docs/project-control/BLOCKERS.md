@@ -1468,7 +1468,7 @@ At candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`, found and repaired (1) 
 - **B2G5-B01 Scope hierarchy — OPEN/BLOCKS SCHEDULED RUNTIME:** B2G-0 Worker/Cron proposal conflicts with M5 v2 M6/M7 scheduling boundary; reconcile before runtime.
 - **B2G5-B02 Batch atomicity — OPEN/BLOCKS LIVE PERSISTENCE:** sequential REST requests; no whole-batch transaction/visibility/recovery proof.
 - **B2G5-B03 Secure transport — OPEN/BLOCKS NETWORK RUNTIME:** policy helper lacks actual DNS pinning/peer checks and complete streamed/decompressed transport safeguards.
-- **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** official quotas do not establish owner account/workload headroom.
+- **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** official quotas and a workload formula are documented in B2G-5.7 matrix, but owner account usage/headroom and source-level workload inputs remain unverified.
 - **B2G5-B05 Generated-output push drift — RESOLVED FOR CURRENT ACCEPTANCE:** prior non-fast-forward was superseded by exact-candidate successful runs 47570981167, 47571158454 and 47571371947; generated output commits 271106c..., 9f07f66... and 7a84a2a... were fast-forward pushed. No force-push. Cross-run generated-output determinism remains unproven; retain as a qualification, not an active push blocker.
 Plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. No live resource/DB/schema/write/secret/network/deploy/paid service authorized.
 
@@ -1490,3 +1490,10 @@ PR #15 remains OPEN/DRAFT/UNMERGED. Tested code/workflow candidate `55f535642b3e
 B2G-5.2 identity/provenance/completeness and B2G-5.4 snapshot diff are hardened offline contracts. Added B2G-5.5 deterministic batch manifest/idempotency/prepared-commit/recovery in-memory simulation and B2G-5.6 explicit human-review/correction/supersession/withdrawal lifecycle model. Five Python suites ran **37/37 PASS** in Actions run `47571371947`; the complete B2G-4.6 acceptance workflow also passed all steps. Generated-output push succeeded as commit `7a84a2a...`; artifact `15953593006`. The previous non-fast-forward output-push blocker is resolved for this candidate; cross-run reproducibility is still not independently proven.
 
 Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no auth/durable audit/publication integration. 5.1 owner scope direction remains unresolved; 5.3 real transport security is not implemented; 5.7 account-specific zero-cost headroom NOT ESTABLISHED; 5.8 not started. No network fetch, Worker/Cron, live DB/schema/write, secret, deployment, paid resource or billing action. B2G-4 remains accepted sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. See Session 247 report.
+
+
+### Session 247 — B2G-5.7 published limits reviewed
+
+Official Cloudflare, Supabase and GitHub free-tier documentation has been summarized in `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Published ceilings are documented, including Workers 100,000 requests/day, 10 ms CPU, 50 subrequests/request and five Cron triggers/account; Supabase Free two active projects, 500 MB DB/project, 1 GB storage, 500,000 Edge Function invocations and inactivity pausing; and GitHub Actions public/private allowance distinctions.
+
+**B2G-5.7 remains BLOCKED / NOT ESTABLISHED.** These are published limits, not the user's account usage/headroom. Source polling frequency, pagination, retries, capture bytes, retention, actual project usage, shared quotas and applicable Supabase egress meter remain unverified. No account access, usage query, billing/setting change, provisioning, network poll or runtime action.
