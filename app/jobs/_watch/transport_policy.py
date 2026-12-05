@@ -56,9 +56,17 @@ class SourcePolicy:
             raise PolicyError("source policy requires path scope")
         prefixes = tuple(self.path_prefixes)
         for prefix in prefixes:
-            if (not isinstance(prefix, str) or not prefix.startswith("/")
-                    or "\\" in prefix
-                    or any(part in (".", "..") for part in unquote(prefix).split("/"))):
+            if not isinstance(prefix, str) or not prefix.startswith("/") or "\\" in prefix:
+                raise PolicyError("path prefixes must be absolute and traversal-free")
+            decoded_prefix = prefix
+            for _ in range(5):
+                next_prefix = unquote(decoded_prefix)
+                if next_prefix == decoded_prefix:
+                    break
+                decoded_prefix = next_prefix
+            if ("\\" in decoded_prefix
+                    or any(part in (".", "..") for part in decoded_prefix.split("/"))
+                    or re.search(r"%(?:2f|5c)", decoded_prefix, re.IGNORECASE)):
                 raise PolicyError("path prefixes must be absolute and traversal-free")
         if (isinstance(self.max_body_bytes, bool) or not isinstance(self.max_body_bytes, int)
                 or self.max_body_bytes <= 0 or isinstance(self.max_redirects, bool)
@@ -101,10 +109,17 @@ def validate_destination(url: str, policy: SourcePolicy) -> str:
     if port not in (None, 443):
         raise PolicyError("nonstandard port prohibited")
     path = parsed.path or "/"
-    decoded_path = unquote(path)
-    if (re.search(r"%(?:2f|5c)", path, re.IGNORECASE)
-            or "\\" in decoded_path
-            or any(part in (".", "..") for part in decoded_path.split("/"))):
+    # Decode repeatedly to catch double-/multi-encoded separators and dot segments.
+    # A single unquote is insufficient when an upstream proxy/framework decodes again.
+    decoded_path = path
+    for _ in range(5):
+        next_path = unquote(decoded_path)
+        if next_path == decoded_path:
+            break
+        decoded_path = next_path
+    if ("\\" in decoded_path
+            or any(part in (".", "..") for part in decoded_path.split("/"))
+            or re.search(r"%(?:2f|5c)", decoded_path, re.IGNORECASE)):
         raise PolicyError("encoded separator or path traversal prohibited")
     if not any(path == prefix or path.startswith(prefix.rstrip("/") + "/")
                or (prefix.endswith("/") and path.startswith(prefix))
