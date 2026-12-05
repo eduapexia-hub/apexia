@@ -154,6 +154,37 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
         self.assertEqual(flow.original_revision_hash, new_hash)
 
+    def test_complete_empty_family_reader_result_is_an_explicit_empty_batch(self):
+        source = source_identity("registry:authority-empty", "jobs.example.org")
+        listing_url = "https://jobs.example.org/career/list"
+        capture_record = build_capture_record(
+            listing_url, 200, {"Content-Type": "text/html"}, b"<html>no notices</html>",
+            captured_at="2026-12-06T00:10:00Z",
+        )
+        empty_result = build_cards(
+            {
+                "state": "EMPTY",
+                "listing_url": listing_url,
+                "items": [],
+                "pagination_complete": True,
+            },
+            authority_slug="authority-empty",
+            host="jobs.example.org",
+            capture=capture_record,
+            origin="fixture",
+            reader_family="table",
+        )
+        self.assertEqual(empty_result["state"], "EMPTY")
+        self.assertEqual(empty_result["reason_code"], "COMPLETE_EMPTY_LISTING")
+        self.assertEqual(validate_poll(PollState.COMPLETE_EMPTY, 0), PollState.COMPLETE_EMPTY)
+        manifest, records = build_batch_manifest(
+            source.value, "poll:empty:2026-12-06T00:10:00Z", "COMPLETE_EMPTY", [],
+        )
+        ledger = InMemoryBatchLedger()
+        self.assertEqual(ledger.prepare(manifest, records), BatchState.PREPARED)
+        self.assertEqual(ledger.commit(manifest.batch_id), BatchState.COMMITTED)
+        self.assertEqual(ledger.visible_records(source.value), ())
+
     def test_incomplete_poll_cannot_generate_events_or_a_batch(self):
         source = source_identity("registry:authority-a", "jobs.example.org")
         item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
