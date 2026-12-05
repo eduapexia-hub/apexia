@@ -1373,3 +1373,12 @@ Canonical detailed plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
 
 Dependencies and exit gates are in the plan. No live network fetch, DB/schema/write, secret, Worker/Cron, deployment or paid service authorized.
 Session 244 Actions run 47567825180 Python 3.12 offline suites PASS; validation through Jobs/Life generation, route/link/frozen-input/diff checks succeeded. Overall workflow failed only final generated-output push non-fast-forward; artifact 15953091620. Three Life output files differed in runner; remote outputs untouched. Do not force push; reconcile head/build date. PR #15 OPEN/DRAFT/UNMERGED, verified head cdd92e5439d471f525b8b439a3c65d03d48a6fa6. Immediate next: B2G-5.1 scope memo + offline 5.2/5.4 refinement.
+
+
+## Senior Session 246 — B2G-5.1 scope reconciliation and offline identity contract (2026-12-06)
+
+Verified PR #15 OPEN/DRAFT/UNMERGED at bootstrap head `0e5fbad348f026791a2a4e8c3784d2fb4b9d8123`; branch remains `senior/b2g-1-data-foundation-2026-12-01`. M5 v2 explicitly puts scheduling/Worker/Cron in M6/M7; B2G-0 Tier 1 runtime is proposal-only and disallows runtime resource changes under its adoption. Scope memo: `docs/b2g/B2G-5.1_SCOPE_HIERARCHY_RECONCILIATION_2026-12-06.md`. Recommendation is offline contract/prototype/readiness work under G5 pending owner direction; no scope amendment or runtime authorization inferred. B2G-5.1 remains IN PROGRESS / runtime BLOCKED.
+
+Added offline `app/jobs/_watch/identity_contract.py` and `app/jobs/_tests/m5/test_identity_contract.py`: deterministic source/item/capture identity, conservative URL normalization, explicit provisional fallback quality, revision hashing and poll-completeness validation. Updated `.github/workflows/b2g42-acceptance.yml` to include identity suite alongside transport policy and snapshot diff. Actions run `47570362874` (run 45) observed QUEUED for commit `f8609902b8a68af2c56fcd67ae545345ac712430`; identity suite PASS is NOT YET CONFIRMED. Report: Session 246.
+
+Next: verify run completion and logs; fix/rework if needed; continue offline 5.2/5.4 contract integration and failure-injection recovery design. Do not force-push or reconcile Session 244 generated output without current-head/build-date evidence. No live network/Worker/Cron/DB/schema/write/secret/deploy/paid resource. B2G-4 remains owner-accepted sealed with five qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started.
