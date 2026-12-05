@@ -1385,3 +1385,12 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Transport threat model: `docs/b2g/B2G-5.3_SOURCE_TRANSPORT_THREAT_MODEL_2026-12-06.md`.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-06-248-senior-B2G5-offline-transport-recovery-hardening.md`.
 - No network/DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secrets, deployment, billing or paid resources. 5.1/5.7 remain blocked; 5.3 policy-only; 5.5/5.6 simulations; 5.8 broader integration open.
+
+
+### Session 248 addendum — recovery replay vertical slice
+
+- Candidate SHA `656a1a0eda6a5bfb8f35d49150cad5d596974f63`; Actions run `47573230257` / run 70 **SUCCESS**.
+- **50/50 Python tests**, full B2G-4.6 acceptance workflow PASS; generated output push `785a632d10f74b4f75aa9b75e1af5066405f96d4`.
+- Artifact `15953914632`, SHA-256 `b49e1f43a370cca83cc10f2f16f24956600fcb92fa74010c6bfca7825b8dacb4`.
+- Offline vertical slice now includes injected pre-visibility crash, PREPARED invisibility, recovery, idempotent prepare/commit, then human review/publication.
+- No network/DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secrets, deployment, billing or paid resources.
