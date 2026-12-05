@@ -1,5 +1,6 @@
 // B2G-4.3 — authority identity, source and contact presentation.
 // Pure rendering helpers for the existing static authority-profile routes.
+// Origin, URL presence and evidence provenance are intentionally separate dimensions.
 import { esc } from "./composites.mjs";
 
 const ORIGIN_LABEL = {
