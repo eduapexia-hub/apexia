@@ -1,3 +1,11 @@
+## Current project checkpoint — Senior Session 239 (2026-12-06)
+
+- **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS by explicit owner decision in Session 239; all five limitations retained: no physical Android/browser test; no manual keyboard/screen-reader test; no 200% zoom/reflow test; no live HTTP/Cloudflare preview validation; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+- **B2G-5:** IN PROGRESS — Watchdog Tier 1 architecture/security/zero-cost feasibility review only. No Worker, cron, Supabase resource/schema/write, secret, deployment or paid service authorised.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED.
+- **PR #15:** OPEN / DRAFT / UNMERGED; live head at Session 239 bootstrap bd7310510663e51278aa9db4fdc4e5eb013ecf61.
+- **Report:** [Session 239](session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md).
+
 ## Current project checkpoint — Senior Session 238 (2026-12-06)
 
 - **B2G-4.2:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.
