@@ -2,25 +2,26 @@
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
-**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; latest generated-output commit at verification `45975b7a9a23e85790b32a057e119db218ff76c1`. Verify live PR head before next edit.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`; latest generated-output commit at verification `8d4ed98476423b016ad5b467e5fe315d211b9e6d`. Verify live PR head before next edit.  
 **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
 
 | Gate | Current disposition |
 |---|---|
 | 5.1 Scope/architecture | IN PROGRESS; owner direction unresolved; runtime BLOCKED |
-| 5.2 Identity/provenance/completeness | Offline contract implemented; adapts existing M5 capture record; combined acceptance PASS |
+| 5.2 Identity/provenance/completeness | Offline contract implemented; adapts existing M5 capture record; family-reader terminal states map fail-closed to poll completeness |
 | 5.3 Secure transport | Offline URL/redirect policy hardened + threat model; no actual transport; NOT PRODUCTION SAFE |
 | 5.4 Snapshot diff | Hardened offline prototype; incomplete fail-closed; missing candidate only |
 | 5.5 Batch manifest/recovery | In-memory model; tamper checks, defensive reads, interruption recovery/replay and 32-worker same-process concurrency tests PASS; DB atomicity NOT PROVEN |
 | 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; capture-linked approval references; no auth/storage/publishing integration |
 | 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
-| 5.8 End-to-end integration | Reuses M5 source_capture, family_reader and Stage 1/Stage 2; complete ITEMS and COMPLETE_EMPTY paths tested; incomplete pagination/polls fail closed; crash recovery/idempotent replay and capture-linked review evidence tested; 70-test exact-SHA acceptance PASS; broader integration/seal open |
+| 5.8 End-to-end integration | Reuses M5 source_capture, family_reader and Stage 1/Stage 2; ITEMS/EMPTY/PARTIAL/MALFORMED mapped distinctly; incomplete pagination/polls fail closed; crash recovery/replay and capture-linked review evidence tested; 70-test exact-SHA acceptance PASS; broader integration/seal open |
 
-**Latest combined acceptance:** GitHub Actions run `47575104888` (run 81) SUCCESS on tested SHA `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; 70/70 offline Python tests (including same-process concurrency, source_capture and family_reader suites) and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `45975b7a9a23e85790b32a057e119db218ff76c1`; artifact `15955183555`. Eight successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016, 47574165059, 47574501264, 47574816241, 47575104888) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
+**Latest combined acceptance:** GitHub Actions run `47575522035` (run 86) SUCCESS on tested SHA `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`; 70/70 offline Python tests (including same-process concurrency, source_capture and family_reader suites) and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `8d4ed98476423b016ad5b467e5fe315d211b9e6d`; artifact `15955278342`. Nine successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016, 47574165059, 47574501264, 47574816241, 47575104888, 47575522035) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
 
 **Safety:** $0 budget; no paid services/billing/payment method/paid compute. No source network polling, DNS/socket/HTTP, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Continue offline-only. Owner scope direction, live transaction proof, real transport security and account headroom are separate blockers.
 
 ---
+
 
 
 
