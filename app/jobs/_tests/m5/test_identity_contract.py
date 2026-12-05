@@ -6,7 +6,7 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
 from identity_contract import (
     IdentityError, PollState, canonical_source_url, source_identity,
-    item_identity, revision_hash, capture_identity, validate_poll,
+    item_identity, revision_hash, capture_identity, capture_identity_from_record, validate_poll,
 )
 
 
@@ -77,6 +77,19 @@ class IdentityContractTests(unittest.TestCase):
                                              "2026-12-06T00:00:00Z", "sha1"))
         self.assertNotEqual(a, b)
         self.assertNotEqual(a, c)
+
+    def test_capture_identity_adapts_existing_m5_source_capture_record(self):
+        record = {
+            "requested_url": "https://a.example/list",
+            "captured_at": "2026-12-06T00:00:00Z",
+            "body_sha256": "a" * 64,
+        }
+        expected = capture_identity("src", record["requested_url"],
+                                    record["captured_at"], record["body_sha256"])
+        self.assertEqual(capture_identity_from_record("src", record), expected)
+        for invalid in ({}, {**record, "body_sha256": "not-a-sha256"}):
+            with self.subTest(invalid=invalid), self.assertRaises(IdentityError):
+                capture_identity_from_record("src", invalid)
 
     def test_complete_and_incomplete_poll_contract(self):
         self.assertEqual(validate_poll(PollState.COMPLETE_ITEMS, 2), PollState.COMPLETE_ITEMS)
