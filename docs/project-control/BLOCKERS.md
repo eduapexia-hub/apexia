@@ -1,3 +1,16 @@
+# Current B2G-5 blockers — Session 247
+
+- **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** M5 v2 places Worker/Cron scheduling in M6/M7; B2G-0 Tier 1 runtime remains a proposal. Owner scope direction unresolved.
+- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** offline in-memory manifest/recovery model passes, but existing sequential REST adapter has no whole-batch transaction/visibility proof. No live DB/schema/write.
+- **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** policy prototype and tests pass, but no actual connection-bound DNS pinning/peer validation/streamed transport enforcement.
+- **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier matrix exists; owner account usage/headroom and source workload inputs remain unknown.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR CURRENT ACCEPTANCE:** Actions runs 47570981167, 47571158454 and 47571371947 fast-forward-pushed generated output commits; no force-push. Cross-run determinism remains unproven.
+- **B2G5-B06 Durable review/publication integration — OPEN:** offline state machine passes; auth, durable audit and publication UI/API remain unimplemented.
+
+Latest combined evidence: Actions run 47571371947 SUCCESS; 37/37 Python tests; full B2G-4.6 acceptance job PASS; generated output commit 7a84a2a12c317e074977495ec3c86be061c2669f. PR #15 remains OPEN/DRAFT/UNMERGED. No network polling, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
+
+---
+
 ## Session 241 — additional B2G-5 design blockers (2026-12-06)
 
 Exact-source review further confirms: (1) current capture origin validation accepts HTTP and does not resolve/reject private/link-local/loopback/metadata IPs or prevent DNS rebinding; (2) same-origin redirects do not prove safe destination IP; (3) discovery and REST reader network safety depends on injected fetcher; (4) some fetcher tuple forms omit redirect evidence; (5) persistence success responses are unbounded and service-role destination is not pinned to an approved project; (6) process-local pacing is not a global per-host rate limit. A shared transport boundary and offline adversarial tests are prerequisites before runtime.
