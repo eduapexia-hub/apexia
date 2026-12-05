@@ -1415,3 +1415,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 58/58 Python tests, including existing source_capture suite; full B2G-4.6 workflow PASS; generated output `8dc0a816cee3807a6032c1314fe3d9f30891956d`.
 - Artifact `15954994251`, SHA-256 `18e403f782791a7e76c2057fbecf90b6216d1c7ba0946f503881bd18fda10161`.
 - Offline vertical slice adapts M5 source_capture record, builds/verifies Stage 1, derives Stage 2, and uses the Stage 1 revision hash for snapshot/batch identity.
+
+
+### Session 248 addendum — existing M5 family-reader gate reuse
+- Exact candidate `1a81b4507cf524015fb9d85248b63d22ae34f941`; Actions run `47574501264` / run 78 SUCCESS.
+- 68/68 Python tests including existing source_capture and family_reader suites; full B2G-4.6 workflow PASS; generated output `a67066350231f79dd71fd87a6be5814c872c3fcd`.
+- Artifact `15955079694`, SHA-256 `a002496fcb0507c4bc44e6046d9ce3d608972b445d8148c3fff7d8c90adca6fc`.
+- Offline vertical slice invokes family_reader.build_cards; complete pagination emits verified Stage 1/Stage 2, incomplete pagination emits no cards.
