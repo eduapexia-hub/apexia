@@ -72,6 +72,7 @@ class ReviewLifecycle:
         self.state = ReviewState.DISCOVERED
         self.events = []
         self.pending_revision_hash = None
+        self.pending_replacement_id = None
         self.last_approval_event = None
 
     def transition(self, target, *, actor, reason, occurred_at,
@@ -96,8 +97,15 @@ class ReviewLifecycle:
         if target == ReviewState.SUPERSESSION_REVIEW:
             if not isinstance(replacement_id, str) or not replacement_id.strip():
                 raise ReviewError("supersession review requires a replacement candidate ID")
+            self.pending_replacement_id = replacement_id.strip()
+        elif target == ReviewState.SUPERSEDED:
+            if not self.pending_replacement_id:
+                raise ReviewError("supersession completion requires a reviewed replacement candidate")
+            if replacement_id is not None and replacement_id != self.pending_replacement_id:
+                raise ReviewError("replacement candidate does not match the reviewed supersession")
+            replacement_id = self.pending_replacement_id
         elif replacement_id is not None:
-            raise ReviewError("replacement_id is only valid for supersession review")
+            raise ReviewError("replacement_id is only valid for supersession review/completion")
         if target in (ReviewState.APPROVED, ReviewState.CORRECTION_APPROVED,
                       ReviewState.WITHDRAWN, ReviewState.SUPERSEDED):
             if not isinstance(evidence_ref, str) or not evidence_ref.strip():
@@ -123,7 +131,16 @@ class ReviewLifecycle:
             if event.from_state == ReviewState.CORRECTION_APPROVED.value:
                 self.original_revision_hash = self.pending_revision_hash
                 self.pending_revision_hash = None
-        if target in (ReviewState.REJECTED, ReviewState.WITHDRAWN, ReviewState.SUPERSEDED):
+        if target == ReviewState.REJECTED:
+            if event.from_state == ReviewState.CORRECTION_REVIEW.value:
+                self.pending_revision_hash = None
+            if event.from_state == ReviewState.SUPERSESSION_REVIEW.value:
+                self.pending_replacement_id = None
+            self.last_approval_event = None
+        if target == ReviewState.SUPERSEDED:
+            self.pending_replacement_id = None
+            self.last_approval_event = None
+        if target == ReviewState.WITHDRAWN:
             self.last_approval_event = None
         return event
 
