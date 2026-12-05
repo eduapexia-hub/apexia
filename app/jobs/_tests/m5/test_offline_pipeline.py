@@ -65,7 +65,11 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual(review.state, ReviewState.DISCOVERED)
         transition(review, ReviewState.READY_FOR_REVIEW, actor="submitter-1")
         transition(review, ReviewState.IN_REVIEW, actor="reviewer-1")
-        transition(review, ReviewState.APPROVED, evidence_ref="evidence://fixture/approval")
+        approval_event = transition(
+            review, ReviewState.APPROVED,
+            evidence_ref=f"evidence://capture/{capture_id}",
+        )
+        self.assertEqual(approval_event.evidence_ref, f"evidence://capture/{capture_id}")
         self.assertEqual(review.state, ReviewState.APPROVED)
         transition(review, ReviewState.PUBLISHED, actor="publisher-1")
         self.assertEqual(review.state, ReviewState.PUBLISHED)
@@ -103,7 +107,15 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         transition(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/old")
         transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
         transition(flow, ReviewState.CORRECTION_REVIEW, revision_hash=new_hash)
-        transition(flow, ReviewState.CORRECTION_APPROVED, evidence_ref="evidence://approval/correction")
+        correction_capture = capture_identity(
+            source.value, "https://jobs.example.org/career/list",
+            "2026-12-06T00:05:00Z", "c" * 64,
+        )
+        correction_event = transition(
+            flow, ReviewState.CORRECTION_APPROVED,
+            evidence_ref=f"evidence://capture/{correction_capture}",
+        )
+        self.assertEqual(correction_event.evidence_ref, f"evidence://capture/{correction_capture}")
         transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
         self.assertEqual(flow.original_revision_hash, new_hash)
 
