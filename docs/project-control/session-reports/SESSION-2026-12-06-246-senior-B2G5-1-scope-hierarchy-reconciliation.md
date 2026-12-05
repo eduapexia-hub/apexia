@@ -1,0 +1,40 @@
+# Senior Session 246 — B2G-5.1 scope hierarchy reconciliation (2026-12-06)
+
+**Role:** Sole Senior Project Controller / Developer  
+**Task:** Resume after Session 245; verify repository continuity, reconcile B2G-5.1 scope and architecture boundary, record findings.
+
+## Bootstrap
+
+Read Library `ApexJobMasterGPT.md` in full and followed its senior operating loop. Recovered Session 245 report, B2G-5 delivery plan, current state, roadmap/control records, B2G-5 architecture review, B2G-0 adoption/reconciliation, M5 v2 baseline, persistence proposal and decision history.
+
+Verified live PR #15 metadata: OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head branch `senior/b2g-1-data-foundation-2026-12-01`; starting head `0e5fbad348f026791a2a4e8c3784d2fb4b9d8123`. Session 245 commit and its eight-gate plan/control-centre diff were retrieved from GitHub and confirmed.
+
+## Findings
+
+- M5 v2 baseline says M5 is the reader workstream and expressly places scheduling/runtime/Worker/Cron outside M5 in M6/M7; older M5 Worker/Cron wording is marked superseded.
+- B2G-0 adopts the Jobs product blueprint and describes Tier 1 Worker/Cron + diff + append-only store + publication gate as a proposal; it also prohibits runtime/resources/schema/write changes under B2G-0 and requires mapping existing watcher/persistence first.
+- M5 Stage 1/2 persistence approval is isolated validation-project scope only; it does not authorize production schema/write or scheduling/lifecycle/publication.
+- Existing `app/jobs/_watch/` includes contract, capture, family reader, discovery, table/WordPress/custom readers, capture probes and persistence. Reuse is required; no duplicate reader stack.
+- `persistence.py` sequentially issues REST requests; per-key readback/retry does not prove atomic whole-poll persistence. Existing source capture safeguards are uneven; policy helper is not actual connection-bound transport or production SSRF defense.
+- Free-tier published quotas and account-specific workload headroom remain NOT ESTABLISHED. No account provisioning or billing verification was done.
+
+## Change
+
+Created `docs/b2g/B2G-5.1_SCOPE_HIERARCHY_RECONCILIATION_2026-12-06.md`, detailing authority hierarchy, source inventory, safe interim scope, proposed dependency interpretation, and the unresolved owner choice. Linked it in `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
+
+**Recommendation:** keep B2G-5 under M5 offline/design/contracts/prototypes only; scheduled Worker/Cron remains M6/M7 unless the owner explicitly amends the scope hierarchy. This is a recommendation, not owner approval or runtime authorization. B2G-5.1 remains IN PROGRESS / runtime BLOCKED pending direction. Continue safe offline B2G-5.2/5.4 work.
+
+## Tests and limitations
+
+No tests, runtime, network fetching, Worker/Cron, DB/schema/write, secrets, deployment, Actions dispatch, paid resource or billing action was performed in this session. No claims of test PASS or runtime acceptance. Session 244 Actions run 47567825180 remains historical evidence: offline Python tests and checks through generated output passed; final push failed non-fast-forward; three Life output files differed in runner; remote generated output unchanged. Do not force-push; reconcile before any rerun/push.
+
+## Status and boundaries
+
+B2G-4 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, all five qualifications retained. B2G-5 IN PROGRESS. B2F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED. G6/M6 not started. PR #15 remains OPEN/DRAFT/UNMERGED at bootstrap. No main/production/canonical data/DB/schema/secret/deploy/merge mutation.
+
+## Next action
+
+Proceed with offline B2G-5.2 stable identity/provenance/poll-completeness contract and adversarial fixtures, plus 5.4 integration refinement. Keep runtime blocked until scope, security, atomicity and zero-cost gates are resolved and any necessary owner approval recorded. Reconcile Session 244 generated-output drift before workflow rerun/push.
+
+---
+End Session 246.
