@@ -40,7 +40,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: B2G-5 offline transport and snapshot-diff policy tests
-        run: python -m unittest app.jobs._tests.m5.test_transport_policy app.jobs._tests.m5.test_snapshot_diff -v
+        run: python -m unittest app.jobs._tests.m5.test_transport_policy app.jobs._tests.m5.test_snapshot_diff app.jobs._tests.m5.test_identity_contract -v
       - name: Install locked dependencies
         run: npm ci
       - name: Syntax checks
