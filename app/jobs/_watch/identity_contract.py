@@ -44,6 +44,12 @@ def _canonical_host(host: str) -> str:
     raw = host.strip()
     if any(ch in raw for ch in "/?#@") or "://" in raw:
         raise IdentityError("official host must be a hostname or IP literal only")
+    # urlsplit treats bare IPv6 colons as a port delimiter; recognize IP literals first.
+    try:
+        address = ipaddress.ip_address(raw.strip("[]"))
+        return f"[{address.compressed}]" if address.version == 6 else address.compressed
+    except ValueError:
+        pass
     try:
         parsed = urlsplit("//" + raw)
         hostname = parsed.hostname
@@ -55,21 +61,17 @@ def _canonical_host(host: str) -> str:
         raise IdentityError("malformed official host")
     hostname = hostname.rstrip(".").lower()
     try:
-        address = ipaddress.ip_address(hostname)
-        return f"[{address.compressed}]" if address.version == 6 else address.compressed
-    except ValueError:
-        try:
-            ascii_host = hostname.encode("idna").decode("ascii")
-        except UnicodeError as exc:
-            raise IdentityError("invalid internationalized hostname") from exc
-        labels = ascii_host.split(".")
-        if (not ascii_host or len(ascii_host) > 253
-                or any(not label or len(label) > 63
-                       or label.startswith("-") or label.endswith("-")
-                       or not all(ch.isalnum() or ch == "-" for ch in label)
-                       for label in labels)):
-            raise IdentityError("invalid DNS hostname")
-        return ascii_host
+        ascii_host = hostname.encode("idna").decode("ascii")
+    except UnicodeError as exc:
+        raise IdentityError("invalid internationalized hostname") from exc
+    labels = ascii_host.split(".")
+    if (not ascii_host or len(ascii_host) > 253
+            or any(not label or len(label) > 63
+                   or label.startswith("-") or label.endswith("-")
+                   or not all(ch.isalnum() or ch == "-" for ch in label)
+                   for label in labels)):
+        raise IdentityError("invalid DNS hostname")
+    return ascii_host
 
 
 def canonical_source_url(url: str) -> str:
