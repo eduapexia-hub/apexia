@@ -63,8 +63,8 @@ class ReviewLifecycle:
 
     def __init__(self, candidate_id, source_id, item_id, revision_hash):
         values = (candidate_id, source_id, item_id, revision_hash)
-        if not all(isinstance(value, str) and value.strip() for value in values):
-            raise ReviewError("candidate, source, item and revision identity are required")
+        if not all(isinstance(value, str) and value.strip() == value for value in values):
+            raise ReviewError("candidate, source, item and revision identity are required and canonical")
         self.candidate_id = candidate_id
         self.source_id = source_id
         self.item_id = item_id
@@ -86,6 +86,15 @@ class ReviewLifecycle:
         if not all(isinstance(value, str) and value.strip()
                    for value in (actor, reason, occurred_at)):
             raise ReviewError("actor, reason and timestamp are mandatory for every transition")
+        try:
+            parsed_time = datetime.fromisoformat(occurred_at.strip().replace("Z", "+00:00"))
+        except ValueError as exc:
+            raise ReviewError("occurred_at must be an ISO-8601 timestamp") from exc
+        if parsed_time.tzinfo is None or parsed_time.utcoffset() is None:
+            raise ReviewError("occurred_at must include an explicit timezone")
+        if evidence_ref is not None and (
+                not isinstance(evidence_ref, str) or not evidence_ref.strip()):
+            raise ReviewError("evidence_ref must be a nonempty string when supplied")
         if target == ReviewState.CORRECTION_REVIEW:
             if not isinstance(revision_hash, str) or not revision_hash.strip():
                 raise ReviewError("correction review requires the proposed revision hash")
