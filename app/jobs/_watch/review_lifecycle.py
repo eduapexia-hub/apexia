@@ -5,6 +5,7 @@ Every transition is explicit and carries actor, reason, timestamp and relevant e
 """
 from dataclasses import dataclass
 from enum import Enum
+from datetime import datetime
 
 
 class ReviewError(ValueError):
@@ -63,7 +64,7 @@ class ReviewLifecycle:
 
     def __init__(self, candidate_id, source_id, item_id, revision_hash):
         values = (candidate_id, source_id, item_id, revision_hash)
-        if not all(isinstance(value, str) and value.strip() == value for value in values):
+        if not all(isinstance(value, str) and value.strip() and value.strip() == value for value in values):
             raise ReviewError("candidate, source, item and revision identity are required and canonical")
         self.candidate_id = candidate_id
         self.source_id = source_id
