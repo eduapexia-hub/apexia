@@ -2,7 +2,7 @@
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
-**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `1a81b4507cf524015fb9d85248b63d22ae34f941`; latest generated-output commit at verification `a67066350231f79dd71fd87a6be5814c872c3fcd`. Verify live PR head before next edit.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `21550c7bba8f33f6f34f15b39afe77f56828eab8`; latest generated-output commit at verification `2e0eaf5003c706de0ec9993dee89c314702ee41d`. Verify live PR head before next edit.  
 **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
 
 | Gate | Current disposition |
@@ -11,16 +11,17 @@
 | 5.2 Identity/provenance/completeness | Offline contract implemented; adapts existing M5 capture record; combined acceptance PASS |
 | 5.3 Secure transport | Offline URL/redirect policy hardened + threat model; no actual transport; NOT PRODUCTION SAFE |
 | 5.4 Snapshot diff | Hardened offline prototype; incomplete fail-closed; missing candidate only |
-| 5.5 Batch manifest/recovery | In-memory model; metadata tamper, defensive reads, interruption recovery and replay tests PASS; DB atomicity NOT PROVEN |
+| 5.5 Batch manifest/recovery | In-memory model; tamper checks, defensive reads, interruption recovery/replay and 32-worker same-process concurrency tests PASS; DB atomicity NOT PROVEN |
 | 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; capture-linked approval references; no auth/storage/publishing integration |
 | 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
-| 5.8 End-to-end integration | Reuses existing M5 source_capture, family_reader and Stage 1/Stage 2; complete-pagination emits verified cards, incomplete pagination emits none; includes capture-linked review evidence and crash recovery/idempotent replay; 68-test exact-SHA acceptance PASS; broader integration/seal open |
+| 5.8 End-to-end integration | Reuses existing M5 source_capture, family_reader and Stage 1/Stage 2; complete pagination emits verified cards, incomplete pagination emits none; capture-linked review evidence and crash recovery/idempotent replay; 69-test exact-SHA acceptance PASS; broader integration/seal open |
 
-**Latest combined acceptance:** GitHub Actions run `47574501264` (run 78) SUCCESS on tested SHA `1a81b4507cf524015fb9d85248b63d22ae34f941`; 68/68 offline Python tests (including existing source_capture and family_reader suites) and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `a67066350231f79dd71fd87a6be5814c872c3fcd`; artifact `15955079694`. Six successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016, 47574165059, 47574501264) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
+**Latest combined acceptance:** GitHub Actions run `47574816241` (run 80) SUCCESS on tested SHA `21550c7bba8f33f6f34f15b39afe77f56828eab8`; 69/69 offline Python tests (including same-process concurrency, source_capture and family_reader suites) and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `2e0eaf5003c706de0ec9993dee89c314702ee41d`; artifact `15955298730`. Seven successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016, 47574165059, 47574501264, 47574816241) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
 
 **Safety:** $0 budget; no paid services/billing/payment method/paid compute. No source network polling, DNS/socket/HTTP, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Continue offline-only. Owner scope direction, live transaction proof, real transport security and account headroom are separate blockers.
 
 ---
+
 
 
 
