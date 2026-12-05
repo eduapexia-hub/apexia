@@ -169,3 +169,18 @@ The B2G-5 identity helper now adapts the existing M5 source-capture record shape
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `8dc0a816cee3807a6032c1314fe3d9f30891956d`.
 
 This improves reuse of the existing M5 source-capture and Stage 1/Stage 2 contract rather than creating a parallel capture/card format. It remains an offline fixture; no actual source request, persistence, DB transaction, reviewer authorization or public publication occurred.
+
+
+## Session 248 addendum — existing M5 family-reader publication gate integration
+
+The offline vertical slice now invokes the existing `family_reader.build_cards` publication gate rather than constructing Stage 1/Stage 2 directly. The fixture asserts a complete, paginated reader result emits one verified Stage 1 card and Stage 2 enrichment; a result with incomplete pagination remains PARTIAL and emits no cards. The workflow now includes the existing `test_family_reader` regression suite as well as `test_source_capture`.
+
+- Final tested candidate SHA: `1a81b4507cf524015fb9d85248b63d22ae34f941`.
+- Actions run **47574501264** / run 78: **SUCCESS**.
+- Python offline suite: **68/68 PASS** (transport, diff, identity, batch, review, pipeline, existing source_capture and family_reader suites).
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `a67066350231f79dd71fd87a6be5814c872c3fcd`.
+- Artifact: `15955079694` (1.49 MB), SHA-256 `a002496fcb0507c4bc44e6046d9ce3d608972b445d8148c3fff7d8c90adca6fc`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `a67066350231f79dd71fd87a6be5814c872c3fcd`.
+
+This confirms the B2G-5 offline model is reusing the existing M5 family-reader gate and its completeness rule. It does not establish scheduled transport, durable persistence, authentication or publication API integration.
