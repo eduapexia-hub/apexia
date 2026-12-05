@@ -766,3 +766,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md](SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md) | Sole Senior — B2G-5.1 scope hierarchy reconciliation | Verifies Session 245/live PR continuity, maps M5 v2 vs B2G-0 Worker/Cron scope conflict and existing watcher/persistence components; adds offline identity/provenance/poll contract and fixtures plus workflow coverage. Actions run 47570362874 failed one identity-test expectation (`FETCH_ERROR`/zero items correctly valid incomplete state); fixture corrected at `8ed6721d0722e1eeaab74f311872a6b7322c3f56`, rerun result pending. Runtime remains blocked. |
+
+
+## New report — 2026-12-06 (Session 247)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-247-senior-B2G5-offline-contract-integration.md](SESSION-2026-12-06-247-senior-B2G5-offline-contract-integration.md) | Sole Senior — B2G-5 offline contract integration | Hardens identity/provenance and snapshot-diff semantics; adds offline batch manifest/recovery and human review lifecycle prototypes. Actions run 47571371947: 37/37 Python tests and full B2G-4.6 acceptance workflow PASS; generated-output commit 7a84a2a. Runtime/DB/Worker-Cron remain blocked. |
