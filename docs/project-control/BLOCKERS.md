@@ -1469,7 +1469,7 @@ At candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`, found and repaired (1) 
 - **B2G5-B02 Batch atomicity — OPEN/BLOCKS LIVE PERSISTENCE:** sequential REST requests; no whole-batch transaction/visibility/recovery proof.
 - **B2G5-B03 Secure transport — OPEN/BLOCKS NETWORK RUNTIME:** policy helper lacks actual DNS pinning/peer checks and complete streamed/decompressed transport safeguards.
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** official quotas do not establish owner account/workload headroom.
-- **B2G5-B05 Generated-output drift — OPEN/BLOCKS SAFE PUSH:** Actions run 47567825180 final push non-fast-forward; three Life files differed in runner; reconcile head/build date/determinism, never force push.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR CURRENT ACCEPTANCE:** prior non-fast-forward was superseded by exact-candidate successful runs 47570981167, 47571158454 and 47571371947; generated output commits 271106c..., 9f07f66... and 7a84a2a... were fast-forward pushed. No force-push. Cross-run generated-output determinism remains unproven; retain as a qualification, not an active push blocker.
 Plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. No live resource/DB/schema/write/secret/network/deploy/paid service authorized.
 
 
@@ -1481,3 +1481,12 @@ B2G-5.1 scope conflict remains unresolved at owner-decision level: M5 v2 says sc
 ### Session 246 offline test fixture correction
 
 Actions run `47570362874` failed one identity test because it expected a zero-item `FETCH_ERROR` poll to raise. Contract correctly permits zero items for an incomplete/error state; the poll remains non-complete and cannot imply no notices. Test corrected at `8ed6721d0722e1eeaab74f311872a6b7322c3f56`. Re-run exact candidate; test PASS pending. No application/runtime defect confirmed from this failure.
+
+
+## Senior Session 247 — B2G-5 offline contract integration (2026-12-06)
+
+PR #15 remains OPEN/DRAFT/UNMERGED. Tested code/workflow candidate `55f535642b3e2f1a36b3d07e8b1d96417a91d220`; final verified branch head after Actions-generated output commit: `7a84a2a12c317e074977495ec3c86be061c2669f`.
+
+B2G-5.2 identity/provenance/completeness and B2G-5.4 snapshot diff are hardened offline contracts. Added B2G-5.5 deterministic batch manifest/idempotency/prepared-commit/recovery in-memory simulation and B2G-5.6 explicit human-review/correction/supersession/withdrawal lifecycle model. Five Python suites ran **37/37 PASS** in Actions run `47571371947`; the complete B2G-4.6 acceptance workflow also passed all steps. Generated-output push succeeded as commit `7a84a2a...`; artifact `15953593006`. The previous non-fast-forward output-push blocker is resolved for this candidate; cross-run reproducibility is still not independently proven.
+
+Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no auth/durable audit/publication integration. 5.1 owner scope direction remains unresolved; 5.3 real transport security is not implemented; 5.7 account-specific zero-cost headroom NOT ESTABLISHED; 5.8 not started. No network fetch, Worker/Cron, live DB/schema/write, secret, deployment, paid resource or billing action. B2G-4 remains accepted sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. See Session 247 report.
