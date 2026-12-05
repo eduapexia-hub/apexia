@@ -834,3 +834,7 @@ Actions run 47575898265 on candidate e632c80 completed SUCCESS with 73/73 Python
 
 ### Session 248 addendum — correction revision canonicalization
 Actions run 47576342976 on candidate bd2a5da completed SUCCESS with 74/74 Python tests and full B2G-4.6 acceptance PASS; generated output commit c54a75d. Noncanonical correction revision hashes are rejected without mutating the published candidate. See Session 248 report.
+
+
+### Session 248 addendum — review revision binding
+Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python tests and full B2G-4.6 acceptance PASS; generated output commit 02bba01. Approval/correction/publication audit events now bind exact revision hashes. See Session 248 report.
