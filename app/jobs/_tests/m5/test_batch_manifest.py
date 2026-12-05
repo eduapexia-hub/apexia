@@ -2,6 +2,7 @@
 import pathlib
 import sys
 import unittest
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
@@ -109,6 +110,20 @@ class BatchManifestTests(unittest.TestCase):
         visible = ledger.visible_records()
         visible[0]["title"] = "mutated by caller"
         self.assertNotEqual(ledger.visible_records()[0].get("title"), "mutated by caller")
+
+    def test_concurrent_same_process_prepare_commit_replay_is_idempotent(self):
+        manifest, records = build_batch_manifest("source-a", "poll-concurrent", "COMPLETE_ITEMS", rows())
+        ledger = InMemoryBatchLedger()
+
+        def prepare_and_commit(_):
+            ledger.prepare(manifest, records)
+            return ledger.commit(manifest.batch_id)
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            results = list(pool.map(prepare_and_commit, range(32)))
+        self.assertEqual(results, [BatchState.COMMITTED] * 32)
+        self.assertEqual(ledger.batch_state(manifest.batch_id), BatchState.COMMITTED)
+        self.assertEqual(len(ledger.visible_records()), 2)
 
     def test_empty_complete_poll_is_an_idempotent_batch_record(self):
         manifest, records = build_batch_manifest("source-a", "poll-empty", "COMPLETE_EMPTY", [])
