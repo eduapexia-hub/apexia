@@ -1,16 +1,17 @@
 # Current B2G-5 blockers — Session 248
 
 - **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** M5 v2 places Worker/Cron scheduling in M6/M7; B2G-0 Tier 1 runtime remains a proposal. Owner scope direction unresolved.
-- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** hardened in-memory manifest/recovery model and 50-test acceptance pass, but no DB transaction, durable journal, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
+- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** in-memory manifest/recovery and crash-replay model pass; no DB transaction, durable journal, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
 - **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** offline URL/path/redirect/DNS-answer policy hardened and threat model documented; no HTTP client, DNS resolution, socket pinning, peer validation, streamed caps, timeout, robots or rate enforcement.
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier matrix exists; owner account usage/headroom and source workload inputs remain unknown.
-- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUN 47572825137:** final exact-SHA run fast-forward-pushed generated output commit b583a8c6a5e20ba7c35223ad2a2dad555f170d88; no force-push. Cross-run generated-output determinism remains unproven.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUNS 47572825137 AND 47573230257:** both exact-SHA runs fast-forward-pushed generated output commits b583a8c... and 785a632...; no force-push. Two successful runs are useful evidence but do not prove indefinite cross-run determinism.
 - **B2G5-B06 Durable review/publication integration — OPEN:** in-memory state machine has timezone-aware audit input validation; authentication, reviewer permissions, durable audit and publication UI/API remain unimplemented.
-- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice covers identity, complete snapshot, batch commit, human approval, correction review, incomplete-poll fail-closed and missing candidate not auto-withdrawal. No production integration.
+- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice covers identity, complete snapshot, prepared batch, crash recovery, idempotent replay, human approval, correction review, incomplete-poll fail-closed and missing candidate not auto-withdrawal. No production integration.
 
-Latest combined evidence: Actions run **47572825137** SUCCESS on tested SHA **30747f7ecdb753b28ff7d0a393a1c6a6fea4b120**; **50/50 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **b583a8c6a5e20ba7c35223ad2a2dad555f170d88**; artifact **15954822626**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
+Latest combined evidence: Actions run **47573230257** SUCCESS on tested SHA **656a1a0eda6a5bfb8f35d49150cad5d596974f63**; **50/50 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **785a632d10f74b4f75aa9b75e1af5066405f96d4**; artifact **15953914632**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
 
 ---
+
 
 
 ## Session 241 — additional B2G-5 design blockers (2026-12-06)
