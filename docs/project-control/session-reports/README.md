@@ -818,3 +818,7 @@ Actions run 47575522035 on candidate 83073c2 completed SUCCESS with 70/70 Python
 
 ### Session 248 addendum — existing M5 persistence failure characterization
 Actions run 47575898265 on candidate e632c80 completed SUCCESS with 73/73 Python tests and full B2G-4.6 acceptance PASS; generated output commit d6cf8c6. Fake-REST failure injection documents sequential Stage 1/Stage 2 partial-write risk and idempotent retry. See B2G-5.5 analysis and Session 248 report.
+
+
+### Session 248 addendum — correction revision canonicalization
+Actions run 47576342976 on candidate bd2a5da completed SUCCESS with 74/74 Python tests and full B2G-4.6 acceptance PASS; generated output commit c54a75d. Noncanonical correction revision hashes are rejected without mutating the published candidate. See Session 248 report.
