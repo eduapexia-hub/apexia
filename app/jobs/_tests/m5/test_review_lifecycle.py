@@ -1,0 +1,106 @@
+"""Adversarial tests for the offline B2G-5.6 human-review lifecycle contract."""
+import pathlib
+import sys
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
+from review_lifecycle import ReviewError, ReviewLifecycle, ReviewState
+
+
+def lifecycle():
+    return ReviewLifecycle("candidate-1", "source-1", "item-1", "revision-a")
+
+
+def move(flow, target, **kwargs):
+    defaults = {"actor": "reviewer-1", "reason": "evidence reviewed",
+                "occurred_at": "2026-12-06T00:00:00Z"}
+    defaults.update(kwargs)
+    return flow.transition(target, **defaults)
+
+
+def approve_for_publish(flow):
+    move(flow, ReviewState.READY_FOR_REVIEW)
+    move(flow, ReviewState.IN_REVIEW)
+    move(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/1")
+
+
+class ReviewLifecycleTests(unittest.TestCase):
+    def test_publication_requires_explicit_review_and_approval(self):
+        flow = lifecycle()
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.PUBLISHED)
+        approve_for_publish(flow)
+        self.assertEqual(flow.state, ReviewState.APPROVED)
+        move(flow, ReviewState.PUBLISHED, actor="publisher-1", reason="publish approved revision")
+        self.assertEqual(flow.state, ReviewState.PUBLISHED)
+        self.assertEqual(len(flow.audit_trail()), 4)
+
+    def test_missing_actor_reason_or_timestamp_rejected(self):
+        flow = lifecycle()
+        for kwargs in ({"actor": "", "reason": "ok", "occurred_at": "t"},
+                       {"actor": "r", "reason": " ", "occurred_at": "t"},
+                       {"actor": "r", "reason": "ok", "occurred_at": ""}):
+            with self.subTest(kwargs=kwargs), self.assertRaises(ReviewError):
+                move(flow, ReviewState.READY_FOR_REVIEW, **kwargs)
+
+    def test_invalid_transition_and_terminal_reopen_rejected(self):
+        flow = lifecycle()
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.PUBLISHED)
+        approve_for_publish(flow)
+        move(flow, ReviewState.PUBLISHED)
+        move(flow, ReviewState.WITHDRAWAL_REVIEW, reason="source withdrawal candidate")
+        move(flow, ReviewState.WITHDRAWN, evidence_ref="evidence://withdrawal/1")
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.READY_FOR_REVIEW)
+
+    def test_correction_requires_new_revision_and_human_approval(self):
+        flow = lifecycle()
+        approve_for_publish(flow)
+        move(flow, ReviewState.PUBLISHED)
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.CORRECTION_REVIEW)
+        move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-b")
+        move(flow, ReviewState.CORRECTION_APPROVED, evidence_ref="evidence://correction/1")
+        move(flow, ReviewState.PUBLISHED, reason="publish reviewed correction")
+        self.assertEqual(flow.original_revision_hash, "revision-b")
+        self.assertEqual(flow.state, ReviewState.PUBLISHED)
+
+    def test_supersession_requires_replacement_and_evidence(self):
+        flow = lifecycle()
+        approve_for_publish(flow)
+        move(flow, ReviewState.PUBLISHED)
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.SUPERSESSION_REVIEW)
+        move(flow, ReviewState.SUPERSESSION_REVIEW, replacement_id="candidate-2")
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.SUPERSEDED)
+        move(flow, ReviewState.SUPERSEDED, evidence_ref="evidence://supersession/1")
+        self.assertEqual(flow.state, ReviewState.SUPERSEDED)
+        self.assertEqual(flow.audit_trail()[-1].replacement_id, None)
+
+    def test_rejection_requires_resubmission_path(self):
+        flow = lifecycle()
+        move(flow, ReviewState.READY_FOR_REVIEW)
+        move(flow, ReviewState.IN_REVIEW)
+        move(flow, ReviewState.REJECTED, reason="identity evidence insufficient")
+        self.assertEqual(flow.state, ReviewState.REJECTED)
+        move(flow, ReviewState.READY_FOR_REVIEW, reason="additional evidence added")
+        self.assertEqual(flow.state, ReviewState.READY_FOR_REVIEW)
+
+    def test_correction_rejection_does_not_replace_published_revision(self):
+        flow = lifecycle()
+        approve_for_publish(flow)
+        move(flow, ReviewState.PUBLISHED)
+        move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-b")
+        move(flow, ReviewState.REJECTED, reason="correction unsupported")
+        self.assertEqual(flow.original_revision_hash, "revision-a")
+        self.assertEqual(flow.state, ReviewState.REJECTED)
+
+    def test_candidate_identity_is_required(self):
+        with self.assertRaises(ReviewError):
+            ReviewLifecycle("", "source-1", "item-1", "revision-a")
+
+
+if __name__ == "__main__":
+    unittest.main()
