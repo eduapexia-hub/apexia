@@ -1,3 +1,9 @@
+## Senior Session 244 — B2G-5 exact-candidate test integration (2026-12-06)
+
+Repository records confirm B2G-4.6 technical PASS and overall B2G-4 owner-accepted/sealed with qualifications (Sessions 238–239); no 4.6 reopen. Added Python unittest step for `app.jobs._tests.m5.test_transport_policy` and `test_snapshot_diff` to existing `.github/workflows/b2g42-acceptance.yml`. Commit `18ef99a4ecf3e3d895815214880e0ac9aaa04358`. Actions run lookup for push event returned empty; tests NOT CONFIRMED RUN / NOT PASS. Session report: `docs/project-control/session-reports/SESSION-2026-12-06-244-senior-B2G5-exact-candidate-test-integration.md`.
+
+Next: recheck Actions and inspect Python step logs; if absent, owner-run exact unittest command or dispatch workflow; fix failures, then continue source identity and transactional batch/recovery. Scope conflict and free-tier feasibility still unresolved; live runtime blocked. B2G-4 sealed with qualifications; B2F G-11 deferred/open/not sealed.
+
 ## Senior Session 243 — B2G-5 pure snapshot-diff prototype (2026-12-06)
 
 Added `app/jobs/_watch/snapshot_diff.py` and `app/jobs/_tests/m5/test_snapshot_diff.py` for deterministic complete-snapshot comparison. It emits baseline/unchanged/changed/first-seen/missing-from-complete candidates; incomplete current polls produce no item events; duplicate/invalid identity and complete-state inconsistencies fail closed. Tests NOT RUN. Session report indexed: `docs/project-control/session-reports/SESSION-2026-12-06-243-senior-B2G5-snapshot-diff-engine-prototype.md`.
