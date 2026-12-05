@@ -1382,3 +1382,8 @@ Verified PR #15 OPEN/DRAFT/UNMERGED at bootstrap head `0e5fbad348f026791a2a4e8c3
 Added offline `app/jobs/_watch/identity_contract.py` and `app/jobs/_tests/m5/test_identity_contract.py`: deterministic source/item/capture identity, conservative URL normalization, explicit provisional fallback quality, revision hashing and poll-completeness validation. Updated `.github/workflows/b2g42-acceptance.yml` to include identity suite alongside transport policy and snapshot diff. Actions run `47570362874` (run 45) observed QUEUED for commit `f8609902b8a68af2c56fcd67ae545345ac712430`; identity suite PASS is NOT YET CONFIRMED. Report: Session 246.
 
 Next: verify run completion and logs; fix/rework if needed; continue offline 5.2/5.4 contract integration and failure-injection recovery design. Do not force-push or reconcile Session 244 generated output without current-head/build-date evidence. No live network/Worker/Cron/DB/schema/write/secret/deploy/paid resource. B2G-4 remains owner-accepted sealed with five qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started.
+
+
+### Session 246 Actions follow-up
+
+Run `47570362874` failed in the identity test only: fixture incorrectly expected `FETCH_ERROR` with zero items to raise. The transport-policy and snapshot-diff suites passed; identity's other cases passed. Corrected fixture at commit `8ed6721d0722e1eeaab74f311872a6b7322c3f56` to treat zero-item error/blocked poll as valid incomplete state. New run/result not found at last lookup; identity suite PASS pending. Latest report addendum records exact evidence. Do not claim pass until rerun or independent exact-SHA evidence.
