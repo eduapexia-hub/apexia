@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 238)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md](SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md) | Sole Senior — B2G-4.6 cross-route integration and qualified acceptance | Adds the exact-candidate integration gate; 7,727 assertions across 658 detail routes, 662 search results and 732 sitemap paths; full regressions, Jobs/Life generation, route/link/frozen-input checks passed. Manual accessibility/HTTP and snapshot-atomicity qualifications remain; overall B2G-4 awaits explicit owner acceptance. |
+
 ## New report — 2026-12-06 (Session 237)
 
 | Report | Agent / task | Summary |
