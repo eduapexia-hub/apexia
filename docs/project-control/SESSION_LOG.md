@@ -1489,3 +1489,7 @@ Start PR #15 head after Session 247 control records; PR OPEN/DRAFT/UNMERGED. Har
 ### Session 248 addendum — recovery replay exact acceptance
 
 Added crash-before-visibility and idempotent recovery/replay to the end-to-end offline vertical slice. Actions run **47573230257** on candidate SHA **656a1a0eda6a5bfb8f35d49150cad5d596974f63** completed **SUCCESS**: 50/50 Python tests and all B2G-4.6 acceptance steps PASS; generated output fast-forward pushed at **785a632d10f74b4f75aa9b75e1af5066405f96d4**; artifact **15953914632**. PR #15 remains OPEN/DRAFT/UNMERGED. See Session 248 report.
+
+
+### Session 248 addendum — capture provenance vertical slice
+Added source-scoped capture identity and poll completeness validation to the offline identity→snapshot→batch→review pipeline. Actions run **47573556142** on candidate SHA **bb6b9e8b157adfeb1e19a43fe1272a6886c3560c** completed SUCCESS: 50/50 Python tests and all full B2G-4.6 acceptance steps PASS; generated output pushed at **e185fbc946b15e3c19ebc19649c72fd98a29b82d**; artifact **15954968070**. PR #15 remains OPEN/DRAFT/UNMERGED.
