@@ -53,10 +53,6 @@ jobs:
         run: npm run test:b2g2-components
       - name: B2G-2 shared layout regressions
         run: npm run test:b2g2-layout
-      - name: B2G-2 domain regressions
-        run: npm run test:b2g2-domain
-      - name: B2G-2 accessibility and responsive contracts
-        run: npm run test:b2g2-accessibility
       - name: Life Engine unit regressions
         run: node --test app/jobs/life/_tests/engine.test.mjs
       - name: Verify frozen snapshot before generation
@@ -67,6 +63,10 @@ jobs:
           set -euo pipefail
           node app/jobs/_gen/build.mjs
           node app/jobs/life/_gen/build-life.mjs
+      - name: B2G-2 domain regressions against generated output
+        run: npm run test:b2g2-domain
+      - name: B2G-2 accessibility and responsive contracts against generated output
+        run: npm run test:b2g2-accessibility
       - name: Vacancy detail and feed regressions on generated output
         run: |
           node --test app/jobs/_tests/m4/vacancy_detail.test.mjs
