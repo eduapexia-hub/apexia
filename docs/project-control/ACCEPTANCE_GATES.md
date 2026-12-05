@@ -3,17 +3,18 @@
 | Gate | Status | Evidence / limitation |
 |---|---|---|
 | 5.1 Scope/architecture | IN PROGRESS; runtime BLOCKED | M5 v2 Worker/Cron M6/M7 boundary vs B2G-0 proposal; owner direction unresolved |
-| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47575104888, 70/70 combined Python tests; capture adapter consumes existing M5 source_capture record |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47575522035, 70/70 combined Python tests; source_capture adapter and family-reader terminal-state mapping |
 | 5.3 Secure transport | POLICY HARDENED; NOT PRODUCTION SAFE | IDNA/host/path/redirect/DNS-answer/response metadata checks and threat model; no actual DNS, socket, peer pinning or HTTP client |
 | 5.4 Snapshot diff | OFFLINE CONTRACT PASS | Incomplete fail-closed; missing candidate only; unknown prior states rejected |
 | 5.5 Batch manifest/recovery | OFFLINE MODEL PASS | Metadata tamper checks, defensive reads, injected interruption/recovery, idempotent replay and 32-worker same-process serialization; in-memory only; DB atomicity NOT PROVEN |
 | 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | ISO-8601 timezone-aware audit timestamps, typed evidence and capture-linked reference assertions; no auth, durable evidence/audit or publication integration |
 | 5.7 Zero-cost feasibility | DOCUMENTARY BASELINE; ACCOUNT HEADROOM NOT ESTABLISHED | Official published quotas recorded; actual account usage and source workload unknown |
-| 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION OPEN | Existing source_capture + family_reader + Stage 1/2 → identity/poll/capture → complete ITEMS/EMPTY snapshot → batch prepare/crash/recovery/replay → capture-linked review; incomplete pagination fails closed; no runtime |
+| 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION OPEN | Existing source_capture + family_reader + Stage 1/2 → identity/poll/capture → ITEMS/EMPTY/PARTIAL/MALFORMED → snapshot → batch prepare/crash/recovery/replay → capture-linked review; no runtime |
 
-Actions run **47575104888** (run 81) on tested candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`: **SUCCESS**; **70/70 Python tests** including existing source_capture/family_reader and same-process concurrency tests, and all full B2G-4.6 acceptance steps PASS; generated output commit `45975b7a9a23e85790b32a057e119db218ff76c1`; artifact `15955183555`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
+Actions run **47575522035** (run 86) on tested candidate `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`: **SUCCESS**; **70/70 Python tests** including existing source_capture/family_reader and same-process concurrency tests, and all full B2G-4.6 acceptance steps PASS; generated output commit `8d4ed98476423b016ad5b467e5fe315d211b9e6d`; artifact `15955278342`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
 
 ---
+
 
 
 
