@@ -1501,3 +1501,7 @@ Review approval and correction-approval events now reference the deterministic c
 
 ### Session 248 addendum — reuse M5 source capture and Stage 1/2
 Added capture_identity_from_record adapter for existing M5 source_capture metadata; vertical slice now builds/verifies a Stage 1 card and derives Stage 2 using existing M5 contract functions. Added existing source_capture tests to acceptance workflow. Actions run **47574165059** on candidate **2a8a9102b11c5487e8b3c9dcaa0133410e756105** completed SUCCESS: 58/58 Python tests and full B2G-4.6 acceptance PASS; generated output **8dc0a816cee3807a6032c1314fe3d9f30891956d**; artifact **15954994251**. Offline only.
+
+
+### Session 248 addendum — reuse existing family-reader publication gate
+The offline vertical slice now invokes existing family_reader.build_cards; complete pagination emits verified Stage 1/Stage 2 and incomplete pagination remains PARTIAL with zero cards. Added existing test_family_reader suite alongside test_source_capture in the workflow. Actions run **47574501264** on candidate **1a81b4507cf524015fb9d85248b63d22ae34f941** completed SUCCESS: 68/68 Python tests and full B2G-4.6 acceptance PASS; generated output **a67066350231f79dd71fd87a6be5814c872c3fcd**; artifact **15955079694**. No network or persistence.
