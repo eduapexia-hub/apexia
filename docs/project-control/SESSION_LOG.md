@@ -1517,3 +1517,7 @@ Added an offline complete EMPTY result through existing family_reader.build_card
 
 ### Session 248 addendum — family-reader poll completeness adapter
 Added poll_state_from_family_reader to map verified M5 reader outputs to COMPLETE_ITEMS/COMPLETE_EMPTY, preserve PARTIAL and reject malformed/unknown output including bool counts. First run 47575409114 caught a misplaced test fixture assertion; fixed before final acceptance. Actions run **47575522035** on candidate **83073c2edb2c0ac3f232d8fff245c4eb31d699f7** completed SUCCESS: 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output **8d4ed98476423b016ad5b467e5fe315d211b9e6d**; artifact **15955278342**.
+
+
+### Session 248 addendum — existing M5 persister partial-write simulation
+Added fake-REST tests around M5SupabasePersister. Failure after the first Stage 2 insert leaves both Stage 1 rows and one Stage 2 row stored; replay completes remaining Stage 2 row idempotently. PARTIAL/malformed input rejected before writes; COMPLETE_EMPTY is a no-op without durable poll marker. Actions run **47575898265** on candidate **e632c808bde641c1e61bf0665cb7aa883ddc3294** completed SUCCESS: 73/73 Python tests and full B2G-4.6 acceptance PASS; generated output **d6cf8c68e28c52abba916a1cbddc505a4af3c5dd**; artifact **15955618233**. See B2G-5.5 failure analysis; no network/DB/schema/write.
