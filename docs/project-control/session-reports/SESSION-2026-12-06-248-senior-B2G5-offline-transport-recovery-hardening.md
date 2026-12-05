@@ -271,3 +271,24 @@ The review lifecycle now rejects proposed correction revision hashes with leadin
 - Generated output fast-forward push: `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
 - Artifact: `15956323104` (1.49 MB), SHA-256 `70eef3a7a5e1bdbf90875549301b549cc94d6801f5058d52a895fa8e0a2e3505`.
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `c54a75d2e24695ee2259aa27ac07db66407e5fcb`.
+
+
+## Session 248 addendum — approval/publication audit bound to exact revision
+
+Review lifecycle events now carry the exact revision hash they approve or publish:
+- Initial APPROVED and PUBLISHED events bind to the original revision.
+- CORRECTION_REVIEW and CORRECTION_APPROVED bind to the proposed revision.
+- Correction PUBLISHED must match the pending approved revision.
+- Rejection of a correction records the rejected proposed revision while leaving the previously published revision unchanged.
+
+Tests assert initial and correction approval/publication revision bindings, and canonical correction hash validation.
+
+- Final tested candidate SHA: `71990f4227372f33162af0111cc81643931798d8`.
+- Actions run **47576704621** / run 93: **SUCCESS**.
+- Python offline suite: **75/75 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`.
+- Artifact: `15956239275` (1.49 MB), SHA-256 `ccafb9297a345cff3b07f3eb46a21b398cf56f4454d27756185114f6c3a8878d`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`.
+
+The in-memory audit now binds human decisions to the exact revision hash, but it still does not authenticate the actor or persist the audit/evidence object.
