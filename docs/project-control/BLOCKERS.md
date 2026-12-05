@@ -1471,3 +1471,8 @@ At candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`, found and repaired (1) 
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** official quotas do not establish owner account/workload headroom.
 - **B2G5-B05 Generated-output drift — OPEN/BLOCKS SAFE PUSH:** Actions run 47567825180 final push non-fast-forward; three Life files differed in runner; reconcile head/build date/determinism, never force push.
 Plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. No live resource/DB/schema/write/secret/network/deploy/paid service authorized.
+
+
+## Session 246 — scope boundary and new offline contract test status
+
+B2G-5.1 scope conflict remains unresolved at owner-decision level: M5 v2 says scheduling/Worker/Cron belong to M6/M7; B2G-0 presents Tier 1 runtime as a proposal. Scope memo recommends offline contract/prototype work under G5 and no scheduled runtime until explicit scope direction. No runtime authorization inferred. New identity contract suite was added to workflow; Actions run 47570362874 was QUEUED at last check, so test result is pending. Existing B2G5-B02 atomicity, B03 real transport security, B04 owner account/workload headroom and B05 generated-output drift blockers remain open.
