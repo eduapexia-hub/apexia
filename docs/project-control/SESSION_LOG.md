@@ -1505,3 +1505,7 @@ Added capture_identity_from_record adapter for existing M5 source_capture metada
 
 ### Session 248 addendum — reuse existing family-reader publication gate
 The offline vertical slice now invokes existing family_reader.build_cards; complete pagination emits verified Stage 1/Stage 2 and incomplete pagination remains PARTIAL with zero cards. Added existing test_family_reader suite alongside test_source_capture in the workflow. Actions run **47574501264** on candidate **1a81b4507cf524015fb9d85248b63d22ae34f941** completed SUCCESS: 68/68 Python tests and full B2G-4.6 acceptance PASS; generated output **a67066350231f79dd71fd87a6be5814c872c3fcd**; artifact **15955079694**. No network or persistence.
+
+
+### Session 248 addendum — in-memory batch concurrency
+Added an RLock around in-memory batch ledger prepare/commit/recover/read operations and a 32-worker same-process replay test. Actions run **47574816241** on candidate **21550c7bba8f33f6f34f15b39afe77f56828eab8** completed SUCCESS: 69/69 Python tests and full B2G-4.6 acceptance PASS; generated output **2e0eaf5003c706de0ec9993dee89c314702ee41d**; artifact **15955298730**. This is not distributed or DB concurrency evidence.
