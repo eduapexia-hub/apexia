@@ -1429,3 +1429,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 69/69 Python tests; full B2G-4.6 workflow PASS; generated output `2e0eaf5003c706de0ec9993dee89c314702ee41d`.
 - Artifact `15955298730`, SHA-256 `06a6029b2a0a79a39ff249e4d36da34538e9305ed5431d242d5d98333b1cea7a`.
 - In-memory ledger serializes operations under RLock; 32-worker same-process prepare/commit replay converges to one committed batch. Not a distributed lock or DB concurrency proof.
+
+
+### Session 248 addendum — complete-empty reader/batch path
+- Exact candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; Actions run `47575104888` / run 81 SUCCESS.
+- 70/70 Python tests; full B2G-4.6 workflow PASS; generated output `45975b7a9a23e85790b32a057e119db218ff76c1`.
+- Artifact `15955183555`, SHA-256 `2510de783cb942ed0bcfb7ab7c9aeec11ec9d19141682c9a9bf433bb1cd7326f`.
+- Existing family_reader COMPLETE_EMPTY_LISTING now passes through explicit COMPLETE_EMPTY poll validation and an empty committed manifest with no item rows; incomplete polls remain distinct and cannot infer withdrawal.
