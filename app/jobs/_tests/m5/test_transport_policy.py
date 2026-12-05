@@ -65,7 +65,8 @@ class TransportPolicyTests(unittest.TestCase):
                          "bad host.example", "https://jobs.example.org"):
             with self.subTest(hostname=hostname), self.assertRaises(PolicyError):
                 SourcePolicy("source", hostname, ("/career/",))
-        for prefix in ("/career/../admin", "/career/%2e%2e/admin", "career/"):
+        for prefix in ("/career/../admin", "/career/%2e%2e/admin",
+                       "/career/%252e%252e/admin", "/career%252f..%252fadmin", "career/"):
             with self.subTest(prefix=prefix), self.assertRaises(PolicyError):
                 SourcePolicy("source", "jobs.example.org", (prefix,))
 
@@ -76,6 +77,9 @@ class TransportPolicyTests(unittest.TestCase):
             "https://jobs.example.org/career%2f..%2fadmin",
             "https://jobs.example.org\\\\@evil.example/career/list",
             "https://jobs.example.org/career/list%5c..%5cadmin",
+            "https://jobs.example.org/career/%252e%252e/admin",
+            "https://jobs.example.org/career%252f..%252fadmin",
+            "https://jobs.example.org/career/list%255c..%255cadmin",
             "https://jobs.example.org:443/career/list#fragment",
         ):
             with self.subTest(url=url), self.assertRaises(PolicyError):
