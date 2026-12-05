@@ -1,3 +1,10 @@
+## Session 239 — owner acceptance and B2G-5 architecture bootstrap
+
+- Owner decision: overall B2G-4 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; five limitations enumerated in D-B2G-018 and Session 239 report.
+- B2G-4.6 inherited technical evidence: Session 238, Actions run 47562112030, artifact 15950122459, SHA-256 `48fb5c86743c7f60aba6a071d5ce77f20c9b4629ea4c85de229333bc9250b85a`; 7,727 assertions, 688 route parity, 13,843 links zero broken, ten frozen hashes unchanged. Not rerun this session.
+- B2G-5 source review: `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md`; `app/jobs/_watch/contract.py`, `family_reader.py`, `source_capture.py`, `persistence.py`, `reader_table.py`, `discovery.py`, `reader_table.py`; `app/jobs/_tests/m5/test_source_capture.py`. Source inspection only; no runtime/production proof.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md`.
+
 ## Session 238 — B2G-4.6 cross-route integration evidence (2026-12-06)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md`.
