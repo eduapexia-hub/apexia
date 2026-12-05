@@ -60,7 +60,7 @@ export function renderAuthorityIdentity({ authority = {}, evidenceUrl = null } =
   return `<section class="jb-note" aria-labelledby="authority-record-heading">
   <h2 id="authority-record-heading">Identity and website record</h2>
   <dl class="jb-facts">
-    <dt>Identity origin</dt><dd>${esc(origin)}</dd>
+    <dt>Record origin</dt><dd>${esc(origin)}</dd>
     <dt>Corpus designation</dt><dd>${designation}</dd>
     <dt>Website host in record</dt><dd>${hostValue}</dd>
     <dt>Website/source URL</dt><dd>${sourceValue}</dd>
