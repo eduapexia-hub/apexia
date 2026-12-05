@@ -183,3 +183,8 @@ Extended the repeated-decoding guard to reject any residual percent-encoded octe
 - Actions run **47577387231** / run 97: Python **75/75 PASS**; all validation steps passed; overall workflow **FAILED only at generated-output push** due concurrent branch advancement. Artifact `15957475265`.
 - No force-push; run 95 remains the latest full workflow SUCCESS.
 
+
+
+### Session 251 final stabilized exact-head acceptance
+
+After the control-record updates stopped racing with the generated-output push, exact candidate `92b051bbbcbf2899dad7fd1a9c46be78b06568a5` completed Actions run **47577660903** / run 98 **SUCCESS**: **75/75 Python tests**, full B2G-4.6 acceptance workflow PASS, and generated-output push PASS. Generated output `dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f`; artifact `15956966989`. This candidate includes the six-layer nested-encoding traversal regression. The earlier run 97 non-fast-forward push failure remains recorded as superseded; no force-push was used.
