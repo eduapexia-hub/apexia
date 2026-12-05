@@ -1,3 +1,9 @@
+## Session 241 — additional B2G-5 design blockers (2026-12-06)
+
+Exact-source review further confirms: (1) current capture origin validation accepts HTTP and does not resolve/reject private/link-local/loopback/metadata IPs or prevent DNS rebinding; (2) same-origin redirects do not prove safe destination IP; (3) discovery and REST reader network safety depends on injected fetcher; (4) some fetcher tuple forms omit redirect evidence; (5) persistence success responses are unbounded and service-role destination is not pinned to an approved project; (6) process-local pacing is not a global per-host rate limit. A shared transport boundary and offline adversarial tests are prerequisites before runtime.
+
+Snapshot lifecycle must keep incomplete/blocked/unrecognised/error polls from creating disappearance events. Batch persistence requires transaction/commit visibility and crash/retry recovery. See Session 241 and architecture review.
+
 ## Session 240 — B2G-5 runtime implementation blockers (2026-12-06)
 
 B2G-5 remains design-only. Runtime implementation is blocked by:
