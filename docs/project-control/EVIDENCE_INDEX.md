@@ -1394,3 +1394,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Artifact `15953914632`, SHA-256 `b49e1f43a370cca83cc10f2f16f24956600fcb92fa74010c6bfca7825b8dacb4`.
 - Offline vertical slice now includes injected pre-visibility crash, PREPARED invisibility, recovery, idempotent prepare/commit, then human review/publication.
 - No network/DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secrets, deployment, billing or paid resources.
+
+
+### Session 248 addendum — capture provenance integration
+- Exact candidate `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`; Actions run `47573556142` / run 71 SUCCESS.
+- 50/50 Python tests; full B2G-4.6 workflow PASS; generated output `e185fbc946b15e3c19ebc19649c72fd98a29b82d`.
+- Artifact `15954968070`, SHA-256 `6379549d6d46881c7a6d29b33120972c1f99c6a0ce3e55a105cb7ab029b89118`.
+- Offline pipeline now includes deterministic capture identity and poll-state validation; incomplete FETCH_ERROR with item count is rejected.
