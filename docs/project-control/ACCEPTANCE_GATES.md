@@ -1,3 +1,18 @@
+## Session 238 — B2G-4.6 cross-route integration technical pass (2026-12-06)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-4.6 cross-route integration | **TECHNICAL PASS WITH QUALIFICATIONS — OWNER ACCEPTANCE PENDING** | Actions run 47562112030 (run #35) SUCCESS on source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current head `71008b781c8cf5ff33c050db32268fd39a07b303`; 7,727 assertions across 658 detail routes, 662 search results and 732 sitemap paths |
+| Hub/search/detail/back navigation | **PASS** | Canonical authority/exam/post/vacancy routes, five search kinds, seven notice fragments, shelf return links and canonical metadata verified |
+| Sitemap and relations | **PASS** | 688 expected/generated/sitemap routes; seven notice fragments; explicit relation endpoints resolve without promoting legacy exam-authority strings |
+| Existing regression suite | **PASS** | B2G-4.2 10; B2G-4.3 2,419; B2G-4.4 6,531; B2G-4.5 4,640; 124 Node tests + 33 M2B; Life 58; domain/accessibility, vacancy/feed, link and route checks |
+| Frozen inputs | **PASS** | Ten snapshot manifest hashes before/after; protected canonical inputs unchanged; `git diff --check` PASS |
+| Manual browser/device/HTTP and snapshot atomicity | **QUALIFIED / NOT PROVEN** | No physical Android/browser, manual keyboard/screen-reader, 200% zoom/reflow, live HTTP/unknown-route or Cloudflare preview; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC` |
+
+Artifact: `b2g46-cross-route-integration-acceptance`, ID `15950122459`, SHA-256 `48fb5c86743c7f60aba6a071d5ce77f20c9b4629ea4c85de229333bc9250b85a`. Full report: `docs/project-control/session-reports/SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md`.
+
+**Overall B2G-4 remains OPEN pending explicit owner acceptance. Do not start B2G-5 or mark B2G-4 sealed until that decision is recorded.**
+
 ## Session 237 — B2G-4.5 shared detail-state technical pass (2026-12-06)
 
 **Disposition: TECHNICAL PASS WITH QUALIFICATIONS.** Actions run 47560950846 (run #32) SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated-output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. B2G-4.5 contract: 4,640 assertions across 658 detail routes. Seven state renderers, escaped caller text, unknown-state rejection, snapshot metadata separation, breadcrumb/return paths, absence of unsupported save/offline controls and Jobs not-found return link passed. Full regressions: 124 Node tests + 33 M2B + 10 B2G-4.2 fixtures; B2G-4.3 2,419 and B2G-4.4 6,531 assertions; token contract 65/10/min contrast 8.45:1; Jobs 688 pages; Life 38/30/8; 13,843 links zero broken/missing; 688 expected/generated/sitemap; seven notice fragments; ten frozen artifact hashes before/after; protected inputs unchanged; diff-check PASS. Artifact 15948604932. Full report: docs/project-control/session-reports/SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md.
