@@ -1,3 +1,14 @@
+## Session 238 — B2G-4.6 cross-route integration evidence (2026-12-06)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-06-238-senior-B2G4-6-cross-route-integration-technical-pass-and-owner-acceptance.md`.
+- Exact source candidate: `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current branch HEAD: `71008b781c8cf5ff33c050db32268fd39a07b303`.
+- GitHub Actions run 47562112030 (run #35) SUCCESS; workflow `.github/workflows/b2g42-acceptance.yml`.
+- Artifact `b2g46-cross-route-integration-acceptance`, ID 15950122459, 1,489,755 bytes, SHA-256 `48fb5c86743c7f60aba6a071d5ce77f20c9b4629ea4c85de229333bc9250b85a`, expires 2026-12-19.
+- B2G-4.6: 7,727 assertions / 658 detail routes / 662 search results / 732 sitemap paths. Route reconcile 688 expected/generated/sitemap, seven notice fragments; 13,843 internal links zero broken/missing.
+- Existing gates: B2G-4.2 10 fixtures; B2G-4.3 2,419; B2G-4.4 6,531; B2G-4.5 4,640; 124 Node tests + 33 M2B; token 65/10/min contrast 8.45:1; Life 58 tests; Jobs 688 pages; Life 38 pages/30 rules/8 windows.
+- Ten frozen snapshot artifact hashes match before and after generation; protected canonical inputs unchanged; `git diff --check` PASS.
+- Qualifications: manual browser/device/accessibility/live HTTP/Cloudflare checks not run; snapshot atomicity `NOT_PROVEN_NON_ATOMIC`. Owner acceptance pending.
+
 ## Session 237 — B2G-4.5 shared detail-state technical pass (2026-12-06)
 
 - Report: docs/project-control/session-reports/SESSION-2026-12-06-237-senior-B2G4-5-shared-detail-states-technical-pass-and-B2G4-6-handover.md.
