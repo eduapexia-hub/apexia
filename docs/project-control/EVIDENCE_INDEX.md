@@ -1408,3 +1408,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 50/50 Python tests; full B2G-4.6 workflow PASS; generated output `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`.
 - Artifact `15955028291`, SHA-256 `437f471dd55f8de03d74893b9727748c4f6233803ea79434e88e65d759eb6614`.
 - Review approval and correction-approval audit events now retain evidence references linked to deterministic capture identities. These remain in-memory references, not durable evidence objects.
+
+
+### Session 248 addendum — reuse existing M5 source capture and Stage 1/2
+- Exact candidate `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; Actions run `47574165059` / run 76 SUCCESS.
+- 58/58 Python tests, including existing source_capture suite; full B2G-4.6 workflow PASS; generated output `8dc0a816cee3807a6032c1314fe3d9f30891956d`.
+- Artifact `15954994251`, SHA-256 `18e403f782791a7e76c2057fbecf90b6216d1c7ba0946f503881bd18fda10161`.
+- Offline vertical slice adapts M5 source_capture record, builds/verifies Stage 1, derives Stage 2, and uses the Stage 1 revision hash for snapshot/batch identity.
