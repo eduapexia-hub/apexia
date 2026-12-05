@@ -1497,3 +1497,7 @@ Added source-scoped capture identity and poll completeness validation to the off
 
 ### Session 248 addendum — capture-linked review evidence
 Review approval and correction-approval events now reference the deterministic capture IDs supporting their revisions, with audit-event assertions. Actions run **47573804016** on candidate SHA **61e6bbaf704e2a02206dceac791e574476c26263** completed SUCCESS: 50/50 Python tests and full B2G-4.6 acceptance PASS; generated output pushed at **397c5e2607f7ca5900ed7fbc68d18bbf088af6e9**; artifact **15955028291**. Still in-memory only; no durable evidence storage or reviewer authorization.
+
+
+### Session 248 addendum — reuse M5 source capture and Stage 1/2
+Added capture_identity_from_record adapter for existing M5 source_capture metadata; vertical slice now builds/verifies a Stage 1 card and derives Stage 2 using existing M5 contract functions. Added existing source_capture tests to acceptance workflow. Actions run **47574165059** on candidate **2a8a9102b11c5487e8b3c9dcaa0133410e756105** completed SUCCESS: 58/58 Python tests and full B2G-4.6 acceptance PASS; generated output **8dc0a816cee3807a6032c1314fe3d9f30891956d**; artifact **15954994251**. Offline only.
