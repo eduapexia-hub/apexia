@@ -1,3 +1,13 @@
+## Senior Session 271 — B2G-7.0 readiness and owner direction (2026-12-06)
+
+Owner approved proceeding with the proposals. D-B2G-020 records acceptance of the B2G-6 documentary strategy direction with qualifications and continuation into B2G-7 readiness only; no source acquisition or runtime is authorized. B2G-6 is not runtime-ready; independent senior review remains unavailable.
+
+**B2G-7.0: IN PROGRESS / ENTRY GATE NOT MET.** Recovered original B5 CSV (21 rows; SHA-1 10fa57a99d4c848bc3882f5931a0036947b1cc12) and triaged every row as academic curriculum/programme/course-index/revision-delta discovery, not a verified recruitment-exam syllabus. Current public/data/jobs/exams.json contains 35 family records; family count is not the recruitment-cycle denominator. B4/R4 remains PARTIAL; B5/R5 OPEN. Cycle/stage/paper/topic denominator and verified lead mapping remain UNKNOWN. Read the B2G-7.0 readiness report and Session 271.
+
+**Next:** reconcile B4 official cycle records; map employers/conducting authorities/posts and exact exam cycles; inventory cycle-specific syllabus evidence already held; freeze denominator; then author detailed B2G-7 plan. Separate explicit approval required before any external source acquisition.
+
+**Repository:** eduapexia-hub/apexia · branch senior/b2g-1-data-foundation-2026-12-01 · PR #15 OPEN/DRAFT/UNMERGED. Session 271 began at ff2893100d993e33017b277129ff39c88e88ea4c; documentation/control changes only. B2F G-11 DEFERRED/OPEN/NOT SEALED; M5 NOT ACCEPTED; separate M6 CLOSED/NOT ELIGIBLE. Strict $0/no-runtime/production boundaries preserved.
+
 ## Senior Session 270 — B2G-6.8 internal strategy review and B2G-7 handoff (2026-12-06)
 B2G-6.8 is **COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW**. Deliverable: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md`. B2G-6.1–6.7 deliverables and constraints reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. No independent senior review available; owner design acceptance pending. B2G-7 readiness 7.0 is BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register disposition, syllabus denominator/schema, detailed plan and separate source-acquisition approval. No syllabus collection, runtime, network, Actions, account, DB or billing action. **Next: owner review of B2G-6 documentary strategy; then resolve B2G-7 entry blockers.** PR #15 OPEN/DRAFT/UNMERGED; all strict $0/no-runtime constraints remain.
 
