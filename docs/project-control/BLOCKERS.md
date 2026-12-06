@@ -1,3 +1,13 @@
+# Session 259 blocker reconciliation — 2026-12-06
+
+- **B2G5-B05 Generated-output push drift:** latest exact candidate `21ec9003344850449e4404916c446fd9609caae4` completed run 112 SUCCESS; generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`. Prior run 109 push race remains historical and is superseded by successful exact-head runs 111 and 112.
+- **B2G5-B06 Durable review/publication integration:** Session 258 canonical initial/correction SHA-256 checks remain; Session 259 adds test evidence that same-as-published correction hashes are rejected and invalid/no-op attempts do not mutate pending revision state. Authentication, reviewer permissions, durable evidence/audit and publication UI/API remain OPEN.
+- **B2G5-B07 End-to-end pipeline:** latest exact-head run 112 passed 77/77 Python tests and configured offline integration/regression gates. No live source transport or production persistence.
+
+Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; run 47633450799 / run 112 SUCCESS; generated-output commit `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. See Session 259 report. All other B2G-5 blockers B01–B04 remain unchanged; B2G-5 remains open.
+
+---
+
 # Session 258 blocker reconciliation — 2026-12-06
 
 - **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** unchanged. B2G-0 Worker/Cron proposal conflicts with M5 v2 M6/M7 boundary; no owner scope decision recorded.
