@@ -1,6 +1,6 @@
 ## Senior Session 258 — B2G-5.6 review revision hash hardening (2026-12-06)
 
-Hardened `ReviewLifecycle` to require canonical lowercase SHA-256 for initial and correction revisions; adversarial tests reject malformed hashes and valid lifecycle tests use deterministic digest fixtures. Implementation `a2c16ce67d68f75828afdd208080887404c591fa`; exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`. Actions run 47632844948 / run 111 SUCCESS: 77 Python tests and all configured validation steps PASS; generated output commit/current branch head `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126. B2G-5 remains offline-only and open; 5.1 scope conflict, 5.5 live atomicity and 5.7 account headroom remain blocked. See Session 258 report.
+Hardened `ReviewLifecycle` to require canonical lowercase SHA-256 for initial and correction revisions; adversarial tests reject malformed hashes and valid lifecycle tests use deterministic digest fixtures. Implementation `a2c16ce67d68f75828afdd208080887404c591fa`; exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`. Actions run 47632844948 / run 111 SUCCESS: 77 Python tests and all configured validation steps PASS; generated output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126. B2G-5 remains offline-only and open; 5.1 scope conflict, 5.5 live atomicity and 5.7 account headroom remain blocked. See Session 258 report.
 
 ## Senior Session 257 — B2G-5 capture response hash hardening (2026-12-06)
 
