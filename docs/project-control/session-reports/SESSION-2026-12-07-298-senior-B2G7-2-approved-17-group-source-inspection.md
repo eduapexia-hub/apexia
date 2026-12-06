@@ -52,3 +52,8 @@ Recruitment-cycle and syllabus denominators remain NOT FROZEN. Independent revie
 **Source register commit:** 797b1af4da7da54fc352a3562784ffab8192f2f8  
 **B2G-7.2-D report commit:** 69a1cc579b13a967cf75eb3ccde5105f5f706815  
 **Tests:** no code/runtime tests applicable; this was evidence and documentation-only source inspection. Structural QA of the CSV/report/control records is to be documented in the follow-on 7.2-E review.
+
+
+## Session 300 addendum — direct official HRB GNM syllabus source
+
+Within approved ACQ-09, followed the exact syllabus link from the official HRB notices index and opened issuer-hosted one-page PDF https://www.hrb.wb.gov.in/uploads/notices/notice_69089e8ecf76c.pdf. Page 1 confirms GNM ad 7/2025 and Memo 941 dated 03.11.2025; 12 source-verbatim syllabus headings extracted to the dedicated CSV. No original bytes retained; no hash/size/MIME claimed. Register ACQ-09 corrected; all other target status remains as Session 298 reported. This follow-through does not expand beyond the 17 groups.
