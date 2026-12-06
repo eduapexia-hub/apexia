@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 291)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md](SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md) | Sole Senior — B2G-7.1 source-register normalization pass 1 | Published 88-row normalized source register and 88-row custody manifest from existing repository evidence. Identified and repaired one malformed P&RD Gazette title only in the derived view; original source ledger preserved. 35-family index matrix structurally valid; all candidate IDs mapped. Custody gaps and no-rehash limitations remain explicit; 7.1 stays in progress. |
+
 ## New report — 2026-12-07 (Session 290)
 
 | Report | Agent / task | Summary |
