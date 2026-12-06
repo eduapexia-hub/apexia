@@ -1486,3 +1486,18 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | External acquisition or bulk syllabus extraction | NOT AUTHORIZED BY THIS SESSION |
 | Canonical hierarchy/schema/data or DB changes | NOT STARTED / GATED |
 | M5 acceptance / M6 start | NOT ACCEPTED / GATED |
+
+
+## Session 297 — B2G-7.2 intermediate gates
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 7.2-A repository-held source/cycle/syllabus inventory | COMPLETE WITH QUALIFICATIONS | 88 register, 88 custody, 146 links, 69 candidate matrix; no cycle denominator freeze |
+| 7.2-B extraction register/evidence rubric/synthetic fixture matrix | DRAFT CONTRACT COMPLETE | 20 adversarial synthetic scenarios; no real extraction, parser implementation or runtime |
+| 7.2-C exact bounded official-source proposal | PUBLISHED | 17 target groups, known official locators, scope/stop rules |
+| 7.2-D external retrieval/download and custody | PENDING OWNER APPROVAL | No source acquisition performed; prior Session 276 scope not expanded |
+| Source-verbatim scheme/syllabus extraction with page locator | NOT STARTED | Requires approved acquisition/custody and exact cycle/post fit |
+| Extraction QA / independent review | NOT STARTED | Evidence and reviewer status must be explicit |
+| Cycle/stage/paper/subject/topic denominator | NOT FROZEN | Candidate/family/source counts are not syllabus denominator |
+| B2G-7.2 overall seal | NOT ELIGIBLE YET | Technical evidence package, residuals, exact tests/review and owner acceptance required |
+| M5 acceptance / M6 start | NOT ACCEPTED / GATED | No change |
