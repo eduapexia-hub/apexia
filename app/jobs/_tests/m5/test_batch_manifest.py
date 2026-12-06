@@ -139,6 +139,22 @@ class BatchManifestTests(unittest.TestCase):
         with self.assertRaises(BatchError):
             ledger.prepare(manifest, records[:1])
 
+    def test_public_ledger_lookup_and_fault_injection_arguments_fail_closed(self):
+        manifest, records = build_batch_manifest("source-a", "poll-1", "COMPLETE_ITEMS", rows())
+        ledger = InMemoryBatchLedger()
+        ledger.prepare(manifest, records)
+        for malformed in (None, "", " batch-id", [], {}, True):
+            with self.subTest(batch_id=malformed), self.assertRaises(BatchError):
+                ledger.commit(malformed)
+            with self.subTest(state_batch_id=malformed), self.assertRaises(BatchError):
+                ledger.batch_state(malformed)
+        with self.assertRaises(BatchError):
+            ledger.recover(fail_before_batch_id=[])
+        with self.assertRaises(BatchError):
+            ledger.commit(manifest.batch_id, fail_before_visibility="yes")
+        self.assertEqual(ledger.batch_state(manifest.batch_id), BatchState.PREPARED)
+        self.assertEqual(ledger.visible_records(), ())
+
 
 if __name__ == "__main__":
     unittest.main()
