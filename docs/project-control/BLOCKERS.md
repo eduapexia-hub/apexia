@@ -1815,3 +1815,8 @@ No content collection or runtime action is authorized. See Session 271 and B2G-7
 B2G-7.1 is owner-accepted sealed with qualifications. Carried residuals: seven candidates without overlay rows; 9 partial / 5 blocked family outcomes; incomplete raw-byte custody for non-retained observations; cycle/family/stage/paper/subject/topic denominator remains unfrozen; no independent review was performed (owner-approved exception for 7.1 only). These are not 7.1 reopen blockers under the accepted qualified closure, but remain downstream evidence/coverage risks.
 
 B2G-7.2 is contract/inventory design only. External source acquisition/download and bulk syllabus extraction remain gated by exact bounded scope/method approval; Session 276's prior finite scope is not automatically extended. Canonical schema/data, DB, runtime, Actions, secrets, deployment, billing and paid resources remain out of scope.
+
+
+## Session 297 — B2G-7.2 acquisition gate
+
+7.2-A read-only inventory and 7.2-B extraction contract/rubric/20 synthetic fixtures are documented; 7.2-C finite 17-group official-source proposal published. External acquisition/download is blocked pending exact owner approval under the existing contract; Session 276's one-time scope is not expanded. After approval, exact manual/read-only targets only; stop on inaccessible, login/anti-bot or host-ownership ambiguity. No broad crawl, paid service, bulk automation, canonical schema/data, DB/app/runtime/Actions/deployment/billing. 7.2 remains IN PROGRESS / NOT SEALED. The 69 candidates are not cycle denominator; 21 B5 curricula leads are not recruitment-exam syllabi absent verified link; no page-level extraction exists.
