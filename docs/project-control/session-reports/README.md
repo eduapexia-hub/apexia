@@ -2,6 +2,12 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
+| [SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md](SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md) | Sole Senior — batch manifest SHA-256 validation | Prevents malformed revision_hash values from entering offline batch manifests; deterministic digest fixtures and malformed-hash rejection. Candidate 37189e4; Actions run 47628914840 exact SHA: offline tests and all checks through generated output PASS; final output push failed non-fast-forward. No live DB atomicity proof or B2G-5 seal. |
+
+## New report — 2026-12-06 (Session 256)
+
+| Report | Agent / task | Summary |
+|---|---|---|
 | [SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md](SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md) | Sole Senior — batch manifest SHA-256 validation | Prevents malformed revision_hash values from entering offline batch manifests; test fixtures use deterministic SHA-256 and reject malformed values. Candidate 37189e4; Actions run 47628914840 / run 107 pending at record time. No live DB atomicity proof or B2G-5 seal. |
 
 ## New report — 2026-12-06 (Session 255)
