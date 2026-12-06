@@ -1,3 +1,7 @@
+## Senior Session 254 — B2G-5 correction rejection lifecycle preservation (2026-12-06)
+
+Static source-to-review audit found generic REJECTED hid that the old revision remains published after proposed correction rejection. Added dedicated CORRECTION_REJECTED, cleared rejected pending revision, preserved prior revision hash, and allowed fresh correction review. Implementation e0d9f297a29bf1c653608dc2c81df6c4d941601b; exact candidate edc14e80727f090969ae9bce6205e43dcc2544ea. Actions run 47628345668 / run 103: B2G-5 Python suites PASS; all full acceptance validation through generated-output checks PASS; final generated-output push failed non-fast-forward after concurrent branch advancement. No force-push. Artifact 15979060620. See Session 254 report.
+
 ## Senior Session 254 — B2G-5 correction-rejection state preservation (2026-12-06)
 
 Static source-to-review audit found generic REJECTED hid the fact that the old revision remains published after a proposed correction is rejected. Added CORRECTION_REJECTED, cleared rejected pending revision, preserved prior revision hash, and allowed fresh correction review. Code commit e0d9f297a29bf1c653608dc2c81df6c4d941601b; exact candidate edc14e80727f090969ae9bce6205e43dcc2544ea. Actions run 47628345668 / run 103 is IN_PROGRESS at log creation; exact Python and full workflow outcome pending. No runtime/live DB. Report 254 indexed.
