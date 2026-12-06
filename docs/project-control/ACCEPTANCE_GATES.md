@@ -1501,3 +1501,23 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | Cycle/stage/paper/subject/topic denominator | NOT FROZEN | Candidate/family/source counts are not syllabus denominator |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | Technical evidence package, residuals, exact tests/review and owner acceptance required |
 | M5 acceptance / M6 start | NOT ACCEPTED / GATED | No change |
+
+
+## Session 298 — B2G-7.2-D bounded source check
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner approval for exact ACQ-01..17 | PASS — explicit owner approval in Session 298 | Approval is limited to the published 17-group manual/read-only/$0 proposal |
+| One bounded issuer index/portal check per target | COMPLETE WITH QUALIFICATIONS | 17-row source-check register; exact stop rules respected |
+| Exact cycle/post/source identity | PARTIAL | Some portal and downstream notice corroboration; several candidates remain unresolved |
+| Original source-byte custody | NOT COMPLETE | No new bytes retained; no new MIME/size/page/SHA claims |
+| Page-level scheme/syllabus extraction | NOT COMPLETE | No newly retained artifact satisfied extraction contract |
+| Third-party mirror evidence | DISCOVERY ONLY | WBSSC/HRB and other non-issuer copies not promoted |
+| WBMSC source access | BLOCKED | Issuer root inaccessible in this pass |
+| P&RD Secretary GP target and Azure Blob host control | OPEN / NOT LOCATED | Official notification page 1/345 inspected; target not found; blob host not authenticated |
+| Seven no-overlay candidate residuals | OPEN / UNADJUDICATED | B4C-037/039/041/042/043/064/065 remain unchanged |
+| 7.2-D bounded inspection deliverable | COMPLETE WITH QUALIFICATIONS | Register and acquisition attempt report published |
+| 7.2-D custody/extraction | PARTIAL / OPEN | No new raw bytes or syllabus clauses extracted |
+| 7.2-E senior QA/residual review | NEXT / NOT STARTED | Must check CSV consistency, contract status and remaining gaps |
+| B2G-7.2 overall seal | NOT ELIGIBLE YET | Technical package and residuals not fully QA-reviewed; denominator not frozen |
+| M5 acceptance / M6 start | NOT ACCEPTED / GATED | No change |
