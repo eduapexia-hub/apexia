@@ -1,3 +1,11 @@
+## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
+
+- `docs/b2g/B2G-7.0_SESSION277_PRIMARY_SOURCE_EVIDENCE_LEDGER_2026-12-06.csv` — appended S278-COURT-001/002 (Bankura 2024 and Purba Medinipur 2025), S278-WBSSC-001 (official 3rd RLST NT 2016 downstream notice), and S278-COOP-001 (official Co-operative Societies Rules framework). All new rows retain raw_bytes_retained=false; no SHA-256 is claimed.
+- `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — appended B4C-066/067 bounded district-judgeship cycle finding, pending independent review; broad family denominator remains open.
+- Official sources inspected: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11482 ; https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/13334 ; https://old.westbengalssc.com/sscorg/wbssc/download/notice/TOAL_TAINTED_LIST_NT_REMARKS_28_January_2026.pdf ; https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf
+- Full session report: `docs/project-control/session-reports/SESSION-2026-12-07-278-senior-B2G7-0-primary-source-acquisition-continuation.md`. No base inventory or canonical data changes.
+
+
 ## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
 
 - docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_2026-12-06.md — explicit owner approval for exact Session 276 one-time/manual/read-only scope.
