@@ -1589,3 +1589,6 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.0_SOURCE_LEAD_SCOPE_DISPOSITION_2026-12-06.csv` — derived 21-row metadata-only triage with stable B5L IDs; no currentness or cycle mapping claim.
 - `docs/b2g/B2G-7.0_READINESS_AND_SCOPE_RECONCILIATION_2026-12-06.md` — denominator, lead-scope and 7.0 blocker analysis.
 - `docs/project-control/session-reports/SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md` — full session record.
+
+- `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md` — blob SHA-1 `184819297a385b7dd04e6f43f46d0094483eeddb`; defines cycle-aware collections but records `exam_cycles[]` and `exam_cycle_authority[]` as empty; 35 family source_url fields null; legacy edges compatibility-only.
+- Sessions 100–120 in `docs/project-control/session-reports/` — cycle-specific evidence reports for multiple exam families; not yet reconciled into a unique, complete cycle denominator.
