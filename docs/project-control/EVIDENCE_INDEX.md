@@ -1783,3 +1783,12 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - B2G-7.1 residual review: `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`; 88-row register and custody manifest, 146-link crosswalk, 69 candidate IDs, 35 family slugs, 51 role/provenance/custody mappings, retained PDF hash checks; seven no-overlay candidates and 14 partial/blocked family outcomes remain.
 - B2G-7.2 contract: `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`; contract/inventory design only; no source acquisition or bulk extraction.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-07-296-senior-B2G7-1-qualified-seal-and-7-2-controlled-start.md`.
+
+
+## Session 297 — B2G-7.2 inventory, extraction contract and acquisition proposal
+
+- Read-only gap inventory: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_2026-12-07.md (88 register, 88 custody, 146 lineage, 69 candidate IDs, 51 ledger rows, 35 family outcomes, 21 B5 leads).
+- Candidate matrix: docs/b2g/B2G-7.2_SOURCE_CYCLE_SYLLABUS_GAP_MATRIX_2026-12-07.csv (69 rows; inherited candidate population only, not cycle denominator).
+- Extraction contract/rubric/fixtures: docs/b2g/B2G-7.2-B_EXTRACTION_REGISTER_EVIDENCE_RUBRIC_AND_FIXTURE_MATRIX_2026-12-07.md (provisional fields, E0–E5 evidence grades, separate statuses, 20 synthetic adversarial cases; no real extraction/runtime).
+- Finite acquisition proposal: docs/b2g/B2G-7.2-C_FINITE_OFFICIAL_SOURCE_RETRIEVAL_PROPOSAL_2026-12-07.md (17 official-source target groups; owner approval required before retrieval).
+- Contract progress addendum: docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md; Session 297 report: docs/project-control/session-reports/SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md.
