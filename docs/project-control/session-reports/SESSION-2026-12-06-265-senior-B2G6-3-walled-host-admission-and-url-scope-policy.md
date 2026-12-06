@@ -56,3 +56,11 @@ This does not authorize or establish host admission, runtime, production securit
 
 ## Exact next action
 Execute B2G-6.4 as a documentary/read-only evidence model. Define primary versus secondary source classes, publisher ownership and independence groups, syndication/republication detection, timestamps and content hashes, archive/staleness/withdrawal states, conflict matrix and human adjudication. Do not fetch sources, score sources automatically, populate a host allowlist or publish data.
+
+
+## End-of-session GitHub verification
+
+- Created policy document and this separately dated Session 265 report; archive README index and the B2G-6 plan, Tier 2 handover, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, BLOCKERS, ACCEPTANCE_GATES, EVIDENCE_INDEX, SESSION_LOG and project-control README were updated.
+- Every expected file was fetched back successfully from the continuation branch.
+- PR #15 rechecked after control synchronization: OPEN / DRAFT / UNMERGED; base senior/b2g-0-blueprint-reconciliation-2026-12-01; head branch senior/b2g-1-data-foundation-2026-12-01.
+- No application code, canonical data, production, DB, secrets, workflow, Actions, deployment, billing, main branch, merge or PR-close action occurred.
