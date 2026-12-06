@@ -1541,3 +1541,8 @@ ReviewLifecycle now rejects correction revision hashes with surrounding whitespa
 
 ### Session 248 addendum — review audit binds exact revision
 Review approval/publication events now retain the exact approved revision hash; correction review/approval/publication bind to the proposed revision; correction rejection records the rejected revision while preserving the current published hash. Actions run **47576704621** on candidate **71990f4227372f33162af0111cc81643931798d8** completed SUCCESS: 75/75 Python tests and full B2G-4.6 acceptance PASS; generated output **02bba010d17fa3087e9bf9f7e3925e8a67db76e1**; artifact **15956239275**. Actor auth and durable audit remain blocked.
+
+
+## Senior Session 252 — B2G-5.5 batch-ledger API boundary hardening (2026-12-06)
+
+Recovered the full operating agreement and latest Session 251 handover. Independent review found untyped public ledger lookup/fault-injection arguments could raise raw TypeError instead of failing with BatchError. Added stable string batch-ID validation to commit/state/recovery and strict boolean validation for pre-visibility crash injection; added adversarial regression tests. Code commit `f2120129f54d1c2d846c849c4c7b27d42589472c`; test commit/head `88deeb2111ca65832f079fe5b2693c0550307f91`. Actions push-run lookup returned none; new tests and full acceptance NOT RUN/NOT VERIFIED. See Session 252 report. Next: exact-head Actions validation, review logs/full diff, then continue durable commit/replay and source-to-review contract review. No live transport, DB/schema/write, secrets, Worker/Cron, deployment or paid service.
