@@ -235,3 +235,7 @@ No agent should promise literal perfection. Aim for evidence-backed high quality
 - [ ] B2F G-11 remains deferred; M5 remains NOT ACCEPTED until owner acceptance; M6 remains CLOSED.
 
 **End state sought:** a coherent, evidence-backed M5 acceptance package and explicit owner decision, followed by an approved separate M6 kickoff—not a premature seal based on roadmap completion.
+
+## Session 262 addendum — B2G-6 detailed delivery plan
+
+B2G-6 gates 6.1–6.8 and B2G-7 readiness gate 7.0 are decomposed in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. 6.1 bootstrap/scope; 6.2 read-only capability inventory; 6.3 host admission/URL boundary; 6.4 corroboration independence/evidence model; 6.5 threat/abuse review; 6.6 strict $0 workload/feasibility; 6.7 alternatives/decision package; 6.8 strategy acceptance and handoff; 7.0 B2G-7 syllabus denominator/evidence readiness. All are NOT STARTED. This is design documentation only and does not authorize Actions, recurring runtime, network fetch, live DB, secrets, deployment, billing, canonical data changes or M6.
