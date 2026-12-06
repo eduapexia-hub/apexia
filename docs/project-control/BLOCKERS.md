@@ -1,3 +1,9 @@
+## Session 280 update — B2G7-0-SOURCE-01 (2026-12-07)
+
+**Status OPEN / IN PROGRESS — official downstream cross-reference only.** WBSSC Commission-hosted Clerk and Group-D preliminary-interview PDFs dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. This corroborates one NTS notification identity and separate post streams; it does not verify original notice contents or detailed scheme. Official portal lists 1st SLST(SPL EDU) 2025 as a separate Special Educator track, but originating notice/scheme remains uninspected. No original bytes/hash retained.
+
+Remaining blockers unchanged: WBSSC original NTS and Special Educator notices/schemes; WBMSC B4C-036–048 first-party documents; WBHRB GNM 7/2025 and medical-family exact notices; WBPSC detailed schemes/KPS; P&RD exact bulletin-host/district/post notices; co-operative employer-specific routes; source-byte custody; bounded 35-family official-index completeness; independent review; cycle/stage/paper/subject/topic denominator. B2G-7.0 entry gate remains NOT MET.
+
 ## Session 279 update — B2G7-0-SOURCE-01 (2026-12-07)
 
 **Status OPEN / IN PROGRESS — partial issuer-index and locator inspection only.** Official WBHRB archive and homepage notice index corroborate Pharmacist Grade III 10/2023 cycle identity (B4C-063), but linked original/follow-up PDFs could not be retrieved and no scheme/byte/hash proof is claimed. B4C-062 GNM 7/2025 official original was not recovered in the bounded archive review; secondary copies remain discovery-only. B4C-057 3rd RLST NT 2016 original advertisement copy was found on a third-party host only and cannot be promoted to primary evidence. B4C-040 WBMSC direct issuer locator remains inaccessible. Evidence ledger and append-only overlay contain the exact findings and custody failures.
