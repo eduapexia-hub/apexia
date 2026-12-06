@@ -722,3 +722,11 @@ Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_
 - 7.2-E: COMPLETE WITH QUALIFICATIONS — CSV structural validation and cross-artifact reconciliation; not independent review or source authenticity/freshness certification.
 - 7.2 overall: IN PROGRESS / NOT SEALED. Missing source-byte custody and page-level scheme/syllabus extraction, exact source/cycle residuals and independent review prevent qualified package recommendation. Denominators NOT FROZEN.
 - Next: owner-facing residual/scope decision packet from existing evidence. Any further source retry/alternate host/wider index search requires new exact owner approval. 7.3–7.7 not started; no canonical/DB/app/runtime/Actions/deployment/billing/merge/M5/M6 action.
+
+
+## B2G-7.2 progress checkpoint — Session 300 (2026-12-07)
+
+- 7.2-D direct-link follow-through within ACQ-09 found official issuer-hosted HRB GNM CBT syllabus PDF (Ad 7/2025; Memo 941/03.11.2025); 12 source-verbatim headings extracted from PDF page 1 with order and locator to dedicated CSV. Original bytes not retained; no hash/size/MIME claimed.
+- Updated 17-group register now has ACQ-09 as one source-verbatim extraction-complete row; 16 groups remain not extracted or notice-only. Structural QA re-run passes: 17 rows, 15 fields, unique IDs, valid widths, raw-byte false and SHA blank throughout.
+- Updated 7.2-D attempt report and 7.2-E QA addendum; Session 298/299 reports have post-follow-through appendices; Session 300 report indexed below.
+- B2G-7.2 overall IN PROGRESS / NOT SEALED; one syllabus heading set does not establish full syllabus or cycle denominator. Next owner-facing residual/scope decision packet from existing evidence. Any additional source acquisition needs new exact approval.
