@@ -1808,3 +1808,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - QA/residual review: docs/b2g/B2G-7.2-E_SENIOR_QA_AND_SOURCE_PASS_RESIDUAL_REVIEW_2026-12-07.md — CSV-aware structural checks and cross-artifact reconciliation; 17 unique ordered ACQ rows, no raw-byte/hash/extraction overclaims, seven residual candidate IDs preserved; source-byte custody and page-level syllabus extraction remain open.
 - Session report: docs/project-control/session-reports/SESSION-2026-12-07-299-senior-B2G7-2-register-QA-and-source-residual-review.md.
 - Next: owner-facing residual/scope decision packet; any further source acquisition requires new exact approval.
+
+
+## Session 300 — official HRB GNM syllabus extract
+
+- Official HRB CBT syllabus PDF (Ad 7/2025; Memo 941 dated 03.11.2025): https://www.hrb.wb.gov.in/uploads/notices/notice_69089e8ecf76c.pdf — opened from the issuer's official notices index, page 1 text-inspected; 12 source-verbatim headings extracted; original bytes not retained/no hash.
+- Extraction register: docs/b2g/B2G-7.2-D_HRB_GNM_7-2025_OFFICIAL_CBT_SYLLABUS_EXTRACT_2026-12-07.csv (12 ordered headings, source artifact ID, exact issuer URL, page 1 locator, custody qualification).
+- Updated 17-group register: docs/b2g/B2G-7.2-D_APPROVED_17_GROUP_SOURCE_CHECK_REGISTER_2026-12-07.csv; ACQ-09 now extracted; all 17 rows still raw-byte false/SHA blank.
+- Updated 7.2-D attempt report and 7.2-E QA residual review include Session 300 follow-through. Session report: docs/project-control/session-reports/SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md.
