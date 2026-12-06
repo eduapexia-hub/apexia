@@ -1,3 +1,13 @@
+## Senior Session 285 — WBHRB primary portal and GNM downstream verification (2026-12-07)
+
+- Re-read Session 276 exact approval: 29 enumerated candidate IDs only; no scope expansion.
+- Identified official WBHRB issuer portal at `https://www.hrb.wb.gov.in/`. `wbhrb.in` redirects to `wbhrb24.in`, a general exam-information site, and is not the issuer portal.
+- Inspected official HRB notice Memo 278 dated 16.02.2026 for GNM 7/2025: confirms ad R/Staff Nurses, Gr. II/GNM/7/2025 dated 07.08.2025, CBT held 31.12.2025 and 01.01.2026, and scorecard fields. Added evidence S285-WBHRB-002 and append-only B4C-062 adjudication. Original advertisement/full scheme/syllabus remains unrecovered; B4C-062 remains REVIEW_REQUIRED.
+- Official HRB portal index shows distinct medical/health routes; added bounded B4C-064 index observation S285-WBHRB-001. B4C-064 remains unresolved family lead. B4C-063 original Pharmacist 10/2023 ad/scheme not recovered; a separate 11/2025 notice was not substituted or added.
+- No raw bytes/hash/custody manifest claimed. No tests, Actions, runtime, DB/schema/canonical writes, secrets, deployment, billing, paid services, merge or PR lifecycle actions.
+- Gate unchanged: B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index completeness NOT PERFORMED; denominator NOT FROZEN; independent review outstanding.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-285-senior-B2G7-0-WBHRB-primary-portal-and-GNM-downstream-verification.md`.
+
 ## Senior Session 284 — B2G-7.0 bounded official-index search follow-up (2026-12-07)
 
 - Continued only the exact Session 276-approved manual/read-only public source scope.
