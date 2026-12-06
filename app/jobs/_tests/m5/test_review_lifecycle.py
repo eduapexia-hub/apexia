@@ -64,10 +64,12 @@ class ReviewLifecycleTests(unittest.TestCase):
         move(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/1")
         move(flow, ReviewState.PUBLISHED)
         invalid_hashes = ("revision-b", " " + "a" * 64, "A" * 64, "a" * 63,
-                          "a" * 65, "g" * 64, "a" * 64 + " ")
+                          "a" * 65, "g" * 64, "a" * 64 + " ",
+                          flow.original_revision_hash)
         for invalid in invalid_hashes:
             with self.subTest(revision_hash=invalid), self.assertRaises(ReviewError):
                 move(flow, ReviewState.CORRECTION_REVIEW, revision_hash=invalid)
+            self.assertIsNone(flow.pending_revision_hash)
         self.assertEqual(flow.state, ReviewState.PUBLISHED)
         valid = digest("correction-valid")
         move(flow, ReviewState.CORRECTION_REVIEW, revision_hash=valid)
