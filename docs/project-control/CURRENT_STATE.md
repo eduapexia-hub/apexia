@@ -1,3 +1,11 @@
+## Senior Session 286 — WBMSC primary-source recovery attempt (2026-12-07)
+
+Continued only the exact Session 276-approved 29-candidate manual/read-only scope, prioritising B4C-036–048. Rechecked the WBMSC issuer root (`mscwb.org` / `www.mscwb.org`), the exact frozen B4C-040 download locator, and exact candidate searches scoped to the issuer and application/document host. The issuer root and direct locator remained inaccessible to the available reader; scoped searches returned no matching first-party document. Additional third-party issuer-authored-looking copies remain discovery-only and were not promoted. No new primary evidence, source-quality upgrade, adjudication, base inventory/crosswalk change, canonical data mutation or denominator change. No source bytes/hash claimed. PR #15 remains OPEN / DRAFT / UNMERGED; branch start HEAD `3ccfe170646218e8722e438422039c8cd63c0445`; report publication begins at `cde11a4ee15aced322dc0b4feb30564408545ff7`.
+
+**Gate unchanged:** B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; recruitment-cycle/stage/paper/subject/topic denominator NOT FROZEN; independent review outstanding. B2G-7.1 onward gated; B2G-8/9 planned/not started; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE. Do not seal 7.0 or start 7.1 prematurely.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md`.
+
 ## Session 285 correction — WBHRB historical domain attribution (2026-12-07)
 
 Session 279 previously described `wbhealthprotal.org` as the official HRB homepage/archive. Session 285 verified the Board's issuer portal at `https://www.hrb.wb.gov.in/`, whose homepage identifies WBHRB and states “Only Official Website”. The prior `wbhealthprotal.org` issuer attribution is not substantiated and is corrected append-only; do not treat its archive/PDFs as primary evidence unless independently authenticated. This does not assert the domain is malicious. B4C-063 Pharmacist 10/2023 official original/scheme remains unrecovered and REVIEW_REQUIRED. B4C-062 GNM 7/2025 has official downstream corroboration only; original ad/full scheme/syllabus remains open. See Session 285 report addendum and evidence S285-WBHRB-003.
