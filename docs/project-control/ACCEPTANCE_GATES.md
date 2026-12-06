@@ -1521,3 +1521,19 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | 7.2-E senior QA/residual review | NEXT / NOT STARTED | Must check CSV consistency, contract status and remaining gaps |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | Technical package and residuals not fully QA-reviewed; denominator not frozen |
 | M5 acceptance / M6 start | NOT ACCEPTED / GATED | No change |
+
+
+## Session 299 — B2G-7.2-E QA gate
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 17-group register structural QA | PASS WITH QUALIFICATIONS | 15-column CSV; 17 unique ordered ACQ IDs; consistent row widths |
+| Raw-byte / hash claim integrity | PASS | All raw_bytes_retained=false; SHA-256 blank; no invented byte custody |
+| Extraction-status integrity | PASS | All records not extracted; no syllabus clause claim |
+| Residual-candidate preservation | PASS | Seven no-overlay candidates present and unadjudicated |
+| Cross-artifact scope/status reconciliation | PASS WITH QUALIFICATIONS | Proposal, contract, report, prior ledger/custody, matrix and control records aligned |
+| Independent review / source authenticity/freshness | OUTSTANDING | Not performed by this QA pass |
+| Source-byte custody / page-level syllabus extraction | PARTIAL / OPEN | No new retained official source bytes; no real clauses extracted |
+| 7.2-E structural QA deliverable | COMPLETE WITH QUALIFICATIONS | QA report and Session 299 report published |
+| B2G-7.2 overall seal | NOT ELIGIBLE YET | Source/cycle residuals, custody/extraction and independent review remain open |
+| Cycle/stage/paper/subject/topic denominator | NOT FROZEN | No inferred completeness |
