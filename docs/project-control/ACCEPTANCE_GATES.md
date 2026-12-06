@@ -1,3 +1,13 @@
+## Senior Session 274 — B2G-7/8/9 and M5 R0 planned gates (2026-12-06)
+
+Detailed proposed submilestone gates are defined in `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`:
+- B2G-7.0 denominator/route/source readiness; remains NOT MET. 7.1–7.7 are gated by a reviewable denominator and separate owner approval before external acquisition.
+- B2G-8.0–8.6 PWA inventory, offline contract, cache/security design, separately approved implementation, lifecycle UX, manual device/accessibility and exact-SHA performance/regression.
+- B2G-9.0–9.6 product surface traceability, identity/route reconciliation, truthfulness, responsive/accessibility/security QA, exact-SHA integration, independent review and product disposition.
+- M5 R0.1–R0.7 control-centre integrity, session relay, Git/PR chronology, reproducible evidence, ownership, traceability and final reproducibility dossier.
+
+These are planned acceptance contracts, not passed gates. B2G-8/9 have not started. R0 remains continuous. B2G product completion cannot substitute for M5 R1–R9 or R10 owner acceptance. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## B2G-7.0 Session 273 addendum — candidate source locator overlay
 
 Append-only overlay published: `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv`. Nine grouped adjudications clarify superseded WBCS 2025 source, separate recruitment/syllabus locators and shared portal/document source bundles. This resolves only known locator/lineage ambiguities; it does not adjudicate every candidate or satisfy the cycle denominator gate. B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET.
