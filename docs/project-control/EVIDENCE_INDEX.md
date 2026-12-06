@@ -1,3 +1,10 @@
+## Session 274 — B2G-7/8/9 and M5 R0 roadmap
+
+- `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md` — detailed planning artifact for B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. Documentary plan only; no implementation or acceptance evidence.
+- `docs/project-control/session-reports/SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md` — session rationale, reconciled state, publication and non-actions.
+- Inputs: Session 273 existing syllabus evidence inventory, candidate source adjudication overlay, 69-row candidate inventory, 35-family crosswalk, B2G-6.8 handoff and M5 completion blueprint.
+- Verification class: GitHub repository file reads/writes; no tests, source fetch, runtime, Actions or independent review.
+
 ## B2G-7.0 — Session 273 candidate source adjudication overlay
 
 - `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — append-only nine-group locator/lineage adjudication: B4C-006 WBCS 2025 cancelled scheme, B4C-016 separate scheme PDF, KMC SAE three-branch shared PDF, shared WBSSC/P&RD/co-operative/WBMSC/court portals, framework vs cycle and unresolved lead distinctions. No base candidate row rewritten.
