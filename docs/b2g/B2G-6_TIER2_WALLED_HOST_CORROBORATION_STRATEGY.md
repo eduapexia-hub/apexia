@@ -1,6 +1,6 @@
 # B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
 
-**Status:** HANDOVER READY — NOT STARTED.  
+**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 NEXT.  
 **Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
 **Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
 
@@ -62,3 +62,8 @@ B2G-6 may complete a strategy/design package without enabling any recurring exec
 B2G-6 has now been decomposed into gates 6.1–6.8 plus a B2G-7 entry/readiness checkpoint 7.0. Canonical delivery sequence, dependency table, detailed checklists and acceptance boundary: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`.
 
 All gates remain NOT STARTED. Execute 6.1 bootstrap/control reconciliation first, then 6.2 read-only repository inventory. Do not start policy/threat/feasibility synthesis until inventory and dependency review. 6.8 is strategy acceptance/handoff only; 7.0 defines syllabus readiness and does not authorize B2G-7 content collection. Existing no-Actions/no-network/no-runtime/no-DB/no-secrets/no-deployment/no-billing/$0 and M6/M5/B2F restrictions remain unchanged.
+
+
+## Session 264 — inventory checkpoint (2026-12-06)
+
+B2G-6.2 static repository capability/evidence inventory is complete with qualifications. See B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md and Session 264 report. Existing Tier 1 reader, capture, provenance, diff, batch and review contracts have been mapped; secure production transport, host admission policy, independent corroboration, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain unproven or absent. The next gate is 6.3 host admission and URL scope policy. No workflow/network/runtime execution was performed or authorized.
