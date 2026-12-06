@@ -95,3 +95,24 @@ The inventory separates:
 ## 9. End-of-session repository checkpoint
 
 Initial verified PR head: `43cf80fec93750105789f8c53b81d9e428139592`. Documentation-only changes are to be published on the same development branch. Final commit and PR head must be fetched and recorded after publication; no merge or deployment is requested.
+
+
+## 10. Publication verification addendum
+
+The following GitHub repository writes succeeded on the development branch:
+
+- Existing evidence inventory: `4990ddbd1832fbfa661655b5ef3cc2ac048d37bc`.
+- Session 273 report initial publication: `259d34dbadfcf58eb83b877e2bb996f86666dced`.
+- CURRENT_STATE: `2671db9798c29e804d83678c2e0480e2180ccb5c`.
+- MASTER_ROADMAP: `eb8a4219b5407480fb31f2849213c0a54eaad36a`.
+- BLOCKERS: `741b1b2998ad9387676dce6a85c7095e95ade7b3`.
+- EVIDENCE_INDEX: `52523ccd52a4b42c6af69afec832a3b3dce204be`.
+- SESSION_LOG: `8ff69a889689219433953c07296a054d4e90a854`.
+- ACCEPTANCE_GATES: `c3ac0e07824c855a38d30ba43c10f94d22dfa6c0`.
+- Project-control README: `0343d28af25697783345a379d3b74956eb5090bd2`.
+- Session archive README index: `df0bcc57a1a4d747276a9cda174160f346c68e16`.
+- WORK_REGISTER: `d70d2c119c9ea0c24ad1f9544c55b47eb0c46efa`.
+
+After those writes, PR #15 was re-fetched: OPEN / DRAFT / UNMERGED; head branch `senior/b2g-1-data-foundation-2026-12-01`; verified pre-final-report head `d70d2c119c9ea0c24ad1f9544c55b47eb0c46efa`; base remains `senior/b2g-0-blueprint-reconciliation-2026-12-01`. The inventory, session report, control-centre updates, archive index and work-register entry were re-fetched from the branch and confirmed visible. This final report publication is documentation-only; its returned commit is the ending session commit and must be confirmed as the final PR head after the write.
+
+No merge, deployment, Actions run, external retrieval, runtime, DB/schema/write, canonical data change, secrets, billing or paid resource occurred. No independent senior review was available. No B2F G-11 work was resumed; M5 remains NOT ACCEPTED and separate M6 CLOSED / NOT ELIGIBLE.
