@@ -28,7 +28,7 @@ This is repository-only documentary work. Owner authorization to continue B2G-7 
 Session 272 inventory was parsed independently in the tool runtime:
 
 - 69 candidate rows; 69 unique stable IDs; 12 columns.
-- Candidate types include 46 recruitment records, 3 indicative recruitment, 1 limited departmental, 1 promotion selection, 3 selection frameworks, 3 recruitment-family/route leads, 3 eligibility/family lead records, related-ad lineage, statutory framework, draft-excluded and unresolved-family-lead records.
+- Exact candidate-type counts: 46 `recruitment`, 3 `indicative_recruitment`, 1 `limited_departmental`, 1 `promotion_selection`, 3 `selection_framework`, 2 `recruitment_family_lead`, 3 `eligibility_test`, 1 `statutory_framework`, 1 `related_ad_lineage`, 1 `recruitment_lead`, 1 `draft_excluded` and 6 `unresolved_family_lead`.
 - Among the 46 `candidate_type=recruitment` rows: 30 `verified` bounded claims and 16 `review_required`; none is an accepted full-cycle syllabus record by virtue of that label.
 - Family-level register classification: 21 families have at least one verified recruitment candidate; 9 families have only review-required recruitment evidence; 3 families have only unresolved/unverified recruitment leads; 2 families are represented only by eligibility-test candidates.
 - All 35 family slugs have a candidate/lead row, but this does not establish full family-cycle coverage or a frozen denominator.
