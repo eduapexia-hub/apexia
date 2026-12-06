@@ -4,6 +4,7 @@
 - Created route-population/denominator diagnostic; independently parsed 69 candidate rows (34 verified bounded, 26 review-required, 9 unverified); no denominator freeze.
 - Updated current state, roadmap, work register, gates, blockers, evidence index, README and archive index.
 - No external source acquisition, tests/runtime, Actions, canonical data/DB/secrets/deploy/billing/merge/production action.
+- Control-centre/work-register checkpoint before final report publication: `8208984e4136d517289d84d629360fd3abbaaa0a`; final report publication follows and is verified in the report.
 - Next: repository-only adjudication and separately approved source-acquisition scope. Report: `session-reports/SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md`.
 
 ## Senior Session 274 — B2G-7/8/9 and M5 R0 roadmap (2026-12-06)
