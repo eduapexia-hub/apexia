@@ -67,3 +67,7 @@ Next senior: reconcile B4/R4 cycle records, enumerate cycle/employer/conducting-
 ## Publication checkpoint
 
 The control-centre synchronization reached verified PR #15 head `642ca4136363ff5d0ad74acb821f67cd64fcbca9` before this final report-index annotation. This report annotation is documentation-only; the live PR head was rechecked after publication and is reported by the session closeout.
+
+## Additional B4 contract check
+
+Inspected `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md` (blob SHA-1 `184819297a385b7dd04e6f43f46d0094483eeddb`). The additive `exam_cycles[]` and `exam_cycle_authority[]` collections are explicitly empty; all 35 family-level source_url values are null, while 59 legacy authority edges remain compatibility-only/unverified. Sessions 100–120 document many cycle-specific findings, but they are not yet consolidated into a unique complete cycle ledger. This confirms the denominator blocker and adds the next offline task: consolidate cycle candidates from reports with duplicate/lineage/type/status dispositions before freezing B4/R4 coverage.
