@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 260)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md](SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md) | Sole Senior — owner approval and B2G-5 qualified seal | Owner approved Option A; D-B2G-019 records offline-only G5 and qualified seal. Exact candidate 21ec900; Actions run 47633450799 SUCCESS, 77/77 tests; protected-input review complete. B2G-6 walled-host/corroboration strategy is next; Actions prohibited absent separate approval. M6 remains closed pending M5 acceptance. |
+
 ## New report — 2026-12-06 (Session 259)
 
 | Report | Agent / task | Summary |
