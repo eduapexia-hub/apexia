@@ -1,3 +1,7 @@
+## Session 289 status update — B2G-7.0 official-index review (2026-12-07)
+
+The separately owner-approved bounded official-index review of the exact 35 exam-family slugs is now documented in `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv`: 21 families with relevant index entries, 9 partial, 5 blocked at WBMSC. This completes the review-pass deliverable only; it does not freeze the recruitment-cycle or syllabus denominators. Next dependency is family-lead-to-B4C reconciliation, followed by distinct recruitment-cycle adjudication and then stage/paper/component/subject/topic denominator. B2G-7.1 onward remains gated; no downstream work may bypass B2G-7.0 acceptance.
+
 ## Senior Session 283 — B2G-7.0 WBSSC Special Educator official downstream cross-reference (2026-12-07)
 
 Official WBSSC downstream Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026 expressly identifies Special Education Teachers recruitment under 1st SLST 2025 and cites originating Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025, plus applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025. The official candidate portal independently lists Special Educator and NTS as separate tracks. This corroborates B4C-028 notification identity only; original notice, detailed terms, scheme/syllabus and source-byte custody remain open. B4C-028 stays REVIEW_REQUIRED.
