@@ -1820,3 +1820,21 @@ B2G-7.2 is contract/inventory design only. External source acquisition/download 
 ## Session 297 — B2G-7.2 acquisition gate
 
 7.2-A read-only inventory and 7.2-B extraction contract/rubric/20 synthetic fixtures are documented; 7.2-C finite 17-group official-source proposal published. External acquisition/download is blocked pending exact owner approval under the existing contract; Session 276's one-time scope is not expanded. After approval, exact manual/read-only targets only; stop on inaccessible, login/anti-bot or host-ownership ambiguity. No broad crawl, paid service, bulk automation, canonical schema/data, DB/app/runtime/Actions/deployment/billing. 7.2 remains IN PROGRESS / NOT SEALED. The 69 candidates are not cycle denominator; 21 B5 curricula leads are not recruitment-exam syllabi absent verified link; no page-level extraction exists.
+
+
+## Session 298 — B2G-7.2-D source custody and extraction residuals
+
+The owner-approved 17-group source/index check pass is complete as a bounded inspection, not as full source acquisition or syllabus extraction. No new original bytes were retained, so no new byte-size, MIME, page-count or SHA-256 evidence exists. Page-level syllabus extraction remains not done.
+
+Residuals:
+- WBPSC Audit & Accounts 10/2024 and MVI Technical 18/2024 / Non-Technical 17/2024: detailed scheme/syllabus not located in bounded official index pass.
+- WBSSC NTS and Special Educator 2025: portal and downstream references corroborate route/notice identity; originating complete notices and scheme/syllabus custody remain open.
+- City Civil Court 01-2024 main ad was not re-acquired in this pass; earlier repository inspection remains qualified; exam notice 12397 was text-inspected only.
+- Bankura 01-2024 and Purba Medinipur 01/DRC/2025 official index listings confirmed; original PDF bytes not retained.
+- HRB GNM 7/2025: exact cycle/ad identity supported by prior official downstream memo; complete official syllabus/ad bytes not acquired; third-party copy remains discovery-only.
+- HRB Pharmacist 10/2023 and B4C-064 exact MO/Homoeopathic MO/Physiotherapist candidate identities not located.
+- WBMSC ACQ-11..13 issuer access blocked; no first-party source custody.
+- P&RD Secretary GP 2024–25 target not found on official notification index page 1 of 345; Azure Blob issuer control unverified and not accessed.
+- WBPSC KPS exact cycle/notice not located.
+- Seven 7.1 no-overlay candidates B4C-037/039/041/042/043/064/065 remain unadjudicated.
+- No new official source artifact qualified for page-level extraction; 7.2-E QA/residual report next. Any extra source search, alternate host, retry or issuer-host confirmation requires new exact scope authorization.
