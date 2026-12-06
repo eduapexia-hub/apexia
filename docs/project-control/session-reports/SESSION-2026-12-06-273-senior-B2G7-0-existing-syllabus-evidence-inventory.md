@@ -116,3 +116,15 @@ The following GitHub repository writes succeeded on the development branch:
 After those writes, PR #15 was re-fetched: OPEN / DRAFT / UNMERGED; head branch `senior/b2g-1-data-foundation-2026-12-01`; verified pre-final-report head `d70d2c119c9ea0c24ad1f9544c55b47eb0c46efa`; base remains `senior/b2g-0-blueprint-reconciliation-2026-12-01`. The inventory, session report, control-centre updates, archive index and work-register entry were re-fetched from the branch and confirmed visible. This final report publication is documentation-only; its returned commit is the ending session commit and must be confirmed as the final PR head after the write.
 
 No merge, deployment, Actions run, external retrieval, runtime, DB/schema/write, canonical data change, secrets, billing or paid resource occurred. No independent senior review was available. No B2F G-11 work was resumed; M5 remains NOT ACCEPTED and separate M6 CLOSED / NOT ELIGIBLE.
+
+
+## 11. Candidate source adjudication overlay
+
+Published `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` with nine grouped, append-only adjudications. It:
+
+- Marks the April 2025 WBCS two-paper PDF in B4C-006 as superseded/cancelled, retaining the cycle identity and pointing to Gazette Notification 695 + PSC Notice 2 as the governing chain.
+- Separates B4C-016's detailed recruitment advertisement locator from the separately inspected official syllabus PDF.
+- Records that B4C-044/045/046 are three branch-specific KMC SAE advertisements bundled in one PDF, not one duplicate cycle.
+- Classifies shared WBSSC, P&RD, Co-operative, WBMSC and court portals as shared discovery locators, not unique cycle documents or grounds for merging distinct routes.
+
+Overlay publication commit: `8b30271bc2a221daf22f95a0bba46084eb86ca44`. The 69-row base CSV and canonical data were not modified. This overlay resolves known source-locator/lineage ambiguities only; it does not complete all candidate adjudications or freeze the denominator.
