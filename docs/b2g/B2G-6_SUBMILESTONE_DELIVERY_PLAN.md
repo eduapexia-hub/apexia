@@ -101,7 +101,7 @@ Owner review/acceptance of design is not approval for runtime. Runtime requires 
 
 ## 5. Future senior handover
 
-Immediate next action: execute **6.2 read-only repository capability/evidence inventory**. Session 263 completed 6.1; see its report and synchronized control-centre records. Update the control centre and report after meaningful gates. Do not jump into 6.3–6.7 before their dependencies and evidence are reviewed. Do not start B2G-7 content collection until 6.8/7.0 handoff and its own plan are recorded.
+Immediate next action: execute **6.3 walled-host admission and URL-scope policy**. Sessions 263 and 264 completed 6.1 and 6.2 respectively; read both reports and the B2G-6.2 inventory. Define the deterministic documentary admission boundary using the actual inventory gaps. Do not create a production allowlist, run a workflow, perform network/DNS/HTTP access or implement enforcement. 6.4–6.7 remain dependency-gated. Do not start B2G-7 content collection until 6.8/7.0 handoff and its own plan are recorded.
 
 Preserve: M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED until explicit M5 owner acceptance; B2G-5 qualified offline-only seal; PR #15 OPEN/DRAFT/UNMERGED; all $0, production, data, DB, secret, deployment, merge and Actions restrictions.
 
