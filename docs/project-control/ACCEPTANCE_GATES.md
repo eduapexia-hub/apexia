@@ -1,3 +1,24 @@
+## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
+
+| Gate item | Current disposition |
+|---|---|
+| Owner source-acquisition approval | APPROVED — exact Session 276 scope only; approval record published |
+| WBPSC B4C-008/011/012 | Official indicative notices inspected; exact route identities confirmed; detailed scheme/syllabus unresolved |
+| WBSSC B4C-028/029 | Official portal and NTS process materials inspected; Special Educator and NTS originating documents/schemes incomplete |
+| P&RD B4C-033/069 | Official statutory framework inspected; specific bulletin host ownership unverified; no district-cycle completeness |
+| City Civil Court B4C-056 | Official Employment Notification 01-2024 and exam notice inspected; two distinct post schemes documented; independent review pending |
+| WBMSC B4C-036–048 | No candidate-specific first-party notice recovered in this pass |
+| WBHRB B4C-062–064 | No exact first-party notice recovered in this pass |
+| Other family leads B4C-057, 065–069 | Unresolved/secondary-only or exact issuer/post not identified |
+| Original bytes and SHA-256 | NOT CAPTURED; all Session 277 ledger rows raw_bytes_retained=false |
+| 35-family official-index completeness | NOT YET PERFORMED |
+| Cycle/stage/paper/subject/topic denominator | NOT FROZEN |
+| B2G-7.0 entry gate | NOT MET |
+| B4/R4; B5/R5 | PARTIAL; OPEN |
+| Independent senior review | NOT AVAILABLE |
+
+Session 277 is partial source inspection only. No source-custody or syllabus gate may be marked complete solely from indexed text.
+
 ## Senior Session 276 — B2G-7.0 source-acquisition scope preparation (2026-12-06)
 
 | Gate item | Current disposition |
