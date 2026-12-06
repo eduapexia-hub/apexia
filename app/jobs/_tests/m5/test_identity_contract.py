@@ -1,4 +1,5 @@
 """Offline adversarial tests for B2G-5 stable identity and completeness contract."""
+import hashlib
 import pathlib
 import sys
 import unittest
@@ -11,6 +12,10 @@ from identity_contract import (
 
 
 class IdentityContractTests(unittest.TestCase):
+    @staticmethod
+    def digest(label):
+        return hashlib.sha256(label.encode("utf-8")).hexdigest()
+
     def test_source_identity_requires_registry_key_and_is_deterministic(self):
         a = source_identity("wbpsc-notice-feed", "WBPSC.GOV.IN")
         b = source_identity("wbpsc-notice-feed", "wbpsc.gov.in.")
@@ -70,13 +75,15 @@ class IdentityContractTests(unittest.TestCase):
             revision_hash({"n": float("nan")})
 
     def test_capture_key_includes_timestamp_and_response_digest(self):
-        a = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:00Z", "sha1")
-        b = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:01Z", "sha1")
-        c = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:00Z", "sha2")
+        a = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:00Z", self.digest("body-a"))
+        b = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:01Z", self.digest("body-a"))
+        c = capture_identity("src", "https://a.example/p", "2026-12-06T00:00:00Z", self.digest("body-b"))
         self.assertEqual(a, capture_identity("src", "https://A.EXAMPLE:443/p",
-                                             "2026-12-06T00:00:00Z", "sha1"))
+                                             "2026-12-06T00:00:00Z", self.digest("body-a")))
         self.assertNotEqual(a, b)
         self.assertNotEqual(a, c)
+        with self.assertRaises(IdentityError):
+            capture_identity("src", "https://a.example/p", "2026-12-06T00:00:00Z", "not-a-sha256")
 
     def test_capture_identity_adapts_existing_m5_source_capture_record(self):
         record = {
