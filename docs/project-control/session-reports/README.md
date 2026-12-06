@@ -2,6 +2,12 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
+| [SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md](SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md) | Sole Senior — correction rejection lifecycle state preservation | Adds CORRECTION_REJECTED so rejected corrections retain clear state while prior published revision remains current; regression covers a later correction review. Exact candidate edc14e8; Actions 47628345668: Python suites and all acceptance checks through generated output PASS; final output push failed non-fast-forward. Artifact 15979060620. Offline-only, B2G-5 remains open. |
+
+## New report — 2026-12-06 (Session 254)
+
+| Report | Agent / task | Summary |
+|---|---|---|
 | [SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md](SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md) | Sole Senior — correction rejection lifecycle state preservation | Adds CORRECTION_REJECTED so rejected corrections retain clear state while prior published revision remains current; regression covers retrying a later correction. Exact candidate edc14e8; Actions run 47628345668 was IN_PROGRESS when recorded; exact test result pending. Offline-only, B2G-5 remains open. |
 
 ## New report — 2026-12-06 (Session 253)
