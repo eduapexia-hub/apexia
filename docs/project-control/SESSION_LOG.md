@@ -1,3 +1,12 @@
+## Senior Session 280 — B2G-7.0 WBSSC NTS official cross-reference (2026-12-07)
+
+- Bootstrap: read ApexJobMasterGPT.md v2.0 from Library, archive index, Session 279 report and relevant control records; verified private repo, branch and PR #15. Starting branch/PR head: `92c93da75102d1076331020ce9843e52a84dbc91`.
+- Inspected official WBSSC Clerk and Group-D preliminary interview PDFs dated 05.11.2026; both cite originating 1st SLST(NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. One cycle identity, two post streams; original notice/scheme not recovered.
+- Official WBSSC candidate portal separately lists 1st SLST(SPL EDU) 2025; originating notice and scheme not inspected.
+- Appended three evidence rows and two candidate adjudications; no original bytes/hash, no base inventory/crosswalk/canonical data changes.
+- No tests, Actions, runtime, DB/schema/write, secrets, deployment, billing, paid resources, merge or PR closure.
+- B2G-7.0 ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; denominator not frozen. Next: continue exact approved candidates and then 35-family official-index completeness review/denominator reconciliation. Report: SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md.
+
 ## Senior Session 279 — B2G-7.0 issuer-source follow-up (2026-12-07)
 
 - Continued only the exact Session 276 owner-approved manual/read-only candidate scope.
