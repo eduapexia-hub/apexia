@@ -1160,3 +1160,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md](SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md) | Sole Senior — official HRB GNM CBT syllabus extraction and register revalidation | Follows exact official HRB notices-index PDF link within approved ACQ-09. Extracts 12 source-verbatim GNM CBT syllabus headings from PDF page 1, corrects ACQ-09 and revalidates 17-group CSV. Original bytes not retained; no hash/size/MIME claims; 16 other target groups remain unresolved/not extracted. 7.2 not sealed. |
+
+
+## New report — 2026-12-07 (Session 301)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md](SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md) | Sole Senior — prepare next exact source scope from 7.2 residuals | Publishes a 12-group NP-01..12 official-source follow-up proposal using existing known locators; no new source checks/retrieval. Includes one-pass manual/read-only/$0 method, custody/extraction fields and strict stop rules. Pending owner approval; 7.2 remains NOT SEALED. |
