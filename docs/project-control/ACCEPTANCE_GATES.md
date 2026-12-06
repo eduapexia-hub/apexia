@@ -1,3 +1,7 @@
+## B2G-6.8 — Session 270
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW.** Deliverable: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; Session 270 report. B2G-6.1–6.7 deliverables reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. Independent senior review unavailable; owner design acceptance pending. B2G-7 readiness 7.0 BLOCKED pending M5 B5/R5 source/denominator, 21-lead register disposition, syllabus coverage denominator/schema, detailed plan and source-acquisition approval. No syllabus collection or runtime action.
+
 ## B2G-6.7 — Session 269
 
 **Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY DECISION PACKAGE ONLY; OWNER DESIGN ACCEPTANCE PENDING.** Deliverable: `docs/b2g/B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`; Session 269 report. Manual intake, static evidence packages, external capture, future on-demand and scheduled options compared. Recommended posture is manual owner-reviewed intake plus static versioned evidence packages; acquisition remains separately permissioned. Roles, lifecycle, failure/rollback, retention/privacy, monitoring, $0 and approval gates documented. No implementation or runtime activation. Owner design acceptance pending; runtime authorization not implied. B2G-6.8 next.
