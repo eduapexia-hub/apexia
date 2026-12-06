@@ -1,3 +1,9 @@
+## Senior Session 260 — B2G-5 owner-approved qualified seal; B2G-6 next (2026-12-06)
+
+Owner approved Option A and D-B2G-019 records B2G-5 **SEALED WITH QUALIFICATIONS** for offline-only scope. B2G-5.1 is closed with the offline-only boundary; 5.2/5.4 offline contracts pass; 5.8 exact-head offline vertical slice accepted; transport, live DB atomicity/recovery, auth/durable audit/publication, account headroom and independent-review limitations carry forward. Exact candidate 21ec900; Actions run 47633450799 SUCCESS, 77/77 tests; generated output e392d16. Fourteen commits after tested candidate contain only project-control/docs and expected generated Life outputs; no app source/canonical/frozen inputs changed.
+
+**Next: B2G-6 Watchdog Tier 2 — walled-host and corroboration strategy**, a distinct B2G package, not M6. Start read-only inventory and strategy design only; GitHub Actions remains prohibited for Tier 2 unless separately authorized. No network/runtime, Worker/Cron, DB, secrets, deployment, billing or paid service. M5 remains NOT ACCEPTED; separate M6 CLOSED until explicit M5 owner acceptance. B2F G-11 deferred.
+
 ## Senior Session 259 — B2G-5.6 correction-state regression (2026-12-06)
 
 The review lifecycle test now verifies that a same-as-published revision cannot enter correction review and that malformed/no-op correction attempts leave pending revision state unset. Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS, 77/77 Python tests and configured full acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. No production code changed in this follow-up.
