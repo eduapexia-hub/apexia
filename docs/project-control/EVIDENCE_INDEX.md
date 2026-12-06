@@ -1801,3 +1801,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Official sources inspected: WBPSC notice/syllabus indexes; WBSSC SLST candidate portal; WBHRB official homepage; WBMSC issuer root (blocked); PRD notification index; Bankura and Purba Medinipur district court indexes; City Civil Court official examination notice 12397. See acquisition report for exact URLs.
 - Session 298 report: docs/project-control/session-reports/SESSION-2026-12-07-298-senior-B2G7-2-approved-17-group-source-inspection.md.
 - No new source-byte retention or SHA/page/MIME claims. Search/mirror results remain discovery-only; no page-level syllabus extraction. Next: 7.2-E QA/residual review.
+
+
+## Session 299 — B2G-7.2-E source register QA
+
+- QA/residual review: docs/b2g/B2G-7.2-E_SENIOR_QA_AND_SOURCE_PASS_RESIDUAL_REVIEW_2026-12-07.md — CSV-aware structural checks and cross-artifact reconciliation; 17 unique ordered ACQ rows, no raw-byte/hash/extraction overclaims, seven residual candidate IDs preserved; source-byte custody and page-level syllabus extraction remain open.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-07-299-senior-B2G7-2-register-QA-and-source-residual-review.md.
+- Next: owner-facing residual/scope decision packet; any further source acquisition requires new exact approval.
