@@ -67,9 +67,9 @@ Next: inspect existing B2G-7 source/cycle/syllabus contracts and repository-held
 
 Development branch: `senior/b2g-1-data-foundation-2026-12-01`  
 PR #15: OPEN / DRAFT / UNMERGED  
-First session artifact commit (7.2 contract): `1be3b63221880c44a47581ac1f4ef8f605206af1`
+First session artifact commit (7.2 contract): `1be3b63221880c44a47581ac1f4ef8f605206af1`; session report commit `418d2d3d6137e670fd7256c38ba4ac6a02c72cfb`; final control-centre/work-register commit and verified development HEAD: `db01a0c3e46b25352ca8f58ef28ebd328ca98c42`.
 
-Further control-centre/session archive updates and final fetch-back/head verification remain to be completed. No main-branch write or deletion of the accidental Session 293 report copy was attempted.
+Fetch-back verified the 7.2 contract, Session 296 report, archive index and all seven control-centre records plus WORK_REGISTER. Live PR #15 metadata confirms OPEN / DRAFT / UNMERGED, base `senior/b2g-0-blueprint-reconciliation-2026-12-01`, head `senior/b2g-1-data-foundation-2026-12-01`, head SHA `db01a0c3e46b25352ca8f58ef28ebd328ca98c42`. No main-branch write or deletion of the accidental Session 293 report copy was attempted.
 
 ## 8. Relay instruction
 
