@@ -1164,3 +1164,21 @@ Detailed criteria in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. This is a r
 ## Senior Session 264 — B2G-6.2 repository inventory (2026-12-06)
 
 B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Path-level inventory and capability matrix: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Reusable Tier 1 readers, capture/provenance, offline diff/batch/review contracts and tests were mapped. Secure production transport, NIC reader coverage, independent corroboration/host policy, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain absent/unproven/unknown as detailed in the inventory. Six workflow definitions were inspected; none executed. No tests, network, DB, secrets, deployment, billing, production or canonical-data action. Next: B2G-6.3 walled-host admission/URL-scope policy. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
+
+## B2G-6.3 — Session 265
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY POLICY ONLY.**
+
+| Requirement | Result |
+|---|---|
+| Official ownership and delegation evidence contract | DOCUMENTED; no live host reviewed |
+| Exact host/subdomain/shared tenant/vendor boundaries | DOCUMENTED |
+| URL scheme/origin/port/IDNA/path normalization and rejection | DOCUMENTED; implementation not tested |
+| Redirect and alias policy | DOCUMENTED; no redirect followed |
+| Expiry, review, suspension and revocation | DOCUMENTED; no live registry |
+| Fail-closed decision algorithm and adversarial matrix | DOCUMENTED; tests NOT RUN |
+| Production allowlist / DNS / HTTP enforcement | NOT CREATED / NOT AUTHORIZED |
+| Independent review | NOT AVAILABLE |
+
+Policy: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. No actual host is admitted. Next B2G-6.4; B2G-6 overall remains in progress and M5 remains not accepted.
