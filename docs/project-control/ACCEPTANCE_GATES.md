@@ -1145,7 +1145,7 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 | Gate | Status | Acceptance evidence / boundary |
 |---|---|---|
 | 6.1 Bootstrap/scope/control reconciliation | NOT STARTED | Read governing manual, Session 260/D-B2G-019 and live branch/PR/control docs; confirm constraints |
-| 6.2 Read-only capability inventory | NOT STARTED | Exact repo paths, actual code/contracts/tests, capability vs runtime-proof matrix; no workflow/network execution |
+| 6.2 Read-only capability inventory | COMPLETE WITH QUALIFICATIONS — STATIC INVENTORY ONLY (SESSION 264) | Path-level inventory and capability/runtime-proof matrix in docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; no workflow/network execution; no current-HEAD runtime proof |
 | 6.3 Walled-host admission/URL policy | NOT STARTED | Official ownership evidence, exact host/path/redirect/normalization/unknown-host/review/revocation policy; no allowlist |
 | 6.4 Corroboration evidence model | NOT STARTED | Source independence, first-party priority, syndicated duplicates, hashes/timestamps, conflict/stale/withdrawal dispositions |
 | 6.5 Threat/abuse review | NOT STARTED | Threat, mitigation, verification and residual-risk matrix; B2G-5.3 remains policy-only |
@@ -1159,3 +1159,8 @@ Detailed criteria in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. This is a r
 ## B2G-6.1 — bootstrap/scope/control reconciliation (Session 263)
 
 **Status: COMPLETE — documentation/control evidence only.** Live repo, continuation branch, PR #15 OPEN/DRAFT/UNMERGED and bootstrap head a678482ddafd2edcde0732f79337801f54e0340b were verified. Latest owner-approved D-B2G-019 / Session 260 confirms B2G-5 qualified seal for offline-only scope; carry-forward limits remain. B2G-6 is distinct from M6. M5 remains NOT ACCEPTED; B2F G-11 DEFERRED/OPEN/NOT SEALED; separate M6 CLOSED. Next gate 6.2 is read-only inventory. No runtime or infrastructure authority. See Session 263.
+
+
+## Senior Session 264 — B2G-6.2 repository inventory (2026-12-06)
+
+B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Path-level inventory and capability matrix: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Reusable Tier 1 readers, capture/provenance, offline diff/batch/review contracts and tests were mapped. Secure production transport, NIC reader coverage, independent corroboration/host policy, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain absent/unproven/unknown as detailed in the inventory. Six workflow definitions were inspected; none executed. No tests, network, DB, secrets, deployment, billing, production or canonical-data action. Next: B2G-6.3 walled-host admission/URL-scope policy. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
