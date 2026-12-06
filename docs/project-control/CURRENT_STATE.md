@@ -1,3 +1,9 @@
+## Session 257 — capture response hash contract hardening (2026-12-06)
+
+Candidate `b673766edd51b823ceeba2acb3dfd2a288bdfbab`; implementation `1f96b99cd31a9735c6672fb826245fd67f07b402`. Public capture_identity now requires response_hash to be canonical lowercase 64-hex SHA-256, consistent with existing source_capture record adapter. Tests use real deterministic digest fixtures and reject malformed strings. Actions run 47629021062 (run 109) pending at report time. Report: `docs/project-control/session-reports/SESSION-2026-12-06-257-senior-B2G5-capture-response-hash-hardening.md`.
+
+B2G-5 remains IN PROGRESS/offline-only; B2G-4 owner-accepted/sealed with qualifications; B2F G-11 deferred; M5 not accepted; G6/M6 not started. No live source transport, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid service or merge.
+
 ## Session 256 — batch revision hash contract hardening (2026-12-06)
 
 Candidate `37189e4491dd8bb0781daac8e6f96967a5576eb6`; implementation `946702647df1ab8aaeb652710f0c7ea857ab4400`. Batch manifest requires revision_hash to be canonical lowercase 64-hex SHA-256; deterministic hash fixtures and malformed hash rejection. Actions run 47628914840 (run 107), exact SHA: B2G-5 offline test step PASS; all validation through generated output PASS; overall workflow FAILED only final generated-output push due non-fast-forward. No force-push. Report: `docs/project-control/session-reports/SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md`.
