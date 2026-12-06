@@ -1,3 +1,9 @@
+## Senior Session 274 — B2G-7/8/9 and M5 R0 roadmap publication (2026-12-06)
+
+Published `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md` and Session 274 report. The plan decomposes B2G-7.0–7.7 (official syllabus evidence), B2G-8.0–8.6 (PWA/offline), B2G-9.0–9.6 (integrated Jobs QA) and M5 R0.1–R0.7 (controls/reproducibility). It preserves the existing M5 R0–R11 blueprint and all approval gates.
+
+**Status remains:** B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; B2G-8/9 PLANNED / NOT STARTED; M5 R0 continuous / not fully complete; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE. No external acquisition, runtime, Actions, DB, canonical mutation, secrets, deployment, billing, paid resource, merge or production change. Next: continue repository-only B2G-7.0 candidate/route adjudication and cycle-denominator reconciliation. See Session 274 report.
+
 ## Session 273 addendum — candidate source adjudication overlay
 
 Published `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` (9 grouped adjudication rows). It preserves B4C-006 while marking the April 2025 WBCS two-paper PDF superseded/cancelled and identifies Gazette 695 + PSC Notice 2 as governing; separates the Misc 13/2024 recruitment-ad URL from its scheme PDF; and classifies shared portal/document locators as multi-cycle bundles/frameworks rather than duplicate cycles. No canonical data changed. B2G-7.0 entry gate remains NOT MET.
