@@ -1,3 +1,7 @@
+## B2G-6.4 — Session 266
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY EVIDENCE MODEL ONLY.** Evidence model: `docs/b2g/B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`; report: Session 266. Source classes and claim authority, publisher ownership/syndication independence, duplicates, timestamp/version/hash semantics, archive/stale/withdrawn states, conflict handling and human adjudication are documented. No real source adjudication, live retrieval, archive request, tests, automated matching/scoring, registry/allowlist or canonical mutation. Offline test matrix proposed only. B2G-6.5 threat model is next. Overall B2G-6 remains IN PROGRESS; no runtime/production readiness inferred.
+
 ## B2G-5 final owner acceptance — Session 260 / Option A
 
 **Disposition: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** The owner explicitly approved Option A and the offline-only B2G-5 boundary (D-B2G-019). Scheduled Worker/Cron/network runtime is excluded from G5 and remains under the M5 v2 M6/M7 boundary.
