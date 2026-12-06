@@ -678,3 +678,13 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Boundaries:** Session 276 finite acquisition scope is not expanded. No external acquisition/download, bulk syllabus extraction, canonical hierarchy/schema/data change, DB, runtime, Actions, secrets, deployment, billing, paid resource, merge/PR closure, M5 acceptance or M6 start is authorized by this decision.
 - **Rationale:** Owner accepts the 7.1 technical package while keeping residuals explicit and moving forward in dependency order.
 - **Record:** Session 296; `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`.
+
+
+## D-B2G-024 — B2G-7.2 repository-only design and acquisition boundary (Session 297, 2026-12-07)
+
+- Disposition: 7.2-A read-only repository inventory complete with qualifications; 7.2-B draft extraction contract/evidence rubric/20 synthetic fixture matrix complete; 7.2-C finite official-source acquisition proposal published. B2G-7.2 remains IN PROGRESS / NOT SEALED.
+- Authority: Session 296's approved 7.1 qualified seal and 7.2 contract boundary; master prompt §2 source evidence, §10 approval, §12 relay requirements. This session does not expand prior Session 276 acquisition scope.
+- No retrieval: external source acquisition/download, broad crawl or bulk extraction is not performed/authorized by the proposal itself. Exact owner approval is required before 7.2-D executes ACQ-01..17 or a reduced list.
+- Limits: 69 B4C candidates are not a verified cycle denominator; 21 B5 leads are academic programme curricula/metadata not recruitment-exam syllabus evidence absent verified mapping; 3 source title/role signals do not prove page-level syllabus extraction. No canonical hierarchy/schema/data, DB, application, runtime, Actions, deployment, billing, paid resource, merge or M5/M6 action.
+- Next: owner approval of finite proposal; then manual/read-only acquisition and custody, followed by source-verbatim extraction and QA.
+- Record: Session 297; B2G-7.2-A/B/C deliverables and contract addendum.
