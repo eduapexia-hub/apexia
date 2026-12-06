@@ -1,3 +1,9 @@
+## Senior Session 276 — B2G-7.0 source-acquisition scope preparation (2026-12-06)
+
+- docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md — exact one-time manual/read-only public issuer-source scope for B4C-008, 011, 012, 028, 029, 033, 036–048, 056, 057, 062–068 and 069; includes exclusions, evidence-custody protocol and post-approval completeness review. **Request only; not approval or acquired evidence.**
+- docs/project-control/session-reports/SESSION-2026-12-06-276-senior-B2G7-0-source-acquisition-scope-preparation.md — Session 276 recovery, findings, files, non-actions and next owner decision.
+- Session 276 source basis: Session 275 diagnostic, Session 273 existing syllabus evidence inventory, Session 272 B4C candidate inventory and nine-row adjudication overlay, Session 274 B2G-7/8/9 + M5 R0 blueprint. No new primary source was acquired.
+
 ## Session 275 — B2G-7.0 route-population and denominator diagnostic
 
 - `docs/b2g/B2G-7.0_ROUTE_POPULATION_AND_DENOMINATOR_DIAGNOSTIC_2026-12-06.md` — independently parsed 69-row B4C candidate/status distribution, separates recruitment, eligibility, promotion, limited departmental, framework, lineage, draft and unresolved populations; confirms no denominator freeze.
