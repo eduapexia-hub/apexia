@@ -1,3 +1,7 @@
+## B2G-7.1 exit checkpoint — Session 295 (2026-12-07)
+
+The technical source-register/custody package is complete with qualifications and ready for independent review and owner decision; it is NOT SEALED. See `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`. Do not start 7.2 until qualified closure is accepted. Carry forward seven no-overlay candidates, 9 partial / 5 blocked family-index outcomes, incomplete source-byte custody, unfrozen recruitment-cycle and topic denominators, and independent-review status.
+
 ## B2G-7.1 current execution checkpoint — Session 293 (2026-12-07)
 
 Role/provenance/custody-state mapping now reconciles with zero mismatches across 51 source observations. A 146-link crosswalk ties observations to all 69 B4C candidates, append-only overlay rows and all 35 family-index review records; seven candidates have no overlay row and remain explicitly unadjudicated. Both retained PDF hashes have been independently verified against the repository manifest. Remaining exit work is final residual/version-lineage review, consolidated gate assessment, independent review and owner acceptance. 7.2 extraction remains gated.
