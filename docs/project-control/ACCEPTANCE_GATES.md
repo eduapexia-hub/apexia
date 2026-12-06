@@ -1,3 +1,12 @@
+## B2G-7.0 Session 273 — existing syllabus evidence inventory
+
+**Disposition: INVENTORY COMPLETE WITH QUALIFICATIONS / ENTRY GATE NOT MET.** Repository-only inventory published at `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. The inventory distinguishes retained issuer source bytes, historical report-only inspections, third-party issuer copies, frameworks/deferred notices, eligibility/promotion routes and editorial academic/learning material. It does not create an official syllabus denominator.
+
+**New acceptance-critical finding:** B4C-006 WBCS 2025 points to the April 2025 two-paper PDF cancelled by PSC Notice 1; Gazette Notification 695 and PSC Notice 2 govern WBCS 2025. An append-only supersession adjudication is required before denominator use.
+
+Current counts: 21 families with at least one verified bounded recruitment candidate; 9 review-required-only; 3 unresolved/unverified recruitment leads; 2 eligibility-only families. F1 topics 0/35; family source_url null 35/35; cycle arrays empty. B4/R4 PARTIAL; B5/R5 OPEN. Next gates: adjudicate candidate/source lineage; separate recruitment, eligibility, promotion, limited-departmental and framework populations; resolve candidate/post/employer/authority mapping; then freeze cycle/stage/paper/subject/topic denominator. External acquisition requires separate owner approval.
+
+
 ## B2G-7.0 Session 272 — cycle inventory progress
 
 **Disposition: IN PROGRESS / ENTRY GATE NOT MET.** The 69-row B4/R4 cycle-candidate inventory is created and structurally checked (69 unique IDs, 12 columns, allowed enums). It contains 34 bounded claims marked verified, 26 review-required and 9 unverified, including framework/lineage/draft/unresolved lead rows. This is not 69 verified recruitment cycles and must not be used as the denominator. B4/R4 remains PARTIAL; B5/R5 OPEN. Entry still requires complete family-to-cycle/post/employer/authority crosswalk, duplicate/lineage resolution, inventory of held syllabus evidence, and source-backed stage/paper/subject/topic denominator. External source acquisition requires separate owner approval.
