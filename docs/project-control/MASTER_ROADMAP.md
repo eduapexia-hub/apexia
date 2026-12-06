@@ -1,3 +1,7 @@
+## B2G-7.1 current execution checkpoint — Session 293 (2026-12-07)
+
+Role/provenance/custody-state mapping now reconciles with zero mismatches across 51 source observations. A 146-link crosswalk ties observations to all 69 B4C candidates, append-only overlay rows and all 35 family-index review records; seven candidates have no overlay row and remain explicitly unadjudicated. Both retained PDF hashes have been independently verified against the repository manifest. Remaining exit work is final residual/version-lineage review, consolidated gate assessment, independent review and owner acceptance. 7.2 extraction remains gated.
+
 ## B2G-7.1 current execution checkpoint — Session 292 (2026-12-07)
 
 7.1 remains IN PROGRESS. Session 291 published the 88-record register and custody manifest. Session 292 corrected three inherited duplicate source IDs using explicit derived occurrence keys, preserving both observations and the original ledger; fetch-back confirms unique 88/88 keys and matching manifest. Remaining exit work: role/provenance adjudication, custody-attempt and no-byte review, version/supersession lineage, retained-asset checksum verification, residual matrix and independent review. No 7.2 extraction or denominator freeze until 7.1 exit and applicable authorization.
