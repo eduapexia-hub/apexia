@@ -1132,3 +1132,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-296-senior-B2G7-1-qualified-seal-and-7-2-controlled-start.md](SESSION-2026-12-07-296-senior-B2G7-1-qualified-seal-and-7-2-controlled-start.md) | Sole Senior — owner-qualified 7.1 seal and 7.2 controlled kickoff | Owner accepted 7.1 with the independent-review exception and residuals; sealed with qualifications. Started 7.2 contract/inventory design only. No new source acquisition or bulk extraction. |
+
+
+## Session 297 — 2026-12-07
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md](SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md) | Sole Senior — B2G-7.2 source inventory, extraction design and finite acquisition proposal | Reconciled 88 source register/custody rows, 146 lineage links, 69 candidate IDs, 51 source observations, 35 family index outcomes and 21 B5 leads; published 69-row gap matrix, extraction rubric/20 synthetic fixtures and 17 finite official-source acquisition target groups. 7.2 remains NOT SEALED; external retrieval awaits exact owner approval. |
