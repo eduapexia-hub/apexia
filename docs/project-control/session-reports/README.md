@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 295)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md](SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md) | Sole Senior — B2G-7.1 residual and acceptance assessment | Consolidates the 88-row normalized register/custody manifest, 146-link lineage crosswalk, seven no-overlay candidates, 9 partial / 5 blocked family outcomes and retained-byte verification. Recommends technical package complete with qualifications; independent review and owner acceptance pending; NOT SEALED. |
+
 ## New report — 2026-12-07 (Session 294)
 | Report | Agent / task | Summary |
 |---|---|---|
