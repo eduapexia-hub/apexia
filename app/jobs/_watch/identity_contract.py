@@ -166,6 +166,8 @@ def capture_identity(source_id: str, requested_url: str, captured_at: str,
     if not all(isinstance(v, str) and v.strip()
                for v in (source_id, requested_url, captured_at, response_hash)):
         raise IdentityError("capture identity requires source, URL, timestamp and response hash")
+    if len(response_hash) != 64 or any(ch not in "0123456789abcdef" for ch in response_hash):
+        raise IdentityError("capture response hash must be canonical lowercase SHA-256")
     return "cap_" + _stable_hash("capture", {
         "source_id": source_id.strip(), "requested_url": canonical_source_url(requested_url),
         "captured_at": captured_at.strip(), "response_hash": response_hash.strip()
