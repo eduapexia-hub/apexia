@@ -1,3 +1,7 @@
+## Current relay checkpoint — Senior Session 274 (2026-12-06)
+
+Published the dependency-aware detailed submilestone blueprint: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`. It decomposes B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. This is a plan only. B2G-7.0 remains ENTRY GATE NOT MET; B2G-8/9 are planned, not started; R0 is continuous, not fully complete. Continue from Session 273 evidence; do not reopen accepted B2G-5 or change B2F G-11. M5 NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE. Session 274 report is indexed below.
+
 ## Current relay checkpoint — Senior Session 273 (2026-12-06)
 
 B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET. Session 273 published a repository-only inventory of existing cycle-specific syllabus/scheme evidence: `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. The inventory identifies sparse retained issuer PDFs, report-only historical inspections, third-party provenance gaps, eligibility/promotion/framework exclusions and a material WBCS 2025 cancelled-source discrepancy in B4C-006. Next: append-only candidate adjudication and source-backed cycle denominator. No external source acquisition or runtime is authorized; separate owner approval is required before retrieval. B2G-5 qualified offline-only seal, B2G-6 documentary strategy qualifications, B2F G-11 deferred, M5 not accepted and separate M6 closed/not eligible remain unchanged.
