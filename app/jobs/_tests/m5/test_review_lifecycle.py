@@ -129,10 +129,15 @@ class ReviewLifecycleTests(unittest.TestCase):
         approve_for_publish(flow)
         move(flow, ReviewState.PUBLISHED)
         move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-b")
-        rejection = move(flow, ReviewState.REJECTED, reason="correction unsupported")
+        rejection = move(flow, ReviewState.CORRECTION_REJECTED, reason="correction unsupported")
         self.assertEqual(rejection.revision_hash, "revision-b")
         self.assertEqual(flow.original_revision_hash, "revision-a")
-        self.assertEqual(flow.state, ReviewState.REJECTED)
+        self.assertEqual(flow.pending_revision_hash, None)
+        self.assertEqual(flow.state, ReviewState.CORRECTION_REJECTED)
+        # The old publication remains current; a later correction must be reviewed afresh.
+        move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-c")
+        self.assertEqual(flow.original_revision_hash, "revision-a")
+        self.assertEqual(flow.pending_revision_hash, "revision-c")
 
     def test_candidate_identity_is_required(self):
         with self.assertRaises(ReviewError):
