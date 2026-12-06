@@ -88,5 +88,3 @@ Continue within the approved candidate list. Prioritise first-party source recov
 Fetch-back confirmed the report, archive README, evidence ledger, overlay, CURRENT_STATE, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, BLOCKERS, ACCEPTANCE_GATES and MASTER_ROADMAP contain Session 279 updates. The WBMSC URL was reconciled to the exact frozen B4C-040 locator; no malformed locator is retained in the report/ledger/overlay.
 
 Live issue metadata for PR #15 reports `state=open`, `draft=true`, and `closed_at=null`. The branch search confirms `senior/b2g-1-data-foundation-2026-12-01` exists. No merge, close or other PR lifecycle action was performed.
-
-**Final publication commit for this report addendum:** to be recorded from the GitHub write response and verified by fetch-back immediately after publication.
