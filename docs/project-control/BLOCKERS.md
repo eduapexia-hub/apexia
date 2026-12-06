@@ -1838,3 +1838,19 @@ Residuals:
 - WBPSC KPS exact cycle/notice not located.
 - Seven 7.1 no-overlay candidates B4C-037/039/041/042/043/064/065 remain unadjudicated.
 - No new official source artifact qualified for page-level extraction; 7.2-E QA/residual report next. Any extra source search, alternate host, retry or issuer-host confirmation requires new exact scope authorization.
+
+
+## Session 299 — B2G-7.2-E QA residuals
+
+The 17-group register passes structural and cross-artifact QA with qualifications: 17 unique ACQ IDs, 15 columns, all raw-byte retention false, hashes blank, extraction not done, and seven residual candidates preserved. This validates the record's internal consistency, not source authenticity, freshness, cycle completeness or syllabus coverage.
+
+Still open:
+- No new original issuer bytes retained; no page-level syllabus/scheme extraction.
+- WBPSC 2024 detailed schemes and exact KPS source not located in bounded pass.
+- WBSSC originating notices and full scheme/syllabus custody remain open.
+- HRB GNM full source/syllabus, Pharmacist 10/2023 and exact unresolved MO/Homoeopathic MO/Physiotherapist mappings remain open.
+- WBMSC exact primary artifacts blocked; P&RD Secretary GP bulletin and Azure Blob control unresolved.
+- Seven no-overlay candidates remain unadjudicated; 9 partial / 5 blocked family outcomes remain.
+- Independent 7.2 review and cycle/stage/paper/subject/topic denominator remain outstanding.
+- Any further external source retrieval/retry/alternate host or wider index pass requires new exact owner scope.
+
