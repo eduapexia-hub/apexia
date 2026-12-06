@@ -1,3 +1,23 @@
+## Senior Session 295 — B2G-7.1 consolidated exit assessment (2026-12-07)
+
+| Gate | Verdict |
+|---|---|
+| Normalized source register and custody manifest | PASS — 88 rows each, unique IDs, exact key parity |
+| Candidate/family joins | PASS — 69 candidate IDs, zero mismatches |
+| Overlay/family lineage | PASS WITH QUALIFICATIONS — 146 links; seven candidates have no overlay row and remain unadjudicated |
+| Role/provenance/custody mapping | PASS — zero mismatches across 51 source observations |
+| Retained asset integrity | PASS — both PDF byte counts and SHA-256 values independently match repository manifest |
+| 35-family official-index review | DELIVERABLE COMPLETE WITH QUALIFICATIONS — 21 match, 9 partial, 5 blocked |
+| Source-byte custody completeness | PARTIAL — 34 not retained, 7 failed attempts, 10 discovery-only; 35 index-only records |
+| Cycle/family completeness | NOT ESTABLISHED |
+| Recruitment-cycle and syllabus/topic denominators | NOT FROZEN |
+| Independent review | OUTSTANDING |
+| Owner acceptance | PENDING |
+| B2G-7.1 | TECHNICAL PACKAGE COMPLETE WITH QUALIFICATIONS — NOT SEALED |
+| B2G-7.2 | NOT STARTED / GATED |
+
+Recommendation: accept the technical package with the listed qualifications only after independent review or an explicit owner-approved exception. Do not start 7.2 before owner acceptance of 7.1. See the consolidated residual review and Session 295.
+
 ## Senior Session 293 — B2G-7.1 provenance and custody verification (2026-12-07)
 
 | Gate item | Status |
