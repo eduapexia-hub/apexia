@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 283)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-283-senior-B2G7-0-WBSSC-Special-Educator-cross-reference-and-official-index-followup.md](SESSION-2026-12-07-283-senior-B2G7-0-WBSSC-Special-Educator-cross-reference-and-official-index-followup.md) | Sole Senior — WBSSC Special Educator downstream cross-reference and approved-source follow-up | Official WBSSC Memo 1956 confirms originating Special Educator 1st SLST 2025 notification identity and separate track; original notice/scheme remain open. Rechecks PSC MVI Technical indicative notice and co-operative statutory framework. B4C-028 remains REVIEW_REQUIRED; B2G-7.0 entry gate unmet. |
+
 ## New report — 2026-12-07 (Session 282)
 
 | Report | Agent / task | Summary |
