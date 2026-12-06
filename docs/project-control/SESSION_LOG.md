@@ -1972,3 +1972,12 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Corrected ACQ-09 in 17-group register; revalidated 17 rows/15 columns, unique IDs, valid widths, raw bytes false and SHA blank throughout, one extraction-complete group and 16 other not extracted/notice-only. Updated acquisition attempt and QA reports; appended follow-through to Sessions 298/299; created Session 300 report.
 - Session 300 source-extract commit 3d1503dec56244ca65e1a13378bca95bddf4c554; register correction commit 1a6e71f7d3f088bb1cd8d4fce330a29a8873e9c2; session report commit 8d2d553cef55f5c0c711c38e283c8ffdd4242161. Follow-up report and QA updates also committed.
 - 7.2-D now includes one official syllabus heading extraction with qualifications; 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding. Next owner-facing residual/scope decision packet; any further source acquisition requires new exact approval. No canonical data/schema/app/DB/runtime/Actions/deployment/billing/merge/M5/M6 action.
+
+
+### Session 301 — next bounded official-source follow-up proposal (2026-12-07)
+
+- Prepared 12 exact next source groups NP-01..12 from Session 298–300 residuals and existing official locators; no external check/retrieval. Proposal covers WBPSC detailed 2024 schemes, WBSSC originating NTS/Special Educator notices/schemes, HRB Pharmacist 10/2023, exact WBMSC notices, P&RD bulletin, KPS, HRB unresolved candidate IDs, and exact Bankura/Purba Medinipur/City Civil Court source PDFs.
+- Proposal includes manual/read-only/$0 one-pass method, source/custody/extraction evidence fields and stop rules; no adjacent search/retry/alternate host/mirror promotion/unverified Blob or implementation/DB/runtime/deployment/billing/merge/denominator/M5/M6 actions.
+- Published docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md; Session 301 report docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md.
+- Proposal commit 811cfaf073860cba3f3534d29c86877ba3b3e340; Session 301 report commit 7f4bedc39e104670b21b8366218c511768e34f8b. PENDING OWNER APPROVAL; no new external source acquisition authorized.
+- Current 7.2-D has one official HRB GNM syllabus heading extraction (12 items/page 1); original bytes not retained, no hash/size/MIME claim; 16 other source groups remain not extracted/notice-only. 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding.
