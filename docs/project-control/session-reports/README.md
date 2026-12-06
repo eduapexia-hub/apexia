@@ -1139,3 +1139,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md](SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md) | Sole Senior — B2G-7.2 source inventory, extraction design and finite acquisition proposal | Reconciled 88 source register/custody rows, 146 lineage links, 69 candidate IDs, 51 source observations, 35 family index outcomes and 21 B5 leads; published 69-row gap matrix, extraction rubric/20 synthetic fixtures and 17 finite official-source acquisition target groups. 7.2 remains NOT SEALED; external retrieval awaits exact owner approval. |
+
+
+## New report — 2026-12-07 (Session 298)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-298-senior-B2G7-2-approved-17-group-source-inspection.md](SESSION-2026-12-07-298-senior-B2G7-2-approved-17-group-source-inspection.md) | Sole Senior — owner-approved B2G-7.2-D bounded issuer-source inspection | Executes exact 17-group manual/read-only/$0 proposal. Official index/route observations recorded; detailed schemes/syllabi and original source bytes remain incomplete; WBMSC blocked, P&RD target/host unresolved, seven no-overlay candidates remain unadjudicated. Publishes 17-row register and qualified acquisition report; no source hash/page/byte custody claims or canonical changes. 7.2-D inspection complete with qualifications, extraction/custody partial/open; 7.2-E QA next. |
