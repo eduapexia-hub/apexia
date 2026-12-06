@@ -53,3 +53,23 @@ No Actions workflow was dispatched; no tests/build/runtime or network/source fet
 This is a plan-only publication. B2G-7.0 remains entry-gate-not-met; B2G-8/9 are planned, not started; M5 R0 is continuous and not fully complete; M5 remains NOT ACCEPTED; B2F G-11 remains deferred; separate M6 remains closed.
 
 **Next:** continue B2G-7.0 repository-only append-only adjudication and cycle-denominator reconciliation using existing evidence. Stop before external acquisition and seek separate approval when the exact source-acquisition scope is ready for owner decision.
+
+
+## 7. Publication verification addendum
+
+The new plan and report were created on the existing development branch. The following sequential GitHub contents writes returned successful commit SHAs:
+
+- Plan: `a50e5ca912c9fd5c7923f1baca2c4e6cc03b5fd4`
+- Session report initial publication: `023e0e12a1f032225821467f058932516087ee55`
+- Project-control README: `6ced25de520293e74f99146d162a04aaa109d3b1`
+- CURRENT_STATE: `daa2a8f25e25268501c55ab07864977e0871378c`
+- MASTER_ROADMAP: `da5e5536bb2b794e463892786f2df0cb645f550f`
+- ACCEPTANCE_GATES: `38aff3f34a1600d06f24be3765cf4268a434dc71`
+- BLOCKERS: `a1b48d0edb6279acea26ac1ed759ff608a7411f5`
+- EVIDENCE_INDEX: `e11389b67089ce219a35580a68512f45d86b3e88`
+- SESSION_LOG: `bcb4f622e3d6f5f3c6e5f1626b8f2a40b8d93b52`
+- Session archive README: `2d565dce0a46a5e9333478652cedfa03bab847bd2`
+- M5 completion blueprint addendum: `5c542ffde589344c00d2fc501de7d7a466298abb`
+- WORK_REGISTER: `b24590a9d75ea95d9422418a6b12bc29754b662a`
+
+All 12 target paths (plan, report and ten control files including the M5 blueprint) were fetched back from the development branch after the writes; the Session 274 markers and planned work-register rows were present. The final pre-report-addendum control update commit was independently fetched by SHA and its commit metadata/diff confirmed the four new work-register rows. The final report addendum is being published now; its returned commit is the final session publication commit. PR #15 merge/draft state and the current branch tip were not independently queried via a PR-details endpoint in this session; no claim of merge, deployment or production change is made.
