@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 282)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-282-senior-B2G7-0-WBHRB-GNM-official-cycle-cross-reference.md](SESSION-2026-12-07-282-senior-B2G7-0-WBHRB-GNM-official-cycle-cross-reference.md) | Sole Senior — WBHRB GNM official cycle cross-reference | Adds official WBHRB Memo 278 evidence confirming GNM Advertisement 7/2025 and CBT occurrence; scorecard fields recorded. Original advertisement/full scheme/syllabus remain open; B4C-062 stays REVIEW_REQUIRED and B2G-7.0 entry gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 280)
 
 | Report | Agent / task | Summary |
