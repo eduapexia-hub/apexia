@@ -1,3 +1,10 @@
+## Senior Session 288 — KPS, co-operative route and P&RD portal lineage (2026-12-07)
+
+- B4C-065: bounded exact searches scoped to official WBPSC and Agriculture Department domains did not return an issuer-hosted Krishi Prayukti Sahayak recruitment advertisement/scheme/syllabus. This is not proof that no such recruitment exists; candidate remains UNVERIFIED.
+- B4C-068: official West Bengal Co-operative Societies Rules, 2011, Rules 105/105A/106 and Appendix: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf. Rules prescribe society-specific vacancy notification/selection committees and permit varying tests/interviews; not a universal examination or exact employer/post cycle. Candidate remains UNVERIFIED.
+- B4C-033/069: legacy official P&RD portal https://wbprd.wb.gov.in/ identifies itself as the official Department site and links to its new official website https://prd.wb.gov.in/. Evidence ledger S288-PNRD-PORTAL-001. This establishes portal lineage only; no target Secretary GP 2024–25 bulletin found and no issuer control established for `pnrdblob.blob.core.windows.net`.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-07-288-senior-B2G7-0-KPS-cooperative-PNRD-portal.md`.
+
 ## Senior Session 287 — WBSSC downstream primary evidence and P&RD index check (2026-12-07)
 
 - B4C-057: Commission-hosted “List of Tainted Candidates in c/w 3rd RLST NT (Non Teaching Staff), 2016 Exam”, dated 28.01.2026, 114 pages. It identifies the 2016 examination and post labels including Clerk, Group-D Peon and Group-D Lab Attendant: https://old.westbengalssc.com/sscorg/wbssc/download/notice/TOAL_TAINTED_LIST_NT_REMARKS_28_January_2026.pdf. Downstream candidate-status evidence only; original Advertisement 01/NT/2016, Notification Memo 666/6855/CSSC/ESTT/2016, scheme and syllabus remain unresolved. Evidence ledger S287-WBSSC-057-DOWNSTREAM-001; append-only overlay B4C-057; candidate remains REVIEW_REQUIRED; no raw bytes/hash claimed.
