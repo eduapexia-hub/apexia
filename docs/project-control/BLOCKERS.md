@@ -1854,3 +1854,10 @@ Still open:
 - Independent 7.2 review and cycle/stage/paper/subject/topic denominator remain outstanding.
 - Any further external source retrieval/retry/alternate host or wider index pass requires new exact owner scope.
 
+
+
+## Session 300 — one official syllabus extraction; residuals unchanged
+
+ACQ-09 HRB Staff Nurses Grade-II GNM 7/2025 now has a directly linked official issuer-hosted CBT syllabus PDF and 12 source-verbatim headings extracted from page 1. Original PDF bytes were not retained, so byte custody/hash remains open. This does not establish detailed subtopic coverage, full selection scheme, or a complete cycle/topic denominator.
+
+Remaining open: 16 of 17 acquisition groups still lack page-level syllabus extraction or are notice-only; WBPSC 2024 schemes/KPS, WBSSC originating docs/schemes, HRB Pharmacist 10/2023 and exact unresolved HRB candidate mappings, WBMSC primary artifacts, P&RD bulletin/host control, and seven no-overlay candidate adjudications remain unresolved. Independent review and cycle/stage/paper/subject/topic denominator remain outstanding. Further acquisition requires new exact owner scope.
