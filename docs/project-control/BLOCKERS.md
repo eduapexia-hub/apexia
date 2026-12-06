@@ -1618,3 +1618,16 @@ B2G-6.3 documentary policy is complete with qualifications. No host admission de
 - No Tier 2 runtime, scheduled execution, Actions, network capture or production allowlist authorized.
 
 Next: B2G-6.4 documentary independent corroboration/evidence model. B2F G-11 remains deferred/open/not sealed; M5 not accepted; separate M6 closed.
+
+
+
+## B2G-7 readiness — Session 271 (2026-12-06)
+
+**B2G7-01 — Recruitment-cycle and syllabus denominator — OPEN / BLOCKS 7.0 EXIT.** B4/R4 is PARTIAL. The 35 rows in `public/data/jobs/exams.json` are family-level records, not a verified list of distinct exam/recruitment cycles. Stage/paper/subject/topic populations cannot be counted from family summary strings. Required: reconcile official issuer cycles, employers, conducting authorities, posts, notices, stage and paper structure; preserve unknown/unpublished states.
+
+**B2G7-02 — 21-row starter lead scope/currentness — PARTIALLY DISPOSITIONED.** Exact 21-row CSV recovered at `docs/project-control/evidence/research-recovery-20261124/03_official_additions_and_syllabus/public_syllabus_sources_2026-11-24.csv`. Session 271 triaged all 21 as academic curricula/programme pages/course indexes/revision delta, not 21 recruitment-exam syllabi. No linked pages/PDFs fetched; currentness, supersession and cycle mapping remain NOT VERIFIED. Derived register: `docs/b2g/B2G-7.0_SOURCE_LEAD_SCOPE_DISPOSITION_2026-12-06.csv`.
+
+**B2G7-03 — Detailed plan and acquisition approval — OPEN.** Author the B2G-7 detailed plan after the cycle denominator and lead crosswalk are reconciled. External source acquisition requires separate explicit owner approval; the general approval to proceed with proposals does not authorize retrieval.
+
+No content collection or runtime action is authorized. See Session 271 and B2G-7.0 readiness report.
+
