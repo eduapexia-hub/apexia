@@ -1,3 +1,7 @@
+## B2G-6 handover prepared — Watchdog Tier 2 (2026-12-06)
+
+Owner-approved B2G-5 qualified seal is recorded in D-B2G-019. Next additive package is B2G-6: walled-host and corroboration strategy. Handover plan: `docs/b2g/B2G-6_TIER2_WALLED_HOST_CORROBORATION_STRATEGY.md`. Status: NOT STARTED; read-only repository inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately approved; no recurring execution, network crawling, Worker/Cron, DB, secrets, deployment, billing or paid services. B2G-6 is distinct from separate M6, which remains closed pending explicit M5 owner acceptance.
+
 ## Senior Session 260 — B2G-5 owner-approved qualified seal; B2G-6 next (2026-12-06)
 
 Owner approved Option A and D-B2G-019 records B2G-5 **SEALED WITH QUALIFICATIONS** for offline-only scope. B2G-5.1 is closed with the offline-only boundary; 5.2/5.4 offline contracts pass; 5.8 exact-head offline vertical slice accepted; transport, live DB atomicity/recovery, auth/durable audit/publication, account headroom and independent-review limitations carry forward. Exact candidate 21ec900; Actions run 47633450799 SUCCESS, 77/77 tests; generated output e392d16. Fourteen commits after tested candidate contain only project-control/docs and expected generated Life outputs; no app source/canonical/frozen inputs changed.
