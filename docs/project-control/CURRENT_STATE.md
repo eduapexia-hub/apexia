@@ -1,3 +1,7 @@
+## Senior Session 272 — B4/R4 cycle-candidate consolidation (2026-12-06)
+
+Created 69-row deduplicated candidate register B4C-001…B4C-069 from Sessions 100–120 (+ Session 95 citation), plus a synthesis report. Structural generation check: 69 rows, 69 unique IDs, 12 columns and allowed evidence/status enums. Dispositions: 34 bounded claims VERIFIED, 26 REVIEW_REQUIRED, 9 UNVERIFIED. These are not 69 verified cycles and not the cycle denominator: framework, draft, related-lineage and unresolved family leads remain separate. Third-party issuer-document mirrors are not promoted to first-party primary evidence. B4/R4 remains PARTIAL; B5/R5 OPEN; B2G-7.0 entry gate NOT MET. Next: crosswalk candidates against all 35 exam families, resolve duplicates/lineage and framework-vs-cycle populations, inventory already-held syllabus evidence, then construct source-backed stage/paper denominator. No external retrieval/source acquisition, runtime, Actions, DB, secrets, deployment, billing or canonical mutation.
+
 ## Senior Session 271 — B2G-7.0 readiness and owner direction (2026-12-06)
 
 Owner approved proceeding with the proposals. D-B2G-020 records acceptance of the B2G-6 documentary strategy direction with qualifications and continuation into B2G-7 readiness only; no source acquisition or runtime is authorized. B2G-6 is not runtime-ready; independent senior review remains unavailable.
