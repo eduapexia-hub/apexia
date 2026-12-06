@@ -1,3 +1,13 @@
+## Senior Session 279 — B2G-7.0 issuer-source follow-up (2026-12-07)
+
+- Continued only the exact Session 276 owner-approved manual/read-only candidate scope.
+- Inspected official WBHRB archive entry for Pharmacist Grade III 10/2023 and official homepage follow-up notice index (Memo 1027/HFW-53099/22/2023-HRB, 21.06.2024). Both linked PDFs inaccessible; cycle identity corroborated, scheme/source bytes not.
+- Bounded official HRB archive review did not surface GNM 7/2025 original; third-party copies remain discovery-only.
+- Found secondary-hosted issuer-authored 3rd RLST NT 2016 notice copy (Memo 666/6855/CSSC/ESTT/2016; Advt 01/NT/2016, 08.08.2016); no primary upgrade.
+- Re-opened WBMSC B4C-040 direct issuer URL; web reader and binary retrieval unavailable.
+- Appended five evidence/discovery rows and three custody-attempt rows; appended four candidate adjudications. No base inventory/crosswalk/canonical data changed.
+- No tests, Actions, runtime, DB/schema/write, secrets, deployment, billing, paid resources, merge or PR closure. B2G-7.0 ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; denominator not frozen. Exact next steps: continue remaining approved candidates, then 35-family index completeness and denominator reconciliation. Report: SESSION-2026-12-07-279-senior-B2G7-0-issuer-source-followup.md.
+
 ## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
 
 - Owner explicitly approved the exact Session 276 one-time/manual/read-only public issuer-source scope. Formal approval record published.
