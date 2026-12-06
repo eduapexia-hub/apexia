@@ -1,3 +1,13 @@
+## Current project checkpoint — Senior Session 260 (2026-12-06)
+
+- **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.
+- **B2G-5:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under Option A (D-B2G-019). Scope is offline-only; scheduled Worker/Cron/network runtime is excluded and remains under M5 v2 M6/M7 boundary. 5.1 closed; 5.2/5.4 offline PASS; 5.3/5.5/5.6/5.7 limitations retained; 5.8 owner-accepted.
+- **Evidence:** exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests; generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179.
+- **Next:** B2G-6 Watchdog Tier 2 — walled-host/corroboration strategy, read-only inventory/design. GitHub Actions remains prohibited for Tier 2 unless separately authorized.
+- **PR #15:** OPEN / DRAFT / UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **Separate M6:** CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. B2G-6 is distinct from M6.
+- **Report:** [Session 260](session-reports/SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md).
+
 ## Current project checkpoint — Senior Session 259 (2026-12-06)
 
 - **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.
