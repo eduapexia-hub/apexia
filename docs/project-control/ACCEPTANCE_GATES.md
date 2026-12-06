@@ -1,3 +1,18 @@
+## Senior Session 276 — B2G-7.0 source-acquisition scope preparation (2026-12-06)
+
+| Gate item | Current disposition |
+|---|---|
+| B4C route-population inventory | 69 rows reconciled; candidate classes are not a cycle denominator |
+| Source custody for unresolved candidates | INCOMPLETE; Session 276 approval request published |
+| External issuer-source acquisition | NOT AUTHORIZED — explicit owner decision required |
+| 35-family official-index completeness | NOT YET PERFORMED; requires bounded source-review authority |
+| Cycle/stage/paper/subject/topic denominator | NOT FROZEN |
+| B2G-7.0 entry gate | NOT MET |
+| B4/R4; B5/R5 | PARTIAL; OPEN |
+| Independent senior review | NOT AVAILABLE |
+
+The request does not waive any evidence or acceptance criterion. No downstream B2G-7 submilestone may be marked complete on the basis of the request document alone.
+
 ## Senior Session 275 — B2G-7.0 denominator diagnostic (2026-12-06)
 
 B2G-7.0 remains **IN PROGRESS / ENTRY GATE NOT MET**. The 69-row B4C register reconciles to 34 verified bounded claims, 26 review-required and 9 unverified; this is not a unique-cycle denominator. Only 30 rows are candidate_type=recruitment with bounded verified claims; 16 recruitment rows remain review-required. Eligibility, promotion, limited-departmental, framework, indicative, lineage, draft and unresolved leads must remain separate. Family presence (35/35) is not family completeness; 35/35 family source_url values remain null, F1 topic coverage is 0/35, and cycle arrays are empty. Do not freeze a cycle/stage/paper/subject/topic denominator or begin 7.1 until identity, route, source custody, exact scheme and missing-cycle gaps are resolved. External acquisition remains separately permissioned. See Session 275 diagnostic/report.
