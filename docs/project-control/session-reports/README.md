@@ -927,3 +927,9 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 
 ## New report — 2026-12-06 (Session 263)
 | [SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md](SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md) | Sole Senior — B2G-6.1 bootstrap, scope and control reconciliation | Recovered governing manual and latest owner-approved controls; verified live repo/PR #15/branch/head; reconciled B2G-5 offline-only qualified seal, B2G-6 Tier 2 boundary, M5 acceptance and separate M6 gate. 6.1 complete as control evidence only; 6.2 read-only inventory next. No runtime/Actions/network/DB/deployment/billing action. |
+
+
+## New report — 2026-12-06 (Session 264)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md](SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md) | Sole Senior — B2G-6.2 repository capability/evidence inventory | Static path-level inventory of source/host registries, reader/capture modules, provenance, fixtures, tests, workflows, persistence and review contracts. B2G-6.2 COMPLETE WITH QUALIFICATIONS; no workflow/network/runtime execution. B2G-6.3 next. |
