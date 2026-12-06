@@ -1,3 +1,12 @@
+## Current checkpoint — Senior Session 275 (2026-12-06)
+
+- Session 275 independently parsed the 69-row B4C candidate inventory and published a route-population/denominator diagnostic.
+- Candidate status totals remain 34 verified bounded claims, 26 review-required and 9 unverified; these are not unique cycles.
+- 30 rows are bounded verified recruitment claims, 16 recruitment rows remain review-required, and indicative/framework/eligibility/promotion/limited-departmental/lineage/draft/unresolved populations remain separate.
+- B2G-7.0 remains ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. No denominator freeze or syllabus topic extraction.
+- Next: continue repository-only adjudication; prepare exact source-acquisition scope for separate owner approval before retrieval.
+- Session 275 report: `docs/project-control/session-reports/SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md`.
+
 ## Current checkpoint — Senior Session 274 (2026-12-06)
 
 - Published detailed plan: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
