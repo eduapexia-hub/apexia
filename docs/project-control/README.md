@@ -1,3 +1,7 @@
+## Current B2G-7.1 checkpoint — Senior Session 293 (2026-12-07)
+
+Session 293 completed the bounded role/provenance/custody-state mapping (zero mismatches), published a 146-link candidate-to-observation/overlay/family crosswalk for all 69 candidate IDs and 35 families, and independently verified the exact byte sizes/SHA-256 hashes of both retained PDFs against the existing checksum manifest. Seven candidate IDs have no overlay row and remain explicitly unadjudicated. Final residual/acceptance review, independent review and owner acceptance remain pending; 7.1 is not sealed. See [Session 293](session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md).
+
 ## Current B2G-7.1 checkpoint — Senior Session 292 (2026-12-07)
 
 Session 292 reconciled three duplicate source IDs inherited from the original evidence ledger. Both observations in each pair are retained; the second occurrence receives a derived `-DUPLICATE-02` key in both the normalized register and custody manifest. Original ledger unchanged. Fetch-back: 88 unique register IDs, 88 unique custody IDs, exact key parity, zero unmapped candidate IDs and zero candidate/family mismatches. This is a structural correction only; provenance/custody/lineage review and independent review remain pending. See [Session 292](session-reports/SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md).
