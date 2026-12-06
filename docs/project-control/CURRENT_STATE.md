@@ -1,3 +1,11 @@
+## Senior Session 285 — WBHRB primary portal and GNM downstream verification (2026-12-07)
+
+Session 285 continued only within the exact Session 276-approved 29 candidate IDs. The actual issuer portal is `https://www.hrb.wb.gov.in/`; `wbhrb.in` redirects to a general exam-information site and is not the issuer portal. Official HRB Memo 278 dated 16.02.2026 confirms B4C-062's GNM 7/2025 advertisement identity/date, CBT dates and scorecard fields. Evidence S285-WBHRB-002 and append-only overlay row added. This is downstream corroboration only: original ad/full scheme/syllabus remain unresolved, so B4C-062 remains REVIEW_REQUIRED. Official HRB index evidence for B4C-064 added as a family-level observation only; B4C-064 remains unresolved. B4C-063 Pharmacist 10/2023 original ad/scheme not recovered; a different 11/2025 cycle was not substituted or added. No original bytes/hash/custody manifest claimed.
+
+**Gate unchanged:** B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; cycle/stage/paper/subject/topic denominator NOT FROZEN; independent review outstanding. B2G-7.1 onward gated; B2G-8/9 planned/not started; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE. Do not seal 7.0 or start 7.1 prematurely.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-285-senior-B2G7-0-WBHRB-primary-portal-and-GNM-downstream-verification.md`.
+
 ## Senior Session 284 — B2G-7.0 bounded official-index search follow-up (2026-12-07)
 
 Session 284 continued only the approved manual/read-only source scope. P&RD Secretary GP bulletin surfaced on an Azure Blob host with issuer control unverified; a third-party P&RD 27.02.2024 notification copy and third-party WBHRB GNM 7/2025 / Pharmacist 10/2023 copies are discovery-only. Three discovery-only rows appended to the source ledger; no candidate adjudication, base inventory, 35-family crosswalk, canonical data or denominator changed. No raw bytes/hash claimed. WBSSC originating notices/schemes, WBMSC originals, KPS exact source and employer-specific co-operative route remain unresolved.
