@@ -1,3 +1,10 @@
+
+
+## 10. Follow-on family crosswalk
+
+After publishing the candidate register, fetched the current `public/data/jobs/exams.json` and generated `docs/b2g/B2G-7.0_FAMILY_TO_CYCLE_CANDIDATE_CROSSWALK_2026-12-06.csv`. It contains all 35 exact family slugs and links each to one or more B4C candidate IDs. Repository-level result: 35/35 families have at least one candidate/lead row in this historical set; 24 have at least one bounded verified cycle claim, 9 are review-required-only, and 2 have unresolved-family-lead-only dispositions. These categories are crosswalk classifications, not completeness or official cycle counts. A family can have a verified example while still containing other undiscovered or unverified cycles. Family-level `source_url` remains null for all 35 in the fetched snapshot.
+
+The crosswalk is derived from repository records only; no new sources were fetched. It does not resolve the denominator blocker. Next: adjudicate per-family candidate sufficiency and lineage, identify additional cycles absent from Sessions 100–120, then inventory already-held syllabus evidence and derive stage/paper coverage.
 # Senior Session 272 — B4/R4 cycle-candidate consolidation for B2G-7.0
 
 **Date:** 2026-12-06  
