@@ -1,3 +1,14 @@
+## Senior Session 292 — B2G-7.1 duplicate source-ID reconciliation (2026-12-07)
+
+- Continued from Session 291; repository-only audit of original source ledger, normalized register, custody manifest, 35-family matrix, 69-row B4C inventory and overlay.
+- Found three original evidence IDs duplicated as identical source-ledger rows. Did not edit source ledger or discard either observation.
+- Assigned derived `-DUPLICATE-02` occurrence keys to second occurrences; aligned custody manifest keys and documented original IDs.
+- Fetch-back: 88 rows/25 columns and 88 unique IDs in register; 88 rows/17 columns and 88 unique IDs in custody; exact 88-key parity; zero unmapped candidate IDs and zero candidate/family mismatches.
+- Register blob `0cf30ca03cd37dfb1b2247af6bfd87cab78ddb6e`; custody blob `4ec83db556a21a860a6b0f506b40a10f64628d4d`.
+- No external acquisition, source-byte re-hash, application tests, Actions/runtime, DB, canonical data, deployment, billing, merge or PR lifecycle change.
+- 7.1 remains IN PROGRESS / NOT SEALED. Next: source-role/provenance, custody-state, version/supersession reconciliation and residual report.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md`.
+
 ## Senior Session 291 — B2G-7.1 source-register normalization pass 1 (2026-12-07)
 
 - Start HEAD `4904531bd0d2bd362890099b20c2fcc250c299f7`; branch `senior/b2g-1-data-foundation-2026-12-01`.
