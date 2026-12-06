@@ -109,3 +109,8 @@ Preserve: M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CL
 ## Session 264 — B2G-6.2 qualified closeout (2026-12-06)
 
 B2G-6.2 is **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Inventory: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; session report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Six workflows, source/host registers, readers/capture, fixtures, provenance, offline tests, persistence and review contracts were source-inspected. No test, workflow, network, DB, deployment, billing or runtime action was performed. No current-HEAD runtime proof is inferred. 6.3 is next; 6.4–6.8 remain NOT STARTED and dependency-gated. B2G-7 readiness remains gated. M5 NOT ACCEPTED; B2F G-11 deferred/open/not sealed; separate M6 closed.
+
+
+## Session 265 — B2G-6.3 documentary policy closeout (2026-12-06)
+
+B2G-6.3 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY POLICY ONLY**. Policy: `B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md`. It defines evidence-backed exact-host/subdomain/delegation/shared-tenant admission, origin and path scope, URL normalization/rejection, redirects, aliases, expiry, review and revocation. No real host was adjudicated or admitted; no allowlist/enforcement was created. No tests, DNS, HTTP, network, browser, archive, Actions, runtime, DB, deployment or billing activity occurred. 6.4 is next; 6.5–6.8 remain dependency-gated. Preserve all M5/M6/B2F/$0 restrictions.
