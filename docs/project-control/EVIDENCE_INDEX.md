@@ -1,3 +1,8 @@
+## Session 295 — B2G-7.1 residual and acceptance package (2026-12-07)
+
+- [Consolidated residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md): 88-row source/custody package, 146-link lineage, 69 candidate IDs, 35 family outcomes, explicit seven no-overlay residuals, custody qualifications and retained PDF hash verification.
+- [Session 295 report](session-reports/SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md): recommends technical package complete with qualifications; independent review/owner acceptance pending; NOT SEALED.
+
 ## Session 293 — B2G-7.1 provenance, lineage and retained-byte verification (2026-12-07)
 
 - [Session 293 report](session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md): zero role/provenance/custody mapping mismatches; all 69 candidates and 35 family slugs mapped; both retained PDFs independently re-hashed and matched manifest.
