@@ -1,3 +1,11 @@
+## Session 269 — B2G-6.7 operating model and decision package
+
+- Documentary artifact: `docs/b2g/B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md`.
+- Evidence type: options analysis and proposed operating model; no option implemented or activated.
+- Recommendation: manual owner-reviewed evidence intake with static versioned evidence packages; source acquisition separately permissioned; no scheduled polling/Actions/Worker/Cron/automatic publication.
+- Owner design acceptance pending; runtime authorization not requested or inferred.
+
 ## Session 268 — B2G-6.6 workload and $0 feasibility model
 
 - Documentary artifact: `docs/b2g/B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`.
