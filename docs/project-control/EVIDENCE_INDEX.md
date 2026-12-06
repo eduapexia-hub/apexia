@@ -2,7 +2,7 @@
 
 - Exact source/test candidate: `212b94f206c07c0e47534ce5e5444388c596819f`; implementation commit `a2c16ce67d68f75828afdd208080887404c591fa`.
 - GitHub Actions run 47632844948 / run 111: SUCCESS; 77/77 Python B2G-5 tests; configured regression, syntax, route, sitemap, link and frozen-input checks passed.
-- Generated-output commit/current branch head: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`.
+- Generated-output commit: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`.
 - Artifact 15980696126; SHA-256 `a0085866cdc036e105e98f7e2f401bcbbafc73e0a51f1bdf79e608d86b467e1a`.
 - Route evidence: 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links; zero broken links/missing fragments; ten frozen snapshot artifacts match exact Git blob hashes.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md`.
