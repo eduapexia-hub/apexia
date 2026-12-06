@@ -1,3 +1,13 @@
+## Session 258 — B2G-5.6 canonical revision hash hardening (2026-12-06)
+
+- Exact source/test candidate: `212b94f206c07c0e47534ce5e5444388c596819f`; implementation commit `a2c16ce67d68f75828afdd208080887404c591fa`.
+- GitHub Actions run 47632844948 / run 111: SUCCESS; 77/77 Python B2G-5 tests; configured regression, syntax, route, sitemap, link and frozen-input checks passed.
+- Generated-output commit/current branch head: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`.
+- Artifact 15980696126; SHA-256 `a0085866cdc036e105e98f7e2f401bcbbafc73e0a51f1bdf79e608d86b467e1a`.
+- Route evidence: 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links; zero broken links/missing fragments; ten frozen snapshot artifacts match exact Git blob hashes.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md`.
+- Qualification: all of the above is offline CI and generated static output evidence. It is not real transport, production security, database atomicity, durable audit, authenticated review or runtime approval.
+
 ## Session 241 — exact-source fetch security and lifecycle design (2026-12-06)
 
 - Exact reviewed SHA: `1abaaca91114347efa98ec366846281831b83490` (PR #15 head at session start).
