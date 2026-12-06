@@ -1,3 +1,11 @@
+## Session 270 — B2G-6.8 strategy consistency and B2G-7 handoff
+
+- Documentary artifact: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md`.
+- Evidence type: internal cross-document consistency and dependency audit; not independent review or owner acceptance.
+- B2G-6 overall ready for owner design review only; runtime readiness not established.
+- B2G-7 7.0 blocked pending M5 B5/R5 source/denominator, exact 21-lead register, syllabus denominator/schema, detailed plan and separate acquisition approval.
+
 ## Session 269 — B2G-6.7 operating model and decision package
 
 - Documentary artifact: `docs/b2g/B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`.
