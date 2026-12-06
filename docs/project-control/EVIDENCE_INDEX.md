@@ -1678,3 +1678,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — appended B4C-040/047/048 source qualification and denominator treatment. No base inventory or canonical data changed.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md`.
 - Next: continue primary-source recovery in the exact approved scope; complete the bounded 35-family index review and independent cycle denominator only after source triage.
+
+## Senior Session 281 — B2G-7.0 source discovery
+
+- `docs/b2g/B2G-7.0_SESSION277_PRIMARY_SOURCE_EVIDENCE_LEDGER_2026-12-06.csv` — appended S281-WBMSC-040-SECONDARY-001, S281-WBMSC-047-SECONDARY-001 and S281-WBMSC-048-SECONDARY-001. All are third-party-hosted issuer-authored copies and explicitly discovery-only; no raw bytes/hash.
+- `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — appended B4C-040/047/048 source qualification and denominator treatment. No base inventory or canonical data changed.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md`.
+- Next: continue primary-source recovery in the exact approved scope; complete the bounded 35-family index review and independent cycle denominator only after source triage.
