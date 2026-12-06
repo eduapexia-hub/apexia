@@ -11,8 +11,10 @@ Hardened `batch_manifest._validated_records` to require exactly 64 lowercase hex
 ## Exact candidate / workflow
 - Implementation commit: `946702647df1ab8aaeb652710f0c7ea857ab4400`
 - Test commit / exact candidate: `37189e4491dd8bb0781daac8e6f96967a5576eb6`
-- Actions run `47628914840` (run 107) is IN_PROGRESS at report creation; exact result pending.
-- Prior implementation-only run 106 was cancelled by concurrency. Run 107 is attached to the test commit. Do not mark PASS until run completion and log inspection.
+- Actions run `47628914840` (run 107), exact SHA `37189e4491dd8bb0781daac8e6f96967a5576eb6`, completed.
+- B2G-5 offline policy/identity/batch/review/integration test step: **SUCCESS**
+- Syntax, design-token, B2G-4.2 fixtures, M2B/layout, Life Engine, frozen snapshot, Jobs→Life generation, B2G-4.3–4.6, domain/accessibility, vacancy/feed, route/link, canonical input and diff checks: **SUCCESS**
+- Overall workflow: **FAILED only at final generated-output push** (same non-fast-forward race; no force-push). Therefore exact offline tests and validation pass, but workflow remains not green.
 
 ## Sub-milestone disposition
 B2G-5.4/5.5 offline model hardening continues; no live DB transaction proof. The batch ledger remains an in-memory simulation, not durable atomic persistence. Reader visibility, real transactional implementation, recovery persistence, authenticated review and owner acceptance remain open. B2G-5 is not sealed.
