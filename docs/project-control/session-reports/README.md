@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 284)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-284-senior-B2G7-0-bounded-official-index-search-followup.md](SESSION-2026-12-07-284-senior-B2G7-0-bounded-official-index-search-followup.md) | Sole Senior — bounded B2G-7.0 official-index search follow-up | Bounded Session 276-approved search surfaced a P&RD Secretary GP bulletin on an Azure Blob host whose issuer control remains unverified, a third-party P&RD 2024 notification copy, and third-party WBHRB GNM/Pharmacist copies. All were logged as discovery-only; no candidate status or denominator was changed. B2G-7.0 entry gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 283)
 
 | Report | Agent / task | Summary |
