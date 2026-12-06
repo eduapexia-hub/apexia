@@ -1,3 +1,11 @@
+## Session 289 update — B2G-7.0 35-family review residual blockers (2026-12-07)
+
+**Review pass completed; family/cycle completeness remains OPEN.** The exact 35 family slugs have a documented index-review disposition (21 match, 9 partial, 5 blocked). Five WBMSC-led families remain blocked because the official WBMSC root/index and direct issuer locator are inaccessible. Nine partial families retain issuer/route coverage gaps: co-operative/WEBCSC, P&RD/DLSC, WBSSC legacy 2016 archive, four multi-employer court families, KPS and Upper Primary TET. The 21 match rows also contain additional cycle/post leads requiring reconciliation against B4C-001…069 before any denominator change.
+
+**Next required action:** create a family-lead-to-candidate reconciliation matrix; identify duplicates, distinct cycles, post streams, frameworks, eligibility tests, promotion/limited-departmental routes, indicative/draft items and unresolved leads. Then independently reconcile the distinct recruitment-cycle denominator and only afterward freeze stage/paper/component/subject/topic denominator. No B2G-7.0 seal or B2G-7.1 start until acceptance gates and independent review pass.
+
+Full report: `docs/project-control/session-reports/SESSION-2026-12-07-289-senior-B2G7-0-35-family-official-index-review.md`.
+
 ## Session 288 update — B2G7-0-SOURCE-01 / KPS, co-operative and P&RD portal (2026-12-07)
 
 **Status OPEN / SOURCE IDENTIFICATION INCOMPLETE.** B4C-065 Krishi Prayukti Sahayak remains UNVERIFIED; bounded searches of official WBPSC and Agriculture Department domains did not locate an issuer-hosted cycle notice or scheme. B4C-068 remains UNVERIFIED; official co-operative rules establish employer-specific recruitment processes but no exact employer/post/notice was recovered, and no universal co-operative exam may be inferred. For B4C-033/069, official portal lineage is now established from legacy `wbprd.wb.gov.in` to `prd.wb.gov.in` (S288-PNRD-PORTAL-001), but the Secretary GP 2024–25 bulletin remains unrecovered and `pnrdblob.blob.core.windows.net` issuer control remains unverified. Do not open/promote the Azure Blob absent proof of issuer control.
