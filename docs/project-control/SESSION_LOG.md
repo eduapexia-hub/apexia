@@ -1748,3 +1748,10 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - No tests, builds, Actions, runtime, DB/canonical writes, secrets, deployment, billing, paid services, merge or PR closure.
 - B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review and denominator open. Next: continue exact approved primary-source candidates and then independent denominator reconciliation.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md`.
+
+
+### Session 281 final publication verification
+
+- Final verified development branch / PR #15 head after all Session 281 report, evidence and control-record commits: `41feb87592033fd1f93cce205514450ba53e2292`.
+- PR #15 OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head `senior/b2g-1-data-foundation-2026-12-01`.
+- Fetch-back confirmed Session 281 report, archive index, evidence ledger, append-only overlay and seven updated project-control records.
