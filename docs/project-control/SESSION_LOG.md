@@ -1694,3 +1694,14 @@ Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.
 ## Session 271 — mandatory bootstrap completion addendum
 
 Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutable M5 audit dossier on `audit/m5-independent-dossier@55924701ece555411c59841dba9770cd59bc0558` and PR #1 OPEN/UNMERGED; read all required dossier sections/registers/evidence/changelog. No audit files changed. Read `JUNIOR_TASKS.md`; J-SOURCE-003 remains READY with no junior identity/session assigned, so no delegation was started. No local checkout/working-tree claim; no tests, Actions, external source fetches or runtime. Development PR #15 remains OPEN/DRAFT/UNMERGED. Pre-addendum development HEAD: `b4bd369d8acc620752df63e8dcbcdfad6825bb73`.
+
+## Senior Session 278 — B2G-7.0 primary-source acquisition continuation (2026-12-07)
+
+- Recovered ApexJobMasterGPT.md v2.0, Session 277 report/archive index, approved Session 276 scope, current controls and exact 29-candidate list.
+- Inspected official Bankura Judgeship Employment Notification 01-2024 and Purba Medinipur Judgeship Employment Notification 01/DRC/2025; these are distinct bounded cycles under B4C-066/067 with separate post-specific schemes. Broad court-family denominator remains open.
+- Inspected official WBSSC 3rd RLST NT 2016 downstream notice (B4C-057); original recruitment scheme remains unresolved. Inspected official Co-operative Societies Rules 2011 (B4C-068); statutory framework only, not a cycle.
+- Appended four evidence ledger rows and one pending-review court-cycle overlay adjudication. Base 69-row candidate inventory, 35-family crosswalk and canonical data unchanged.
+- Original source bytes not retained; no SHA-256/file metadata claims. No tests, Actions, runtime, DB, secrets, deployment, billing, merge or PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review pending; denominator not frozen. Next: continue exact approved source batches, source-byte custody, then 35-family official-index review and independent denominator reconciliation.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-07-278-senior-B2G7-0-primary-source-acquisition-continuation.md`.
+
