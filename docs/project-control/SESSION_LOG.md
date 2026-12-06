@@ -1,3 +1,11 @@
+## Senior Session 275 — B2G-7.0 route-population and denominator diagnostic (2026-12-06)
+
+- Start: PR #15 head `f702eb9bc1fd127c35032a3fbc431a0b3d46bbbb`; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- Created route-population/denominator diagnostic; independently parsed 69 candidate rows (34 verified bounded, 26 review-required, 9 unverified); no denominator freeze.
+- Updated current state, roadmap, work register, gates, blockers, evidence index, README and archive index.
+- No external source acquisition, tests/runtime, Actions, canonical data/DB/secrets/deploy/billing/merge/production action.
+- Next: repository-only adjudication and separately approved source-acquisition scope. Report: `session-reports/SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md`.
+
 ## Senior Session 274 — B2G-7/8/9 and M5 R0 roadmap (2026-12-06)
 
 - Starting context: Session 273; B2G-7.0 entry gate not met; B4/R4 partial; B5/R5 open.
