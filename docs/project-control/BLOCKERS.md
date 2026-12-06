@@ -1,3 +1,21 @@
+# Session 260 — post-seal blocker / qualification disposition (2026-12-06)
+
+B2G-5 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** under Option A. The scope-hierarchy conflict for G5 is resolved: B2G-5 is offline-only; scheduled Worker/Cron/network runtime is outside G5 and remains subject to the M5 v2 M6/M7 boundary.
+
+- **B2G5-B01 Scope hierarchy:** **CLOSED FOR G5 SCOPE** by D-B2G-019. This does not authorize scheduled runtime; M5 v2 governs and G5 excludes Worker/Cron.
+- **B2G5-B02 Batch atomicity:** **CARRY-FORWARD QUALIFICATION / OPEN FOR LIVE RUNTIME.** Offline model and fake-REST tests only; no live whole-batch transaction, durable commit marker, cross-process concurrency or durable recovery proof.
+- **B2G5-B03 Secure transport:** **CARRY-FORWARD QUALIFICATION / OPEN FOR NETWORK RUNTIME.** Policy/threat model only; no actual HTTPS client, DNS/peer pinning, SSRF-safe fetch boundary, size caps or robots/rate enforcement.
+- **B2G5-B04 Zero-cost capacity:** **CARRY-FORWARD QUALIFICATION / NOT ESTABLISHED.** Published free-tier limits recorded; owner account usage and workload headroom unknown. No provisioning or billing.
+- **B2G5-B05 Generated-output push drift:** **RESOLVED FOR EXACT CANDIDATE** by successful exact-head runs 111/112; run 112 pushed generated output e392d16. No force-push.
+- **B2G5-B06 Durable review/publication integration:** **CARRY-FORWARD QUALIFICATION / OPEN.** Offline lifecycle and canonical revision checks pass; actor authentication, reviewer authorization, durable audit/evidence and publication API/UI absent.
+- **B2G5-B07 End-to-end pipeline:** **OWNER-ACCEPTED WITH QUALIFICATIONS.** Exact-head run 112: 77/77 Python tests and configured acceptance workflow PASS. No live transport or production persistence.
+
+No independent senior reviewer participated. CI and internal review are not represented as independent review. No production runtime was built or approved. See D-B2G-019 and Session 260 report.
+
+**Next work:** B2G-6 Watchdog Tier 2 walled-host/corroboration strategy, read-only inventory/design only; GitHub Actions remains prohibited for Tier 2 absent separate owner authorization. M5 remains not accepted; M6 closed; B2F G-11 deferred.
+
+---
+
 # Session 259 blocker reconciliation — 2026-12-06
 
 - **B2G5-B05 Generated-output push drift:** latest exact candidate `21ec9003344850449e4404916c446fd9609caae4` completed run 112 SUCCESS; generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`. Prior run 109 push race remains historical and is superseded by successful exact-head runs 111 and 112.
