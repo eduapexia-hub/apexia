@@ -1816,3 +1816,9 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Extraction register: docs/b2g/B2G-7.2-D_HRB_GNM_7-2025_OFFICIAL_CBT_SYLLABUS_EXTRACT_2026-12-07.csv (12 ordered headings, source artifact ID, exact issuer URL, page 1 locator, custody qualification).
 - Updated 17-group register: docs/b2g/B2G-7.2-D_APPROVED_17_GROUP_SOURCE_CHECK_REGISTER_2026-12-07.csv; ACQ-09 now extracted; all 17 rows still raw-byte false/SHA blank.
 - Updated 7.2-D attempt report and 7.2-E QA residual review include Session 300 follow-through. Session report: docs/project-control/session-reports/SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md.
+
+
+## Session 301 — next source follow-up approval proposal
+
+- Exact 12-group next pass proposal: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md — prepared from existing source/cycle/syllabus gaps; NP-01..12 known official locators, manual/read-only/$0 one-pass scope and stop rules; NO external retrieval performed; OWNER APPROVAL REQUIRED.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md. Next owner decision is approve exact NP-01..12 or decline and keep repository-only work.
