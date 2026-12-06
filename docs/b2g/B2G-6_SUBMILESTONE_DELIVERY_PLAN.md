@@ -19,7 +19,7 @@ If any gate needs a prohibited capability, mark it BLOCKED/OWNER DECISION REQUIR
 
 | Gate | Name | Status | Depends on | Output / exit |
 |---|---|---|---|---|
-| **6.1** | Bootstrap, scope and control reconciliation | NOT STARTED | B2G-5 qualified seal | Verified exact branch/PR/head, current controls, Tier 1/2/M5/M6 boundaries and approved inventory scope; stop if conflicting owner direction |
+| **6.1** | Bootstrap, scope and control reconciliation | **COMPLETE — SESSION 263** | B2G-5 qualified seal | Live branch/PR/head, current controls, Tier 1/2/M5/M6 boundaries and approved inventory scope reconciled. No runtime readiness inferred; see Session 263 report. |
 | **6.2** | Repository capability and evidence inventory | NOT STARTED | 6.1 | Read-only path-by-path inventory of workflows (inspect only), source/host registries, readers/capture harnesses, archive fixtures, provenance, tests and existing contracts; capability matrix with “exists / tested / runtime-proven / absent” labels |
 | **6.3** | Walled-host admission and URL scope policy | NOT STARTED | 6.2 | Policy for official owner proof, exact host vs subdomain, aliases/shared hosting, redirect rules, URL normalization, allowed paths, unknown hosts, expiry/review/revocation and evidence trail; no production allowlist |
 | **6.4** | Independent corroboration and evidence model | NOT STARTED | 6.2, 6.3 | Evidence classes and source-independence criteria; first-party authority vs secondary corroboration; syndicated duplicates, publisher ownership, timestamps, hashes, stale/withdrawn archives, conflicts and resolution matrix |
@@ -101,6 +101,6 @@ Owner review/acceptance of design is not approval for runtime. Runtime requires 
 
 ## 5. Future senior handover
 
-Immediate next action: execute **6.1 only**, then 6.2 read-only inventory. Update the control centre and report after meaningful gates. Do not jump into 6.3–6.7 before their dependencies and evidence are reviewed. Do not start B2G-7 content collection until 6.8/7.0 handoff and its own plan are recorded.
+Immediate next action: execute **6.2 read-only repository capability/evidence inventory**. Session 263 completed 6.1; see its report and synchronized control-centre records. Update the control centre and report after meaningful gates. Do not jump into 6.3–6.7 before their dependencies and evidence are reviewed. Do not start B2G-7 content collection until 6.8/7.0 handoff and its own plan are recorded.
 
 Preserve: M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED until explicit M5 owner acceptance; B2G-5 qualified offline-only seal; PR #15 OPEN/DRAFT/UNMERGED; all $0, production, data, DB, secret, deployment, merge and Actions restrictions.
