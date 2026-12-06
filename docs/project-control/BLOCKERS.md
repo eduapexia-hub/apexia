@@ -1,3 +1,9 @@
+## Session 288 update — B2G7-0-SOURCE-01 / KPS, co-operative and P&RD portal (2026-12-07)
+
+**Status OPEN / SOURCE IDENTIFICATION INCOMPLETE.** B4C-065 Krishi Prayukti Sahayak remains UNVERIFIED; bounded searches of official WBPSC and Agriculture Department domains did not locate an issuer-hosted cycle notice or scheme. B4C-068 remains UNVERIFIED; official co-operative rules establish employer-specific recruitment processes but no exact employer/post/notice was recovered, and no universal co-operative exam may be inferred. For B4C-033/069, official portal lineage is now established from legacy `wbprd.wb.gov.in` to `prd.wb.gov.in` (S288-PNRD-PORTAL-001), but the Secretary GP 2024–25 bulletin remains unrecovered and `pnrdblob.blob.core.windows.net` issuer control remains unverified. Do not open/promote the Azure Blob absent proof of issuer control.
+
+B2G-7.0 entry gate remains NOT MET; 35-family official-index completeness, independent review and cycle/stage/paper/subject/topic denominator remain outstanding. Full report: `docs/project-control/session-reports/SESSION-2026-12-07-288-senior-B2G7-0-KPS-cooperative-PNRD-portal.md`.
+
 ## Session 287 update — B2G7-0-SOURCE-01 / WBSSC and P&RD (2026-12-07)
 
 **Status OPEN / PARTIAL DOWNSTREAM CORROBORATION; ORIGINAL DOCUMENTS AND SCHEME OPEN.** B4C-028 official Memo 1956 confirms originating Special Educator Notification 1702/7002/CSSC/ESTT/2025 (09.09.2025), but original notice and full scheme/syllabus remain unrecovered. B4C-029 official Clerk Memo 2037 and Group-D Memo 2036 confirm one NTS Notification 1803/7014/CSSC/ESTT/2025 (09.10.2025) with separate post streams; original notice and detailed post-wise schemes remain unrecovered. B4C-057 official 114-page tainted-candidate list confirms the 3rd RLST NT 2016 exam and post labels, but is not the original Advertisement 01/NT/2016 or scheme; it remains REVIEW_REQUIRED.
