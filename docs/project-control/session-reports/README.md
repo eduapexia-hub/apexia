@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 268)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md](SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md) | Sole Senior — B2G-6.6 zero-cost feasibility and workload envelope | Offline workload formulas, hypothetical sensitivity examples, dated public quota comparison and operating-option analysis. Actual source workload and account headroom remain unknown; $0 feasibility not established. No account/network/runtime actions. B2G-6.7 is next. |
+
 ## New report — 2026-12-06 (Session 267)
 
 | Report | Agent / task | Summary |
