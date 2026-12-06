@@ -1,6 +1,6 @@
 # B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
 
-**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 COMPLETE WITH QUALIFICATIONS; B2G-6.7 NEXT.  
+**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 COMPLETE WITH QUALIFICATIONS; B2G-6.7 COMPLETE WITH QUALIFICATIONS; B2G-6.8 NEXT.  
 **Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
 **Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
 
@@ -92,3 +92,8 @@ B2G-6.5 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY THREAT MODEL ONLY**. D
 ## Session 268 — B2G-6.6 offline feasibility closeout
 
 B2G-6.6 is **COMPLETE WITH QUALIFICATIONS — OFFLINE FEASIBILITY MODEL ONLY; ACCOUNT HEADROOM UNKNOWN**. Deliverable: `B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`; Session 268 report: `SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md`. It defines workload variables/formulas for approved source-route count, cadence, listing/detail/attachment/retry fan-out, bytes, retention, database/audit growth and human review; includes clearly hypothetical sensitivity examples; distinguishes daily quotas from per-invocation CPU/subrequest/connection constraints; reuses the dated B2G-5.7 public quota matrix; compares manual, static snapshot, externally supplied and future runtime options. No source denominator, payload, CPU, account usage or remaining quota was measured. No account access, provisioning, payment, Actions, network, runtime, DB or billing action occurred. Strict $0 feasibility remains NOT ESTABLISHED. B2G-6.7 is next.
+
+
+## Session 269 — B2G-6.7 operating model and decision package
+
+B2G-6.7 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY DECISION PACKAGE ONLY; OWNER DESIGN ACCEPTANCE PENDING**. Deliverable: `B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`; Session 269 report: `SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md`. It compares manual owner-reviewed intake, static evidence packages, externally supplied capture, future on-demand capture and scheduled polling. Recommendation: retain manual evidence intake with static versioned evidence packages; acquisition remains separately permissioned; no scheduled polling/Actions/Worker/Cron or automated publication. Roles, lifecycle, failure/rollback, retention/privacy, manual monitoring, $0 and owner approval gates are defined. No option implemented or activated. Owner design acceptance is pending; runtime approval is not requested or implied. B2G-6.8 is next.
