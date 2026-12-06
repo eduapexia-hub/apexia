@@ -1,3 +1,23 @@
+## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
+
+**Disposition: PARTIAL PRIMARY-SOURCE INSPECTION — ENTRY GATE NOT MET.**
+
+| Evidence / gate | Result |
+|---|---|
+| Bankura Judgeship Employment Notification 01-2024 | Official PDF inspected; bounded post-specific recruitment schemes evidenced |
+| Purba Medinipur Judgeship Employment Notification 01/DRC/2025 | Official PDF inspected; separate post-specific schemes evidenced |
+| WBSSC 3rd RLST NT 2016 | Official downstream notice confirms cycle label and Clerk/Group-D streams; original scheme unresolved |
+| Co-operative Societies Rules 2011 | Official framework inspected; not a recruitment cycle |
+| Append-only source ledger | Four rows appended; original bytes not retained; no hashes |
+| Candidate adjudication overlay | One B4C-066/067 bounded-cycle entry appended; independent review pending |
+| 35-family official-index completeness | NOT PERFORMED |
+| Cycle/stage/paper/subject/topic denominator | NOT FROZEN |
+| B2G-7.0 entry gate | NOT MET |
+| B4/R4; B5/R5 | PARTIAL; OPEN |
+
+No base candidate rows or canonical application data changed. No tests, Actions, runtime, DB/schema/write, secrets, deployment, billing, merge or PR closure. See Session 278 report and evidence ledger.
+
+
 ## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
 
 | Gate item | Current disposition |
