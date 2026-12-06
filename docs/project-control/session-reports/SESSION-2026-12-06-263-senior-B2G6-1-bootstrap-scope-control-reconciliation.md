@@ -40,3 +40,11 @@ Begin **B2G-6.2 Read-only Repository Capability and Evidence Inventory**. Inspec
 
 ## Handover
 Read this report, Session 260/D-B2G-019, Session 261 M5→M6 blueprint, Session 262 B2G-6 decomposition, B2G-6 plan and Tier 2 handover. Reconfirm live branch/HEAD/PR before continuing. This report records Session 263's starting and ending checkpoint; later control-only commits will advance HEAD.
+
+
+## End-of-session GitHub verification
+
+- Session report and control-centre updates are committed and fetched back from the live continuation branch.
+- PR #15 rechecked after synchronization: OPEN / DRAFT / UNMERGED; branch remains senior/b2g-1-data-foundation-2026-12-01; base remains senior/b2g-0-blueprint-reconciliation-2026-12-01.
+- Latest head before this report's final index/control-only update: 0850abcb415d1fae590e323413919b2bf6e44975. No app source, canonical data, production, DB, secret, Actions, deployment, billing, merge or main-branch change.
+- Exact final head must be re-read by the next session before work; this report update itself advances the branch.
