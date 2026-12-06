@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 286)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md](SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md) | Sole Senior — WBMSC primary-source recovery attempt | Rechecked the exact approved B4C-036–048 batch. WBMSC issuer root and frozen B4C-040 direct locator remained inaccessible; exact searches scoped to issuer and application/document domains returned no matching originals. Third-party copies remain discovery-only. No candidate status, evidence denominator or canonical data changed; B2G-7.0 entry gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 285)
 
 | Report | Agent / task | Summary |
