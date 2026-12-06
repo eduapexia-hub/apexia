@@ -69,3 +69,21 @@ No tests, builds, Actions, runtime, automated crawling, DB/schema/canonical writ
 ## 6. Exact next action
 
 Continue only the approved candidate list. Prioritise official originating WBSSC NTS 2025 notification and Special Educator notice/scheme; then return to remaining WBMSC B4C-036–048, WBHRB GNM/medical-family exact notices, WBPSC detailed schemes/KPS, P&RD district/post notices and co-operative employer-specific routes. Keep downstream references, frameworks and secondary copies separate from primary recruitment notices and scheme evidence. Once candidate acquisition is complete, perform the bounded 35-family official-index completeness review and independent cycle-denominator reconciliation; do not seal B2G-7.0 or start 7.1 prematurely.
+
+
+## 7. Publication and fetch-back verification
+
+- Starting branch/PR head verified at bootstrap: `92c93da75102d1076331020ce9843e52a84dbc91`.
+- Evidence ledger append commit: `69c294121e8a20f5fbb1b67ce02d2e5e7f1e7c54`.
+- Candidate adjudication overlay append commit: `dd5b5ff19ac183d05ff58fc5fc2e2cd631c1a938`.
+- Session report initial publication commit: `3a4140ca88596623b3d5bb576bac37f127fca3fa`.
+- Archive index commit: `b6a763245ca9742e9e3a56cfbf0744882b928486`.
+- CURRENT_STATE: `bdbbb684c92c798dfb80cfc0eb0ae5fa7aecfe71`.
+- MASTER_ROADMAP: `37d90da8a7288732ee6897402e2dcd713a08a1a1`.
+- WORK_REGISTER: `d058216c0bbc63f6a3653dcc89f46abe7110c36c`.
+- BLOCKERS: `56edace766ef5c0394504f34a9dcc53d08020363`.
+- EVIDENCE_INDEX: `4e5b2aa2e7474113b8d85e654d0d8ba6de98c779`.
+- SESSION_LOG: `ba5cc6806d87fab3b212e4c06eba731abdf18874`.
+- ACCEPTANCE_GATES: `a6b933e0373dbb774797dc645b344f64fb203215`.
+
+Fetch-back confirmed the new report, archive README, all three evidence rows, both adjudication rows, and all seven project-control updates. The live branch API and live PR metadata agree on the ending HEAD at this report-publication checkpoint: `a6b933e0373dbb774797dc645b344f64fb203215`. PR #15 remains OPEN / DRAFT / UNMERGED, based on `senior/b2g-0-blueprint-reconciliation-2026-12-01`. No PR lifecycle action was performed.
