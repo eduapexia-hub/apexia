@@ -417,3 +417,13 @@ B2G-6.1 bootstrap/scope/control reconciliation **COMPLETE** from live GitHub and
 ## Senior Session 264 — B2G-6.2 repository inventory (2026-12-06)
 
 B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Path-level inventory and capability matrix: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Reusable Tier 1 readers, capture/provenance, offline diff/batch/review contracts and tests were mapped. Secure production transport, NIC reader coverage, independent corroboration/host policy, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain absent/unproven/unknown as detailed in the inventory. Six workflow definitions were inspected; none executed. No tests, network, DB, secrets, deployment, billing, production or canonical-data action. Next: B2G-6.3 walled-host admission/URL-scope policy. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
+
+## Current project checkpoint — Senior Session 265 (2026-12-06)
+
+- **B2G-6.1:** COMPLETE. **B2G-6.2:** COMPLETE WITH QUALIFICATIONS (static inventory). **B2G-6.3:** COMPLETE WITH QUALIFICATIONS (documentary host admission/URL-scope policy only).
+- **Next:** B2G-6.4 independent corroboration and evidence model; documentary/read-only only.
+- **Policy:** `../b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. No live host admitted; no production allowlist or enforcement.
+- **PR #15:** OPEN / DRAFT / UNMERGED. **M5:** NOT ACCEPTED. **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **Separate M6:** CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
+- No Actions/network/runtime/DB/secrets/deployment/billing/paid-resource or merge action occurred.
+- **Report:** [Session 265](session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md).
