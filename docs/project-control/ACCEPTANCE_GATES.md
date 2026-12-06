@@ -1,3 +1,11 @@
+## B2G-5.6 follow-up — Session 259 exact-head correction state test
+
+The review lifecycle test now also proves that a correction revision equal to the current published revision is rejected, and that every malformed or no-op correction attempt leaves `pending_revision_hash` unset.
+
+Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; GitHub Actions run **47633450799 / run 112 SUCCESS**; **77/77 Python tests**; configured regression, syntax, route, sitemap, link and frozen-input checks PASS. Generated-output commit `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact `15981016179`; SHA-256 `f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a`.
+
+This is a test-only follow-up; no production code or runtime integration was added. B2G-5.6 remains an offline lifecycle model without actor authentication, durable audit/evidence storage or publication UI/API. B2G-5 remains open. See Session 259 report.
+
 ## B2G-5.6 — Session 258 canonical revision hash contract
 
 | Gate | Disposition | Evidence / limitation |
