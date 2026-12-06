@@ -919,3 +919,8 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-261-senior-full-M5-completion-roadmap-and-M6-start-blueprint.md](SESSION-2026-12-06-261-senior-full-M5-completion-roadmap-and-M6-start-blueprint.md) | Sole Senior — complete M5 roadmap through separate M6 start gate | Creates the detailed `docs/project-control/M5_COMPLETION_AND_M6_START_BLUEPRINT_2026-12-06.md`, mapping B2G-6–9 and M5 R0–R11, dependencies, exit criteria, qualified blockers, immediate B2G-6 handover and control-centre rules. No implementation/runtime authority or M5 acceptance inferred. |
+
+## New report — 2026-12-06 (Session 262)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md](SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md) | Sole Senior — B2G-6 decomposition and B2G-7 readiness handoff | Creates B2G-6 gates 6.1–6.8 plus B2G-7 readiness 7.0, with dependencies, deliverables, checklists, exit criteria and hard read-only/$0 boundary. Synchronizes B2G-6 handover, M5 blueprint and project-control records. All gates remain NOT STARTED; no runtime or implementation authority. |
