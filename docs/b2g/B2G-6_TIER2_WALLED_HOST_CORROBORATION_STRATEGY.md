@@ -1,0 +1,58 @@
+# B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
+
+**Status:** HANDOVER READY — NOT STARTED.  
+**Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
+**Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
+
+## 1. Authoritative scope
+
+The B2G-0 adopted blueprint defines B2G-6 as **Watchdog Tier 2 — walled-host and corroboration strategy**. Its source description is “GitHub Actions hourly browser audit/news wire/archive corroboration”, but the blueprint also records that Actions execution is prohibited under the owner's existing $0 budget stop unless the owner changes that stop and a non-billable path is verified.
+
+This package must not be conflated with B2G-5 Tier 1 or the separate repository milestone M6:
+- B2G-5 is sealed for offline-only contracts/prototypes/tests/feasibility; its carry-forward runtime/security/persistence gaps remain qualifications.
+- B2G-6 is a distinct additive B2G package for Tier 2 strategy.
+- Separate M6 remains CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
+- B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+## 2. Hard constraints
+
+Until a separate explicit owner approval changes the relevant boundary:
+- **Do not run or dispatch GitHub Actions for B2G-6.** Do not add, enable or schedule an Actions workflow.
+- Do not create cron, Worker, scheduled jobs, background agents or any other recurring execution.
+- Do not perform network crawling, browser automation, external source fetches or archive corroboration requests.
+- Do not access or modify live databases, schemas, migrations, secrets, deployments, account settings, billing or paid services.
+- Do not provision resources, add payment methods or assume a free tier is available.
+- Do not implement automatic source scoring, cross-source identity matching or publication decisions.
+- Keep all work read-only, offline and $0. If a requested step cannot be completed without a prohibited action, document the blocker and stop.
+
+## 3. Read-only work sequence
+
+1. **Inventory existing capabilities:** inspect repository workflows, capture/test harnesses, archive references, source registry/host definitions and existing provenance contracts. Record exact paths and what they actually do; do not execute workflows or network requests.
+2. **Define the walled-host boundary:** document candidate host admission criteria, exact-host/redirect constraints, URL normalization, allowed path scope, identity and ownership evidence requirements, review/expiry/revocation model, and treatment of unknown hosts. Do not populate a production allowlist from assumptions.
+3. **Define corroboration semantics:** distinguish primary official-source evidence from independent secondary corroboration; specify independence, publisher ownership, syndicated/duplicated content, timestamps, content hashes, conflicting evidence, stale archives and source withdrawal handling. Corroboration must not silently override authoritative first-party evidence.
+4. **Threat and abuse review:** document SSRF/DNS rebinding, redirects, private/reserved IPs, hostile HTML, prompt injection/untrusted content, poisoned archives, duplicate syndication, source compromise, rate-limit and denial-of-service risks. Reuse B2G-5.3 threat findings; do not claim its offline policy is production-safe.
+5. **Zero-cost feasibility:** compare only documented, no-payment-method/no-future-charge options. A published free tier is not proof of owner account headroom. Do not recommend Actions as an execution path while the budget stop is in force.
+6. **Decision package:** provide alternatives, residual risks, dependencies, required owner decisions and a proposed acceptance gate. Any execution path requiring network, schedule, Actions, Worker/Cron, account access or paid capability must be presented for explicit approval before implementation.
+
+## 4. Required deliverables before any implementation proposal
+
+- Repository capability inventory with exact paths and read-only evidence.
+- Host-admission and walled-boundary policy draft.
+- Corroboration independence/evidence model and conflict-resolution matrix.
+- Threat model and abuse cases.
+- Zero-cost feasibility comparison that does not assume account headroom.
+- Clear separation between design readiness and production/runtime readiness.
+- Explicit owner decision request for any action beyond read-only documentation.
+
+## 5. Entry checklist for the next senior
+
+- Read `ApexJobMasterGPT.md` and the current project-control README/state/decisions/blockers/roadmap/work register.
+- Read D-B2G-019 and Session 260 report.
+- Read B2G-0 blueprint §7 and B2G-5 architecture review/qualified-seal record.
+- Verify PR #15 and the current branch before any edit.
+- Start with repository-only inspection. Do not dispatch Actions or use the web/network for source corroboration.
+- Keep M6 closed until M5 receives separate explicit owner acceptance.
+
+## 6. Acceptance boundary
+
+B2G-6 may complete a strategy/design package without enabling any recurring execution. A design-only completion does not authorize Actions, scheduled jobs, network fetching, database writes, deployment or spending. Such authority requires a separate explicit owner decision and a verified $0/non-billable path.
