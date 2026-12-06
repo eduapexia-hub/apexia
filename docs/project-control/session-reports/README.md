@@ -1035,3 +1035,9 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md](SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md) | Sole Senior — B2G-6.3 walled-host admission and URL-scope policy | Documentary, fail-closed policy for ownership/delegation, exact hosts/subdomains, shared tenants/vendors, URL normalization, path scope, redirects, expiry and revocation. No live host admitted; no allowlist/enforcement, tests, network or runtime. Next B2G-6.4. |
+
+## New report — 2026-12-07 (Session 281)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md](SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md) | Sole Senior — B2G-7.0 WBMSC secondary discovery / WBPSC index follow-up | Records third-party-hosted issuer-authored WBMSC copies for B4C-040/047/048. B4C-048 includes detailed post-wise scheme lead; B4C-047 stage lead with syllabus deferred; B4C-040 scheme deferred. All remain REVIEW_REQUIRED; no primary bytes/hash, canonical mutation or runtime action. B2G-7.0 entry gate remains unmet. |
