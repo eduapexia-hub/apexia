@@ -1,3 +1,11 @@
+## Session 266 — B2G-6.4 evidence model
+
+- Documentary artifact: `docs/b2g/B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-266-senior-B2G6-4-independent-corroboration-and-evidence-model.md`.
+- Evidence type: authored policy/model; no external sources fetched and no source bytes/hash records created in this session.
+- Defines claim-level source classes, issuer authority, publisher ownership and syndication groups, time/hash/version distinctions, archive/withdrawal/staleness states, conflict outcomes and human adjudication history.
+- Verification: repository documents read; no tests run; no source independence adjudicated. Proposed adversarial cases are not test evidence.
+
 ## Session 260 — Owner approval and B2G-5 qualified seal (2026-12-06)
 
 - Owner approved Option A; decision D-B2G-019 recorded.
