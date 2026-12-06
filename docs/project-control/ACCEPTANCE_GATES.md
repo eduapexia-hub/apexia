@@ -1,3 +1,7 @@
+## B2G-7.0 Session 273 addendum — candidate source locator overlay
+
+Append-only overlay published: `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv`. Nine grouped adjudications clarify superseded WBCS 2025 source, separate recruitment/syllabus locators and shared portal/document source bundles. This resolves only known locator/lineage ambiguities; it does not adjudicate every candidate or satisfy the cycle denominator gate. B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET.
+
 ## B2G-7.0 Session 273 — existing syllabus evidence inventory
 
 **Disposition: INVENTORY COMPLETE WITH QUALIFICATIONS / ENTRY GATE NOT MET.** Repository-only inventory published at `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. The inventory distinguishes retained issuer source bytes, historical report-only inspections, third-party issuer copies, frameworks/deferred notices, eligibility/promotion routes and editorial academic/learning material. It does not create an official syllabus denominator.
