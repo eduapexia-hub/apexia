@@ -1,3 +1,7 @@
+## Current relay checkpoint — Senior Session 276 (2026-12-06)
+
+Prepared and published the bounded owner-facing request at [B2G-7.0 source-acquisition approval request](../b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md). This is a planning artifact only: no external source was opened or retrieved. The request scopes one-time manual/read-only issuer-source resolution for 28 candidate IDs, keeps eligibility/framework/draft/lineage populations separate, and requires explicit owner approval before retrieval. B2G-7.0 entry gate remains NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. Session 276 report is indexed below. Continue from the request; do not acquire sources until the separate decision is recorded.
+
 ## Current relay checkpoint — Senior Session 275 (2026-12-06)
 
 Session 275 published a B2G-7.0 route-population/denominator diagnostic after live PR #15 verification. The 69 B4C rows reconcile to 34 verified bounded claims, 26 review-required and 9 unverified; these are not unique cycles. Thirty rows are bounded verified recruitment claims, while 16 recruitment candidates and nine recruitment/family leads remain unresolved at varying levels. Eligibility, promotion, limited-departmental, frameworks, lineage and draft items remain separate. B2G-7.0 entry gate is NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. No external retrieval is authorized. Read the Session 275 diagnostic and report before continuing.
