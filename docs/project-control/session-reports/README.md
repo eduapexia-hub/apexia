@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 285)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-285-senior-B2G7-0-WBHRB-primary-portal-and-GNM-downstream-verification.md](SESSION-2026-12-07-285-senior-B2G7-0-WBHRB-primary-portal-and-GNM-downstream-verification.md) | Sole Senior — WBHRB primary portal and GNM downstream verification | Identified the actual WBHRB issuer portal at hrb.wb.gov.in (distinct from wbhrb.in, which redirects to a non-issuer information site). Inspected official GNM 7/2025 scorecard notice confirming exact advertisement identity and CBT/scorecard facts. Appended evidence and bounded adjudication; B4C-062 remains REVIEW_REQUIRED, B4C-063 original and B4C-064 lead remain unresolved. |
+
 ## New report — 2026-12-07 (Session 284)
 
 | Report | Agent / task | Summary |
