@@ -1,3 +1,17 @@
+## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
+
+**Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
+
+**Disposition:** B2G-7.0 **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT**. This closes the readiness/triage phase; it does not claim that recruitment-cycle or syllabus denominators are frozen, that family completeness is certified, or that M5 gates pass. The 69-row B4C register remains a candidate/lead inventory, not a verified cycle denominator. Session 289's 35-family review remains 21 matches, 9 partial and 5 blocked. B4/R4 PARTIAL; B5/R5 OPEN; independent review outstanding; source-byte custody incomplete.
+
+**B2G-7.1:** OPEN / IN PROGRESS, limited to source-register normalization and evidence-custody reconciliation. Bulk syllabus extraction (7.2), canonical hierarchy/schema (7.3), coverage denominator freeze (7.4), learning-engine handoff (7.5), independent QA (7.6) and final package (7.7) remain gated by their own contracts. No canonical data, DB, runtime, Actions, deployment, billing, PR lifecycle, M5 or M6 changes.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md`.
+
+## B2G-7 sequence — revised execution boundary
+
+7.0 is closed with qualifications under D-B2G-022. Do not reopen it for routine residual research. Proceed to 7.1 source register/evidence custody normalization only. The denominator remains explicitly unfrozen; 7.2 extraction and later denominator-dependent work remain gated. New family leads are logged in 7.1 and reconciled without silently changing the B4C base inventory.
+
 ## Session 289 status update — B2G-7.0 official-index review (2026-12-07)
 
 The separately owner-approved bounded official-index review of the exact 35 exam-family slugs is now documented in `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv`: 21 families with relevant index entries, 9 partial, 5 blocked at WBMSC. This completes the review-pass deliverable only; it does not freeze the recruitment-cycle or syllabus denominators. Next dependency is family-lead-to-B4C reconciliation, followed by distinct recruitment-cycle adjudication and then stage/paper/component/subject/topic denominator. B2G-7.1 onward remains gated; no downstream work may bypass B2G-7.0 acceptance.
