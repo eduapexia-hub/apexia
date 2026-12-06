@@ -13,7 +13,7 @@ The user authorized preparation and repository publication of this roadmap. That
 - B2F G-11 stays **DEFERRED / OPEN / NOT SEALED**. Do not schedule it inside this plan or weaken its gates.
 - B2G-5 stays **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — OFFLINE ONLY** under D-B2G-019. Its live transport, DB atomicity/recovery, durable authenticated review/publication and account-headroom qualifications remain.
 - B2G-6.1–6.8 retain their recorded documentary statuses and qualifications. B2G-6 is not the separate M6.
-- B2G-7.0 remains **IN PROGRESS / ENTRY GATE NOT MET**. The detailed submilestones below are a dependency-aware plan, not permission to skip its entry gate.
+- B2G-7.0 is **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT** under D-B2G-022. This is a bounded readiness/triage closure, not a denominator-completeness certification. B2G-7.1 is OPEN / IN PROGRESS for source-register and evidence-custody normalization only; later steps retain their own gates.
 - B2G-8 and B2G-9 are downstream plans, not proof of product readiness.
 - M5 remains **NOT ACCEPTED**. R0 documentation/reproducibility is a control workstream, not a substitute for R1–R9 evidence or R10 owner acceptance.
 - Separate M6 remains **CLOSED / NOT ELIGIBLE** until M5 is explicitly accepted by the owner and the separate M6 approval gate is satisfied.
@@ -80,7 +80,7 @@ B2G product-track completion and M5 evidence acceptance are related but not inte
 
 **Purpose:** build a defensible, cycle-scoped, issuer-traceable syllabus evidence package and connect it to the learning engine without manufacturing coverage.
 
-### 7.0 — Denominator readiness and entry gate (CURRENT; NOT MET)
+### 7.0 — Denominator readiness and entry gate (CLOSED WITH QUALIFICATIONS — D-B2G-022)
 **Outputs:** reconciled route populations; candidate adjudication; cycle inclusion/exclusion register; source-role distinctions; denominator proposal; blocker disposition.  
 **Work:**
 1. Preserve the 69-row B4C register and existing nine-group overlay; extend adjudication append-only for every candidate, not by silently rewriting source rows.
@@ -90,7 +90,7 @@ B2G product-track completion and M5 evidence acceptance are related but not inte
 5. Compare the 35 family records to candidate and historical-source coverage; actively identify missing cycles rather than treating one candidate per family as completeness.
 6. Propose explicit cycle denominator and exclusions with counts by route, evidence grade and family; independent review before freeze.
 7. Derive stage/paper/component/subject/topic denominator only after cycle population is approved and source-to-cycle links are adequate.
-**Entry/exit gate:** do not advance to bulk extraction until denominator, exclusions, route taxonomy and source-role model are reviewable; all unresolved candidates have explicit dispositions. The denominator may remain PARTIAL/BLOCKED if evidence is insufficient. External source retrieval requires separate explicit owner approval before any network access.
+**Qualified exit under D-B2G-022:** the readiness/triage phase is closed to stop routine research loops. The 69-row B4C register remains a candidate/lead inventory, not a frozen cycle denominator. Cycle and stage/paper/component/subject/topic denominators remain NOT FROZEN; B4/R4 PARTIAL; B5/R5 OPEN; 14 family review outcomes partial/blocked; source-byte custody incomplete; independent review outstanding. These are explicit carry-forward qualifications, not waived gates. Routine residual leads move to 7.1 source-register/custody work; reopen 7.0 only for a material contradiction or broken invariant. Bulk extraction remains gated by a reviewable denominator and separate source authorization.
 
 ### 7.1 — Source register and evidence custody
 **Outputs:** normalized source ledger and source-custody manifest.  
@@ -239,8 +239,8 @@ Before R10, assemble a clean, indexed dossier containing final candidate and gen
 
 ## 9. Immediate execution order after this plan
 
-1. Continue B2G-7.0 append-only candidate/route adjudication and cycle denominator work using already-held repository evidence. Do not acquire external sources yet.
-2. Produce a reviewable denominator proposal and identify the minimum owner decision required for approved source acquisition.
+1. B2G-7.0 is closed with qualifications under D-B2G-022; do not reopen for routine residual research.
+2. Begin B2G-7.1 source-register and evidence-custody normalization from already-held records. Do not begin bulk syllabus extraction or freeze denominators by implication.
 3. Only after the 7.0 gate is reviewable, proceed through 7.1–7.7; source capture remains separately gated.
 4. In parallel, B2G-8.0 may perform repository-only PWA inventory once a non-overlapping owner/file boundary is established; do not implement until contract/security gates and approval are satisfied.
 5. Start B2G-9 only when its input surfaces and exact candidate can be bounded; it integrates, not replaces, upstream evidence.
