@@ -1,3 +1,22 @@
+## Session 259 — latest exact-head sub-milestone status (2026-12-06)
+
+Latest exact candidate `21ec9003344850449e4404916c446fd9609caae4`; GitHub Actions run 47633450799 / run 112 **SUCCESS**; 77/77 B2G-5 offline Python tests and configured full acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179 (SHA-256 `f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a`).
+
+- **5.1:** scope reconciliation memo complete; owner direction still required. No scheduled runtime authority inferred.
+- **5.2:** offline identity/provenance/completeness contract PASS.
+- **5.3:** offline policy hardening + threat model recorded; NOT PRODUCTION SAFE; no real transport.
+- **5.4:** deterministic snapshot diff prototype PASS; incomplete polls fail closed and missing is candidate-only.
+- **5.5:** in-memory batch model and fake-REST partial-write/retry tests PASS; live whole-batch DB atomicity/durable recovery remain blocked.
+- **5.6:** offline lifecycle PASS for canonical initial/correction SHA-256, no-op correction rejection, pending-state preservation and revision-bound approval/publication. Authentication, durable audit/evidence and publishing integration remain absent.
+- **5.7:** published limits matrix recorded; owner account/workload headroom NOT ESTABLISHED.
+- **5.8:** offline vertical slice PASS; broader integration, bounded review and owner acceptance remain open.
+
+No source network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secrets, deployment, billing, paid service or merge occurred. B2G-5 remains IN PROGRESS / OFFLINE-ONLY / NOT SEALED. B2F G-11 remains deferred; M5 is not accepted; B2G-6/M6 have not started.
+
+**Next:** continue only offline work. Obtain the explicit owner choice in B2G-5.1 (offline-only G5 boundary versus an amended scheduled-runtime scope) before any runtime proposal or implementation. Do not start M6 before M5 owner acceptance.
+
+---
+
 # B2G-5 Watchdog Tier 1 — Sub-milestone Delivery Plan
 
 **Status:** IN PROGRESS — architecture, offline contracts and test prototypes only; runtime implementation BLOCKED until scope/security/zero-cost gates are resolved.  
@@ -19,9 +38,9 @@ Runtime blockers: B2G-0 Worker/Cron Tier 1 proposal conflicts with M5 v2 M6/M7 s
 | **B2G-5.3** | Secure bounded source transport | OFFLINE POLICY HARDENED + THREAT MODEL RECORDED; NOT PRODUCTION SAFE | 5.1–5.2 | Actual client with HTTPS/exact allowlist, redirect revalidation, DNS resolve+pin and peer validation against private/reserved ranges and rebinding, timeouts, streamed/decompressed size caps, MIME, TLS/proxy, robots/rate and credential-destination isolation. Adversarial tests include redirect chains, DNS rebinding, IPv4/IPv6 special ranges, oversized/chunked/compressed bodies and hostile headers. Current `transport_policy.py` alone does not pass. |
 | **B2G-5.4** | Deterministic snapshot diff and candidate event generation | HARDENED OFFLINE PROTOTYPE; combined suite PASS; integration open | 5.2 | Baseline, unchanged, changed, first-seen and missing-from-complete candidates; incomplete poll produces no item events; first complete after incomplete establishes baseline; duplicate/invalid identity fails closed. Exact SHA tests. Missing never means deletion. |
 | **B2G-5.5** | Batch manifest, persistence atomicity, idempotency and recovery | OFFLINE MODEL + FAKE-REST PARTIAL-WRITE/RETRY TESTS PASS; LIVE ATOMICITY BLOCKED | 5.2–5.4; scope gate 5.1 | Whole-poll commit visibility, append-only observations, idempotent retry keys, staged/committed manifests, transaction or safe commit protocol, partial-write quarantine, crash/replay/rollback and concurrent poll semantics. Offline adapter/failure-injection proof. No live schema/write without approved plan. |
-| **B2G-5.6** | Human review, correction/supersession and publication lifecycle | OFFLINE STATE-MACHINE + AUDIT INPUT VALIDATION; COMBINED SUITE PASS | 5.2, 5.4, 5.5 | State machine discovered→candidate→reviewed→approved/rejected→published; reviewer/time/reason, evidence, correction/supersession/withdrawal review, audit and duplicate prevention. No auto-publish/delete; safely render untrusted source text. |
+| **B2G-5.6** | Human review, correction/supersession and publication lifecycle | OFFLINE MODEL PASS — CANONICAL INITIAL/CORRECTION SHA-256, NO-OP REJECTION + STATE PRESERVATION; RUN 112 77/77 PASS; auth/durable audit/publication integration OPEN | 5.2, 5.4, 5.5 | State machine discovered→candidate→reviewed→approved/rejected→published; reviewer/time/reason, evidence, correction/supersession/withdrawal review, audit and duplicate prevention. No auto-publish/delete; safely render untrusted source text. |
 | **B2G-5.7** | Security, operational and zero-cost feasibility | PUBLISHED-LIMITS MATRIX RECORDED; ACCOUNT HEADROOM BLOCKED / NOT ESTABLISHED | 5.1–5.6 design | Threat review and workload matrix (sources/polls/items/bytes/CPU/subrequests/storage/egress/retention/retries); verify official free tiers and account headroom without provisioning/billing. If infeasible, propose an owner-compliant alternative. |
-| **B2G-5.8** | End-to-end offline integration, exact-SHA acceptance and qualified seal | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION/SEAL OPEN | Prior gates and any required approvals | Integration tests for completeness, transport, diff, idempotency, recovery, review/publication, provenance and stale/withdrawn semantics; full regressions on exact SHA; complete diff/protected-input check; bounded review; control-centre update and explicit owner acceptance. |
+| **B2G-5.8** | End-to-end offline integration, exact-SHA acceptance and qualified seal | OFFLINE VERTICAL SLICE PASS — RUN 112 EXACT-SHA SUCCESS; BROADER INTEGRATION / BOUNDED REVIEW / OWNER ACCEPTANCE OPEN | Prior gates and any required approvals | Integration tests for completeness, transport, diff, idempotency, recovery, review/publication, provenance and stale/withdrawn semantics; full regressions on exact SHA; complete diff/protected-input check; bounded review; control-centre update and explicit owner acceptance. |
 
 ## Existing evidence
 
