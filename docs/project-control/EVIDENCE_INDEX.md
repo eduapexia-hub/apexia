@@ -1,3 +1,13 @@
+## B2G-7.0 — Session 273 existing syllabus/scheme evidence inventory
+
+- `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md` — repository-only inventory of source bytes/extracted text, report-only historical primary-source inspections, provenance-qualified third-party copies, frameworks/deferred-syllabus notices, academic B5 leads and editorial learning assets. Includes candidate/family population counts, WBCS 2025 cancelled-source discrepancy and denominator decision.
+- Retained source files: `docs/m3/notices/set-27-advt-2025.pdf` + extracted text (WBCSC eligibility test); `docs/m3/notices/wbssc-rules-2025-appointment.pdf` + extracted text (selection framework). SHA-256 manifest: `docs/m3/notices/SHA256SUMS.txt`.
+- Report-only inspected scheme evidence: Session 95 Misc Services 13/2024; Session 104 Forest Service 2018 and Junior Engineers 09/2022; Session 108 Fire Operator 15/2018; Sessions 100–120 and 132/136/196 for other cycle-specific scheme/route distinctions. Raw source bytes not retained for most.
+- Key finding: B4C-006's April 2025 WBCS two-paper PDF is superseded/cancelled by PSC Notice 1; Gazette 695 + PSC Notice 2 govern WBCS 2025. Append-only adjudication still required.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-273-senior-B2G7-0-existing-syllabus-evidence-inventory.md`.
+- No external source retrieval/download, SHA re-hash, tests/runtime, Actions, DB, canonical mutation, secrets, deployment, billing or paid resource.
+
+
 ## B2G-7.0 — Session 272 family crosswalk
 
 - `docs/b2g/B2G-7.0_FAMILY_TO_CYCLE_CANDIDATE_CROSSWALK_2026-12-06.csv` — exact 35 family slugs from `public/data/jobs/exams.json` cross-referenced to B4C candidate IDs. 35/35 have at least one historical candidate/lead row; 24 have a bounded verified cycle claim, 9 review-required-only, 2 unresolved-family-lead-only. This is not proof of full family-cycle completeness or a frozen denominator. All 35 family-level `source_url` values remain null in the fetched snapshot.
