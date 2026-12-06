@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 280)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md](SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md) | Sole Senior — WBSSC NTS official downstream cross-reference | Commission-hosted Clerk and Group-D preliminary interview notices dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. Official portal separately lists Special Educator 2025. Original NTS/Special Educator notices and detailed schemes remain open; no PDF bytes/hash claimed. |
+
 ## New report — 2026-12-07 (Session 279)
 
 | Report | Agent / task | Summary |
