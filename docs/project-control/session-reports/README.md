@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 271)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md](SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md) | Sole Senior — B2G-7.0 readiness and syllabus-scope reconciliation | Owner-approved B2G-6 documentary direction with qualifications; recovered and triaged 21 academic curriculum discovery leads; confirmed 35 exam-family records are not the cycle denominator; B2G-7.0 remains blocked pending B4 cycle reconciliation and stage/paper/topic denominator. No source acquisition or runtime. |
+
 ## New report — 2026-12-06 (Session 270)
 
 | Report | Agent / task | Summary |
