@@ -1470,3 +1470,19 @@ Official WBHRB Memo 278 provides downstream primary evidence for B4C-062: Advert
 | B2G-7.2–7.7 | NOT STARTED; own gates remain |
 
 This is an owner-directed milestone scope exit, not a denominator-completeness pass or M5 acceptance. No 7.0 reopening for routine residual leads; material contradiction/invariant break only. See D-B2G-022 and Session 290.
+
+
+## Session 296 — B2G-7.1 owner acceptance and B2G-7.2 entry (2026-12-07)
+
+| Gate | Verdict |
+|---|---|
+| B2G-7.1 normalized register/custody/lineage package | OWNER-ACCEPTED — SEALED WITH QUALIFICATIONS |
+| Independent review for 7.1 | OWNER-APPROVED EXCEPTION; NOT PERFORMED / NOT CLAIMED |
+| Seven no-overlay candidates | OPEN / CARRIED FORWARD |
+| 9 partial / 5 blocked family-index outcomes | OPEN / CARRIED FORWARD |
+| Non-retained source-byte custody | INCOMPLETE / CARRIED FORWARD |
+| Cycle/family/stage/paper/subject/topic denominator | NOT FROZEN |
+| B2G-7.2 contract and repository-held source inventory | STARTED — DOCUMENTATION / READ-ONLY ONLY |
+| External acquisition or bulk syllabus extraction | NOT AUTHORIZED BY THIS SESSION |
+| Canonical hierarchy/schema/data or DB changes | NOT STARTED / GATED |
+| M5 acceptance / M6 start | NOT ACCEPTED / GATED |
