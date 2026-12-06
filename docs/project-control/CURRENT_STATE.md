@@ -1,3 +1,16 @@
+## Senior Session 273 — existing syllabus evidence inventory (2026-12-06)
+
+Created `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. Audited the 69 B4C rows, all 35 family mappings, F1 topic register, B5 21-row starter, historical Sessions 95/100–120/132/136/196, tracked repository tree and retained M3 notices. 21 families have at least one verified bounded recruitment candidate; 9 have review-required-only recruitment evidence; 3 have unresolved/unverified recruitment leads; 2 are represented only by eligibility-test candidates. These are inventory classifications, not completeness claims.
+
+**Material defect:** B4C-006 WBCS 2025 cites the April 2025 two-paper scheme later cancelled by PSC Notice 1; Gazette Notification 695 and PSC Notice 2 govern WBCS 2025. Preserve the historical row and add an append-only supersession adjudication before denominator use. B4C-016 recruitment-ad locator differs from the separate Session 95 syllabus PDF locator.
+
+Retained raw source bytes are sparse: WBCSC 27th SET 2025 notice + extracted text (eligibility test) and WBSSC Rules 2025 Gazette + extracted text (framework, not cycle syllabus). Misc Services 13/2024, Forest 2018 and Fire Operator 2018 have detailed historical inspection records but raw PDFs are not retained in this repo. Most other sources remain report-only or provenance-qualified third-party copies. F1 topic register remains 0/35; cycle arrays remain empty. B4/R4 PARTIAL; B5/R5 OPEN; B2G-7.0 ENTRY GATE NOT MET. No external acquisition, tests/runtime, Actions, DB, canonical mutation, secrets, deployment, billing or paid resource.
+
+**Next:** publish B4C append-only adjudication overlay (especially WBCS 2025 supersession and separate recruitment/syllabus URLs), adjudicate route populations and review-required/unverified candidates, then build source-backed cycle/stage/paper/subject/topic denominator. No detailed B2G-7 plan until denominator is reviewable.
+
+Repository: `eduapexia-hub/apexia`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 OPEN/DRAFT/UNMERGED. B2G-5 qualified offline-only seal unchanged; B2G-6 documentary strategy remains owner-approved with qualifications; B2F G-11 DEFERRED/OPEN/NOT SEALED; M5 NOT ACCEPTED; separate M6 CLOSED/NOT ELIGIBLE.
+
+
 ## Senior Session 272 — B4/R4 cycle-candidate consolidation (2026-12-06)
 
 Created 69-row deduplicated candidate register B4C-001…B4C-069 from Sessions 100–120 (+ Session 95 citation), plus a synthesis report. Structural generation check: 69 rows, 69 unique IDs, 12 columns and allowed evidence/status enums. Dispositions: 34 bounded claims VERIFIED, 26 REVIEW_REQUIRED, 9 UNVERIFIED. These are not 69 verified cycles and not the cycle denominator: framework, draft, related-lineage and unresolved family leads remain separate. Third-party issuer-document mirrors are not promoted to first-party primary evidence. B4/R4 remains PARTIAL; B5/R5 OPEN; B2G-7.0 entry gate NOT MET. Next: crosswalk candidates against all 35 exam families, resolve duplicates/lineage and framework-vs-cycle populations, inventory already-held syllabus evidence, then construct source-backed stage/paper denominator. No external retrieval/source acquisition, runtime, Actions, DB, secrets, deployment, billing or canonical mutation.
