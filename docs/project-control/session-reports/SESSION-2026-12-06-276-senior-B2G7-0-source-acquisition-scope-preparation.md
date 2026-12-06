@@ -74,3 +74,17 @@ The following GitHub writes succeeded on the development branch:
 - The control-sync ending SHA before this final report archival addendum was c6af99c8624096c701e617270b736781bec38344. The report addendum is committed as the final archival write; its resulting commit/PR head is verified separately after this update.
 
 No merge, deployment, source acquisition or production change occurred.
+
+
+## 9. Candidate-count reconciliation addendum
+
+A final arithmetic check of the seven acquisition batches found **29 unique candidate IDs**, not 28. The request and relay summaries were corrected accordingly. The enumerated IDs are unchanged: 008, 011, 012, 028, 029, 033, 036–048, 056, 057, 062–069. This is a queue of candidates for evidence resolution, not 29 accepted recruitment cycles.
+
+Correction commits:
+- Request: 4805bc29d7590a510b2570efd7351aae7eb0de60.
+- Project-control README: 53311409bce342f4a826664b403805a5d08a0532.
+- CURRENT_STATE: 04ed7cb43de5212c1b2b317a93049e6a21b2a4b6.
+- MASTER_ROADMAP: 718683089e06719c2b848c0db504e61eedbf60d1.
+- SESSION_LOG: 54ce13911effaea564689ca40b935397fa4e8dba.
+- Session archive README: c0f346ef7e7b6c3212b3ffa383a4c8f718b218e0.
+
