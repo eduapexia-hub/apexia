@@ -1,3 +1,11 @@
+## Senior Session 287 — WBSSC downstream primary evidence and P&RD index check (2026-12-07)
+
+- B4C-057: Commission-hosted “List of Tainted Candidates in c/w 3rd RLST NT (Non Teaching Staff), 2016 Exam”, dated 28.01.2026, 114 pages. It identifies the 2016 examination and post labels including Clerk, Group-D Peon and Group-D Lab Attendant: https://old.westbengalssc.com/sscorg/wbssc/download/notice/TOAL_TAINTED_LIST_NT_REMARKS_28_January_2026.pdf. Downstream candidate-status evidence only; original Advertisement 01/NT/2016, Notification Memo 666/6855/CSSC/ESTT/2016, scheme and syllabus remain unresolved. Evidence ledger S287-WBSSC-057-DOWNSTREAM-001; append-only overlay B4C-057; candidate remains REVIEW_REQUIRED; no raw bytes/hash claimed.
+- B4C-028: Commission-hosted Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026 cites originating Special Educator 1st SLST 2025 Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025 and applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Special_Education_Teacher_2_November_2026.pdf. Original notice and scheme remain open.
+- B4C-029: Commission-hosted Clerk Memo 2037/7052/CSSC/ESTT/2026 and Group-D Memo 2036/7053/CSSC/ESTT/2026, both dated 05.11.2026, cite originating 1st SLST(NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_CLERK_1stSLSTNTS2025_05_Nov_2026merged.pdf ; https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_GroupD_1stSLSTNTS2025_05_Nov_2026merged.pdf. Original notification and post-specific schemes remain open.
+- P&RD: official notification index page 226 https://prd.wb.gov.in/notifications?page=226 includes a 31.01.2012 contractual retired-employee GP Secretary/Nirman Sahayak entry, not the target 2024–25 recruitment bulletin. Exact official-site search did not locate the target; Azure Blob issuer control remains unverified and was not opened.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-07-287-senior-B2G7-0-WBSSC-PNRD-source-followup.md`.
+
 ## Senior Session 286 — WBMSC source-retrieval limitation (2026-12-07)
 
 - Bounded exact candidate scope: B4C-036–048 only, under Session 276 approval.
