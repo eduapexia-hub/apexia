@@ -43,7 +43,7 @@ The copy identifies Memo `666/6855/CSSC/ESTT/2016`, Advertisement `01/NT/2016`, 
 
 Re-opened the exact WBMSC issuer-domain direct-download locator already recorded in the frozen candidate inventory for KMC Conservancy Mazdoor Advertisement 04/2025:
 
-https://www.mscwb.org/home/download/Y0Fvd1N6NHRWYk51M3lFeDh3MFRhaGVqTmlCZ1hjekliWitqSmZTK1dTYWtXdU1SZ2F3MzdHdUNMZ3lLR0svcWtScXBKNmZiblYwbTMzdGdaV2d0WjJhYlplOUZGRk9mNHo0NG0wVkJMQkJtQ2pyc2trWU04dlE0dUFucnl0Skk%3D
+https://www.mscwb.org/home/download/Y0Fvd1N6NHRWYk51M3lFeDh3MFRhaGVqTmlCZ1hjekliWitqSmZTK1dTYWtXdU1SZ2F3MzdHdUNMZ3lLR0svcWtScXBKNmZiblYwbTMzdGdaV2d0WjJhYlplOUZGRk9mNHo0NG4wVkJMQkJtQ2pyc2trWU04dlE0dUFucnl0Skk%3D
 
 The web reader returned inaccessible and direct binary retrieval failed. No document text or bytes were obtained. B4C-040 remains REVIEW_REQUIRED; no third-party copy was substituted. WBMSC B4C-036–048 remain incomplete overall.
 
