@@ -1,3 +1,7 @@
+## Session 270 — B2G-6 owner design acceptance and B2G-7 entry blockers
+
+B2G-6.8 internal documentary consistency review is complete. Overall B2G-6 is ready for OWNER DESIGN REVIEW only; owner acceptance pending and no independent senior review occurred. It is not runtime-ready. B2G-7 readiness 7.0 remains BLOCKED until M5 B5/R5 source/denominator reconciliation, exact 21-row lead register verification/disposition, exam/cycle/stage/paper/topic denominator, syllabus-specific issuer evidence protocol, B2G-7 detailed plan and separate owner approval for acquisition. Do not begin syllabus content collection. No source fetch/network/runtime/Actions/account/DB/secrets/deployment/billing action.
+
 ## Session 269 — B2G-6.7 decision boundary (2026-12-06)
 
 Recommended current posture is manual owner-reviewed evidence intake with static versioned evidence packages, only where acquisition is separately approved. No scheduled/on-demand network capture, Actions, Worker/Cron, DB persistence or automatic publication is authorized. Owner design acceptance remains pending. Runtime remains blocked by P0 transport/source admission/durable review-publication gaps and unknown account headroom; M5 remains NOT ACCEPTED and separate M6 closed.
