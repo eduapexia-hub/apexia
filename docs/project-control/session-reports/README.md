@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 293)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md](SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md) | Sole Senior — B2G-7.1 provenance, lineage and retained-byte review | Reconciles 51 source roles/provenance/custody states with zero mismatches; publishes 146 candidate/overlay/family links; verifies both retained PDF hashes and byte sizes against manifest. Final residual and independent review remain open. |
+
 ## New report — 2026-12-07 (Session 292)
 | Report | Agent / task | Summary |
 |---|---|---|
