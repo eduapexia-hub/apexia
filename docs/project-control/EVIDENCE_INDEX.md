@@ -1,3 +1,10 @@
+## Session 293 — B2G-7.1 provenance, lineage and retained-byte verification (2026-12-07)
+
+- [Session 293 report](session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md): zero role/provenance/custody mapping mismatches; all 69 candidates and 35 family slugs mapped; both retained PDFs independently re-hashed and matched manifest.
+- [Candidate/overlay/family lineage crosswalk](../b2g/B2G-7.1_CANDIDATE_OVERLAY_AND_FAMILY_LINEAGE_RECONCILIATION_2026-12-07.csv): 146 links; exact overlay row/adjudication and family review references; seven no-overlay candidate IDs explicitly left unadjudicated.
+- [Normalized source register](../b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv): 88 unique records; two retained-asset hashes verified in Session 293.
+- [Custody manifest](../b2g/B2G-7.1_SOURCE_CUSTODY_MANIFEST_2026-12-07.csv): 88 unique records; two retained-asset hash statuses updated to independently verified.
+
 ## Session 292 — B2G-7.1 duplicate source-ID reconciliation (2026-12-07)
 
 - [Session 292 report](session-reports/SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md): three duplicate original source IDs identified; both source observations retained; unique derived occurrence keys and matching custody keys published and fetch-back verified.
