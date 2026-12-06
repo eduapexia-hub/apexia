@@ -1,3 +1,7 @@
+## Session 275 — B2G-7.0 denominator blockers reaffirmed (2026-12-06)
+
+The Session 275 diagnostic confirms no entry-gate closure. Blocking issues: 16 recruitment candidates remain review-required; nine recruitment/family leads remain unverified or unresolved; candidate identity and route distinctions need exact employer/post/grade/class/branch/district and recruiting/conducting authority; recruitment advertisement and syllabus/scheme/corrigendum sources are not consistently separated or retained; additional cycles may be absent from the 35-family historical crosswalk; raw issuer source custody is sparse. No external retrieval is authorized by this diagnostic. Required next: repository-only adjudication, then a narrowly scoped source-acquisition request for separate owner approval, then source-backed denominator work.
+
 ## Senior Session 274 — roadmap dependencies and stop conditions (2026-12-06)
 
 The new B2G-7/8/9 + M5 R0 decomposition is published at `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`. It does not resolve existing blockers:
