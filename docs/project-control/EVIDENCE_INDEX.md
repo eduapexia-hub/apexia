@@ -1,3 +1,12 @@
+## Senior Session 289 — 35-family official-index review matrix (2026-12-07)
+
+- Matrix: `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv` — exactly 35 rows, one for each existing family slug, with issuer/index URL, access status, visible official index findings, family leads/gaps and denominator caution.
+- Summary: 21 REVIEWED_MATCHES_FOUND; 9 REVIEWED_PARTIAL; 5 BLOCKED_ISSUER_INDEX (WBMSC municipal-mazdoor, municipal-fso, municipal-ja, wbmsc-services, municipal-sae).
+- Official indexes inspected include WBPSC notifications, WBPRB current/archive recruitment, WBSSC current portal, WBBPE notices, WBCSC index, P&RD notifications, Co-operation Department acts/rules/orders, WBHRB notices, WBSEDCL careers, WBSETCL career search/index, High Court and district-court recruitment/documents indexes.
+- Notable family-level leads: TET-2023; SET 25th/26th/28th; WBPSC Miscellaneous 2023, Audit & Accounts 2025 and Judicial Service 2025 indicative; separate HRB GDMO/Homoeopathic MO/Pharmacist/Medical Technologist routes; City Civil Court 01-2025 and additional district judgeship entries.
+- No individual source documents downloaded in this index-only pass; no original bytes/hash claimed. Leads not yet candidate-adjudicated or added to the 69-row B4C inventory/crosswalk.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-07-289-senior-B2G7-0-35-family-official-index-review.md`.
+
 ## Senior Session 288 — KPS, co-operative route and P&RD portal lineage (2026-12-07)
 
 - B4C-065: bounded exact searches scoped to official WBPSC and Agriculture Department domains did not return an issuer-hosted Krishi Prayukti Sahayak recruitment advertisement/scheme/syllabus. This is not proof that no such recruitment exists; candidate remains UNVERIFIED.
