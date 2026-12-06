@@ -1,3 +1,7 @@
+## Repository hygiene note — Session 294 (2026-12-07)
+
+One Session 293 report was accidentally committed to default `main` (documentation-only; one changed path). Identical report now exists on the development branch. The accidental main copy is disclosed and awaits explicit owner approval for deletion. No further work will target `main`. See [Session 294](session-reports/SESSION-2026-12-07-294-senior-development-branch-publication-correction.md).
+
 ## Current B2G-7.1 checkpoint — Senior Session 293 (2026-12-07)
 
 Session 293 completed the bounded role/provenance/custody-state mapping (zero mismatches), published a 146-link candidate-to-observation/overlay/family crosswalk for all 69 candidate IDs and 35 families, and independently verified the exact byte sizes/SHA-256 hashes of both retained PDFs against the existing checksum manifest. Seven candidate IDs have no overlay row and remain explicitly unadjudicated. Final residual/acceptance review, independent review and owner acceptance remain pending; 7.1 is not sealed. See [Session 293](session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md).
