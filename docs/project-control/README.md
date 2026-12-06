@@ -1,3 +1,7 @@
+## Current relay checkpoint — Senior Session 275 (2026-12-06)
+
+Session 275 published a B2G-7.0 route-population/denominator diagnostic after live PR #15 verification. The 69 B4C rows reconcile to 34 verified bounded claims, 26 review-required and 9 unverified; these are not unique cycles. Thirty rows are bounded verified recruitment claims, while 16 recruitment candidates and nine recruitment/family leads remain unresolved at varying levels. Eligibility, promotion, limited-departmental, frameworks, lineage and draft items remain separate. B2G-7.0 entry gate is NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. No external retrieval is authorized. Read the Session 275 diagnostic and report before continuing.
+
 ## Current relay checkpoint — Senior Session 274 (2026-12-06)
 
 Published the dependency-aware detailed submilestone blueprint: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`. It decomposes B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. This is a plan only. B2G-7.0 remains ENTRY GATE NOT MET; B2G-8/9 are planned, not started; R0 is continuous, not fully complete. Continue from Session 273 evidence; do not reopen accepted B2G-5 or change B2F G-11. M5 NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE. Session 274 report is indexed below.
