@@ -1,3 +1,9 @@
+## Senior Session 279 — B2G-7.0 source follow-up (2026-12-07)
+
+**Disposition: PARTIAL OFFICIAL INDEX / LOCATOR INSPECTION — ENTRY GATE NOT MET.** WBHRB official archive and homepage notice index corroborate Pharmacist Grade III 10/2023 advertisement identity; linked PDFs inaccessible, so no scheme or byte/hash proof. GNM 7/2025 official original not recovered in bounded archive review; secondary copies remain discovery-only. WBSSC 3rd RLST NT 2016 original-notice copy found on third-party host only; WBMSC B4C-040 issuer locator inaccessible. Evidence ledger and append-only adjudication overlay updated. No base inventory, crosswalk or canonical data changed.
+
+No acceptance gate passed or waived. B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; cycle/stage/paper/subject/topic denominator NOT FROZEN. B2G-7.1 onward remains gated. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
 ## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
 
 **Disposition: PARTIAL PRIMARY-SOURCE INSPECTION — ENTRY GATE NOT MET.**
