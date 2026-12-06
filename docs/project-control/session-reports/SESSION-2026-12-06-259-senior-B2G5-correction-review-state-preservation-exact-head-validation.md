@@ -52,3 +52,11 @@ No junior work was delegated. J-SOURCE-003 remains READY but outside this B2G-5 
 ## Next action
 
 Continue remaining offline B2G-5 integration and gate reconciliation. The B2G-0 Worker/Cron versus M5 v2 M6/M7 boundary requires an explicit owner scope decision before any scheduled runtime proposal or implementation. Do not seal B2G-5 or start B2G-6 until the applicable gates are evidenced and owner acceptance is obtained.
+
+
+## Control-centre synchronization
+
+Updated and verified the current state, project-control README, work register, session log, roadmap, acceptance gates, blockers, evidence index, archive README and B2G-5 architecture review. The B2G-5 sub-milestone delivery plan was also updated with Session 259's exact-head evidence and current 5.1–5.8 dispositions. The archive README indexes this report. PR #15 remains OPEN / DRAFT / UNMERGED.
+
+No decision or acceptance record was added to `DECISIONS.md`: no owner scope choice was made. The explicit B2G-5.1 choice between offline-only G5 scope and an amended scheduled-runtime scope remains outstanding. J-SOURCE-003 remains READY but was not assigned. The separate M5 audit branch/PR #1 was inspected read-only and left untouched.
+
