@@ -701,3 +701,13 @@ Secondary-hosted issuer-authored copies located for WBMSC B4C-040 (KMC Conservan
 - 7.2 overall: IN PROGRESS / NOT SEALED. Next: owner approval of exact proposal (or reduction), then bounded acquisition, source custody, source-verbatim syllabus/scheme extraction with page locators, extraction QA and discrepancy review. No denominator freeze by implication.
 
 Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_2026-12-07.md; docs/b2g/B2G-7.2_SOURCE_CYCLE_SYLLABUS_GAP_MATRIX_2026-12-07.csv; docs/b2g/B2G-7.2-B_EXTRACTION_REGISTER_EVIDENCE_RUBRIC_AND_FIXTURE_MATRIX_2026-12-07.md; docs/b2g/B2G-7.2-C_FINITE_OFFICIAL_SOURCE_RETRIEVAL_PROPOSAL_2026-12-07.md. Keep 7.1 sealed with qualifications, B2-F G-11 deferred, M5 not accepted and M6 gated.
+
+
+## B2G-7.2 progress checkpoint — Session 298 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — read-only repository source/cycle/syllabus inventory and 69-candidate gap matrix.
+- 7.2-B: DRAFT CONTRACT COMPLETE — evidence rubric and 20 synthetic adversarial fixture cases; no real extraction/runtime.
+- 7.2-C: FINITE 17-GROUP PROPOSAL PUBLISHED AND OWNER-APPROVED.
+- 7.2-D: bounded 17-group official issuer index/source inspection COMPLETE WITH QUALIFICATIONS. No new original bytes retained; no new hash/page-size/MIME custody claims; no page-level syllabus extraction. Several exact schemes/syllabi not located; WBMSC blocked; P&RD target/host unresolved; seven no-overlay candidates remain.
+- 7.2-E: SENIOR QA / RESIDUAL REPORT NEXT; structurally validate register, reconcile source status against prior ledger and contract, classify remaining source-custody/extraction gaps and decide if further source scope needed.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Cycle and syllabus denominator NOT FROZEN; independent review OUTSTANDING. No canonical schema/data, DB/app/runtime/Actions/deployment/billing/merge or M5/M6 action.
