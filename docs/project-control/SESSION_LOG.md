@@ -1638,3 +1638,7 @@ Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.
 - No tests, source fetches, Actions, runtime, account, DB, secrets, deployment, billing or production changes.
 - Next: reconcile B4 cycle-level issuer evidence, map leads only where justified, establish denominator, then author detailed B2G-7 plan. Separate acquisition approval required.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md`.
+
+## Session 271 — mandatory bootstrap completion addendum
+
+Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutable M5 audit dossier on `audit/m5-independent-dossier@55924701ece555411c59841dba9770cd59bc0558` and PR #1 OPEN/UNMERGED; read all required dossier sections/registers/evidence/changelog. No audit files changed. Read `JUNIOR_TASKS.md`; J-SOURCE-003 remains READY with no junior identity/session assigned, so no delegation was started. No local checkout/working-tree claim; no tests, Actions, external source fetches or runtime. Development PR #15 remains OPEN/DRAFT/UNMERGED. Pre-addendum development HEAD: `b4bd369d8acc620752df63e8dcbcdfad6825bb73`.
