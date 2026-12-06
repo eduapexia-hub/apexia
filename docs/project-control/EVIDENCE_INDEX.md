@@ -1685,3 +1685,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — appended B4C-040/047/048 source qualification and denominator treatment. No base inventory or canonical data changed.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md`.
 - Next: continue primary-source recovery in the exact approved scope; complete the bounded 35-family index review and independent cycle denominator only after source triage.
+
+
+## Senior Session 282 — B2G-7.0 WBHRB GNM official downstream evidence
+
+- Official WBHRB homepage https://www.hrb.wb.gov.in/ — notice index identifies Staff Nurses Grade-II (GNM Male & Female), Advertisement R/Staff Nurses, Gr. II/GNM/7/2025 dated 07.08.2025 and lists Memo 278 scorecard, Memo 279 panel-list and Memo 288 panel-list corrigendum for the same advertisement.
+- Official issuer-hosted PDF https://www.hrb.wb.gov.in/uploads/notices/notice_6992bf38772f5.pdf — Memo 278 dated 16.02.2026 confirms the CBT was held 31.12.2025 and 01.01.2026 and describes raw /100, pro-rated /85, normalized marks and category-wise interview shortlist threshold. Downstream-cycle evidence only; complete scheme/syllabus remains open; raw bytes/hash not retained.
+- Evidence ledger row: S282-WBHRB-062-OFFICIAL-DOWNSTREAM-001; candidate overlay: B4C-062 remains REVIEW_REQUIRED pending original advertisement and full scheme.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-07-282-senior-B2G7-0-WBHRB-GNM-official-cycle-cross-reference.md.
