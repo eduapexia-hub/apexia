@@ -1,3 +1,16 @@
+## Session 295 — B2G-7.1 closure blockers (2026-12-07)
+
+The technical normalization/custody package is ready for independent review and owner decision, but **B2G-7.1 remains NOT SEALED**. Outstanding:
+- Independent review not performed.
+- Owner acceptance of the qualified closure recommendation pending.
+- Seven B4C candidates without overlay rows remain REVIEW_REQUIRED/UNVERIFIED; no inferred adjudication.
+- Nine family index outcomes PARTIAL and five BLOCKED; family/cycle completeness not established.
+- Source-byte custody remains incomplete for 34 official observations, seven unsuccessful attempts and ten third-party discoveries.
+- Recruitment-cycle and stage/paper/component/subject/topic denominators remain NOT FROZEN.
+- Separate repository hygiene: accidental Session 293 report copy on `main` awaits explicit owner approval before deletion (Session 294).
+
+Do not start 7.2 until qualified 7.1 closure is accepted.
+
 ## Session 294 — default-branch publication cleanup (2026-12-07)
 
 OPEN / OWNER DECISION REQUIRED: one Session 293 documentation report was accidentally committed to default `main` because the create-file call omitted an explicit branch argument. Exact commit `27b5b9d3c34c6ec42b19ce5d5ff4cec54b4dde9f` changes only `docs/project-control/session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md`. An identical copy now exists on the development branch (commit `f7b8932c8498ff81235f362c3aa79f08855a6003`). No further main writes. Do not delete the accidental main copy until explicit owner approval; deletion is a destructive GitHub file operation. See Session 294.
