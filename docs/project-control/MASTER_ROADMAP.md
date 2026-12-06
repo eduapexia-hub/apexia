@@ -616,3 +616,10 @@ B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS �
 ## Senior Session 265 — B2G-6.3 policy deliverable (2026-12-06)
 
 B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY ONLY**. Deliverable: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; Session 265 report indexed. Policy covers official ownership/delegation evidence, exact hosts/subdomains, shared tenants/vendors, aliases, HTTPS/origin/port/IDNA, path boundaries, encoded traversal, redirect constraints, expiry/review/revocation and fail-closed decisions. No host was admitted and no production allowlist/enforcement or runtime created. **Next: B2G-6.4 independent corroboration and evidence model**; 6.5–6.8 remain gated. M5 remains NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
+## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
+
+Continued the owner-approved exact 29-candidate one-time/manual/read-only acquisition scope. Added two exact official district-judgeship cycle sources (Bankura 01-2024; Purba Medinipur 01/DRC/2025) under broad B4C-066/067 leads, while preserving the non-exhaustive family distinction and pending independent review. Added official downstream WBSSC 3rd RLST NT 2016 evidence (original scheme unresolved) and official Co-operative Rules framework evidence (not a cycle). Four ledger rows and one append-only overlay entry published. Original source bytes/hashes remain unavailable.
+
+**B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET.** B4/R4 PARTIAL; B5/R5 OPEN; 35-family index completeness not performed; denominator not frozen. Next: continue remaining approved source candidates and byte custody; complete bounded official-index review and reconcile cycle populations before 7.1. B2G-8/9 remain planned/not started; M5 NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
