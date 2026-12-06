@@ -1,5 +1,7 @@
 ## Senior Session 258 — B2G-5.6 canonical review revision hash hardening (2026-12-06)
 
+**Repository:** `eduapexia-hub/apexia` · **Branch:** `senior/b2g-1-data-foundation-2026-12-01` · **PR #15:** OPEN / DRAFT / UNMERGED. Exact tested application candidate: `212b94f206c07c0e47534ce5e5444388c596819f`; generated-output commit: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`.
+
 The review lifecycle now requires canonical lowercase 64-hex SHA-256 for both initial published revisions and proposed corrections. Adversarial fixtures cover short, overlong, uppercase, whitespace-padded and non-hex values; deterministic digests cover valid paths. Implementation `a2c16ce67d68f75828afdd208080887404c591fa`; exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`.
 
 GitHub Actions run **47632844948 / run 111 SUCCESS** on that exact SHA: **77/77 B2G-5 Python tests**, syntax and configured B2G-4.6 acceptance/regression checks PASS; 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links with zero broken/missing; ten frozen snapshot artifact hashes unchanged. Generated Life output commit: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`. See the Session 258 report and updated session log, roadmap, acceptance gates, evidence index, work register and archive index. Artifact `15980696126`, SHA-256 `a0085866cdc036e105e98f7e2f401bcbbafc73e0a51f1bdf79e608d86b467e1a`.
