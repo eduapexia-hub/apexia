@@ -1628,3 +1628,13 @@ Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.
 ## Senior Session 265 — B2G-6.3 walled-host admission and URL-scope policy (2026-12-06)
 
 Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. Documentary policy specifies first-party ownership/delegation evidence, exact host/subdomain, shared hosting/vendor tenant, aliases, URL normalization, path scope, redirects, expiry/review/revocation and fail-closed decisions. No live host admitted; no allowlist/enforcement created. No tests or network/Actions/runtime/DB/deployment/billing actions. B2G-6.3 complete with qualifications; next 6.4 independent corroboration/evidence model. Session report indexed separately.
+
+## Senior Session 271 — B2G-7.0 readiness and scope reconciliation (2026-12-06)
+
+- Owner approval D-B2G-020: B2G-6 documentary strategy direction accepted with qualifications; proceed with B2G-7 readiness only. No runtime/source-acquisition approval.
+- Recovered exact 21-row B5 CSV and added metadata-only B5L-001…B5L-021 scope triage; these are academic curriculum/programme leads, not verified recruitment-exam syllabi.
+- Confirmed 35 family-level records in `public/data/jobs/exams.json`; cycle/stage/paper/topic denominator remains unknown; B4/R4 partial and B5/R5 open.
+- Added B2G-7.0 readiness report, derived triage CSV and Session 271 report; synchronized control centre.
+- No tests, source fetches, Actions, runtime, account, DB, secrets, deployment, billing or production changes.
+- Next: reconcile B4 cycle-level issuer evidence, map leads only where justified, establish denominator, then author detailed B2G-7 plan. Separate acquisition approval required.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md`.
