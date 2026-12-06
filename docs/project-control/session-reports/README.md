@@ -924,3 +924,6 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md](SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md) | Sole Senior — B2G-6 decomposition and B2G-7 readiness handoff | Creates B2G-6 gates 6.1–6.8 plus B2G-7 readiness 7.0, with dependencies, deliverables, checklists, exit criteria and hard read-only/$0 boundary. Synchronizes B2G-6 handover, M5 blueprint and project-control records. All gates remain NOT STARTED; no runtime or implementation authority. |
+
+## New report — 2026-12-06 (Session 263)
+| [SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md](SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md) | Sole Senior — B2G-6.1 bootstrap, scope and control reconciliation | Recovered governing manual and latest owner-approved controls; verified live repo/PR #15/branch/head; reconciled B2G-5 offline-only qualified seal, B2G-6 Tier 2 boundary, M5 acceptance and separate M6 gate. 6.1 complete as control evidence only; 6.2 read-only inventory next. No runtime/Actions/network/DB/deployment/billing action. |
