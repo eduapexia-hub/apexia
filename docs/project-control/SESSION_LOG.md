@@ -1608,3 +1608,8 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 ## Senior Session 265 — B2G-6.3 walled-host admission and URL-scope policy (2026-12-06)
 
 Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. Documentary policy specifies first-party ownership/delegation evidence, exact host/subdomain, shared hosting/vendor tenant, aliases, URL normalization, path scope, redirects, expiry/review/revocation and fail-closed decisions. No live host admitted; no allowlist/enforcement created. No tests or network/Actions/runtime/DB/deployment/billing actions. B2G-6.3 complete with qualifications; next 6.4 independent corroboration/evidence model. Session report indexed separately.
+
+
+## Senior Session 265 — B2G-6.3 walled-host admission and URL-scope policy (2026-12-06)
+
+Created `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. Documentary policy specifies first-party ownership/delegation evidence, exact host/subdomain, shared hosting/vendor tenant, aliases, URL normalization, path scope, redirects, expiry/review/revocation and fail-closed decisions. No live host admitted; no allowlist/enforcement created. No tests or network/Actions/runtime/DB/deployment/billing actions. B2G-6.3 complete with qualifications; next 6.4 independent corroboration/evidence model. Session report indexed separately.
