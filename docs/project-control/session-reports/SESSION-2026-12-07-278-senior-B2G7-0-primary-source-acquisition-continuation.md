@@ -99,3 +99,8 @@ This report and the append-only evidence/adjudication updates are published on t
 - WORK_REGISTER: `9de4627dc86dc9746bdbb7b339ee86e5d68df63a`.
 
 Live PR metadata immediately before this addendum reported head `9de4627dc86dc9746bdbb7b339ee86e5d68df63a`, state `open`, draft `true`; no merge or closure action was taken. This addendum is the final archival write; its resulting commit is the ending branch SHA. The report and all updated control artifacts are fetched back in the final verification pass.
+
+
+## 9. Source-byte retrieval attempt addendum
+
+After the documentary inspections, direct original-PDF downloads were attempted for all four Session 278 official-source artifacts (Bankura 01-2024; Purba Medinipur 01/DRC/2025; WBSSC 3rd RLST NT 2016 downstream notice; Co-operative Societies Rules 2011). All four direct download attempts returned **download failed**; no local files were created. No file sizes, MIME types, page counts or SHA-256 values were computed. Four append-only custody-attempt rows `S278-CUSTODY-COURT-001/002`, `S278-CUSTODY-WBSSC-001` and `S278-CUSTODY-COOP-001` were added to the evidence ledger. This confirms the custody gap; it does not change any inspection finding or gate status.
