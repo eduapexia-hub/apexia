@@ -1537,3 +1537,16 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | 7.2-E structural QA deliverable | COMPLETE WITH QUALIFICATIONS | QA report and Session 299 report published |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | Source/cycle residuals, custody/extraction and independent review remain open |
 | Cycle/stage/paper/subject/topic denominator | NOT FROZEN | No inferred completeness |
+
+
+## Session 300 — ACQ-09 official HRB GNM syllabus extraction
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Official issuer-hosted syllabus source | PASS WITH QUALIFICATIONS | Direct link from HRB official notices index; one-page PDF web view |
+| Exact cycle/post/memo mapping | PASS WITH QUALIFICATIONS | Page 1 references GNM Ad 7/2025 and Memo 941 dated 03.11.2025 |
+| Source-verbatim syllabus headings | PASS — 12 items | Dedicated CSV preserves order and page 1 locator |
+| Original source-byte custody | PARTIAL / OPEN | No original PDF bytes retained; no hash/size/MIME claimed |
+| Detailed topics/subtopics/marks/full scheme | NOT ESTABLISHED | PDF heading list only; no inference |
+| 17-group register structural revalidation | PASS WITH QUALIFICATIONS | 17 rows/15 fields; unique groups; valid widths; raw-byte false/SHA blank throughout; ACQ-09 extracted, 16 other rows not extracted/notice-only |
+| B2G-7.2 overall seal | NOT ELIGIBLE YET | One syllabus heading set; other source/cycle gaps, custody and independent review remain open |
