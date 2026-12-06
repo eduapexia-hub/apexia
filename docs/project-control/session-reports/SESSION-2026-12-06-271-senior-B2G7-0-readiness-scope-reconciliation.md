@@ -71,3 +71,11 @@ The control-centre synchronization reached verified PR #15 head `642ca4136363ff5
 ## Additional B4 contract check
 
 Inspected `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md` (blob SHA-1 `184819297a385b7dd04e6f43f46d0094483eeddb`). The additive `exam_cycles[]` and `exam_cycle_authority[]` collections are explicitly empty; all 35 family-level source_url values are null, while 59 legacy authority edges remain compatibility-only/unverified. Sessions 100–120 document many cycle-specific findings, but they are not yet consolidated into a unique complete cycle ledger. This confirms the denominator blocker and adds the next offline task: consolidate cycle candidates from reports with duplicate/lineage/type/status dispositions before freezing B4/R4 coverage.
+
+## Mandatory senior bootstrap completion
+
+Read the complete Library `ApexJobMasterGPT.md` v2.0 (136 lines). Verified the immutable audit branch `audit/m5-independent-dossier` at `55924701ece555411c59841dba9770cd59bc0558`; PR #1 is OPEN / UNMERGED against `jobs/m5-primary-recovery`. Read the dossier README, executive audit report, scope/methodology, detailed findings, architecture, source coverage, pagination, classification/data quality, persistence/integration, testing/acceptance, risk/blockers, remediation roadmap, open questions, coverage register CSV, findings register CSV, evidence index and changelog. The dossier was not modified.
+
+Read current `docs/project-control/JUNIOR_TASKS.md`; J-SOURCE-003 is READY, but no junior agent/session identity is assigned in this environment. No junior work was started. No local checkout is available through the connected GitHub interface, so local working-tree status is not claimed. PR #15 remains OPEN / DRAFT / UNMERGED.
+
+The development branch was verified at `b4bd369d8acc620752df63e8dcbcdfad6825bb73` immediately before this bootstrap-completion annotation. This annotation is documentation-only; the final live PR head is rechecked at session closeout.
