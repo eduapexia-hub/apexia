@@ -1,3 +1,11 @@
+## Senior Session 280 — B2G-7.0 WBSSC official cross-reference (2026-12-07)
+
+- SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md — Commission-hosted WBSSC NTS Clerk preliminary interview notice, Memo 2037/7052/CSSC/ESTT/2026 dated 05.11.2026, explicitly cites originating Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_CLERK_1stSLSTNTS2025_05_Nov_2026merged.pdf
+- Commission-hosted WBSSC NTS Group-D preliminary interview notice, Memo 2036/7053/CSSC/ESTT/2026 dated 05.11.2026, cites the same originating notification: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_GroupD_1stSLSTNTS2025_05_Nov_2026merged.pdf
+- Official candidate portal lists 1st SLST(SPL EDU) 2025 Special Educator separately from 1st SLST(NTS) 2025: https://www.westbengalssc.com/otrgrpcd/recruitment/
+- Evidence ledger appended S280-WBSSC-NTS-CLERK-001, S280-WBSSC-NTS-GROUPD-001 and S280-WBSSC-PORTAL-001; adjudication overlay appended B4C-029 and B4C-028. Raw bytes/hash not claimed; original notice and detailed schemes remain open.
+- No base B4C inventory, family crosswalk or canonical data changed. No tests/runtime/Actions/DB/deployment/billing/merge/PR closure. B2G-7.0 entry gate remains NOT MET.
+
 ## Senior Session 279 — B2G-7.0 source follow-up (2026-12-07)
 
 - SESSION-2026-12-07-279-senior-B2G7-0-issuer-source-followup.md — official WBHRB archive entry confirms Pharmacist Grade III Advertisement R/Pharmacist Grade III/10/2023 dated 24.03.2023; official homepage notice list confirms follow-up Memo 1027/HFW-53099/22/2023-HRB dated 21.06.2024. Linked PDFs inaccessible; cycle identity only, no scheme/byte/hash claim.
