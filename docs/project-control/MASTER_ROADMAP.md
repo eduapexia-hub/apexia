@@ -681,3 +681,12 @@ Continued the owner-approved exact 29-candidate one-time/manual/read-only acquis
 ## Senior Session 281 — B2G-7.0 WBMSC source follow-up (2026-12-07)
 
 Secondary-hosted issuer-authored copies located for WBMSC B4C-040 (KMC Conservancy Mazdoor 04/2025), B4C-047 (NKDA 09/2025) and B4C-048 (Changrabandha Development Authority 12/2025). The B4C-048 copy supplies a post-specific written/personality-test and syllabus lead; B4C-047 supplies a two-stage test lead but defers syllabus; B4C-040 defers scheme/date. All remain REVIEW_REQUIRED because the copies are not issuer-hosted originals. No source bytes/hash, canonical mutation or runtime action. B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review and independent denominator remain open. Next: continue the exact approved primary-source acquisition list; do not start 7.1 before 7.0 exit evidence.
+
+
+## B2G-7.1 — owner-qualified closure (Session 296, 2026-12-07)
+
+**SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** Independent-review exception accepted for this closure only; no independent review claimed. Seven no-overlay candidates, 9 partial / 5 blocked family outcomes, incomplete source-byte custody and unfrozen cycle/stage/paper/subject/topic denominator remain explicit. Do not reopen absent material contradiction or broken invariant.
+
+## B2G-7.2 — official syllabus source inventory and controlled extraction
+
+**IN PROGRESS — CONTRACT / INVENTORY DESIGN ONLY.** Contract: `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`. Next read-only review of existing source/cycle/syllabus contracts and repository-held lead inventories, followed by source-to-cycle-to-syllabus mapping gap matrix and bounded owner-facing acquisition proposal. External acquisition/bulk extraction and canonical changes remain separately gated. 7.3–7.7 NOT STARTED.
