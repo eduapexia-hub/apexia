@@ -690,3 +690,14 @@ Secondary-hosted issuer-authored copies located for WBMSC B4C-040 (KMC Conservan
 ## B2G-7.2 — official syllabus source inventory and controlled extraction
 
 **IN PROGRESS — CONTRACT / INVENTORY DESIGN ONLY.** Contract: `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`. Next read-only review of existing source/cycle/syllabus contracts and repository-held lead inventories, followed by source-to-cycle-to-syllabus mapping gap matrix and bounded owner-facing acquisition proposal. External acquisition/bulk extraction and canonical changes remain separately gated. 7.3–7.7 NOT STARTED.
+
+
+## B2G-7.2 progress checkpoint — Session 297 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — read-only repository source/cycle/syllabus gap inventory; 69-candidate matrix.
+- 7.2-B: Draft extraction register fields, E0–E5 evidence rubric, controlled statuses and 20 synthetic adversarial fixture cases published; no real source extraction or automated parser runtime.
+- 7.2-C: 17-group finite official-source retrieval proposal published, with exact known locators, target artifacts, stop rules and zero-cost manual/read-only scope.
+- 7.2-D: external retrieval/download and source-byte custody PENDING EXACT OWNER APPROVAL; no retrieval performed.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Next: owner approval of exact proposal (or reduction), then bounded acquisition, source custody, source-verbatim syllabus/scheme extraction with page locators, extraction QA and discrepancy review. No denominator freeze by implication.
+
+Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_2026-12-07.md; docs/b2g/B2G-7.2_SOURCE_CYCLE_SYLLABUS_GAP_MATRIX_2026-12-07.csv; docs/b2g/B2G-7.2-B_EXTRACTION_REGISTER_EVIDENCE_RUBRIC_AND_FIXTURE_MATRIX_2026-12-07.md; docs/b2g/B2G-7.2-C_FINITE_OFFICIAL_SOURCE_RETRIEVAL_PROPOSAL_2026-12-07.md. Keep 7.1 sealed with qualifications, B2-F G-11 deferred, M5 not accepted and M6 gated.
