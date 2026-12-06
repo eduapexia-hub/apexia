@@ -1,3 +1,11 @@
+## Senior Session 294 — development-branch publication correction (2026-12-07)
+
+- Detected that the Session 293 report-create call omitted explicit `branch`; one documentation-only report file landed on default `main` at commit `27b5b9d3c34c6ec42b19ce5d5ff4cec54b4dde9f`.
+- Fetched commit metadata: exactly one changed path, the Session 293 report; no app/canonical/DB/workflow/deployment/billing change.
+- Copied identical report content to development branch with explicit branch argument; copy commit `f7b8932c8498ff81235f362c3aa79f08855a6003`.
+- No further main writes. Accidental main copy remains pending explicit owner approval for deletion.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-294-senior-development-branch-publication-correction.md`.
+
 ## Senior Session 293 — B2G-7.1 provenance, lineage and retained-byte review (2026-12-07)
 
 - Reconciled all 51 source observations: zero role/provenance/custody-state mapping mismatches; the P&RD malformed row remains a documented derived-view repair only.
