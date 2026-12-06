@@ -1,3 +1,8 @@
+## New report — 2026-12-06 (Session 277)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-277-senior-B2G7-0-approved-primary-source-acquisition.md](SESSION-2026-12-06-277-senior-B2G7-0-approved-primary-source-acquisition.md) | Sole Senior — approved B2G-7.0 primary-source acquisition | Records owner approval and partial official-source inspection. WBPSC indicative identities, WBSSC 2025 tracks and City Civil Court 2024 post-specific schemes inspected; P&RD framework distinguished from recruitment; unresolved first-party sources and failed byte custody explicitly retained. B2G-7.0 entry gate remains unmet. |
+
 ## New report — 2026-12-06 (Session 276)
 | Report | Agent / task | Summary |
 |---|---|---|
