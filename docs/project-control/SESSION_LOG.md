@@ -1730,3 +1730,12 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Report publication checkpoint HEAD: `ee9cbfeb14914751da7d5c215e4b63b8c390483f`.
 - Evidence ledger, adjudication overlay, archive index and all control records were fetched back and checked. Final live branch/PR head after this session-log entry to be reverified from GitHub.
 - PR #15 remains OPEN / DRAFT / UNMERGED; no merge/close action.
+
+## Senior Session 281 — B2G-7.0 WBMSC secondary discovery (2026-12-07)
+
+- Starting live PR #15 head: `ba0d1d3e61690cca8d8f167216030a82c10b4edf`; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- Inspected secondary-hosted issuer-authored WBMSC copies for B4C-040/047/048. B4C-048: one 2025 advertisement, three post streams, written 200 + Personality Test 40 and post-specific syllabus descriptions in the copy. B4C-047: one NKDA 09/2025 advertisement, 11 post categories, written 200 + Personality Test 40, syllabus later. B4C-040: one KMC 04/2025 advertisement, 675 vacancies in copy, scheme/date later. All remain discovery-only / REVIEW_REQUIRED; no official primary file or bytes/hash.
+- Appended three evidence-ledger rows and three append-only candidate adjudications; updated current state, work register, blockers, evidence index, acceptance gates, roadmap and archive index.
+- No tests, builds, Actions, runtime, DB/canonical writes, secrets, deployment, billing, paid services, merge or PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review and denominator open. Next: continue exact approved primary-source candidates and then independent denominator reconciliation.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-07-281-senior-B2G7-0-WBMSC-secondary-discovery-and-PSC-index-followup.md`.
