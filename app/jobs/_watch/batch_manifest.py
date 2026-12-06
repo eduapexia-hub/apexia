@@ -8,7 +8,11 @@ from dataclasses import dataclass
 from enum import Enum
 from hashlib import sha256
 import json
+import re
 import threading
+
+
+SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 
 
 class BatchError(ValueError):
@@ -64,9 +68,8 @@ def _validated_records(records):
         revision = record.get("revision_hash")
         if (not isinstance(identity, str) or not identity.strip()
                 or identity != identity.strip()
-                or not isinstance(revision, str) or not revision.strip()
-                or revision != revision.strip()):
-            raise BatchError("each record requires a stable identity and revision_hash")
+                or not isinstance(revision, str) or not SHA256_RE.fullmatch(revision)):
+            raise BatchError("each record requires a stable identity and canonical SHA-256 revision_hash")
         if identity in seen:
             raise BatchError("duplicate identity in batch")
         seen.add(identity)
