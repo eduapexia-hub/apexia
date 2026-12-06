@@ -1,3 +1,14 @@
+## Session 259 — correction-review state-preservation test (2026-12-06)
+
+- Exact candidate: `21ec9003344850449e4404916c446fd9609caae4`.
+- Test-only follow-up: reject same-as-published correction hash; assert malformed/no-op correction attempts leave pending revision state unset.
+- Actions run 47633450799 / run 112: SUCCESS; 77/77 Python tests; configured full acceptance workflow PASS.
+- Generated-output commit: `e392d16c78b32fd992b85df31c332db44a3fb42c`.
+- Artifact 15981016179; SHA-256 `f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a`.
+- Route parity: 688 expected/generated/sitemap; seven notice fragments; 13,843 links; zero broken/missing; ten frozen snapshot artifacts matched exact Git blob hashes.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-259-senior-B2G5-correction-review-state-preservation-exact-head-validation.md`.
+- Qualification: offline CI only; not live transport, production security, DB atomicity, durable audit or authenticated publication.
+
 ## Session 258 — B2G-5.6 canonical revision hash hardening (2026-12-06)
 
 - Exact source/test candidate: `212b94f206c07c0e47534ce5e5444388c596819f`; implementation commit `a2c16ce67d68f75828afdd208080887404c591fa`.
