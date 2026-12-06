@@ -1,3 +1,9 @@
+## Session 256 — batch revision hash contract hardening (2026-12-06)
+
+Candidate `37189e4491dd8bb0781daac8e6f96967a5576eb6`; implementation `946702647df1ab8aaeb652710f0c7ea857ab4400`. Batch manifest now requires each revision_hash to be canonical lowercase 64-hex SHA-256; fixtures use real deterministic hashes and tests reject short, uppercase, whitespace and nonhex values. Actions run 47628914840 (run 107) in progress at report time. Report: `docs/project-control/session-reports/SESSION-2026-12-06-256-senior-B2G5-batch-revision-hash-contract-hardening.md`.
+
+B2G-5 remains IN PROGRESS/offline-only; B2G-4 owner-accepted/sealed with qualifications; B2F G-11 deferred; M5 not accepted; G6/M6 not started. No live source transport, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid service or merge.
+
 ## Session 255 — snapshot hash contract hardening (2026-12-06)
 
 New code/test candidate `81ac4a370ce7e355575247a2f38d9d193d89164e`; implementation commit `07e009942e509c5b48e45d2e514134f32ad568f0`. Snapshot diff now requires `card_sha256` to be exactly 64 lowercase hexadecimal characters rather than any nonempty string; tests use real deterministic digest fixtures and reject malformed hashes. Actions run 47628509444 (run 105) pending at report time; exact result not yet confirmed. Report: `docs/project-control/session-reports/SESSION-2026-12-06-255-senior-B2G5-snapshot-hash-contract-hardening.md`.
