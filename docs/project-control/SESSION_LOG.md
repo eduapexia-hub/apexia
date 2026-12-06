@@ -1,3 +1,12 @@
+## Senior Session 274 — B2G-7/8/9 and M5 R0 roadmap (2026-12-06)
+
+- Starting context: Session 273; B2G-7.0 entry gate not met; B4/R4 partial; B5/R5 open.
+- Published detailed plan: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
+- Decomposed B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. Added corresponding planned work-register entries and control-centre links.
+- No implementation, tests, Actions, network/source acquisition, DB/schema/write, canonical mutation, secrets, deployment, billing, paid resource, merge or production change.
+- B2G-7.0 remains ENTRY GATE NOT MET; B2G-8/9 planned, not started; R0 continuous; M5 NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+- Report: `session-reports/SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md`.
+
 ## Session 273 addendum — candidate source adjudication overlay (2026-12-06)
 
 Published append-only `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` (9 grouped rows). Corrects the B4C-006 WBCS 2025 cancelled scheme disposition; separates B4C-016 recruitment advertisement and syllabus PDF; clarifies shared source bundles/portal locators across KMC SAE, WBSSC, P&RD, co-operative, WBMSC and court candidates. Base inventory and canonical data unchanged. Denominator remains open; see Session 273 report.
