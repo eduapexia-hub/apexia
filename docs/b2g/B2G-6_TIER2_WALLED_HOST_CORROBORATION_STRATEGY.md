@@ -1,6 +1,6 @@
 # B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
 
-**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 NEXT.  
+**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 NEXT.  
 **Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
 **Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
 
@@ -77,3 +77,8 @@ B2G-6.3 completed with qualifications at documentary scope. See `B2G-6.3_WALLED_
 ## Session 265 — B2G-6.3 host policy checkpoint (2026-12-06)
 
 B2G-6.3 completed with qualifications at documentary scope. See `B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md` and Session 265. The policy creates no live allowlist and admits no actual host. It specifies ownership/delegation proof, exact-host and subdomain separation, shared tenant isolation, canonical URL/path rules, redirect handling, expiry/review/revocation and fail-closed outcomes. No implementation, tests, DNS/HTTP/network, Actions or runtime was performed. **Next: B2G-6.4 independent corroboration and evidence model**, documentary only.
+
+
+## Session 266 — B2G-6.4 documentary closeout
+
+B2G-6.4 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY EVIDENCE MODEL ONLY**. Deliverable: `B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`; Session 266 report: `SESSION-2026-12-06-266-senior-B2G6-4-independent-corroboration-and-evidence-model.md`. The model separates issuer authority from publisher/host identity, primary/secondary/archive/aggregator classes, publisher ownership from upstream syndication groups, claim-level support/conflict, publication/effective/capture/archive/check/review times, content hashes from record hashes, stale/unavailable/superseded/withdrawn states, and append-only human adjudication. No actual publisher/source was adjudicated; no source retrieval, archive request, automated matching/scoring, registry/allowlist or canonical mutation occurred. Tests NOT RUN; future offline cases only. B2G-6.5 threat model is next. All $0/no-runtime restrictions remain.
