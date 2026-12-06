@@ -1,3 +1,22 @@
+## Senior Session 292 — B2G-7.1 structural reconciliation checkpoint (2026-12-07)
+
+| Gate item | Status |
+|---|---|
+| 88-row normalized register | PASS — 88 rows, 25 columns, 88 unique derived record IDs |
+| 88-row custody manifest | PASS — 88 rows, 17 columns, 88 unique record IDs |
+| Register/manifest key parity | PASS — 88/88 |
+| Candidate IDs mapped to B4C inventory | PASS — zero unmapped IDs |
+| Candidate-to-family mapping | PASS — zero mismatches |
+| Duplicate original source IDs | RESOLVED IN DERIVED VIEW — both observations retained; source ledger unchanged |
+| Source-role/provenance adjudication | PENDING |
+| Custody attempt/no-byte reconciliation | PENDING |
+| Version/supersession/companion lineage | PENDING |
+| Retained PDF byte/hash verification | PENDING — prior manifest hashes not re-hashed |
+| Independent review | OUTSTANDING |
+| B2G-7.1 | IN PROGRESS — NOT SEALED |
+
+Structural checks above do not constitute full 7.1 acceptance or source authenticity/freshness verification. See Session 292 report.
+
 ## Senior Session 291 — B2G-7.1 first-pass deliverables (2026-12-07)
 
 | Gate item | Status |
