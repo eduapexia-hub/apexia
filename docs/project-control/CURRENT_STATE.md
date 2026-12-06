@@ -1,3 +1,7 @@
+## Senior Session 275 — B2G-7.0 route-population and denominator diagnostic (2026-12-06)
+
+Published `docs/b2g/B2G-7.0_ROUTE_POPULATION_AND_DENOMINATOR_DIAGNOSTIC_2026-12-06.md` and Session 275 report. Re-parsed the 69-row B4C inventory: 30 bounded verified recruitment claims, 16 review-required recruitment candidates, 3 indicative notices, 3 recruitment-family/recruitment leads, 6 unresolved family leads, and separate eligibility, limited-departmental, promotion, framework, lineage and draft populations. These are candidate classifications, not a cycle denominator. The 35-family crosswalk is presence-only; 35/35 family source_url values remain null, F1 topics remain 0/35, and cycle arrays remain empty. B2G-7.0 ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. No source acquisition, tests/runtime, Actions, canonical data, DB, secrets, deployment, billing, paid resource, merge or production change. Next: bounded repository-only adjudication and prepare a separately approved exact source-acquisition scope. See Session 275.
+
 ## Senior Session 274 — B2G-7/8/9 and M5 R0 roadmap publication (2026-12-06)
 
 Published `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md` and Session 274 report. The plan decomposes B2G-7.0–7.7 (official syllabus evidence), B2G-8.0–8.6 (PWA/offline), B2G-9.0–9.6 (integrated Jobs QA) and M5 R0.1–R0.7 (controls/reproducibility). It preserves the existing M5 R0–R11 blueprint and all approval gates.
