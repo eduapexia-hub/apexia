@@ -72,3 +72,21 @@ Continue the exact Session 276-approved candidate list: recover WBSSC NTS and Sp
 ## 7. Publication verification
 
 This report and the associated append-only evidence/control updates are being committed to the existing development branch / PR #15. Final branch head, PR state and fetch-back verification are to be recorded after the sequential commits. No PR lifecycle action is authorized.
+
+
+### Publication and fetch-back verification
+
+Sequential publication commits:
+- Initial Session 283 report: `6f945a398301f608d488136ad70b256024c851ed`.
+- Evidence ledger append: `29c8df72e7321a126e0cbc87e3bc59df03dbfa5d`.
+- Candidate adjudication overlay append: `1a5db682b38af9f7937c526ea240ad363d35a050`.
+- Session archive README index: `c20d2a46fc06047b4663940e621e20a2aec51f06`.
+- SESSION_LOG: `ff824a0da931f2804784d80dd7b5c6b687b9f801`.
+- CURRENT_STATE: `909e8fba9e5c902b3310f90526816e2d2e9ddcad`.
+- MASTER_ROADMAP: `bc86f10c52f6b6d9dc70b6b86ad1402cb8880aa8`.
+- EVIDENCE_INDEX: `c6da36291b76a56897da0eea009a65226ea19efc`.
+- BLOCKERS: `819fed03c35364b407971cbd344339402391fde2`.
+- ACCEPTANCE_GATES: `da18c3d29f3cf095714a43e8e14232dd88758ff0`.
+- Project-control README: `3d8b51ab66af3e848d9b08a9e612f460f88c2c52`.
+
+Fetch-back verified the Session 283 report, archive README entry, appended S283 evidence row, appended B4C-028 overlay row and project-control updates. At the pre-final-report-addendum checkpoint, live PR #15 reported head `3d8b51ab66af3e848d9b08a9e612f460f88c2c52`, branch `senior/b2g-1-data-foundation-2026-12-01`, OPEN / DRAFT / UNMERGED, base `senior/b2g-0-blueprint-reconciliation-2026-12-01`. This report addendum is the final publication action; live PR metadata was fetched again after it. No PR lifecycle action was performed.
