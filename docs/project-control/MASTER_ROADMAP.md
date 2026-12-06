@@ -1,3 +1,7 @@
+## Senior Session 291 — B2G-7.1 source-register normalization progress (2026-12-07)
+
+B2G-7.1 has a first-pass deliverable: 88-row normalized source register and 88-row custody manifest derived from the existing evidence ledger, 35-family index matrix, 69-row candidate inventory and two retained repository source assets. The original ledger's one malformed P&RD Gazette row is corrected only in the derived view; source file preserved. This is a structural normalization checkpoint, not 7.1 acceptance. Remaining exit work: one full structural join/reconciliation, provenance and role adjudication, custody-state review, version/supersession links, and explicit residual list. No external acquisition, 7.2 syllabus extraction, canonical schema/data mutation or DB writes.
+
 ## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
 
 **Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
