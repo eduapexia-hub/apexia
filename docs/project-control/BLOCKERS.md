@@ -1,3 +1,16 @@
+## Session 290 — B2G-7.0 residuals transferred to downstream work (2026-12-07)
+
+B2G-7.0 is CLOSED WITH QUALIFICATIONS under D-B2G-022. The following are no longer reasons to keep reopening 7.0; they are explicit carry-forward items for B2G-7.1 and later gates:
+
+- 9 partial and 5 blocked outcomes in the 35-family index review; WBMSC issuer-index access remains blocked.
+- New family leads from WBPSC, WBBPE, WBCSC, WBHRB, courts and other issuers require reconciliation to the 69-row B4C candidate inventory.
+- B4/R4 remains PARTIAL; B5/R5 remains OPEN; distinct cycle and stage/paper/subject/topic denominators remain NOT FROZEN.
+- Original issuer bytes and SHA-256 custody are incomplete; historical report-only, index-only and downstream evidence remain qualified.
+- WBSSC originating notices/schemes, WBHRB original/scheme details, WBMSC primary documents, KPS, P&RD bulletin/issuer-host lineage, employer-specific co-operative routes and some court/district routes remain unresolved.
+- Independent review remains outstanding.
+
+**Next owner of work:** B2G-7.1 source-register and evidence-custody normalization. Do not start bulk extraction or canonical/schema changes by implication. Do not reopen 7.0 for routine leads; only material contradiction or broken invariant justifies reopening.
+
 ## Session 289 update — B2G-7.0 35-family review residual blockers (2026-12-07)
 
 **Review pass completed; family/cycle completeness remains OPEN.** The exact 35 family slugs have a documented index-review disposition (21 match, 9 partial, 5 blocked). Five WBMSC-led families remain blocked because the official WBMSC root/index and direct issuer locator are inaccessible. Nine partial families retain issuer/route coverage gaps: co-operative/WEBCSC, P&RD/DLSC, WBSSC legacy 2016 archive, four multi-employer court families, KPS and Upper Primary TET. The 21 match rows also contain additional cycle/post leads requiring reconciliation against B4C-001…069 before any denominator change.
@@ -1757,17 +1770,3 @@ No content collection or runtime action is authorized. See Session 271 and B2G-7
 - B4C-062 now has issuer-primary downstream evidence for one Staff Nurses Grade-II GNM Advertisement 7/2025 cycle and a CBT held 31.12.2025–01.01.2026 (official Memo 278, 16.02.2026). The original advertisement, complete selection scheme, question distribution and syllabus are still not verified.
 - This narrows the cycle-identity uncertainty but does not close B2G7-01. Keep B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review NOT PERFORMED; stage/paper/subject/topic denominator NOT FROZEN.
 - Next: retrieve original WBHRB Advertisement 7/2025 and full scheme/syllabus; continue remaining approved candidate sources. Do not promote B4C-062 to fully VERIFIED or seal B2G-7.0 on this downstream notice alone.
-
-
-## Session 290 — B2G-7.0 residuals transferred to downstream work (2026-12-07)
-
-B2G-7.0 is CLOSED WITH QUALIFICATIONS under D-B2G-022. The following are no longer reasons to keep reopening 7.0; they are explicit carry-forward items for B2G-7.1 and later gates:
-
-- 9 partial and 5 blocked outcomes in the 35-family index review; WBMSC issuer-index access remains blocked.
-- New family leads from WBPSC, WBBPE, WBCSC, WBHRB, courts and other issuers require reconciliation to the 69-row B4C candidate inventory.
-- B4/R4 remains PARTIAL; B5/R5 remains OPEN; distinct cycle and stage/paper/subject/topic denominators remain NOT FROZEN.
-- Original issuer bytes and SHA-256 custody are incomplete; historical report-only, index-only and downstream evidence remain qualified.
-- WBSSC originating notices/schemes, WBHRB original/scheme details, WBMSC primary documents, KPS, P&RD bulletin/issuer-host lineage, employer-specific co-operative routes and some court/district routes remain unresolved.
-- Independent review remains outstanding.
-
-**Next owner of work:** B2G-7.1 source-register and evidence-custody normalization. Do not start bulk extraction or canonical/schema changes by implication. Do not reopen 7.0 for routine leads; only material contradiction or broken invariant justifies reopening.
