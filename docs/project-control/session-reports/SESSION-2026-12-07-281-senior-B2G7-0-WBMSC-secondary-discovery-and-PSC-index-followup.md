@@ -95,3 +95,11 @@ Continue the exact approved candidate list, prioritising issuer-hosted originals
 - Starting live PR head: `ba0d1d3e61690cca8d8f167216030a82c10b4edf`.
 - Report and evidence/control updates are published in this session on the same development branch.
 - Final branch head and PR metadata must be re-fetched after all sequential file commits; the final value is recorded in the owner handover and SESSION_LOG.
+
+
+### Final publication verification addendum
+
+- Final verified branch / PR #15 head after all Session 281 report, evidence and control-record commits: `41feb87592033fd1f93cce205514450ba53e2292`.
+- PR #15 re-fetched: OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head `senior/b2g-1-data-foundation-2026-12-01`.
+- Fetch-back verified this report, the archive README index, three evidence rows, three candidate adjudications, CURRENT_STATE, WORK_REGISTER, BLOCKERS, EVIDENCE_INDEX, SESSION_LOG, ACCEPTANCE_GATES and MASTER_ROADMAP.
+- No merge, close, deployment, runtime, tests, Actions, database or canonical-data action occurred.
