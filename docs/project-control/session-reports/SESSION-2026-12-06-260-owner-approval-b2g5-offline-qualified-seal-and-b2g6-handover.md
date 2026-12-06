@@ -70,5 +70,5 @@ Start B2G-6 with a read-only inventory of existing corroboration/archive/news-wi
 
 - Decision D-B2G-019 recorded; B2G-5 plan, scope memo, architecture review, current state, project-control README, session log, roadmap, blockers, acceptance gates, evidence index, work register and archive index synchronized.
 - B2G-6 strategy handover created at `docs/b2g/B2G-6_TIER2_WALLED_HOST_CORROBORATION_STRATEGY.md`; work register marks it HANDOVER READY / NOT STARTED / READ-ONLY DESIGN ONLY.
-- Latest branch commit after all records: `f61e5f1b8b6d787c42d81f406ac0257dac608fc5`. PR #15 remains OPEN / DRAFT / UNMERGED.
+- Latest branch commit after all records: `1b6fe962fe8b2e1c2d648e2b827cbae71c136170`. PR #15 remains OPEN / DRAFT / UNMERGED.
 - No Actions dispatch, network request, live DB operation, Worker/Cron, secret, deployment, billing, paid service, merge or production operation was performed.
