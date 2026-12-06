@@ -1,3 +1,6 @@
+## Senior Session 261 — full M5 completion roadmap established (2026-12-06)
+Owner-requested blueprint stored at `docs/project-control/M5_COMPLETION_AND_M6_START_BLUEPRINT_2026-12-06.md`; Session 261 report indexed. This is a roadmap/control artifact only. Current checkpoint remains Session 260: B2G-5 owner-accepted SEALED WITH QUALIFICATIONS (offline-only); B2G-6 next NOT STARTED/read-only strategy; B2G-7 syllabus handoff, B2G-8 PWA/offline, B2G-9 final Jobs QA named future packages; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. Blueprint maps M5 R0–R11 with dependency/exit criteria and marks detailed downstream decomposition as planned, not authorized. No app/canonical/DB/runtime/deployment/billing/Actions/merge/production changes.
+
 ## Senior Session 260 — Owner-approved B2G-5 offline-only qualified seal (2026-12-06)
 
 **Owner decision:** Option A approved; D-B2G-019 recorded in `DECISIONS.md`. B2G-5 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** for offline-only reusable contracts, prototypes, tests and feasibility documentation. Scheduled Worker/Cron/network runtime is excluded from G5 and remains under the M5 v2 M6/M7 boundary.
