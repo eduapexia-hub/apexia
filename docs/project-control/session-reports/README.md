@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 267)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-267-senior-B2G6-5-threat-model-and-abuse-case-review.md](SESSION-2026-12-06-267-senior-B2G6-5-threat-model-and-abuse-case-review.md) | Sole Senior — B2G-6.5 threat model and abuse-case review | Documentary threat register completed with qualifications; separates offline helpers and policies from absent runtime controls, with proof gates and residual owners. No tests or network/runtime actions. B2G-6.6 is next. |
+
 ## New report — 2026-12-06 (Session 266)
 
 | Report | Agent / task | Summary |
