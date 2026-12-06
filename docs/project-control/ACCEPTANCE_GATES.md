@@ -1139,3 +1139,19 @@ Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no 
 Official Cloudflare, Supabase and GitHub free-tier documentation has been summarized in `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Published ceilings are documented, including Workers 100,000 requests/day, 10 ms CPU, 50 subrequests/request and five Cron triggers/account; Supabase Free two active projects, 500 MB DB/project, 1 GB storage, 500,000 Edge Function invocations and inactivity pausing; and GitHub Actions public/private allowance distinctions.
 
 **B2G-5.7 remains BLOCKED / NOT ESTABLISHED.** These are published limits, not the user's account usage/headroom. Source polling frequency, pagination, retries, capture bytes, retention, actual project usage, shared quotas and applicable Supabase egress meter remain unverified. No account access, usage query, billing/setting change, provisioning, network poll or runtime action.
+
+## Senior Session 262 — B2G-6 gate decomposition (2026-12-06)
+
+| Gate | Status | Acceptance evidence / boundary |
+|---|---|---|
+| 6.1 Bootstrap/scope/control reconciliation | NOT STARTED | Read governing manual, Session 260/D-B2G-019 and live branch/PR/control docs; confirm constraints |
+| 6.2 Read-only capability inventory | NOT STARTED | Exact repo paths, actual code/contracts/tests, capability vs runtime-proof matrix; no workflow/network execution |
+| 6.3 Walled-host admission/URL policy | NOT STARTED | Official ownership evidence, exact host/path/redirect/normalization/unknown-host/review/revocation policy; no allowlist |
+| 6.4 Corroboration evidence model | NOT STARTED | Source independence, first-party priority, syndicated duplicates, hashes/timestamps, conflict/stale/withdrawal dispositions |
+| 6.5 Threat/abuse review | NOT STARTED | Threat, mitigation, verification and residual-risk matrix; B2G-5.3 remains policy-only |
+| 6.6 Zero-cost workload feasibility | NOT STARTED | Documented quotas and conservative workload formulas; account headroom unknown; no account access/provisioning |
+| 6.7 Alternatives/decision package | NOT STARTED | Human workflow/options, dependencies, risk, failure/recovery, owner decisions |
+| 6.8 Strategy acceptance/handoff | NOT STARTED | Evidence-backed design review, exact candidate, residual risks, no runtime-readiness claim |
+| 7.0 B2G-7 entry readiness | NOT STARTED | Syllabus denominator, 21 source leads, exam/cycle/stage coverage schema and evidence protocol; no content capture |
+
+Detailed criteria in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. This is a roadmap only; no execution/runtime/Actions/network/DB/secrets/deployment/billing authorization.
