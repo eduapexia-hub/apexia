@@ -1,6 +1,6 @@
 # B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
 
-**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 COMPLETE WITH QUALIFICATIONS; B2G-6.7 COMPLETE WITH QUALIFICATIONS; B2G-6.8 NEXT.  
+**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 COMPLETE WITH QUALIFICATIONS; B2G-6.7 COMPLETE WITH QUALIFICATIONS; B2G-6.8 COMPLETE WITH QUALIFICATIONS.  
 **Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
 **Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
 
@@ -97,3 +97,8 @@ B2G-6.6 is **COMPLETE WITH QUALIFICATIONS — OFFLINE FEASIBILITY MODEL ONLY; AC
 ## Session 269 — B2G-6.7 operating model and decision package
 
 B2G-6.7 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY DECISION PACKAGE ONLY; OWNER DESIGN ACCEPTANCE PENDING**. Deliverable: `B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`; Session 269 report: `SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md`. It compares manual owner-reviewed intake, static evidence packages, externally supplied capture, future on-demand capture and scheduled polling. Recommendation: retain manual evidence intake with static versioned evidence packages; acquisition remains separately permissioned; no scheduled polling/Actions/Worker/Cron or automated publication. Roles, lifecycle, failure/rollback, retention/privacy, manual monitoring, $0 and owner approval gates are defined. No option implemented or activated. Owner design acceptance is pending; runtime approval is not requested or implied. B2G-6.8 is next.
+
+
+## Session 270 — B2G-6.8 internal closeout
+
+B2G-6.8 is **COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW**. Deliverable: `B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; Session 270 report: `SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md`. B2G-6.1–6.7 deliverables and scope boundaries were reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. Independent senior review was unavailable; owner design acceptance is pending. B2G-7 readiness 7.0 is BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register disposition, syllabus denominator/schema, detailed plan and separate source-acquisition approval. No syllabus content was collected and no runtime/network/Actions/DB/account/billing action occurred.
