@@ -542,3 +542,8 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 ## Senior Session 265 — B2G-6.3 policy deliverable (2026-12-06)
 
 B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY ONLY**. Deliverable: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; Session 265 report indexed. Policy covers official ownership/delegation evidence, exact hosts/subdomains, shared tenants/vendors, aliases, HTTPS/origin/port/IDNA, path boundaries, encoded traversal, redirect constraints, expiry/review/revocation and fail-closed decisions. No host was admitted and no production allowlist/enforcement or runtime created. **Next: B2G-6.4 independent corroboration and evidence model**; 6.5–6.8 remain gated. M5 remains NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
+
+## Senior Session 265 — B2G-6.3 policy deliverable (2026-12-06)
+
+B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY ONLY**. Deliverable: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; Session 265 report indexed. Policy covers official ownership/delegation evidence, exact hosts/subdomains, shared tenants/vendors, aliases, HTTPS/origin/port/IDNA, path boundaries, encoded traversal, redirect constraints, expiry/review/revocation and fail-closed decisions. No host was admitted and no production allowlist/enforcement or runtime created. **Next: B2G-6.4 independent corroboration and evidence model**; 6.5–6.8 remain gated. M5 remains NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
