@@ -1,3 +1,14 @@
+## Senior Session 293 — B2G-7.1 provenance, lineage and retained-byte review (2026-12-07)
+
+- Reconciled all 51 source observations: zero role/provenance/custody-state mapping mismatches; the P&RD malformed row remains a documented derived-view repair only.
+- Published 146-link candidate-to-observation/overlay/family crosswalk; all 69 candidate IDs and 35 family slugs map; seven candidate IDs have no overlay row and remain explicitly unadjudicated.
+- Reviewed custody partition: 34 not retained, 7 attempted/not retained, 10 third-party discovery-only, 35 index-only/no bytes, 2 repository-retained assets.
+- Independently recalculated SHA-256 and verified Git blob SHA-1 for both retained PDFs; sizes and hashes match the existing checksum manifest. Updated register and custody status fields.
+- Current register blob `cc2e3c6ba9654fe45a229a16033f10b0d840c4e6`; custody blob `53fa7ad1f49076ed5eee513ec45e6379540b75da`.
+- No external source acquisition, extraction, app tests/build, Actions/runtime, DB/schema, canonical data, deployment, billing, merge or PR lifecycle action.
+- 7.1 remains IN PROGRESS / NOT SEALED. Next: consolidated residual report, final acceptance-gate assessment and independent review.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md`.
+
 ## Senior Session 292 — B2G-7.1 duplicate source-ID reconciliation (2026-12-07)
 
 - Continued from Session 291; repository-only audit of original source ledger, normalized register, custody manifest, 35-family matrix, 69-row B4C inventory and overlay.
