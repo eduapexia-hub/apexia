@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 269)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md](SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md) | Sole Senior — B2G-6.7 operating model and decision package | Documentary options/operating model completed with qualifications. Recommends manual evidence intake and static versioned packages; no runtime option approved. Owner design acceptance pending. B2G-6.8 is next. |
+
 ## New report — 2026-12-06 (Session 268)
 
 | Report | Agent / task | Summary |
