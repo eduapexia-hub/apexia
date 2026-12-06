@@ -1,3 +1,7 @@
+## B2G-7.0 Session 272 — cycle inventory progress
+
+**Disposition: IN PROGRESS / ENTRY GATE NOT MET.** The 69-row B4/R4 cycle-candidate inventory is created and structurally checked (69 unique IDs, 12 columns, allowed enums). It contains 34 bounded claims marked verified, 26 review-required and 9 unverified, including framework/lineage/draft/unresolved lead rows. This is not 69 verified recruitment cycles and must not be used as the denominator. B4/R4 remains PARTIAL; B5/R5 OPEN. Entry still requires complete family-to-cycle/post/employer/authority crosswalk, duplicate/lineage resolution, inventory of held syllabus evidence, and source-backed stage/paper/subject/topic denominator. External source acquisition requires separate owner approval.
+
 ## Owner decision D-B2G-020 — Session 271 (2026-12-06)
 
 B2G-6 documentary strategy direction is **OWNER-APPROVED WITH QUALIFICATIONS** for manual owner-reviewed evidence intake and static versioned evidence packages. This accepts design direction only. It does not authorize source acquisition, network/browser/archive retrieval, Actions, runtime, Worker/Cron, host admission, account access, DB/schema/write, secrets, deployment, billing or paid resources. Independent senior review remains unavailable; B2G-6 is not runtime-ready.
