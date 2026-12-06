@@ -1,3 +1,10 @@
+## Session 292 — B2G-7.1 duplicate source-ID reconciliation (2026-12-07)
+
+- [Session 292 report](session-reports/SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md): three duplicate original source IDs identified; both source observations retained; unique derived occurrence keys and matching custody keys published and fetch-back verified.
+- Corrected 88-row normalized register: `docs/b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv` (25 columns; 88 unique IDs; blob SHA `0cf30ca03cd37dfb1b2247af6bfd87cab78ddb6e`).
+- Corrected 88-row custody manifest: `docs/b2g/B2G-7.1_SOURCE_CUSTODY_MANIFEST_2026-12-07.csv` (17 columns; 88 unique IDs; exact key parity; blob SHA `4ec83db556a21a860a6b0f506b40a10f64628d4d`).
+- Original ledger remains unchanged; no source bytes/hash independently verified in this session.
+
 ## Senior Session 291 — B2G-7.1 normalized source register and custody manifest (2026-12-07)
 
 - `docs/b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv` — 88 normalized source observations/assets: 51 nonblank rows from the existing evidence ledger (50 valid + one derived-view structural repair), 35 family-index observations and two retained repository issuer-document assets. Candidate IDs map to the existing 35 family slugs. No source content was externally fetched.
