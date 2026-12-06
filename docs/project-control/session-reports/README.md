@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 266)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-266-senior-B2G6-4-independent-corroboration-and-evidence-model.md](SESSION-2026-12-06-266-senior-B2G6-4-independent-corroboration-and-evidence-model.md) | Sole Senior — B2G-6.4 independent corroboration and evidence model | Documentary model completed with qualifications: claim-level authority/source classes, publisher and syndication independence, timestamp/hash/version semantics, stale/withdrawn/archive handling, conflict matrix and human adjudication. No source retrieval, tests, automated matching/scoring or data mutation. B2G-6.5 is next. |
+
 ## New report — 2026-12-06 (Session 260)
 
 | Report | Agent / task | Summary |
