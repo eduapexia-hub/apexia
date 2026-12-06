@@ -1953,3 +1953,13 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Deliverables and commits: source register 797b1af4da7da54fc352a3562784ffab8192f2f8; acquisition attempt report 69a1cc579b13a967cf75eb3ccde5105f5f706815; session report 83a1ecee674285cb1128b36748e3d188c6abedbc. No code/runtime tests applicable; structural CSV QA deferred to 7.2-E.
 - No broad crawl, adjacent source search, repeated retry, login/anti-bot bypass, account, credential, paid resource, automation, canonical data/schema, DB, app, runtime, Actions, deployment, billing, main write, merge or PR lifecycle action. Cycle/syllabus denominators NOT FROZEN; independent review outstanding; M5 NOT ACCEPTED; M6 GATED; B2-F G-11 DEFERRED.
 - Next: 7.2-E senior QA/residual report; do not expand source acquisition absent a new exact scope decision.
+
+
+### Session 299 — B2G-7.2-E source register QA and residual review (2026-12-07)
+
+- CSV-aware parser/fetch-back QA: 15 fields; 17 ACQ-01..17 rows exactly once and in order; consistent row widths; raw_bytes_retained=false in all; SHA-256 blank in all; extraction status not extracted in all; seven no-overlay candidate IDs present and unchanged.
+- Cross-artifact reconciled the register/report against approved 7.2-C proposal, extraction contract, prior source register/custody, 7.1 residual review, 7.2-A matrix and control records. No scope/status/denominator discrepancy identified.
+- Published docs/b2g/B2G-7.2-E_SENIOR_QA_AND_SOURCE_PASS_RESIDUAL_REVIEW_2026-12-07.md and Session 299 report. QA complete with qualifications; not independent review or source authenticity/freshness certification.
+- 7.2-D bounded index/source inspection complete with qualifications; original source-byte custody and page-level official syllabus/scheme extraction remain PARTIAL/OPEN. B2G-7.2 overall IN PROGRESS / NOT SEALED; cycle/syllabus denominator NOT FROZEN. Next owner-facing residual/scope decision packet from existing records.
+- QA commit c678a7473a6276f08df36a34ab63d10f2181d5d3; Session 299 report commit 61e63d99b9c2bb18074831445aa12ef9bdc55364. No code/runtime tests applicable; CSV parser checks are exact documented results.
+- No new external check/retry, acquisition expansion, canonical data/schema, DB/app/runtime/Actions/deployment/billing/main/merge/PR lifecycle action. B2G-7.1 remains owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged.
