@@ -1,3 +1,13 @@
+## Senior Session 287 — B2G-7.0 WBSSC / P&RD source follow-up (2026-12-07)
+
+- Starting branch HEAD: `53fa1337ff5d4491c08f104b5dfc174d038f5f1d`; verified identical to the named development branch before work.
+- Rechecked Commission-hosted WBSSC Memo 1956 (B4C-028), Clerk Memo 2037 and Group-D Memo 2036 (B4C-029); they cite originating notifications 1702/7002/CSSC/ESTT/2025 dated 09.09.2025 and 1803/7014/CSSC/ESTT/2025 dated 09.10.2025 respectively. Original notices and full schemes remain missing; no duplicate evidence rows were added.
+- Inspected official WBSSC 114-page tainted-candidate list for 3rd RLST NT 2016 (B4C-057), dated 28.01.2026; appended S287-WBSSC-057-DOWNSTREAM-001 and one append-only adjudication. Candidate remains REVIEW_REQUIRED; original notice/scheme absent.
+- Inspected official P&RD notifications index page 226; its Secretary GP/Nirman Sahayak entry is dated 31.01.2012 and is contractual/retired-employee engagement, not the target 2024–25 bulletin. Official-site searches did not establish the target bulletin or Azure Blob host control.
+- No base inventory/crosswalk/canonical data/denominator change; no original bytes/hash. No tests/builds/Actions/runtime/DB/schema/secrets/account/deployment/billing/paid services/merge/PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review NOT PERFORMED; denominator NOT FROZEN; independent review outstanding.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-287-senior-B2G7-0-WBSSC-PNRD-source-followup.md`.
+
 ## Senior Session 286 — B2G-7.0 WBMSC primary-source recovery attempt (2026-12-07)
 
 - Starting branch HEAD: `3ccfe170646218e8722e438422039c8cd63c0445`; compared to the named development branch, GitHub reported identical (0 ahead / 0 behind).
