@@ -1,3 +1,7 @@
+## Senior Session 275 — B2G-7.0 denominator diagnostic (2026-12-06)
+
+B2G-7.0 remains **IN PROGRESS / ENTRY GATE NOT MET**. The 69-row B4C register reconciles to 34 verified bounded claims, 26 review-required and 9 unverified; this is not a unique-cycle denominator. Only 30 rows are candidate_type=recruitment with bounded verified claims; 16 recruitment rows remain review-required. Eligibility, promotion, limited-departmental, framework, indicative, lineage, draft and unresolved leads must remain separate. Family presence (35/35) is not family completeness; 35/35 family source_url values remain null, F1 topic coverage is 0/35, and cycle arrays are empty. Do not freeze a cycle/stage/paper/subject/topic denominator or begin 7.1 until identity, route, source custody, exact scheme and missing-cycle gaps are resolved. External acquisition remains separately permissioned. See Session 275 diagnostic/report.
+
 ## Senior Session 274 — B2G-7/8/9 and M5 R0 planned gates (2026-12-06)
 
 Detailed proposed submilestone gates are defined in `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`:
