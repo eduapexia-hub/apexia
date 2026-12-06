@@ -1,5 +1,10 @@
 
 
+## Session 252 — batch-ledger API boundary hardening (2026-12-06)
+
+Added stable batch-ID and strict fault-injection argument validation to the offline B2G-5.5 ledger; adversarial tests cover malformed/unhashable commit/state keys, recovery interruption key and non-boolean crash flag. Code commit `f2120129f54d1c2d846c849c4c7b27d42589472c`; test/current head `88deeb2111ca65832f079fe5b2693c0550307f91`. **New tests and full acceptance are NOT YET RUN / NOT VERIFIED**; Actions push-run lookup returned none at last check. Session report 252 indexed. No live persistence/runtime. B2G-5.5 remains offline-only; whole-batch DB atomicity and durable recovery remain open.
+
+
 ## Session 251 final exact-head acceptance — run 98
 
 Actions run 47577660903 on exact candidate 92b051bbbcbf2899dad7fd1a9c46be78b06568a5 completed SUCCESS: 75/75 Python tests and all full B2G-4.6 acceptance steps PASS, including generated-output push. Generated output dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f; artifact 15956966989. This candidate includes the six-layer nested-encoding traversal regression and bounded residual-escape rejection. PR #15 remains OPEN/DRAFT/UNMERGED. No runtime, actual transport, live DB, secret, deployment or billing.
