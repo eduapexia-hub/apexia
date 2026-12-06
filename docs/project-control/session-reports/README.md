@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 292)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md](SESSION-2026-12-07-292-senior-B2G7-1-duplicate-source-id-reconciliation.md) | Sole Senior — B2G-7.1 duplicate source-ID reconciliation | Finds three duplicated evidence IDs in the original ledger; preserves both observations and assigns unique derived occurrence keys in the register and custody manifest; verifies 88/88 key parity and candidate/family joins. Remaining provenance/custody/lineage review and independent review stay open. |
+
 ## New report — 2026-12-07 (Session 291)
 
 | Report | Agent / task | Summary |
