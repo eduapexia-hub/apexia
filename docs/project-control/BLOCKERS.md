@@ -1,3 +1,17 @@
+# Session 258 blocker reconciliation — 2026-12-06
+
+- **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** unchanged. B2G-0 Worker/Cron proposal conflicts with M5 v2 M6/M7 boundary; no owner scope decision recorded.
+- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** unchanged. Offline in-memory manifest/recovery tests do not prove a database transaction, durable commit marker, cross-process concurrency or whole-batch visibility.
+- **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** unchanged. Offline policy only; no DNS/socket/peer pinning/HTTP client or end-to-end robots/rate enforcement.
+- **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier limits exist; actual account usage and source workload headroom remain unknown.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR EXACT CANDIDATE 212b94f:** run 109 failed only because it attempted to push from an older checkout; run 111 on exact candidate 212b94f completed SUCCESS and pushed generated Life output commit b31858b. No force-push.
+- **B2G5-B06 Durable review/publication integration — OPEN:** Session 258 closes the revision-format consistency gap (initial and correction hashes canonical SHA-256). Actor authentication, reviewer permissions, durable evidence/audit and publication UI/API remain unimplemented.
+- **B2G5-B07 End-to-end pipeline — IN PROGRESS / OFFLINE ONLY:** run 111 passed 77/77 Python tests and configured acceptance checks, including the capture/family-reader/batch/review offline vertical slice. No live source transport or production persistence.
+
+Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; run 47632844948 / run 111 SUCCESS; generated-output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126. See Session 258 report. B2G-5 remains open; B2F G-11 deferred; M5 not accepted; B2G-6/M6 not started.
+
+---
+
 # Current B2G-5 blockers — Session 248
 
 - **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** M5 v2 places Worker/Cron scheduling in M6/M7; B2G-0 Tier 1 runtime remains a proposal. Owner scope direction unresolved.
