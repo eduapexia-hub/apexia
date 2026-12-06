@@ -1519,3 +1519,14 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Session report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md.
 - Inspected branch HEAD: cd78647f3d2cbfa24b59541c5b6eb4de4432192e; PR #15 OPEN/DRAFT/UNMERGED.
 - Disposition: B2G-6.2 COMPLETE WITH QUALIFICATIONS — static inventory only. No test, workflow, network, DB or runtime execution. Next 6.3.
+
+
+## Session 265 — B2G-6.3 host admission and URL-scope policy (2026-12-06)
+
+- Policy: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`.
+- Defines future admission evidence, host classes, exact-host/subdomain and shared-tenant boundaries, URL normalization, path/query/fragment scope, redirects, expiry/review/revocation and fail-closed outcomes.
+- No real host was admitted; no production allowlist or enforcement created.
+- No tests, DNS/HTTP/network, browser, archive, Actions, runtime, DB, deployment or billing action performed.
+- Qualification: documentary policy only; B2G5-B03 transport and B2G5-B04 account capacity remain open/unknown.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md`.
+- Next: B2G-6.4 independent corroboration/evidence model.
