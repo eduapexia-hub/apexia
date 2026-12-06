@@ -1,3 +1,15 @@
+## Senior Session 260 — Owner-approved B2G-5 offline-only qualified seal (2026-12-06)
+
+**Owner decision:** Option A approved; D-B2G-019 recorded in `DECISIONS.md`. B2G-5 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** for offline-only reusable contracts, prototypes, tests and feasibility documentation. Scheduled Worker/Cron/network runtime is excluded from G5 and remains under the M5 v2 M6/M7 boundary.
+
+**Repository:** `eduapexia-hub/apexia` · **Branch:** `senior/b2g-1-data-foundation-2026-12-01` · **PR #15:** OPEN / DRAFT / UNMERGED. Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests; configured acceptance workflow PASS; generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179.
+
+Fourteen commits after the tested candidate were reviewed: only B2G-5 documentation/control records and three expected generated Life static outputs changed; no application source, canonical data or protected snapshot input changed. B2G-5.1 CLOSED with owner-approved offline-only boundary; 5.2/5.4 PASS offline; 5.8 OWNER-ACCEPTED. 5.3 transport, 5.5 live DB atomicity/recovery, 5.6 auth/durable audit/publication integration, 5.7 account headroom and independent review remain carry-forward qualifications.
+
+**Next:** B2G-6 Watchdog Tier 2 — walled-host/corroboration strategy (distinct from M6). Start read-only inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately changed by owner; no network/runtime, Worker/Cron, live DB, secrets, deployment, billing or paid service. M5 remains NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. B2F G-11 remains DEFERRED.
+
+**Report:** [Session 260](session-reports/SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md).
+
 ## Senior Session 259 — B2G-5.6 correction review state preservation (2026-12-06)
 
 **Repository:** `eduapexia-hub/apexia` · **Branch:** `senior/b2g-1-data-foundation-2026-12-01` · **PR #15:** OPEN / DRAFT / UNMERGED. Starting SHA: `996d9e79219c46699ab8ebe7b4ead9ae5f05048b`. Exact tested candidate: `21ec9003344850449e4404916c446fd9609caae4`; generated-output commit: `e392d16c78b32fd992b85df31c332db44a3fb42c`.
