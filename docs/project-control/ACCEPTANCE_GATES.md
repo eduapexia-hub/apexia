@@ -1,3 +1,26 @@
+## B2G-5 final owner acceptance — Session 260 / Option A
+
+**Disposition: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** The owner explicitly approved Option A and the offline-only B2G-5 boundary (D-B2G-019). Scheduled Worker/Cron/network runtime is excluded from G5 and remains under the M5 v2 M6/M7 boundary.
+
+| Sub-milestone | Final disposition | Carry-forward qualification |
+|---|---|---|
+| 5.1 Scope/source inventory/architecture | **CLOSED — OWNER-APPROVED OFFLINE-ONLY BOUNDARY** | No G5 scheduled runtime or live infrastructure |
+| 5.2 Identity/provenance/completeness | **PASS — OFFLINE CONTRACT** | Not a live capture service |
+| 5.3 Secure source transport | **QUALIFIED — POLICY/THREAT MODEL ONLY** | No actual HTTP/DNS/peer-pinning/production SSRF boundary |
+| 5.4 Snapshot diff/candidate events | **PASS — OFFLINE CONTRACT** | No automatic withdrawal/deletion; missing is review candidate only |
+| 5.5 Batch manifest/idempotency/recovery | **QUALIFIED — OFFLINE MODEL** | No live DB atomicity, durable commit marker or recovery proof |
+| 5.6 Review/correction/publication lifecycle | **QUALIFIED — OFFLINE MODEL** | No actor auth, durable audit/evidence or publication UI/API |
+| 5.7 Security/zero-cost feasibility | **QUALIFIED — DOCUMENTARY LIMITS MATRIX** | Owner account/workload headroom not established |
+| 5.8 End-to-end integration/exact-head acceptance | **OWNER-ACCEPTED — SEALED WITH QUALIFICATIONS** | Offline vertical slice only; no independent senior review |
+
+Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run **47633450799 / run 112 SUCCESS**; **77/77 Python tests**; configured full acceptance workflow PASS; 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links with zero broken/missing; ten frozen snapshot hashes exact. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. Fourteen later commits inspected: documentation/control and three expected generated Life outputs only; no application source, canonical data or frozen snapshot input changed.
+
+B2G-5 is sealed for the bounded offline scope. Qualifications remain facts and are not waived. No network polling, Worker/Cron, live DB/schema/write, secrets, deployment, billing or paid service was used or authorized.
+
+## Next workstream — B2G-6 (not M6)
+
+B2G-6 Watchdog Tier 2 is the next additive B2G package: walled-host and corroboration strategy. Begin with read-only source inventory/design. GitHub Actions remains prohibited for Tier 2 unless the owner separately changes the budget stop. This does not authorize M6. Separate M6 remains CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
+
 ## B2G-5.6 follow-up — Session 259 exact-head correction state test
 
 The review lifecycle test now also proves that a correction revision equal to the current published revision is rejected, and that every malformed or no-op correction attempt leaves `pending_revision_hash` unset.
