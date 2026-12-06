@@ -1,3 +1,13 @@
+## D-B2G-021 — Owner approval of bounded 35-family official-index review (2026-12-07)
+
+- **Authority:** Explicit owner approval in ChatGPT on 2026-12-07: “Yes I approve this.” This approval responds to the separately proposed 35-family official-index completeness review, not to the earlier 29-ID primary-source acquisition scope.
+- **Decision:** Authorise a bounded, manual/read-only official-index review of exactly the 35 exam-family slugs already present in `docs/b2g/B2G-7.0_FAMILY_TO_CYCLE_CANDIDATE_CROSSWALK_2026-12-06.csv`.
+- **Allowed:** Inspect official issuer recruitment/notice/archive indexes; use bounded exact official-domain searches to locate responsible index routes; record index URLs, visible family entries, additional family-level leads, access limitations and unresolved issuer/employer coverage in a separate review matrix.
+- **Not authorised:** Broad crawling or automation; paid services; login/CAPTCHA bypass; downloading individual source documents beyond index inspection; changing the 69-row B4C candidate inventory or 35-family crosswalk; candidate adjudication or canonical syllabus/application-data mutation; DB/schema/live writes; Actions/runtime; secrets/account access; deployment; billing; PR merge/closure; production/main changes; M5 acceptance or M6.
+- **Result:** Session 289 published a 35-row matrix with 21 REVIEWED_MATCHES_FOUND, 9 REVIEWED_PARTIAL and 5 BLOCKED_ISSUER_INDEX (WBMSC). The review pass is complete as a documented deliverable only; no family completeness certification or cycle-denominator freeze is implied. New leads require exact B4C-to-cycle reconciliation and independent review.
+- **Affected records:** Session 289 report; `B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv`; CURRENT_STATE, WORK_REGISTER, EVIDENCE_INDEX, BLOCKERS, SESSION_LOG and ACCEPTANCE_GATES.
+- **Gate:** B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B2F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
+
 ## D-B2G-019 — Owner approval of offline-only B2G-5 qualified seal and B2G-6 handover (2026-12-06)
 
 - **Approver:** Project owner, explicit approval in ChatGPT on 2026-12-06: “Ok I do approve with option A.”
