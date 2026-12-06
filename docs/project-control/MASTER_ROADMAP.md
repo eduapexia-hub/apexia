@@ -711,3 +711,14 @@ Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_
 - 7.2-D: bounded 17-group official issuer index/source inspection COMPLETE WITH QUALIFICATIONS. No new original bytes retained; no new hash/page-size/MIME custody claims; no page-level syllabus extraction. Several exact schemes/syllabi not located; WBMSC blocked; P&RD target/host unresolved; seven no-overlay candidates remain.
 - 7.2-E: SENIOR QA / RESIDUAL REPORT NEXT; structurally validate register, reconcile source status against prior ledger and contract, classify remaining source-custody/extraction gaps and decide if further source scope needed.
 - 7.2 overall: IN PROGRESS / NOT SEALED. Cycle and syllabus denominator NOT FROZEN; independent review OUTSTANDING. No canonical schema/data, DB/app/runtime/Actions/deployment/billing/merge or M5/M6 action.
+
+
+## B2G-7.2 progress checkpoint — Session 299 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — repository source/cycle/syllabus inventory and 69-candidate matrix.
+- 7.2-B: COMPLETE WITH QUALIFICATIONS — draft extraction register/evidence rubric/20 synthetic fixtures; no real source extraction or runtime.
+- 7.2-C: COMPLETE — finite 17-group official-source proposal owner-approved.
+- 7.2-D: COMPLETE WITH QUALIFICATIONS — 17-group official issuer index/source inspection. No new original bytes retained; page-level syllabus extraction not done.
+- 7.2-E: COMPLETE WITH QUALIFICATIONS — CSV structural validation and cross-artifact reconciliation; not independent review or source authenticity/freshness certification.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Missing source-byte custody and page-level scheme/syllabus extraction, exact source/cycle residuals and independent review prevent qualified package recommendation. Denominators NOT FROZEN.
+- Next: owner-facing residual/scope decision packet from existing evidence. Any further source retry/alternate host/wider index search requires new exact owner approval. 7.3–7.7 not started; no canonical/DB/app/runtime/Actions/deployment/billing/merge/M5/M6 action.
