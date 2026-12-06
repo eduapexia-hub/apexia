@@ -1,3 +1,13 @@
+## Senior Session 284 — B2G-7.0 bounded official-index search follow-up (2026-12-07)
+
+- Continued only the exact Session 276-approved manual/read-only public source scope.
+- P&RD search surfaced a Secretary GP bulletin on an Azure Blob host; issuer control remains unverified, so it is discovery-only. A third-party P&RD 27.02.2024 notification copy is also discovery-only.
+- Third-party WBHRB GNM 7/2025 and Pharmacist 10/2023 copies surfaced; neither was promoted to primary evidence. WBSSC originating notices/schemes, WBMSC B4C-036–048 originals, exact KPS primary source and employer-specific co-operative route remain unresolved.
+- Appended three discovery-only evidence ledger rows; no adjudication overlay, base inventory, 35-family crosswalk, canonical data or denominator changes.
+- No raw bytes/hash claimed; no tests, Actions, runtime, DB/schema/canonical writes, secrets, deployment, billing, paid services, merge or PR lifecycle action.
+- B2G-7.0 ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family review NOT PERFORMED; denominator NOT FROZEN; independent review outstanding. Do not seal or start 7.1.
+- Report: SESSION-2026-12-07-284-senior-B2G7-0-bounded-official-index-search-followup.md.
+
 ## Senior Session 283 — B2G-7.0 WBSSC Special Educator official downstream cross-reference (2026-12-07)
 
 Official WBSSC downstream Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026 expressly identifies Special Education Teachers recruitment under 1st SLST 2025 and cites originating Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025, plus applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025. The official candidate portal independently lists Special Educator and NTS as separate tracks. This corroborates B4C-028 notification identity only; original notice, detailed terms, scheme/syllabus and source-byte custody remain open. B4C-028 stays REVIEW_REQUIRED.
