@@ -1511,3 +1511,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Reconciled Library operating manual, Session 260/D-B2G-019 B2G-5 qualified seal, Session 261 M5→M6 blueprint, Session 262 B2G-6 decomposition and current controls.
 - 6.1 COMPLETE for control/scope reconciliation only; no test/runtime/implementation proof. Session report: docs/project-control/session-reports/SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md.
 - Next: 6.2 read-only repository capability/evidence inventory. No prohibited runtime or infrastructure actions.
+
+
+## Session 264 — B2G-6.2 repository capability inventory
+
+- Inventory: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md — path-level source/host registry, reader/capture, provenance, tests, workflow, archive fixture, persistence/review and capability matrix.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md.
+- Inspected branch HEAD: cd78647f3d2cbfa24b59541c5b6eb4de4432192e; PR #15 OPEN/DRAFT/UNMERGED.
+- Disposition: B2G-6.2 COMPLETE WITH QUALIFICATIONS — static inventory only. No test, workflow, network, DB or runtime execution. Next 6.3.
