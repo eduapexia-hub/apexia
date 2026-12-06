@@ -37,3 +37,8 @@ Published docs/b2g/B2G-7.2-E_SENIOR_QA_AND_SOURCE_PASS_RESIDUAL_REVIEW_2026-12-0
 Prepare the owner-facing 7.2 residual/scope decision packet from existing records only. Any additional source retry, alternate host, wider index search or issuer host-control verification requires a new exact owner approval. Keep cycle/syllabus denominators NOT FROZEN, B2G-7.1 SEALED WITH QUALIFICATIONS, B2-F G-11 DEFERRED, M5 NOT ACCEPTED and M6 GATED.
 
 No code/runtime tests applicable; exact structural QA above is reproducible from the published CSV. Starting HEAD before Session 298 source check was 3daa8a1c0b9f3214d4f7c053517accbca28c3d0e; Session 298 source register/report/session report commits and Session 299 QA deliverable are tracked in project-control records.
+
+
+## Session 300 post-QA follow-through
+
+Session 299's QA snapshot preceded the official HRB GNM direct-link follow-through. Session 300 found and extracted 12 official issuer-hosted syllabus headings from PDF page 1, corrected ACQ-09 in the register, and revalidated the current 17-row/15-column CSV: all group IDs unique/complete, row widths valid, raw-byte false and SHA blank across all rows; one extraction-complete ACQ-09, 16 others unextracted or notice-only. The 12-clause CSV has one header and 12 ordered rows. Updated QA report now contains this addendum. Session 299's earlier snapshot remains historically accurate.
