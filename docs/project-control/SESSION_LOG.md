@@ -1724,3 +1724,9 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review pending; denominator not frozen. Next: continue exact approved source batches, source-byte custody, then 35-family official-index review and independent denominator reconciliation.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-07-278-senior-B2G7-0-primary-source-acquisition-continuation.md`.
 
+## Session 280 publication closure
+
+- Session 280 report: `docs/project-control/session-reports/SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md`; final report publication commit `ee9cbfeb14914751da7d5c215e4b63b8c390483f`.
+- Report publication checkpoint HEAD: `ee9cbfeb14914751da7d5c215e4b63b8c390483f`.
+- Evidence ledger, adjudication overlay, archive index and all control records were fetched back and checked. Final live branch/PR head after this session-log entry to be reverified from GitHub.
+- PR #15 remains OPEN / DRAFT / UNMERGED; no merge/close action.
