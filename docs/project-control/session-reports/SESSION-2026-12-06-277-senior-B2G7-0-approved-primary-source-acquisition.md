@@ -92,3 +92,27 @@ Next:
 3. Append source-specific adjudications only when exact first-party evidence supports them.
 4. Complete the bounded 35-family official-index completeness review.
 5. Recompute route/cycle and stage/paper/subject/topic denominators only after the above evidence and independent review.
+
+
+## 8. Publication and fetch-back verification
+
+Session 277 publication commits:
+- Owner approval record: `7b8013576e68b651bb79ef913e2dcfaf51a0213a`.
+- Primary-source evidence ledger: `81093bdf0a69f9cae852b8ee37ddcb0c89e61140`.
+- Append-only candidate adjudication overlay: `8b0fc283a47c2996da2f9b4e81bda069d31c75b8`.
+- Session 277 report initial publication: `6c3b884b2c39064e7ffc633b700ddd6d76e5250d`.
+
+Project-control synchronization commits:
+- README: `d6fbc2e1b2dd109ac0c579c796b32893cbfa2922`.
+- CURRENT_STATE: `dc2259f8284cd0ddadb0c82d5d9469ce50e3d4ed`.
+- MASTER_ROADMAP: `997320d492b353fbcdfa9d119080df4f99515bcf`.
+- WORK_REGISTER: `a6ed3c1073ccb053c23afa05c10f7589566be993`.
+- ACCEPTANCE_GATES: `bb3ba5e947e7c4bcf0458a5291f18e440807df58`.
+- BLOCKERS: `0ed8321b70d2852bfae3fa6ade686bc83fda8231`.
+- EVIDENCE_INDEX: `d1af448934690a86a1b511a9f4987ee87218c137`.
+- SESSION_LOG: `04da89829327b98851157b2531863116a9751650`.
+- Session archive README: `43e023f189a78ee61940ac71a14e928e1be94b40`.
+
+All 13 target files (approval, evidence ledger, overlay, report and nine control/archive files) were fetched back from the development branch. PR #15 was re-queried and remained OPEN / DRAFT / UNMERGED, based on `senior/b2g-0-blueprint-reconciliation-2026-12-01`. The PR head at this verification checkpoint was `43e023f189a78ee61940ac71a14e928e1be94b40`; the final report addendum itself is the final archival write and is re-verified after commit.
+
+No merge, deployment, external binary retention, source hash, Actions dispatch or production action occurred.
