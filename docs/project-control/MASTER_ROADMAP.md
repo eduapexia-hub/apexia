@@ -528,3 +528,7 @@ Canonical detailed plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
 
 Dependencies and exit gates are in the plan. No live network fetch, DB/schema/write, secret, Worker/Cron, deployment or paid service authorized.
 5.1 decision precedes runtime; 5.2 informs 5.3–5.6; 5.3/5.4 feed 5.5; 5.5 feeds 5.6; 5.1–5.6 feed 5.7; all gates feed 5.8. Offline work may continue while runtime blocked. This is not B2G-5 completion, M5 acceptance or M6 authorization.
+
+## Senior Session 262 — B2G-6 submilestones through B2G-7 readiness (2026-12-06)
+
+Owner asked to decompose B2G-6 and prepare its transition to B2G-7. Canonical plan: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. Gates: 6.1 bootstrap/control reconciliation; 6.2 read-only repository capability inventory; 6.3 walled-host admission/URL scope; 6.4 independent corroboration/evidence model; 6.5 threat and abuse review; 6.6 strict zero-cost/workload feasibility; 6.7 alternatives and owner decision package; 6.8 design acceptance and handoff; 7.0 B2G-7 syllabus scope/denominator/evidence readiness checkpoint. All NOT STARTED. Immediate next action 6.1, then 6.2; no B2G-7 content collection before handoff and its plan. B2G-6 remains design-only, no Actions/network/runtime/DB/secrets/deployment/billing. M5 not accepted, B2F G-11 deferred, separate M6 closed.
