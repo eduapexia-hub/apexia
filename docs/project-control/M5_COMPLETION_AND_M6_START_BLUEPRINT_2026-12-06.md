@@ -1,3 +1,7 @@
+## Session 270 addendum — B2G-6 documentary package and B2G-7 readiness (2026-12-06)
+
+This addendum supersedes the older checkpoint above for B2G-6 status only. B2G-6.1–6.8 are COMPLETE WITH QUALIFICATIONS at documented scope. B2G-6 overall is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY; no independent senior review was available and owner design acceptance is pending. The complete B2G-6.8 audit/handoff is `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`. B2G-7 readiness 7.0 remains BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register verification/disposition, syllabus coverage denominator/schema, detailed B2G-7 plan and separate owner acquisition-scope approval. No syllabus collection or runtime activity is authorized. M5 remains NOT ACCEPTED; separate M6 remains CLOSED / NOT ELIGIBLE.
+
 # Apexia M5 Completion Roadmap — B2G-5/6 through M5 Acceptance and M6 Start
 
 **Roadmap type:** Senior-agent continuation blueprint / dependency-aware delivery contract  
