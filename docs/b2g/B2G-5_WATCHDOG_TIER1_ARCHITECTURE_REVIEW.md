@@ -304,3 +304,11 @@ The B2G-5.6 review lifecycle regression now asserts that a proposed correction w
 
 No production code or runtime scope changed. Authentication, durable audit/evidence, publication integration, secure live transport, database atomicity and owner scope reconciliation remain open.
 
+
+
+## Session 260 — owner-approved offline-only B2G-5 seal (2026-12-06)
+
+The owner approved Option A. B2G-5 is **SEALED WITH QUALIFICATIONS** for offline-only contracts/prototypes/tests/feasibility; scheduled Worker/Cron/network runtime is excluded from G5 and remains under M5 v2 M6/M7. B2G-5.1 scope conflict is closed for G5. The 5.3 real transport, 5.5 live DB atomicity/durable recovery, 5.6 authentication/durable audit/publication integration, 5.7 account headroom and independent-review gaps remain explicit carry-forward qualifications. 5.2/5.4 offline contracts and 5.8 exact-head vertical slice accepted on run 112. Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions 47633450799 SUCCESS, 77/77 tests; generated output e392d16c78b32fd992b85df31c332db44a3fb42c. See D-B2G-019 and Session 260 report.
+
+Next additive B2G package is B2G-6 Watchdog Tier 2: walled-host/corroboration strategy. Read-only inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately authorized. B2G-6 is distinct from separate M6; M6 remains closed until explicit M5 owner acceptance.
+
