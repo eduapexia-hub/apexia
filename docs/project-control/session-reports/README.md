@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 274)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md](SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md) | Sole Senior — B2G-7/8/9 and M5 R0 submilestone blueprint | Reconciles Session 273 and publishes detailed dependency-aware submilestones for official syllabus evidence, PWA/offline experience, integrated Jobs QA and M5 reproducibility controls. Plan only; B2G-7.0 entry gate remains unmet, B2G-8/9 not started, M5 not accepted. |
+
 ## Session 273 deliverable addendum — candidate source adjudication overlay
 
 - [B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv](../../b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv) — nine grouped, append-only source-locator/lineage adjudications linked from Session 273; does not replace the 69-row base inventory.
