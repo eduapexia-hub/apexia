@@ -427,3 +427,13 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 - **PR #15:** OPEN / DRAFT / UNMERGED. **M5:** NOT ACCEPTED. **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **Separate M6:** CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
 - No Actions/network/runtime/DB/secrets/deployment/billing/paid-resource or merge action occurred.
 - **Report:** [Session 265](session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md).
+
+
+## Current project checkpoint — Senior Session 265 (2026-12-06)
+
+- **B2G-6.1:** COMPLETE. **B2G-6.2:** COMPLETE WITH QUALIFICATIONS (static inventory). **B2G-6.3:** COMPLETE WITH QUALIFICATIONS (documentary host admission/URL-scope policy only).
+- **Next:** B2G-6.4 independent corroboration and evidence model; documentary/read-only only.
+- **Policy:** `../b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. No live host admitted; no production allowlist or enforcement.
+- **PR #15:** OPEN / DRAFT / UNMERGED. **M5:** NOT ACCEPTED. **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **Separate M6:** CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
+- No Actions/network/runtime/DB/secrets/deployment/billing/paid-resource or merge action occurred.
+- **Report:** [Session 265](session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md).
