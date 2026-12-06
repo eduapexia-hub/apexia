@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 289)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-289-senior-B2G7-0-35-family-official-index-review.md](SESSION-2026-12-07-289-senior-B2G7-0-35-family-official-index-review.md) | Sole Senior — bounded 35-family official-index review | Owner separately approved manual/read-only index review for the exact 35 family slugs. Published a 35-row matrix: 21 matches, 9 partial, 5 blocked (WBMSC). Surfaced additional family-level leads across WBPSC, WBBPE, WBCSC, WBHRB and district courts. Review pass is documented, but cycle denominator remains unfrozen and no family completeness certification is claimed. |
+
 ## New report — 2026-12-07 (Session 288)
 
 | Report | Agent / task | Summary |
