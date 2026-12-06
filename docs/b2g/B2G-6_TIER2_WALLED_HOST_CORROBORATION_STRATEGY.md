@@ -1,6 +1,6 @@
 # B2G-6 — Watchdog Tier 2: Walled-host and corroboration strategy
 
-**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 NEXT.  
+**Status:** IN PROGRESS — B2G-6.1 COMPLETE; B2G-6.2 COMPLETE WITH QUALIFICATIONS; B2G-6.3 COMPLETE WITH QUALIFICATIONS; B2G-6.4 COMPLETE WITH QUALIFICATIONS; B2G-6.5 COMPLETE WITH QUALIFICATIONS; B2G-6.6 COMPLETE WITH QUALIFICATIONS; B2G-6.7 NEXT.  
 **Entry basis:** B2G-5 owner-accepted / sealed with qualifications under D-B2G-019 (Session 260).  
 **Work type:** read-only repository inventory, threat-model and zero-cost strategy documentation. No implementation or runtime authority is implied.
 
@@ -87,3 +87,8 @@ B2G-6.4 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY EVIDENCE MODEL ONLY**.
 ## Session 267 — B2G-6.5 documentary threat-model closeout
 
 B2G-6.5 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY THREAT MODEL ONLY**. Deliverable: `B2G-6.5_THREAT_MODEL_AND_ABUSE_CASE_REVIEW_2026-12-06.md`; Session 267 report: `SESSION-2026-12-06-267-senior-B2G6-5-threat-model-and-abuse-case-review.md`. It reconciles the B2G-5.3 transport helper boundary, 6.2 capability inventory, 6.3 host policy and 6.4 evidence model. The threat register covers SSRF/DNS rebinding, redirect/parser/IDNA/path abuse, tenant escape, source impersonation/compromise, hostile content and prompt injection, archive poisoning, duplicate laundering, timestamps/hash integrity, resource/rate exhaustion, credential/privacy leakage, canonical pollution, reviewer/audit failure, partial persistence, workflow execution and cost/quota risks. Mitigation requirements, proof gates and residual owners are recorded. No security tests, network activity, source checks, Actions/runtime, DB or billing actions occurred. P0 transport, source identity and durable publication risks remain unmitigated. B2G-6.6 is next.
+
+
+## Session 268 — B2G-6.6 offline feasibility closeout
+
+B2G-6.6 is **COMPLETE WITH QUALIFICATIONS — OFFLINE FEASIBILITY MODEL ONLY; ACCOUNT HEADROOM UNKNOWN**. Deliverable: `B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`; Session 268 report: `SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md`. It defines workload variables/formulas for approved source-route count, cadence, listing/detail/attachment/retry fan-out, bytes, retention, database/audit growth and human review; includes clearly hypothetical sensitivity examples; distinguishes daily quotas from per-invocation CPU/subrequest/connection constraints; reuses the dated B2G-5.7 public quota matrix; compares manual, static snapshot, externally supplied and future runtime options. No source denominator, payload, CPU, account usage or remaining quota was measured. No account access, provisioning, payment, Actions, network, runtime, DB or billing action occurred. Strict $0 feasibility remains NOT ESTABLISHED. B2G-6.7 is next.
