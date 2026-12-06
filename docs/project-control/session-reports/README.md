@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 258)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md](SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md) | Sole Senior — B2G-5.6 canonical revision hash consistency | Initial and correction review revisions now require canonical lowercase SHA-256; adversarial tests cover malformed forms. Exact candidate 212b94f; Actions run 47632844948 SUCCESS, 77/77 Python tests and configured acceptance checks PASS; generated output b31858b; artifact 15980696126. Offline-only; B2G-5 remains open. |
+
 ## New report — 2026-12-06 (Session 257)
 
 | Report | Agent / task | Summary |
