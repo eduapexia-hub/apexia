@@ -12,7 +12,11 @@ Added regression assertions: rejected correction state is distinct, pending revi
 - Implementation commit: `e0d9f297a29bf1c653608dc2c81df6c4d941601b`
 - Test commit / current candidate at report creation: `edc14e80727f090969ae9bce6205e43dcc2544ea`
 - Actions run: `47628345668` (run 103), exact SHA `edc14e80727f090969ae9bce6205e43dcc2544ea`
-- At report creation, run was `IN_PROGRESS`; exact Python tests and full workflow result not yet confirmed. Do not mark PASS until the run is complete and logs inspected.
+- B2G-5 Python test step: **SUCCESS** (full unittest module set)
+- All syntax, design-token, B2G-4.2, M2B/layout, Life Engine, frozen snapshot, Jobs→Life generation, B2G-4.3/4.4/4.5/4.6, domain/accessibility, vacancy/feed, route/link, canonical-input and diff checks: **SUCCESS**
+- Overall workflow: **FAILED only at final generated-output push**. Three generated Life files changed; push rejected `fetch first` because remote branch had advanced. No force-push.
+- Artifact `15979060620` preserved (SHA-256 `e70d36290a0dc369f0d15bf19f355f60bab7bd9f4eccf8d2ab247fe6f4134c61`)
+- Test candidate passes exact-SHA Python and full validation through generation; workflow is not green because final push failed.
 
 ## Continuing blockers
 This is an offline in-memory lifecycle contract, not authenticated review or durable audit/evidence storage and not a publication API. B2G-5 remains open. Scope hierarchy (B2G-0 Worker/Cron vs M5 v2/M6-M7 scheduling), real secure transport, whole-batch DB transaction/reader visibility, account-specific zero-cost headroom and broader owner acceptance remain unresolved.
