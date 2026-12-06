@@ -56,3 +56,9 @@ Until a separate explicit owner approval changes the relevant boundary:
 ## 6. Acceptance boundary
 
 B2G-6 may complete a strategy/design package without enabling any recurring execution. A design-only completion does not authorize Actions, scheduled jobs, network fetching, database writes, deployment or spending. Such authority requires a separate explicit owner decision and a verified $0/non-billable path.
+
+## Session 262 — B2G-6 submilestone plan
+
+B2G-6 has now been decomposed into gates 6.1–6.8 plus a B2G-7 entry/readiness checkpoint 7.0. Canonical delivery sequence, dependency table, detailed checklists and acceptance boundary: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`.
+
+All gates remain NOT STARTED. Execute 6.1 bootstrap/control reconciliation first, then 6.2 read-only repository inventory. Do not start policy/threat/feasibility synthesis until inventory and dependency review. 6.8 is strategy acceptance/handoff only; 7.0 defines syllabus readiness and does not authorize B2G-7 content collection. Existing no-Actions/no-network/no-runtime/no-DB/no-secrets/no-deployment/no-billing/$0 and M6/M5/B2F restrictions remain unchanged.
