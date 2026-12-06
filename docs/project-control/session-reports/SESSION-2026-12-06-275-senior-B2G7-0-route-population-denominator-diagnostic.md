@@ -69,3 +69,13 @@ No application tests, build, Actions, browser/network retrieval or runtime were 
 Continue only repository-supported append-only adjudication where the historical records support a bounded claim. Prepare an owner-facing, narrowly scoped source-acquisition request identifying exact candidate IDs, issuing authorities, document types/URLs, evidence fields and custody method. Stop before any external retrieval until separately approved. Once approved primary-source custody and cycle identities are established, derive the defensible cycle/stage/paper/subject/topic denominator and reassess B2G-7.0.
 
 B2G-8 and B2G-9 remain planned; M5 remains NOT ACCEPTED; B2F G-11 remains DEFERRED / OPEN / NOT SEALED; separate M6 remains CLOSED / NOT ELIGIBLE.
+
+
+## 8. Publication verification addendum
+
+- Diagnostic created: commit `ba576f2705b1fce9c7f2e862af9a7a3388cb8ab1`; fetched-back blob `9ed057fabbd68695626980af0c779deba86000b8`.
+- Session report initial publication: `5e5a259af4602060c69155707a66ce8f0a886e38`; current report blob before this addendum: `889b2790c9340b0ea39bed2442a2aedf3a247678`.
+- Project-control updates were committed sequentially; work-register diagnostic row commit: `8208984e4136d517289d84d629360fd3abbaaa0a`.
+- PR #15 re-queried at the control checkpoint: OPEN / DRAFT / UNMERGED, base `senior/b2g-0-blueprint-reconciliation-2026-12-01`, head `8208984e4136d517289d84d629360fd3abbaaa0a`.
+- The report, diagnostic, control records and archive index were fetched back from the development branch. No merge, deployment or production change occurred.
+- The final report addendum is the last publication write in this session; its commit and final PR head are independently checked after publication.
