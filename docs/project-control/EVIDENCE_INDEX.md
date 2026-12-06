@@ -1504,3 +1504,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Scope: B2G-6 gates 6.1–6.8 plus B2G-7 readiness 7.0; dependencies, deliverables, checklist, acceptance boundaries and handover.
 - Status: plan recorded; gates NOT STARTED. Documentation only; no implementation or runtime evidence.
 - Companion: `docs/project-control/session-reports/SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md`.
+
+## Session 263 — B2G-6.1 bootstrap/scope reconciliation
+
+- Live GitHub PR metadata: PR #15 OPEN/DRAFT/UNMERGED; branch senior/b2g-1-data-foundation-2026-12-01; bootstrap head a678482ddafd2edcde0732f79337801f54e0340b0.
+- Reconciled Library operating manual, Session 260/D-B2G-019 B2G-5 qualified seal, Session 261 M5→M6 blueprint, Session 262 B2G-6 decomposition and current controls.
+- 6.1 COMPLETE for control/scope reconciliation only; no test/runtime/implementation proof. Session report: docs/project-control/session-reports/SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md.
+- Next: 6.2 read-only repository capability/evidence inventory. No prohibited runtime or infrastructure actions.
