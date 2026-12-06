@@ -1755,3 +1755,13 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Final verified development branch / PR #15 head after all Session 281 report, evidence and control-record commits: `41feb87592033fd1f93cce205514450ba53e2292`.
 - PR #15 OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head `senior/b2g-1-data-foundation-2026-12-01`.
 - Fetch-back confirmed Session 281 report, archive index, evidence ledger, append-only overlay and seven updated project-control records.
+
+
+## Senior Session 282 — B2G-7.0 WBHRB GNM official cycle cross-reference (2026-12-07)
+
+- Starting live PR #15 head: a7a2e70d293022d30f0aefe69bc271e733092d27; branch senior/b2g-1-data-foundation-2026-12-01.
+- Inspected official WBHRB homepage notice index and official issuer-hosted Memo 278 scorecard notice for B4C-062. Advertisement R/Staff Nurses, Gr. II/GNM/7/2025 dated 07.08.2025; CBT held 31.12.2025 and 01.01.2026; scorecard contains raw /100, pro-rated /85, normalized marks and category-wise interview shortlist threshold. Confirms one bounded GNM cycle/CBT only; original advertisement, full scheme and syllabus remain open.
+- Appended one official downstream evidence row and one append-only candidate adjudication; updated current state, evidence index, blockers and acceptance gate; created and indexed Session 282 report. Base 69-row inventory, 35-family crosswalk and canonical data unchanged.
+- No tests/builds/Actions/runtime/DB/canonical writes/secrets/deployment/billing/paid services/merge/PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; denominator and 35-family review open. Next: continue exact Session 276 approved primary-source acquisition, then denominator reconciliation; do not seal or begin 7.1 prematurely.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-282-senior-B2G7-0-WBHRB-GNM-official-cycle-cross-reference.md.
