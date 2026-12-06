@@ -933,3 +933,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md](SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md) | Sole Senior — B2G-6.2 repository capability/evidence inventory | Static path-level inventory of source/host registries, reader/capture modules, provenance, fixtures, tests, workflows, persistence and review contracts. B2G-6.2 COMPLETE WITH QUALIFICATIONS; no workflow/network/runtime execution. B2G-6.3 next. |
+
+
+## New report — 2026-12-06 (Session 265)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md](SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md) | Sole Senior — B2G-6.3 walled-host admission and URL-scope policy | Documentary, fail-closed policy for ownership/delegation, exact hosts/subdomains, shared tenants/vendors, URL normalization, path scope, redirects, expiry and revocation. No live host admitted; no allowlist/enforcement, tests, network or runtime. Next B2G-6.4. |
