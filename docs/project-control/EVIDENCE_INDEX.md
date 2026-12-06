@@ -1,3 +1,10 @@
+## B2G-7.0 — Session 272 B4/R4 cycle-candidate consolidation (2026-12-06)
+
+- `docs/b2g/B2G-7.0_CYCLE_CANDIDATE_INVENTORY_SESSIONS100-120_2026-12-06.csv` — 69 stable-ID candidates B4C-001…B4C-069 synthesized from repository reports Sessions 100–120 plus Session 95 citation. Rows preserve family, candidate type, employer/post scope, reported body, historical source locator, evidence grade/status, bounded finding, gap and session provenance. Not a frozen denominator.
+- `docs/b2g/B2G-7.0_CYCLE_CANDIDATE_RECONCILIATION_SESSIONS100-120_2026-12-06.md` — methodology, de-duplication rules, dispositions, known splits, limitations and next work.
+- Structural generation evidence: 69 rows; 69 unique IDs; 12 columns; allowed evidence-grade/status enums. No source retrieval, file download, SHA-256 re-computation or external currentness check. Third-party mirrors retain secondary/review-required status.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-272-senior-B2G7-0-cycle-candidate-consolidation.md`.
+
 ## Session 270 — B2G-6.8 strategy consistency and B2G-7 handoff
 
 - Documentary artifact: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`.
