@@ -1,3 +1,9 @@
+## Session 255 — snapshot hash contract hardening (2026-12-06)
+
+New code/test candidate `81ac4a370ce7e355575247a2f38d9d193d89164e`; implementation commit `07e009942e509c5b48e45d2e514134f32ad568f0`. Snapshot diff now requires `card_sha256` to be exactly 64 lowercase hexadecimal characters rather than any nonempty string; tests use real deterministic digest fixtures and reject malformed hashes. Actions run 47628509444 (run 105) pending at report time; exact result not yet confirmed. Report: `docs/project-control/session-reports/SESSION-2026-12-06-255-senior-B2G5-snapshot-hash-contract-hardening.md`.
+
+B2G-5 remains IN PROGRESS/offline-only. B2G-4 owner-accepted/sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. No live source transport, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid services or merge.
+
 ## Session 254 — correction rejection lifecycle preservation (2026-12-06)
 
 Latest code/test candidate: `edc14e80727f090969ae9bce6205e43dcc2544ea`; implementation commit `e0d9f297a29bf1c653608dc2c81df6c4d941601b`. Added distinct CORRECTION_REJECTED so rejected corrections retain a clear state while prior published revision remains current; pending proposed revision is cleared, and a new correction can be reviewed. Actions run 47628345668 (run 103) exact SHA: Python test step PASS; all acceptance checks through generated output PASS; overall workflow FAILED only at final generated-output push (non-fast-forward/fetch-first race). Artifact 15979060620, SHA-256 e70d36290a0dc369f0d15bf19f355f60bab7bd9f4eccf8d2ab247fe6f4134c61. No force-push. Report: `docs/project-control/session-reports/SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md`.
