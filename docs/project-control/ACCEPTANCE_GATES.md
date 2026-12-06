@@ -1335,3 +1335,8 @@ The WBMSC copies located for B4C-040/047/048 are third-party-hosted issuer-autho
 ## B2G-7.0 — Session 281 qualification update
 
 The WBMSC copies located for B4C-040/047/048 are third-party-hosted issuer-authored documents and are recorded only as discovery evidence. No candidate was promoted to VERIFIED. B4C-048's one advertisement covers three post streams; B4C-047's copy defers syllabus publication; B4C-040's copy defers exam scheme/date. Official WBMSC originals, raw bytes and SHA-256 remain unavailable. The B2G-7.0 entry gate remains NOT MET; 35-family official-index completeness and independent recruitment-cycle/stage/paper/subject/topic denominator remain OPEN. B2G-7.1 remains gated. No change to M5 acceptance, B2F G-11 deferred status or M6 eligibility.
+
+
+## B2G-7.0 — Session 282 qualification update
+
+Official WBHRB Memo 278 provides downstream primary evidence for B4C-062: Advertisement 7/2025 identity, CBT occurrence on 31.12.2025 and 01.01.2026, and scorecard fields. This is not the original advertisement or complete scheme/syllabus. B4C-062 remains REVIEW_REQUIRED; one GNM recruitment cycle is supported, but no complete stage/paper/subject/topic denominator can be frozen. B2G-7.0 entry gate remains NOT MET; 35-family official-index review and independent denominator reconciliation remain OPEN; B2G-7.1 gated.
