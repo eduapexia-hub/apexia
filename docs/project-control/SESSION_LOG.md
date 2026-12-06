@@ -1,3 +1,12 @@
+## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
+
+- Starting HEAD: `37ac20037fa5d1bf514f200a6770875affa8c00c`; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- Owner-directed decision D-B2G-022: B2G-7.0 CLOSED WITH QUALIFICATIONS — scope exit; no denominator freeze or completeness claim.
+- B2G-7.1 OPEN / IN PROGRESS, source-register and evidence-custody normalization only.
+- Residuals remain explicit: B4/R4 PARTIAL; B5/R5 OPEN; 9 partial + 5 blocked family outcomes; cycle and stage/paper/subject/topic denominators NOT FROZEN; source-byte custody incomplete; independent review outstanding.
+- Updated current state, roadmap, acceptance gates, blockers, decisions, blueprint, evidence index, work register, project-control README, report archive and Session 290 report.
+- Documentation-only; no code/data/runtime/DB/Actions/deployment/billing/PR lifecycle changes. See Session 290 report.
+
 ## Senior Session 289 — B2G-7.0 35-family official-index review (2026-12-07)
 
 - Starting branch HEAD: `6e7bc8711ad7b9af4182535d9f246bedfcdc7bee`; branch compared identical before work.
