@@ -1,3 +1,7 @@
+## Senior Session 259 — B2G-5.6 correction state-preservation regression (2026-12-06)
+
+Added a regression for rejecting a correction revision identical to the current published hash and asserting malformed/no-op correction attempts do not set pending revision state. Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS, 77/77 Python tests and configured acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. No production code changed. B2G-5 remains offline-only/open; scope, transport, database atomicity, account headroom and broader integration blockers remain. See Session 259 report.
+
 ## Senior Session 258 — B2G-5.6 review revision hash hardening (2026-12-06)
 
 Hardened `ReviewLifecycle` to require canonical lowercase SHA-256 for initial and correction revisions; adversarial tests reject malformed hashes and valid lifecycle tests use deterministic digest fixtures. Implementation `a2c16ce67d68f75828afdd208080887404c591fa`; exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`. Actions run 47632844948 / run 111 SUCCESS: 77 Python tests and all configured validation steps PASS; generated output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126. B2G-5 remains offline-only and open; 5.1 scope conflict, 5.5 live atomicity and 5.7 account headroom remain blocked. See Session 258 report.
