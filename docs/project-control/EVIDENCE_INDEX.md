@@ -1497,3 +1497,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 75/75 Python tests; full B2G-4.6 workflow PASS; generated output `02bba010d17fa3087e9bf9f7e3925e8a67db76e1`.
 - Artifact `15956239275`, SHA-256 `ccafb9297a345cff3b07f3eb46a21b398cf56f4454d27756185114f6c3a8878d`.
 - Approval, correction approval and publication events bind to exact revision hashes; correction rejection records the rejected proposed revision.
+
+## Session 262 — B2G-6 submilestone plan artifact
+
+- Plan: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`
+- Scope: B2G-6 gates 6.1–6.8 plus B2G-7 readiness 7.0; dependencies, deliverables, checklist, acceptance boundaries and handover.
+- Status: plan recorded; gates NOT STARTED. Documentation only; no implementation or runtime evidence.
+- Companion: `docs/project-control/session-reports/SESSION-2026-12-06-262-senior-B2G6-submilestones-through-B2G7-readiness.md`.
