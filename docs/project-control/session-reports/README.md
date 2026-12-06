@@ -1,3 +1,7 @@
+## Session 273 deliverable addendum — candidate source adjudication overlay
+
+- [B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv](../../b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv) — nine grouped, append-only source-locator/lineage adjudications linked from Session 273; does not replace the 69-row base inventory.
+
 ## New report — 2026-12-06 (Session 273)
 
 | Report | Agent / task | Summary |
