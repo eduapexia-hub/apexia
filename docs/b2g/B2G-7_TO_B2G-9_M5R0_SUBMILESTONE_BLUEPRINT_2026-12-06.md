@@ -241,7 +241,7 @@ Before R10, assemble a clean, indexed dossier containing final candidate and gen
 
 1. B2G-7.0 is closed with qualifications under D-B2G-022; do not reopen for routine residual research.
 2. Begin B2G-7.1 source-register and evidence-custody normalization from already-held records. Do not begin bulk syllabus extraction or freeze denominators by implication.
-3. Only after the 7.0 gate is reviewable, proceed through 7.1–7.7; source capture remains separately gated.
+3. Proceed with 7.1 source-register/evidence-custody normalization under D-B2G-022. Each later submilestone (7.2–7.7) retains its own acceptance gate; bulk extraction and any additional external source capture remain separately gated.
 4. In parallel, B2G-8.0 may perform repository-only PWA inventory once a non-overlapping owner/file boundary is established; do not implement until contract/security gates and approval are satisfied.
 5. Start B2G-9 only when its input surfaces and exact candidate can be bounded; it integrates, not replaces, upstream evidence.
 6. Maintain R0.1–R0.6 each session; assemble R0.7 before R10.
