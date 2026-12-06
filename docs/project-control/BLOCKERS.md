@@ -1,3 +1,9 @@
+## Session 279 update — B2G7-0-SOURCE-01 (2026-12-07)
+
+**Status OPEN / IN PROGRESS — partial issuer-index and locator inspection only.** Official WBHRB archive and homepage notice index corroborate Pharmacist Grade III 10/2023 cycle identity (B4C-063), but linked original/follow-up PDFs could not be retrieved and no scheme/byte/hash proof is claimed. B4C-062 GNM 7/2025 official original was not recovered in the bounded archive review; secondary copies remain discovery-only. B4C-057 3rd RLST NT 2016 original advertisement copy was found on a third-party host only and cannot be promoted to primary evidence. B4C-040 WBMSC direct issuer locator remains inaccessible. Evidence ledger and append-only overlay contain the exact findings and custody failures.
+
+Remaining blockers: WBMSC B4C-036–048 first-party documents; WBHRB GNM 7/2025 and other medical-family exact documents; WBSSC Special Educator/NTS originating notices and 2016 issuer original; WBPSC detailed schemes/KPS; P&RD bulletin-host ownership and district/post notices; co-operative employer-specific evidence; original-byte custody; bounded 35-family official-index completeness; independent review; cycle/stage/paper/subject/topic denominator. B2G-7.0 entry gate remains NOT MET.
+
 ## Session 278 update — B2G7-0-SOURCE-01 (2026-12-07)
 
 **Status remains OPEN / IN PROGRESS — partial official-source inspection only.** Two exact district-judgeship cycles are now evidenced through official Bankura 01-2024 and Purba Medinipur 01/DRC/2025 notifications under B4C-066/067; they are bounded examples, not an exhaustive court-family denominator. Official WBSSC downstream evidence confirms the 3rd RLST NT 2016 label and Clerk/Group-D streams, but the original recruitment scheme remains unresolved. Official Co-operative Rules confirm multiple employer-specific/statutory pathways, not a common exam. Four evidence rows and one pending-independent-review adjudication were appended.
