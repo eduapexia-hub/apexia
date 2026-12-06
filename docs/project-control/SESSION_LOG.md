@@ -1,3 +1,7 @@
+## Senior Session 256 — B2G-5 batch revision hash contract hardening (2026-12-06)
+
+Batch manifest validation accepted arbitrary nonempty revision_hash strings although snapshot diff now requires canonical SHA-256. Hardened batch record validation to lowercase 64-hex SHA-256; tests now use deterministic digest fixtures and reject short/uppercase/whitespace/nonhex values. Implementation 946702647df1ab8aaeb652710f0c7ea857ab4400; exact candidate 37189e4491dd8bb0781daac8e6f96967a5576eb6. Actions run 47628914840 / run 107 in progress at record time. See Session 256 report.
+
 ## Senior Session 255 — B2G-5 snapshot hash contract hardening (2026-12-06)
 
 Snapshot diff accepted any nonempty string as card_sha256. Tightened complete-snapshot entry validation to canonical lowercase 64-hex SHA-256 and replaced shorthand test hashes with deterministic digest fixtures plus malformed-hash rejection. Implementation 07e009942e509c5b48e45d2e514134f32ad568f0; exact candidate 81ac4a370ce7e355575247a2f38d9d193d89164e. Actions run 47628509444 / run 105 queued/in progress at record time; exact test result pending. Report 255 indexed.
