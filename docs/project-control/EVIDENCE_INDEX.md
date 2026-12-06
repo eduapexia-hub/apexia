@@ -1,3 +1,12 @@
+## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
+
+- docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_2026-12-06.md — explicit owner approval for exact Session 276 one-time/manual/read-only scope.
+- docs/b2g/B2G-7.0_SESSION277_PRIMARY_SOURCE_EVIDENCE_LEDGER_2026-12-06.csv — per-artifact candidate IDs, issuer, title, URL, date, role, inspection result, raw-byte/hash custody state, finding and limitation.
+- docs/project-control/session-reports/SESSION-2026-12-06-277-senior-B2G7-0-approved-primary-source-acquisition.md — Session 277 execution report and gate disposition.
+- Primary official sources inspected: WBPSC indicatives 10/2024, 18/2024 and 17/2024; WBSSC 1st SLST portal, NTS brochure and Clerk/Group-D notices; City Civil Court Employment Notification 01-2024 and exam notice; P&RD Gazette Rules 2004.
+- Source-custody caveat: original bytes were not retained; no SHA-256, MIME, byte size or page count is claimed. Azure Blob host ownership for the specific GP bulletin is unresolved; no download performed.
+- Append-only overlay updated for B4C-008/011/012, B4C-028/029 and B4C-056; base 69-row candidate CSV unchanged.
+
 ## Senior Session 276 — B2G-7.0 source-acquisition scope preparation (2026-12-06)
 
 - docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md — exact one-time manual/read-only public issuer-source scope for B4C-008, 011, 012, 028, 029, 033, 036–048, 056, 057, 062–068 and 069; includes exclusions, evidence-custody protocol and post-approval completeness review. **Request only; not approval or acquired evidence.**
