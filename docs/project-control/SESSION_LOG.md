@@ -1,3 +1,13 @@
+## Senior Session 288 — B2G-7.0 KPS / co-operative / P&RD portal follow-up (2026-12-07)
+
+- Starting branch HEAD: `5f83267ab391266cf8a7e0dfa1a236b2946c6c48`; branch matched before work.
+- B4C-065: exact searches scoped to official WBPSC and Agriculture Department domains did not return a matching issuer-hosted recruitment advertisement, scheme or syllabus; remains UNVERIFIED.
+- B4C-068: official Co-operative Societies Rules 2011 Rule 105/105A/106 and Appendix reaffirm society/employer-specific recruitment methods; no exact employer/post notice recovered; remains UNVERIFIED and no universal exam inferred.
+- B4C-033/069: inspected legacy official P&RD portal `wbprd.wb.gov.in`, whose disclaimer identifies the Department site and whose new-website link points to `prd.wb.gov.in`. Appended evidence S288-PNRD-PORTAL-001. This does not establish the Secretary GP 2024–25 bulletin or Azure Blob host control.
+- No candidate adjudication/base inventory/crosswalk/canonical data/denominator change; no raw recruitment bytes/hash. No tests/builds/Actions/runtime/DB/schema/secrets/account/deployment/billing/paid services/merge/PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; 35-family review NOT PERFORMED; denominator NOT FROZEN; independent review outstanding.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-288-senior-B2G7-0-KPS-cooperative-PNRD-portal.md`.
+
 ## Senior Session 287 — B2G-7.0 WBSSC / P&RD source follow-up (2026-12-07)
 
 - Starting branch HEAD: `53fa1337ff5d4491c08f104b5dfc174d038f5f1d`; verified identical to the named development branch before work.
