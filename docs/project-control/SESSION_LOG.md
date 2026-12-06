@@ -1963,3 +1963,12 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - 7.2-D bounded index/source inspection complete with qualifications; original source-byte custody and page-level official syllabus/scheme extraction remain PARTIAL/OPEN. B2G-7.2 overall IN PROGRESS / NOT SEALED; cycle/syllabus denominator NOT FROZEN. Next owner-facing residual/scope decision packet from existing records.
 - QA commit c678a7473a6276f08df36a34ab63d10f2181d5d3; Session 299 report commit 61e63d99b9c2bb18074831445aa12ef9bdc55364. No code/runtime tests applicable; CSV parser checks are exact documented results.
 - No new external check/retry, acquisition expansion, canonical data/schema, DB/app/runtime/Actions/deployment/billing/main/merge/PR lifecycle action. B2G-7.1 remains owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged.
+
+
+### Session 300 — official HRB GNM syllabus source extraction / register revalidation (2026-12-07)
+
+- Within approved ACQ-09, followed exact direct PDF link from official HRB notice index. Issuer-hosted one-page web PDF https://www.hrb.wb.gov.in/uploads/notices/notice_69089e8ecf76c.pdf page 1 identifies Staff Nurses Grade-II GNM Ad 7/2025 and Memo 941 dated 03.11.2025.
+- Extracted 12 source-verbatim syllabus headings in source order/page 1 to docs/b2g/B2G-7.2-D_HRB_GNM_7-2025_OFFICIAL_CBT_SYLLABUS_EXTRACT_2026-12-07.csv. Original bytes not retained; no size/MIME/SHA claim; no detailed subtopics/marks/selection scheme inferred.
+- Corrected ACQ-09 in 17-group register; revalidated 17 rows/15 columns, unique IDs, valid widths, raw bytes false and SHA blank throughout, one extraction-complete group and 16 other not extracted/notice-only. Updated acquisition attempt and QA reports; appended follow-through to Sessions 298/299; created Session 300 report.
+- Session 300 source-extract commit 3d1503dec56244ca65e1a13378bca95bddf4c554; register correction commit 1a6e71f7d3f088bb1cd8d4fce330a29a8873e9c2; session report commit 8d2d553cef55f5c0c711c38e283c8ffdd4242161. Follow-up report and QA updates also committed.
+- 7.2-D now includes one official syllabus heading extraction with qualifications; 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding. Next owner-facing residual/scope decision packet; any further source acquisition requires new exact approval. No canonical data/schema/app/DB/runtime/Actions/deployment/billing/merge/M5/M6 action.
