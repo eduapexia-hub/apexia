@@ -61,3 +61,13 @@ No source network polling, Worker/Cron activation, database/schema/write, secret
 ## Next action
 
 Continue the remaining offline B2G-5 integration and gate review. Resolve the B2G-0 versus M5 v2 scope boundary before any scheduled runtime proposal or implementation. Keep B2G-5 open until each applicable gate has evidence and the owner receives a clear acceptance recommendation. Do not start B2G-6 or M6 by implication; M5 owner acceptance remains a separate prerequisite for M6.
+
+
+## Bootstrap governance reconciliation
+
+- Re-read the complete `ApexJobMasterGPT.md` operating agreement and checked the current project-control records and archive index.
+- Verified PR #15 remains OPEN / DRAFT / UNMERGED; current working branch is `senior/b2g-1-data-foundation-2026-12-01`. The exact starting tip was not exposed by the connector; the branch was five commits ahead of run-109 checkout SHA `b673766...` at initial comparison. The final control-record branch head is verified separately in the owner handover.
+- Verified the separate immutable audit branch `audit/m5-independent-dossier` exists and is three commits ahead of its initial dossier commit `5f509a9...`; its changes are limited to audit-dossier documentation. PR #1 remains OPEN / UNMERGED. The audit branch/dossier was read-only; no edits or merge were made. Its 2026-11-25 snapshot still concludes M5 NOT READY / NOT ACCEPTED and preserves the distinct 268 / 145 / 62 populations and outstanding source, syllabus, classifier and persistence gaps.
+- Junior register review: J-SOURCE-001 and J-SOURCE-002 are accepted with qualifications; J-SOURCE-003 is READY but is outside this B2G-5 task and was not assigned or started. No junior work was delegated in this session.
+- No independent senior reviewer participated in this session. The code was reviewed by the acting senior and validated by automated GitHub Actions; CI is not represented as independent review.
+- No owner scope/acceptance-definition change was made. The B2G-0 Worker/Cron versus M5 v2 M6/M7 boundary remains unresolved, and the master rule prohibiting M6 before M5 owner acceptance remains in force.
