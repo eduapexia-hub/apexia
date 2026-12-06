@@ -1,3 +1,7 @@
+## Session 283 update — B2G7-0-SOURCE-01 (2026-12-07)
+
+**Status OPEN / IN PROGRESS — official downstream cross-reference only.** WBSSC Memo 1956 confirms the originating Special Educator 1st SLST 2025 notification identity (Memo 1702/7002/CSSC/ESTT/2025, 09.09.2025) and applicable rules, but not the original notification contents or full selection scheme/syllabus. B4C-028 remains REVIEW_REQUIRED. WBPSC MVI Technical 18/2024 remains indicative-only; KPS exact primary source remains unresolved. Co-operative Rules 2011 are a framework, not a universal exam. WBMSC first-party access and WBHRB original notices remain open. The 35-family official-index review and cycle/stage/paper/subject/topic denominator remain outstanding.
+
 ## Session 280 update — B2G7-0-SOURCE-01 (2026-12-07)
 
 **Status OPEN / IN PROGRESS — official downstream cross-reference only.** WBSSC Commission-hosted Clerk and Group-D preliminary-interview PDFs dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. This corroborates one NTS notification identity and separate post streams; it does not verify original notice contents or detailed scheme. Official portal lists 1st SLST(SPL EDU) 2025 as a separate Special Educator track, but originating notice/scheme remains uninspected. No original bytes/hash retained.
