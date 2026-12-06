@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 290)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md](SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md) | Sole Senior — owner-directed B2G-7.0 qualified close and B2G-7.1 start | Closes 7.0 as a bounded readiness/triage phase without claiming frozen denominators or full completeness; transfers residuals to downstream work and starts 7.1 source-register/evidence-custody normalization only. |
+
 ## New report — 2026-12-07 (Session 289)
 
 | Report | Agent / task | Summary |
