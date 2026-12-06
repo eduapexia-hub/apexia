@@ -1910,3 +1910,11 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Session report publication-checkpoint commit: `3087acbb49716dad490ed58a908812c87dcae0bd`.
 - Report, archive README index, evidence ledger, append-only candidate overlay, CURRENT_STATE, EVIDENCE_INDEX, BLOCKERS and ACCEPTANCE_GATES were committed on the development branch; fetch-back verification follows in final PR/API check.
 - PR #15 remains OPEN / DRAFT / UNMERGED. Final live branch head is re-fetched after this entry; no merge/close/deployment action.
+
+
+## Senior Session 296 — B2G-7.1 owner-qualified seal and B2G-7.2 controlled start (2026-12-07)
+
+- Owner explicitly accepted documented qualifications and independent-review exception; B2G-7.1 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. No independent review is claimed; seven no-overlay candidates, 9 partial / 5 blocked family outcomes, incomplete source-byte custody and unfrozen denominators remain.
+- Created `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`; 7.2 starts contract/repository-inventory design only. No external source acquisition or bulk extraction.
+- Session report and archive index published. First 7.2 plan commit `1be3b63221880c44a47581ac1f4ef8f605206af1`; session report commit `418d2d3d6137e670fd7256c38ba4ac6a02c72cfb`. Final branch head pending control-record updates/fetch-back.
+- B2-F G-11 deferred; M5 not accepted; M6 gated. Next: read-only source/cycle/syllabus contract and repository-held lead reconciliation, then mapping-gap matrix and bounded acquisition proposal.
