@@ -1,3 +1,12 @@
+## Session 291 — B2G-7.1 structural normalization findings (2026-12-07)
+
+- **Original source-ledger CSV structure:** 50/51 nonblank rows conform to the 14-column header; one P&RD Gazette record contains an unquoted comma in the title and shifts the remaining columns. Six blank lines are present. The normalized projection repairs the title alignment without modifying the source ledger; the source defect remains recorded for future source-file remediation review.
+- **Custody evidence:** most indexed/inspected/downstream/third-party observations do not have retained source bytes. Seven recorded custody attempts remain non-retained. Existing repository PDFs have checksum values in `SHA256SUMS.txt`, but Session 291 did not re-hash them.
+- **Lineage/roles:** 35 index observations are not cycle-specific source documents. Family/candidate mapping is an annotation only; no cycle denominator or topic denominator is frozen.
+- **Independent review:** still outstanding. B4/R4 PARTIAL; B5/R5 OPEN.
+
+**Next:** complete one structural reconciliation of all 88 normalized records, especially candidate/family joins, source role and provenance classification, custody status, and cross-references to append-only adjudications. Then deliver the 7.1 package review. No 7.2 extraction or new acquisition outside existing approval.
+
 ## Session 290 — B2G-7.0 residuals transferred to downstream work (2026-12-07)
 
 B2G-7.0 is CLOSED WITH QUALIFICATIONS under D-B2G-022. The following are no longer reasons to keep reopening 7.0; they are explicit carry-forward items for B2G-7.1 and later gates:
