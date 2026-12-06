@@ -75,3 +75,16 @@ Next senior: crosswalk all 69 rows to the 35 exam-family records, resolve duplic
 ## 8. Session closeout publication addendum
 
 Publication SHAs and final live PR head are to be appended after GitHub confirms each write. No local working-tree status is claimed; this session used connected GitHub repository operations only.
+
+
+## 9. Publication verification
+
+The following GitHub commits were confirmed from successful repository writes on the session branch:
+- Candidate CSV: `1b58f2b428b5a8a904fb9e84ad25a606d8752e08`
+- Reconciliation report: `fdf7a2347fab6df498005d2d419f8ca2223b4300`
+- Session report initial publication: `561e078278a22b5d12b403a8f1560e5209a41e10`
+- Control-centre sync commits: `6890b23b3dc12902ec7d440f6ff4e7496a75cecb`, `f62b8701d3164110bfea1b14dc2bad84ada4fa74`, `cc173cf1090b736ac3a1cb2b679e8a54b3fe5d42`, `c74da5496bfaa1f3d0ec573ea1c1d9e16e30e275`, `380e0572f811f83bf253ccb5e4be643d93ce281e`, `58f0d04c0520ece07578df2f97643ca1000d682a`, `04cd123ba4a30e2fd7d7f19690fcdf5287d0bde8`, `2f93d361eeab22279bde9aa43b92c40ba6427c74`, `a6c5a55e4568c4a11b607dcceb1535608cb38558`.
+
+The final fetched CSV blob is `a930e19297bed18e3f0f00793241df70b8e9ed17`. A second-pass CSV parser check returned 69 rows, 12 columns per row, 69 unique IDs, zero structural/enum errors (34 verified, 26 review_required, 9 unverified). This remains a format/structure check only; no local application tests or external evidence revalidation occurred.
+
+PR #15 was re-fetched after the control-centre updates: OPEN / DRAFT / UNMERGED, branch `senior/b2g-1-data-foundation-2026-12-01`, head immediately before this report closeout `a6c5a55e4568c4a11b607dcceb1535608cb38558`. The following update is the final session publication commit; no merge, deployment or production action was taken.
