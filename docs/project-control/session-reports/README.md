@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 294)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-294-senior-development-branch-publication-correction.md](SESSION-2026-12-07-294-senior-development-branch-publication-correction.md) | Sole Senior — development-branch publication correction | Discloses one accidental documentation-only Session 293 report commit on default `main`; copies it to the development branch and requests owner approval before deleting the accidental main copy. |
+
 ## New report — 2026-12-07 (Session 293)
 | Report | Agent / task | Summary |
 |---|---|---|
