@@ -1,3 +1,7 @@
+## Current B2G-7.1 checkpoint — Senior Session 295 (2026-12-07)
+
+The consolidated [B2G-7.1 residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md) recommends **TECHNICAL PACKAGE COMPLETE WITH QUALIFICATIONS — READY FOR INDEPENDENT REVIEW AND OWNER DECISION; NOT SEALED**. The 88-row register/custody package, 146-link lineage matrix, candidate/family joins, provenance/custody mapping and two retained asset hashes are verified. Seven candidates have no overlay row; 9 family outcomes remain partial and 5 blocked; source-byte custody and independent review remain qualified. 7.2 is not started. See [Session 295](session-reports/SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md).
+
 ## Repository hygiene note — Session 294 (2026-12-07)
 
 One Session 293 report was accidentally committed to default `main` (documentation-only; one changed path). Identical report now exists on the development branch. The accidental main copy is disclosed and awaits explicit owner approval for deletion. No further work will target `main`. See [Session 294](session-reports/SESSION-2026-12-07-294-senior-development-branch-publication-correction.md).
