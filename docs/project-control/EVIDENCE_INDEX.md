@@ -1,3 +1,12 @@
+## Senior Session 279 — B2G-7.0 source follow-up (2026-12-07)
+
+- SESSION-2026-12-07-279-senior-B2G7-0-issuer-source-followup.md — official WBHRB archive entry confirms Pharmacist Grade III Advertisement R/Pharmacist Grade III/10/2023 dated 24.03.2023; official homepage notice list confirms follow-up Memo 1027/HFW-53099/22/2023-HRB dated 21.06.2024. Linked PDFs inaccessible; cycle identity only, no scheme/byte/hash claim.
+- WBHRB GNM 7/2025 bounded official archive review did not surface exact ad; third-party copies remain discovery-only. WBSSC 3rd RLST NT 2016 original-notice copy found on secondary host only; not primary. WBMSC B4C-040 official direct locator inaccessible.
+- Evidence ledger: appended S279-HRB-001/002/003, S279-WBSSC-DISCOVERY-001, S279-WBMSC-001 and three custody attempts.
+- Append-only adjudication overlay: appended B4C-062/063/057/040 findings. No base B4C inventory, family crosswalk or canonical data changed.
+- Official HRB archive: https://www.wbhealthprotal.org/archive ; official HRB homepage: https://wbhealthprotal.org/ ; WBSSC secondary discovery: https://examfinder.in/wp-content/uploads/2016/08/notification-for-wbssc-recruitment-2016.pdf ; WBMSC official locator remains as frozen in B4C-040.
+- No original bytes/hash, tests/build/Actions/runtime/DB/canonical mutation/secrets/deployment/billing/paid service/merge/PR closure. B2G-7.0 entry gate remains NOT MET.
+
 ## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
 
 - `docs/b2g/B2G-7.0_SESSION277_PRIMARY_SOURCE_EVIDENCE_LEDGER_2026-12-06.csv` — appended S278-COURT-001/002 (Bankura 2024 and Purba Medinipur 2025), S278-WBSSC-001 (official 3rd RLST NT 2016 downstream notice), and S278-COOP-001 (official Co-operative Societies Rules framework). All new rows retain raw_bytes_retained=false; no SHA-256 is claimed.
