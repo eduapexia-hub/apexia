@@ -95,3 +95,10 @@ The following GitHub commits were confirmed from successful repository writes on
 The final fetched CSV blob is `a930e19297bed18e3f0f00793241df70b8e9ed17`. A second-pass CSV parser check returned 69 rows, 12 columns per row, 69 unique IDs, zero structural/enum errors (34 verified, 26 review_required, 9 unverified). This remains a format/structure check only; no local application tests or external evidence revalidation occurred.
 
 PR #15 was re-fetched after the control-centre updates: OPEN / DRAFT / UNMERGED, branch `senior/b2g-1-data-foundation-2026-12-01`, head immediately before this report closeout `a6c5a55e4568c4a11b607dcceb1535608cb38558`. The following update is the final session publication commit; no merge, deployment or production action was taken.
+
+
+## 11. Final publication addendum
+
+Follow-on crosswalk commit: `4952a690b517d81bb0cb12502b2d562885221f5b` (35 family rows; blob `cf4933ac9e8ca7a934cb06a5e54b00704ac155ad`). Follow-on project-control commits: report crosswalk addendum `e630cf78fce2e4e53f08aff26c6402f3f514d083`, Evidence Index `84ef545c3cce860fe70fee194f662bb904ed0dc9`, README `ac3f33210c6bdb9cf038dfb72a96f44166d140eb`.
+
+PR #15 was re-fetched after these writes and remained OPEN / DRAFT / UNMERGED on `senior/b2g-1-data-foundation-2026-12-01`; head immediately before this final report publication was `ac3f33210c6bdb9cf038dfb72a96f44166d140eb`. The next commit publishes this final addendum. No merge, deployment or production change occurred.
