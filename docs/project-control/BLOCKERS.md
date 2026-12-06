@@ -1,3 +1,7 @@
+## Session 267 — B2G-6.5 residual-risk confirmation (2026-12-06)
+
+B2G-6.5 records but does not close the major security blockers. P0: no connection-time DNS resolution/pinning/peer verification or safe redirect enforcement; no real host/publisher ownership and tenant admission; no durable authenticated review, atomic persistence and revision-bound publication barrier. P1: hostile parser/prompt injection controls, archive integrity/freshness, rate/DoS, privacy/secret redaction and owner-account quota headroom remain unproven. No security test, source request, network, Actions, runtime, DB, secret, deployment or billing action occurred. B2G-6.6 must quantify workload and published quota ceilings without assuming account headroom.
+
 ## Session 266 — B2G-6.4 closeout and B2G-6.5 carry-forward (2026-12-06)
 
 B2G-6.4 documentary evidence semantics are specified, but the following remain deliberately unproven and gate any implementation: real publisher ownership and independence adjudications; actual source freshness/availability; secure transport and host admission at runtime; durable evidence storage and authenticated human review; account-specific $0 headroom. These are not resolved by this document. B2G-6.5 must model SSRF/DNS rebinding, redirects/private IPs, hostile content/prompt injection, archive poisoning, impersonation/compromise, duplicate laundering, parser/supply-chain risks, data leakage and rate/DoS. No Actions/network/runtime/DB/secrets/deployment/billing/paid resources.
