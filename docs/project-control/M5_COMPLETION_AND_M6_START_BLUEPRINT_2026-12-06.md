@@ -248,3 +248,8 @@ B2G-6 gates 6.1–6.8 and B2G-7 readiness gate 7.0 are decomposed in `docs/b2g/B
 ## Session 264 addendum — B2G-6.2 inventory complete with qualifications
 
 B2G-6.2 read-only repository capability/evidence inventory is COMPLETE WITH QUALIFICATIONS. Deliverable: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; Session 264 report is indexed in the project-control archive. B2G-6.3 walled-host admission/URL-scope policy is next. This does not change M5 acceptance criteria or M6 eligibility. M5 remains NOT ACCEPTED; B2F G-11 remains DEFERRED / OPEN / NOT SEALED; separate M6 remains CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. No runtime/Actions/network/DB/secrets/deployment/billing/production authority is added.
+
+
+## Session 274 addendum — B2G-7/8/9 and M5 R0 detailed decomposition (2026-12-06)
+
+The detailed submilestone contract is published at `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`. It decomposes B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. This supplements the existing R0–R11 blueprint and does not alter its acceptance criteria or dependencies. B2G-7.0 remains entry-gate-not-met; B2G-8/9 are planned, not started; R0 remains continuous. B2F G-11 deferred; M5 not accepted; M6 closed pending explicit owner acceptance. Session report: `docs/project-control/session-reports/SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md`.
