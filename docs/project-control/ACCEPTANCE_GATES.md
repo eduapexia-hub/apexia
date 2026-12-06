@@ -1,3 +1,22 @@
+## Senior Session 293 — B2G-7.1 provenance and custody verification (2026-12-07)
+
+| Gate item | Status |
+|---|---|
+| 88-row register / 88-row custody manifest | PASS — unique IDs and exact key parity |
+| Candidate/family mapping | PASS — all 69 candidate IDs; zero mismatches |
+| 35-family review linkage | PASS — all 35 family slugs linked; 21 match / 9 partial / 5 blocked retained |
+| Source role/provenance/custody-state mapping | PASS — zero mismatches across 51 source observations |
+| Failed custody attempts | PASS — 7 remain attempted/not retained; no false byte-retention claim |
+| Third-party/unverified-host discoveries | PASS — 10 remain discovery-only; no primary-evidence promotion |
+| Retained PDF byte size and SHA-256 | PASS — both exact assets independently match checksum manifest |
+| Overlay/version lineage | PARTIAL — 146 links published; seven candidate IDs have no overlay entry; final residual review pending |
+| Consolidated 7.1 residual/gate report | PENDING |
+| Independent review | OUTSTANDING |
+| Owner acceptance / B2G-7.1 seal | PENDING |
+| B2G-7.1 | IN PROGRESS — NOT SEALED |
+
+No 7.2 extraction or denominator freeze is authorized by these structural/evidence checks alone. See Session 293.
+
 ## Senior Session 292 — B2G-7.1 structural reconciliation checkpoint (2026-12-07)
 
 | Gate item | Status |
