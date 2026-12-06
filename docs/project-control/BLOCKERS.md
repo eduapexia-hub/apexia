@@ -1710,3 +1710,10 @@ No content collection or runtime action is authorized. See Session 271 and B2G-7
 - Official WBMSC original PDFs/direct-download remain inaccessible through this retrieval channel. No raw bytes, SHA-256 or metadata custody established.
 - 35-family official-index completeness remains NOT PERFORMED; independent cycle/stage/paper/subject/topic denominator remains NOT FROZEN.
 - Next: continue exact Session 276-approved primary-source candidates; do not promote secondary copies or seal 7.0 based on them.
+
+
+## Session 282 — B2G-7.0 WBHRB GNM bounded evidence update
+
+- B4C-062 now has issuer-primary downstream evidence for one Staff Nurses Grade-II GNM Advertisement 7/2025 cycle and a CBT held 31.12.2025–01.01.2026 (official Memo 278, 16.02.2026). The original advertisement, complete selection scheme, question distribution and syllabus are still not verified.
+- This narrows the cycle-identity uncertainty but does not close B2G7-01. Keep B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review NOT PERFORMED; stage/paper/subject/topic denominator NOT FROZEN.
+- Next: retrieve original WBHRB Advertisement 7/2025 and full scheme/syllabus; continue remaining approved candidate sources. Do not promote B4C-062 to fully VERIFIED or seal B2G-7.0 on this downstream notice alone.
