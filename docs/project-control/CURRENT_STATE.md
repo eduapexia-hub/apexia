@@ -1,3 +1,7 @@
+## Session 273 addendum — candidate source adjudication overlay
+
+Published `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` (9 grouped adjudication rows). It preserves B4C-006 while marking the April 2025 WBCS two-paper PDF superseded/cancelled and identifies Gazette 695 + PSC Notice 2 as governing; separates the Misc 13/2024 recruitment-ad URL from its scheme PDF; and classifies shared portal/document locators as multi-cycle bundles/frameworks rather than duplicate cycles. No canonical data changed. B2G-7.0 entry gate remains NOT MET.
+
 ## Senior Session 273 — existing syllabus evidence inventory (2026-12-06)
 
 Created `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. Audited the 69 B4C rows, all 35 family mappings, F1 topic register, B5 21-row starter, historical Sessions 95/100–120/132/136/196, tracked repository tree and retained M3 notices. 21 families have at least one verified bounded recruitment candidate; 9 have review-required-only recruitment evidence; 3 have unresolved/unverified recruitment leads; 2 are represented only by eligibility-test candidates. These are inventory classifications, not completeness claims.
