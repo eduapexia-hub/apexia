@@ -6,7 +6,7 @@
 
 Fourteen commits after the tested candidate were reviewed: only B2G-5 documentation/control records and three expected generated Life static outputs changed; no application source, canonical data or protected snapshot input changed. B2G-5.1 CLOSED with owner-approved offline-only boundary; 5.2/5.4 PASS offline; 5.8 OWNER-ACCEPTED. 5.3 transport, 5.5 live DB atomicity/recovery, 5.6 auth/durable audit/publication integration, 5.7 account headroom and independent review remain carry-forward qualifications.
 
-**Next:** B2G-6 Watchdog Tier 2 — walled-host/corroboration strategy (distinct from M6). Start read-only inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately changed by owner; no network/runtime, Worker/Cron, live DB, secrets, deployment, billing or paid service. M5 remains NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. B2F G-11 remains DEFERRED.
+**Next:** B2G-6 Watchdog Tier 2 — walled-host/corroboration strategy (distinct from M6). Handover plan: `docs/b2g/B2G-6_TIER2_WALLED_HOST_CORROBORATION_STRATEGY.md`. Start read-only inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately changed by owner; no network/runtime, Worker/Cron, live DB, secrets, deployment, billing or paid service. M5 remains NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance. B2F G-11 remains DEFERRED.
 
 **Report:** [Session 260](session-reports/SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md).
 
