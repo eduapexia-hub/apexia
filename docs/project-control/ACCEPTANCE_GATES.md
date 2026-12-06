@@ -1,3 +1,19 @@
+## Senior Session 291 — B2G-7.1 first-pass deliverables (2026-12-07)
+
+| Gate item | Status |
+|---|---|
+| Existing source ledger normalized into derived register | COMPLETE — 51 source observations included; one malformed title row repaired in projection only |
+| 35-family index observations represented | COMPLETE — 35/35 |
+| Existing 69-row candidate IDs annotated to family slugs | COMPLETE — all referenced IDs mapped; annotation only |
+| Custody manifest | COMPLETE — 88 records, explicit unknown/not-retained states |
+| Two retained repository issuer PDFs represented | COMPLETE — manifest SHA copied, not re-hashed in this session |
+| Original source evidence ledger mutation | NONE — preserved unchanged |
+| Full structural/provenance/lineage reconciliation | PENDING |
+| Independent review | OUTSTANDING |
+| B2G-7.1 | IN PROGRESS — NOT SEALED |
+
+This is a first-pass deliverable only. Do not start B2G-7.2 extraction until 7.1 exit review and separate scope authorization. See Session 291.
+
 ## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
 
 **Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
