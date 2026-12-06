@@ -1586,3 +1586,15 @@ B2G-6.3 documentary policy is complete with qualifications. No host admission de
 - No Tier 2 runtime, scheduled execution, Actions, network capture or production allowlist authorized.
 
 Next: B2G-6.4 documentary independent corroboration/evidence model. B2F G-11 remains deferred/open/not sealed; M5 not accepted; separate M6 closed.
+
+
+## Session 265 — B2G-6.3 disposition and carry-forward (2026-12-06)
+
+B2G-6.3 documentary policy is complete with qualifications. No host admission decision was made and no allowlist/enforcement exists. The following remain open and must not be inferred resolved by policy text:
+- B2G5-B03 / secure transport: no connection-time DNS resolution/peer pinning, SSRF-safe HTTP transport, streaming/decompression limits or redirect enforcement.
+- B2G5-B04 / zero-cost capacity: owner account/workload headroom unknown.
+- B2G5-B02 / persistence: no live whole-batch atomicity or durable recovery.
+- B2G5-B06 / review/publication: no authenticated actors, durable audit/evidence or publication integration.
+- No Tier 2 runtime, scheduled execution, Actions, network capture or production allowlist authorized.
+
+Next: B2G-6.4 documentary independent corroboration/evidence model. B2F G-11 remains deferred/open/not sealed; M5 not accepted; separate M6 closed.
