@@ -1,3 +1,11 @@
+## Session 267 — B2G-6.5 threat model
+
+- Documentary artifact: `docs/b2g/B2G-6.5_THREAT_MODEL_AND_ABUSE_CASE_REVIEW_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-267-senior-B2G6-5-threat-model-and-abuse-case-review.md`.
+- Inputs reconciled: B2G-5.3 source transport threat model; B2G-6.2 inventory; B2G-6.3 host admission policy; B2G-6.4 evidence model.
+- Evidence type: authored threat register and proof requirements; no penetration/security tests, source fetch, network/DNS/HTTP/archive request or runtime evidence.
+- P0 residuals remain: production-safe transport, actual source identity/admission and durable authenticated review/publication.
+
 ## Session 266 — B2G-6.4 evidence model
 
 - Documentary artifact: `docs/b2g/B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`.
