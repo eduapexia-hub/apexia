@@ -66,3 +66,27 @@ No tests/builds, Actions, automated crawling, login/CAPTCHA bypass, runtime, DB/
 ## 7. Exact next action
 
 Continue within the approved candidate list. Prioritise first-party source recovery for WBMSC B4C-036–048, WBHRB GNM 7/2025 and other B4C-064 family splits, WBSSC Special Educator/NTS originating notices and the 2016 original, WBPSC detailed schemes/KPS, P&RD exact bulletin-host/district notices, and employer-specific co-operative routes. Preserve review-required/unverified states where issuer evidence is inaccessible. Once source work is complete, perform the bounded 35-family official-index completeness review, reconcile exact cycles separately from frameworks/eligibility/promotion/lineage, then prepare the reviewable denominator package. Do not seal 7.0 or start 7.1 prematurely.
+
+
+## 8. Publication and fetch-back verification addendum
+
+**Starting-SHA qualification:** Session 278's last verified branch HEAD was `45d3de59ce75116d5c62082fb94044d4c35d08b5`. This session confirmed the development branch name exists and fetched its files, but the available branch-search response did not expose a fresh branch commit SHA before edits. Therefore the Session 278 SHA is a prior checkpoint, not claimed as a fresh Session 279 starting HEAD.
+
+**Published commits (final commit per artifact):**
+- Evidence ledger: `34dc97a75b2bf0820aa757a0c6b671e651cf4b15`
+- Candidate adjudication overlay: `c6227b400163cd83e11d835949e6afe8faae2cde`
+- Session report initial publication/corrections: `36f80ceac6f757566edf30c89228d57291568905`, `03d9d46588ca0e3014b6db3a0de81b7f8ab068b0`, `1b17fb46ce306a48399991d35eea7cfc08b348aa`
+- Archive README index: `249756ca1b262887e849ced1bfcae30458c0be14`
+- CURRENT_STATE: `df466b45752a6bd644fee431383ccd0a30cfb210`
+- MASTER_ROADMAP: `fd6fbd2c872b4f0b1e60a15141ba69e684ae5722`
+- WORK_REGISTER: `de067ea85ead9379ee48536b0a2cafe3c0ae389f`
+- BLOCKERS: `9dfdf6068761293531324c2a1539394406efe167`
+- EVIDENCE_INDEX: `46875054dc5b1d5c1cab6e0998be4822a57bc59b`
+- SESSION_LOG final correction: `078ea75d0d13672c46dddedae467ed0cc6c02442`
+- ACCEPTANCE_GATES: `11673dac00fa753c45d457ba7a7b877b33d99775`
+
+Fetch-back confirmed the report, archive README, evidence ledger, overlay, CURRENT_STATE, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, BLOCKERS, ACCEPTANCE_GATES and MASTER_ROADMAP contain Session 279 updates. The WBMSC URL was reconciled to the exact frozen B4C-040 locator; no malformed locator is retained in the report/ledger/overlay.
+
+Live issue metadata for PR #15 reports `state=open`, `draft=true`, and `closed_at=null`. The branch search confirms `senior/b2g-1-data-foundation-2026-12-01` exists. No merge, close or other PR lifecycle action was performed.
+
+**Final publication commit for this report addendum:** to be recorded from the GitHub write response and verified by fetch-back immediately after publication.
