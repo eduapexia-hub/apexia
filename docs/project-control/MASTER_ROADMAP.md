@@ -1,3 +1,15 @@
+## Current checkpoint — Senior Session 273 (2026-12-06)
+
+- **B2G-7.0:** Session 273 completed a repository-only inventory of already-held syllabus/scheme evidence. Deliverable: `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`.
+- **Family/candidate disposition:** 21 families have at least one verified bounded recruitment candidate; 9 have review-required-only recruitment evidence; 3 have unresolved/unverified recruitment leads; 2 are represented only by eligibility-test candidates. All 35 have a historical candidate/lead, not proof of complete cycle coverage.
+- **Critical correction:** B4C-006 WBCS 2025 points to the April 2025 two-paper scheme cancelled by PSC Notice 1; Gazette 695 + PSC Notice 2 govern. Preserve row; publish append-only supersession adjudication.
+- **Held evidence:** retained issuer PDFs/extracted text are limited to WBCSC 27th SET 2025 (eligibility test) and WBSSC Rules 2025 (framework); detailed Misc 13/2024, Forest 2018 and Fire Operator 2018 are report-only historical inspections, raw PDFs not retained. Third-party copies remain qualified.
+- **Denominator:** not frozen. F1 topics 0/35; exam_cycles/exam_cycle_authority empty; 35 family source_url null. B4/R4 PARTIAL; B5/R5 OPEN; B2G-7.0 ENTRY GATE NOT MET.
+- **Next dependency:** B4C append-only adjudication overlay; route-type split; review 16 review-required and 9 unverified recruitment candidates; resolve employer/post/grade/class/branch/district and notice lineage; exact scheme-to-cycle mapping; then freeze inclusions/exclusions and stage/paper/subject/topic denominator. Only then author detailed B2G-7 plan.
+- **No acquisition:** external retrieval requires separate explicit owner approval. No network, Actions, runtime, DB, canonical mutation, secrets, deployment, billing or paid resources.
+- **Unchanged:** B2G-5 qualified offline-only seal; B2G-6 documentary strategy owner-approved with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; separate M6 closed/not eligible.
+
+
 ## Current checkpoint — Senior Session 272 (2026-12-06)
 
 - **B2G-7.0:** B4/R4 cycle-candidate consolidation produced 69 stable-ID rows from Sessions 100–120 (+ Session 95); 34 bounded claims verified, 26 review-required, 9 unverified. The 69-row register includes frameworks, lineage, draft and unresolved leads; it is not a cycle denominator. B4/R4 remains PARTIAL; B5/R5 OPEN; entry gate NOT MET.
