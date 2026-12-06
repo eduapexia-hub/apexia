@@ -1,6 +1,6 @@
 ## Senior Session 258 — B2G-5.6 revision identity consistency (2026-12-06)
 
-The initial and proposed correction revisions in the offline human-review lifecycle now use the same canonical lowercase SHA-256 contract as capture, snapshot and batch hashes. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS, 77/77 Python tests and configured integration/regression gates PASS. Generated-output/current branch head `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
+The initial and proposed correction revisions in the offline human-review lifecycle now use the same canonical lowercase SHA-256 contract as capture, snapshot and batch hashes. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS, 77/77 Python tests and configured integration/regression gates PASS. Generated-output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
 
 B2G-5 remains IN PROGRESS / OFFLINE-ONLY / NOT SEALED. 5.1 scope reconciliation, 5.3 real transport safety, 5.5 database atomicity/durable recovery, 5.7 account-specific free-tier headroom and 5.8 broader integration/owner acceptance remain open. No live runtime or infrastructure is authorized. B2F G-11 remains deferred; M5 is not accepted; B2G-6/M6 have not started.
 
