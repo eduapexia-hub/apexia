@@ -81,3 +81,21 @@ Continue only the remaining approved candidate IDs and issuer domains with minim
 ## 7. Repository publication
 
 This report and the append-only evidence/adjudication updates are published on the existing PR branch. Project-control records and the session archive index are synchronized. Final branch SHA and fetch-back verification are recorded in the Session 278 handover addendum after all writes.
+
+
+## 8. Final publication and fetch-back addendum
+
+- Starting PR head verified: `fdeff395bdb5261d1f58d0a715d8aaa1c6c968e9`.
+- Evidence ledger commit: `971e37dd85adb346b2ca285faa78c5aab4366913`.
+- Append-only candidate overlay commit: `7ac637c3e87b31c746a2eb8417f45a48cd85ac98`.
+- Session report initial publication: `43edbbccdfaae5e7d95824f078f585396770c315`.
+- Archive README: `e93474e8555b895c78b13df12857c8dcbb8ef9d1`.
+- CURRENT_STATE: `80299b1bb3dd7d1117074808246dab8d2f1d8f22`.
+- EVIDENCE_INDEX: `22061d2534b3bb31aedf175faadc79f3f60ca21d`.
+- SESSION_LOG: `a4e89084997c29ab7409d4176bfafbeba6aaa116`.
+- BLOCKERS: `81d9255ddf91f1b6d698ecfe44b71fbd09a5d3bb`.
+- ACCEPTANCE_GATES: `a794b6e6d43f4e968ca2585f05e377ac7528df4d`.
+- MASTER_ROADMAP: `a27418fd80402ddf3adf03efc7d9a4661a9d987e`.
+- WORK_REGISTER: `9de4627dc86dc9746bdbb7b339ee86e5d68df63a`.
+
+Live PR metadata immediately before this addendum reported head `9de4627dc86dc9746bdbb7b339ee86e5d68df63a`, state `open`, draft `true`; no merge or closure action was taken. This addendum is the final archival write; its resulting commit is the ending branch SHA. The report and all updated control artifacts are fetched back in the final verification pass.
