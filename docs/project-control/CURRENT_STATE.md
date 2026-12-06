@@ -1,3 +1,13 @@
+## Senior Session 258 — B2G-5.6 canonical review revision hash hardening (2026-12-06)
+
+The review lifecycle now requires canonical lowercase 64-hex SHA-256 for both initial published revisions and proposed corrections. Adversarial fixtures cover short, overlong, uppercase, whitespace-padded and non-hex values; deterministic digests cover valid paths. Implementation `a2c16ce67d68f75828afdd208080887404c591fa`; exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`.
+
+GitHub Actions run **47632844948 / run 111 SUCCESS** on that exact SHA: **77/77 B2G-5 Python tests**, syntax and configured B2G-4.6 acceptance/regression checks PASS; 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links with zero broken/missing; ten frozen snapshot artifact hashes unchanged. Generated Life output commit/current branch head: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`. Artifact `15980696126`, SHA-256 `a0085866cdc036e105e98f7e2f401bcbbafc73e0a51f1bdf79e608d86b467e1a`.
+
+Run 109 (47629021062) had passed 76 tests but failed only at its generated-output push because it checked out an older branch commit. Run 111 is the exact-head successful validation. See Session 258 report.
+
+B2G-5 remains **IN PROGRESS / OFFLINE-ONLY / NOT SEALED**. 5.1 scope conflict (B2G-0 Worker/Cron vs M5 v2 M6/M7 boundary) remains unresolved; 5.3 is not production-safe; 5.5 whole-batch database atomicity/durable recovery are unproven; 5.7 account/workload headroom is not established; 5.8 broader integration and owner acceptance remain open. No network polling, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid service or merge. B2G-4 remains owner-accepted/sealed with qualifications; B2F G-11 deferred; M5 not accepted; B2G-6/M6 not started.
+
 ## Session 257 — capture response hash contract hardening (2026-12-06)
 
 Candidate `b673766edd51b823ceeba2acb3dfd2a288bdfbab`; implementation `1f96b99cd31a9735c6672fb826245fd67f07b402`. Public capture_identity now requires response_hash to be canonical lowercase 64-hex SHA-256, consistent with existing source_capture record adapter. Tests use real deterministic digest fixtures and reject malformed strings. Actions run 47629021062 (run 109) pending at report time. Report: `docs/project-control/session-reports/SESSION-2026-12-06-257-senior-B2G5-capture-response-hash-hardening.md`.
