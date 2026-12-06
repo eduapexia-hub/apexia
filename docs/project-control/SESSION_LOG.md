@@ -1943,3 +1943,13 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Final report commit: 81662d1cb7080322a5dccc522812cc87aab5fbc2; archive README index commit: 1eed136e583c6b48372c3c6231c023c16c705d06.
 - Final current development branch head is pending the last session-log verification commit; PR #15 OPEN/DRAFT/UNMERGED; base senior/b2g-0-blueprint-reconciliation-2026-12-01; head branch senior/b2g-1-data-foundation-2026-12-01.
 - 7.2 remains IN PROGRESS / NOT SEALED; external source acquisition pending exact owner approval. No source acquisition, canonical mutation, DB/app/runtime/Actions/deployment/billing/merge occurred. No main write or deletion of accidental Session 293 report.
+
+
+### Session 298 — B2G-7.2-D owner-approved 17-group issuer-source inspection (2026-12-07)
+
+- Owner approved exact Session 297 17-group manual/read-only/$0 source proposal. Verified baseline branch senior/b2g-1-data-foundation-2026-12-01 at 3daa8a1c0b9f3214d4f7c053517accbca28c3d0e; PR #15 remains OPEN/DRAFT/UNMERGED.
+- Inspected official issuer indexes/portals and exact known locators only. Outcomes recorded for ACQ-01..17. WBPSC detailed 2024 schemes and KPS not located in this pass; WBSSC originating docs/schemes incomplete; City Civil Court exam notice 12397 text-inspected but main ad not re-acquired; Bankura and Purba Medinipur official indexes list notices but no original bytes retained; HRB GNM ad ID corroborated by prior official downstream memo but syllabus copies remain discovery-only; Pharmacist and unresolved HRB leads not located; WBMSC root blocked; P&RD target not on first inspected page and Azure Blob issuer control unverified; seven no-overlay residual candidates remain unadjudicated.
+- No new original source bytes retained; no new page count, MIME, size or SHA-256 claims; no page-level syllabus extraction. B2G-7.2-D bounded inspection complete with qualifications; custody/extraction partial/open; 7.2 overall IN PROGRESS / NOT SEALED; 7.2-E QA/residual next.
+- Deliverables and commits: source register 797b1af4da7da54fc352a3562784ffab8192f2f8; acquisition attempt report 69a1cc579b13a967cf75eb3ccde5105f5f706815; session report 83a1ecee674285cb1128b36748e3d188c6abedbc. No code/runtime tests applicable; structural CSV QA deferred to 7.2-E.
+- No broad crawl, adjacent source search, repeated retry, login/anti-bot bypass, account, credential, paid resource, automation, canonical data/schema, DB, app, runtime, Actions, deployment, billing, main write, merge or PR lifecycle action. Cycle/syllabus denominators NOT FROZEN; independent review outstanding; M5 NOT ACCEPTED; M6 GATED; B2-F G-11 DEFERRED.
+- Next: 7.2-E senior QA/residual report; do not expand source acquisition absent a new exact scope decision.
