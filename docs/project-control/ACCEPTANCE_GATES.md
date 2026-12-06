@@ -1182,3 +1182,21 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 | Independent review | NOT AVAILABLE |
 
 Policy: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. No actual host is admitted. Next B2G-6.4; B2G-6 overall remains in progress and M5 remains not accepted.
+
+
+## B2G-6.3 — Session 265
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY POLICY ONLY.**
+
+| Requirement | Result |
+|---|---|
+| Official ownership and delegation evidence contract | DOCUMENTED; no live host reviewed |
+| Exact host/subdomain/shared tenant/vendor boundaries | DOCUMENTED |
+| URL scheme/origin/port/IDNA/path normalization and rejection | DOCUMENTED; implementation not tested |
+| Redirect and alias policy | DOCUMENTED; no redirect followed |
+| Expiry, review, suspension and revocation | DOCUMENTED; no live registry |
+| Fail-closed decision algorithm and adversarial matrix | DOCUMENTED; tests NOT RUN |
+| Production allowlist / DNS / HTTP enforcement | NOT CREATED / NOT AUTHORIZED |
+| Independent review | NOT AVAILABLE |
+
+Policy: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. No actual host is admitted. Next B2G-6.4; B2G-6 overall remains in progress and M5 remains not accepted.
