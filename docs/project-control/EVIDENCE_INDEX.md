@@ -1581,3 +1581,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Qualification: documentary policy only; B2G5-B03 transport and B2G5-B04 account capacity remain open/unknown.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md`.
 - Next: B2G-6.4 independent corroboration/evidence model.
+
+## Senior Session 271 — B2G-7.0 readiness and source-lead scope triage (2026-12-06)
+
+- `docs/project-control/evidence/research-recovery-20261124/03_official_additions_and_syllabus/public_syllabus_sources_2026-11-24.csv` — original 21-row B5 discovery lead CSV; blob SHA-1 `10fa57a99d4c848bc3882f5931a0036947b1cc12`. No linked source page/PDF fetched in Session 271.
+- `public/data/jobs/exams.json` — 35 family-level exam records; blob SHA-1 `5bf9c33877578fe0a68d1574d2ffad488296071b`; not a cycle denominator.
+- `docs/b2g/B2G-7.0_SOURCE_LEAD_SCOPE_DISPOSITION_2026-12-06.csv` — derived 21-row metadata-only triage with stable B5L IDs; no currentness or cycle mapping claim.
+- `docs/b2g/B2G-7.0_READINESS_AND_SCOPE_RECONCILIATION_2026-12-06.md` — denominator, lead-scope and 7.0 blocker analysis.
+- `docs/project-control/session-reports/SESSION-2026-12-06-271-senior-B2G7-0-readiness-scope-reconciliation.md` — full session record.
