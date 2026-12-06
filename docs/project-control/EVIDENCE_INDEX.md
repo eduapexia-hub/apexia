@@ -1,3 +1,10 @@
+## Senior Session 291 — B2G-7.1 normalized source register and custody manifest (2026-12-07)
+
+- `docs/b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv` — 88 normalized source observations/assets: 51 nonblank rows from the existing evidence ledger (50 valid + one derived-view structural repair), 35 family-index observations and two retained repository issuer-document assets. Candidate IDs map to the existing 35 family slugs. No source content was externally fetched.
+- `docs/b2g/B2G-7.1_SOURCE_CUSTODY_MANIFEST_2026-12-07.csv` — corresponding 88 custody records; differentiates custody attempts, index-only observations, third-party discovery, no-byte states and repository-retained files. Existing PDF hashes are copied from the tracked checksum manifest and explicitly marked not re-hashed in Session 291.
+- Structural finding: original `B2G-7.0_SESSION277_PRIMARY_SOURCE_EVIDENCE_LEDGER_2026-12-06.csv` has 51 nonblank rows, 50 matching its 14-column header, one malformed P&RD Gazette row due to an unquoted comma in the title, plus six blank lines. The 35-row official-index matrix is structurally valid (12 columns throughout). Original sources remain unchanged.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md`.
+
 ## Session 290 — B2G-7.0 qualified closure and 7.1 start (2026-12-07)
 
 - Decision: `docs/project-control/DECISIONS.md` — D-B2G-022, owner-directed qualified close of B2G-7.0 and start of B2G-7.1 source-register/custody work.
