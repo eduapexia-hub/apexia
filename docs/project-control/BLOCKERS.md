@@ -1,3 +1,7 @@
+## Session 269 — B2G-6.7 decision boundary (2026-12-06)
+
+Recommended current posture is manual owner-reviewed evidence intake with static versioned evidence packages, only where acquisition is separately approved. No scheduled/on-demand network capture, Actions, Worker/Cron, DB persistence or automatic publication is authorized. Owner design acceptance remains pending. Runtime remains blocked by P0 transport/source admission/durable review-publication gaps and unknown account headroom; M5 remains NOT ACCEPTED and separate M6 closed.
+
 ## Session 268 — B2G-6.6 feasibility boundary (2026-12-06)
 
 The offline model is complete, but $0 feasibility remains NOT ESTABLISHED. No approved pollable source-route denominator, per-source cadence/pagination/detail fan-out, measured payload/CPU, retention, DB/audit growth, reviewer load or owner-account quota headroom is known. Published quota ceilings are not available headroom; GitHub Actions remains prohibited for Tier 2. Any future runtime option is blocked pending separate owner scope approval and all P0 transport/source-admission/persistence/review gates. No account access, provisioning, payment method, billing, Actions, network or runtime action occurred.
