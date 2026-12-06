@@ -1,3 +1,7 @@
+## B2G-7.0 — Session 272 family crosswalk
+
+- `docs/b2g/B2G-7.0_FAMILY_TO_CYCLE_CANDIDATE_CROSSWALK_2026-12-06.csv` — exact 35 family slugs from `public/data/jobs/exams.json` cross-referenced to B4C candidate IDs. 35/35 have at least one historical candidate/lead row; 24 have a bounded verified cycle claim, 9 review-required-only, 2 unresolved-family-lead-only. This is not proof of full family-cycle completeness or a frozen denominator. All 35 family-level `source_url` values remain null in the fetched snapshot.
+
 ## B2G-7.0 — Session 272 B4/R4 cycle-candidate consolidation (2026-12-06)
 
 - `docs/b2g/B2G-7.0_CYCLE_CANDIDATE_INVENTORY_SESSIONS100-120_2026-12-06.csv` — 69 stable-ID candidates B4C-001…B4C-069 synthesized from repository reports Sessions 100–120 plus Session 95 citation. Rows preserve family, candidate type, employer/post scope, reported body, historical source locator, evidence grade/status, bounded finding, gap and session provenance. Not a frozen denominator.
