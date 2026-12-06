@@ -1,3 +1,11 @@
+## Session 286 update — B2G7-0-SOURCE-01 / WBMSC B4C-036–048 (2026-12-07)
+
+**Status OPEN / BLOCKED ON ACCESSIBLE ISSUER EVIDENCE.** Within the exact Session 276-approved scope, the WBMSC issuer root (`mscwb.org` / `www.mscwb.org`) and frozen B4C-040 direct download locator remained inaccessible to the available reader. Exact-identifier searches scoped to the issuer domain and WBMSC application/document host returned no matching first-party originals. Search results from third-party hosts remain discovery-only and cannot upgrade candidate evidence. No original bytes/hash or source custody metadata was obtained; no candidate status or denominator changed.
+
+B4C-036–048 remain unresolved/review-required at the same statuses in the base inventory and append-only overlay. Do not substitute third-party copies or infer syllabus/scheme. Revisit only if an accessible official issuer route, issuer-controlled document endpoint or owner-provided original becomes available. B2G-7.0 entry gate remains NOT MET; 35-family index review and independent cycle/stage/paper/subject/topic denominator remain outstanding.
+
+Full report: `docs/project-control/session-reports/SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md`.
+
 ## Session 285 update — B2G7-0-SOURCE-01 (2026-12-07)
 
 **Status OPEN / IN PROGRESS — official GNM downstream corroboration and issuer-domain correction only.** Verified WBHRB issuer portal is `https://www.hrb.wb.gov.in/`; its homepage identifies the Board and labels itself “Only Official Website”. Session 279's attribution of `wbhealthprotal.org` as the official HRB archive/homepage is not substantiated and is corrected append-only; do not rely on that archive as primary evidence unless independently authenticated. B4C-063 Pharmacist 10/2023 original ad/scheme was not recovered from the verified portal and remains REVIEW_REQUIRED. B4C-062 GNM 7/2025 now has official downstream Memo 278 evidence confirming ad identity/date, CBT dates and scorecard fields, but the original ad/full scheme/syllabus remains unresolved; B4C-062 remains REVIEW_REQUIRED. B4C-064 official portal index confirms multiple medical recruitment routes but does not resolve the family lead.
