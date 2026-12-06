@@ -1,3 +1,26 @@
+## Session 260 — owner-approved B2G-5 qualified seal (2026-12-06)
+
+**Owner decision:** Option A approved; D-B2G-019 recorded. B2G-5 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** for offline-only contracts, prototypes, tests and feasibility documentation. Scheduled Worker/Cron/network runtime is explicitly excluded and remains under the M5 v2 M6/M7 boundary.
+
+| ID | Final disposition |
+|---|---|
+| 5.1 Scope/source inventory/architecture | **CLOSED — OWNER-APPROVED OFFLINE-ONLY BOUNDARY** |
+| 5.2 Identity/provenance/completeness | **PASS — OFFLINE CONTRACT** |
+| 5.3 Secure source transport | **QUALIFIED — POLICY/THREAT MODEL ONLY; NOT PRODUCTION SAFE** |
+| 5.4 Snapshot diff/candidate events | **PASS — OFFLINE CONTRACT** |
+| 5.5 Batch manifest/idempotency/recovery | **QUALIFIED — OFFLINE MODEL; LIVE DB ATOMICITY/RECOVERY UNPROVEN** |
+| 5.6 Review/correction/publication lifecycle | **QUALIFIED — OFFLINE MODEL; AUTH/DURABLE AUDIT/PUBLISH INTEGRATION ABSENT** |
+| 5.7 Security/zero-cost feasibility | **QUALIFIED — PUBLISHED LIMITS MATRIX; ACCOUNT/WORKLOAD HEADROOM NOT ESTABLISHED** |
+| 5.8 End-to-end integration/exact-head acceptance | **OWNER-ACCEPTED — SEALED WITH QUALIFICATIONS** |
+
+Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests and configured full acceptance workflow PASS. Fourteen commits after tested candidate reviewed; only project-control/docs and three expected generated Life outputs changed; no application source, canonical data or frozen snapshot input changed. See Session 260 report and D-B2G-019.
+
+Carry-forward qualifications: no production-safe transport; no live whole-batch DB atomicity/durable recovery; no actor authentication/durable audit/publication integration; account/workload headroom unverified; no scheduled runtime; no independent senior reviewer. No qualification is waived as a fact.
+
+**Next:** B2G-6 Watchdog Tier 2 — walled-host and corroboration strategy (distinct from M6). Read-only inventory/design only; GitHub Actions remains prohibited unless the owner separately changes the budget stop. M5 remains NOT ACCEPTED; separate M6 remains CLOSED until explicit M5 owner acceptance. B2F G-11 remains deferred.
+
+---
+
 ## Session 259 — latest exact-head sub-milestone status (2026-12-06)
 
 Latest exact candidate `21ec9003344850449e4404916c446fd9609caae4`; GitHub Actions run 47633450799 / run 112 **SUCCESS**; 77/77 B2G-5 offline Python tests and configured full acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179 (SHA-256 `f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a`).
