@@ -61,3 +61,16 @@ This session performed repository/API document reads and candidate classificatio
 ## 7. Exact next action
 
 Obtain the owner's explicit decision on the exact one-time, manual, read-only source-acquisition scope in docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md. Until that decision is recorded, do not open external URLs or retrieve documents. If approved, execute only the named issuer-source batches, preserve source bytes/provenance, append adjudications, then perform the separately bounded 35-family official-index completeness review before deriving the denominator.
+
+
+## 8. Publication verification addendum
+
+The following GitHub writes succeeded on the development branch:
+
+- Source-acquisition request: create commit 439b3e87cc07466de253fe9cbdc59bd0ac41924b; fetched-back blob b31651e13641acf5d3b70b5e14da0615d0a08f58.
+- Session 276 report initial publication: create commit 85efc18661b148ed0d7c311be1f845c1f6296de6; fetched-back blob 0bcab2d2d1324857882ba1695268efffffb9fe6f.
+- Project-control sync commits, in order: README 3691e64971e581d57b1b3a6fc11e15fe09048ebf; CURRENT_STATE 5fbca66471e8ce5e923d65859d2253bf0e3780df; MASTER_ROADMAP 73a7d8e25e049d7e58a2403f220293848ae947de; WORK_REGISTER c07d99fc4eb84c6bfbbf93636d825e56f0303167; ACCEPTANCE_GATES 64b4ffe0ab0b5af1cb4791d5c2a01ef7bb6a4795; BLOCKERS 017588190ddf95083652160b7f9414ab43d7a0ae; EVIDENCE_INDEX 0c51b786971b1c46bb7761f49f1a8f63ed7bb1db; SESSION_LOG c460cb534c17d0f65fc6b98b1c848b3bfd58a8ff; session archive README c6af99c8624096c701e617270b736781bec38344.
+- All nine control files, the request and this report were fetched back from the development branch after publication. The PR was re-queried at control-sync head c6af99c8624096c701e617270b736781bec38344 and remained OPEN / DRAFT / UNMERGED, based on senior/b2g-0-blueprint-reconciliation-2026-12-01.
+- The control-sync ending SHA before this final report archival addendum was c6af99c8624096c701e617270b736781bec38344. The report addendum is committed as the final archival write; its resulting commit/PR head is verified separately after this update.
+
+No merge, deployment, source acquisition or production change occurred.
