@@ -1,3 +1,11 @@
+## Session 268 — B2G-6.6 workload and $0 feasibility model
+
+- Documentary artifact: `docs/b2g/B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md`.
+- Baseline reused: `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md` (official quota references last checked 2026-12-06; not re-fetched in Session 268).
+- Evidence type: offline formula/sensitivity model; all numerical examples are explicitly hypothetical, not forecasts.
+- Actual approved source denominator, request fan-out, response bytes, CPU, storage growth, reviewer load and owner account headroom remain UNKNOWN. No account or runtime checks performed.
+
 ## Session 267 — B2G-6.5 threat model
 
 - Documentary artifact: `docs/b2g/B2G-6.5_THREAT_MODEL_AND_ABUSE_CASE_REVIEW_2026-12-06.md`.
