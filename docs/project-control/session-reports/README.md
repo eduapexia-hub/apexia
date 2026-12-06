@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 272)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-272-senior-B2G7-0-cycle-candidate-consolidation.md](SESSION-2026-12-06-272-senior-B2G7-0-cycle-candidate-consolidation.md) | Sole Senior — B4/R4 cycle-candidate consolidation for B2G-7.0 | Creates 69-row stable-ID candidate inventory from Sessions 100–120 (+ Session 95 citation), distinguishing verified bounded claims, review-required items, frameworks, indicative notices, lineage, draft and unresolved leads. Not a frozen cycle denominator; B4/R4 partial, B5/R5 open; no source acquisition/runtime. |
+
 ## New report — 2026-12-06 (Session 271)
 
 | Report | Agent / task | Summary |
