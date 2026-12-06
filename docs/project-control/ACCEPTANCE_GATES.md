@@ -1155,3 +1155,7 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 | 7.0 B2G-7 entry readiness | NOT STARTED | Syllabus denominator, 21 source leads, exam/cycle/stage coverage schema and evidence protocol; no content capture |
 
 Detailed criteria in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. This is a roadmap only; no execution/runtime/Actions/network/DB/secrets/deployment/billing authorization.
+
+## B2G-6.1 — bootstrap/scope/control reconciliation (Session 263)
+
+**Status: COMPLETE — documentation/control evidence only.** Live repo, continuation branch, PR #15 OPEN/DRAFT/UNMERGED and bootstrap head a678482ddafd2edcde0732f79337801f54e0340b were verified. Latest owner-approved D-B2G-019 / Session 260 confirms B2G-5 qualified seal for offline-only scope; carry-forward limits remain. B2G-6 is distinct from M6. M5 remains NOT ACCEPTED; B2F G-11 DEFERRED/OPEN/NOT SEALED; separate M6 CLOSED. Next gate 6.2 is read-only inventory. No runtime or infrastructure authority. See Session 263.
