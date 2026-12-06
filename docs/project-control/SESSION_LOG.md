@@ -1,3 +1,14 @@
+## Senior Session 286 — B2G-7.0 WBMSC primary-source recovery attempt (2026-12-07)
+
+- Starting branch HEAD: `3ccfe170646218e8722e438422039c8cd63c0445`; compared to the named development branch, GitHub reported identical (0 ahead / 0 behind).
+- Continued only the Session 276-approved exact 29-candidate source scope; prioritised B4C-036–048.
+- WBMSC issuer root and frozen B4C-040 direct locator remained inaccessible to the available reader. Exact searches scoped to `mscwb.org` and `mscwbonline.applythrunet.co.in/ApplicationDoc` returned no matching first-party documents. Third-party mirrors remain discovery-only.
+- No new primary evidence, ledger/adjudication changes, base inventory/crosswalk changes, canonical mutation or denominator change. No raw bytes/hash claimed.
+- No tests/builds/Actions/runtime/DB/schema/secrets/account/deployment/billing/paid services/merge/PR closure.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review NOT PERFORMED; denominator NOT FROZEN; independent review outstanding.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md`.
+- Report publication commit: `cde11a4ee15aced322dc0b4feb30564408545ff7`; fetch-back and final branch-head verification to follow.
+
 ## Session 285 correction — WBHRB issuer-domain attribution (2026-12-07)
 
 - Corrected Session 279's unsubstantiated attribution of `wbhealthprotal.org` as the official HRB archive/homepage. Verified issuer portal: `https://www.hrb.wb.gov.in/`, which identifies WBHRB and states “Only Official Website”. Do not use the old archive as primary evidence absent independent authentication; this is not an assertion of maliciousness.
