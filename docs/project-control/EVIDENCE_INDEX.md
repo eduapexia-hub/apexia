@@ -1,3 +1,8 @@
+## B2G-7.0 — Session 273 candidate source adjudication overlay
+
+- `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv` — append-only nine-group locator/lineage adjudication: B4C-006 WBCS 2025 cancelled scheme, B4C-016 separate scheme PDF, KMC SAE three-branch shared PDF, shared WBSSC/P&RD/co-operative/WBMSC/court portals, framework vs cycle and unresolved lead distinctions. No base candidate row rewritten.
+- GitHub publication commit: `8b30271bc2a221daf22f95a0bba46084eb86ca44`.
+
 ## B2G-7.0 — Session 273 existing syllabus/scheme evidence inventory
 
 - `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md` — repository-only inventory of source bytes/extracted text, report-only historical primary-source inspections, provenance-qualified third-party copies, frameworks/deferred-syllabus notices, academic B5 leads and editorial learning assets. Includes candidate/family population counts, WBCS 2025 cancelled-source discrepancy and denominator decision.
