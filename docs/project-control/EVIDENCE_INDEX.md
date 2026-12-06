@@ -1,3 +1,14 @@
+## Session 260 — Owner approval and B2G-5 qualified seal (2026-12-06)
+
+- Owner approved Option A; decision D-B2G-019 recorded.
+- B2G-5: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS for offline-only scope.
+- B2G-5.1 closed with offline-only boundary; 5.2/5.4 PASS offline; 5.3/5.5/5.6/5.7 qualifications retained; 5.8 owner-accepted qualified seal.
+- Exact tested candidate 21ec9003344850449e4404916c446fd9609caae4; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests and configured full acceptance PASS.
+- Generated output e392d16c78b32fd992b85df31c332db44a3fb42c; artifact 15981016179; SHA-256 f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a.
+- Fourteen commits after tested candidate reviewed; only control/docs and three expected generated Life outputs changed; no application source/canonical/frozen inputs changed.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-260-owner-approval-b2g5-offline-qualified-seal-and-b2g6-handover.md`.
+- Next: B2G-6 walled-host/corroboration strategy, read-only only; Actions prohibited absent separate owner approval. B2G-6 is distinct from M6. M5 not accepted; M6 closed; B2F G-11 deferred.
+
 ## Session 259 — correction-review state-preservation test (2026-12-06)
 
 - Exact candidate: `21ec9003344850449e4404916c446fd9609caae4`.
