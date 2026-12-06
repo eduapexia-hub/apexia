@@ -1,3 +1,11 @@
+## Senior Session 283 — WBSSC Special Educator downstream evidence (2026-12-07)
+
+- Official WBSSC Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026, page 1, cites originating 1st SLST(SPL EDU) 2025 Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025 and applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Special_Education_Teacher_2_November_2026.pdf
+- Official WBSSC candidate portal lists Special Educator and NTS as distinct tracks: https://www.westbengalssc.com/otrgrpcd/recruitment/
+- Official WBPSC MVI Technical Indicative Advertisement 18/2024, dated 31.12.2024, confirms post/department identity and explicitly defers detailed information: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement
+- Official Co-operative Societies Rules 2011, Rule 105 (PDF p.40), supports society-specific recruitment and selection processes: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf
+- Evidence ledger appended S283-WBSSC-SPL-EDU-DOWNSTREAM-001; overlay appended B4C-028. No raw bytes/hash claimed; original notice/scheme remain open.
+
 ## Senior Session 280 — B2G-7.0 WBSSC official cross-reference (2026-12-07)
 
 - SESSION-2026-12-07-280-senior-B2G7-0-WBSSC-NTS-official-cross-reference.md — Commission-hosted WBSSC NTS Clerk preliminary interview notice, Memo 2037/7052/CSSC/ESTT/2026 dated 05.11.2026, explicitly cites originating Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_CLERK_1stSLSTNTS2025_05_Nov_2026merged.pdf
