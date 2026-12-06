@@ -1594,3 +1594,7 @@ Exact candidate `88deeb2111ca65832f079fe5b2693c0550307f91`; Actions run `4762729
 ## Senior Session 262 — B2G-6 submilestone decomposition and B2G-7 readiness (2026-12-06)
 
 Owner-requested B2G-6 gates 6.1–6.8 and B2G-7 readiness gate 7.0 recorded in `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`; existing B2G-6 handover, M5→M6 blueprint, master roadmap, current state and README synchronized. Work register, blockers, acceptance gates and evidence index updated. No execution beyond documentation/control sync; all gates NOT STARTED. Immediate next task 6.1, then read-only 6.2. M5 remains not accepted; B2F G-11 deferred; M6 closed. No runtime/Actions/network/DB/secrets/deployment/billing/production action.
+
+## Senior Session 263 — B2G-6.1 bootstrap and scope reconciliation (2026-12-06)
+
+Live repo/PR #15/branch/control records reconciled; bootstrap PR head a678482ddafd2edcde0732f79337801f54e0340b, OPEN/DRAFT/UNMERGED. B2G-5 owner-accepted qualified seal confirmed; offline-only boundary and carry-forward limitations preserved. B2G-6.1 COMPLETE (control/scope reconciliation only); B2G-6.2 read-only capability/evidence inventory next. No runtime, Actions, network, DB, secrets, deployment, billing, canonical data or merge action. Report: session-reports/SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md.
