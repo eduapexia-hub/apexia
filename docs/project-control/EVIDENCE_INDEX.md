@@ -1,3 +1,12 @@
+## Senior Session 285 — WBHRB primary portal and GNM downstream verification (2026-12-07)
+
+- Official issuer portal: https://www.hrb.wb.gov.in/ — identifies the West Bengal Health Recruitment Board and states “Only Official Website”. Do not confuse with `wbhrb.in` (redirects to a general information site) or rely on `wbhealthprotal.org` as issuer-hosted evidence without independent authentication.
+- B4C-062: official Memo 278/HFW-53024/8/2025-SECY(HRB)(HFW)-Dept. of H&FW-Part (2), 16.02.2026, confirms Advertisement R/Staff Nurses, Gr. II/GNM/7/2025 dated 07.08.2025, CBT on 31.12.2025 and 01.01.2026, and scorecard fields: https://www.hrb.wb.gov.in/uploads/notices/notice_6992bf38772f5.pdf. Downstream evidence only; original ad/full scheme/syllabus remain open. B4C-062 stays REVIEW_REQUIRED.
+- B4C-064: official HRB portal index shows multiple post-specific medical/health routes; does not resolve all family leads. Remains unresolved.
+- B4C-063: Pharmacist Grade III 10/2023 original and scheme not recovered from verified issuer portal. Session 279's `wbhealthprotal.org` archive attribution is corrected as unsubstantiated; see append-only S285-WBHRB-003 and overlay correction. B4C-063 remains REVIEW_REQUIRED.
+- Evidence ledger: S285-WBHRB-001/002/003. Candidate overlay: B4C-062 downstream corroboration and B4C-063 issuer-domain attribution correction. No raw bytes/hash/custody manifest claimed.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-07-285-senior-B2G7-0-WBHRB-primary-portal-and-GNM-downstream-verification.md`.
+
 ## Senior Session 283 — WBSSC Special Educator downstream evidence (2026-12-07)
 
 - Official WBSSC Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026, page 1, cites originating 1st SLST(SPL EDU) 2025 Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025 and applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Special_Education_Teacher_2_November_2026.pdf
