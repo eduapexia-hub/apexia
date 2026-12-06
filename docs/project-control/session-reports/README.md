@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 278)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-278-senior-B2G7-0-primary-source-acquisition-continuation.md](SESSION-2026-12-07-278-senior-B2G7-0-primary-source-acquisition-continuation.md) | Sole Senior — approved B2G-7.0 primary-source acquisition continuation | Adds two exact district-judgeship recruitment notifications (Bankura 2024 and Purba Medinipur 2025), official WBSSC 3rd RLST NT 2016 downstream evidence and official co-operative recruitment framework evidence. Appends four evidence rows and one bounded court-cycle adjudication; raw bytes/hashes remain unavailable and 7.0 entry gate remains unmet. |
+
+
+
 ## New report — 2026-12-06 (Session 277)
 | Report | Agent / task | Summary |
 |---|---|---|
