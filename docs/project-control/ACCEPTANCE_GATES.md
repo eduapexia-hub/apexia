@@ -1,3 +1,13 @@
+## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
+
+**Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
+
+**Disposition:** B2G-7.0 **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT**. This closes the readiness/triage phase; it does not claim that recruitment-cycle or syllabus denominators are frozen, that family completeness is certified, or that M5 gates pass. The 69-row B4C register remains a candidate/lead inventory, not a verified cycle denominator. Session 289's 35-family review remains 21 matches, 9 partial and 5 blocked. B4/R4 PARTIAL; B5/R5 OPEN; independent review outstanding; source-byte custody incomplete.
+
+**B2G-7.1:** OPEN / IN PROGRESS, limited to source-register normalization and evidence-custody reconciliation. Bulk syllabus extraction (7.2), canonical hierarchy/schema (7.3), coverage denominator freeze (7.4), learning-engine handoff (7.5), independent QA (7.6) and final package (7.7) remain gated by their own contracts. No canonical data, DB, runtime, Actions, deployment, billing, PR lifecycle, M5 or M6 changes.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md`.
+
 ## Senior Session 289 — B2G-7.0 35-family official-index review (2026-12-07)
 
 **Disposition: BOUNDED INDEX-REVIEW DELIVERABLE PUBLISHED; B2G-7.0 ENTRY GATE NOT MET.** All 35 exact family slugs received an explicit documented disposition: 21 REVIEWED_MATCHES_FOUND, 9 REVIEWED_PARTIAL, 5 BLOCKED_ISSUER_INDEX (WBMSC). The review pass is complete as a deliverable, but no family/cycle completeness certification is made. New family leads require B4C reconciliation before they can enter the recruitment-cycle denominator. No base inventory/crosswalk/canonical data changed.
@@ -1366,3 +1376,23 @@ The WBMSC copies located for B4C-040/047/048 are third-party-hosted issuer-autho
 ## B2G-7.0 — Session 282 qualification update
 
 Official WBHRB Memo 278 provides downstream primary evidence for B4C-062: Advertisement 7/2025 identity, CBT occurrence on 31.12.2025 and 01.01.2026, and scorecard fields. This is not the original advertisement or complete scheme/syllabus. B4C-062 remains REVIEW_REQUIRED; one GNM recruitment cycle is supported, but no complete stage/paper/subject/topic denominator can be frozen. B2G-7.0 entry gate remains NOT MET; 35-family official-index review and independent denominator reconciliation remain OPEN; B2G-7.1 gated.
+
+
+### Qualified 7.0 exit conditions recorded by D-B2G-022
+
+| Item | Final 7.0 disposition |
+|---|---|
+| 69-row B4C candidate/lead inventory | PRESENT; not a cycle denominator |
+| Append-only source adjudication/evidence work | PRESENT WITH OPEN RESIDUALS |
+| 35-family index review | COMPLETE AS DELIVERABLE: 21 match / 9 partial / 5 blocked |
+| Recruitment-cycle denominator | NOT FROZEN |
+| Stage/paper/component/subject/topic denominator | NOT FROZEN |
+| B4/R4 | PARTIAL |
+| B5/R5 | OPEN |
+| Source-byte custody | INCOMPLETE / QUALIFIED |
+| Independent review | OUTSTANDING |
+| B2G-7.0 | CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT |
+| B2G-7.1 | OPEN / IN PROGRESS — source register/custody only |
+| B2G-7.2–7.7 | NOT STARTED; own gates remain |
+
+This is an owner-directed milestone scope exit, not a denominator-completeness pass or M5 acceptance. No 7.0 reopening for routine residual leads; material contradiction/invariant break only. See D-B2G-022 and Session 290.
