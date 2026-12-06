@@ -1,3 +1,9 @@
+## Session 254 — correction rejection lifecycle preservation (2026-12-06)
+
+Latest code/test candidate: `edc14e80727f090969ae9bce6205e43dcc2544ea`; implementation commit `e0d9f297a29bf1c653608dc2c81df6c4d941601b`. Added dedicated CORRECTION_REJECTED state so rejected proposed revisions no longer obscure prior published state; old revision hash preserved, pending revision cleared, fresh correction review remains possible. Exact-head Actions run 47628345668 (run 103) IN_PROGRESS at record time; test result pending. Do not claim PASS until completed. Report 254: `docs/project-control/session-reports/SESSION-2026-12-06-254-senior-B2G5-correction-rejection-state-preservation.md`.
+
+B2G-5 remains IN PROGRESS/offline-only. B2G-4 owner-accepted/sealed with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; G6/M6 not started. No live source transport, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid services, merge or force-push.
+
 
 
 ## Session 252 — batch-ledger API boundary hardening (2026-12-06)
