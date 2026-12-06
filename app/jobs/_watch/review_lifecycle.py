@@ -6,6 +6,10 @@ Every transition is explicit and carries actor, reason, timestamp and relevant e
 from dataclasses import dataclass
 from enum import Enum
 from datetime import datetime
+import re
+
+
+SHA256_RE = re.compile(r"[0-9a-f]{64}")
 
 
 class ReviewError(ValueError):
@@ -68,6 +72,8 @@ class ReviewLifecycle:
         values = (candidate_id, source_id, item_id, revision_hash)
         if not all(isinstance(value, str) and value.strip() and value.strip() == value for value in values):
             raise ReviewError("candidate, source, item and revision identity are required and canonical")
+        if not SHA256_RE.fullmatch(revision_hash):
+            raise ReviewError("initial revision hash must be canonical lowercase SHA-256")
         self.candidate_id = candidate_id
         self.source_id = source_id
         self.item_id = item_id
@@ -99,9 +105,8 @@ class ReviewLifecycle:
                 not isinstance(evidence_ref, str) or not evidence_ref.strip()):
             raise ReviewError("evidence_ref must be a nonempty string when supplied")
         if target == ReviewState.CORRECTION_REVIEW:
-            if (not isinstance(revision_hash, str) or not revision_hash.strip()
-                    or revision_hash != revision_hash.strip()):
-                raise ReviewError("correction review requires a canonical proposed revision hash")
+            if not isinstance(revision_hash, str) or not SHA256_RE.fullmatch(revision_hash):
+                raise ReviewError("correction review requires a canonical lowercase SHA-256 revision hash")
             if revision_hash == self.original_revision_hash:
                 raise ReviewError("correction must identify a different revision")
             self.pending_revision_hash = revision_hash
