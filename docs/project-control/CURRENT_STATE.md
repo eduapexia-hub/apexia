@@ -1464,3 +1464,8 @@ Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no 
 Official Cloudflare, Supabase and GitHub free-tier documentation has been summarized in `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Published ceilings are documented, including Workers 100,000 requests/day, 10 ms CPU, 50 subrequests/request and five Cron triggers/account; Supabase Free two active projects, 500 MB DB/project, 1 GB storage, 500,000 Edge Function invocations and inactivity pausing; and GitHub Actions public/private allowance distinctions.
 
 **B2G-5.7 remains BLOCKED / NOT ESTABLISHED.** These are published limits, not the user's account usage/headroom. Source polling frequency, pagination, retries, capture bytes, retention, actual project usage, shared quotas and applicable Supabase egress meter remain unverified. No account access, usage query, billing/setting change, provisioning, network poll or runtime action.
+
+
+## Session 253 — exact-head validation update (2026-12-06)
+
+Session 252 candidate `88deeb2111ca65832f079fe5b2693c0550307f91` expanded offline Python test step **PASS** in Actions run `47627297572`; all acceptance steps passed through generated output, route/link/frozen-input and diff validation. Overall run failed only at final generated-output push due non-fast-forward concurrent branch advance; no force-push. Three Life output files differ; artifact `15978127069` retained. Session 252 new adversarial batch API tests are now verified PASS on exact SHA. B2G-5.5 remains offline-only and DB atomicity/durable recovery unproven. Session report 253 indexed separately. B2G-5 remains IN PROGRESS; B2F G-11 deferred; M5 not accepted; G6/M6 not started.
