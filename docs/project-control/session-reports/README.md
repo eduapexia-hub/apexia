@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 255)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-255-senior-B2G5-snapshot-hash-contract-hardening.md](SESSION-2026-12-06-255-senior-B2G5-snapshot-hash-contract-hardening.md) | Sole Senior — snapshot diff SHA-256 validation | Snapshot diff now rejects malformed card hashes and requires canonical lowercase 64-hex SHA-256; deterministic hash fixtures added. Candidate 81ac4a3; Actions run 47628509444 / run 105 pending at report time. Offline-only; no B2G-5 closure. |
+
 ## New report — 2026-12-06 (Session 254)
 
 | Report | Agent / task | Summary |
