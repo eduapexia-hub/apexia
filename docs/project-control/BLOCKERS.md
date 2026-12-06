@@ -1,3 +1,7 @@
+## Session 266 — B2G-6.4 closeout and B2G-6.5 carry-forward (2026-12-06)
+
+B2G-6.4 documentary evidence semantics are specified, but the following remain deliberately unproven and gate any implementation: real publisher ownership and independence adjudications; actual source freshness/availability; secure transport and host admission at runtime; durable evidence storage and authenticated human review; account-specific $0 headroom. These are not resolved by this document. B2G-6.5 must model SSRF/DNS rebinding, redirects/private IPs, hostile content/prompt injection, archive poisoning, impersonation/compromise, duplicate laundering, parser/supply-chain risks, data leakage and rate/DoS. No Actions/network/runtime/DB/secrets/deployment/billing/paid resources.
+
 # Session 260 — post-seal blocker / qualification disposition (2026-12-06)
 
 B2G-5 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** under Option A. The scope-hierarchy conflict for G5 is resolved: B2G-5 is offline-only; scheduled Worker/Cron/network runtime is outside G5 and remains subject to the M5 v2 M6/M7 boundary.
