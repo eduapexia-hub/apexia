@@ -1,3 +1,7 @@
+## Senior Session 257 — B2G-5 capture response hash hardening (2026-12-06)
+
+Lower-level capture_identity accepted arbitrary nonempty response_hash even though capture_identity_from_record required canonical SHA-256. Aligned helper to require lowercase 64-hex digest; tests use deterministic SHA-256 fixtures and reject malformed strings. Implementation 1f96b99cd31a9735c6672fb826245fd67f07b402; exact candidate b673766edd51b823ceeba2acb3dfd2a288bdfbab. Actions run 47629021062 / run 109 pending at report time. Session 257 report indexed.
+
 ## Senior Session 256 — B2G-5 batch revision hash contract hardening (2026-12-06)
 
 Batch manifest now requires canonical lowercase 64-hex SHA-256 revision_hash, closing a gap after snapshot diff hardening. Tests use real deterministic hashes and reject malformed values. Implementation 946702647df1ab8aaeb652710f0c7ea857ab4400; exact candidate 37189e4491dd8bb0781daac8e6f96967a5576eb6. Actions run 47628914840 / run 107: B2G-5 offline tests PASS; all acceptance checks through generated output PASS; overall workflow failed only final generated-output push (non-fast-forward). No force-push. See Session 256 report.
