@@ -668,3 +668,13 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Reopening rule:** B2G-7.0 is not reopened for routine residual research. Reopen only for a material factual contradiction, broken stable-ID/crosswalk invariant, or evidence that invalidates this decision.
 - **Safety:** Strict $0/no-billing/no-production boundary; no new Actions/runtime, DB/schema/live write, secrets, deployment, paid service, PR merge/closure or M6 action.
 - **Evidence:** Session 289 35-family matrix; Session 290 report; existing 69-row B4C inventory, source adjudication overlay and syllabus evidence inventory.
+
+
+## D-B2G-023 — Owner-qualified B2G-7.1 seal and B2G-7.2 start (2026-12-07)
+
+- **Authority:** Explicit owner instruction: “Yes. Accept the documented qualifications and independent-review exception. Seal 7.1 and proceed to 7.2.”
+- **Decision:** B2G-7.1 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Independent-review exception is explicitly accepted for this 7.1 closure; no independent review is claimed. Seven candidates remain without overlay rows; 9 family outcomes remain partial and 5 blocked; source-byte custody remains incomplete; cycle/family/syllabus denominators are not frozen.
+- **Continuation:** Start B2G-7.2 with official syllabus source inventory and controlled extraction contract, initially repository-held read-only inventory and documentation only.
+- **Boundaries:** Session 276 finite acquisition scope is not expanded. No external acquisition/download, bulk syllabus extraction, canonical hierarchy/schema/data change, DB, runtime, Actions, secrets, deployment, billing, paid resource, merge/PR closure, M5 acceptance or M6 start is authorized by this decision.
+- **Rationale:** Owner accepts the 7.1 technical package while keeping residuals explicit and moving forward in dependency order.
+- **Record:** Session 296; `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`.
