@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 279)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-279-senior-B2G7-0-issuer-source-followup.md](SESSION-2026-12-07-279-senior-B2G7-0-issuer-source-followup.md) | Sole Senior — approved B2G-7.0 issuer-source follow-up | Corroborates WBHRB Pharmacist Grade III 10/2023 cycle identity from official archive and official follow-up notice index; records inaccessible official PDFs, unresolved GNM 7/2025 original, secondary-only WBSSC 2016 ad discovery and inaccessible WBMSC B4C-040 locator. Appends evidence/adjudication/custody rows; B2G-7.0 entry gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 278)
 
 | Report | Agent / task | Summary |
