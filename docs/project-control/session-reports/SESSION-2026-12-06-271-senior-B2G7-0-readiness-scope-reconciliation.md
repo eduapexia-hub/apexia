@@ -63,3 +63,7 @@ Next senior: reconcile B4/R4 cycle records, enumerate cycle/employer/conducting-
 - Separate M6: CLOSED / NOT ELIGIBLE.
 - PR #15: OPEN / DRAFT / UNMERGED.
 - Strict $0, no-runtime and production-safety boundaries remain binding.
+
+## Publication checkpoint
+
+The control-centre synchronization reached verified PR #15 head `642ca4136363ff5d0ad74acb821f67cd64fcbca9` before this final report-index annotation. This report annotation is documentation-only; the live PR head was rechecked after publication and is reported by the session closeout.
