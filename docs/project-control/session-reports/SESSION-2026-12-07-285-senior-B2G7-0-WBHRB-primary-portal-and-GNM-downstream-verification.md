@@ -54,3 +54,12 @@ No tests, builds, Actions, runtime, automated crawling, login/CAPTCHA, database/
 Continue only the remaining approved candidate IDs. Prioritize issuer-hosted WBMSC originals for B4C-036–048 and the exact WBSSC source notices/schemes for B4C-028/029/057, then the exact P&RD artifacts for B4C-033/069 and the other named approved candidates. Preserve unresolved records where original sources are unavailable. The 35-family index-completeness exercise requires its own bounded, auditable evidence matrix and must not be claimed complete until every family has an evidenced index disposition. Then reconcile the denominator and obtain independent review before any seal.
 
 **Disposition: WBHRB official issuer portal identified; B4C-062 gains downstream primary corroboration only; B4C-062 and B4C-064 remain unresolved; B4C-063 original remains unrecovered; no acceptance gate passed.**
+
+
+## Addendum — correction to prior WBHRB domain attribution (2026-12-07)
+
+A review of the official issuer portal exposed a provenance error in Session 279's prior report and B4C-063 overlay row. Session 279 treated `wbhealthprotal.org` as the official HRB homepage/archive. Session 285 verified the Board portal at `https://www.hrb.wb.gov.in/`; that homepage identifies the West Bengal Health Recruitment Board and labels itself “Only Official Website”. The earlier `wbhealthprotal.org` archive/follow-up therefore cannot currently be relied on as issuer-hosted evidence. This addendum does not assert that the domain is malicious; it corrects only the unsupported issuer attribution.
+
+The exact Pharmacist Grade III 10/2023 advertisement and scheme were not recovered from the verified `hrb.wb.gov.in` portal in this pass. B4C-063 remains REVIEW_REQUIRED; the Session 279 archive-based identity corroboration is downgraded pending authentication. The correction is recorded append-only in the candidate adjudication overlay and evidence ledger (S285-WBHRB-003). Historical Session 279 text is not rewritten.
+
+This correction does not alter B2G-7.0 gate status or authorize any new candidate scope.
