@@ -1,3 +1,9 @@
+## Session 285 correction — WBHRB issuer-domain attribution (2026-12-07)
+
+- Corrected Session 279's unsubstantiated attribution of `wbhealthprotal.org` as the official HRB archive/homepage. Verified issuer portal: `https://www.hrb.wb.gov.in/`, which identifies WBHRB and states “Only Official Website”. Do not use the old archive as primary evidence absent independent authentication; this is not an assertion of maliciousness.
+- B4C-063 Pharmacist 10/2023 original/scheme remains unrecovered and REVIEW_REQUIRED. B4C-062 GNM 7/2025 has official downstream corroboration only; original ad/full scheme/syllabus remains open.
+- Correction appended to Session 285 report, evidence ledger (S285-WBHRB-003), adjudication overlay, BLOCKERS, EVIDENCE_INDEX and CURRENT_STATE. Historical Session 279 report was not rewritten.
+
 ## Senior Session 285 — WBHRB primary portal and GNM downstream verification (2026-12-07)
 
 - Re-read Session 276 exact approval: 29 enumerated candidate IDs only; no scope expansion.
