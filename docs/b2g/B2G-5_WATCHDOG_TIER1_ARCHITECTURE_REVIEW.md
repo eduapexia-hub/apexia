@@ -296,3 +296,11 @@ The offline B2G-5.6 lifecycle now enforces canonical lowercase 64-hex SHA-256 fo
 
 This closes only the offline revision-format consistency gap. No actor authentication, durable audit/evidence storage, publication endpoint, real source transport, Worker/Cron runtime or database transaction was added or proven. B2G-5 remains open; 5.1 scope reconciliation, 5.3 actual transport security, 5.5 whole-batch database atomicity/recovery, 5.7 account headroom and 5.8 broader integration/owner acceptance remain open.
 
+
+
+## Session 259 — correction state-preservation regression (2026-12-06)
+
+The B2G-5.6 review lifecycle regression now asserts that a proposed correction whose SHA-256 equals the current published revision is rejected, and that malformed/no-op correction attempts leave `pending_revision_hash` unset. Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS, 77/77 Python tests and configured acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179.
+
+No production code or runtime scope changed. Authentication, durable audit/evidence, publication integration, secure live transport, database atomicity and owner scope reconciliation remain open.
+
