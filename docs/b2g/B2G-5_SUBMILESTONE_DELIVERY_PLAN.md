@@ -13,7 +13,7 @@
 | 5.7 Security/zero-cost feasibility | **QUALIFIED — PUBLISHED LIMITS MATRIX; ACCOUNT/WORKLOAD HEADROOM NOT ESTABLISHED** |
 | 5.8 End-to-end integration/exact-head acceptance | **OWNER-ACCEPTED — SEALED WITH QUALIFICATIONS** |
 
-Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests and configured full acceptance workflow PASS. Fourteen commits after tested candidate reviewed; only project-control/docs and three expected generated Life outputs changed; no application source, canonical data or frozen snapshot input changed. See Session 260 report and D-B2G-019.
+Exact tested candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS; 77/77 Python tests and configured full acceptance workflow PASS. Thirty-five commits after tested candidate reviewed; only project-control/docs and three expected generated Life outputs changed; no application source, canonical data or frozen snapshot input changed. See Session 260 report and D-B2G-019.
 
 Carry-forward qualifications: no production-safe transport; no live whole-batch DB atomicity/durable recovery; no actor authentication/durable audit/publication integration; account/workload headroom unverified; no scheduled runtime; no independent senior reviewer. No qualification is waived as a fact.
 
