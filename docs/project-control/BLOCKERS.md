@@ -1,3 +1,7 @@
+## Session 268 — B2G-6.6 feasibility boundary (2026-12-06)
+
+The offline model is complete, but $0 feasibility remains NOT ESTABLISHED. No approved pollable source-route denominator, per-source cadence/pagination/detail fan-out, measured payload/CPU, retention, DB/audit growth, reviewer load or owner-account quota headroom is known. Published quota ceilings are not available headroom; GitHub Actions remains prohibited for Tier 2. Any future runtime option is blocked pending separate owner scope approval and all P0 transport/source-admission/persistence/review gates. No account access, provisioning, payment method, billing, Actions, network or runtime action occurred.
+
 ## Session 267 — B2G-6.5 residual-risk confirmation (2026-12-06)
 
 B2G-6.5 records but does not close the major security blockers. P0: no connection-time DNS resolution/pinning/peer verification or safe redirect enforcement; no real host/publisher ownership and tenant admission; no durable authenticated review, atomic persistence and revision-bound publication barrier. P1: hostile parser/prompt injection controls, archive integrity/freshness, rate/DoS, privacy/secret redaction and owner-account quota headroom remain unproven. No security test, source request, network, Actions, runtime, DB, secret, deployment or billing action occurred. B2G-6.6 must quantify workload and published quota ceilings without assuming account headroom.
