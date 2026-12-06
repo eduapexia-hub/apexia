@@ -1,3 +1,7 @@
+## Current B2G-7.1 checkpoint — Senior Session 291 (2026-12-07)
+
+Session 291 published the first normalized register/custody package from existing repository evidence only: [88-row normalized source register](../b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv) and [88-row custody manifest](../b2g/B2G-7.1_SOURCE_CUSTODY_MANIFEST_2026-12-07.csv). The source ledger has one malformed P&RD Gazette row (unquoted comma) and six blank lines; the derived view repairs the row without changing the original. The 35-family review matrix is structurally valid. Two retained issuer PDFs are referenced with checksum-manifest hashes, not re-hashed in Session 291. B2G-7.1 remains IN PROGRESS pending one structural reconciliation and custody review; no 7.2 extraction is started. See [Session 291](session-reports/SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md).
+
 ## Current B2G-7 checkpoint — Senior Session 290 (2026-12-07)
 
 B2G-7.0 is **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT** under D-B2G-022. This closes the readiness/triage loop; it does not certify full family/cycle completeness or freeze the recruitment-cycle/stage/paper/subject/topic denominators. B4/R4 remains PARTIAL, B5/R5 OPEN, source-byte custody incomplete and independent review outstanding. B2G-7.1 is now **OPEN / IN PROGRESS**, limited to source-register normalization and evidence-custody reconciliation. See [Session 290](session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md) and [D-B2G-022](DECISIONS.md).
