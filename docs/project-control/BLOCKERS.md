@@ -1808,3 +1808,10 @@ No content collection or runtime action is authorized. See Session 271 and B2G-7
 - B4C-062 now has issuer-primary downstream evidence for one Staff Nurses Grade-II GNM Advertisement 7/2025 cycle and a CBT held 31.12.2025–01.01.2026 (official Memo 278, 16.02.2026). The original advertisement, complete selection scheme, question distribution and syllabus are still not verified.
 - This narrows the cycle-identity uncertainty but does not close B2G7-01. Keep B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review NOT PERFORMED; stage/paper/subject/topic denominator NOT FROZEN.
 - Next: retrieve original WBHRB Advertisement 7/2025 and full scheme/syllabus; continue remaining approved candidate sources. Do not promote B4C-062 to fully VERIFIED or seal B2G-7.0 on this downstream notice alone.
+
+
+## Session 296 — accepted 7.1 residuals and 7.2 acquisition boundary (2026-12-07)
+
+B2G-7.1 is owner-accepted sealed with qualifications. Carried residuals: seven candidates without overlay rows; 9 partial / 5 blocked family outcomes; incomplete raw-byte custody for non-retained observations; cycle/family/stage/paper/subject/topic denominator remains unfrozen; no independent review was performed (owner-approved exception for 7.1 only). These are not 7.1 reopen blockers under the accepted qualified closure, but remain downstream evidence/coverage risks.
+
+B2G-7.2 is contract/inventory design only. External source acquisition/download and bulk syllabus extraction remain gated by exact bounded scope/method approval; Session 276's prior finite scope is not automatically extended. Canonical schema/data, DB, runtime, Actions, secrets, deployment, billing and paid resources remain out of scope.
