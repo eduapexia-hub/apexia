@@ -1792,3 +1792,12 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Extraction contract/rubric/fixtures: docs/b2g/B2G-7.2-B_EXTRACTION_REGISTER_EVIDENCE_RUBRIC_AND_FIXTURE_MATRIX_2026-12-07.md (provisional fields, E0–E5 evidence grades, separate statuses, 20 synthetic adversarial cases; no real extraction/runtime).
 - Finite acquisition proposal: docs/b2g/B2G-7.2-C_FINITE_OFFICIAL_SOURCE_RETRIEVAL_PROPOSAL_2026-12-07.md (17 official-source target groups; owner approval required before retrieval).
 - Contract progress addendum: docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md; Session 297 report: docs/project-control/session-reports/SESSION-2026-12-07-297-senior-B2G7-2-source-inventory-contract-and-acquisition-proposal.md.
+
+
+## Session 298 — approved B2G-7.2-D 17-group source inspection
+
+- 17-group result register: docs/b2g/B2G-7.2-D_APPROVED_17_GROUP_SOURCE_CHECK_REGISTER_2026-12-07.csv — ACQ-01..17 outcomes, exact locator checks, explicit raw-byte/hash/page unknowns, and extraction status.
+- B2G-7.2-D acquisition attempt report: docs/b2g/B2G-7.2-D_APPROVED_SOURCE_ACQUISITION_AND_EXTRACTION_ATTEMPT_2026-12-07.md — source index checks, source/cycle/post distinctions, stop-rule compliance, custody/extraction limitations and gates.
+- Official sources inspected: WBPSC notice/syllabus indexes; WBSSC SLST candidate portal; WBHRB official homepage; WBMSC issuer root (blocked); PRD notification index; Bankura and Purba Medinipur district court indexes; City Civil Court official examination notice 12397. See acquisition report for exact URLs.
+- Session 298 report: docs/project-control/session-reports/SESSION-2026-12-07-298-senior-B2G7-2-approved-17-group-source-inspection.md.
+- No new source-byte retention or SHA/page/MIME claims. Search/mirror results remain discovery-only; no page-level syllabus extraction. Next: 7.2-E QA/residual review.
