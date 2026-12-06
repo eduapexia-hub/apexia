@@ -1,3 +1,10 @@
+## New report — 2026-12-06 (Session 273)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-273-senior-B2G7-0-existing-syllabus-evidence-inventory.md](SESSION-2026-12-06-273-senior-B2G7-0-existing-syllabus-evidence-inventory.md) | Sole Senior — B2G-7.0 existing syllabus/scheme evidence inventory | Audits 69 B4C candidates, all 35 family mappings, retained repository PDFs/extracts and historical source-inspection reports. Identifies sparse source custody and B4C-006 WBCS 2025 cancelled-scheme discrepancy; denominator remains open. No external retrieval/runtime. |
+
+
 ## New report — 2026-12-06 (Session 272)
 
 | Report | Agent / task | Summary |
