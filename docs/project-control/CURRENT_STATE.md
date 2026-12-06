@@ -1542,3 +1542,7 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 ## Session 253 — exact-head validation update (2026-12-06)
 
 Session 252 candidate `88deeb2111ca65832f079fe5b2693c0550307f91` expanded offline Python test step **PASS** in Actions run `47627297572`; all acceptance steps passed through generated output, route/link/frozen-input and diff validation. Overall run failed only at final generated-output push due non-fast-forward concurrent branch advance; no force-push. Three Life output files differ; artifact `15978127069` retained. Session 252 new adversarial batch API tests are now verified PASS on exact SHA. B2G-5.5 remains offline-only and DB atomicity/durable recovery unproven. Session report 253 indexed separately. B2G-5 remains IN PROGRESS; B2F G-11 deferred; M5 not accepted; G6/M6 not started.
+
+## Senior Session 262 — B2G-6 decomposition recorded (2026-12-06)
+
+B2G-6 now has a detailed submilestone plan `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`: 6.1 bootstrap/scope; 6.2 read-only repository inventory; 6.3 walled-host admission; 6.4 corroboration/evidence model; 6.5 threat review; 6.6 zero-cost feasibility/workload; 6.7 alternatives/decision package; 6.8 strategy acceptance/handoff; 7.0 B2G-7 syllabus readiness/denominator checkpoint. Status: all NOT STARTED; plan/control artifact only. Next task 6.1. B2G-6 has no runtime/Actions/network/DB/secrets/deployment/billing authority. B2G-7 capture remains gated on 6.8/7.0 and its own plan. M5 NOT ACCEPTED; B2F G-11 deferred/open/not sealed; M6 CLOSED.
