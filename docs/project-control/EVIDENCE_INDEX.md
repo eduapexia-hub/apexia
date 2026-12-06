@@ -1,3 +1,10 @@
+## Session 290 — B2G-7.0 qualified closure and 7.1 start (2026-12-07)
+
+- Decision: `docs/project-control/DECISIONS.md` — D-B2G-022, owner-directed qualified close of B2G-7.0 and start of B2G-7.1 source-register/custody work.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md`.
+- Existing evidence baseline: `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv` (35 rows; 21 match, 9 partial, 5 blocked); 69-row B4C candidate inventory; append-only source adjudication overlay; existing syllabus evidence inventory.
+- Qualification: no recruitment-cycle or stage/paper/subject/topic denominator frozen; B4/R4 PARTIAL; B5/R5 OPEN; source custody incomplete; independent review outstanding.
+
 ## Senior Session 289 — 35-family official-index review matrix (2026-12-07)
 
 - Matrix: `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv` — exactly 35 rows, one for each existing family slug, with issuer/index URL, access status, visible official index findings, family leads/gaps and denominator caution.
