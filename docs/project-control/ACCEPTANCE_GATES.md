@@ -1,3 +1,11 @@
+## Owner decision D-B2G-020 — Session 271 (2026-12-06)
+
+B2G-6 documentary strategy direction is **OWNER-APPROVED WITH QUALIFICATIONS** for manual owner-reviewed evidence intake and static versioned evidence packages. This accepts design direction only. It does not authorize source acquisition, network/browser/archive retrieval, Actions, runtime, Worker/Cron, host admission, account access, DB/schema/write, secrets, deployment, billing or paid resources. Independent senior review remains unavailable; B2G-6 is not runtime-ready.
+
+## B2G-7.0 — Session 271
+
+**Disposition: IN PROGRESS / ENTRY GATE NOT MET.** The original 21-row B5 starter CSV is recovered and metadata-triaged; its rows are academic curricula/programme pages/course indexes/revision delta, not 21 recruitment-exam syllabi. The current exam snapshot has 35 family-level records, not a cycle denominator. B4/R4 remains PARTIAL; B5/R5 remains OPEN. Recruitment-cycle and stage/paper/topic denominator, verified lead mapping and detailed B2G-7 plan remain blocked. No syllabus content collection. See the B2G-7.0 readiness report.
+
 ## B2G-6.8 — Session 270
 
 **Disposition: COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW.** Deliverable: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; Session 270 report. B2G-6.1–6.7 deliverables reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. Independent senior review unavailable; owner design acceptance pending. B2G-7 readiness 7.0 BLOCKED pending M5 B5/R5 source/denominator, 21-lead register disposition, syllabus coverage denominator/schema, detailed plan and source-acquisition approval. No syllabus collection or runtime action.
