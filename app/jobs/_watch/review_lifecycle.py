@@ -21,6 +21,7 @@ class ReviewState(str, Enum):
     PUBLISHED = "PUBLISHED"
     CORRECTION_REVIEW = "CORRECTION_REVIEW"
     CORRECTION_APPROVED = "CORRECTION_APPROVED"
+    CORRECTION_REJECTED = "CORRECTION_REJECTED"
     WITHDRAWAL_REVIEW = "WITHDRAWAL_REVIEW"
     WITHDRAWN = "WITHDRAWN"
     SUPERSESSION_REVIEW = "SUPERSESSION_REVIEW"
@@ -38,7 +39,8 @@ TRANSITIONS = {
         ReviewState.WITHDRAWAL_REVIEW,
         ReviewState.SUPERSESSION_REVIEW,
     },
-    ReviewState.CORRECTION_REVIEW: {ReviewState.CORRECTION_APPROVED, ReviewState.REJECTED},
+    ReviewState.CORRECTION_REVIEW: {ReviewState.CORRECTION_APPROVED, ReviewState.CORRECTION_REJECTED},
+    ReviewState.CORRECTION_REJECTED: {ReviewState.CORRECTION_REVIEW},
     ReviewState.CORRECTION_APPROVED: {ReviewState.PUBLISHED},
     ReviewState.WITHDRAWAL_REVIEW: {ReviewState.WITHDRAWN, ReviewState.REJECTED},
     ReviewState.SUPERSESSION_REVIEW: {ReviewState.SUPERSEDED, ReviewState.REJECTED},
@@ -135,7 +137,7 @@ class ReviewLifecycle:
             audit_revision_hash = revision_hash
         elif target == ReviewState.CORRECTION_APPROVED:
             audit_revision_hash = self.pending_revision_hash
-        elif target == ReviewState.REJECTED and self.state == ReviewState.CORRECTION_REVIEW:
+        elif target == ReviewState.CORRECTION_REJECTED:
             audit_revision_hash = self.pending_revision_hash
         elif target == ReviewState.PUBLISHED:
             audit_revision_hash = self.last_approval_event.revision_hash
@@ -159,9 +161,11 @@ class ReviewLifecycle:
             if event.from_state == ReviewState.CORRECTION_APPROVED.value:
                 self.original_revision_hash = self.pending_revision_hash
                 self.pending_revision_hash = None
+        if target == ReviewState.CORRECTION_REJECTED:
+            # The proposed correction is rejected, but the prior published revision remains live.
+            self.pending_revision_hash = None
+            self.last_approval_event = None
         if target == ReviewState.REJECTED:
-            if event.from_state == ReviewState.CORRECTION_REVIEW.value:
-                self.pending_revision_hash = None
             if event.from_state == ReviewState.SUPERSESSION_REVIEW.value:
                 self.pending_replacement_id = None
             self.last_approval_event = None
