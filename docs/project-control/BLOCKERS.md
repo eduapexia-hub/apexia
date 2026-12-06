@@ -1574,3 +1574,15 @@ Offline B2G-5.5 model now validates public commit/state/recovery lookup IDs and 
 ## Senior Session 262 — B2G-6 planned gates / unchanged blockers (2026-12-06)
 
 B2G-6 plan: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`, gates 6.1–6.8 and B2G-7 readiness 7.0. No blocker was resolved by planning. Carry forward B2G5-B01 scope hierarchy/Worker-Cron runtime boundary; B2G5-B02 live DB batch atomicity/durable recovery; B2G5-B03 production-safe transport; B2G5-B04 account-specific zero-cost capacity/headroom; B2G5-B05 generated-output cross-run determinism qualification as recorded. All remain open/qualified per latest control evidence. B2G-6 remains read-only design only; Actions/network/runtime/DB/secrets/deployment/billing forbidden absent separate approval. M5 not accepted; B2F G-11 deferred; M6 closed.
+
+
+## Session 265 — B2G-6.3 disposition and carry-forward (2026-12-06)
+
+B2G-6.3 documentary policy is complete with qualifications. No host admission decision was made and no allowlist/enforcement exists. The following remain open and must not be inferred resolved by policy text:
+- B2G5-B03 / secure transport: no connection-time DNS resolution/peer pinning, SSRF-safe HTTP transport, streaming/decompression limits or redirect enforcement.
+- B2G5-B04 / zero-cost capacity: owner account/workload headroom unknown.
+- B2G5-B02 / persistence: no live whole-batch atomicity or durable recovery.
+- B2G5-B06 / review/publication: no authenticated actors, durable audit/evidence or publication integration.
+- No Tier 2 runtime, scheduled execution, Actions, network capture or production allowlist authorized.
+
+Next: B2G-6.4 documentary independent corroboration/evidence model. B2F G-11 remains deferred/open/not sealed; M5 not accepted; separate M6 closed.
