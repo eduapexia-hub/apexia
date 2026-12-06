@@ -1,3 +1,13 @@
+## Senior Session 259 — B2G-5.6 correction review state preservation (2026-12-06)
+
+**Repository:** `eduapexia-hub/apexia` · **Branch:** `senior/b2g-1-data-foundation-2026-12-01` · **PR #15:** OPEN / DRAFT / UNMERGED. Starting SHA: `996d9e79219c46699ab8ebe7b4ead9ae5f05048b`. Exact tested candidate: `21ec9003344850449e4404916c446fd9609caae4`; generated-output commit: `e392d16c78b32fd992b85df31c332db44a3fb42c`.
+
+Added a regression asserting that a correction hash equal to the currently published revision is rejected and that every rejected correction leaves `pending_revision_hash` unset. No production code changed in this follow-up.
+
+GitHub Actions run **47633450799 / run 112 SUCCESS** on the exact candidate: **77/77 B2G-5 Python tests**, all configured syntax/regression/integration checks PASS; 688 expected/generated/sitemap routes; seven notice fragments; 13,843 internal links with zero broken/missing; ten frozen snapshot artifact hashes unchanged. Artifact `15981016179`, SHA-256 `f10cd0662ba537e243bd3188051fd86ab6559f5a22547c3aed83bc96ca14bb0a`.
+
+B2G-5 remains **IN PROGRESS / OFFLINE-ONLY / NOT SEALED**. 5.1 scope conflict, 5.3 production transport safety, 5.5 database atomicity/durable recovery, 5.7 account headroom and 5.8 broader integration/owner acceptance remain open. No live runtime, database, secrets, deployment, billing, paid service or merge. B2F G-11 remains deferred; M5 is not accepted; B2G-6/M6 not started. See Session 259 report.
+
 ## Senior Session 258 — B2G-5.6 canonical review revision hash hardening (2026-12-06)
 
 **Repository:** `eduapexia-hub/apexia` · **Branch:** `senior/b2g-1-data-foundation-2026-12-01` · **PR #15:** OPEN / DRAFT / UNMERGED. Exact tested application candidate: `212b94f206c07c0e47534ce5e5444388c596819f`; generated-output commit: `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`.
