@@ -1,3 +1,8 @@
+## Current relay checkpoint — Senior Session 273 (2026-12-06)
+
+B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET. Session 273 published a repository-only inventory of existing cycle-specific syllabus/scheme evidence: `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`. The inventory identifies sparse retained issuer PDFs, report-only historical inspections, third-party provenance gaps, eligibility/promotion/framework exclusions and a material WBCS 2025 cancelled-source discrepancy in B4C-006. Next: append-only candidate adjudication and source-backed cycle denominator. No external source acquisition or runtime is authorized; separate owner approval is required before retrieval. B2G-5 qualified offline-only seal, B2G-6 documentary strategy qualifications, B2F G-11 deferred, M5 not accepted and separate M6 closed/not eligible remain unchanged.
+
+
 ## Senior Session 272 addendum — family crosswalk (2026-12-06)
 
 The 69-row B4C candidate register is now cross-referenced to all 35 exact `exams.json` family slugs in [the family-to-candidate crosswalk](../b2g/B2G-7.0_FAMILY_TO_CYCLE_CANDIDATE_CROSSWALK_2026-12-06.csv). All 35 families have at least one historical candidate/lead row; 24 have a bounded verified cycle claim, 9 are review-required-only, and 2 have unresolved-family-lead-only dispositions. This does not prove complete cycle discovery: family-level source_url remains null for 35/35 and some candidate rows are frameworks or leads, not cycles. B4/R4 remains PARTIAL; B2G-7.0 entry gate not met.
