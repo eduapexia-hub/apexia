@@ -630,3 +630,8 @@ B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies 
 
 ## D-B2G-019 — B2G-5 sub-milestone decomposition (2026-12-06)
 Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance/completeness; 5.3 secure transport; 5.4 snapshot diff; 5.5 atomic batch/idempotency/recovery; 5.6 human review/publication; 5.7 security/zero-cost feasibility; 5.8 integration/exact-SHA acceptance. Canonical details: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. Rationale: dependency-aware work and explicit high-risk runtime gates. Senior planning within owner-authorized architecture/offline scope; NOT owner acceptance or runtime authorization. No B2G-4/M5/M6 scope change.
+
+## Session 262 — B2G-6 plan recorded; no execution decision implied (2026-12-06)
+
+**Status:** Planning artifact only; owner approval for runtime or any prohibited action remains absent.  
+**Plan:** Adopted as the senior-agent delivery decomposition reference (not owner approval of future implementation): `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`, gates 6.1–6.8 and 7.0 B2G-7 readiness. The plan preserves existing B2G-6 read-only strategy and strict $0 constraints. All gates remain NOT STARTED. Any Actions, recurring runtime, network source fetch, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid resources or automated scoring/matching/publication requires separate explicit owner approval. M5 remains not accepted; B2F G-11 deferred; separate M6 closed.
