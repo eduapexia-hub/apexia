@@ -408,3 +408,7 @@ B2G-5 has gates 5.1–5.8. Read [B2G-5_SUBMILESTONE_DELIVERY_PLAN.md](../b2g/B2G
 ## B2G-6 submilestone delivery plan — Session 262 (2026-12-06)
 
 Read `../b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md` before starting B2G-6. It defines 6.1–6.8 and 7.0 B2G-7 readiness, dependencies, detailed work checklists, exit criteria and the hard design-only / $0 boundary. All gates NOT STARTED. Next action: 6.1 bootstrap/control reconciliation, then 6.2 read-only repository inventory. No runtime, Actions, network, DB, secrets, deployment, billing or M6 authority.
+
+## Senior Session 263 — B2G-6.1 completed (2026-12-06)
+
+B2G-6.1 bootstrap/scope/control reconciliation **COMPLETE** from live GitHub and governing controls. Exact bootstrap PR head: a678482ddafd2edcde0732f79337801f54e0340b; PR #15 OPEN/DRAFT/UNMERGED. B2G-5 owner-accepted qualified seal and offline-only boundary confirmed. Next is **6.2 read-only repository capability/evidence inventory**. No runtime, Actions, network, DB, secrets, deployment, billing or M6 authority. Full record: [Session 263](session-reports/SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md).
