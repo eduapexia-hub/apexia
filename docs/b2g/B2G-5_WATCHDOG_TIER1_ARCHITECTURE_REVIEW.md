@@ -288,3 +288,11 @@ Workflow change committed at `18ef99a4ecf3e3d895815214880e0ac9aaa04358`. Exact A
 
 ## Session 245 — B2G-5 sub-milestone sequencing
 Operational sequencing authority: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md` (5.1–5.8). 5.1 scope hierarchy is IN PROGRESS/runtime BLOCKED; 5.3 transport is policy prototype only; 5.4 pure diff + offline tests PASS; 5.2 and 5.5–5.8 open/planned. Session 244 run 47567825180 tests and validation through generated output PASS; final push failed non-fast-forward; artifact 15953091620; three Life generated files differ in runner. Reconcile before rerun/push. Next: 5.1 scope decision memo, offline 5.2/5.4 refinement. No live network, persistence, Worker/Cron or deployment.
+
+
+## Session 258 — review revision hash consistency addendum (2026-12-06)
+
+The offline B2G-5.6 lifecycle now enforces canonical lowercase 64-hex SHA-256 for both the initial published revision and every proposed correction revision. This aligns its revision identity boundary with the capture, snapshot-diff and batch-manifest contracts. Tests use deterministic digest fixtures and reject short, overlong, uppercase, whitespace-padded and non-hex values. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS with 77/77 Python tests and configured acceptance checks. Generated output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
+
+This closes only the offline revision-format consistency gap. No actor authentication, durable audit/evidence storage, publication endpoint, real source transport, Worker/Cron runtime or database transaction was added or proven. B2G-5 remains open; 5.1 scope reconciliation, 5.3 actual transport security, 5.5 whole-batch database atomicity/recovery, 5.7 account headroom and 5.8 broader integration/owner acceptance remain open.
+
