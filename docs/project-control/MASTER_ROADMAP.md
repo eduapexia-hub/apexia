@@ -1,3 +1,11 @@
+## Current checkpoint — Senior Session 271 (2026-12-06)
+
+- **B2G-5:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, offline-only.
+- **B2G-6:** documentary strategy direction OWNER-APPROVED WITH QUALIFICATIONS under D-B2G-020; no runtime, source acquisition, Actions, Worker/Cron, account, DB, deployment or billing authority.
+- **B2G-7.0:** IN PROGRESS / ENTRY GATE NOT MET. The 21-row B5 starter is metadata-triaged as academic curriculum/programme discovery, not 21 recruitment-exam syllabi. The 35 current exams.json records are family-level, not cycle-level. B4/R4 remains PARTIAL; B5/R5 OPEN. Reconcile official cycles and stage/paper/topic denominator before the detailed B2G-7 plan.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **Separate M6:** CLOSED / NOT ELIGIBLE.
+- Full evidence: docs/b2g/B2G-7.0_READINESS_AND_SCOPE_RECONCILIATION_2026-12-06.md; Session 271 report.
+
 ## Senior Session 270 — B2G-6.8 internal strategy review and B2G-7 handoff (2026-12-06)
 B2G-6.8 is **COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW**. Deliverable: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md`. B2G-6.1–6.7 deliverables and constraints reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. No independent senior review available; owner design acceptance pending. B2G-7 readiness 7.0 is BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register disposition, syllabus denominator/schema, detailed plan and separate source-acquisition approval. No syllabus collection, runtime, network, Actions, account, DB or billing action. **Next: owner review of B2G-6 documentary strategy; then resolve B2G-7 entry blockers.** PR #15 OPEN/DRAFT/UNMERGED; all strict $0/no-runtime constraints remain.
 
