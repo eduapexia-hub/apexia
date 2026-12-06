@@ -688,3 +688,13 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - Limits: 69 B4C candidates are not a verified cycle denominator; 21 B5 leads are academic programme curricula/metadata not recruitment-exam syllabus evidence absent verified mapping; 3 source title/role signals do not prove page-level syllabus extraction. No canonical hierarchy/schema/data, DB, application, runtime, Actions, deployment, billing, paid resource, merge or M5/M6 action.
 - Next: owner approval of finite proposal; then manual/read-only acquisition and custody, followed by source-verbatim extraction and QA.
 - Record: Session 297; B2G-7.2-A/B/C deliverables and contract addendum.
+
+
+## D-B2G-025 — Owner approval of exact B2G-7.2-C 17-group acquisition scope (Session 298, 2026-12-07)
+
+- **Authority:** Owner's explicit message: “Yes I do approve. Plz go ahead.”
+- **Decision:** Approve execution of the exact 17-group manual/read-only/zero-cost source acquisition proposal published in Session 297, ACQ-01 through ACQ-17 only.
+- **Permitted:** One bounded official issuer index/portal check and directly relevant exact-source inspection per target; retain source provenance and explicit access/custody failures; record source and extraction status; use only already listed official locators and candidate-specific known sources.
+- **Stop rules:** No adjacent year/family/post/domain crawl, no repeated retry, no alternate/ambiguous host workaround, no login/anti-bot bypass, no accounts/credentials, no paid services, no automated bulk requests or polling. Stop and mark blocked/not located if access/source authenticity fails.
+- **Not authorized by this approval:** Canonical syllabus/candidate data, hierarchy/schema, app, DB, production writes, runtime/Actions, deployment, billing, paid resource, main write, merge/PR lifecycle, denominator freeze, B2G-7.2 seal, M5 acceptance or M6 start. Further source acquisition beyond ACQ-01..17 needs a new exact owner scope.
+- **Result:** Session 298 bounded source/index inspection complete with qualifications; no new original bytes retained and no page-level syllabus extraction; 7.2-D custody/extraction partial/open. See Session 298 report and register.
