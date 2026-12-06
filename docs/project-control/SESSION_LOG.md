@@ -1,3 +1,11 @@
+## Senior Session 295 — B2G-7.1 residual and acceptance assessment (2026-12-07)
+
+- Published `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`, consolidating the 88-row register/manifest, 146-link lineage matrix, all 69 candidate IDs, 35 family review outcomes, custody partition and two retained PDF hashes.
+- Seven no-overlay candidates remain explicitly unadjudicated; 9 family outcomes remain partial and 5 blocked; source-byte custody is incomplete for non-retained records.
+- Recommendation: technical package COMPLETE WITH QUALIFICATIONS; independent review and owner acceptance pending; NOT SEALED.
+- B2G-7.2 remains NOT STARTED. No source acquisition, extraction, canonical data, DB, Actions/runtime, deployment, billing, merge or PR lifecycle change.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md`.
+
 ## Senior Session 294 — development-branch publication correction (2026-12-07)
 
 - Detected that the Session 293 report-create call omitted explicit `branch`; one documentation-only report file landed on default `main` at commit `27b5b9d3c34c6ec42b19ce5d5ff4cec54b4dde9f`.
