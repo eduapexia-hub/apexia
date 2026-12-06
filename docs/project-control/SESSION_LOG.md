@@ -1,3 +1,14 @@
+## Senior Session 289 — B2G-7.0 35-family official-index review (2026-12-07)
+
+- Starting branch HEAD: `6e7bc8711ad7b9af4182535d9f246bedfcdc7bee`; branch compared identical before work.
+- Owner explicitly approved a separate bounded manual/read-only official-index review for the exact 35 family slugs in the crosswalk; approval recorded as D-B2G-021.
+- Published 35-row matrix `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv`: 21 REVIEWED_MATCHES_FOUND, 9 REVIEWED_PARTIAL, 5 BLOCKED_ISSUER_INDEX (WBMSC).
+- Material family leads surfaced: Primary TET 2023; 25th/26th/28th SET; WBPSC Miscellaneous 2023, Audit & Accounts 2025 and Judicial Service 2025 indicative; multiple additional WBHRB routes; City Civil Court Employment Notification 01-2025 and other judgeship index entries.
+- These are leads, not automatically accepted cycles. No candidate inventory/crosswalk/canonical data change; no original recruitment bytes/hash captured.
+- No broad crawling, individual source-document download, automation, paid service, DB/schema/live writes, Actions/runtime, secrets/account access, deployment, billing, merge or PR closure. No junior delegation or independent reviewer.
+- B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; cycle and stage/paper/subject/topic denominators NOT FROZEN; independent review outstanding. B2F G-11 deferred; M5 not accepted.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-289-senior-B2G7-0-35-family-official-index-review.md`.
+
 ## Senior Session 288 — B2G-7.0 KPS / co-operative / P&RD portal follow-up (2026-12-07)
 
 - Starting branch HEAD: `5f83267ab391266cf8a7e0dfa1a236b2946c6c48`; branch matched before work.
