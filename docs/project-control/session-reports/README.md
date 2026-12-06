@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 257)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-257-senior-B2G5-capture-response-hash-hardening.md](SESSION-2026-12-06-257-senior-B2G5-capture-response-hash-hardening.md) | Sole Senior — capture identity response digest validation | Makes public capture_identity require canonical lowercase 64-hex SHA-256, consistent with existing M5 capture record adapter; malformed digest regression added. Candidate b673766; Actions run 47629021062 / run 109 pending. Offline-only, B2G-5 remains open. |
+
 ## New report — 2026-12-06 (Session 256)
 
 | Report | Agent / task | Summary |
