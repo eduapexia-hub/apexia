@@ -1,3 +1,9 @@
+## Session 293 — B2G-7.1 remaining residuals (2026-12-07)
+
+Resolved: role/provenance/custody-state mapping is internally consistent across all 51 source observations; 146-link candidate/overlay/family crosswalk published; 69 candidate IDs and 35 family slugs map without mismatch; both retained PDF byte counts and SHA-256 digests independently match the repository checksum manifest.
+
+Still OPEN: seven candidate IDs have no append-only overlay row and must remain without inferred adjudication; final review of all lineage/version/supersession residuals; consolidated 7.1 acceptance report; independent review and owner acceptance. Do not begin 7.2 extraction until 7.1 closure is properly accepted.
+
 ## Session 292 — B2G-7.1 residual reconciliation (2026-12-07)
 
 Resolved in derived views: three duplicate source evidence IDs are now represented by unique occurrence keys; original source ledger remains unchanged; register and custody keys match 88/88. No evidence was deduplicated or upgraded.
