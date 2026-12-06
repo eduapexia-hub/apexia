@@ -1696,3 +1696,10 @@ Next: B2G-6.4 documentary independent corroboration/evidence model. B2F G-11 rem
 
 No content collection or runtime action is authorized. See Session 271 and B2G-7.0 readiness report.
 
+
+## Session 281 — B2G-7.0 primary-source qualification
+
+- **B2G7-01 / cycle and syllabus denominator remains OPEN / BLOCKING.** B4C-040/047/048 gained secondary-hosted issuer-authored discovery copies only. None is issuer-primary verified; all remain REVIEW_REQUIRED. B4C-048's three post streams belong to one advertisement, not three cycles. B4C-047's copy says syllabus will follow; B4C-040's copy says scheme/date will follow.
+- Official WBMSC original PDFs/direct-download remain inaccessible through this retrieval channel. No raw bytes, SHA-256 or metadata custody established.
+- 35-family official-index completeness remains NOT PERFORMED; independent cycle/stage/paper/subject/topic denominator remains NOT FROZEN.
+- Next: continue exact Session 276-approved primary-source candidates; do not promote secondary copies or seal 7.0 based on them.
