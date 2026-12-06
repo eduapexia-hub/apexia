@@ -1,3 +1,18 @@
+## B2G-7.0 Session 273 — source inventory and denominator blockers
+
+Session 273 inventoried repository-held syllabus/scheme evidence. B2G-7.0 remains ENTRY GATE NOT MET. Current blockers:
+
+1. **WBCS 2025 supersession:** B4C-006 points to the April 2025 two-paper PDF, later cancelled by PSC Notice 1. Gazette Notification 695 and PSC Notice 2 govern WBCS 2025. Preserve B4C-006 and publish an append-only supersession adjudication before denominator use.
+2. **Source custody gap:** only WBCSC 27th SET 2025 notice and WBSSC Rules 2025 are retained as issuer PDFs + extracted text in `docs/m3/notices/`; these are respectively an eligibility test and a selection framework, not direct recruitment-cycle syllabus sources. Several full official syllabus inspections (Misc 13/2024, Forest 2018, Fire Operator 2018) survive as reports/transcriptions, but raw PDFs are not retained in the repository.
+3. **Cycle mapping gap:** 35/35 families have a candidate/lead, but only 21 families have a verified bounded recruitment candidate; 9 families have review-required-only recruitment evidence and 3 have unresolved/unverified recruitment leads. This does not prove family completeness.
+4. **Route population gap:** eligibility tests, promotion selection, limited departmental exams, frameworks, indicative notices, drafts, related-ad lineage and direct recruitment must be separate denominator populations.
+5. **Candidate adjudication:** 16 recruitment candidates remain review-required and 9 unverified leads remain. Third-party issuer copies cannot be promoted to first-party without evidence or an explicit qualified disposition.
+6. **Syllabus denominator:** F1 register reports 0 topics/35 families; cycle-aware collections remain empty; family-level source_url is null 35/35. No cycle→stage→paper→subject→topic denominator can yet be frozen.
+7. **B5 starter mismatch:** 21 academic curriculum/programme/course-index/revision leads have no verified recruitment-cycle mapping; exclude from recruitment syllabus coverage unless a specific eligibility/reference relationship is established.
+
+Next: create append-only B4C adjudication overlay; resolve route and lineage populations; map exact recruitment notice vs scheme/syllabus vs corrigendum/result sources; adjudicate unresolved candidates; only then freeze denominator and author detailed B2G-7 plan. External acquisition requires separate owner approval. See Session 273 and `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`.
+
+
 ## B2G-7.0 Session 272 — denominator remains open
 
 The Session 272 69-row B4/R4 candidate inventory is a deduplicated documentary aid, not a complete cycle denominator. It deliberately includes verified bounded claims, review-required records, frameworks, statutory pathways, indicative notices, related-ad lineage, one explicit draft exclusion and unresolved family leads. Do not count framework/indicative/draft/unresolved rows as verified cycles. Remaining blockers: map every candidate to the 35 family records; establish family-to-cycle/employer/post/authority scope; resolve duplicates, related notice lineage and route splits; identify families with no exact cycle evidence; inventory existing cycle-specific syllabus artifacts; derive source-backed stage/paper/subject/topic denominator. B4/R4 PARTIAL; B5/R5 OPEN; B2G-7.0 ENTRY GATE NOT MET. No external retrieval or source acquisition authorized by this session. See Session 272 and `docs/b2g/B2G-7.0_CYCLE_CANDIDATE_RECONCILIATION_SESSIONS100-120_2026-12-06.md`.
