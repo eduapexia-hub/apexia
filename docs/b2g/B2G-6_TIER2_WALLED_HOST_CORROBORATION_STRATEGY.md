@@ -67,3 +67,8 @@ All gates remain NOT STARTED. Execute 6.1 bootstrap/control reconciliation first
 ## Session 264 — inventory checkpoint (2026-12-06)
 
 B2G-6.2 static repository capability/evidence inventory is complete with qualifications. See B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md and Session 264 report. Existing Tier 1 reader, capture, provenance, diff, batch and review contracts have been mapped; secure production transport, host admission policy, independent corroboration, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain unproven or absent. The next gate is 6.3 host admission and URL scope policy. No workflow/network/runtime execution was performed or authorized.
+
+
+## Session 265 — B2G-6.3 host policy checkpoint (2026-12-06)
+
+B2G-6.3 completed with qualifications at documentary scope. See `B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md` and Session 265. The policy creates no live allowlist and admits no actual host. It specifies ownership/delegation proof, exact-host and subdomain separation, shared tenant isolation, canonical URL/path rules, redirect handling, expiry/review/revocation and fail-closed outcomes. No implementation, tests, DNS/HTTP/network, Actions or runtime was performed. **Next: B2G-6.4 independent corroboration and evidence model**, documentary only.
