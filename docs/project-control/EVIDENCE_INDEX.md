@@ -1,3 +1,9 @@
+## Session 275 — B2G-7.0 route-population and denominator diagnostic
+
+- `docs/b2g/B2G-7.0_ROUTE_POPULATION_AND_DENOMINATOR_DIAGNOSTIC_2026-12-06.md` — independently parsed 69-row B4C candidate/status distribution, separates recruitment, eligibility, promotion, limited departmental, framework, lineage, draft and unresolved populations; confirms no denominator freeze.
+- Inputs: B4C inventory `a930e19297bed18e3f0f00793241df70b8e9ed17`; source adjudication overlay `b6af260b67df3b2739bde0dbcf46107bcca6c758`; family crosswalk `cf4933ac9e8ca7a934cb06a5e54b00704ac155ad`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md`. No source retrieval or technical tests.
+
 ## Session 274 — B2G-7/8/9 and M5 R0 roadmap
 
 - `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md` — detailed planning artifact for B2G-7.0–7.7, B2G-8.0–8.6, B2G-9.0–9.6 and M5 R0.1–R0.7. Documentary plan only; no implementation or acceptance evidence.
