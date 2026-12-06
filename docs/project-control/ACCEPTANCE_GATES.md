@@ -1,3 +1,7 @@
+## B2G-6.7 — Session 269
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY DECISION PACKAGE ONLY; OWNER DESIGN ACCEPTANCE PENDING.** Deliverable: `docs/b2g/B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`; Session 269 report. Manual intake, static evidence packages, external capture, future on-demand and scheduled options compared. Recommended posture is manual owner-reviewed intake plus static versioned evidence packages; acquisition remains separately permissioned. Roles, lifecycle, failure/rollback, retention/privacy, monitoring, $0 and approval gates documented. No implementation or runtime activation. Owner design acceptance pending; runtime authorization not implied. B2G-6.8 next.
+
 ## B2G-6.6 — Session 268
 
 **Disposition: COMPLETE WITH QUALIFICATIONS — OFFLINE FEASIBILITY MODEL ONLY; $0 HEADROOM NOT ESTABLISHED.** Deliverable: `docs/b2g/B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`; Session 268 report. Defines workload variables/formulas, hypothetical sensitivity examples, per-invocation vs daily quota constraints, published quota reference and operating-option comparison. No measured source denominator, payload, CPU, DB growth, reviewer load, account usage or remaining headroom. No account access, provisioning, payment, Actions, network, runtime, DB or billing. No $0/runtime acceptance inferred. B2G-6.7 next.
