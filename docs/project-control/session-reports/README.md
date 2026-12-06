@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 252)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-252-senior-B2G5-batch-ledger-api-boundary-hardening.md](SESSION-2026-12-06-252-senior-B2G5-batch-ledger-api-boundary-hardening.md) | Sole Senior — B2G-5.5 batch-ledger argument validation | Adds fail-closed validation for commit/state/recovery lookup keys and crash-injection flags; adversarial tests added. Exact-head test/workflow validation pending. B2G-5 remains open; no runtime or live DB changes. |
+
 ## New report — 2026-12-06 (Session 251)
 
 | Report | Agent / task | Summary |
