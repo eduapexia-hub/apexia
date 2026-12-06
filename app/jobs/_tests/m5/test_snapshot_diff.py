@@ -1,4 +1,5 @@
 """Deterministic fixtures for complete/incomplete snapshot diff semantics."""
+import hashlib
 import pathlib
 import sys
 import unittest
@@ -7,8 +8,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
 from snapshot_diff import SnapshotError, SnapshotItem, compare_snapshots
 
 
+def digest(label):
+    return hashlib.sha256(label.encode("utf-8")).hexdigest()
+
+
 def items(*pairs):
-    return [SnapshotItem(identity, digest) for identity, digest in pairs]
+    return [SnapshotItem(identity, digest(label)) for identity, label in pairs]
 
 
 class SnapshotDiffTests(unittest.TestCase):
@@ -50,7 +55,7 @@ class SnapshotDiffTests(unittest.TestCase):
             compare_snapshots(None, items(("orphan", "h1")), "COMPLETE_ITEMS", items(("a", "h1")))
 
     def test_duplicate_or_invalid_complete_item_quarantines(self):
-        for rows in (items(("a", "h1"), ("a", "h2")), items(("", "h1")), items(("a", "")), [("a", "h1")]):
+        for rows in (items(("a", "h1"), ("a", "h2")), items(("", "h1")), [SnapshotItem("a", "not-a-hash")], [("a", digest("h1"))]):
             with self.subTest(rows=rows), self.assertRaises(SnapshotError):
                 compare_snapshots(None, [], "COMPLETE_ITEMS", rows)
 
