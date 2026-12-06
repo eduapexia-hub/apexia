@@ -1,4 +1,5 @@
 """Failure-injection and replay tests for the offline B2G-5.5 batch protocol model."""
+import hashlib
 import pathlib
 import sys
 import unittest
@@ -11,10 +12,14 @@ from batch_manifest import (
 )
 
 
+def digest(label):
+    return hashlib.sha256(label.encode("utf-8")).hexdigest()
+
+
 def rows():
     return [
-        {"identity": "item-b", "revision_hash": "rev-2", "title": "B"},
-        {"identity": "item-a", "revision_hash": "rev-1", "title": "A"},
+        {"identity": "item-b", "revision_hash": digest("rev-2"), "title": "B"},
+        {"identity": "item-a", "revision_hash": digest("rev-1"), "title": "A"},
     ]
 
 
@@ -68,7 +73,7 @@ class BatchManifestTests(unittest.TestCase):
         self.assertEqual(ledger.prepare(manifest, records), BatchState.COMMITTED)
         self.assertEqual(ledger.commit(manifest.batch_id), BatchState.COMMITTED)
         self.assertEqual(len(ledger.visible_records()), 2)
-        changed = [{"identity": "item-a", "revision_hash": "new-revision"}]
+        changed = [{"identity": "item-a", "revision_hash": digest("new-revision")}]
         conflicting, changed_rows = build_batch_manifest("source-a", "poll-1", "COMPLETE_ITEMS", changed)
         self.assertEqual(conflicting.batch_id, manifest.batch_id)
         with self.assertRaises(BatchError):
@@ -84,9 +89,10 @@ class BatchManifestTests(unittest.TestCase):
         ):
             with self.subTest(tampered=tampered), self.assertRaises(BatchError):
                 ledger.prepare(tampered, records)
-        with self.assertRaises(BatchError):
-            build_batch_manifest("source-a", "poll-2", "COMPLETE_ITEMS",
-                                 [{"identity": "item-a", "revision_hash": " rev-1"}])
+        for invalid_hash in ("rev-1", "A" * 64, " " + digest("rev-1"), "z" * 64):
+            with self.subTest(revision_hash=invalid_hash), self.assertRaises(BatchError):
+                build_batch_manifest("source-a", "poll-2", "COMPLETE_ITEMS",
+                                     [{"identity": "item-a", "revision_hash": invalid_hash}])
 
     def test_recovery_can_resume_after_interruption_between_batches(self):
         ledger = InMemoryBatchLedger()
