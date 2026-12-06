@@ -1592,3 +1592,11 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 ## Senior Session 265 — B2G-6.3 host admission and URL-scope policy (2026-12-06)
 
 **B2G-6.3: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY POLICY ONLY.** Added `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`. It defines evidence-backed exact-host/subdomain/delegation/shared-tenant admission, origin/path scope, URL normalization/rejection, redirects, aliases, expiry, review and revocation. No live host was approved; no production allowlist or enforcement was created. No tests or network/runtime/Actions/DB/deployment/billing actions occurred. **Next: B2G-6.4 independent corroboration and evidence model**, documentation only. PR #15 remains OPEN / DRAFT / UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`. B2G-5 qualified offline-only seal unchanged; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE. Strict $0 and no-runtime boundary retained.
+
+## Senior bootstrap verification — Session 271
+
+- Read the complete 136-line Library operating agreement `ApexJobMasterGPT.md` (v2.0) and applied its bootstrap, evidence, approval and session-archive requirements.
+- Verified immutable audit branch `audit/m5-independent-dossier` at HEAD `55924701ece555411c59841dba9770cd59bc0558`; audit PR #1 remains OPEN / UNMERGED, based on `jobs/m5-primary-recovery`. Read the dossier README, executive report, methodology, detailed findings, architecture, source coverage, pagination, classifier/data-quality, persistence, testing, risk/blocker, remediation roadmap, open questions, both CSV registers, evidence index and changelog. No audit-dossier file was changed.
+- Read current `JUNIOR_TASKS.md`: J-SOURCE-003 is READY, but no junior agent/session identity is assigned in this environment. No junior work was started or falsely marked in progress.
+- PR #15 remains OPEN / DRAFT / UNMERGED. This session had no local checkout, so local working-tree status is not claimed. No test/Actions/source-fetch/runtime/account/DB/secret/deployment/billing action occurred.
+- This control-centre append is based on the verified development-branch checkpoint `b4bd369d8acc620752df63e8dcbcdfad6825bb73` before this append.
