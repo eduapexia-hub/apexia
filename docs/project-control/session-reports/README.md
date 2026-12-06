@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 275)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md](SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md) | Sole Senior — B2G-7.0 route-population and denominator diagnostic | Reconciles 69 B4C rows into distinct route/evidence populations; confirms 7.0 entry gate remains unmet and identifies exact source-custody/identity blockers. No source acquisition or technical tests. |
+
 ## New report — 2026-12-06 (Session 274)
 
 | Report | Agent / task | Summary |
