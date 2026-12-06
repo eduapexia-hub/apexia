@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 253)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-253-senior-B2G5-exact-head-batch-ledger-test-and-push-race-review.md](SESSION-2026-12-06-253-senior-B2G5-exact-head-batch-ledger-test-and-push-race-review.md) | Sole Senior — B2G-5.5 exact-SHA test validation and generated-output push-race review | Candidate 88deeb2 exact offline Python step PASS in Actions run 47627297572; all validation through generated output passed; final generated-output push failed non-fast-forward, no force-push. Artifact 15978127069 retained. Updated Session 252 test disposition and control centre; runtime/live atomicity remain blocked. |
+
 ## New report — 2026-12-06 (Session 252)
 
 | Report | Agent / task | Summary |
