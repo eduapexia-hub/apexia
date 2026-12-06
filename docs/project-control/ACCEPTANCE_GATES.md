@@ -1,3 +1,9 @@
+## Senior Session 283 — B2G-7.0 source cross-reference (2026-12-07)
+
+**Disposition: OFFICIAL DOWNSTREAM SPECIAL EDUCATOR NOTICE CROSS-REFERENCE — ENTRY GATE NOT MET.** WBSSC Memo 1956 dated 30.10.2026 cites the originating Special Educator 1st SLST 2025 Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025. This corroborates notification identity only; original notice and detailed scheme/syllabus remain unverified. B4C-028 remains REVIEW_REQUIRED. PSC MVI Technical 18/2024 remains indicative-only; Co-operative Rules remain framework-only. One evidence row and one append-only adjudication published; no base inventory/crosswalk/canonical changes or raw-byte/hash claims.
+
+No acceptance gate passed or waived. B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; cycle/stage/paper/subject/topic denominator NOT FROZEN. B2G-7.1 onward remains gated. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
 ## Senior Session 280 — B2G-7.0 source cross-reference (2026-12-07)
 
 **Disposition: OFFICIAL DOWNSTREAM NOTICE CROSS-REFERENCE — ENTRY GATE NOT MET.** WBSSC Commission-hosted Clerk and Group-D preliminary interview notices dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. One notification identity with two post streams; original notification and detailed scheme remain unverified. Official portal separately identifies Special Educator 2025, but originating notice/scheme remain open. Three evidence rows and two append-only adjudications published; no base inventory/crosswalk/canonical changes or raw-byte/hash claims.
