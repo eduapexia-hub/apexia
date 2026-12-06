@@ -1,3 +1,9 @@
+## Session 292 — B2G-7.1 residual reconciliation (2026-12-07)
+
+Resolved in derived views: three duplicate source evidence IDs are now represented by unique occurrence keys; original source ledger remains unchanged; register and custody keys match 88/88. No evidence was deduplicated or upgraded.
+
+Still OPEN: complete row-level role/provenance adjudication; custody attempt/result/next-action review; exact version/supersession/companion lineage; independent byte-level SHA-256 verification of the two retained assets before extraction; independent review. A separate duplicate `B2G7-0-SOURCE-281` work-register row was observed but not modified; track as a control-register cleanup item. 7.1 remains IN PROGRESS / NOT SEALED.
+
 ## Session 291 — B2G-7.1 structural normalization findings (2026-12-07)
 
 - **Original source-ledger CSV structure:** 50/51 nonblank rows conform to the 14-column header; one P&RD Gazette record contains an unquoted comma in the title and shifts the remaining columns. Six blank lines are present. The normalized projection repairs the title alignment without modifying the source ledger; the source defect remains recorded for future source-file remediation review.
