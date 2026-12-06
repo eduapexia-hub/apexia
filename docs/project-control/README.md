@@ -1,3 +1,8 @@
+## Roadmap update — Senior Session 261 (2026-12-06)
+- **Full path to M5 acceptance and M6 start:** `docs/project-control/M5_COMPLETION_AND_M6_START_BLUEPRINT_2026-12-06.md`. It decomposes B2G-6 through B2G-9 and M5 R0–R11, dependencies, acceptance/exit criteria, qualifications and handover rules.
+- **Next:** B2G-6 Tier 2 walled-host/corroboration strategy, read-only inventory/design only. B2G-7 syllabus handoff, B2G-8 PWA/offline and B2G-9 product QA are named downstream packages; their detailed contracts remain to be authored and reconciled.
+- **State unchanged:** B2G-5 qualified offline-only seal; M5 NOT ACCEPTED; B2F G-11 deferred/open/not sealed; separate M6 CLOSED until explicit M5 owner acceptance. No runtime/Actions/network/DB/secrets/deployment/billing/merge authority inferred.
+
 ## Current project checkpoint — Senior Session 260 (2026-12-06)
 
 - **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.
