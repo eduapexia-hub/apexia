@@ -1775,3 +1775,11 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Official issuer-hosted PDF https://www.hrb.wb.gov.in/uploads/notices/notice_6992bf38772f5.pdf — Memo 278 dated 16.02.2026 confirms the CBT was held 31.12.2025 and 01.01.2026 and describes raw /100, pro-rated /85, normalized marks and category-wise interview shortlist threshold. Downstream-cycle evidence only; complete scheme/syllabus remains open; raw bytes/hash not retained.
 - Evidence ledger row: S282-WBHRB-062-OFFICIAL-DOWNSTREAM-001; candidate overlay: B4C-062 remains REVIEW_REQUIRED pending original advertisement and full scheme.
 - Session report: docs/project-control/session-reports/SESSION-2026-12-07-282-senior-B2G7-0-WBHRB-GNM-official-cycle-cross-reference.md.
+
+
+## Session 296 — B2G-7.1 qualified seal and B2G-7.2 contract
+
+- Owner decision D-B2G-023: accepts documented 7.1 qualifications and independent-review exception; seals 7.1 and authorizes 7.2 continuation.
+- B2G-7.1 residual review: `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`; 88-row register and custody manifest, 146-link crosswalk, 69 candidate IDs, 35 family slugs, 51 role/provenance/custody mappings, retained PDF hash checks; seven no-overlay candidates and 14 partial/blocked family outcomes remain.
+- B2G-7.2 contract: `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`; contract/inventory design only; no source acquisition or bulk extraction.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-07-296-senior-B2G7-1-qualified-seal-and-7-2-controlled-start.md`.
