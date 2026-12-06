@@ -1,3 +1,14 @@
+## Senior Session 274 — roadmap dependencies and stop conditions (2026-12-06)
+
+The new B2G-7/8/9 + M5 R0 decomposition is published at `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`. It does not resolve existing blockers:
+1. B2G-7.0 cycle/route denominator remains unfrozen; 16 recruitment candidates review-required and 9 leads unverified in the Session 273 classification; route populations and employer/post/branch lineage require adjudication.
+2. Official syllabus source custody remains sparse; historical report inspection is not retained source bytes; third-party sources remain qualified.
+3. External source retrieval requires separate explicit owner approval; no network acquisition is authorized by this plan.
+4. B2G-8 implementation is blocked until current PWA inventory, offline/freshness contract and security review are complete; new runtime/hosting/deployment/cost requires separate approval.
+5. B2G-9 integration depends on upstream B2G-7/8 contracts and evidence; it cannot repair or conceal upstream denominator gaps.
+6. M5 R0.7 reproducibility dossier depends on final exact candidate/evidence; R10 still requires full matrix and explicit owner acceptance.
+All existing M5 B2/R2–R9 blockers remain; B2F G-11 remains deferred/open/not sealed; M5 NOT ACCEPTED; M6 closed.
+
 ## B2G-7.0 Session 273 addendum — source locator adjudication
 
 Append-only overlay published: `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv`. It records WBCS 2025 supersession (B4C-006), recruitment-notice vs syllabus-source split (B4C-016), three branch-specific KMC SAE advertisements sharing one PDF, and shared WBSSC/P&RD/co-operative/WBMSC/court portal locators that must not be treated as duplicate cycles. This is not a full 69-row adjudication and does not freeze the denominator. Remaining cycle/route sufficiency, review-required/unverified evidence and exact source custody remain open.
