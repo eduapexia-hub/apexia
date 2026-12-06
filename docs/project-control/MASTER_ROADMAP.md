@@ -1,3 +1,13 @@
+## Current checkpoint — Senior Session 274 (2026-12-06)
+
+- Published detailed plan: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
+- B2G-7 decomposed into 7.0–7.7; 7.0 remains ENTRY GATE NOT MET and later extraction/handoff work is dependency-gated.
+- B2G-8 decomposed into 8.0–8.6; planned, not started; begin with repository-only PWA inventory and truthful offline contract.
+- B2G-9 decomposed into 9.0–9.6; planned, not started; depends on upstream data/product contracts and exact-candidate integration evidence.
+- M5 R0 decomposed into R0.1–R0.7 as a continuous project-control/reproducibility workstream. Existing R1–R11 definitions and acceptance order remain authoritative.
+- No acceptance criteria were weakened. B2G-5 qualified offline-only seal and B2G-6 documentary qualifications unchanged; B2F G-11 deferred; M5 not accepted; separate M6 closed.
+- Session 274 report: `docs/project-control/session-reports/SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md`.
+
 ## Current checkpoint — Senior Session 273 (2026-12-06)
 
 - **B2G-7.0:** Session 273 completed a repository-only inventory of already-held syllabus/scheme evidence. Deliverable: `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`.
