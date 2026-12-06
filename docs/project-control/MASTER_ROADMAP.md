@@ -1,3 +1,9 @@
+## Senior Session 259 — B2G-5.6 correction-state regression (2026-12-06)
+
+The review lifecycle test now verifies that a same-as-published revision cannot enter correction review and that malformed/no-op correction attempts leave pending revision state unset. Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS, 77/77 Python tests and configured full acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. No production code changed in this follow-up.
+
+B2G-5 remains IN PROGRESS / OFFLINE-ONLY / NOT SEALED. Scope hierarchy, actual transport, database atomicity/durable recovery, account headroom and broader integration/owner acceptance remain open. B2F G-11 deferred; M5 not accepted; B2G-6/M6 not started.
+
 ## Senior Session 258 — B2G-5.6 revision identity consistency (2026-12-06)
 
 The initial and proposed correction revisions in the offline human-review lifecycle now use the same canonical lowercase SHA-256 contract as capture, snapshot and batch hashes. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS, 77/77 Python tests and configured integration/regression gates PASS. Generated-output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
