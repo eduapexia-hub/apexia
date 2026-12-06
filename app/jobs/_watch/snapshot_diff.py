@@ -1,5 +1,6 @@
 """Pure deterministic snapshot comparison for B2G-5; no storage or network effects."""
 from dataclasses import dataclass
+import re
 from typing import Iterable
 
 
@@ -9,6 +10,9 @@ INCOMPLETE_STATES = {
     "RATE_LIMITED", "UNRECOGNISED", "MALFORMED",
 }
 KNOWN_STATES = COMPLETE_STATES | INCOMPLETE_STATES
+
+
+SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 
 
 class SnapshotError(ValueError):
@@ -42,9 +46,10 @@ def _index(items: Iterable[SnapshotItem]) -> dict[str, str]:
     for item in items:
         if not isinstance(item, SnapshotItem):
             raise SnapshotError("snapshot entries must be SnapshotItem records")
-        if (not isinstance(item.identity, str) or not item.identity.strip()
-                or not isinstance(item.card_sha256, str) or not item.card_sha256.strip()):
-            raise SnapshotError("identity and content hash are required strings")
+        if not isinstance(item.identity, str) or not item.identity.strip():
+            raise SnapshotError("identity is required as a nonempty string")
+        if not isinstance(item.card_sha256, str) or not SHA256_RE.fullmatch(item.card_sha256):
+            raise SnapshotError("card_sha256 must be a canonical lowercase SHA-256 digest")
         if item.identity in indexed:
             raise SnapshotError("duplicate identity in complete snapshot")
         indexed[item.identity] = item.card_sha256
