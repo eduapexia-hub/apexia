@@ -1,3 +1,18 @@
+## B2G-5.6 — Session 258 canonical revision hash contract
+
+| Gate | Disposition | Evidence / limitation |
+|---|---|---|
+| Initial review revision identity | **PASS — OFFLINE CONTRACT** | `ReviewLifecycle` constructor now requires canonical lowercase 64-hex SHA-256 |
+| Proposed correction revision identity | **PASS — OFFLINE CONTRACT** | Correction review rejects short, long, uppercase, whitespace-padded and non-hex hashes |
+| Revision-bound approval/publication | **PASS — OFFLINE MODEL** | Existing exact revision binding retained; valid test fixtures use deterministic SHA-256 |
+| Exact-candidate tests | **PASS** | Actions run 47632844948 / run 111 SUCCESS on exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; 77/77 Python tests |
+| Full configured acceptance workflow | **PASS** | B2G-4.2–4.6 / B2G-2 regressions, 688 route/sitemap parity, seven notice fragments, 13,843 links zero broken/missing, ten frozen artifact hashes unchanged |
+| Generated output publication | **PASS** | Workflow pushed generated Life output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126 |
+| Authentication / durable audit / evidence / publication integration | **OPEN / NOT IMPLEMENTED** | Offline state machine only |
+| B2G-5 overall acceptance | **OPEN / NOT SEALED** | 5.1 scope conflict, 5.3 actual transport, 5.5 DB atomicity/recovery, 5.7 account headroom and 5.8 broader integration/owner acceptance remain open |
+
+Run 109 (47629021062) passed 76 Python tests but its final generated-output push failed non-fast-forward because it checked out an older branch SHA. Run 111 is the exact-head successful validation and supersedes that publication race. Session report: `docs/project-control/session-reports/SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md`.
+
 ## B2G-5 final stabilized acceptance — Session 251 / run 98
 
 Exact tested candidate `92b051bbbcbf2899dad7fd1a9c46be78b06568a5`: Actions run **47577660903** / run 98 **SUCCESS**, **75/75 Python tests**, all full B2G-4.6 acceptance steps PASS, including generated-output push. Generated output `dc66e9a65fec5ab5bad2ef1ac21ad165ff06f48f`; artifact `15956966989`. Includes multiply and six-layer nested encoded traversal rejection in URL paths and configured path prefixes. Run 97's non-fast-forward push failure was superseded by this stable successful rerun.
