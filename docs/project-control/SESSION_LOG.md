@@ -1598,3 +1598,8 @@ Owner-requested B2G-6 gates 6.1–6.8 and B2G-7 readiness gate 7.0 recorded in `
 ## Senior Session 263 — B2G-6.1 bootstrap and scope reconciliation (2026-12-06)
 
 Live repo/PR #15/branch/control records reconciled; bootstrap PR head a678482ddafd2edcde0732f79337801f54e0340b, OPEN/DRAFT/UNMERGED. B2G-5 owner-accepted qualified seal confirmed; offline-only boundary and carry-forward limitations preserved. B2G-6.1 COMPLETE (control/scope reconciliation only); B2G-6.2 read-only capability/evidence inventory next. No runtime, Actions, network, DB, secrets, deployment, billing, canonical data or merge action. Report: session-reports/SESSION-2026-12-06-263-senior-B2G6-1-bootstrap-scope-control-reconciliation.md.
+
+
+## Senior Session 264 — B2G-6.2 repository inventory (2026-12-06)
+
+B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Path-level inventory and capability matrix: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Reusable Tier 1 readers, capture/provenance, offline diff/batch/review contracts and tests were mapped. Secure production transport, NIC reader coverage, independent corroboration/host policy, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain absent/unproven/unknown as detailed in the inventory. Six workflow definitions were inspected; none executed. No tests, network, DB, secrets, deployment, billing, production or canonical-data action. Next: B2G-6.3 walled-host admission/URL-scope policy. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
