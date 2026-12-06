@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 287)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-287-senior-B2G7-0-WBSSC-PNRD-source-followup.md](SESSION-2026-12-07-287-senior-B2G7-0-WBSSC-PNRD-source-followup.md) | Sole Senior — WBSSC downstream primary evidence and P&RD official-index follow-up | Rechecked official WBSSC Special Educator and NTS downstream notices; confirmed the originating notification IDs while retaining original notice/scheme gaps. Added official 2016 3rd RLST NT tainted-list evidence and append-only B4C-057 adjudication. P&RD official index showed only an unrelated 2012 contractual Secretary/NS entry; target 2024–25 bulletin and Azure Blob issuer control remain unverified. B2G-7.0 gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 286)
 
 | Report | Agent / task | Summary |
