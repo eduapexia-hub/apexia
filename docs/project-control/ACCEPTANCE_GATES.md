@@ -1,3 +1,7 @@
+## B2G-6.5 — Session 267
+
+**Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY THREAT MODEL ONLY.** Threat model: `docs/b2g/B2G-6.5_THREAT_MODEL_AND_ABUSE_CASE_REVIEW_2026-12-06.md`; Session 267 report. Covers network/SSRF/DNS/redirect, hostile content/prompt injection, source and archive integrity, corroboration laundering, persistence/review/publication, workflow, privacy and cost threats. Each class has existing-control maturity, required mitigation/proof, residual risk and owner. No tests or live checks performed; no threat is technically mitigated by the document. P0 transport/source identity/durable publication risks remain blocking. B2G-6.6 is next; overall B2G-6 remains in progress.
+
 ## B2G-6.4 — Session 266
 
 **Disposition: COMPLETE WITH QUALIFICATIONS — DOCUMENTARY EVIDENCE MODEL ONLY.** Evidence model: `docs/b2g/B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`; report: Session 266. Source classes and claim authority, publisher ownership/syndication independence, duplicates, timestamp/version/hash semantics, archive/stale/withdrawn states, conflict handling and human adjudication are documented. No real source adjudication, live retrieval, archive request, tests, automated matching/scoring, registry/allowlist or canonical mutation. Offline test matrix proposed only. B2G-6.5 threat model is next. Overall B2G-6 remains IN PROGRESS; no runtime/production readiness inferred.
