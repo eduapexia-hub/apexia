@@ -1861,3 +1861,8 @@ Still open:
 ACQ-09 HRB Staff Nurses Grade-II GNM 7/2025 now has a directly linked official issuer-hosted CBT syllabus PDF and 12 source-verbatim headings extracted from page 1. Original PDF bytes were not retained, so byte custody/hash remains open. This does not establish detailed subtopic coverage, full selection scheme, or a complete cycle/topic denominator.
 
 Remaining open: 16 of 17 acquisition groups still lack page-level syllabus extraction or are notice-only; WBPSC 2024 schemes/KPS, WBSSC originating docs/schemes, HRB Pharmacist 10/2023 and exact unresolved HRB candidate mappings, WBMSC primary artifacts, P&RD bulletin/host control, and seven no-overlay candidate adjudications remain unresolved. Independent review and cycle/stage/paper/subject/topic denominator remain outstanding. Further acquisition requires new exact owner scope.
+
+
+## Session 301 — next source follow-up approval gate
+
+A new exact 12-group follow-up proposal has been published from existing residuals: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. **PENDING OWNER APPROVAL — NO NEW EXTERNAL SOURCE CHECK OR RETRIEVAL AUTHORIZED.** If approved, execute one manual/read-only/$0 pass on NP-01..12 only and stop on blocked/access/host ambiguity; if declined, continue repository-only residual disposition. The current 7.2-D/7.2-E deliverables are complete with qualifications, but 7.2 overall remains IN PROGRESS / NOT SEALED due 16 unextracted/notices-only groups, original-byte custody gap, cycle/topic denominator not frozen and independent review outstanding.
