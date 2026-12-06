@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 270)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md](SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md) | Sole Senior — B2G-6.8 strategy consistency and B2G-7 handoff | Internal documentary audit complete with qualifications. B2G-6 ready for owner design review only; not owner-accepted/runtime-ready. B2G-7 readiness blocked on M5 B5/R5 denominator and evidence prerequisites. |
+
 ## New report — 2026-12-06 (Session 269)
 
 | Report | Agent / task | Summary |
