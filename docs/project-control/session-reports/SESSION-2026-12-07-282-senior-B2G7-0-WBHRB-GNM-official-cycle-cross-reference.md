@@ -67,3 +67,10 @@ Continue the exact Session 276-approved candidate list, prioritising the WBSSC o
 ## 7. Publication verification
 
 This report and its linked evidence/control updates are being published on the existing development branch / PR #15. Final live branch head and PR metadata must be fetched after the sequential commits and recorded in the final publication addendum. PR #15 must remain OPEN / DRAFT / UNMERGED; no merge or deployment is authorized.
+
+
+### Publication checkpoint
+
+- PR #15 re-fetched after report, evidence ledger, candidate overlay, archive index and project-control updates: OPEN / DRAFT / UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`; observed head at this checkpoint: `undefined`.
+- Report, archive index, evidence ledger, candidate overlay, CURRENT_STATE, EVIDENCE_INDEX, SESSION_LOG, BLOCKERS and ACCEPTANCE_GATES were written successfully in sequence. Final live head after the closing SESSION_LOG verification entry is recorded there and must be re-fetched.
+- No merge, deployment, tests, Actions, database or canonical-data action occurred.
