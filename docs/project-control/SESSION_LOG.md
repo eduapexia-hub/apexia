@@ -1,3 +1,16 @@
+## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
+
+- Owner explicitly approved the exact Session 276 one-time/manual/read-only public issuer-source scope. Formal approval record published.
+- Fetched and reviewed exact B4C inventory, 35-family crosswalk and adjudication overlay before source inspection.
+- Inspected official WBPSC Indicative Advertisements 10/2024 (B4C-008), 18/2024 (B4C-011), 17/2024 (B4C-012). All confirm separate identities; detailed schemes/syllabi unresolved.
+- Inspected WBSSC official portal (Special Educator and NTS 2025), NTS brochure, and official 05-11-2026 Clerk and Group-D notices. Exact Special Educator source and 3rd RLST 2016 official original remain unresolved.
+- Inspected official City Civil Court Employment Notification 01-2024 and 21-09-2024 examination notice. Two distinct post-specific schemes established for B4C-056; append-only overlay records recommended bounded-verified adjudication pending independent review.
+- Inspected P&RD Gazette Rules 2004 as statutory framework only. The Secretary GP bulletin's Azure Blob host ownership was not established; stopped without retrieval.
+- WBMSC and WBHRB official searches did not surface exact first-party artifacts; third-party copies were not promoted. KPS/co-op/court-family/district leads remain unresolved.
+- Evidence ledger published. Original PDF/HTML bytes not retained; SHA-256 not computed; do not claim byte-level verification.
+- No tests/build/Actions/runtime/DB/canonical mutation/secrets/deployment/billing/paid resource/merge/PR closure.
+- B2G-7.0 remains ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; denominator not frozen. Next: continue exact approved issuer scope, resolve accessible source-byte custody, then 35-family index completeness and independent review.
+
 ## Senior Session 276 — B2G-7.0 source-acquisition scope preparation (2026-12-06)
 
 - Start: PR #15 head 20832294fe9bd6290df3786ea659e527211a655a; branch senior/b2g-1-data-foundation-2026-12-01.
