@@ -1,3 +1,12 @@
+## Current project checkpoint — Senior Session 258 (2026-12-06)
+
+- **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.
+- **B2G-5:** IN PROGRESS / OFFLINE-ONLY / NOT SEALED. B2G-5.6 initial and correction review revisions now require canonical lowercase SHA-256. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS with 77/77 Python tests and configured acceptance checks. Generated-output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
+- **Open B2G-5 gates:** 5.1 Worker/Cron vs M5 v2 scope conflict; 5.3 no actual secure transport; 5.5 whole-batch DB atomicity/durable recovery; 5.7 account/workload headroom; 5.8 broader integration and owner acceptance.
+- **PR #15:** OPEN / DRAFT / UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **B2G-6/M6:** NOT STARTED. Do not start M6 before M5 owner acceptance.
+- **Report:** [Session 258](session-reports/SESSION-2026-12-06-258-senior-B2G5-review-revision-hash-hardening-and-exact-head-validation.md).
+
 ## Current project checkpoint — Senior Session 240 (2026-12-06)
 
 - **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained under D-B2G-018 / Session 239.
