@@ -914,3 +914,8 @@ Actions run 47576342976 on candidate bd2a5da completed SUCCESS with 74/74 Python
 
 ### Session 248 addendum — review revision binding
 Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python tests and full B2G-4.6 acceptance PASS; generated output commit 02bba01. Approval/correction/publication audit events now bind exact revision hashes. See Session 248 report.
+
+## New report — 2026-12-06 (Session 261)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-261-senior-full-M5-completion-roadmap-and-M6-start-blueprint.md](SESSION-2026-12-06-261-senior-full-M5-completion-roadmap-and-M6-start-blueprint.md) | Sole Senior — complete M5 roadmap through separate M6 start gate | Creates the detailed `docs/project-control/M5_COMPLETION_AND_M6_START_BLUEPRINT_2026-12-06.md`, mapping B2G-6–9 and M5 R0–R11, dependencies, exit criteria, qualified blockers, immediate B2G-6 handover and control-centre rules. No implementation/runtime authority or M5 acceptance inferred. |
