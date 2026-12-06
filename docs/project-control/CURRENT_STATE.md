@@ -1,3 +1,9 @@
+## Senior Session 291 — B2G-7.1 source-register normalization pass 1 (2026-12-07)
+
+**Starting HEAD:** `4904531bd0d2bd362890099b20c2fcc250c299f7`. Created a normalized source register and custody manifest from existing repository evidence only. Inputs: 51 nonblank evidence-ledger rows (50 structurally valid; one P&RD title row repaired in the derived view only), 35 family-index review rows, 69-row B4C inventory for candidate-to-family annotation, and two repository-retained issuer-document assets identified by the existing checksum manifest. Outputs: `docs/b2g/B2G-7.1_NORMALIZED_SOURCE_REGISTER_2026-12-07.csv` (88 rows) and `docs/b2g/B2G-7.1_SOURCE_CUSTODY_MANIFEST_2026-12-07.csv` (88 rows). All 69 candidate IDs mapped to existing family slugs; no new IDs or denominator inferred. Original evidence ledger, family matrix, B4C inventory, overlay and canonical data remain unchanged. Six blank lines in the original evidence CSV were excluded; one unquoted comma shifted the P&RD Gazette title and was repaired only in the normalized projection, with a note. Existing retained PDF SHA values were copied from `SHA256SUMS.txt`, not re-hashed in this session. 7.1 remains IN PROGRESS pending structural/source-lineage reconciliation and custody-state review; no 7.2 extraction, schema/canonical/DB changes, external acquisition, Actions/runtime, deployment, billing, or PR lifecycle action.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md`.
+
 ## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
 
 **Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
