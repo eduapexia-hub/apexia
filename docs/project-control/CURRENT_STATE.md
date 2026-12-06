@@ -1,3 +1,13 @@
+## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
+
+**Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
+
+**Disposition:** B2G-7.0 **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT**. This closes the readiness/triage phase; it does not claim that recruitment-cycle or syllabus denominators are frozen, that family completeness is certified, or that M5 gates pass. The 69-row B4C register remains a candidate/lead inventory, not a verified cycle denominator. Session 289's 35-family review remains 21 matches, 9 partial and 5 blocked. B4/R4 PARTIAL; B5/R5 OPEN; independent review outstanding; source-byte custody incomplete.
+
+**B2G-7.1:** OPEN / IN PROGRESS, limited to source-register normalization and evidence-custody reconciliation. Bulk syllabus extraction (7.2), canonical hierarchy/schema (7.3), coverage denominator freeze (7.4), learning-engine handoff (7.5), independent QA (7.6) and final package (7.7) remain gated by their own contracts. No canonical data, DB, runtime, Actions, deployment, billing, PR lifecycle, M5 or M6 changes.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md`.
+
 ## Senior Session 289 — 35-family official-index completeness review (2026-12-07)
 
 Owner explicitly approved a separate bounded manual/read-only review of the exact 35 family slugs in the existing crosswalk. Verified starting branch HEAD: `6e7bc8711ad7b9af4182535d9f246bedfcdc7bee`; branch matched this SHA before work. Published `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv` (35 rows, 12 columns) and Session 289 report. Dispositions: 21 REVIEWED_MATCHES_FOUND; 9 REVIEWED_PARTIAL; 5 BLOCKED_ISSUER_INDEX (all WBMSC families). The bounded review pass is complete, but family completeness is NOT certified. Important leads include Primary TET 2023, 25th/26th/28th SET, WBPSC Miscellaneous 2023, Audit & Accounts 2025, Judicial Service 2025 indicative, additional WBHRB post-specific routes and district-court Employment Notification 01-2025. These remain family-level leads pending exact B4C-to-cycle reconciliation; no candidate inventory, family crosswalk or canonical application data changed.
