@@ -87,3 +87,10 @@ After approval: acquire only approved exact targets; record failed/blocked targe
 Remaining end-of-session control-centre and archive-index updates, final HEAD verification and fetch-back must be completed before report finalization.
 
 Next senior: verify current branch/HEAD/PR and all deliverables, update control centre and archive. Do not execute ACQ-01..17 until exact owner approval. Keep B2G-7.1 sealed with qualifications, B2-F G-11 deferred, M5 not accepted, M6 gated.
+
+
+## 9. Final control-centre publication and fetch-back
+
+Control-centre updates appended for Session 297: CURRENT_STATE, MASTER_ROADMAP, DECISIONS (D-B2G-024), WORK_REGISTER (three task rows), SESSION_LOG, ACCEPTANCE_GATES, BLOCKERS and EVIDENCE_INDEX. The B2G-7.2 contract includes the progress addendum; this report is archived separately. Archive README index is updated in the following finalization commit.
+
+Final verified development branch HEAD: 8c843fdd94825d64d6f0cf046bad956dc8d5f742 at report creation; final control-centre sequence then reached ce07f3426d5c5a337403aad07adab930fdef190d. Final session-report/index verification commits follow. PR #15 remains OPEN / DRAFT / UNMERGED, base senior/b2g-0-blueprint-reconciliation-2026-12-01, head senior/b2g-1-data-foundation-2026-12-01. No main write, merge, deployment, Actions/runtime, DB/canonical data or billing action. Accidental Session 293 main report remains untouched pending owner deletion approval.
