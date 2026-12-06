@@ -1,7 +1,7 @@
 ## New report — 2026-12-06 (Session 276)
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-06-276-senior-B2G7-0-source-acquisition-scope-preparation.md](SESSION-2026-12-06-276-senior-B2G7-0-source-acquisition-scope-preparation.md) | Sole Senior — B2G-7.0 source-acquisition scope preparation | Publishes an exact owner decision request for one-time manual/read-only issuer-source acquisition across 28 candidate IDs and a later bounded 35-family official-index completeness review. No source retrieval; B2G-7.0 entry gate remains unmet pending approval and evidence. |
+| [SESSION-2026-12-06-276-senior-B2G7-0-source-acquisition-scope-preparation.md](SESSION-2026-12-06-276-senior-B2G7-0-source-acquisition-scope-preparation.md) | Sole Senior — B2G-7.0 source-acquisition scope preparation | Publishes an exact owner decision request for one-time manual/read-only issuer-source acquisition across 29 candidate IDs and a later bounded 35-family official-index completeness review. No source retrieval; B2G-7.0 entry gate remains unmet pending approval and evidence. |
 
 ## New report — 2026-12-06 (Session 275)
 
