@@ -1,3 +1,10 @@
+## Current checkpoint — Senior Session 272 (2026-12-06)
+
+- **B2G-7.0:** B4/R4 cycle-candidate consolidation produced 69 stable-ID rows from Sessions 100–120 (+ Session 95); 34 bounded claims verified, 26 review-required, 9 unverified. The 69-row register includes frameworks, lineage, draft and unresolved leads; it is not a cycle denominator. B4/R4 remains PARTIAL; B5/R5 OPEN; entry gate NOT MET.
+- **Next dependency:** crosswalk all candidates to the 35 family records, reconcile cycle/notice lineage and employers/posts, classify framework/indicative/draft/unresolved records out of the denominator, then inventory held syllabus evidence and derive stage/paper/subject/topic denominator. Only then author detailed B2G-7 plan.
+- **No source acquisition:** Session 272 is repository-only synthesis; any external retrieval needs separate owner approval.
+- **Unchanged:** B2G-5 qualified offline-only seal; B2G-6 documentary strategy accepted with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; separate M6 closed/not eligible.
+
 ## Current checkpoint — Senior Session 271 (2026-12-06)
 
 - **B2G-5:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, offline-only.
