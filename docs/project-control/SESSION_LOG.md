@@ -1918,3 +1918,10 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Created `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`; 7.2 starts contract/repository-inventory design only. No external source acquisition or bulk extraction.
 - Session report and archive index published. First 7.2 plan commit `1be3b63221880c44a47581ac1f4ef8f605206af1`; session report commit `418d2d3d6137e670fd7256c38ba4ac6a02c72cfb`. Final branch head pending control-record updates/fetch-back.
 - B2-F G-11 deferred; M5 not accepted; M6 gated. Next: read-only source/cycle/syllabus contract and repository-held lead reconciliation, then mapping-gap matrix and bounded acquisition proposal.
+
+
+### Session 296 final publication verification
+
+- Fetch-back verified the 7.2 contract, Session 296 report, archive README index, CURRENT_STATE, DECISIONS, MASTER_ROADMAP, WORK_REGISTER, SESSION_LOG, ACCEPTANCE_GATES, BLOCKERS and EVIDENCE_INDEX.
+- Final verified development branch / PR #15 head: `8244a52f9725bce7242ea7f627ed8231b299af27`; PR #15 OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head `senior/b2g-1-data-foundation-2026-12-01`.
+- Session 296 report updated with final exact-head/PR verification. No main write, merge, deployment, Actions/runtime, DB/canonical data or billing action. Accidental Session 293 report copy on main remains untouched pending owner approval for deletion.
