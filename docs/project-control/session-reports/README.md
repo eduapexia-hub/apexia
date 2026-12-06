@@ -1153,3 +1153,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-299-senior-B2G7-2-register-QA-and-source-residual-review.md](SESSION-2026-12-07-299-senior-B2G7-2-register-QA-and-source-residual-review.md) | Sole Senior — B2G-7.2-E source register structural and cross-artifact QA | Validates 17 unique ordered ACQ rows, 15-column CSV, no raw-byte/hash/extraction overclaims, seven residual candidates preserved, and consistency against proposal/report/contract/prior evidence. QA complete with qualifications; source-byte custody and page-level syllabus extraction remain open; 7.2 not sealed. |
+
+
+## New report — 2026-12-07 (Session 300)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md](SESSION-2026-12-07-300-senior-B2G7-2-official-HRB-GNM-syllabus-extraction-and-register-revalidation.md) | Sole Senior — official HRB GNM CBT syllabus extraction and register revalidation | Follows exact official HRB notices-index PDF link within approved ACQ-09. Extracts 12 source-verbatim GNM CBT syllabus headings from PDF page 1, corrects ACQ-09 and revalidates 17-group CSV. Original bytes not retained; no hash/size/MIME claims; 16 other target groups remain unresolved/not extracted. 7.2 not sealed. |
