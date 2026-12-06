@@ -1,3 +1,11 @@
+## Session 287 update — B2G7-0-SOURCE-01 / WBSSC and P&RD (2026-12-07)
+
+**Status OPEN / PARTIAL DOWNSTREAM CORROBORATION; ORIGINAL DOCUMENTS AND SCHEME OPEN.** B4C-028 official Memo 1956 confirms originating Special Educator Notification 1702/7002/CSSC/ESTT/2025 (09.09.2025), but original notice and full scheme/syllabus remain unrecovered. B4C-029 official Clerk Memo 2037 and Group-D Memo 2036 confirm one NTS Notification 1803/7014/CSSC/ESTT/2025 (09.10.2025) with separate post streams; original notice and detailed post-wise schemes remain unrecovered. B4C-057 official 114-page tainted-candidate list confirms the 3rd RLST NT 2016 exam and post labels, but is not the original Advertisement 01/NT/2016 or scheme; it remains REVIEW_REQUIRED.
+
+P&RD official notifications index page 226 shows only a 2012 contractual retired-employee GP Secretary/Nirman Sahayak item in the relevant search context, not the target 2024–25 bulletin. Exact official-site search did not locate the target bulletin or establish Azure Blob issuer control. Do not open/promote the Azure Blob without proof of issuer control.
+
+B2G-7.0 entry gate remains NOT MET; 35-family official-index completeness, independent review and cycle/stage/paper/subject/topic denominator remain outstanding. Full report: `docs/project-control/session-reports/SESSION-2026-12-07-287-senior-B2G7-0-WBSSC-PNRD-source-followup.md`.
+
 ## Session 286 update — B2G7-0-SOURCE-01 / WBMSC B4C-036–048 (2026-12-07)
 
 **Status OPEN / BLOCKED ON ACCESSIBLE ISSUER EVIDENCE.** Within the exact Session 276-approved scope, the WBMSC issuer root (`mscwb.org` / `www.mscwb.org`) and frozen B4C-040 direct download locator remained inaccessible to the available reader. Exact-identifier searches scoped to the issuer domain and WBMSC application/document host returned no matching first-party originals. Search results from third-party hosts remain discovery-only and cannot upgrade candidate evidence. No original bytes/hash or source custody metadata was obtained; no candidate status or denominator changed.
