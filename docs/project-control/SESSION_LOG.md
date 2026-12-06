@@ -1,3 +1,14 @@
+## Senior Session 291 — B2G-7.1 source-register normalization pass 1 (2026-12-07)
+
+- Start HEAD `4904531bd0d2bd362890099b20c2fcc250c299f7`; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- Read `ApexJobMasterGPT.md`, Session 290, current controls, 7.0 blueprint and exact source artifacts.
+- Structural audit: source evidence CSV contains 51 nonblank rows: 50 match its 14-column header; one P&RD Gazette title has an unquoted comma and shifts columns; six blank lines are ignored. The 35-family review matrix has 35/35 valid 12-column rows; B4C inventory has 69 rows.
+- Published normalized 88-row source register and 88-row custody manifest. One malformed row repaired in derived projection only; original evidence ledger preserved. All candidate IDs mapped to the existing 35 family slugs; no denominator freeze.
+- Added two retained repository source-asset records from existing syllabus inventory/checksum manifest; hashes are manifest-recorded and NOT re-hashed in this session.
+- Repository-only transformation; no external URLs, source downloads, tests/runtime, Actions, canonical data, DB/schema, secrets, deployment, billing, paid resources, merge or PR closure.
+- 7.1 remains IN PROGRESS. Next: audit normalized rows against source IDs, provenance/role classification, custody manifest completeness and version/lineage references; then one bounded reconciliation report. Do not start 7.2 or broaden acquisition.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-291-senior-B2G7-1-source-register-normalization-pass1.md`.
+
 ## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
 
 - Starting HEAD: `37ac20037fa5d1bf514f200a6770875affa8c00c`; branch `senior/b2g-1-data-foundation-2026-12-01`.
