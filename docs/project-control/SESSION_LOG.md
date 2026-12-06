@@ -2,7 +2,7 @@
 
 - Start: PR #15 head 20832294fe9bd6290df3786ea659e527211a655a; branch senior/b2g-1-data-foundation-2026-12-01.
 - Read the Library operating agreement, Session 275 report/diagnostic, Session 274 blueprint, Session 273 source-custody inventory, Session 272 B4C inventory/overlay and current control centre.
-- Created docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md and this Session 276 report. Request covers 28 candidate IDs and a later bounded 35-family official-index completeness review; it is not authorization to retrieve.
+- Created docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md and this Session 276 report. Request covers 29 candidate IDs and a later bounded 35-family official-index completeness review; it is not authorization to retrieve.
 - No external URL opened, PDF downloaded, source hash, tests, build, Actions, runtime, DB/canonical data, secrets, deployment, billing, paid resource, merge or PR closure.
 - Next: explicit owner decision on the request; no acquisition before approval. B2G-7.0 entry gate NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; M5 NOT ACCEPTED; B2F G-11 DEFERRED; M6 CLOSED.
 
