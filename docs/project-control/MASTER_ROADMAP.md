@@ -730,3 +730,8 @@ Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_
 - Updated 17-group register now has ACQ-09 as one source-verbatim extraction-complete row; 16 groups remain not extracted or notice-only. Structural QA re-run passes: 17 rows, 15 fields, unique IDs, valid widths, raw-byte false and SHA blank throughout.
 - Updated 7.2-D attempt report and 7.2-E QA addendum; Session 298/299 reports have post-follow-through appendices; Session 300 report indexed below.
 - B2G-7.2 overall IN PROGRESS / NOT SEALED; one syllabus heading set does not establish full syllabus or cycle denominator. Next owner-facing residual/scope decision packet from existing evidence. Any additional source acquisition needs new exact approval.
+
+
+## B2G-7.2 next source scope decision — Session 301 (2026-12-07)
+
+Published a 12-group exact official-source follow-up proposal from existing residuals only: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. Status PROPOSED / OWNER APPROVAL REQUIRED; no new external check or retrieval. If approved, one manual/read-only/$0 issuer-index/direct-source pass, exact target groups only, stop on blocked/unverified host, preserve custody/extraction uncertainty. No adjacent crawl, retry, alternate host, mirror promotion, Azure Blob access, canonical/schema/app/DB/runtime/Actions/deployment/billing/merge/denominator/M5/M6 action. If declined, repository-only residual disposition. 7.2 remains IN PROGRESS / NOT SEALED.
