@@ -1,3 +1,11 @@
+## Senior Session 286 — WBMSC source-retrieval limitation (2026-12-07)
+
+- Bounded exact candidate scope: B4C-036–048 only, under Session 276 approval.
+- `https://www.mscwb.org/`, `https://mscwb.org/` and the frozen B4C-040 official download locator were inaccessible to the available reader. Exact-identifier searches scoped to `mscwb.org` and `mscwbonline.applythrunet.co.in/ApplicationDoc` returned no matching issuer-hosted originals.
+- Third-party mirrors surfaced by discovery searches remain non-primary; no new evidence ledger row or candidate adjudication was added because no new primary evidence was obtained and duplicate secondary discovery would not improve provenance.
+- No raw source bytes, SHA-256, MIME, byte size or page count claimed. No candidate status, denominator or canonical application data changed.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-07-286-senior-B2G7-0-WBMSC-primary-source-recovery-attempt.md`.
+
 ## Senior Session 285 — WBHRB primary portal and GNM downstream verification (2026-12-07)
 
 - Official issuer portal: https://www.hrb.wb.gov.in/ — identifies the West Bengal Health Recruitment Board and states “Only Official Website”. Do not confuse with `wbhrb.in` (redirects to a general information site) or rely on `wbhealthprotal.org` as issuer-hosted evidence without independent authentication.
