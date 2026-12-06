@@ -1925,3 +1925,13 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Fetch-back verified the 7.2 contract, Session 296 report, archive README index, CURRENT_STATE, DECISIONS, MASTER_ROADMAP, WORK_REGISTER, SESSION_LOG, ACCEPTANCE_GATES, BLOCKERS and EVIDENCE_INDEX.
 - Final verified development branch / PR #15 head: `8244a52f9725bce7242ea7f627ed8231b299af27`; PR #15 OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`; head `senior/b2g-1-data-foundation-2026-12-01`.
 - Session 296 report updated with final exact-head/PR verification. No main write, merge, deployment, Actions/runtime, DB/canonical data or billing action. Accidental Session 293 report copy on main remains untouched pending owner approval for deletion.
+
+
+## Senior Session 297 — B2G-7.2 inventory/design and acquisition proposal (2026-12-07)
+
+- Read full ApexJobMasterGPT.md v2.0 and Session 296 handover/control records; verified PR #15 OPEN/DRAFT/UNMERGED, development branch and starting HEAD 8c5e2e697a420ae14b7ef95cb027b522f77a5174.
+- Reconciled 88 normalized register, 88 custody, 146 crosswalk links, 69 candidate IDs, 51 source observations, 35 family index rows and 21 B5 leads. Published 69-candidate source-cycle-syllabus gap matrix and repository inventory report. Candidate population not cycle denominator; B5 leads not recruitment syllabus coverage; 3 scheme/syllabus string signals not page extraction.
+- Published draft extraction register/evidence rubric E0–E5 and 20 synthetic adversarial fixtures. Published 17-group bounded official-source acquisition proposal with known locators and stop rules.
+- No external source retrieval/download, real syllabus extraction, automated parser runtime, canonical schema/data, DB, app, Actions, deployment, billing, paid resource, merge or PR lifecycle action. 7.2-D awaits exact owner approval; 7.2 remains NOT SEALED.
+- Deliverables/commits: matrix 44f6d610cd0d7706cbd13a25a18c48622dbc5d6c; inventory 4c49b7e490ffc0f2e3625b4265e3e7e3c0b36f89; proposal bd6dee5308b4536c3df633dd9671cde399aa1c85; rubric/fixtures 953df3ba7dc090290ebb4afe026d4e43bb95d52a; contract addendum 17a7efb54f535f2d88519cf51e6a5e756e8d09c3; report 8c843fdd94825d64d6f0cf046bad956dc8d5f742.
+- Next: owner approve exact finite proposal or specify reduction; then retrieve exact issuer targets manually/read-only, preserve custody and extract with page/section locators and QA. Keep 7.1 sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated.
