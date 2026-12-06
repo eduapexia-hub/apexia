@@ -1,3 +1,9 @@
+## Senior Session 280 — B2G-7.0 source cross-reference (2026-12-07)
+
+**Disposition: OFFICIAL DOWNSTREAM NOTICE CROSS-REFERENCE — ENTRY GATE NOT MET.** WBSSC Commission-hosted Clerk and Group-D preliminary interview notices dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. One notification identity with two post streams; original notification and detailed scheme remain unverified. Official portal separately identifies Special Educator 2025, but originating notice/scheme remain open. Three evidence rows and two append-only adjudications published; no base inventory/crosswalk/canonical changes or raw-byte/hash claims.
+
+No acceptance gate passed or waived. B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; cycle/stage/paper/subject/topic denominator NOT FROZEN. B2G-7.1 onward remains gated. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
 ## Senior Session 279 — B2G-7.0 source follow-up (2026-12-07)
 
 **Disposition: PARTIAL OFFICIAL INDEX / LOCATOR INSPECTION — ENTRY GATE NOT MET.** WBHRB official archive and homepage notice index corroborate Pharmacist Grade III 10/2023 advertisement identity; linked PDFs inaccessible, so no scheme or byte/hash proof. GNM 7/2025 official original not recovered in bounded archive review; secondary copies remain discovery-only. WBSSC 3rd RLST NT 2016 original-notice copy found on third-party host only; WBMSC B4C-040 issuer locator inaccessible. Evidence ledger and append-only adjudication overlay updated. No base inventory, crosswalk or canonical data changed.
