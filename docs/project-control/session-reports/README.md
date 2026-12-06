@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 259)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-259-senior-B2G5-correction-review-state-preservation-exact-head-validation.md](SESSION-2026-12-06-259-senior-B2G5-correction-review-state-preservation-exact-head-validation.md) | Sole Senior — B2G-5.6 correction state-preservation regression | Rejects same-as-published correction hashes and asserts invalid/no-op corrections leave pending state unchanged. Exact candidate 21ec900; Actions run 47633450799 SUCCESS, 77/77 tests; generated output e392d16; artifact 15981016179. Offline-only; B2G-5 remains open. |
+
 ## New report — 2026-12-06 (Session 258)
 
 | Report | Agent / task | Summary |
