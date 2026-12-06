@@ -635,3 +635,16 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 
 **Status:** Planning artifact only; owner approval for runtime or any prohibited action remains absent.  
 **Plan:** Adopted as the senior-agent delivery decomposition reference (not owner approval of future implementation): `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`, gates 6.1–6.8 and 7.0 B2G-7 readiness. The plan preserves existing B2G-6 read-only strategy and strict $0 constraints. All gates remain NOT STARTED. Any Actions, recurring runtime, network source fetch, Worker/Cron, DB/schema/write, secrets, deployment, billing, paid resources or automated scoring/matching/publication requires separate explicit owner approval. M5 remains not accepted; B2F G-11 deferred; separate M6 closed.
+
+
+
+## D-B2G-020 — Owner-approved B2G-6 documentary strategy direction and B2G-7 readiness continuation (2026-12-06)
+
+- **Authority:** Owner instruction in ChatGPT: “I do approve you to go ahead with your proposals. So I am fine with it. Yu may proceed with my approval.”
+- **Decision recorded:** Accept the B2G-6 documentary strategy direction with qualifications and proceed to B2G-7 readiness work. The selected design posture remains manual owner-reviewed evidence intake with static, versioned evidence packages; acquisition remains separately permissioned.
+- **Scope:** B2G-6 design/documentary acceptance only; authorizes continued repository-only B2G-7 readiness investigation, denominator reconciliation, planning and control-record work.
+- **Explicit exclusions:** This decision does NOT authorize source/network/browser/archive acquisition; Actions; recurring runtime; Worker/Cron; host admission/allowlist; account or quota access; DB/schema/migration/live writes; secrets; deployment; billing/payment method/paid resources; automated matching/scoring/publication; canonical syllabus mutation; PR merge/closure; production/main changes; or M6.
+- **Qualifications retained:** no independent senior review; transport/host enforcement absent; hostile-content sandboxing unproven; durable authenticated evidence/review/publication absent; DB atomicity/recovery unproven; account-specific $0 headroom unknown.
+- **B2G-7 gate:** 7.0 may proceed as offline readiness work. Syllabus collection and external acquisition require a separate explicit approval after the detailed plan and denominator are prepared.
+- **Evidence:** Session 271 report and `docs/b2g/B2G-7.0_READINESS_AND_SCOPE_RECONCILIATION_2026-12-06.md`.
+
