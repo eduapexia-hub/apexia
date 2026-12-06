@@ -46,6 +46,12 @@ def _digest(text):
     return sha256(text.encode("utf-8")).hexdigest()
 
 
+def _require_batch_id(batch_id):
+    """Reject malformed lookup keys before they reach internal dictionaries."""
+    if not isinstance(batch_id, str) or not batch_id.strip() or batch_id != batch_id.strip():
+        raise BatchError("batch_id must be a stable nonempty string")
+
+
 def _validated_records(records):
     if not isinstance(records, (list, tuple)):
         raise BatchError("records must be a list or tuple")
@@ -157,6 +163,9 @@ class InMemoryBatchLedger:
     def commit(self, batch_id, *, fail_before_visibility=False):
         """Publish one batch at a serialized in-memory visibility point (simulation only)."""
         with self._lock:
+            _require_batch_id(batch_id)
+            if not isinstance(fail_before_visibility, bool):
+                raise BatchError("fail_before_visibility must be boolean")
             if batch_id in self._committed:
                 return BatchState.COMMITTED
             staged = self._prepared.get(batch_id)
@@ -172,6 +181,8 @@ class InMemoryBatchLedger:
     def recover(self, *, fail_before_batch_id=None):
         """Idempotently finish prepared batches; fault injection models interrupted recovery."""
         with self._lock:
+            if fail_before_batch_id is not None:
+                _require_batch_id(fail_before_batch_id)
             recovered = []
             for batch_id in sorted(tuple(self._prepared)):
                 if batch_id == fail_before_batch_id:
@@ -192,6 +203,7 @@ class InMemoryBatchLedger:
 
     def batch_state(self, batch_id):
         with self._lock:
+            _require_batch_id(batch_id)
             if batch_id in self._committed:
                 return BatchState.COMMITTED
             if batch_id in self._prepared:
