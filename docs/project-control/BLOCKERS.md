@@ -1,3 +1,7 @@
+## Session 294 — default-branch publication cleanup (2026-12-07)
+
+OPEN / OWNER DECISION REQUIRED: one Session 293 documentation report was accidentally committed to default `main` because the create-file call omitted an explicit branch argument. Exact commit `27b5b9d3c34c6ec42b19ce5d5ff4cec54b4dde9f` changes only `docs/project-control/session-reports/SESSION-2026-12-07-293-senior-B2G7-1-provenance-lineage-and-retained-hash-review.md`. An identical copy now exists on the development branch (commit `f7b8932c8498ff81235f362c3aa79f08855a6003`). No further main writes. Do not delete the accidental main copy until explicit owner approval; deletion is a destructive GitHub file operation. See Session 294.
+
 ## Session 293 — B2G-7.1 remaining residuals (2026-12-07)
 
 Resolved: role/provenance/custody-state mapping is internally consistent across all 51 source observations; 146-link candidate/overlay/family crosswalk published; 69 candidate IDs and 35 family slugs map without mismatch; both retained PDF byte counts and SHA-256 digests independently match the repository checksum manifest.
