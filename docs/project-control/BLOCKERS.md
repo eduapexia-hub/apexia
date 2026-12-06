@@ -1,3 +1,7 @@
+## B2G-7.0 Session 273 addendum — source locator adjudication
+
+Append-only overlay published: `docs/b2g/B2G-7.0_CANDIDATE_SOURCE_ADJUDICATION_OVERLAY_2026-12-06.csv`. It records WBCS 2025 supersession (B4C-006), recruitment-notice vs syllabus-source split (B4C-016), three branch-specific KMC SAE advertisements sharing one PDF, and shared WBSSC/P&RD/co-operative/WBMSC/court portal locators that must not be treated as duplicate cycles. This is not a full 69-row adjudication and does not freeze the denominator. Remaining cycle/route sufficiency, review-required/unverified evidence and exact source custody remain open.
+
 ## B2G-7.0 Session 273 — source inventory and denominator blockers
 
 Session 273 inventoried repository-held syllabus/scheme evidence. B2G-7.0 remains ENTRY GATE NOT MET. Current blockers:
