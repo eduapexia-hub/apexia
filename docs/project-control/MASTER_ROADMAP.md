@@ -1,3 +1,15 @@
+## Senior Session 283 — B2G-7.0 WBSSC Special Educator official downstream cross-reference (2026-12-07)
+
+Official WBSSC downstream Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026 expressly identifies Special Education Teachers recruitment under 1st SLST 2025 and cites originating Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025, plus applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025. The official candidate portal independently lists Special Educator and NTS as separate tracks. This corroborates B4C-028 notification identity only; original notice, detailed terms, scheme/syllabus and source-byte custody remain open. B4C-028 stays REVIEW_REQUIRED.
+
+Re-opened official WBPSC MVI Technical 18/2024 indicative notice: it confirms the Transport Department post identity but defers detailed recruitment information. Re-opened Co-operative Societies Rules 2011 Rule 105: recruitment/selection is society-specific and does not establish a universal co-operative examination. WBMSC `mscwb.org` issuer access remains unavailable; secondary copies remain discovery-only. No exact KPS source recovered.
+
+Appended evidence row `S283-WBSSC-SPL-EDU-DOWNSTREAM-001` and append-only B4C-028 adjudication. No base inventory, family crosswalk or canonical application data changed. Original PDF bytes/hash not retained. No tests, Actions, runtime, DB/schema/canonical writes, secrets, deployment, billing, paid services, merge or PR closure. No independent review.
+
+**Gate unchanged:** B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; recruitment-cycle/stage/paper/subject/topic denominator NOT FROZEN. B2G-7.1 onward gated; B2G-8/9 planned/not started; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-283-senior-B2G7-0-WBSSC-Special-Educator-cross-reference-and-official-index-followup.md`. Continue exact Session 276-approved candidate scope, then perform bounded 35-family official-index completeness review and independent denominator reconciliation. Do not seal 7.0 or start 7.1 early.
+
 ## Senior Session 280 — B2G-7.0 WBSSC NTS official downstream cross-reference (2026-12-07)
 
 Official WBSSC Commission-hosted Clerk and Group-D preliminary interview notices dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. This confirms one notification identity and two distinct post streams, not two independent recruitment cycles. Detailed original notification and scheme remain open. Official portal lists Special Educator 2025 as a separate track, but no originating notice/scheme was inspected. Evidence ledger and append-only overlay updated; no base inventory/crosswalk/canonical data changes. **B2G-7.0 entry gate remains NOT MET.** Continue approved source candidates, then 35-family official-index review and denominator reconciliation; do not start 7.1.
