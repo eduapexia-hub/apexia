@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 288)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-288-senior-B2G7-0-KPS-cooperative-PNRD-portal.md](SESSION-2026-12-07-288-senior-B2G7-0-KPS-cooperative-PNRD-portal.md) | Sole Senior — KPS, co-operative route and P&RD issuer-portal resolution | Exact official-domain searches did not recover a KPS cycle or employer-specific co-operative recruitment notice. Official co-operative rules remain a framework, not a universal exam. Established the legacy P&RD official portal link to prd.wb.gov.in; target Secretary GP bulletin and Azure Blob issuer control remain unverified. Appended S288-PNRD-PORTAL-001. B2G-7.0 gate remains unmet. |
+
 ## New report — 2026-12-07 (Session 287)
 
 | Report | Agent / task | Summary |
