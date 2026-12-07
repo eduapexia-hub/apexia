@@ -1,3 +1,13 @@
+## Session 317 — newly confirmed B2G-7.3 blockers (2026-12-07)
+
+- **OUTPUT-BOUNDARY:** Jobs generator deletes `ROOT/public/jobs`; feeds writes tracked vacancies CSV/RSS/sitemap and removes the retired Jobs sitemap. Any future parity run must confine these effects to a disposable staged root.
+- **LIFE-ROOT:** Life generator resolves root from its module location and has no root override; it needs a repository-shaped disposable copy.
+- **BUILD-NETWORK:** `npm run build` invokes `scripts/gen-syllabus-map.mjs`, which attempts Supabase REST retrieval and writes JSON/SQL outputs. Do not use as an offline QA command.
+- **CANDIDATE-TEST-PORTABILITY:** `syllabus-engine-phase15/candidate-tests.mjs` writes under `/home/user/` and imports `./APEXIA_PHASE15_VARIABLE_DEPTH_VALIDATOR.mjs`; that exact case-sensitive path is absent from the pinned tree (lower-case validator files exist elsewhere). Do not run as-is.
+- **NO-B2G73-CI:** Six workflow files exist at pinned tree; none is a dedicated B2G-7.3 fixture/adapter workflow.
+- All are design/validation blockers only; no production action authorized or performed.
+
+
 ## Session 316 — B2G-7.3 open gates (2026-12-07)
 
 - **Semantic validation:** A01–A30 are structurally valid design vectors, but no executable semantic harness or adapter exists; do not call the 10/10 structural pass a semantic test pass.

@@ -1,3 +1,18 @@
+## Senior Session 317 — B2G-7.3 compatibility gate update (2026-12-07)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Bounded source-content/output inspection | COMPLETE WITH QUALIFICATIONS | Exact source blob SHAs and read/write boundaries recorded in Session 317 addendum; no exhaustive content search claim |
+| Jobs/feeds generated-output parity | NOT RUN | Jobs generator recursively removes/rebuilds `public/jobs`; feeds writes CSV/RSS/sitemap |
+| Life Engine generated-output parity | NOT RUN | Module-relative root; disposable repository-shaped staging required |
+| Package build as offline check | BLOCKED / NOT SAFE | `npm run build` invokes Supabase-fetching and file-writing `gen-syllabus-map.mjs` |
+| Phase 1.5 candidate test script | BLOCKED / NOT SAFE AS-IS | `/home/user/` writes and case-sensitive import path absent from pinned tree |
+| No-network temporary-root harness | NOT BUILT | Specification and staging manifest remain next |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not carry forward |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
 ## Senior Session 316 — B2G-7.3 checkpoint (2026-12-07)
 
 | Gate | Status | Evidence / qualification |

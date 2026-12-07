@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 317 (2026-12-07)
+
+Session 317 completed a bounded source-content/generated-output compatibility pass at PR #18 HEAD `664c6d040d64cbb2c4bcfd72c70a6534da0f9284`. It confirmed 35 Jobs family rows, zero Jobs cycle/cycle-authority edges, generated-output write boundaries, a Supabase/networking `npm run build` hazard, and a case-sensitive missing import in the existing Phase 1.5 candidate test script. No runtime/build/test/DB operation was executed. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 317](session-reports/SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md) and [compatibility addendum](../b2g/B2G-7.3_SOURCE_CONTENT_AND_GENERATED_OUTPUT_COMPATIBILITY_ADDENDUM_SESSION317_2026-12-07.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 316 (2026-12-07)
 
 B2G-7.3 remains **IN PROGRESS / NOT SEALED**. PR #18 is OPEN / DRAFT / UNMERGED at the Session 316 verified head. A01–A30 passed 10/10 structural assertions only; semantic fixture execution, exhaustive compatibility search, offline harness, independent review and separate implementation approval remain outstanding. Continue from [Session 316](session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md). B2-F G-11 remains DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.

@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 317)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md](SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md) | Sole Senior — bounded source-content and generated-output compatibility | Pins the PR #18 source tree, records direct consumers and generated write boundaries, confirms no Jobs cycle rows, flags package-build Supabase/network writes and a stale candidate test absolute-path/import blocker. No runtime action. |
+
+
+
 ## New report — 2026-12-07 (Session 316)
 
 | Report | Agent / task | Summary |
