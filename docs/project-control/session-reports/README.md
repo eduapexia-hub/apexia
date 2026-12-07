@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 312)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-312-senior-B2G7-3-field-evidence-mapping-and-fixture-review.md](SESSION-2026-12-07-312-senior-B2G7-3-field-evidence-mapping-and-fixture-review.md) | Sole Senior — map B2G-7.3 proposed fields to repository evidence and review 24 adversarial fixtures | Documents exact current Jobs/Life Engine counts, field status mapping, internal Life Engine cycle/window overlap (not a Jobs crosswalk), design-level fixture review and next compatibility/independent-review gates. No tests or canonical mutation claimed. |
+
 ## New B2G-7.3 logical schema draft — 2026-12-07 (Session 311)
 | Document | Scope | Summary |
 |---|---|---|
