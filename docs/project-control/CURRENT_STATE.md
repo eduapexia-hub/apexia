@@ -1,3 +1,7 @@
+## Session 310 control-register structural QA addendum (2026-12-07)
+
+Post-publication fetch-back found eight inherited B2G-5.1..5.8 rows in WORK_REGISTER.csv had nine parsed fields against the existing eleven-column header. No values were inferred or rewritten: two empty trailing cells were appended to each of those eight legacy rows. The new Session 310 row already matched all eleven header fields. Quote-aware parser now confirms 161 rows including header, all 11 columns, and the Session 310 work ID is present. This was a structural alignment only; the eight prior work-item meanings/statuses were not changed.
+
 ## Senior Session 310 — NP-01..NP-10 crosswalk reconciliation and reviewer-packet update (2026-12-07)
 
 Reconciled Session 309 evidence into both existing crosswalks without changing any provisional B4C candidate link. The Session 305 NP-to-prior-register crosswalk now has 13 rows × 13 columns; the Session 303 NP-to-17-group/69-candidate crosswalk has 13 rows × 16 columns. NP-01..NP-10 carry Session 309 deltas; NP-11/NP-12 are explicitly outside that pass. All ten in-scope rows record candidate_association_changed=false and denominator_changed=false. B4C-066/067 overlap and the three distinct court cycles are preserved.
