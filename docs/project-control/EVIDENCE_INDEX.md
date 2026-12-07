@@ -1822,3 +1822,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 
 - Exact 12-group next pass proposal: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md — prepared from existing source/cycle/syllabus gaps; NP-01..12 known official locators, manual/read-only/$0 one-pass scope and stop rules; NO external retrieval performed; OWNER APPROVAL REQUIRED.
 - Session report: docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md. Next owner decision is approve exact NP-01..12 or decline and keep repository-only work.
+
+## Session 313 evidence additions (2026-12-07)
+
+- `docs/b2g/B2G-7.3_ADVERSARIAL_HIERARCHY_AND_PHASE15_MODEL_REVIEW_SESSION313_2026-12-07.md` — A01–A30 adversarial extension; exact Phase 1.5 registry counts; source/cycle identity findings; RecruitmentEvent recommendation; OfficialItem and namespace boundaries; editorial artifact parity qualifications.
+- `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md` — committed editorial/learning ID parity and 225-record candidate bundle difference; separate historical Wave 2 snapshot.
+- `docs/b2g/B2G-7.3_FIELD_TO_EVIDENCE_MAPPING_SESSION312_2026-12-07.md` and `B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md` — source/cycle/field map and Phase 1.5 candidate registry reconciliation.
+- `docs/project-control/session-reports/SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md` — session findings, limits, status and next steps.
