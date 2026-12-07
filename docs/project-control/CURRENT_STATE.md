@@ -1,3 +1,14 @@
+## Senior Session 305 — approved residual source pass (2026-12-07)
+
+Owner approved the exact Session 304 P0/P1 official-source-only manual $0/read-only pass. Session 305 assessed all 12 named target groups and opened/extracted official 10-page Purba Medinipur 01/DRC 2025 scheme (four posts, PDF pp.4–6) and official 7-page City Civil Court 01-2024 scheme (two posts, pp.2–3). Opened 9-page WBSSC Special Educator 1st SLST 2025 notification and extracted selection scheme, not detailed syllabus. Opened one-page Secretary GP 2024-25 bulletin and extracted syllabus, but issuer Blob control remains unverified. Official WBPSC indicative ads, HRB archive IDs and WBSSC NTS downstream memo were corroborated. Bankura original, NTS detailed scheme, MVI detailed schemes, Audit & Accounts 10/2024 scheme, HRB Pharmacist original, WBMSC originals, P&RD host control, KPS exact cycle and HRB candidate mapping remain open.
+
+Artifacts:
+- docs/b2g/B2G-7.2_RESIDUAL_P0P1_OFFICIAL_SOURCE_PASS_2026-12-07.csv
+- docs/b2g/B2G-7.2_RESIDUAL_OFFICIAL_SCHEME_EXTRACTS_2026-12-07.csv
+- docs/project-control/session-reports/SESSION-2026-12-07-305-senior-B2G7-2-approved-residual-official-source-pass.md
+
+No source bytes retained or hashed; no canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes; no tests or independent CSV QA claimed. 7.2 remains IN PROGRESS / NOT SEALED; source-byte custody and detailed syllabus coverage PARTIAL/OPEN; cycle and syllabus denominators NOT FROZEN; independent review OUTSTANDING. B2G-1 owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged. Next: structural CSV QA, cross-artifact residual reconciliation and independent-review packet.
+
 ## Senior Session 304 — B2G-7.2 residual owner decision packet (2026-12-07)
 
 Recovered master ApexJobMasterGPT.md v2.0 and prepared owner decision packet docs/b2g/B2G-7.2_OWNER_DECISION_PACKET_RESIDUAL_SOURCE_ACQUISITION_2026-12-07.md. It outlines a bounded P0/P1 official-issuer-only manual $0 read-only pass for remaining exact notice/scheme/syllabus/identity gaps, with explicit source-byte custody approval, stop conditions and no canonical/production changes. Session 304 report: docs/project-control/session-reports/SESSION-2026-12-07-304-senior-B2G7-2-residual-owner-decision-packet.md.
