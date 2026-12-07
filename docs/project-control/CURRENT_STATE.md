@@ -1,3 +1,7 @@
+## Session 311 addendum — B2G-7.3 initial contract draft published (2026-12-07)
+
+B2G-7.2 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026. B2G-7.3 is active at scope/contract-design-only. Initial read-only inspection found family-like free-text `exams.json` stage/subject/post fields and empty `exam_cycles` / `exam_cycle_authority` arrays in `relations.json`; current family-level relations remain intact. Published `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md`. This is a proposal, not a canonical schema or implementation. Next: full consumer/relationship inventory and compatibility map. No canonical/schema/DB/app/runtime/Actions/deployment/billing changes.
+
 ## Senior Session 311 — B2G-7.2 owner-qualified seal; B2G-7.3 started (2026-12-07)
 
 **Owner decision:** Explicit approval to seal B2G-7.2 with the six qualifications recorded in Session 311, accept the independent-review exception for 7.2 only, and proceed to 7.3.
