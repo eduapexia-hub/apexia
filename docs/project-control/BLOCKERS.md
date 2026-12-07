@@ -1866,3 +1866,11 @@ Remaining open: 16 of 17 acquisition groups still lack page-level syllabus extra
 ## Session 301 — next source follow-up approval gate
 
 A new exact 12-group follow-up proposal has been published from existing residuals: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. **PENDING OWNER APPROVAL — NO NEW EXTERNAL SOURCE CHECK OR RETRIEVAL AUTHORIZED.** If approved, execute one manual/read-only/$0 pass on NP-01..12 only and stop on blocked/access/host ambiguity; if declined, continue repository-only residual disposition. The current 7.2-D/7.2-E deliverables are complete with qualifications, but 7.2 overall remains IN PROGRESS / NOT SEALED due 16 unextracted/notices-only groups, original-byte custody gap, cycle/topic denominator not frozen and independent review outstanding.
+
+## B2G-7.3 design blockers — Session 313 (2026-12-07)
+
+- **B2G7.3-IDENTITY-01 — RecruitmentEvent / Cycle cardinality:** unresolved whether and how one originating advertisement groups multiple route-specific cycles. Required: event-level identity evidence; index/source reuse cannot group cycles. B4C-048 is a discovery-only adversarial scenario, not primary proof.
+- **B2G7.3-SOURCE-02 — Source role and scope:** current singular Cycle.sourceId cannot distinguish index, originating advertisement, scheme, syllabus, corrigendum and downstream evidence. Required: role-labelled, scope-aware links and explicit EvidenceSpan semantics.
+- **B2G7.3-OFFICIALITEM-03 — Evidence state separation:** OFFICIAL-EXPLICIT is not verification; 231 candidate OfficialItems remain unresolved. Required: separate evidence kind, verification, extraction completeness and content disposition.
+- **B2G7.3-EDITORIAL-04 — Editorial artifact parity:** committed snapshots 260/2,306 differ from candidate bundle 260/2,081 by 225 sub-concept IDs; historical Wave 2 record is 238/1,905. Preserve all snapshots; no regeneration/publication until exact inputs and ID-set differences are reconciled. This is not official syllabus coverage.
+- **B2G7.3-ARCHIVE-05 — Session 312 archive integrity:** Session 312 report path resolves to WORK_REGISTER.csv content and was not indexed. Preserve the original blob; Session 313 is the append-only follow-on record. Correct archive representation without overwriting history.
