@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 306)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-306-senior-B2G7-2-semantic-review-and-locator-correction.md](SESSION-2026-12-07-306-senior-B2G7-2-semantic-review-and-locator-correction.md) | Sole Senior — B2G-7.2 semantic review and locator correction | Reviews Session 305 extracts/crosswalk; corrects exactly two Purba URL host typos (.gov.cn → .gov.in); confirms NP-11/12 overlap remains provisional and distinct court cycles must not be double-counted. CSV QA passes; no candidate adjudication, denominator freeze, byte custody or independent review. 7.2 remains open/not sealed. |
+
 ## New report — 2026-12-07 (Session 305)
 | Report | Agent / task | Summary |
 |---|---|---|
