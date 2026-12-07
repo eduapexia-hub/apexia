@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 307)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-307-senior-B2G7-2-independent-review-packet.md](SESSION-2026-12-07-307-senior-B2G7-2-independent-review-packet.md) | Sole Senior — B2G-7.2 independent-review packet preparation | Assembles corrected source extracts, issuer locators, NP-11/12 overlap warning, residual queue and independent reviewer checklist. Packet prepared only; independent review not performed, no candidate adjudication/denominator freeze/7.2 seal. |
+
 ## New report — 2026-12-07 (Session 306)
 | Report | Agent / task | Summary |
 |---|---|---|
