@@ -1,3 +1,9 @@
+## B2G-7.3 — controlled start after owner-qualified B2G-7.2 seal (2026-12-07)
+
+Session 311 records the owner's explicit acceptance of B2G-7.2 with six qualifications and a 7.2-only independent-review exception. The milestone is SEALED WITH QUALIFICATIONS; it does not certify complete source-byte custody, detailed syllabus coverage, candidate adjudication or recruitment-cycle/syllabus denominators. Existing provisional associations and B4C-066/067 overlap remain unchanged. See `docs/project-control/session-reports/SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md`.
+
+**B2G-7.3 is STARTED — SCOPE / CONTRACT DESIGN ONLY.** First reconcile the existing canonical model and repository-held contracts, then design the canonical hierarchy/schema with stable identity, cycle scoping, provenance, versioning, validation and compatibility. No canonical/schema/database/application/runtime/Actions/deployment/billing change is authorized by this start. Independent review remains a distinct gate for 7.3 and later work.
+
 ## B2G-7.2 — Session 310 crosswalk and independent-review packet update (2026-12-07)
 
 Session 309 NP-01..NP-10 evidence is appended to both existing crosswalks. Original NP/ACQ/B4C association keys remain unchanged; all ten in-scope candidate-association and denominator-change flags are false. NP-11/NP-12 are outside Session 309 scope; B4C-066/067 overlap remains provisional across three distinct court cycles. The independent-review packet now includes Session 309 claims and a 10-row reviewer worksheet; all review statuses remain PENDING_NOT_REVIEWED. No independent reviewer, candidate adjudication, denominator freeze, source-byte custody or new full syllabus extraction. Next dependency: separate independent review of the combined eight extraction rows, 12 NP groups and Session 309 evidence delta, followed by senior reconciliation. B2G-7.2 remains IN PROGRESS / NOT SEALED.
