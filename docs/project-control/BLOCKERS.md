@@ -1,3 +1,7 @@
+## B2G-7.3 — independent review scope / SHA not reconciled (Session 323, 2026-12-08)
+
+**Status: OPEN / BLOCKING implementation.** The review SHA supplied in chat (`29850e115ea707c31bf75d2afbf2211c10c7d342`) is 106 commits behind current PR #18 HEAD `5dcf396c6b9899ea2126cb4429535cadbb71f3b4`. The intervening design additions include the final independent-review packet and structured fixtures/harness/adapter contracts. A review of the older SHA is limited historical evidence and cannot be upgraded to a review of current HEAD. Required: completed independent report with reviewer identity/role, independence statement, exact SHA, findings and final verdict; if only older SHA reviewed, obtain delta review through current HEAD. After that, a separate owner implementation decision is required. Do not implement adapter/schema/DB/runtime while blocked. See Session 323 report.
+
 ## Senior Session 322 — live independent-review gate recheck (2026-12-07)
 
 - **INDEPENDENT-REVIEW:** PR #18 has no requested reviewer, zero submitted reviews and zero inline review threads. Session 321 packet is present, but review is NOT PERFORMED. Implementing senior cannot self-certify; 7.2 exception remains 7.2-only.
