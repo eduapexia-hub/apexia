@@ -1,3 +1,12 @@
+## D-B2G-026 — Owner acceptance of B2G-7.2 qualified seal and B2G-7.3 start (2026-12-07)
+
+- **Authority:** Explicit owner approval in this conversation: seal B2G-7.2 with the six stated qualifications, accept the independent-review exception for this sub-milestone only, and proceed to B2G-7.3.
+- **Decision:** B2G-7.2 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** as a controlled scope exit. Independent review was not performed and is not claimed; the exception is limited to 7.2.
+- **Qualifications:** (1) independent review not performed; (2) source-byte custody incomplete; (3) detailed syllabus extraction incomplete; (4) recruitment-cycle and syllabus denominators NOT FROZEN; (5) candidate associations provisional/not adjudicated; (6) B4C-066/067 overlap unresolved across three distinct court cycles.
+- **Preservation:** Existing source records, eight extraction rows, 12 NP groups, 17 ACQ groups, 69 candidate IDs, 35 family slugs, crosswalks and reviewer packet remain as evidence/lead artifacts only. No candidate mapping or denominator changed by this decision.
+- **Next:** Start B2G-7.3 Canonical Hierarchy and Schema at repository-only scope/contract design. This does not authorize canonical data mutation, schema migration, DB/app/runtime/Actions/deployment/billing, new source acquisition or production changes. Independent review remains a separate gate for 7.3.
+- **Unchanged:** B2-F G-11 DEFERRED; M5 NOT ACCEPTED; PR #15 OPEN/DRAFT/UNMERGED; strict $0/no-billing boundary.
+
 ## D-B2G-021 — Owner approval of bounded 35-family official-index review (2026-12-07)
 
 - **Authority:** Explicit owner approval in ChatGPT on 2026-12-07: “Yes I approve this.” This approval responds to the separately proposed 35-family official-index completeness review, not to the earlier 29-ID primary-source acquisition scope.
