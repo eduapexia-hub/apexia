@@ -168,3 +168,8 @@ B2G7-3-START-311,B2G,B2G-7.3 canonical hierarchy and schema,Senior,IN PROGRESS â
 Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. The preferred 7.3 direction is to reconcile/reuse the Phase 1.5 candidate registry rather than create a second hierarchy, while keeping official items, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine eligibility/windows and Jobs family compatibility separate. Multi-route notice cardinality remains unresolved.
 
 A bounded static integrity subset was run against the fetched 2026-11-06 registry: zero duplicate IDs across primary groups; zero broken references in the candidate engine's primary relationship map; zero route authority/post-family mismatches; zero officialItem stage/scheme cycle mismatches; zero duplicate cycle uniqueness keys and scheme uniqueness keys. All 44 source URLs matched HTTPS syntax. This is not execution of `engine.mjs`'s validator or the full Phase 1.5 release gate.
+
+
+## 13. Session 312 addendum â€” Phase 1.5 editorial artifact parity discrepancy
+
+The committed public blueprint, Phase 1.5 canonical blueprint and learning-engine topic index have identical ordered topic/sub-concept ID sequences: 260 topics / 2,306 unique sub-concept IDs. Separate Wave 3 Part 3 candidate tests and seal-verification artifacts report 260 / 2,081 for bundle `ae57...`; the 225-record difference is unresolved and no hash match proves that candidate bundle is the same as the committed files. Candidate release remains NOT_READY. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`. No artifacts changed.
