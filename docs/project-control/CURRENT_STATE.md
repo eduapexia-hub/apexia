@@ -1,3 +1,7 @@
+## Session 312 addendum — Phase 1.5 editorial artifact parity gap (2026-12-07)
+
+The committed public blueprint, Phase 1.5 canonical editorial blueprint and learning-engine topic index share identical ordered IDs: 260 topics / 2,306 unique sub-concepts. Separate Wave 3 Part 3 candidate tests/seal verification report 260 / 2,081 for bundle `ae57...`; the 225-record difference is unresolved and no hash match proves it is the same committed artifact. Candidate release gate NOT_READY. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`. No blueprint/index mutation.
+
 ## Session 312 addendum — consolidated B2G-7.3 model drafted (2026-12-07)
 
 Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Preferred direction is to reconcile/reuse the Phase 1.5 candidate registry rather than create a second hierarchy. The model separates official source-backed items, learning taxonomy, Supabase StudyRequirementMap, Phase 1.5 editorial blueprint, Life Engine eligibility/window model and Jobs family compatibility. Multi-route notice/cycle cardinality remains open. Bounded registry integrity subset: zero duplicate IDs, zero broken primary references, zero route authority/family mismatches, zero officialItem stage/scheme cycle mismatches and zero duplicate route-cycle/scheme keys. This is not execution of Phase 1.5 engine validator/full release gate. No canonical/runtime mutation.
