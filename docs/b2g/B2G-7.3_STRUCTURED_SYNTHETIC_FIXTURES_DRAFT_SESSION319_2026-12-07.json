@@ -9,9 +9,8 @@
     {
       "id": "A01",
       "title": "shared generic index across seven unrelated routes",
-      "sourceFixtureInvariant": "A01",
       "synthetic": true,
-      "inputDescription": "Same generic index locator; seven unrelated routes/cycles",
+      "inputDescription": "synthetic cycles have same source locator but unrelated route/event identities",
       "expectedDisposition": "NO_EVENT_GROUP; all cycles distinct",
       "input": {
         "authorities": [
@@ -198,14 +197,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A01"
+      ]
     },
     {
       "id": "A02",
       "title": "one originating advertisement covers three post streams",
-      "sourceFixtureInvariant": "A02",
       "synthetic": true,
-      "inputDescription": "One verified originating advertisement; three route-specific streams",
+      "inputDescription": "one synthetic verified originating advertisement links three route-specific cycles",
       "expectedDisposition": "ONE_EVENT_THREE_CYCLES; retain three routes",
       "input": {
         "authorities": [
@@ -361,14 +362,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A02"
+      ]
     },
     {
       "id": "A03",
       "title": "same route/year, two different advertisements",
-      "sourceFixtureInvariant": "A03",
       "synthetic": true,
-      "inputDescription": "Same route/year; distinct issuer-scoped ad identifiers",
+      "inputDescription": "same route and year; distinct issuer-scoped advertisement identifiers",
       "expectedDisposition": "TWO_DISTINCT_CYCLES",
       "input": {
         "authorities": [
@@ -597,14 +600,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A03"
+      ]
     },
     {
       "id": "A04",
       "title": "same route in different years",
-      "sourceFixtureInvariant": "A04",
       "synthetic": true,
-      "inputDescription": "Same reusable route; distinct annual identities",
+      "inputDescription": "same reusable route; distinct evidenced annual event identities",
       "expectedDisposition": "TWO_DISTINCT_CYCLES",
       "input": {
         "authorities": [
@@ -831,14 +836,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A04"
+      ]
     },
     {
       "id": "A05",
       "title": "one cycle has advertisement, scheme, corrigendum and downstream memo",
-      "sourceFixtureInvariant": "A05",
       "synthetic": true,
-      "inputDescription": "Four distinct source roles linked to one cycle",
+      "inputDescription": "four source versions with four roles linked to one cycle",
       "expectedDisposition": "FOUR_ROLE_LINKS; each claim scope bounded",
       "input": {
         "authorities": [
@@ -1113,14 +1120,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A05"
+      ]
     },
     {
       "id": "A06",
       "title": "one advertisement, different post-specific schemes",
-      "sourceFixtureInvariant": "A06",
       "synthetic": true,
-      "inputDescription": "One event with route-specific scheme source spans",
+      "inputDescription": "one event; route-specific scheme source spans",
       "expectedDisposition": "NO_SCHEME_OR_TOPIC_INHERITANCE",
       "input": {
         "authorities": [
@@ -1309,14 +1318,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A06"
+      ]
     },
     {
       "id": "A07",
       "title": "event known, route unknown",
-      "sourceFixtureInvariant": "A07",
       "synthetic": true,
-      "inputDescription": "Verified event source; route identity unsupported",
+      "inputDescription": "verified event source but no supported route identity",
       "expectedDisposition": "EVENT_RETAINED; NO_VERIFIED_CYCLE",
       "input": {
         "authorities": [
@@ -1435,14 +1446,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A07"
+      ]
     },
     {
       "id": "A08",
       "title": "two events share one index page",
-      "sourceFixtureInvariant": "A08",
       "synthetic": true,
-      "inputDescription": "Same generic index; distinct originating advertisement evidence",
+      "inputDescription": "same generic index source; distinct originating ad evidence",
       "expectedDisposition": "TWO_EVENTS; index does not merge",
       "input": {
         "authorities": [
@@ -1665,12 +1678,14 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A08"
+      ]
     },
     {
       "id": "A09",
       "title": "Life Engine eligibility rule has cycle ID but no recruitment evidence",
-      "sourceFixtureInvariant": "A09",
       "synthetic": true,
       "inputDescription": "Life Engine namespace only",
       "expectedDisposition": "NO_JOBS_OR_PHASE15_CYCLE",
@@ -1714,14 +1729,16 @@
         ],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A09"
+      ]
     },
     {
       "id": "A10",
       "title": "application window has null exam_slug",
-      "sourceFixtureInvariant": "A10",
       "synthetic": true,
-      "inputDescription": "Window with no exam slug or source-backed exam relation",
+      "inputDescription": "window record with no exam slug or source-backed exam relation",
       "expectedDisposition": "WINDOW_ONLY; NO_EXAM_OR_CYCLE_INFERENCE",
       "input": {
         "authorities": [],
@@ -1758,14 +1775,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A10"
+      ]
     },
     {
       "id": "A11",
       "title": "Jobs family free-text stages/subjects and null source_url",
-      "sourceFixtureInvariant": "A11",
       "synthetic": true,
-      "inputDescription": "Legacy family row only",
+      "inputDescription": "legacy family row only",
       "expectedDisposition": "PRESERVE_LEGACY; CREATE_NO_OFFICIAL_NODES",
       "input": {
         "authorities": [],
@@ -1802,14 +1821,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A11"
+      ]
     },
     {
       "id": "A12",
       "title": "OfficialItem evidence label but unresolved source",
-      "sourceFixtureInvariant": "A12",
       "synthetic": true,
-      "inputDescription": "OFFICIAL-EXPLICIT label; source unresolved",
+      "inputDescription": "OFFICIAL-EXPLICIT legacy label; verification unresolved",
       "expectedDisposition": "NOT_VERIFIED_OR_PUBLISHABLE",
       "input": {
         "authorities": [],
@@ -1847,14 +1868,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A12"
+      ]
     },
     {
       "id": "A13",
       "title": "official selection-stage fact, no topic detail",
-      "sourceFixtureInvariant": "A13",
       "synthetic": true,
-      "inputDescription": "Selection stage only",
+      "inputDescription": "source explicitly names selection stage only",
       "expectedDisposition": "SELECTION_FACT; ZERO_INVENTED_TOPICS",
       "input": {
         "authorities": [],
@@ -1898,14 +1921,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A13"
+      ]
     },
     {
       "id": "A14",
       "title": "same heading under different papers/stages",
-      "sourceFixtureInvariant": "A14",
       "synthetic": true,
-      "inputDescription": "Same label under distinct parent identities",
+      "inputDescription": "same label under distinct parent/revision identities",
       "expectedDisposition": "DISTINCT_NODES; NO_TITLE_ONLY_DEDUP",
       "input": {
         "authorities": [],
@@ -1969,14 +1994,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A14"
+      ]
     },
     {
       "id": "A15",
       "title": "paper contains topic directly, no subject",
-      "sourceFixtureInvariant": "A15",
       "synthetic": true,
-      "inputDescription": "Direct paper-to-topic parentage",
+      "inputDescription": "source parent is paper/component",
       "expectedDisposition": "DIRECT_TOPIC_PARENT; NO_SYNTHETIC_SUBJECT",
       "input": {
         "authorities": [],
@@ -2024,14 +2051,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A15"
+      ]
     },
     {
       "id": "A16",
       "title": "subject directly under stage, no paper",
-      "sourceFixtureInvariant": "A16",
       "synthetic": true,
-      "inputDescription": "Direct stage-to-subject parentage",
+      "inputDescription": "source parent is stage",
       "expectedDisposition": "DIRECT_SUBJECT_PARENT; NO_SYNTHETIC_PAPER",
       "input": {
         "authorities": [],
@@ -2073,14 +2102,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A16"
+      ]
     },
     {
       "id": "A17",
       "title": "amended/cancelled scheme conflicts with later source",
-      "sourceFixtureInvariant": "A17",
       "synthetic": true,
-      "inputDescription": "Conflicting source versions; no established supersession",
+      "inputDescription": "two versions with unresolved conflict/supersession",
       "expectedDisposition": "PRESERVE_BOTH; NO_LATEST_DATE_WINS",
       "input": {
         "authorities": [],
@@ -2128,14 +2159,16 @@
           }
         ],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A17"
+      ]
     },
     {
       "id": "A18",
       "title": "two portal URLs resolve to same PDF",
-      "sourceFixtureInvariant": "A18",
       "synthetic": true,
-      "inputDescription": "Two locators; synthetic retained-byte identity supplied",
+      "inputDescription": "two locators, byte identity explicitly supplied only in synthetic retained-byte case",
       "expectedDisposition": "ONE_ARTIFACT_TWO_LOCATORS_ONLY_IF_BYTE_IDENTITY",
       "input": {
         "authorities": [],
@@ -2219,14 +2252,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A18"
+      ]
     },
     {
       "id": "A19",
       "title": "index lists ten pages, eight inspected",
-      "sourceFixtureInvariant": "A19",
       "synthetic": true,
-      "inputDescription": "Partial inspection scope",
+      "inputDescription": "partial inspection scope",
       "expectedDisposition": "COVERAGE_PARTIAL; NO_COMPLETE_SOURCE_CLAIM",
       "input": {
         "authorities": [],
@@ -2340,14 +2375,16 @@
           }
         ],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A19"
+      ]
     },
     {
       "id": "A20",
       "title": "no syllabus vs not found vs inaccessible",
-      "sourceFixtureInvariant": "A20",
       "synthetic": true,
-      "inputDescription": "Three distinct availability states",
+      "inputDescription": "three different source-state scenarios",
       "expectedDisposition": "DISTINCT_NOT_PUBLISHED_NOT_LOCATED_BLOCKED",
       "input": {
         "authorities": [],
@@ -2392,14 +2429,16 @@
           }
         ],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A20"
+      ]
     },
     {
       "id": "A21",
       "title": "same string across Jobs/Life Engine/Phase15 namespaces",
-      "sourceFixtureInvariant": "A21",
       "synthetic": true,
-      "inputDescription": "Equal literal IDs in separate namespaces",
+      "inputDescription": "equal literal IDs in separate namespaces",
       "expectedDisposition": "NO_AUTOMATIC_CROSSWALK",
       "input": {
         "authorities": [],
@@ -2444,14 +2483,16 @@
         ],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A21"
+      ]
     },
     {
       "id": "A22",
       "title": "StudyRequirementMap priority must and coverage full",
-      "sourceFixtureInvariant": "A22",
       "synthetic": true,
-      "inputDescription": "Editorial mapping only",
+      "inputDescription": "editorial mapping only",
       "expectedDisposition": "NO_OFFICIAL_COMPULSORY_OR_COVERAGE_CLAIM",
       "input": {
         "authorities": [],
@@ -2489,14 +2530,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A22"
+      ]
     },
     {
       "id": "A23",
       "title": "topic-to-lesson mapping without OfficialItem evidence",
-      "sourceFixtureInvariant": "A23",
       "synthetic": true,
-      "inputDescription": "Editorial topic/lesson mapping only",
+      "inputDescription": "editorial topic and lesson mapping only",
       "expectedDisposition": "EDITORIAL_ONLY; NO_OFFICIAL_NODE",
       "input": {
         "authorities": [],
@@ -2534,14 +2577,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A23"
+      ]
     },
     {
       "id": "A24",
       "title": "joint event with multiple institutional roles",
-      "sourceFixtureInvariant": "A24",
       "synthetic": true,
-      "inputDescription": "Issuer, employer, conductor, appointing authority and publisher distinct",
+      "inputDescription": "separate issuer, employer, conductor, appointing body and publisher",
       "expectedDisposition": "ROLE_EDGES_SEPARATE",
       "input": {
         "authorities": [
@@ -2689,14 +2734,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A24"
+      ]
     },
     {
       "id": "A25",
       "title": "same post slug under two employers",
-      "sourceFixtureInvariant": "A25",
       "synthetic": true,
-      "inputDescription": "Same reusable post label; two employers/routes",
+      "inputDescription": "reusable post label but distinct employer/route identities",
       "expectedDisposition": "NO_EMPLOYER_OR_ROUTE_MERGE",
       "input": {
         "authorities": [
@@ -2759,14 +2806,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A25"
+      ]
     },
     {
       "id": "A26",
       "title": "owner-scope routes and owner-directed candidates",
-      "sourceFixtureInvariant": "A26",
       "synthetic": true,
-      "inputDescription": "Candidate without verified evidence/scope",
+      "inputDescription": "scope-only/candidate rows without evidence gate",
       "expectedDisposition": "EXCLUDE_FROM_VERIFIED_DENOMINATOR",
       "input": {
         "authorities": [],
@@ -2803,14 +2852,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A26"
+      ]
     },
     {
       "id": "A27",
       "title": "retained source bytes without page/section locator",
-      "sourceFixtureInvariant": "A27",
       "synthetic": true,
-      "inputDescription": "Custody/hash exists; evidence span absent",
+      "inputDescription": "custody exists but evidence span absent",
       "expectedDisposition": "CUSTODY_ONLY; CLAIM_UNLOCATED",
       "input": {
         "authorities": [],
@@ -2890,14 +2941,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A27"
+      ]
     },
     {
       "id": "A28",
       "title": "original-script heading and editorial translation",
-      "sourceFixtureInvariant": "A28",
       "synthetic": true,
-      "inputDescription": "Verbatim original script and translation separated",
+      "inputDescription": "verbatim source and translated label stored separately",
       "expectedDisposition": "PRESERVE_LANGUAGE_AND_CLASSIFICATION",
       "input": {
         "authorities": [],
@@ -2943,14 +2996,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A28"
+      ]
     },
     {
       "id": "A29",
       "title": "supersession/correction graph contains a cycle",
-      "sourceFixtureInvariant": "A29",
       "synthetic": true,
-      "inputDescription": "Three versions form a directed lineage cycle",
+      "inputDescription": "three synthetic source versions form directed cycle",
       "expectedDisposition": "REJECT_CYCLIC_LINEAGE",
       "input": {
         "authorities": [],
@@ -3098,14 +3153,16 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A29"
+      ]
     },
     {
       "id": "A30",
       "title": "same route/year notices share generic source and collide old key",
-      "sourceFixtureInvariant": "A30",
       "synthetic": true,
-      "inputDescription": "Same route/year/index source; distinct unresolved ad evidence",
+      "inputDescription": "same route/year/index source; distinct event evidence unresolved or distinct",
       "expectedDisposition": "OLD_KEY_NOT_IDENTITY; NO_COLLAPSE",
       "input": {
         "authorities": [
@@ -3306,7 +3363,10 @@
         "namespaceRecords": [],
         "sourceStates": [],
         "editorialTopics": []
-      }
+      },
+      "invariants": [
+        "A30"
+      ]
     }
   ]
 }
