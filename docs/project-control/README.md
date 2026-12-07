@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 324 (2026-12-08)
+
+Session 324 completed a fresh AI adversarial design review at exact HEAD `5842202d57d9000f45b38e67974b90548d4a4c69`. Verdict **CONDITIONAL**: architecture direction is coherent, but A18's positive byte-identity fixture and the machine-readable H2 expected-output oracle require correction; A27/A29 need clarification; H4 parity and OS-level network isolation remain unproven. The reviewer is AI, not a natural person, so formal independent-person review remains outstanding. No adapter/semantic execution or implementation is authorized. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 324](session-reports/SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 321 (2026-12-07)
 
 Session 321 prepared a self-contained independent design-review packet for the owner-approved architecture, provenance contract, structured A01–A30 fixtures, offline harness and pure adapter test interface. Review is **NOT YET PERFORMED**; no independent reviewer has certified the design. B2G-7.3 remains IN PROGRESS / NOT SEALED. After review, a separate owner implementation decision is required before code/schema/DB/runtime work. See [Session 321](session-reports/SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md) and [review packet](../b2g/B2G-7.3_INDEPENDENT_DESIGN_REVIEW_PACKET_SESSION321_2026-12-07.md).
