@@ -1,3 +1,7 @@
+## Session 312 architecture reconciliation addendum
+
+The B2G-7.3 inventory also now records the Phase 1.5 candidate registry and its NOT_READY / fail-closed status. See [B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md). The Session 311 schema is a reconciliation draft only; no competing registry should be created.
+
 ## Session 312 correction addendum — Supabase syllabus-map layer
 
 The Session 312 report includes an additional architecture correction: the initial inventory omitted the internal Supabase `syllabus_map` model and its generator/export/editor. See the updated B2G-7.3 inventory, field map and logical schema for the three-model separation (official SyllabusNode / internal StudyRequirementMap / Life Engine eligibility-window records). No live Supabase query or mutation.
