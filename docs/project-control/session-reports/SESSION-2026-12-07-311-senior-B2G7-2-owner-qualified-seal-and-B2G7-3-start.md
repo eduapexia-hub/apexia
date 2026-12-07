@@ -62,3 +62,8 @@ The repeated 7.2 review loop is closed by explicit owner decision. The six resid
 ## Session 311 addendum — initial B2G-7.3 contract draft
 
 The first repository-only 7.3 inspection and draft publication are recorded in `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md`. The current public snapshot uses family-like exam records with free-text stage/subject/post fields; cycle arrays in relations are empty. The draft proposes a source-traceable hierarchy and validation/compatibility rules, but freezes no IDs/cardinalities and changes no canonical data/schema. Full consumer inventory and independent 7.3 review remain outstanding.
+
+
+## Session 311 addendum — B2G-7.3 hierarchy consumer inventory
+
+The detailed read-only inventory is `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md`. It documents the Jobs family/cycle/post/authority model, build/search/shelf consumers, Life Engine rules/windows/coverage and syllabus consumers, legacy editorial Next.js exam catalogue, and existing test constraints. It also records and corrects the inconsistent short sequence summary in the 2026-12-06 blueprint: 7.2 extraction, 7.3 canonical hierarchy, 7.4 coverage. No tests were run and no canonical data/schema/runtime was changed.
