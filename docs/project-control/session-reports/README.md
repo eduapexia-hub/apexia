@@ -1249,3 +1249,20 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md](SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md) | Sole Senior — prepare next exact source scope from 7.2 residuals | Publishes a 12-group NP-01..12 official-source follow-up proposal using existing known locators; no new source checks/retrieval. Includes one-pass manual/read-only/$0 method, custody/extraction fields and strict stop rules. Pending owner approval; 7.2 remains NOT SEALED. |
+## New report — 2026-12-07 (Session 313)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md](SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md) | Sole Senior — Phase 1.5 adversarial hierarchy review | Reconciles exact Phase 1.5 registry/validator and Jobs/Life Engine/StudyMap boundaries; adds A01–A30 and recommends route-specific Cycles with optional evidence-backed RecruitmentEvent. No schema freeze or implementation. |
+
+## New report — 2026-12-07 (Session 314)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md](SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md) | Sole Senior — owner-approved identity/provenance contract | Records owner approval of route-specific Cycles with optional evidence-backed RecruitmentEvent; source-role links, OfficialItem state axes, variable-depth parentage, namespace crosswalk and rollback design. Adds 30 synthetic vectors, not executed. |
+
+## New report — 2026-12-07 (Session 315)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md](SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md) | Sole Senior — bounded consumer compatibility inventory | Enumerates 3,442 blob paths and inspects principal Jobs, Life Engine, StudyRequirementMap, editorial and Phase 1.5 consumers. Documents destructive/network/DB side-effect risks; no tests/generators run. Includes correction that Session 312 report is valid on latest PR #15 base; stale PR #16 fork had CSV content. |
