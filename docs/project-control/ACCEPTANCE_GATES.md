@@ -1,3 +1,18 @@
+## Senior Session 319 — structured fixture gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Original A01–A30 envelope | PASS — Session 316 10/10 | Does not mean semantic executable inputs |
+| Structured input objects | PASS — 30/30 cases | Separate draft; original vector file unchanged |
+| Original title/description/expected/invariant fidelity | PASS — 30/30 | Exact string preservation |
+| Core route/cycle/event/source reference integrity | PASS — zero unintended defects | Intentional negative fixtures preserved |
+| Structural/fidelity assertions | PASS — 8/8 | Document QA only |
+| Semantic A01–A30 execution | NOT RUN | No reviewed adapter/reference implementation |
+| Production schema / adapter implementation | NOT FROZEN / NOT APPROVED | Separate owner decision required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | Independent review outstanding |
+
+
+
 ## Senior Session 318 — B2G-7.3 harness acceptance gates (2026-12-07)
 
 | Gate | Status | Qualification |

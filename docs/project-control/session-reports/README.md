@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 319)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md](SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md) | Sole Senior — structured A01–A30 synthetic fixture inputs | Detects human-readable original inputs, adds separate 30-case machine-readable synthetic input draft, preserves original expected outcomes/invariants, and records 8/8 structural/fidelity checks with zero unintended core reference defects. No semantic execution. |
+
+
+
 ## New report — 2026-12-07 (Session 318)
 
 | Report | Agent / task | Summary |

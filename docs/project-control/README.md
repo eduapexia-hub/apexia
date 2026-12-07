@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 319 (2026-12-07)
+
+Session 319 found that original A01–A30 `input` values are descriptive strings, so they were not directly executable. A separate structured synthetic input draft now contains 30 object inputs; exact IDs/titles/descriptions/expected outcomes/invariants are preserved. 8/8 structural/fidelity assertions pass, with zero unintended core reference-integrity problems. The new draft remains NOT EXECUTED and is not a production schema. See [Session 319](session-reports/SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md), [structured fixture JSON](../b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json), and [input contract](../b2g/B2G-7.3_STRUCTURED_FIXTURE_INPUT_CONTRACT_SESSION319_2026-12-07.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 318 (2026-12-07)
 
 Session 318 published the H0–H6 offline harness contract and A01–A30 semantic coverage map. The harness is not implemented; H1 alone has a prior 10/10 structural pass. H2 semantic execution, H4 parity and H5 failure-injection remain unrun. No schema/adapter/DB/runtime approval is implied. See [Session 318](session-reports/SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md) and [harness contract](../b2g/B2G-7.3_OFFLINE_HARNESS_AND_ADVERSARIAL_EXECUTION_CONTRACT_SESSION318_2026-12-07.md).

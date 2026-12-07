@@ -1,3 +1,11 @@
+## Session 319 — structured fixture / semantic execution blockers (2026-12-07)
+
+- **FIXTURE-INPUT:** Original A01–A30 `input` fields are human-readable descriptions. Session 319 created a separate structured synthetic input draft; original vectors unchanged.
+- **SEMANTIC-ADAPTER:** Structured inputs are not yet semantic test execution. A reviewed pure adapter/reference interface and assertions are still required before H2.
+- **TEST-FORMAT-ONLY:** Structured fixture format is not a production schema; no schema freeze or implementation approval implied.
+- **INDEPENDENT-REVIEW:** remains outstanding; 7.2 exception does not apply.
+
+
 ## Session 318 — harness execution blockers (2026-12-07)
 
 - **ADAPTER-NOT-IMPLEMENTED:** H2 semantic fixture execution cannot begin honestly until an executable reviewed adapter/reference contract exists. Do not mark A01–A30 executed from structural checks.

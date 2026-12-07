@@ -1,3 +1,7 @@
+## Senior Session 319 — structured fixture input draft (2026-12-07)
+
+Original A01–A30 `input` fields were descriptive strings. A separate test-only structured JSON draft now supplies 30 input objects with arrays for route/event/cycle/source/provenance/hierarchy/namespace/editorial cases. Exact original IDs, titles, descriptions, expected outcomes and invariant arrays are preserved 30/30. Final QA: 8/8 structural/fidelity assertions PASS; zero unintended core route/cycle/event/source/locator/span/link reference problems. Intentional negative cases remain. The file remains `STRUCTURED_SYNTHETIC_INPUT_DRAFT_NOT_EXECUTED`; production schema not frozen; no semantic execution. See Session 319.
+
 ## Senior Session 318 — offline harness contract (2026-12-07)
 
 H0–H6 specification published: pinned preflight, fixture integrity, semantic execution, namespace/provenance checks, legacy parity, failure injection/rollback, cleanup/attestation. Includes A01–A30 coverage mapping and strict temporary-root/no-network/input-hash/determinism rules. Jobs build may only run in a disposable staged root; Life generator needs a repository-shaped disposable copy; npm build/Supabase generator/editor and old candidate-tests script remain prohibited. H2 cannot run until an executable reviewed adapter/reference contract exists. H2–H6 NOT IMPLEMENTED/NOT EXECUTED. B2G-7.3 remains IN PROGRESS / NOT SEALED.
