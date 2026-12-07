@@ -1,3 +1,7 @@
+### Session 312 addendum — consolidated hierarchy model
+
+Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Consolidates the design around the Phase 1.5 candidate registry as a preferred existing baseline (not canonical), with separate source-backed official items, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine eligibility/window records and Jobs family compatibility. Multi-route notice cardinality remains open. Bounded registry integrity subset returned zero duplicate IDs, zero broken primary references, zero route authority/family mismatches, zero officialItem stage/scheme cycle mismatches and zero duplicate route-cycle/scheme keys; not full candidate engine validation. No canonical/runtime mutation.
+
 ### Session 312 addendum — Phase 1.5 candidate registry reconciliation
 
 Found existing Phase 1.5 candidate registry and validator. It is an open/incomplete 2026-11-06 snapshot; release gate NOT_READY, official export fail-closed. Session 311 schema is a reconciliation draft only; no parallel hierarchy. See `docs/b2g/B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md`. Next: consolidate model and resolve cycle↔route cardinality. No Phase 1.5 validator/live DB action.
