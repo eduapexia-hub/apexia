@@ -1951,3 +1951,17 @@ B2G-7.1 remains owner-sealed with qualifications. B2G-7.2 remains owner-sealed w
 ### Session 313 post-publication integration status
 
 A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduapexia-hub/apexia/pull/16), base `senior/b2g-1-data-foundation-2026-12-01`, head `senior/b2g73-adversarial-review-2026-12-07`. It is OPEN / DRAFT / UNMERGED. PR #15 remains OPEN / DRAFT / UNMERGED and advanced after the isolated branch was forked; GitHub currently reports PR #16 `mergeable=false`. Do not merge. Refresh/rebase the documentation branch against the latest PR #15 head and recheck conflicts before any integration. No PR #15 files or lifecycle state were changed by Session 313.
+## Senior Session 314 — owner-approved B2G-7.3 architecture (2026-12-07)
+
+Owner approved the working architecture: route-specific RecruitmentCycles with optional shared RecruitmentEvent grouping only when an exact common originating advertisement/notification is established by evidence. This is a design-direction approval only, not schema freeze or implementation approval.
+
+Published:
+- `docs/b2g/B2G-7.3_OWNER_APPROVED_IDENTITY_AND_PROVENANCE_CONTRACT_SESSION314_2026-12-07.md`
+- `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 test vectors, not executed.
+- `docs/project-control/session-reports/SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md`
+
+Exact Phase 1.5 validator inspection confirms its current Cycle reference shape is routeId + sourceId and its uniqueness key is `routeId|year|sourceId`; it has no RecruitmentEvent or role-labelled source-link model. The registry remains a 2026-11-06 candidate snapshot, not canonical data; 30 cycles, 26 routes, 44 sources, 257 OfficialItems, 23 review-required schemes, 142 provisional mappings, 38 provisional lesson mappings and zero review decisions. Release gate NOT_READY.
+
+Detailed decisions: source roles/scope links; separate SourceArtifact/Version/Locator/EvidenceSpan; separate OfficialItem evidence kind, verification, extraction and disposition; variable-depth parentage; namespace-qualified crosswalks; additive read-only adapter/shadow comparison and rollback proposal.
+
+Work is on isolated branch `senior/b2g73-owner-approved-normalization-2026-12-07`, created from PR #16 head `fb6c6a65f892ef62f261defaa9ea6d372f8739a3`. PR #15 and PR #16 remain open/draft/unmerged and unchanged. No canonical data, validator, schema, DB/Supabase, app/runtime, generated output, executable tests, Actions, secrets, deployment, billing, source acquisition or merge. B2G-7.3 remains IN PROGRESS; independent review outstanding. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
