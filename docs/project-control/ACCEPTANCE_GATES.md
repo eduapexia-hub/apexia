@@ -1,3 +1,19 @@
+## Senior Session 318 — B2G-7.3 harness acceptance gates (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| H0 pinned preflight | SPECIFIED ONLY | No new local run manifest |
+| H1 fixture integrity | PASS in Session 316 | 10/10 structural assertions; not semantic |
+| H2 A01–A30 semantic execution | NOT IMPLEMENTED / NOT RUN | Requires executable reviewed adapter/reference contract |
+| H3 namespace/provenance assertions | SPECIFIED ONLY | No implementation |
+| H4 legacy projection parity | NOT RUN | No local pinned checkout or staged generator run |
+| H5 failure injection/rollback | SPECIFIED ONLY | No derived output created |
+| H6 cleanup/attestation | SPECIFIED ONLY | No temp root created |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not apply |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
 ## Senior Session 317 — B2G-7.3 compatibility gate update (2026-12-07)
 
 | Gate | Status | Evidence / qualification |

@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 318 (2026-12-07)
+
+Session 318 published the H0–H6 offline harness contract and A01–A30 semantic coverage map. The harness is not implemented; H1 alone has a prior 10/10 structural pass. H2 semantic execution, H4 parity and H5 failure-injection remain unrun. No schema/adapter/DB/runtime approval is implied. See [Session 318](session-reports/SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md) and [harness contract](../b2g/B2G-7.3_OFFLINE_HARNESS_AND_ADVERSARIAL_EXECUTION_CONTRACT_SESSION318_2026-12-07.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 317 (2026-12-07)
 
 Session 317 completed a bounded source-content/generated-output compatibility pass at PR #18 HEAD `664c6d040d64cbb2c4bcfd72c70a6534da0f9284`. It confirmed 35 Jobs family rows, zero Jobs cycle/cycle-authority edges, generated-output write boundaries, a Supabase/networking `npm run build` hazard, and a case-sensitive missing import in the existing Phase 1.5 candidate test script. No runtime/build/test/DB operation was executed. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 317](session-reports/SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md) and [compatibility addendum](../b2g/B2G-7.3_SOURCE_CONTENT_AND_GENERATED_OUTPUT_COMPATIBILITY_ADDENDUM_SESSION317_2026-12-07.md).

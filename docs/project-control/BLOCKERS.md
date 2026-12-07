@@ -1,3 +1,11 @@
+## Session 318 — harness execution blockers (2026-12-07)
+
+- **ADAPTER-NOT-IMPLEMENTED:** H2 semantic fixture execution cannot begin honestly until an executable reviewed adapter/reference contract exists. Do not mark A01–A30 executed from structural checks.
+- **TEMP-ROOT-HARNESS:** H0/H3/H4/H5/H6 are specified only; no staging manifest, temp root, deterministic run or cleanup attestation exists.
+- **LEGACY-PARITY:** Existing snapshots and generated outputs must remain byte-identical; no staged parity run has been performed.
+- **INDEPENDENT-REVIEW:** still outstanding; B2G-7.2 exception is scoped only to 7.2.
+
+
 ## Session 317 — newly confirmed B2G-7.3 blockers (2026-12-07)
 
 - **OUTPUT-BOUNDARY:** Jobs generator deletes `ROOT/public/jobs`; feeds writes tracked vacancies CSV/RSS/sitemap and removes the retired Jobs sitemap. Any future parity run must confine these effects to a disposable staged root.

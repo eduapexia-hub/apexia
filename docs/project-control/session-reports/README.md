@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 318)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md](SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md) | Sole Senior — offline harness and adversarial execution contract | Specifies H0–H6, A01–A30 semantic coverage, temporary-root isolation, deterministic parity, failure injection and generator-specific staging. Design only; no harness/adapter implemented or executed. |
+
+
+
 ## New report — 2026-12-07 (Session 317)
 
 | Report | Agent / task | Summary |
