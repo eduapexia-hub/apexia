@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 303)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-303-senior-B2G7-2-NP17-69-candidate-reconciliation.md](SESSION-2026-12-07-303-senior-B2G7-2-NP17-69-candidate-reconciliation.md) | Sole Senior — B2G-7.2 NP / 17-group / 69-candidate reconciliation | Reconciles 12 NP targets with 17 prior source groups, 69 candidate gap matrix and 88 custody records; CSV QA confirms row counts/IDs. Evidence association only; no new extraction/custody, candidate adjudication or denominator freeze. 7.2 remains open/not sealed. |
+
 ## New report — 2026-12-07 (Session 302)
 | Report | Agent / task | Summary |
 |---|---|---|
