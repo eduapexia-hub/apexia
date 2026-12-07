@@ -1,3 +1,7 @@
+## Session 312 correction addendum — Supabase syllabus-map layer
+
+The Session 312 report includes an additional architecture correction: the initial inventory omitted the internal Supabase `syllabus_map` model and its generator/export/editor. See the updated B2G-7.3 inventory, field map and logical schema for the three-model separation (official SyllabusNode / internal StudyRequirementMap / Life Engine eligibility-window records). No live Supabase query or mutation.
+
 ## New report — 2026-12-07 (Session 312)
 
 | Report | Agent / task | Summary |
