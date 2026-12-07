@@ -1,3 +1,13 @@
+### Senior Session 324 — B2G-7.3 adversarial design review (2026-12-08)
+
+- Reviewed exact PR #18 branch HEAD `5842202d57d9000f45b38e67974b90548d4a4c69` and the Session 321 packet, owner contract, A01–A30 structured fixtures, adapter oracle, offline harness, consumer matrix and source/output addendum.
+- Confirmed 30 unique sequential fixture IDs and that the structured fixture's sourceFixtureBlobSha exactly matches the original A01–A30 source fixture blob.
+- Fresh GitHub check: PRs #15–#18 have zero submitted reviews and zero inline review threads; PR #18's only issue comment is Cloudflare deployment bot success, not review evidence.
+- Verdict CONDITIONAL. PASS: core route/event identity direction, provenance model, official hierarchy/learning boundary, namespace/role separation, Phase 1.5 baseline choice, hazard identification. Blocking findings: A18 positive byte-identity case does not model two independently retained copies; H2 expected-output oracle is not machine-readable. Conditional corrections: A27 cross-version non-transfer, A29 duplicate version sets, H4 baseline/inventory, OS-level network isolation.
+- AI reviewer limitation disclosed: GPT-6 is not a natural person; this completed technical review does not satisfy the formal independent-person sign-off gate. No human reviewer or external review was invented.
+- No adapter, schema, canonical data, database, runtime, generator, build, Actions, deployment config, billing, PR merge or lifecycle action. No semantic H2–H6 execution.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md`. Report commit: `55b4f1ea672dfd058da0bc981268cdce5d803de3`. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
 ### Session 323 — B2G-7.3 review-SHA reconciliation (2026-12-08)
 
 - Verified branch `senior/b2g73-integrated-design-2026-12-07` at `5dcf396c6b9899ea2126cb4429535cadbb71f3b4` (branch compare: identical).
