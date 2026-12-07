@@ -1,3 +1,387 @@
+## B2G-7.3 — route/cycle cardinality evidence (Session 312, 2026-12-07)
+
+30 candidate cycles reference 26 routes; four routes have multiple cycles. Shared index URLs do not prove shared recruitment events; seven WBPSC index-linked cycles carry distinct advertisements. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per Cycle, multiple Cycles per Route; optional RecruitmentEvent group only when exact official notice establishes common event. No schema freeze.
+
+## B2G-7.3 — Phase 1.5 editorial artifact parity gap (Session 312, 2026-12-07)
+
+Committed prototype/canonical/topic-index artifacts agree at 260 topics / 2,306 unique sub-concepts. Wave 3 Part 3 candidate test/seal artifacts report 260 / 2,081 for bundle `ae57...`; the 225 difference is unresolved and no matching hash links it to the committed files. Candidate release remains NOT_READY. Next: identify exact candidate inputs and reconcile the 225 records without overwriting committed artifacts. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`.
+
+## B2G-7.3 — consolidated hierarchy model draft (Session 312, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Preferred design direction: reconcile/reuse Phase 1.5 candidate registry, not a competing hierarchy; keep official source evidence, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine rules/windows and Jobs family catalogue distinct. Multi-route notice cardinality remains open. Bounded static integrity subset against candidate registry found no duplicate IDs, broken primary references, route authority/family mismatches, officialItem stage/scheme cycle mismatches or duplicate route-cycle/scheme keys. This is not full engine validation. Next: resolve cycle/route event semantics, build executable fixtures, compatibility/rollback plan and independent review.
+
+## B2G-7.3 — Phase 1.5 candidate registry reconciliation (Session 312, 2026-12-07)
+
+Discovered the existing Phase 1.5 candidate registry; reconciled its entity groups, counts and fail-closed release status against the Session 311 schema proposal. The 2026-11-06 registry is open/incomplete, not canonical. 30 cycles, 41 stages, 23 review-required scheme versions, 257 official items (231 unresolved), 142 provisional mappings, 38 provisional lesson mappings and 0 review decisions. Official export remains 0 publishable / 142 blocked. Next: consolidate one candidate model and resolve cycle↔route cardinality; no parallel registry.
+
+## B2G-7.3 — internal syllabus-map consumer discovery (Session 312, 2026-12-07)
+
+Expanded the consumer inventory to include Supabase `public.syllabus_map`, `SyllabusMapEditor`, `gen-syllabus-map.mjs`, `lib/syllabus-export.json`, `lib/examPaths.ts` and generated draft SQL seed. The committed export is provisional fallback; generated seed contains 6,015 draft/provisional rows across 43 slugs and 6 profiles; only 7 exact slug overlaps with 35 Jobs family slugs. No live Supabase access or mutation. Logical design now separates official SyllabusNode, internal StudyRequirementMap and Life Engine eligibility/window models.
+
+## B2G-7.3 — field-to-evidence mapping and fixture review (Session 312, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_FIELD_TO_EVIDENCE_MAPPING_SESSION312_2026-12-07.md` and Session 312 report. Static snapshot reconciliation confirms the current Jobs cycle arrays are empty while Life Engine has 8 rule-cycle IDs and 4 matching window-cycle IDs; this is internal Life Engine agreement only, not a Jobs crosswalk. 35 syllabus completeness rows have zero topic corpus entries. All 24 fixture expectations received design-level consistency review; no executable tests were run. Next: repository-wide consumer/output compatibility matrix, executable offline fixtures, reversible adapter/rollback plan and independent review. 7.3 remains IN PROGRESS; no canonical mutation.
+
+## B2G-7.3 — logical schema/field dictionary draft (Session 311, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md` after the existing-consumer inventory. The storage-neutral draft proposes RecruitmentCycle, CyclePostRoute, typed SyllabusNode, immutable node revisions, evidence spans and an explicit Life Engine crosswalk; it includes 24 adversarial fixture cases. All cardinalities/IDs/storage choices remain proposals only. Next: field-to-evidence mapping, fixture/compatibility validation and independent review. No implementation or canonical mutation.
+
+## B2G-7.3 — consumer inventory and sequence reconciliation (Session 311, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md` and expanded the 7.3 draft. Confirmed controlling order 7.2 extraction → 7.3 canonical hierarchy → 7.4 coverage denominator; corrected the inconsistent short sequence summary in the 2026-12-06 blueprint. Main design constraint: the Jobs additive cycle arrays are empty, whereas Life Engine rules/windows have separate cycle IDs and semantics; no ID namespace/population equivalence is assumed. The legacy Next.js syllabus seed remains editorial and separate. Next: resolve schema design questions and complete repository-wide consumer search. No implementation or canonical mutation.
+
+## B2G-7.3 — initial hierarchy/normalization contract draft (Session 311, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md` after read-only inspection of current family records and relation arrays. The draft proposes family → cycle → post/route → stage → paper/component → subject → topic → subtopic, source provenance, separate official/editorial labels, stable identity, version/supersession and validation. Current `exams.json` remains family-like/free-text; `relations.json` cycle arrays remain empty. No IDs/cardinalities are frozen and no canonical mutation is authorized. Next: full consumer and relationship inventory plus compatibility mapping.
+
+## B2G-7.3 — controlled start after owner-qualified B2G-7.2 seal (2026-12-07)
+
+Session 311 records the owner's explicit acceptance of B2G-7.2 with six qualifications and a 7.2-only independent-review exception. The milestone is SEALED WITH QUALIFICATIONS; it does not certify complete source-byte custody, detailed syllabus coverage, candidate adjudication or recruitment-cycle/syllabus denominators. Existing provisional associations and B4C-066/067 overlap remain unchanged. See `docs/project-control/session-reports/SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md`.
+
+**B2G-7.3 is STARTED — SCOPE / CONTRACT DESIGN ONLY.** First reconcile the existing canonical model and repository-held contracts, then design the canonical hierarchy/schema with stable identity, cycle scoping, provenance, versioning, validation and compatibility. No canonical/schema/database/application/runtime/Actions/deployment/billing change is authorized by this start. Independent review remains a distinct gate for 7.3 and later work.
+
+## B2G-7.2 — Session 310 crosswalk and independent-review packet update (2026-12-07)
+
+Session 309 NP-01..NP-10 evidence is appended to both existing crosswalks. Original NP/ACQ/B4C association keys remain unchanged; all ten in-scope candidate-association and denominator-change flags are false. NP-11/NP-12 are outside Session 309 scope; B4C-066/067 overlap remains provisional across three distinct court cycles. The independent-review packet now includes Session 309 claims and a 10-row reviewer worksheet; all review statuses remain PENDING_NOT_REVIEWED. No independent reviewer, candidate adjudication, denominator freeze, source-byte custody or new full syllabus extraction. Next dependency: separate independent review of the combined eight extraction rows, 12 NP groups and Session 309 evidence delta, followed by senior reconciliation. B2G-7.2 remains IN PROGRESS / NOT SEALED.
+
+## B2G-7.2 residual source pass — Session 305 (2026-12-07)
+
+Owner-approved P0/P1 manual official-source-only $0/read-only pass executed with qualifications. New page-located scheme evidence: Purba Medinipur 01/DRC 2025 (LDC, English Stenographer, Process Server, Group-D) and City Civil Court 01-2024 (English Stenographer, Group-D). WBSSC Special Educator 2025 selection scheme extracted but full subject syllabus not found; P&RD Secretary GP bulletin syllabus text extracted but issuer Blob host control remains unverified. Remaining exact targets and candidate/cycle mapping unresolved. Source-pass and extraction artifacts plus Session 305 report published. Post-publication quote-aware structural CSV QA passed on live branch: source-evidence register has 13 rows/10 columns across 12 approved NP groups, with unique IDs; extraction register has 8 data rows/8 columns/unique IDs. A 12-row source-to-prior ACQ/candidate association reconciliation is published; mappings remain provisional, with no candidate adjudication or denominator change. Independent semantic review of source extracts and residual package remains next. B2G-7.2 remains IN PROGRESS / NOT SEALED; denominators NOT FROZEN; no canonical implementation or production action.
+
+## B2G-7.1 exit checkpoint — Session 295 (2026-12-07)
+
+The technical source-register/custody package is complete with qualifications and ready for independent review and owner decision; it is NOT SEALED. See `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`. Do not start 7.2 until qualified closure is accepted. Carry forward seven no-overlay candidates, 9 partial / 5 blocked family-index outcomes, incomplete source-byte custody, unfrozen recruitment-cycle and topic denominators, and independent-review status.
+
+## B2G-7.1 current execution checkpoint — Session 293 (2026-12-07)
+
+Role/provenance/custody-state mapping now reconciles with zero mismatches across 51 source observations. A 146-link crosswalk ties observations to all 69 B4C candidates, append-only overlay rows and all 35 family-index review records; seven candidates have no overlay row and remain explicitly unadjudicated. Both retained PDF hashes have been independently verified against the repository manifest. Remaining exit work is final residual/version-lineage review, consolidated gate assessment, independent review and owner acceptance. 7.2 extraction remains gated.
+
+## B2G-7.1 current execution checkpoint — Session 292 (2026-12-07)
+
+7.1 remains IN PROGRESS. Session 291 published the 88-record register and custody manifest. Session 292 corrected three inherited duplicate source IDs using explicit derived occurrence keys, preserving both observations and the original ledger; fetch-back confirms unique 88/88 keys and matching manifest. Remaining exit work: role/provenance adjudication, custody-attempt and no-byte review, version/supersession lineage, retained-asset checksum verification, residual matrix and independent review. No 7.2 extraction or denominator freeze until 7.1 exit and applicable authorization.
+
+## Senior Session 291 — B2G-7.1 source-register normalization progress (2026-12-07)
+
+B2G-7.1 has a first-pass deliverable: 88-row normalized source register and 88-row custody manifest derived from the existing evidence ledger, 35-family index matrix, 69-row candidate inventory and two retained repository source assets. The original ledger's one malformed P&RD Gazette row is corrected only in the derived view; source file preserved. This is a structural normalization checkpoint, not 7.1 acceptance. Remaining exit work: one full structural join/reconciliation, provenance and role adjudication, custody-state review, version/supersession links, and explicit residual list. No external acquisition, 7.2 syllabus extraction, canonical schema/data mutation or DB writes.
+
+## Senior Session 290 — B2G-7.0 qualified close; B2G-7.1 started (2026-12-07)
+
+**Owner direction:** The owner explicitly directed the senior developer to make the milestone decision, seal B2G-7.0 and move to B2G-7.1, citing repeated review loops. Decision D-B2G-022 records the owner-directed qualified close.
+
+**Disposition:** B2G-7.0 **CLOSED WITH QUALIFICATIONS — OWNER-DIRECTED SCOPE EXIT**. This closes the readiness/triage phase; it does not claim that recruitment-cycle or syllabus denominators are frozen, that family completeness is certified, or that M5 gates pass. The 69-row B4C register remains a candidate/lead inventory, not a verified cycle denominator. Session 289's 35-family review remains 21 matches, 9 partial and 5 blocked. B4/R4 PARTIAL; B5/R5 OPEN; independent review outstanding; source-byte custody incomplete.
+
+**B2G-7.1:** OPEN / IN PROGRESS, limited to source-register normalization and evidence-custody reconciliation. Bulk syllabus extraction (7.2), canonical hierarchy/schema (7.3), coverage denominator freeze (7.4), learning-engine handoff (7.5), independent QA (7.6) and final package (7.7) remain gated by their own contracts. No canonical data, DB, runtime, Actions, deployment, billing, PR lifecycle, M5 or M6 changes.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-290-senior-B2G7-0-qualified-close-and-7-1-start.md`.
+
+## B2G-7 sequence — revised execution boundary
+
+7.0 is closed with qualifications under D-B2G-022. Do not reopen it for routine residual research. Proceed to 7.1 source register/evidence custody normalization only. The denominator remains explicitly unfrozen; 7.2 extraction and later denominator-dependent work remain gated. New family leads are logged in 7.1 and reconciled without silently changing the B4C base inventory.
+
+## Session 289 status update — B2G-7.0 official-index review (2026-12-07)
+
+The separately owner-approved bounded official-index review of the exact 35 exam-family slugs is now documented in `docs/b2g/B2G-7.0_35_FAMILY_OFFICIAL_INDEX_COMPLETENESS_REVIEW_2026-12-07.csv`: 21 families with relevant index entries, 9 partial, 5 blocked at WBMSC. This completes the review-pass deliverable only; it does not freeze the recruitment-cycle or syllabus denominators. Next dependency is family-lead-to-B4C reconciliation, followed by distinct recruitment-cycle adjudication and then stage/paper/component/subject/topic denominator. B2G-7.1 onward remains gated; no downstream work may bypass B2G-7.0 acceptance.
+
+## Senior Session 283 — B2G-7.0 WBSSC Special Educator official downstream cross-reference (2026-12-07)
+
+Official WBSSC downstream Memo 1956/L-11110/CSSC/ESTT/2026 dated 30.10.2026 expressly identifies Special Education Teachers recruitment under 1st SLST 2025 and cites originating Notification Memo 1702/7002/CSSC/ESTT/2025 dated 09.09.2025, plus applicable Rule 156-SE(S)/4A-40/2022 dated 21.01.2025. The official candidate portal independently lists Special Educator and NTS as separate tracks. This corroborates B4C-028 notification identity only; original notice, detailed terms, scheme/syllabus and source-byte custody remain open. B4C-028 stays REVIEW_REQUIRED.
+
+Re-opened official WBPSC MVI Technical 18/2024 indicative notice: it confirms the Transport Department post identity but defers detailed recruitment information. Re-opened Co-operative Societies Rules 2011 Rule 105: recruitment/selection is society-specific and does not establish a universal co-operative examination. WBMSC `mscwb.org` issuer access remains unavailable; secondary copies remain discovery-only. No exact KPS source recovered.
+
+Appended evidence row `S283-WBSSC-SPL-EDU-DOWNSTREAM-001` and append-only B4C-028 adjudication. No base inventory, family crosswalk or canonical application data changed. Original PDF bytes/hash not retained. No tests, Actions, runtime, DB/schema/canonical writes, secrets, deployment, billing, paid services, merge or PR closure. No independent review.
+
+**Gate unchanged:** B2G-7.0 IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family official-index completeness NOT PERFORMED; recruitment-cycle/stage/paper/subject/topic denominator NOT FROZEN. B2G-7.1 onward gated; B2G-8/9 planned/not started; M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-07-283-senior-B2G7-0-WBSSC-Special-Educator-cross-reference-and-official-index-followup.md`. Continue exact Session 276-approved candidate scope, then perform bounded 35-family official-index completeness review and independent denominator reconciliation. Do not seal 7.0 or start 7.1 early.
+
+## Senior Session 280 — B2G-7.0 WBSSC NTS official downstream cross-reference (2026-12-07)
+
+Official WBSSC Commission-hosted Clerk and Group-D preliminary interview notices dated 05.11.2026 both cite originating 1st SLST (NTS) 2025 Notification 1803/7014/CSSC/ESTT/2025 dated 09.10.2025. This confirms one notification identity and two distinct post streams, not two independent recruitment cycles. Detailed original notification and scheme remain open. Official portal lists Special Educator 2025 as a separate track, but no originating notice/scheme was inspected. Evidence ledger and append-only overlay updated; no base inventory/crosswalk/canonical data changes. **B2G-7.0 entry gate remains NOT MET.** Continue approved source candidates, then 35-family official-index review and denominator reconciliation; do not start 7.1.
+
+## Senior Session 279 — B2G-7.0 issuer-source follow-up (2026-12-07)
+
+Session 279 continued only the approved manual/read-only source scope. Official HRB archive and homepage index corroborate Pharmacist Grade III 10/2023 advertisement identity, but both linked PDFs were inaccessible and scheme/source-byte custody remains open. GNM 7/2025 original was not recovered from the bounded official archive review; third-party copies remain discovery-only. WBSSC 3rd RLST NT 2016 original-notice copy was found only on a third-party host; do not promote it to primary evidence. WBMSC B4C-040 direct official locator remains inaccessible. Evidence ledger and append-only adjudication overlay updated; no base inventory/crosswalk/canonical data changes. **B2G-7.0 entry gate remains NOT MET**; B4/R4 PARTIAL; B5/R5 OPEN; denominator not frozen. Continue approved candidate source work, then 35-family official-index completeness review and denominator reconciliation; do not start 7.1.
+
+## Senior Session 277 — approved B2G-7.0 primary-source acquisition (2026-12-06)
+
+The owner has approved the exact one-time/manual/read-only Session 276 scope. Session 277 begins source adjudication, not downstream implementation. Official WBPSC indicative notices confirm distinct 2024 candidate identities but not detailed schemes. WBSSC official portal/NTS materials confirm 2025 tracks and Clerk/Group-D post streams; full originating notification and Special Educator evidence remain incomplete. Official City Civil Court Employment Notification 01-2024 and 21-09-2024 notice establish B4C-056 with two post-specific examination schemes; append-only adjudication recommends bounded-verified status subject to independent reviewer confirmation. P&RD statutory rules remain framework-only. WBMSC/WBHRB/KPS/co-operative/court-family/district Panchayat leads remain unresolved where first-party exact artifacts were not found. Source ledger records no original bytes/hash due retrieval environment limitation. **B2G-7.0 entry gate remains NOT MET** until source custody, candidate adjudication, 35-family official-index completeness, denominator reconciliation and independent review are complete. No B2G-7.1–7.7 work is started prematurely.
+
+## Senior Session 276 — B2G-7.0 source-acquisition approval gate (2026-12-06)
+
+Published the bounded request at docs/b2g/B2G-7.0_SOURCE_ACQUISITION_APPROVAL_REQUEST_2026-12-06.md. It requests a one-time manual/read-only issuer-source retrieval for 29 candidate IDs, plus a separately enumerated official-index completeness review across 35 exam families after candidate adjudication. This does not authorize acquisition by itself. **B2G-7.0 remains ENTRY GATE NOT MET** until source custody, identity/route reconciliation, cycle completeness and denominator evidence are established. Next action is owner decision on the exact request; if declined or limited, preserve gaps and narrow the plan. B2G-7.1–7.7 remain dependent; B2G-8/9 remain planned/not started; M5 NOT ACCEPTED; B2F G-11 deferred; M6 closed/not eligible.
+
+## Current checkpoint — Senior Session 275 (2026-12-06)
+
+- Session 275 independently parsed the 69-row B4C candidate inventory and published a route-population/denominator diagnostic.
+- Candidate status totals remain 34 verified bounded claims, 26 review-required and 9 unverified; these are not unique cycles.
+- 30 rows are bounded verified recruitment claims, 16 recruitment rows remain review-required, and indicative/framework/eligibility/promotion/limited-departmental/lineage/draft/unresolved populations remain separate.
+- B2G-7.0 remains ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN. No denominator freeze or syllabus topic extraction.
+- Next: continue repository-only adjudication; prepare exact source-acquisition scope for separate owner approval before retrieval.
+- Session 275 report: `docs/project-control/session-reports/SESSION-2026-12-06-275-senior-B2G7-0-route-population-denominator-diagnostic.md`.
+
+## Current checkpoint — Senior Session 274 (2026-12-06)
+
+- Published detailed plan: `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
+- B2G-7 decomposed into 7.0–7.7; 7.0 remains ENTRY GATE NOT MET and later extraction/handoff work is dependency-gated.
+- B2G-8 decomposed into 8.0–8.6; planned, not started; begin with repository-only PWA inventory and truthful offline contract.
+- B2G-9 decomposed into 9.0–9.6; planned, not started; depends on upstream data/product contracts and exact-candidate integration evidence.
+- M5 R0 decomposed into R0.1–R0.7 as a continuous project-control/reproducibility workstream. Existing R1–R11 definitions and acceptance order remain authoritative.
+- No acceptance criteria were weakened. B2G-5 qualified offline-only seal and B2G-6 documentary qualifications unchanged; B2F G-11 deferred; M5 not accepted; separate M6 closed.
+- Session 274 report: `docs/project-control/session-reports/SESSION-2026-12-06-274-senior-B2G7-B2G9-M5R0-roadmap.md`.
+
+## Current checkpoint — Senior Session 273 (2026-12-06)
+
+- **B2G-7.0:** Session 273 completed a repository-only inventory of already-held syllabus/scheme evidence. Deliverable: `docs/b2g/B2G-7.0_EXISTING_SYLLABUS_EVIDENCE_INVENTORY_2026-12-06.md`.
+- **Family/candidate disposition:** 21 families have at least one verified bounded recruitment candidate; 9 have review-required-only recruitment evidence; 3 have unresolved/unverified recruitment leads; 2 are represented only by eligibility-test candidates. All 35 have a historical candidate/lead, not proof of complete cycle coverage.
+- **Critical correction:** B4C-006 WBCS 2025 points to the April 2025 two-paper scheme cancelled by PSC Notice 1; Gazette 695 + PSC Notice 2 govern. Preserve row; publish append-only supersession adjudication.
+- **Held evidence:** retained issuer PDFs/extracted text are limited to WBCSC 27th SET 2025 (eligibility test) and WBSSC Rules 2025 (framework); detailed Misc 13/2024, Forest 2018 and Fire Operator 2018 are report-only historical inspections, raw PDFs not retained. Third-party copies remain qualified.
+- **Denominator:** not frozen. F1 topics 0/35; exam_cycles/exam_cycle_authority empty; 35 family source_url null. B4/R4 PARTIAL; B5/R5 OPEN; B2G-7.0 ENTRY GATE NOT MET.
+- **Next dependency:** B4C append-only adjudication overlay; route-type split; review 16 review-required and 9 unverified recruitment candidates; resolve employer/post/grade/class/branch/district and notice lineage; exact scheme-to-cycle mapping; then freeze inclusions/exclusions and stage/paper/subject/topic denominator. Only then author detailed B2G-7 plan.
+- **No acquisition:** external retrieval requires separate explicit owner approval. No network, Actions, runtime, DB, canonical mutation, secrets, deployment, billing or paid resources.
+- **Unchanged:** B2G-5 qualified offline-only seal; B2G-6 documentary strategy owner-approved with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; separate M6 closed/not eligible.
+
+
+## Current checkpoint — Senior Session 272 (2026-12-06)
+
+- **B2G-7.0:** B4/R4 cycle-candidate consolidation produced 69 stable-ID rows from Sessions 100–120 (+ Session 95); 34 bounded claims verified, 26 review-required, 9 unverified. The 69-row register includes frameworks, lineage, draft and unresolved leads; it is not a cycle denominator. B4/R4 remains PARTIAL; B5/R5 OPEN; entry gate NOT MET.
+- **Next dependency:** crosswalk all candidates to the 35 family records, reconcile cycle/notice lineage and employers/posts, classify framework/indicative/draft/unresolved records out of the denominator, then inventory held syllabus evidence and derive stage/paper/subject/topic denominator. Only then author detailed B2G-7 plan.
+- **No source acquisition:** Session 272 is repository-only synthesis; any external retrieval needs separate owner approval.
+- **Unchanged:** B2G-5 qualified offline-only seal; B2G-6 documentary strategy accepted with qualifications; B2F G-11 deferred/open/not sealed; M5 not accepted; separate M6 closed/not eligible.
+
+## Current checkpoint — Senior Session 271 (2026-12-06)
+
+- **B2G-5:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, offline-only.
+- **B2G-6:** documentary strategy direction OWNER-APPROVED WITH QUALIFICATIONS under D-B2G-020; no runtime, source acquisition, Actions, Worker/Cron, account, DB, deployment or billing authority.
+- **B2G-7.0:** IN PROGRESS / ENTRY GATE NOT MET. The 21-row B5 starter is metadata-triaged as academic curriculum/programme discovery, not 21 recruitment-exam syllabi. The 35 current exams.json records are family-level, not cycle-level. B4/R4 remains PARTIAL; B5/R5 OPEN. Reconcile official cycles and stage/paper/topic denominator before the detailed B2G-7 plan.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **Separate M6:** CLOSED / NOT ELIGIBLE.
+- Full evidence: docs/b2g/B2G-7.0_READINESS_AND_SCOPE_RECONCILIATION_2026-12-06.md; Session 271 report.
+
+## Senior Session 270 — B2G-6.8 internal strategy review and B2G-7 handoff (2026-12-06)
+B2G-6.8 is **COMPLETE WITH QUALIFICATIONS — INTERNAL DOCUMENTARY CONSISTENCY REVIEW**. Deliverable: `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-270-senior-B2G6-8-strategy-acceptance-and-B2G7-handoff.md`. B2G-6.1–6.7 deliverables and constraints reconciled. Overall B2G-6 is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY. No independent senior review available; owner design acceptance pending. B2G-7 readiness 7.0 is BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register disposition, syllabus denominator/schema, detailed plan and separate source-acquisition approval. No syllabus collection, runtime, network, Actions, account, DB or billing action. **Next: owner review of B2G-6 documentary strategy; then resolve B2G-7 entry blockers.** PR #15 OPEN/DRAFT/UNMERGED; all strict $0/no-runtime constraints remain.
+
+## Senior Session 269 — B2G-6.7 operating model and decision package (2026-12-06)
+B2G-6.7 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY DECISION PACKAGE ONLY; OWNER DESIGN ACCEPTANCE PENDING**. Deliverable: `docs/b2g/B2G-6.7_OPERATING_MODEL_AND_DECISION_PACKAGE_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-269-senior-B2G6-7-operating-model-and-decision-package.md`. Compared manual intake, static evidence packages, external capture, future on-demand and scheduled polling. Recommendation: manual owner-reviewed evidence intake with static versioned evidence packages; acquisition separately permissioned; no scheduled polling, Actions, Worker/Cron or automated publication. Lifecycle, roles, failure/rollback, retention/privacy, manual monitoring, $0 and approval gates documented. No option implemented or activated. Owner design acceptance pending; this is not runtime approval. **Next: B2G-6.8 exact-scope strategy acceptance and B2G-7 handoff.** PR #15 OPEN/DRAFT/UNMERGED; all no-runtime boundaries remain.
+
+## Senior Session 268 — B2G-6.6 offline zero-cost feasibility model (2026-12-06)
+B2G-6.6 is **COMPLETE WITH QUALIFICATIONS — OFFLINE FEASIBILITY MODEL ONLY; ACCOUNT HEADROOM UNKNOWN**. Deliverable: `docs/b2g/B2G-6.6_ZERO_COST_FEASIBILITY_AND_WORKLOAD_ENVELOPE_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-268-senior-B2G6-6-zero-cost-feasibility-and-workload-envelope.md`. Defines source-route/cadence/page/detail/retry/byte/retention/review variables and workload formulas; includes hypothetical sensitivity examples clearly not forecasts; distinguishes daily quotas from per-invocation CPU/subrequest/connection ceilings; reuses the dated B2G-5.7 public quota matrix; compares manual, static snapshot, external capture and future runtime options. Actual source denominator, payload, CPU, account usage and headroom remain UNKNOWN. No account access, provisioning, payment method, Actions, network, runtime, DB or billing action. **Strict $0 feasibility NOT ESTABLISHED. Next: B2G-6.7 decision package.** PR #15 OPEN/DRAFT/UNMERGED; all no-runtime constraints remain.
+
+## Senior Session 267 — B2G-6.5 documentary threat model (2026-12-06)
+B2G-6.5 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY THREAT MODEL ONLY**. Deliverable: `docs/b2g/B2G-6.5_THREAT_MODEL_AND_ABUSE_CASE_REVIEW_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-267-senior-B2G6-5-threat-model-and-abuse-case-review.md`. Threat register covers SSRF/DNS rebinding, redirect and URL parsing abuse, shared-tenant escape, source impersonation/compromise, hostile HTML/PDF and prompt injection, archive poisoning, duplicate laundering, timestamps/hash integrity, resource/rate exhaustion, credentials/privacy, canonical pollution, reviewer/audit failure, partial persistence, workflow execution and cost/quota exposure. Existing offline helpers and documentary controls are distinguished from missing runtime enforcement. No tests, source/network/archive access, Actions/runtime, DB/secrets/deployment/billing or paid resources. P0 transport, source identity and durable publication risks remain open. **Next: B2G-6.6 zero-cost feasibility and workload envelope.** PR #15 OPEN/DRAFT/UNMERGED; strict $0/no-runtime restrictions remain.
+
+## Senior Session 266 — B2G-6.4 documentary evidence model (2026-12-06)
+B2G-6.4 is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY EVIDENCE MODEL ONLY**. Deliverable: `docs/b2g/B2G-6.4_INDEPENDENT_CORROBORATION_AND_EVIDENCE_MODEL_2026-12-06.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-266-senior-B2G6-4-independent-corroboration-and-evidence-model.md`. Defines claim-level primary/secondary/archive source classes; publisher ownership vs upstream syndication independence; duplicate/dependent-source treatment; publication/effective/capture/archive/check/review timestamps; source-version/content-hash/record-hash semantics; stale, unavailable, superseded and withdrawn states; conflict matrix and append-only human adjudication. No real source or publisher adjudicated, no retrieval/archive request, no automated scoring/matching, no host admission/allowlist, no canonical mutation. Tests NOT RUN; offline cases proposed only. **Next: B2G-6.5 threat model and abuse-case review.** PR #15 remains OPEN/DRAFT/UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`; strict $0/no Actions/network/runtime/DB/secrets/deployment/billing/paid-resource limits remain. B2G-5 remains owner-accepted qualified offline-only; B2F G-11 deferred/open/not sealed; M5 NOT ACCEPTED; separate M6 CLOSED / NOT ELIGIBLE.
+
+## Senior Session 261 — complete M5→M6-start blueprint (2026-12-06)
+Owner requested a full dependency-aware roadmap from the Session 260 B2G-5 checkpoint through remaining B2G packages, all M5 R0–R11 work, explicit M5 owner acceptance and separate M6 start gate. Canonical detailed blueprint: `docs/project-control/M5_COMPLETION_AND_M6_START_BLUEPRINT_2026-12-06.md`; session report: `docs/project-control/session-reports/SESSION-2026-12-06-261-senior-full-M5-completion-roadmap-and-M6-start-blueprint.md`. The plan distinguishes existing repo-established packages from proposed detailed decomposition and does not declare downstream work complete/authorized. B2G-6 is next, read-only strategy only; B2G-7 syllabus handoff, B2G-8 PWA/offline, B2G-9 product QA are named future additive packages. M5 remains NOT ACCEPTED; B2F G-11 deferred/open/not sealed; M6 closed until explicit M5 owner acceptance. No runtime, Actions, network, DB, secrets, deployment, billing, canonical-data, merge or production action.
+
+## B2G-6 handover prepared — Watchdog Tier 2 (2026-12-06)
+
+Owner-approved B2G-5 qualified seal is recorded in D-B2G-019. Next additive package is B2G-6: walled-host and corroboration strategy. Handover plan: `docs/b2g/B2G-6_TIER2_WALLED_HOST_CORROBORATION_STRATEGY.md`. Status: NOT STARTED; read-only repository inventory/design only. GitHub Actions remains prohibited for Tier 2 unless separately approved; no recurring execution, network crawling, Worker/Cron, DB, secrets, deployment, billing or paid services. B2G-6 is distinct from separate M6, which remains closed pending explicit M5 owner acceptance.
+
+## Senior Session 260 — B2G-5 owner-approved qualified seal; B2G-6 next (2026-12-06)
+
+Owner approved Option A and D-B2G-019 records B2G-5 **SEALED WITH QUALIFICATIONS** for offline-only scope. B2G-5.1 is closed with the offline-only boundary; 5.2/5.4 offline contracts pass; 5.8 exact-head offline vertical slice accepted; transport, live DB atomicity/recovery, auth/durable audit/publication, account headroom and independent-review limitations carry forward. Exact candidate 21ec900; Actions run 47633450799 SUCCESS, 77/77 tests; generated output e392d16. Fourteen commits after tested candidate contain only project-control/docs and expected generated Life outputs; no app source/canonical/frozen inputs changed.
+
+**Next: B2G-6 Watchdog Tier 2 — walled-host and corroboration strategy**, a distinct B2G package, not M6. Start read-only inventory and strategy design only; GitHub Actions remains prohibited for Tier 2 unless separately authorized. No network/runtime, Worker/Cron, DB, secrets, deployment, billing or paid service. M5 remains NOT ACCEPTED; separate M6 CLOSED until explicit M5 owner acceptance. B2F G-11 deferred.
+
+## Senior Session 259 — B2G-5.6 correction-state regression (2026-12-06)
+
+The review lifecycle test now verifies that a same-as-published revision cannot enter correction review and that malformed/no-op correction attempts leave pending revision state unset. Exact candidate `21ec9003344850449e4404916c446fd9609caae4`; Actions run 47633450799 / run 112 SUCCESS, 77/77 Python tests and configured full acceptance workflow PASS. Generated output `e392d16c78b32fd992b85df31c332db44a3fb42c`; artifact 15981016179. No production code changed in this follow-up.
+
+B2G-5 remains IN PROGRESS / OFFLINE-ONLY / NOT SEALED. Scope hierarchy, actual transport, database atomicity/durable recovery, account headroom and broader integration/owner acceptance remain open. B2F G-11 deferred; M5 not accepted; B2G-6/M6 not started.
+
+## Senior Session 258 — B2G-5.6 revision identity consistency (2026-12-06)
+
+The initial and proposed correction revisions in the offline human-review lifecycle now use the same canonical lowercase SHA-256 contract as capture, snapshot and batch hashes. Exact candidate `212b94f206c07c0e47534ce5e5444388c596819f`; Actions run 47632844948 / run 111 SUCCESS, 77/77 Python tests and configured integration/regression gates PASS. Generated-output commit `b31858bf1ad1d1eb514a2d45fc6f238169889cd5`; artifact 15980696126.
+
+B2G-5 remains IN PROGRESS / OFFLINE-ONLY / NOT SEALED. 5.1 scope reconciliation, 5.3 real transport safety, 5.5 database atomicity/durable recovery, 5.7 account-specific free-tier headroom and 5.8 broader integration/owner acceptance remain open. No live runtime or infrastructure is authorized. B2F G-11 remains deferred; M5 is not accepted; B2G-6/M6 have not started.
+
+## Senior Session 241 — B2G-5 source security and lifecycle specification (2026-12-06)
+
+B2G-5 architecture advanced with exact-source security findings and specifications for a shared SSRF/DNS-rebinding-safe fetch boundary, stable identity layers, safe complete-snapshot diff, append-only observations/review/publication, and batch commit/recovery. These are design contracts only, not implementation. Scope conflict B2G-0 Worker/Cron vs M5 v2 M6/M7 remains unresolved; runtime blocked; zero-cost feasibility NOT ESTABLISHED. See Session 241 report and architecture review. B2G-4 remains owner-accepted qualified seal; B2F G-11 deferred.
+
+## Senior Session 240 — B2G-5 Tier 1 architecture review checkpoint (2026-12-06)
+
+B2G-5 remains IN PROGRESS for architecture/security/zero-cost feasibility only; runtime implementation is BLOCKED. A material hierarchy conflict exists: B2G-0's Tier 1 proposal names Worker/Cron, while M5 v2 places scheduling/Worker/Cron in M6/M7 and marks the older M5 runtime definition superseded. Reconcile before any scheduled runtime. Existing M5 reader/persistence must be reused and hardened, not duplicated. See `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md` and Session 240. B2G-4 stays owner-accepted qualified seal; B2F G-11 deferred.
+
+## Senior Session 239 — B2G-4 qualified seal and B2G-5 kickoff (2026-12-06)
+
+B2G-4 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** by explicit owner decision. Preserve all five limitations (physical Android/browser; manual keyboard/screen-reader; 200% zoom/reflow; live HTTP/Cloudflare preview; snapshot atomicity NOT_PROVEN_NON_ATOMIC). They remain unresolved qualifications, not waived test requirements.
+
+B2G-5 Watchdog Tier 1 is now **IN PROGRESS — architecture/security/zero-cost feasibility review only**. Entry order: map existing `app/jobs/_watch/` and M5 persistence; review the adopted Tier 1 proposal (Worker cron, source diffing, append-only notice store, publication gate); threat-model source fetching and storage; assess free-tier feasibility without creating resources; draft an acceptance contract. Implementation/live resources require separate explicit approval. B2G-6 remains distinct; Actions prohibition unchanged. B2F G-11 remains deferred.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md`; bootstrap branch head `bd7310510663e51278aa9db4fdc4e5eb013ecf61`.
+
+## Senior Session 238 — B2G-4.6 technical pass; owner acceptance pending (2026-12-06)
+
+B2G-4.6 cross-route integration passed its exact-candidate technical gate. Actions run 47562112030 (run #35) SUCCESS on source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current branch HEAD `71008b781c8cf5ff33c050db32268fd39a07b303`. The suite passed 7,727 assertions across 658 detail routes, 662 search results and 732 sitemap paths. Route reconciliation passed 688 expected/generated/sitemap routes and seven notice fragments; 13,843 internal links had zero broken/missing. Existing regressions, Jobs→Life generation, ten frozen snapshot hashes, protected inputs and diff-check passed. See Session 238 report.
+
+**B2G-4.6 TECHNICAL PASS WITH QUALIFICATIONS — OWNER ACCEPTANCE PENDING.** Overall B2G-4 remains open until explicit owner acceptance. Manual browser/device/keyboard/screen-reader/200% zoom/live HTTP/Cloudflare checks remain unrun; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. If accepted, seal B2G-4 with qualifications and proceed to B2G-5. B2F G-11 remains deferred.
+
+## Senior Session 237 — B2G-4.5 technical pass; B2G-4.6 next (2026-12-06)
+
+B2G-4.5 shared detail states passed its automated exact-candidate technical gate. Actions run 47560950846 SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. The seven-state renderer and freshness disclosure are covered by 4,640 assertions across 658 detail routes. Full regression, Jobs/Life generation, route/link and frozen-input checks passed. See Session 237 report.
+
+**Next: B2G-4.6 Cross-route integration, exact-SHA validation and qualified seal.** Manual device/browser/keyboard/screen-reader/200% zoom/live HTTP checks remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC. Obtain explicit owner acceptance before overall B2G-4 closure and B2G-5. B2F G-11 remains deferred.
+
+## Senior Session 236 — B2G-4.4 technical pass; B2G-4.5 next (2026-12-06)
+
+B2G-4.4 TECHNICAL PASS. Actions run 47559031311 SUCCESS on source candidate aaef783f772295e2b1c301867fae5015756ab8f8; generated output head at acceptance f82d3c9d31e7b40f01bf2435ed69bb0a3dea144f. PR #15 OPEN/DRAFT/UNMERGED. B2G-4.4 suite: 6,531 assertions across 35 exam-family and 348 post routes; B2G-4.3 regression 2,419 assertions; 124 Node tests + 33 M2B + 10 B2G-4.2 fixtures; token contract 65 tokens/10 status pairs/min contrast 8.45:1; Jobs 688 pages; Life 38 pages/30 rules/8 windows; 13,843 links zero broken/missing; 688 expected/generated/sitemap routes; seven notice fragments; ten frozen snapshot artifacts exact before/after; protected canonical inputs unchanged; diff-check PASS. Artifact 15948774199, SHA-256 206e2a5b526f3279e44fa4548ea854dcc589b2e30a05fda998459a327fbd4afb. Full report: docs/project-control/session-reports/SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md.
+
+B2G-4.5 Shared detail states, policy, saved and not-found behavior is next. B2G-4.6 cross-route integration, exact-SHA validation and explicit owner acceptance remain mandatory before overall B2G-4 closure and B2G-5. B2G-4.2 remains owner-accepted/sealed with qualifications; B2G-4.3 and 4.4 technical pass. B2F G-11 remains deferred.
+
+## Senior Session 235 — B2G-4.3 technical pass; B2G-4.4 next (2026-12-06)
+
+B2G-4.3 Authority Profiles met its defined technical exit gate. GitHub Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated output advanced PR #15 to `938cfb432a37c0977dac341443a36e18d65904ad`. Profile test: 2,419 assertions across all 268 routes, including 72 published contact sources, all 14 research-added identities, legacy associations, 380 authority-post edges, 70 register memberships and seven vacancy records. Full regressions: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 regression fixtures; 13,843 links zero broken/missing; 688 route/sitemap parity; seven notice fragments; frozen inputs unchanged; diff-check PASS. See Session 235 report.
+
+**Next work: B2G-4.4 Exam and post detail experience.** B2G-4.5 Shared Detail States and B2G-4.6 Cross-route Integration/exact-SHA validation/qualified seal remain mandatory. Overall B2G-4 is not closed; B2G-5 must not begin until 4.3–4.6 are completed and owner accepts the 4.6 closure. B2G-4.2 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. PR #15 remains OPEN/DRAFT/UNMERGED. No production, main, database, canonical-data, secrets, billing, paid-service, merge or deployment action.
+
+## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+Owner accepted Session 233's technical pass. B2G-4.2 is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; its browser/device/live HTTP and snapshot-atomicity qualifications remain. Session 234 report is authoritative for the acceptance. B2G-4.3 was the next milestone and has now passed its technical exit gate in Session 235.
+
+
+## Senior Session 233 — B2G-4.2 technical pass, owner acceptance pending (2026-12-05)
+
+B2G-4.2's defined technical exit gate passed on GitHub Actions run 47552213792. Source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; generated output publication advanced PR #15 head to f47f5267702384ff6f11c21b4faf26d9928b8271. Full evidence: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md. **Owner acceptance remains pending; do not seal B2G-4.2 yet.**
+
+Owner authorized GitHub Actions as the routine development/testing environment. Dedicated workflow .github/workflows/b2g42-acceptance.yml uses Node 22/Python 3.12, no secrets/database, and commits generated public/jobs output to the candidate PR branch only after successful validation. Repository remains private.
+
+Next sequence remains B2G-4.3 Authority Profiles, B2G-4.4 Exam/Post Details, B2G-4.5 Shared Detail States and B2G-4.6 Cross-route Integration/qualified seal. B2G-5 follows overall B2G-4 closure unless the owner explicitly re-scopes. Browser/device/live HTTP and snapshot atomicity qualifications remain visible.
+
+## Senior Session 222 — B2G-4.2 first implementation checkpoint (2026-12-04)
+
+B2G-4.2 remains IN PROGRESS / NOT SEALED. First code increment adds conservative HTTPS source-link projection for both vacancy source_url and paired notice href, separate raw recorded notice state, snapshot/live-status disclosure and ten fixture assertions. Implementation report: `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`. Runtime and generator validation are pending; next is exact-candidate syntax/fixture/regression and safe Jobs-then-Life generation/output validation. Do not seal or claim PASS before that evidence.
+
+## Senior Session 221 — B2G-4.1 qualified closure; B2G-4.2 authorized (2026-12-04)
+
+Owner accepted B2G-4.1 route inventory/contract for qualified closure and directed the senior to proceed with B2G-4.2 and onwards. See `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`. B2G-4.1 reported 658 detail routes (268 authority, 35 exam, 348 post, 7 vacancy) and 7 notice-fragment aliases, with identity/relationship qualifications preserved. B2G-4.2 Vacancy and Notice Detail Experience is now AUTHORIZED / IN PROGRESS; follow the existing B2G-4.2 scope and exit gate in `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`. This owner decision moves the immediate work item beyond the older Session 212/214 checkpoint; it does not claim B2G-3 history or candidate integration has been fully reconciled. No B2G-4.2 seal until tested exact candidate and owner acceptance.
+
+
+
+## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
+
+B2G-3.2 contract specification is recorded in `docs/b2g/B2G-3.2_SHELF_DATA_CONTRACTS_AND_VIEW_MODEL_BOUNDARY.md`. Adapter/fixture implementation and execution remain required; do not seal B2G-3.2 or begin B2G-3.3 yet. See Session 214 report for exact next action.
+
+## Senior Session 213 — B2G-3.1 audit complete with qualifications (2026-12-03)
+
+B2G-3.1 is COMPLETE WITH QUALIFICATIONS (source audit only). See `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. The audit found existing generated-static Jobs hub/search, and a material source/output mismatch: generator's cycle-verified conductor set is 0 while committed generated pages still show 28. The next step is B2G-3.2 contracts and fixtures; B2G-3.3 UI work remains gated. No runtime checks are claimed.
+
+## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
+
+Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
+
+**B2G-3 sequence:** 3.1 existing hub/search audit and UX contract; 3.2 shelf data/view-model contracts; 3.3 three-shelf Jobs hub; 3.4 unified grouped search and progressive enhancement; 3.5 integration/accessibility/responsive/performance; 3.6 exact-candidate validation, documentation and owner-qualified seal.
+
+**B2G-4 sequence:** 4.1 detail-route inventory/contract; 4.2 vacancy/notice details; 4.3 authority profiles; 4.4 exam/post details with family-vs-cycle separation; 4.5 shared policy/empty/conflict/not-found/saved-state behavior (no false persistence/offline claims); 4.6 cross-route exact-SHA validation, documentation and owner-qualified seal.
+
+B2G-3.1 is the sole immediate next task. Audit and document existing routes, templates, generated assets, readers, index/aliases, navigation, no-JS behavior and tests before implementation. The plan is a delivery contract, not blanket authorization for implementation outside each gate or for paid services, Actions, DB/schema/data changes, production, Cloudflare, deployment, push/merge or branch-ref changes. Frozen B2G-1 artifacts and `docs/NUMBERS.json` remain protected. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain NOT ACCEPTED. B2G-3/4 seals require explicit owner acceptance.
+## Senior Session 211 — B2G-2 sealed; next B2G-3 (2026-12-03)
+
+Owner explicitly accepted B2G-2.7, B2G-2.8 and B2G-2.9 with qualifications. B2G-2 is **SEALED WITH QUALIFICATIONS**. Exact local application candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311` passed owner-run snapshot integrity (10/10, atomicity still NOT_PROVEN_NON_ATOMIC), 23 Jobs tests and 189 Life tests (212 total). Combined Jobs-then-Life generation passed: 688 Jobs pages, 38 Life pages, 30 rules, eight windows, 732 sitemap URLs, seven vacancy feed rows; frozen canonical data/NUMBERS unchanged. Browser/device/keyboard/screen-reader/zoom/offline/axe/performance checks remain unrun; preserve qualification.
+
+The application commit is local-only/unpushed. Session 211 remote publication is documentation-only and does not include the application commit. Local and remote refs diverge; inspect before reconciliation.
+
+**Next planned workstream: B2G-3 Jobs hub and search.** Begin with master operating agreement, Grand Blueprint and roadmap review; inspect existing hub/search routes, generator, search index, progressive enhancement and no-JS behavior; write a bounded reuse-first plan and acceptance criteria before implementation. Preserve B2G-2 contracts and frozen data rules. No greenfield rewrite, unsupported data inference, paid dependencies or repeated broad review loops.
+
+Full handover: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+
+---
+
+## Senior Session 209 — B2G-2.7 controlled integration continuation (2026-12-02)
+
+B2G-2.7 remains IN PROGRESS / NOT ACCEPTED. Owner-supplied first generator run succeeded in a disposable detached worktree at e821b999efd825ac90ac65908fd5cf27367e3012: 688 Jobs pages, no dangling relation slugs, counts matched NUMBERS, canonical public/data/jobs/** and docs/NUMBERS.json unchanged. The apparent Life Engine deletion is an expected intermediate state: Jobs generator clears public/jobs/**; the separate app/jobs/life/_gen/build-life.mjs source explicitly requires running immediately afterwards and rebuilds Life pages/assets. The first Jobs-only run also surfaced 28 generated authority-page trailing whitespace warnings (cause unverified). Preserve the dirty sandbox at $HOME/apexia-b2g2-7-sandbox; next run Life generator there, then manifest validator, complete route/asset/feed/sitemap diff and two-pass bounded review. No generated HTML hand-edits. Full instructions: docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md.
+
+## Session 200 — owner-approved B2G-1 frozen snapshot; B2G-2 pipeline prerequisites (2026-12-02)
+
+Owner approved D-B2G-005. B2G-1 is limited to the ten-artifact integrity-pinned static Jobs snapshot and validated static consumers. Frozen-snapshot technical acceptance checks pass with qualifications; F03/F07 are closed; all ten artifact blob hashes match the manifest; Session 195 offline validation, Session 169/2accc2 preview, Session 170 file restoration and Session 197 restricted capture/cleanup evidence are recorded. **B2G-1 remains NOT SEALED solely pending one independent review of PR #15** (zero submitted reviews / zero threads as of Session 200); self-review does not satisfy this gate.
+
+B2G-2 remains blocked until B2G-1 is sealed. Once opened, its first hard prerequisites before any future data refresh are: (1) complete clean-checkout generator for Jobs JSON/CSV + NUMBERS, (2) source-approved coherent same-transaction relations + NUMBERS capture, (3) deterministic staging and atomic publication/rollback, (4) database-level restore rehearsal. No future refresh or replacement of the frozen snapshot until all four pass. Do not restart F03/F07 research absent new first-party evidence or concrete regression. Full Session 200 report and D-B2G-005 control the updated boundary.
+
+---
+
+## Session 185 follow-up — historical exporter recovered (2026-12-02)
+
+A recursive search of the tracked Git tree located `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py` (blob SHA-1 `40bdb46b93f9c536c012fc140768993ff9d66ed2`). This supersedes the initial statement that the relation exporter script itself was absent. The script is tracked, but imports `q.q` from the external, untracked absolute path `/home/user/apexia_kit/tools`; the helper is not in the repository. No attempt was made to execute it or access its credentials/database.
+
+The historical script contains explicit SQL for departments (then withheld), post_department (then withheld), authority_post, exam_post, exam_authority, register_member, vacancy, notices, notice_vacancy, authority_contact and research_added_evidence. It confirms notice kind comes from `jobs.job_notices.kind`, not `kind_family`. It also confirms authority_contact and research_added_evidence are selected from `jobs.authority`.
+
+**Notice identity is now historically mapped:** unique notice slug becomes notice_key; a colliding slug gets `slug + '-' + first 8 SHA-1 hex characters of normalized memo or title`. Vacancy-to-notice matching uses normalized non-empty memo against vacancy.notice_ref; title matching is used only if the notice memo is empty. Ambiguity aborts; derived pairs must exactly equal the database notice_vacancy pair set. Output is sorted by notice_key then vacancy_slug.
+
+**Exporter defects/omissions:** the script references `data['vacancy_post']` without initializing or querying it (KeyError); it omits exam_cycles/exam_cycle_authority; it computes exported_on with `datetime.date.today()`; q.py connection/transaction/read-only semantics cannot be inspected; and it writes directly to the destination. Therefore the script is historical SQL evidence, not a safe executable capture path or proof of atomicity. The current zero vacancy_post array is not proven by this exporter.
+
+Tracked `docs/m4/evidence/reconciliation/regen_public_posts.py` (blob SHA-1 `29ef20e0bf3f6ecb7b90019b5e262f0db1eaa037`) explicitly selects all 348 post rows using `slug,name,group_code,department_slug,source_url` from `jobs.post`. This confirms the 215 populated department_slug values are direct post-table fields, not rows derived from withheld post_department. Its credential path is external and the script was not run. M5 `build_register.py` builds family assignments, not public registers.json.
+
+The contract and project-control records are amended to reflect this recovery. Relation SELECT lineage is historically verified for the queries present in the script, but runtime/live-currentness/transaction proof, vacancy_post, cycle sources, authority/exam/register primary JSON export lineage and the department withholding decision remain open. No generator, test, DB/SQL/capture, canonical mutation, Cloudflare, Actions, deployment, billing, merge or PR-close action occurred.
+
+## Session 185 — B2G-1 generation projection dependency update (2026-12-02)
+
+Immediate workstream: complete source lineage and semantics for `B2G-1_FULL_GENERATION_PROJECTION_CONTRACT_SESSION185_2026-12-02.md`. Do not start the fixture-only generator until source query recovery/equivalent derivations, department_slug withholding, cycle supplemental source, notice-key identity and deterministic relation rules are reviewed. The 14-table NUMBERS projection remains a separate minimum metric contract. Then perform independent contract review, fixture-only generation, adversarial tests, exact owner-run validation, and only later address separately approved capture/atomicity/recovery gates. No production/database/capture actions.
+
+## Session 183 — NUMBERS minimum source projection (2026-12-02)
+
+Static mapping of all 90 DB-labelled NUMBERS entries is now enforced by the offline fixture validator: required metric fields are pinned for authority, exam, exam_post, post, vacancy and watch_config; PKs remain mandatory for all 14 tables. Synthetic omission regression and projection/allow-list parity assertion added. **Runtime validation pending**; expected suite is 29/29. See Session 183 report and minimum projection matrix. This projection is only sufficient for the currently inventoried NUMBERS metrics, not the full relations/public artifact generator. Next after runtime validation: map the exact full transform/public projection fields and test deterministic offline generation against fixtures, without DB access. Capture remains unapproved; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 179 — fixture-only validator hardening (2026-12-02)
+
+The offline prototype now rejects `captured` status even when the manifest snapshot ID is recomputed; future capture requires a separate approved verifier. Exact code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; runtime pending. Next: owner-run syntax checks and 26-case suite, then design independent canonical schema fingerprint. B2G-1 remains unaccepted.
+
+## Session 178 — source-bundle schema trust review (2026-12-02)
+
+B2G-1 source-bundle fixture mechanics runtime gate: PASS (owner-supplied Session 177, 26/26 at exact SHA b5176c0). Read-only review confirms 14-table columns and PKs match the schema-only migration. However schema fingerprint remains HIGH/OPEN because the validator compares two manifest-supplied strings rather than computing a canonical, independently pinned schema fingerprint; snapshot digest is unkeyed and does not authenticate `captured` status. Next dependency: define canonical schema representation/fingerprint and trust model, add forged-equal-fingerprint and recomputed-status-promotion tests, then rerun full fixture suite. No live capture. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED.
+
+## Senior Session 141 — B2G-1 post source proposal revalidation (2026-12-01)
+
+Revalidated the exact 12-row public post source_url proposal against current first-party sources. Eleven of the 12 proposed rows have directly inspected primary-source content; WBBPE's official indexed PDF text confirms the Primary Assistant Teacher notice, but direct PDF retrieval timed out in this recheck. Upper Primary's source is the 2025 statutory Rules, not a current recruitment advertisement. No canonical data changed. Exact 12-row patch and v1 source_url semantics require explicit owner approval; all rows remain proposal-only. See Session 141 report. B2G-1 remains NOT ACCEPTED / NOT SEALED; F03/F07, vacancy/post, snapshot, external consumer, rollback, Cloudflare preview and independent acceptance gates remain open.
+
+## Session 83 — B2G-1 source adjudication (2026-12-01)
+
+Recovered original WBSSC Special Education Teacher notice Memo 1702/7002/CSSC/ESTT/2025 (09-09-2025), covering Upper Primary/Secondary/Higher Secondary; WBBPE primary stream is separate, so generic post remains REVIEW_REQUIRED. External ledger 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source co-op posts. Enhanced validator/exporter pinned to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner-run Termux pending. Three owner-review patch proposals prepared, none applied. B2G-1 NOT ACCEPTED; B2G-2 blocked.
+
+## Session 82 — B2G-1 special-education source adjudication (2026-12-01)
+
+Official WBBPE notice index confirms a primary-school Special Education Teacher recruitment stream; an official WBCSSC follow-up confirms a separate 1st SLST 2025 Special Education Teachers recruitment and cites its 09-09-2025 original notice. The original notice is still needed for exact level mapping. The generic special-education post remains unverified; no canonical data changed. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+
+## Session 81 — B2G-1 content and provenance audit (2026-12-01)
+
+F03 HIGH: six PSC exam rows need cycle/title/scope/content correction. F07 HIGH: co-op bank authority should be WEBCSC for covered posts, not MSCWB; KPS originally WBSSC-conducted and PSC-finalized. Post external source ledger: 12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six/27 internal-untraced without external source records; all 348 public source_url null. Vacancy candidate mapping and F16 remain open. Enhanced validator/static exporter owner-run pending. B2G-1 NOT ACCEPTED; B2G-2 blocked.
+ 
+## B2G-1 Session 80 addendum — external post-source count update (2026-12-01)
+
+External-source ledger contains 16/27 internal-untraced rows: 12 exact VERIFIED (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1), four REVIEW_REQUIRED and 11 with no external source record. All 348 public source_url fields remain null; no canonical post edits. Enhanced validator check pending owner run.
+
+## B2G-1 Session 80 addendum — external post-source coverage (2026-12-01)
+
+Ten of 27 internal-untraced post rows now have separate official external source records (three Child Helpline, four school-teaching, three college-service); 17 remain without external source evidence. All 348 public posts still have null source_url. Validator checks the external source ledger; canonical post rows unchanged.
+ 
+## B2G-1 Session 80 addendum — PSC exam content/cycle audit (2026-12-01)
+
+Targeted primary-source review of 12 PSC-linked exams identified six requiring correction: SAE title/subjects, MVI technical/non-technical cycle split, ICDS female-only AWW/CW scope, KPS WBSSC→PSC succession and written scheme, Miscellaneous 2024 post list (19 official categories vs incomplete current list), and Forest/Sub-Ordinate Forest Service combined title. F03 HIGH / OPEN; no canonical rows changed. Enhanced validator warns for these six records. Full 35-exam semantic audit remains open.
+ 
+## B2G-1 Session 80 addendum — vacancy/post reconciliation (2026-12-01)
+
+Official-source review of all seven vacancy notices produced 12 candidate vacancy_post edges across five vacancies and seven candidate new post identities; none applied. Two attachments remain unreadable. Two existing post department assignments conflict with notice contexts, and the hidden post_department table has 238 DB rows / 0 public rows. F16 records notice-state freshness: vac-007 stale at export date 2026-11-22; vac-006 expired by audit date 2026-12-01. F05/F16 remain OPEN. B2G-1 remains NOT ACCEPTED; B2G-2 blocked.
+ 
+## B2G-1 Session 80 — source-lineage and authority semantic audit (2026-12-01)
+
+Session 79's owner-run corrected six-download validator remains PASS for its version (14 checks, 4 warnings, 0 failures). Session 80 added internal source-lineage checks, an official UDMA WB-DA member-list capture, a guarded static CSV exporter and a primary-source review of exam-authority relationships. Findings: 35/35 exams have historical internal source-row traces (56 refs) but 0/35 exam-specific source_url; posts 321/348 internally traced and 27 untraced, with 0/348 source_url; WB-DA 21/21 member names match the UDMA enumerated list but count wording and 13 canonical evidence pointers remain qualified; department populations 50/46/53/40 are distinct, with 47 prior count untraced; all 59 exam-authority edges use role conducting, with high-risk misassignments documented; F15 exporter implemented but runtime check pending. Enhanced validator runtime pending. B2G-1 IN_PROGRESS / NOT ACCEPTED. B2G-2 remains blocked until B2G-1 acceptance and owner/senior decision. See Session 80 report, lineage audit, authority semantic review and Termux handover.
+
+## B2G-1 Session 80 — source-lineage and authority semantic audit (2026-12-01)
+
+Session 79's owner-run corrected six-download validator remains PASS for its version (14 checks, 4 warnings, 0 failures). Session 80 added internal source-lineage checks, an official UDMA WB-DA member-list capture, a guarded static CSV exporter and a primary-source review of exam-authority relationships. Findings: 35/35 exams have historical internal source-row traces (56 refs) but 0/35 exam-specific source_url; posts 321/348 internally traced and 27 untraced, with 0/348 source_url; WB-DA 21/21 member names match the UDMA enumerated list but count wording and 13 canonical evidence pointers remain qualified; department populations 50/46/53/40 are distinct, with 47 prior count untraced; all 59 exam-authority edges use role conducting, with high-risk misassignments documented; F15 exporter implemented but runtime check pending. Enhanced validator runtime pending. B2G-1 IN_PROGRESS / NOT ACCEPTED. B2G-2 remains blocked until B2G-1 acceptance and owner/senior decision. See Session 80 report, lineage audit, authority semantic review and Termux handover.
+
+## B2G-1 Session 75 implementation update — 2026-12-01
+
+Added standalone read-only offline validator and synthetic regression fixtures; documented exact invocation and safety boundary. Added a design-only proposed v1 JSON/CSV data contract and compatibility policy. Validator execution is NOT RUN / NOT VERIFIED; known 41-field exam CSV parity failure remains a blocker. No canonical data, generated outputs, schema, DB, production, Actions, billing or deployment changes. B2G-1 IN PROGRESS / NOT ACCEPTED. See `docs/b2g/B2G-1_OFFLINE_VALIDATION.md` and `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`.
+
+## B2G-1 Session 74 evidence update — 2026-12-01
+
+B2G-1 row-level audit: unique IDs and tested relationship endpoints pass; notice-vacancy joins resolve using notice_key/memo; exam CSV/JSON parity fails (41 field differences); 35 exams and 348 posts lack public source_url; 27 post rows remain marked untraced; WB-DA denominator semantics and department counts remain unresolved; vacancy_post remains empty. B2G-1 IN PROGRESS / NOT ACCEPTED. No canonical data changes. See docs/b2g/B2G-1_ROW_LEVEL_AUDIT_2026-12-01.md.
+
+## B2G-1 data foundation status — 2026-12-01
+
+B2G-1 is IN PROGRESS. Initial schema inventory, logical entity model, ten-finding register and acceptance plan are committed on `senior/b2g-1-data-foundation-2026-12-01`. Read-only row scan found no duplicate stable slugs/keys and no dangling endpoints in five checked relation families; it found 35/35 exams and 348/348 posts without source_url, 50 authorities without host, 42 without source_url, and zero vacancy_post links. These are data-quality observations, not source verification or completeness proof. See `docs/b2g/B2G-1_DATA_FOUNDATION_RECONCILIATION.md`. Do not modify canonical data, migrate schemas or unhide departments until evidence and separate approvals.
+
 ## Additive owner-authorized B2G Jobs track — 2026-12-01
 
 The owner adopted the uploaded *05 — Grand Blueprint: The APEXIA Jobs Universe* as Jobs product/UX north star and authorized independent B2G progress while B2F G-11 remains deferred. B2G-0 (blueprint adoption and repository reconciliation) is SEALED for documentation-only scope. The additive proposed sequence is B2G-1 data foundation; B2G-2 design system; B2G-3 Jobs hub/search; B2G-4 detail routes; B2G-5 watchdog Tier 1 architecture/implementation subject to cost/security approval; B2G-6 watchdog Tier 2 subject to Actions prohibition; B2G-7 syllabus handoff; B2G-8 PWA/offline; B2G-9 final QA. See `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md`. These IDs do not replace existing B0–B11/R0–R11 or M5 G-01…G-13. Existing R1–R11 states and dependencies remain unchanged. B2F G-11 is DEFERRED / OPEN / NOT SEALED; B2F/M5 are not accepted.
@@ -244,3 +628,160 @@ The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Pan
 ## Senior Session 72 — owner-directed G-11 deferral (2026-12-01)
 
 G-11 backup/restore execution is deferred by the owner because the available PostgreSQL 17 export/restore options are not practical on the Android-only workflow. Preserve the current repository-based recovery evidence and Box documentation register; do not claim production records have been backed up. G-11 remains OPEN / NOT SEALED and all acceptance criteria remain. B2F remains NOT SEALED; M5 NOT ACCEPTED. Any next stage formally dependent on B2F/M5 acceptance remains gated. The owner's next-stage label “M2-G” requires clarification against the current B2G sequence before work is activated.
+
+## Session 181 — schema descriptor implementation
+
+A pinned, versioned 14-table structural descriptor and manifest fingerprint guard have been implemented on the existing B2G-1 branch. Static table/column/PK parity is 14/14. Runtime validation is required before the implementation gate can be closed. No live schema or capture proof; B2G-1 acceptance remains blocked.
+
+
+## Session 184 — B2G-1 source-bundle runtime checkpoint
+
+Session 183's minimum NUMBERS source projection is owner-runtime-validated at exact HEAD `93c76136fe04c1dd52b6bd22f24baa11fc612d45` (four syntax checks and 29/29 synthetic fixture tests PASS; clean worktree). The next bounded work item is the offline full-generation projection contract for public Jobs artifacts and relations. Preserve departments/post_department withholding and all source/provenance qualifications. No capture or DB access without separate explicit owner approval. Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 201 — B2G-1 sealed; B2G-2 released (2026-12-02)
+
+B2G-1 is **SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006. The independent-review sign-off was waived for this sub-milestone only; no independent GitHub review occurred (PR #15 had zero submitted reviews at the Session 201 check). The seal is based on the owner-approved frozen snapshot scope and accumulated evidence documented in Sessions 195, 199, 200 and 201. Six validator warnings and all source/provenance limitations remain disclosed. No claim of complete external consumer inventory or atomic/reproducible historical capture is made.
+
+B2G-2 is **UNBLOCKED / READY TO START** for its design-system workstream. Before any future frozen snapshot refresh/replacement, require: complete clean-checkout Jobs JSON/CSV + NUMBERS generator; approved coherent same-transaction relation + NUMBERS capture; deterministic staging, whole-set validation, atomic publication and rollback; and database-level restore rehearsal. No future refresh before all four pass. B2F G-11 remains deferred/open/not sealed; M5 remains not accepted.
+
+
+
+## Senior Session 202 — B2G-2 detailed plan owner-approved (2026-12-02)
+
+Owner explicitly approved the nine-part B2G-2 plan and its rules/policies. The canonical task-by-task acceptance contract is `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` (decision D-B2G-013). B2G-2 is **UNBLOCKED / READY TO EXECUTE**. Start with B2G-2.1 audit only; do not begin design-system implementation until the existing Jobs UI/routes/components/styles/dependencies/tests are inventoried and a reuse-first gap map is recorded.
+
+The nine gates are: 2.1 existing UI audit; 2.2 design tokens/foundations; 2.3 core reusable components; 2.4 shared layout/navigation; 2.5 Jobs-domain components; 2.6 accessibility/responsive hardening; 2.7 integration into existing Jobs surfaces; 2.8 exact-SHA validation and bounded correction; 2.9 documentation and explicit owner acceptance. All are governed by zero-cost, production/frozen-data protection, truthful data rendering, reuse-first, security/privacy, evidence discipline, Android-minimal owner intervention, sole-senior ownership and bounded review rules in the plan.
+
+B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllabus handoff, B2G-8 PWA/offline and B2G-9 final QA remain distinct work packages. The four generator/capture/atomic-publication/database-restore requirements remain hard prerequisites before any future snapshot refresh/replacement, not permission to refresh now. B2F G-11 remains deferred/open/not sealed; B2G-9 does not by itself close overall B2 or M5.
+
+## Senior Session 203 — B2G-2.1 exit (2026-12-02)
+
+**B2G-2.1 COMPLETE — audit/reuse-map deliverable recorded.** Report: `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md`. Existing Jobs is a generated static section with 688 pages and a 661-page historical no-JS baseline; semantic tokens, primitives, page composites and progressive enhancement already exist. Next: B2G-2.2 formalize the Jobs token contract before styling edits. No code implementation or runtime tests were performed in 2.1.
+
+## Senior Session 204 — B2G-2.2 exit (2026-12-02)
+
+**B2G-2.2 COMPLETE WITH VALIDATION QUALIFICATION.** Token contract: `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md`; report: Session 204. Existing Jobs tokens normalized, source CSS mapped to semantic colour/font-weight variables, colour provenance corrected, and a dependency-free validator plus opt-in npm check added. Focused source validation PASS at candidate SHA `ad06935e98f6f7e13815924a5da1db75d28b9448`. The Node command was not run in a local checkout; equivalent source checks ran in the tool runtime. Generated public CSS is intentionally deferred to B2G-2.7. Next: B2G-2.3 core reusable components.
+
+## Senior Session 205 — B2G-2.3 exit (2026-12-02)
+
+**B2G-2.3 COMPLETE WITH VALIDATION QUALIFICATION.** Component contract: `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md`; report: Session 205. Reused the existing 29-export HTML factory and CSS primitive layer; added neutral unknown/not-published status rendering, corrected stale component/test contracts, and added 12 focused Node tests plus the 33-case break-it suite command. Source-level alignment checks pass; Node tests not run locally. Next: B2G-2.4 shared layout/navigation.
+
+## Senior Session 206 — B2G-2.4 exit (2026-12-02)
+
+**B2G-2.4 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md`; report: Session 206. Shared static shell now has sibling main/footer landmarks, active home/footer states and a full-width wrapping mobile nav row below 560px. Existing six nav destinations and URLs preserved. Six Node tests and opt-in command added; source/sample-route checks pass. Node/browser checks remain unrun; generated output integration is 2.7. Next: B2G-2.5 Jobs-domain components.
+
+## Senior Session 207 — B2G-2.5 exit and 2.7 output drift (2026-12-02)
+
+**B2G-2.5 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md`; report: Session 207. Existing domain factories and local search/filter/count/load-more mechanisms are sufficient. Exam row now labels its count as verified cycle-scoped conducting bodies. Eight fixture-based Node tests and opt-in command added; source/data checks pass; Node execution pending.
+
+**B2G-2.7 must reconcile generated-output drift:** current committed `public/jobs/sites/index.html` reports 28 conducting examinations/240 publishing jobs, while current relations contain 0 verified cycle-authority edges and generator source counts only verified edges. Current `public/jobs/notices/index.html` is built 2026-11-23 and still calls the 2026-11-26 deadline Closing soon; current build date 2026-12-02 derives Closed. The 2.2–2.4 source changes are also not in generated output. Never patch generated files manually or promote legacy edges. Proceed to 2.6; full clean generation and diff review remains 2.7.
+
+## Senior Session 207 — B2G-2.5 exit (2026-12-02)
+
+**B2G-2.5 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md`; report: Session 207. Existing authority/exam/post/vacancy/notice/contact factories and static shelf/search/count/load-more mechanisms were reused; eight fixture-based Node tests and `npm run test:b2g2-domain` are committed. Two-pass source/data cross-check: 17 PASS / 0 FAIL, including unique 7/7 vacancy-notice joins, exact URL parity, date-derived status/deadline semantics, X7 contact vocabulary, source-link and search/no-JS contracts. Node execution remains pending for B2G-2.8. The generated public output is stale relative to current generator/data and the 2.4 shell; controlled regeneration and full diff review are B2G-2.7 only. Next: B2G-2.6 accessibility/responsive hardening.
+
+## Senior Session 208 — B2G-2.6 exit (2026-12-02)
+
+**B2G-2.6 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.6_ACCESSIBILITY_RESPONSIVE_CONTRACT.md`; report: Session 208. Corrected standalone category chip anchors to the shared 44px tap token; added nine Node source-contract tests and `npm run test:b2g2-accessibility`. Two-pass source-level verification: 10 PASS / 0 FAIL across touch targets, focus/skip, reduced motion, Bengali wrapping, responsive reflow, semantic landmarks, search states and zoom-safe viewport. The 24px inline fact-link exception remains documented. Node/browser/Android/screen-reader/zoom runtime is not claimed; B2G-2.8 remains mandatory. Next: B2G-2.7 controlled integration.
+
+
+## B2G-5 sub-milestone sequencing — Session 245
+## Session 245 — B2G-5 eight sub-milestones
+Canonical detailed plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
+
+1. **5.1 Scope/source inventory/architecture reconciliation** — IN PROGRESS; scheduled runtime BLOCKED pending B2G-0 Worker/Cron vs M5 v2/M6/M7 boundary.
+2. **5.2 Stable identity, provenance and poll completeness** — PLANNED; offline contract work allowed.
+3. **5.3 Secure bounded transport** — policy prototype only, NOT production safe; real DNS pinning/peer validation, redirect, timeout, streamed/decompressed caps, MIME/TLS/proxy/rate/robots tests required.
+4. **5.4 Deterministic snapshot diff** — pure offline prototype + tests PASS; integration remains open; incomplete poll emits no item events; missing-from-complete is review candidate only.
+5. **5.5 Batch manifest, persistence atomicity, idempotency and recovery** — PLANNED; existing sequential REST adapter lacks whole-batch atomicity proof.
+6. **5.6 Human review, correction/supersession and publication lifecycle** — PLANNED; no auto-publish/delete.
+7. **5.7 Security, operational and zero-cost feasibility** — BLOCKED / NOT ESTABLISHED; workload/account headroom required.
+8. **5.8 End-to-end offline integration, exact-SHA acceptance and qualified seal** — NOT STARTED; all gates and owner acceptance required.
+
+Dependencies and exit gates are in the plan. No live network fetch, DB/schema/write, secret, Worker/Cron, deployment or paid service authorized.
+5.1 decision precedes runtime; 5.2 informs 5.3–5.6; 5.3/5.4 feed 5.5; 5.5 feeds 5.6; 5.1–5.6 feed 5.7; all gates feed 5.8. Offline work may continue while runtime blocked. This is not B2G-5 completion, M5 acceptance or M6 authorization.
+
+## Senior Session 262 — B2G-6 submilestones through B2G-7 readiness (2026-12-06)
+
+Owner asked to decompose B2G-6 and prepare its transition to B2G-7. Canonical plan: `docs/b2g/B2G-6_SUBMILESTONE_DELIVERY_PLAN.md`. Gates: 6.1 bootstrap/control reconciliation; 6.2 read-only repository capability inventory; 6.3 walled-host admission/URL scope; 6.4 independent corroboration/evidence model; 6.5 threat and abuse review; 6.6 strict zero-cost/workload feasibility; 6.7 alternatives and owner decision package; 6.8 design acceptance and handoff; 7.0 B2G-7 syllabus scope/denominator/evidence readiness checkpoint. All NOT STARTED. Immediate next action 6.1, then 6.2; no B2G-7 content collection before handoff and its plan. B2G-6 remains design-only, no Actions/network/runtime/DB/secrets/deployment/billing. M5 not accepted, B2F G-11 deferred, separate M6 closed.
+
+
+## Senior Session 264 — B2G-6.2 repository inventory (2026-12-06)
+
+B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. Path-level inventory and capability matrix: docs/b2g/B2G-6.2_REPOSITORY_CAPABILITY_AND_EVIDENCE_INVENTORY_2026-12-06.md; report: docs/project-control/session-reports/SESSION-2026-12-06-264-senior-B2G6-2-repository-capability-inventory-and-qualified-closeout.md. Reusable Tier 1 readers, capture/provenance, offline diff/batch/review contracts and tests were mapped. Secure production transport, NIC reader coverage, independent corroboration/host policy, durable DB atomicity, authenticated review/publication and account-specific $0 headroom remain absent/unproven/unknown as detailed in the inventory. Six workflow definitions were inspected; none executed. No tests, network, DB, secrets, deployment, billing, production or canonical-data action. Next: B2G-6.3 walled-host admission/URL-scope policy. M5 NOT ACCEPTED; B2F G-11 DEFERRED / OPEN / NOT SEALED; separate M6 CLOSED / NOT ELIGIBLE.
+
+
+## Senior Session 265 — B2G-6.3 policy deliverable (2026-12-06)
+
+B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY ONLY**. Deliverable: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; Session 265 report indexed. Policy covers official ownership/delegation evidence, exact hosts/subdomains, shared tenants/vendors, aliases, HTTPS/origin/port/IDNA, path boundaries, encoded traversal, redirect constraints, expiry/review/revocation and fail-closed decisions. No host was admitted and no production allowlist/enforcement or runtime created. **Next: B2G-6.4 independent corroboration and evidence model**; 6.5–6.8 remain gated. M5 remains NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
+
+## Senior Session 265 — B2G-6.3 policy deliverable (2026-12-06)
+
+B2G-6.3 host admission and URL-scope policy is **COMPLETE WITH QUALIFICATIONS — DOCUMENTARY ONLY**. Deliverable: `docs/b2g/B2G-6.3_WALLED_HOST_ADMISSION_AND_URL_SCOPE_POLICY_2026-12-06.md`; Session 265 report indexed. Policy covers official ownership/delegation evidence, exact hosts/subdomains, shared tenants/vendors, aliases, HTTPS/origin/port/IDNA, path boundaries, encoded traversal, redirect constraints, expiry/review/revocation and fail-closed decisions. No host was admitted and no production allowlist/enforcement or runtime created. **Next: B2G-6.4 independent corroboration and evidence model**; 6.5–6.8 remain gated. M5 remains NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
+## Senior Session 278 — B2G-7.0 source acquisition continuation (2026-12-07)
+
+Continued the owner-approved exact 29-candidate one-time/manual/read-only acquisition scope. Added two exact official district-judgeship cycle sources (Bankura 01-2024; Purba Medinipur 01/DRC/2025) under broad B4C-066/067 leads, while preserving the non-exhaustive family distinction and pending independent review. Added official downstream WBSSC 3rd RLST NT 2016 evidence (original scheme unresolved) and official Co-operative Rules framework evidence (not a cycle). Four ledger rows and one append-only overlay entry published. Original source bytes/hashes remain unavailable.
+
+**B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET.** B4/R4 PARTIAL; B5/R5 OPEN; 35-family index completeness not performed; denominator not frozen. Next: continue remaining approved source candidates and byte custody; complete bounded official-index review and reconcile cycle populations before 7.1. B2G-8/9 remain planned/not started; M5 NOT ACCEPTED; B2F G-11 deferred; separate M6 closed.
+
+
+## Senior Session 281 — B2G-7.0 WBMSC source follow-up (2026-12-07)
+
+Secondary-hosted issuer-authored copies located for WBMSC B4C-040 (KMC Conservancy Mazdoor 04/2025), B4C-047 (NKDA 09/2025) and B4C-048 (Changrabandha Development Authority 12/2025). The B4C-048 copy supplies a post-specific written/personality-test and syllabus lead; B4C-047 supplies a two-stage test lead but defers syllabus; B4C-040 defers scheme/date. All remain REVIEW_REQUIRED because the copies are not issuer-hosted originals. No source bytes/hash, canonical mutation or runtime action. B2G-7.0 remains IN PROGRESS / ENTRY GATE NOT MET; B4/R4 PARTIAL; B5/R5 OPEN; 35-family index review and independent denominator remain open. Next: continue the exact approved primary-source acquisition list; do not start 7.1 before 7.0 exit evidence.
+
+
+## B2G-7.1 — owner-qualified closure (Session 296, 2026-12-07)
+
+**SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** Independent-review exception accepted for this closure only; no independent review claimed. Seven no-overlay candidates, 9 partial / 5 blocked family outcomes, incomplete source-byte custody and unfrozen cycle/stage/paper/subject/topic denominator remain explicit. Do not reopen absent material contradiction or broken invariant.
+
+## B2G-7.2 — official syllabus source inventory and controlled extraction
+
+**IN PROGRESS — CONTRACT / INVENTORY DESIGN ONLY.** Contract: `docs/b2g/B2G-7.2_OFFICIAL_SYLLABUS_SOURCE_INVENTORY_AND_EXTRACTION_CONTRACT_2026-12-07.md`. Next read-only review of existing source/cycle/syllabus contracts and repository-held lead inventories, followed by source-to-cycle-to-syllabus mapping gap matrix and bounded owner-facing acquisition proposal. External acquisition/bulk extraction and canonical changes remain separately gated. 7.3–7.7 NOT STARTED.
+
+
+## B2G-7.2 progress checkpoint — Session 297 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — read-only repository source/cycle/syllabus gap inventory; 69-candidate matrix.
+- 7.2-B: Draft extraction register fields, E0–E5 evidence rubric, controlled statuses and 20 synthetic adversarial fixture cases published; no real source extraction or automated parser runtime.
+- 7.2-C: 17-group finite official-source retrieval proposal published, with exact known locators, target artifacts, stop rules and zero-cost manual/read-only scope.
+- 7.2-D: external retrieval/download and source-byte custody PENDING EXACT OWNER APPROVAL; no retrieval performed.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Next: owner approval of exact proposal (or reduction), then bounded acquisition, source custody, source-verbatim syllabus/scheme extraction with page locators, extraction QA and discrepancy review. No denominator freeze by implication.
+
+Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_2026-12-07.md; docs/b2g/B2G-7.2_SOURCE_CYCLE_SYLLABUS_GAP_MATRIX_2026-12-07.csv; docs/b2g/B2G-7.2-B_EXTRACTION_REGISTER_EVIDENCE_RUBRIC_AND_FIXTURE_MATRIX_2026-12-07.md; docs/b2g/B2G-7.2-C_FINITE_OFFICIAL_SOURCE_RETRIEVAL_PROPOSAL_2026-12-07.md. Keep 7.1 sealed with qualifications, B2-F G-11 deferred, M5 not accepted and M6 gated.
+
+
+## B2G-7.2 progress checkpoint — Session 298 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — read-only repository source/cycle/syllabus inventory and 69-candidate gap matrix.
+- 7.2-B: DRAFT CONTRACT COMPLETE — evidence rubric and 20 synthetic adversarial fixture cases; no real extraction/runtime.
+- 7.2-C: FINITE 17-GROUP PROPOSAL PUBLISHED AND OWNER-APPROVED.
+- 7.2-D: bounded 17-group official issuer index/source inspection COMPLETE WITH QUALIFICATIONS. No new original bytes retained; no new hash/page-size/MIME custody claims; no page-level syllabus extraction. Several exact schemes/syllabi not located; WBMSC blocked; P&RD target/host unresolved; seven no-overlay candidates remain.
+- 7.2-E: SENIOR QA / RESIDUAL REPORT NEXT; structurally validate register, reconcile source status against prior ledger and contract, classify remaining source-custody/extraction gaps and decide if further source scope needed.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Cycle and syllabus denominator NOT FROZEN; independent review OUTSTANDING. No canonical schema/data, DB/app/runtime/Actions/deployment/billing/merge or M5/M6 action.
+
+
+## B2G-7.2 progress checkpoint — Session 299 (2026-12-07)
+
+- 7.2-A: COMPLETE WITH QUALIFICATIONS — repository source/cycle/syllabus inventory and 69-candidate matrix.
+- 7.2-B: COMPLETE WITH QUALIFICATIONS — draft extraction register/evidence rubric/20 synthetic fixtures; no real source extraction or runtime.
+- 7.2-C: COMPLETE — finite 17-group official-source proposal owner-approved.
+- 7.2-D: COMPLETE WITH QUALIFICATIONS — 17-group official issuer index/source inspection. No new original bytes retained; page-level syllabus extraction not done.
+- 7.2-E: COMPLETE WITH QUALIFICATIONS — CSV structural validation and cross-artifact reconciliation; not independent review or source authenticity/freshness certification.
+- 7.2 overall: IN PROGRESS / NOT SEALED. Missing source-byte custody and page-level scheme/syllabus extraction, exact source/cycle residuals and independent review prevent qualified package recommendation. Denominators NOT FROZEN.
+- Next: owner-facing residual/scope decision packet from existing evidence. Any further source retry/alternate host/wider index search requires new exact owner approval. 7.3–7.7 not started; no canonical/DB/app/runtime/Actions/deployment/billing/merge/M5/M6 action.
+
+
+## B2G-7.2 progress checkpoint — Session 300 (2026-12-07)
+
+- 7.2-D direct-link follow-through within ACQ-09 found official issuer-hosted HRB GNM CBT syllabus PDF (Ad 7/2025; Memo 941/03.11.2025); 12 source-verbatim headings extracted from PDF page 1 with order and locator to dedicated CSV. Original bytes not retained; no hash/size/MIME claimed.
+- Updated 17-group register now has ACQ-09 as one source-verbatim extraction-complete row; 16 groups remain not extracted or notice-only. Structural QA re-run passes: 17 rows, 15 fields, unique IDs, valid widths, raw-byte false and SHA blank throughout.
+- Updated 7.2-D attempt report and 7.2-E QA addendum; Session 298/299 reports have post-follow-through appendices; Session 300 report indexed below.
+- B2G-7.2 overall IN PROGRESS / NOT SEALED; one syllabus heading set does not establish full syllabus or cycle denominator. Next owner-facing residual/scope decision packet from existing evidence. Any additional source acquisition needs new exact approval.
+
+
+## B2G-7.2 next source scope decision — Session 301 (2026-12-07)
+
+Published a 12-group exact official-source follow-up proposal from existing residuals only: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. Status PROPOSED / OWNER APPROVAL REQUIRED; no new external check or retrieval. If approved, one manual/read-only/$0 issuer-index/direct-source pass, exact target groups only, stop on blocked/unverified host, preserve custody/extraction uncertainty. No adjacent crawl, retry, alternate host, mirror promotion, Azure Blob access, canonical/schema/app/DB/runtime/Actions/deployment/billing/merge/denominator/M5/M6 action. If declined, repository-only residual disposition. 7.2 remains IN PROGRESS / NOT SEALED.

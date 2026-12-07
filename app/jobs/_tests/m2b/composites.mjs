@@ -1,6 +1,7 @@
 // APEXIA · M5 — one break-it per composite (M2b). For each composite: the invariant check must PASS on the
 // real module and FAIL on a copy where that composite's one key line is mutated. Run: node app/jobs/_tests/m2b/composites.mjs
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -8,7 +9,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const GEN = resolve(here, "../../_gen");
 const REAL = join(GEN, "composites.mjs");
 const src = readFileSync(REAL, "utf8");
-const TMP = "/tmp/m2b-comp";
+const TMP = mkdtempSync(join(tmpdir(), "apexia-m2b-comp-"));
 
 const load = async (file) => import(pathToFileURL(file).href + "?v=" + Math.random());
 const TODAY = "2026-11-19";
@@ -26,6 +27,10 @@ const CASES = [
     ["if (v.kind !== \"application-window\") return", "if (false) return"]],
   ["statusPill: shows the text label", (m) => m.statusPill("Open").includes(">Open</span>"),
     ["${esc(label)}</span>`;", "</span>`;"]],
+  ["statusPill: unknown label uses neutral style, not Closed", (m) => { const h = m.statusPill("Unknown"); return h.includes("pill--unknown") && !h.includes("pill--closed"); },
+    ['?? "pill--unknown"', '?? "pill--closed"']],
+  ["statusPill: Not published is not styled as Closed", (m) => { const h = m.statusPill(m.NOT_PUBLISHED); return h.includes("pill--unknown") && !h.includes("pill--closed"); },
+    ['[NOT_PUBLISHED]: "pill--unknown"', '[NOT_PUBLISHED]: "pill--closed"']],
   ["judgeStrip: null count reads Not published", (m) => m.judgeStrip([{ value: null, label: "x" }]).includes("<b>Not published</b>"),
     ["const orNotPublished = (v) => (v === null || v === undefined || v === \"\" ? NOT_PUBLISHED : esc(v));", "const orNotPublished = (v) => esc(v ?? 0);"]],
   ["shelfCard: count null reads Not published", (m) => m.shelfCard({ href: "/x", title: "t", count: null, desc: "d" }).includes("Not published"),
@@ -41,7 +46,7 @@ const CASES = [
   ["authorityRow: no website reads as stated", (m) => m.authorityRow({ slug: "s", name: "n", category: "c", host: null, roles: [], sourceUrl: null, roleLabels: {}, officialLinkHtml: () => "" }).includes("no website in the corpus"),
     ["<span class=\"jb-sub\">no website in the corpus</span>", "<span></span>"]],
   ["examRow: unknown body count reads Not published", (m) => m.examRow({ slug: "s", name: "n", bodies: null }).includes("Not published"),
-    ["<span>${orNotPublished(bodies)} ${bodies === 1", "<span>${bodies ?? 0} ${bodies === 1"]],
+    ["Verified conducting bodies: ${orNotPublished(bodies)}", "Verified conducting bodies: ${bodies ?? 0}"]],
   ["postRow: no group line when group is not given", (m) => !m.postRow({ slug: "s", name: "n", group: undefined }).includes("jb-meta"),
     ["${group === undefined ? \"\" :", "${false ? \"\" :"]],
   ["vacancyRow: deadline only for application windows", (m) => !m.vacancyRow({ slug: "s", title: "t", state: { label: "Panel" }, deadline: TODAY, kind: "panel", authorityName: "a", authorityHref: "/a" }).includes("Deadline"),
@@ -66,8 +71,8 @@ const CASES = [
     ["<div class=\"jb-error\" role=\"alert\">", "<div class=\"jb-error\">"]],
   ["offlineState: text from the closed freshness set", (m) => m.offlineState().includes("You appear to be offline"),
     ["${esc(FRESHNESS.offline)}", "offline"]],
-  ["staleState: the date is inserted", (m) => m.staleState("2026-11-19").includes("built on 2026-11-19"),
-    ["${esc(FRESHNESS.stale.replace(\"{date}\", asOf))}", "${esc(FRESHNESS.stale)}"]],
+  ["snapshotState: the build date is inserted", (m) => m.snapshotState({ relationsExportedOn: "2026-11-01", numbersGeneratedAt: "2026-11-02", buildDate: "2026-11-19" }).includes("Static site built: 2026-11-19"),
+    [".replace(\"{buildDate}\", buildDate)", ""]],
   ["skeletonState: announced as busy", (m) => m.skeletonState("l").includes('aria-busy="true"'),
     ["aria-busy=\"true\" aria-label", "aria-label"]],
   ["emptyState: escapes its message", (m) => m.emptyState("<b>x</b>").includes("&lt;b&gt;"),
@@ -98,6 +103,7 @@ async function main() {
   const bad = rows.filter((r) => !r.real_pass || !r.mutation_applied || !r.caught);
   for (const r of rows) console.log(`${r.real_pass && r.caught ? "PASS" : "FAIL"}  ${r.name}${r.caught ? "" : "  (real " + r.real_pass + ", mutation applied " + r.mutation_applied + ")"}`);
   console.log(`M5 composites: ${rows.length - bad.length}/${rows.length} break-its caught`);
+  rmSync(TMP, { recursive: true, force: true });
   process.exit(bad.length ? 1 : 0);
 }
 main();

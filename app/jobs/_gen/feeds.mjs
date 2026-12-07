@@ -1,15 +1,15 @@
 // APEXIA · app/jobs/_gen/feeds.mjs — M4 P2 (vacancies CSV), P3 (RSS), P4 (sitemap).
 //
-// Writes exactly three files and deletes nothing:
+// Writes exactly three files:
 //   public/data/jobs/vacancies.csv   (P2) one row per vacancy record
 //   public/jobs/rss.xml              (P3) one item per vacancy record
 //   public/sitemap.xml               (P4) the one sitemap robots.txt declares: existing app entries kept,
 //                                    robots-disallowed paths removed, one URL per generated Jobs page added
+// Also removes the retired public/jobs/sitemap.xml if it exists.
 //
 // Reads only committed data: public/data/jobs/relations.json, and the generated Jobs HTML tree
 // under public/jobs (for the sitemap). Output is deterministic: no timestamps, no machine-local
-// values, no network. Run after app/jobs/_gen/build.mjs (which rebuilds public/jobs), and it is
-// also run by `npm run build`.
+// values, no network. It is invoked by app/jobs/_gen/build.mjs after that script rebuilds public/jobs.
 //
 // Source rules: values are copied from the records. A missing value is an EMPTY cell (CSV) or an
 // omitted element (RSS). Status (open / closing / closed) is worked out from the build date and is

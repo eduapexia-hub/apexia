@@ -25,9 +25,9 @@ export function windowStatus(v, today) {
 // The ten status states of the Blueprint (M2a). A state is shown only when the record states it;
 // Reported, Extended, Corrigendum and Postponed have no source field in the current data, so no page shows them yet.
 export const STATUS_VOCABULARY = ["Open", "Closing soon", "Date awaited", "Closed", "Cancelled", "Panel published", "Reported", "Extended", "Corrigendum", "Postponed"];
-const PILL_CLASS = { Open: "pill--open", "Closing soon": "pill--closing", "Date awaited": "pill--awaited", Closed: "pill--closed", Cancelled: "pill--cancelled", "Panel published": "pill--panel", Reported: "pill--reported", Extended: "pill--extended", Corrigendum: "pill--corrigendum", Postponed: "pill--postponed", [NOT_PUBLISHED]: "pill--closed" };
+const PILL_CLASS = { Open: "pill--open", "Closing soon": "pill--closing", "Date awaited": "pill--awaited", Closed: "pill--closed", Cancelled: "pill--cancelled", "Panel published": "pill--panel", Reported: "pill--reported", Extended: "pill--extended", Corrigendum: "pill--corrigendum", Postponed: "pill--postponed", [NOT_PUBLISHED]: "pill--unknown" };
 /** Status pill: text + shape (never colour alone; M2-T2). */
-export const statusPill = (label) => `<span class="pill ${PILL_CLASS[label] ?? "pill--closed"}" data-state="${esc(label)}">${esc(label)}</span>`;
+export const statusPill = (label) => `<span class="pill ${PILL_CLASS[label] ?? "pill--unknown"}" data-state="${esc(label)}">${esc(label)}</span>`;
 export const tag = (t) => `<span class="tag">${esc(t)}</span>`;
 
 /** Judge strip: counts from NUMBERS. value null → "Not published". */
@@ -45,7 +45,7 @@ export function shelfHeader({ id, title, count }) {
 export function folder({ id, title, count, body, open = false }) {
   return `<details class="jb-folder" id="${esc(id)}"${open ? " open" : ""}><summary aria-expanded="${open ? "true" : "false"}">${esc(title)} <span class="jb-sub">(${orNotPublished(count)})</span></summary><div class="jb-folder-body">${body}</div></details>`;
 }
-/** Sticky shelf switcher: plain links with aria-current; sticky via CSS. */
+/** Normal-flow shelf switcher: plain links with aria-current; sticky positioning was superseded by owner ruling AD-M2B-9. */
 export function switcher({ items, current }) {
   return `<nav class="jb-switch" aria-label="Shelves"><ul>${items.map((i) =>
     `<li><a href="${esc(i.href)}"${i.href === current ? ' aria-current="true"' : ""}>${esc(i.label)}</a></li>`).join("")}</ul></nav>`;
@@ -62,8 +62,9 @@ export function authorityRow({ slug, name, category, host, roles, sourceUrl, rol
   return `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(slug)}/">${esc(name)}</a>
   <div class="jb-meta"><span>${esc(category)}</span>${host ? `<span>${esc(host)}</span>` : `<span class="jb-sub">no website in the corpus</span>`}${roles.map((r) => tag(roleLabels[r] ?? r)).join("")}${officialLinkHtml(sourceUrl)}</div></li>`;
 }
+/** Exam row count is verified cycle-scoped conducting bodies only, never legacy associations. */
 export function examRow({ slug, name, bodies }) {
-  return `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(slug)}/">${esc(name)}</a><div class="jb-meta"><span>${orNotPublished(bodies)} ${bodies === 1 ? "body" : "bodies"}</span></div></li>`;
+  return `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(slug)}/">${esc(name)}</a><div class="jb-meta"><span>Verified conducting bodies: ${orNotPublished(bodies)}</span></div></li>`;
 }
 /** Post row. group undefined → no group line (the page heading already names the group). */
 export function postRow({ slug, name, group }) {
@@ -79,7 +80,7 @@ export function noticeCard({ slug, title, memo, state, deadline, kind, authority
   return `<article class="jb-notice" id="${esc(slug)}"><h3 class="jb-name">${esc(title)}</h3>
   <dl class="jb-facts"><dt>Status</dt><dd>${statusPill(state.label)}</dd>${kind === "application-window" ? `<dt>Deadline</dt><dd>${orNotPublished(deadline)}</dd>` : ""}<dt>Memo</dt><dd>${orNotPublished(memo)}</dd><dt>Body</dt><dd><a href="${esc(authorityHref)}">${esc(authorityName)}</a></dd></dl></article>`;
 }
-/** Contact block (RL5): PUBLISHED shows the published fields; every other stored state renders nothing. */
+/** Contact block follows the accepted X7 four-state contract; see docs/m4/M4_ACCEPTANCE_REGISTER.md. */
 // AGENT DECISION (owner brief, M4 §4C "the four defined states"): the accepted X7 contract is followed.
 // It supersedes lead ruling RL5 for these two states, which rendered nothing. Logged in docs/m4/M4_ACCEPTANCE_REGISTER.md.
 export function contactBlock({ state, phone, email, address, source, name }) {
@@ -108,7 +109,13 @@ export function emptyState(message) { return `<p class="jb-empty">${esc(message)
 export function skeletonState(label) { return `<div class="jb-skel" aria-busy="true" aria-label="${esc(label)}"><span></span><span></span><span></span></div>`; }
 export function errorState(message) { return `<div class="jb-error" role="alert"><p>${esc(message)}</p></div>`; }
 export function offlineState() { return `<div class="jb-offline" role="status"><p>${esc(FRESHNESS.offline)}</p></div>`; }
-export function staleState(asOf) { return `<p class="jb-stale">${esc(FRESHNESS.stale.replace("{date}", asOf))}</p>`; }
+export function snapshotState({ relationsExportedOn, numbersGeneratedAt, buildDate }) {
+  const message = FRESHNESS.snapshot
+    .replace("{relationsExportedOn}", relationsExportedOn)
+    .replace("{numbersGeneratedAt}", numbersGeneratedAt)
+    .replace("{buildDate}", buildDate);
+  return `<p class="jb-stale">${esc(message)}</p>`;
+}
 export function countLine({ corpus, added, label }) {
   return `${orNotPublished(corpus)} ${esc(label)} from the corpus + ${orNotPublished(added)} added by Apexia`;
 }

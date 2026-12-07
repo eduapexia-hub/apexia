@@ -40,6 +40,8 @@
  },
  "departments": [],
  "post_department": [],
+ "exam_cycles": [],
+ "exam_cycle_authority": [],
  "authority_post": [
   {
    "authority_slug": "calcuttahighcourt-gov-in",
@@ -2961,7 +2963,7 @@
    "start_date": "2026-11-05",
    "end_date": "2026-11-19",
    "deadline": "2026-11-19",
-   "public_state": "closing-soon",
+   "public_state": "closed",
    "notice_key": "recruitment-notification-under-department-of-health-family-welfare-office-of-the-98584f30"
   }
  ],
@@ -4080,11 +4082,11 @@
  "research_added_evidence": [
   {
    "slug": "bakreswar-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "birsingha-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "ceowestbengal-wb-gov-in",
@@ -4092,47 +4094,47 @@
   },
   {
    "slug": "changra-bandha-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "furfura-sharif-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "gangasagar-bakkhali-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "gazoldoba-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "jaigaon-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "mohabani-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "mukutmanipur-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "patharchapuri-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "sriniketan-santiniketan-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "tarapith-rampurhat-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   },
   {
    "slug": "tarkeshwar-development-authority",
-   "evidence_url": null
+   "evidence_url": "https://udma.wb.gov.in/bengali/history"
   }
  ]
 }

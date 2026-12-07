@@ -1,0 +1,144 @@
+name: B2G-4.6 cross-route integration acceptance
+
+on:
+  push:
+    branches:
+      - senior/b2g-1-data-foundation-2026-12-01
+    paths:
+      - ".github/workflows/b2g42-acceptance.yml"
+      - "app/jobs/**"
+      - "app/not-found.tsx"
+      - "scripts/assert-b2g2-design-tokens.mjs"
+      - "docs/NUMBERS.json"
+      - "docs/m3/rules/**"
+      - "docs/f1/syllabus_completeness.csv"
+      - "public/data/jobs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2g46-acceptance
+  cancel-in-progress: true
+
+jobs:
+  exact-candidate:
+    name: B2G-4.6 cross-route integration and Jobs regressions
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: B2G-5 offline policy, identity, batch, review and integration tests
+        run: python -m unittest app.jobs._tests.m5.test_transport_policy app.jobs._tests.m5.test_snapshot_diff app.jobs._tests.m5.test_identity_contract app.jobs._tests.m5.test_batch_manifest app.jobs._tests.m5.test_review_lifecycle app.jobs._tests.m5.test_offline_pipeline app.jobs._tests.m5.test_source_capture app.jobs._tests.m5.test_family_reader app.jobs._tests.m5.test_persistence_offline -v
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Syntax checks
+        run: |
+          node --check scripts/assert-b2g2-design-tokens.mjs
+          node --check app/jobs/_tests/m2b/composites.mjs
+          node --check app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs
+          node --check app/jobs/_gen/authority-profile.mjs
+          node --check app/jobs/_tests/assert-b2g43-authority-profiles.mjs
+          node --check app/jobs/_tests/assert-b2g44-exam-post-details.mjs
+          node --check app/jobs/_gen/detail-state.mjs
+          node --check app/jobs/_tests/assert-b2g45-detail-states.mjs
+          node --check app/jobs/_tests/assert-b2g46-cross-route-integration.mjs
+      - name: B2G-2 design-token contract
+        run: npm run check:b2g2-tokens
+      # B2G-4.2 is sealed; its fixture remains a regression-only guard for shared route behavior.
+      - name: B2G-4.2 vacancy and notice fixtures
+        run: node app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs
+      - name: B2G-2 component and M2B composite regressions
+        run: npm run test:b2g2-components
+      - name: B2G-2 shared layout regressions
+        run: npm run test:b2g2-layout
+      - name: Life Engine unit regressions
+        run: node --test app/jobs/life/_tests/engine.test.mjs
+      - name: Verify frozen snapshot before generation
+        run: npm run check:b2g1-snapshot
+      - name: Generate Jobs then Life Engine (required order)
+        shell: bash
+        run: |
+          set -euo pipefail
+          node app/jobs/_gen/build.mjs
+          node app/jobs/life/_gen/build-life.mjs
+      - name: B2G-4.3 authority profile regression contract and generated routes
+        run: node app/jobs/_tests/assert-b2g43-authority-profiles.mjs
+      - name: B2G-4.4 exam/post detail contract and generated routes
+        run: node app/jobs/_tests/assert-b2g44-exam-post-details.mjs
+      - name: B2G-4.5 shared detail states and route contracts
+        run: node app/jobs/_tests/assert-b2g45-detail-states.mjs
+      - name: B2G-4.6 cross-route integration contract
+        run: node app/jobs/_tests/assert-b2g46-cross-route-integration.mjs
+      - name: B2G-2 domain regressions against generated output
+        run: npm run test:b2g2-domain
+      - name: B2G-2 accessibility and responsive contracts against generated output
+        run: npm run test:b2g2-accessibility
+      - name: Vacancy detail and feed regressions on generated output
+        run: |
+          node --test app/jobs/_tests/m4/vacancy_detail.test.mjs
+          node --test app/jobs/_tests/m4/feeds.test.mjs
+      - name: Internal links and local route/sitemap reconciliation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python app/jobs/_tests/m4/links_check.py public
+          python app/jobs/_tests/m4/route_reconcile.py https://offline.invalid public b2g42-route-audit.json --no-fetch
+          python - <<'PY'
+          import json
+          p = json.load(open("b2g42-route-audit.json", encoding="utf-8"))
+          keys = [
+              "notice_fragments_missing_anchor",
+              "expected_missing_from_generated",
+              "generated_not_expected",
+              "expected_not_in_sitemap",
+          ]
+          bad = {k: p[k] for k in keys if p[k]}
+          print(json.dumps({k: p[k] for k in ("expected_routes", "generated_routes", "sitemap_jobs_routes", "notice_fragments_checked")}, indent=2))
+          if bad:
+              raise SystemExit("Route reconciliation failed: " + json.dumps(bad, ensure_ascii=False))
+          if p["expected_routes"] != p["generated_routes"]:
+              raise SystemExit("Expected/generated route counts differ")
+          PY
+      - name: Verify frozen canonical inputs unchanged
+        run: |
+          git diff --exit-code -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv
+          test -z "$(git status --porcelain -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv)"
+          npm run check:b2g1-snapshot
+      - name: Final whitespace and generated-output summary
+        run: |
+          git diff --check
+          git status --short
+          git diff --stat -- public/jobs
+      - name: Commit validated generated Jobs and Life pages to the PR branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/jobs
+          if git diff --cached --quiet; then
+            echo "Generated Jobs/Life output already matches the candidate branch."
+          else
+            git commit -m "Publish validated Jobs and Life generated pages"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Preserve acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2g46-cross-route-integration-acceptance
+          path: |
+            b2g42-route-audit.json
+            public/jobs/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,36 @@
+exam_family_slug,canonical_family_name,candidate_rows,bounded_verified_claims,review_required_rows,unverified_rows,candidate_ids,family_disposition,family_source_url_state,coverage_warning
+clerkship,Clerkship Examination,1,1,0,0,B4C-001,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+coop-bank,Co-operative Bank & Society Recruitment,2,0,1,1,B4C-035;B4C-068,FRAMEWORK_OR_LEAD_ONLY,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+municipal-mazdoor,Conservancy Mazdoor (Municipalities),4,0,4,0,B4C-038;B4C-039;B4C-040;B4C-041,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+excise-constable,Excise Constable Examination,1,1,0,0,B4C-019,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+fire-operator,Fire Operator Examination,1,1,0,0,B4C-010,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+municipal-fso,Food Safety Officer (Municipalities),2,0,2,0,B4C-036;B4C-037,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+gp-ps,Gram Panchayat and Panchayat Samiti Recruitment,3,0,2,1,B4C-033;B4C-034;B4C-069,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+wssc-group-cd,Group C and Group D Recruitment (Schools),2,0,2,0,B4C-057;B4C-058,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+hc-groupd,Group D / Process Server (High Court & District Courts),2,1,0,1,B4C-052;B4C-066,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+hrb-services,Health Services Recruitment (Competitive Exams & Merit),3,0,2,1,B4C-062;B4C-063;B4C-064,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+icds-supervisor,ICDS Supervisor Examination,2,2,0,0,B4C-017;B4C-018,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+jail-warder,Jail Warder Examination,1,1,0,0,B4C-020,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+hc-clerical,Judicial Clerical & Group D Recruitment (High Court & District Courts),1,0,0,1,B4C-067,UNRESOLVED_FAMILY_LEAD_ONLY,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+municipal-ja,Junior Assistant / LDC (Municipalities),2,0,1,1,B4C-042;B4C-043,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+power-je,Junior Engineer (WBSEDCL / WBSETCL),2,2,0,0,B4C-060;B4C-061,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+kps,Krishi Prayukti Sahayak (KPS),1,0,0,1,B4C-065,UNRESOLVED_FAMILY_LEAD_ONLY,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+hc-ldc,LDC / Typist (High Court & District Courts),2,2,0,0,B4C-050;B4C-051,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+misc-services,Miscellaneous Services Recruitment Examination,1,1,0,0,B4C-016,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+mvi,Motor Vehicles Inspector Examination,3,1,2,0,B4C-011;B4C-012;B4C-013,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+wbmsc-services,Municipal Services Recruitment (WBMSC),3,0,2,1,B4C-047;B4C-048;B4C-049,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+power-oe,Office Executive (WBSEDCL / WBSETCL),1,1,0,0,B4C-059,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+slst,SLST (State Level Selection Test),5,2,3,0,B4C-025;B4C-026;B4C-027;B4C-028;B4C-029,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+set,State Eligibility Test (SET),1,1,0,0,B4C-030,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+hc-steno,Stenographer (High Court & District Courts),4,3,1,0,B4C-053;B4C-054;B4C-055;B4C-056,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+municipal-sae,Sub-Assistant Engineer (Municipalities / KMC),3,0,3,0,B4C-044;B4C-045;B4C-046,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+sae-psc,Sub-Assistant Engineer Examination,1,1,0,0,B4C-015,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+food-si,Sub-Inspector in Subordinate Food & Supplies Service (Food SI),1,1,0,0,B4C-002,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+upper-primary-tet,Upper Primary TET,1,0,0,1,B4C-032,CANDIDATE_REVIEW_REQUIRED,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+primary-tet,WB Primary Teacher Eligibility Test (TET),1,1,0,0,B4C-031,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+wbcs,WBCS (Executive) Examination,2,2,0,0,B4C-005;B4C-006,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+prb-constable,WBP / KP Constable Examination,2,2,0,0,B4C-021;B4C-022,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+prb-si,WBP / KP Sub-Inspector Examination,2,2,0,0,B4C-023;B4C-024,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+audit-accounts,West Bengal Audit and Accounts Service Examination,3,2,1,0,B4C-007;B4C-008;B4C-009,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+forest-service,West Bengal Forest Service Examination,1,1,0,0,B4C-014,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.
+judicial-service,West Bengal Judicial Service Examination,2,2,0,0,B4C-003;B4C-004,HAS_BOUNDED_VERIFIED_CYCLE_CLAIM,NULL,Family-level source pointer does not establish cycle completeness or syllabus coverage.

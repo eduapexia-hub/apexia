@@ -3,11 +3,11 @@ import Link from "next/link";
 import { AnnouncementBar } from "@/components/SiteChrome";
 import LangSwitch from "@/components/LangSwitch";
 
-export default function Header() {
+export default function Header({ mobileWrap = false }: { mobileWrap?: boolean }) {
   return (
     <><AnnouncementBar />
     <header className="sticky top-0 z-50 border-b border-[var(--color-champagne)] bg-[#FFFBEB]/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
+      <div className={`mx-auto flex h-16 max-w-6xl items-center gap-3 px-4${mobileWrap ? " apexia-mobile-wrap" : ""}`}>
         <Link href="/" className="flex items-center gap-2.5">
           <Image src="/brand/icon-192.png" alt="Apexia logo" width={42} height={42} className="rounded-xl shadow-[0_6px_16px_rgba(146,64,14,.3)]" />
           <span className="leading-none">

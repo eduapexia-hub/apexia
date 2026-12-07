@@ -32,7 +32,7 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
 
   return (
     <>
-      <Header />
+      <Header mobileWrap={subject === "reasoning"} />
       <main className="mx-auto max-w-3xl px-4 pt-6 pb-16">
         <Link href={`/learn/${s.slug}`} className="chip">← {s.name} · {c.title}</Link>
         <div className="mt-3 flex flex-wrap gap-2"><span className="chip">⏱ {l.mins} minutes</span><span className="chip">{l.free ? "🎁 FREE Lesson" : "🔒 Premium"}</span><span className="chip">📝 {practiceQs.length} Practice Questions</span></div>

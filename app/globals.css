@@ -116,3 +116,16 @@ body { background: var(--color-ivory); color: var(--color-cocoasoft); font-famil
 }
 :focus-visible { outline: 3px solid var(--color-bronze); outline-offset: 2px; border-radius: 6px; }
 ::selection { background: #FFC400; color: #451A03; }
+
+
+/* Editable-source replacement for the former frozen lesson header patch. */
+@media (max-width: 480px) {
+  header > div.apexia-mobile-wrap {
+    height: auto;
+    min-height: 4rem;
+    flex-wrap: wrap;
+    row-gap: .25rem;
+    padding-top: .375rem;
+    padding-bottom: .375rem;
+  }
+}
