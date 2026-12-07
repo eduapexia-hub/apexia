@@ -45,7 +45,7 @@ Senior-owned structural CSV validation and cross-artifact reconciliation; update
 
 ## Post-publication structural CSV QA
 - Re-fetched both published CSVs from the live development branch and parsed CSV quoting/escaping in-memory with a quote-aware parser.
-- Source-pass register: 12 data rows plus header; 10 columns in every row; all 12 target IDs unique; no unterminated quoted field.
+- Source-pass register: 13 granular evidence rows plus header across the 12 approved NP target groups; 10 columns in every row; all 13 row IDs unique; no unterminated quoted field.
 - Scheme-extract register: 8 data rows plus header; 8 columns in every row; all 8 extraction IDs unique; no malformed quoting (four Purba posts, two City Civil posts, WBSSC Special Educator selection scheme, and P&RD bulletin).
 - Live source-pass CSV blob SHA-1: b72b3122129dfe72790ba9cf38c70fd926b181b6. Extract CSV blob SHA-1: 4982c19a5f8fed8661517bb496c7423a33ea9e0d.
 - This is structural CSV QA only. No source authenticity/hash, semantic independent review, cycle/candidate adjudication, denominator freeze or milestone acceptance.
@@ -57,5 +57,5 @@ Senior-owned structural CSV validation and cross-artifact reconciliation; update
 - Court family overlap is explicitly preserved: Bankura 01-2024, Purba Medinipur 01/DRC 2025 and City Civil Court 01-2024 are separate issuer/cycle records. NP-11/NP-12 candidate association stays provisional; no dedup or candidate adjudication.
 - WBSSC NTS and Special Educator remain distinct recruitment streams. MVI Technical and Non-Technical remain distinct. HRB Homoeopathic MO and Physiotherapist notices remain distinct posts/cycles.
 - Crosswalk CSV quote-aware parse: 12 data rows, 8 columns each, unique NP IDs; no adjudication or denominator changes indicated in any row.
-- Source-pass register quote-aware parse: 12 rows/10 columns/unique target IDs. Extraction register: 8 rows/8 columns/unique IDs. All three live CSVs fetched from development branch after publication.
+- Source-pass register quote-aware parse: 13 rows/10 columns/unique row IDs. Extraction register: 8 rows/8 columns/unique IDs. All three live CSVs fetched from development branch after publication.
 - Reconciliation blob SHA-1: 44b52c67f7e819831cb5b8a8868473506205ab10. No independent source authenticity, semantic candidate review, or milestone acceptance.
