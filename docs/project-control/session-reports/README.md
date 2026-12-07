@@ -1,3 +1,10 @@
+## New report — 2026-12-07 (Session 316)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md](SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md) | Sole Senior — B2G-7.3 fixture-document structure validation and relay recovery | Verifies PR #18/PR #15 live state and records 10/10 structural assertions on A01–A30 JSON. Distinguishes structural validation from semantic fixture execution; preserves harness, exhaustive inventory, independent-review and owner-implementation gates. |
+
+
 ## Session 312 — Phase 1.5 editorial artifact parity gap
 
 See [B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md). Committed prototype/canonical/topic-index files agree at 260/2,306; Wave 3 Part 3 candidate proof reports 260/2,081. The 225-record delta is unresolved; candidate release remains NOT_READY. No artifacts changed.

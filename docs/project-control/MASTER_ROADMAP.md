@@ -1,3 +1,7 @@
+## B2G-7.3 — Session 316 fixture-document structural validation and next gates (2026-12-07)
+
+A01–A30 JSON document passed 10/10 structural assertions against its exact PR #18 blob. This does not execute semantic cases or validate an adapter. Continue remaining bounded consumer/write inventory, specify a no-network temporary-root harness and old/new projection/failure-injection assertions, then obtain independent review. Schema freeze, adapter/runtime/DB work and consumer switching remain gated on separate owner implementation approval. 7.3 NOT SEALED.
+
 ## B2G-7.3 — route/cycle cardinality evidence (Session 312, 2026-12-07)
 
 30 candidate cycles reference 26 routes; four routes have multiple cycles. Shared index URLs do not prove shared recruitment events; seven WBPSC index-linked cycles carry distinct advertisements. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per Cycle, multiple Cycles per Route; optional RecruitmentEvent group only when exact official notice establishes common event. No schema freeze.

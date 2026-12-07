@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 316 (2026-12-07)
+
+B2G-7.3 remains **IN PROGRESS / NOT SEALED**. PR #18 is OPEN / DRAFT / UNMERGED at the Session 316 verified head. A01–A30 passed 10/10 structural assertions only; semantic fixture execution, exhaustive compatibility search, offline harness, independent review and separate implementation approval remain outstanding. Continue from [Session 316](session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md). B2-F G-11 remains DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
 ## Current B2G-7.1 checkpoint — Senior Session 295 (2026-12-07)
 
 The consolidated [B2G-7.1 residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md) recommends **TECHNICAL PACKAGE COMPLETE WITH QUALIFICATIONS — READY FOR INDEPENDENT REVIEW AND OWNER DECISION; NOT SEALED**. The 88-row register/custody package, 146-link lineage matrix, candidate/family joins, provenance/custody mapping and two retained asset hashes are verified. Seven candidates have no overlay row; 9 family outcomes remain partial and 5 blocked; source-byte custody and independent review remain qualified. 7.2 is not started. See [Session 295](session-reports/SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md).

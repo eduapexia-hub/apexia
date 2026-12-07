@@ -1,3 +1,7 @@
+### Senior Session 316 — B2G-7.3 fixture structure and relay recovery (2026-12-07)
+
+Verified PR #18 head `23db2f2b839de08eb4fa474f5b0b1a310063264d`; PR #15 remains at `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`. Exact A01–A30 JSON blob passed 10/10 structural assertions; semantic fixtures remain NOT EXECUTED. No code/canonical/runtime/DB/generator/Actions/deployment/merge changes. Next: remaining consumer/write search, offline harness specification, parity/failure-injection assertions and independent review. Full report: `session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md`.
+
 ### Session 312 addendum — route/cycle cardinality evidence
 
 30 cycles across 26 routes; four routes have multiple cycles. Shared general index source is not shared-event proof; seven distinct advertisements are indexed. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per route-scoped Cycle, many cycles per route; explicit RecruitmentEvent group only where exact notice evidence supports it.

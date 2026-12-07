@@ -1,3 +1,7 @@
+## Senior Session 316 — current B2G-7.3 relay state (2026-12-07)
+
+Verified PR #18 OPEN / DRAFT / UNMERGED at `23db2f2b839de08eb4fa474f5b0b1a310063264d`; base PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`. Fixture JSON blob `b70add6f14976e66707c86d77db13a26b46dae44` passed 10/10 structural assertions only. No semantic fixture runner, adapter, candidate validator, build, generator, DB, runtime or deployment action was executed. 7.3 remains IN PROGRESS / NOT SEALED. Next: bounded remaining consumer/write search; safe temporary-root offline harness specification; parity/failure-injection design; independent review; separate owner implementation approval. See Session 316 report. B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
 ## Session 312 addendum — route/cycle cardinality review (2026-12-07)
 
 30 Phase 1.5 cycles reference 26 routes; four routes have multiple cycles over time. A shared general WBPSC index URL covers seven different advertisements across seven routes and does not prove one common recruitment event. Hooghly DRP July/October 2025 records remain separate; October references July but no legal supersession is established. Senior recommendation: one route per route-scoped Cycle, multiple cycles per Route, optional RecruitmentEvent group only with exact notice evidence. See B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md.
