@@ -49,3 +49,13 @@ Senior-owned structural CSV validation and cross-artifact reconciliation; update
 - Scheme-extract register: 8 data rows plus header; 8 columns in every row; all 8 extraction IDs unique; no malformed quoting (four Purba posts, two City Civil posts, WBSSC Special Educator selection scheme, and P&RD bulletin).
 - Live source-pass CSV blob SHA-1: b72b3122129dfe72790ba9cf38c70fd926b181b6. Extract CSV blob SHA-1: 4982c19a5f8fed8661517bb496c7423a33ea9e0d.
 - This is structural CSV QA only. No source authenticity/hash, semantic independent review, cycle/candidate adjudication, denominator freeze or milestone acceptance.
+
+
+## Cross-artifact reconciliation addendum
+- Reconciled all 12 new pass rows to prior NP/ACQ/candidate associations from Session 303; published docs/b2g/B2G-7.2_SESSION305_SOURCE_TO_PRIOR_REGISTER_RECONCILIATION_2026-12-07.csv.
+- Target IDs and prior ACQ associations remain stable. New exact scheme evidence is attached at source-group level only; no B4C candidate post/cycle mapping is promoted without independent exact evidence.
+- Court family overlap is explicitly preserved: Bankura 01-2024, Purba Medinipur 01/DRC 2025 and City Civil Court 01-2024 are separate issuer/cycle records. NP-11/NP-12 candidate association stays provisional; no dedup or candidate adjudication.
+- WBSSC NTS and Special Educator remain distinct recruitment streams. MVI Technical and Non-Technical remain distinct. HRB Homoeopathic MO and Physiotherapist notices remain distinct posts/cycles.
+- Crosswalk CSV quote-aware parse: 12 data rows, 8 columns each, unique NP IDs; no adjudication or denominator changes indicated in any row.
+- Source-pass register quote-aware parse: 12 rows/10 columns/unique target IDs. Extraction register: 8 rows/8 columns/unique IDs. All three live CSVs fetched from development branch after publication.
+- Reconciliation blob SHA-1: 44b52c67f7e819831cb5b8a8868473506205ab10. No independent source authenticity, semantic candidate review, or milestone acceptance.
