@@ -1,3 +1,9 @@
+## New report — 2026-12-07 (Session 322)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-322-senior-B2G7-3-live-gate-recovery-and-independent-review-blocker.md](SESSION-2026-12-07-322-senior-B2G7-3-live-gate-recovery-and-independent-review-blocker.md) | Sole Senior — live repository/PR recovery and independent-review gate | Reconfirms PR #18 HEAD and review state; no independent reviewer/review exists, semantic adapter work remains gated, and separate owner implementation decision is required. |
+
 ## New report — 2026-12-07 (Session 321)
 
 | Report | Agent / task | Summary |
