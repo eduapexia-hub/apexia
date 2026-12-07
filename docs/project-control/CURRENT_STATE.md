@@ -1,3 +1,11 @@
+## Senior Session 304 — B2G-7.2 residual owner decision packet (2026-12-07)
+
+Recovered master ApexJobMasterGPT.md v2.0 and prepared owner decision packet docs/b2g/B2G-7.2_OWNER_DECISION_PACKET_RESIDUAL_SOURCE_ACQUISITION_2026-12-07.md. It outlines a bounded P0/P1 official-issuer-only manual $0 read-only pass for remaining exact notice/scheme/syllabus/identity gaps, with explicit source-byte custody approval, stop conditions and no canonical/production changes. Session 304 report: docs/project-control/session-reports/SESSION-2026-12-07-304-senior-B2G7-2-residual-owner-decision-packet.md.
+
+No new external search/download/source retrieval in Session 304. Packet requests owner decision: A) authorize proposed bounded official-source pass; B) no new pass, pursue qualified residual acceptance/independent review; C) narrow target IDs. It is not itself approval.
+
+B2G-7.2 remains IN PROGRESS / NOT SEALED; source custody and detailed syllabus extraction PARTIAL/OPEN; denominator NOT FROZEN; independent review OUTSTANDING. B2G-7.1 owner-sealed with qualifications; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 GATED; PR #15 OPEN/DRAFT/UNMERGED. No canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/PR lifecycle change.
+
 ## Senior Session 303 — B2G-7.2 NP / 17-group / 69-candidate reconciliation (2026-12-07)
 
 Re-fetched and reconciled the 12-row NP follow-up register, 17-group ACQ register, 69-candidate source/cycle/syllabus gap matrix and 88-row 7.1 custody manifest. CSV QA confirms 12/17/69/88 rows respectively; NP and ACQ IDs unique and complete. Published provisional target/group/candidate crosswalk docs/b2g/B2G-7.2-NP-01-12_TO_17_GROUP_69_CANDIDATE_RECONCILIATION_2026-12-07.csv and report docs/b2g/B2G-7.2-E_NP17_69_CANDIDATE_RESIDUAL_RECONCILIATION_2026-12-07.md. Session 303 report: docs/project-control/session-reports/SESSION-2026-12-07-303-senior-B2G7-2-NP17-69-candidate-reconciliation.md.
