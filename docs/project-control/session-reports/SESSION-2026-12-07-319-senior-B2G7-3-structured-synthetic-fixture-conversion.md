@@ -23,7 +23,7 @@ All records are synthetic and all URLs use `example.invalid`. The envelope state
 
 An initial referential audit found 32 unintended missing/mismatched core references in the first draft. Those were corrected before recording the final result. A subsequent comparison confirmed all 30 original IDs, titles, input descriptions, expected outcome strings and invariant arrays were preserved exactly.
 
-**Final result: 8/8 structural/fidelity assertions PASS; zero unintended core reference-integrity problems.**
+**Final result: 8/8 structural/fidelity assertions PASS; zero unintended reference-integrity problems across core and extended hierarchy/role/lineage relationships.**
 
 The check covers envelope/IDs/object inputs/synthetic markers/reserved URLs/original-vector fidelity and core route/cycle/event/source/locator/span/link references. Intentional negative cases (e.g. A12 unresolved source, A27 missing evidence span, A29 cyclic lineage) remain deliberately represented.
 
