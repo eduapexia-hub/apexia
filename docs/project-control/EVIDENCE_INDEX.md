@@ -1834,3 +1834,7 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.3_OWNER_APPROVED_IDENTITY_AND_PROVENANCE_CONTRACT_SESSION314_2026-12-07.md` — owner-approved route-specific Cycle / optional evidence-backed RecruitmentEvent design; source roles and provenance, OfficialItem state axes, variable-depth hierarchy, namespace crosswalks and reversible adapter/rollback proposal.
 - `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 test vectors; design specification only, not executed.
 - `docs/project-control/session-reports/SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md` — session findings, exact Phase 1.5 validator inspection and remaining gates.
+## Session 315 evidence additions (2026-12-07)
+
+- `docs/b2g/B2G-7.3_CONSUMER_COMPATIBILITY_AND_REVERSIBLE_ADAPTER_MATRIX_SESSION315_2026-12-07.md` — bounded 3,442-blob path inventory, principal consumer read/write semantics, compatibility requirements, generator/DB side-effect risks and reversible adapter phases.
+- `docs/project-control/session-reports/SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md` — investigation scope, findings and limits.
