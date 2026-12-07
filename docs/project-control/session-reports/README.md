@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 302)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-302-senior-B2G7-2-approved-NP01-12-source-pass.md](SESSION-2026-12-07-302-senior-B2G7-2-approved-NP01-12-source-pass.md) | Sole Senior — owner-approved B2G-7.2 NP-01..12 source pass | Executes exact 12-group manual/read-only/$0 pass. Official portal/index evidence and exact source identities observed for several targets; detailed schemes/syllabi and source-byte custody remain incomplete. Published 12-row register; 7.2 remains IN PROGRESS / NOT SEALED. |
+
 ## New report — 2026-12-07 (Session 295)
 | Report | Agent / task | Summary |
 |---|---|---|
