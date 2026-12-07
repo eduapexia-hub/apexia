@@ -793,3 +793,7 @@ Published a 12-group exact official-source follow-up proposal from existing resi
 - Archive correction: Session 312 report path is valid on current PR #15 base `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`; the stale PR #16 fork's older snapshot is the one with CSV content at that path. Preserve the valid PR #15 report.
 
 **Next:** complete source-content and generated-output inventory; define safe temporary-root offline fixture harness; prepare projection parity/failure-injection/rollback checks; obtain independent review. B2G-7.3 remains IN PROGRESS; no schema freeze, implementation, denominator freeze or canonical mutation.
+
+### B2G-7.3 integration branch — PR #18
+
+Sessions 313–315 are consolidated on `senior/b2g73-integrated-design-2026-12-07`, based on current PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`. Draft PR #18 is OPEN / UNMERGED and mergeable against PR #15's immediate base at last check. PR #16/#17 remain open on older stacked branches and are not merged or rewritten. No PR lifecycle action beyond opening #18.
