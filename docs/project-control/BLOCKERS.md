@@ -1,3 +1,10 @@
+## Senior Session 322 — live independent-review gate recheck (2026-12-07)
+
+- **INDEPENDENT-REVIEW:** PR #18 has no requested reviewer, zero submitted reviews and zero inline review threads. Session 321 packet is present, but review is NOT PERFORMED. Implementing senior cannot self-certify; 7.2 exception remains 7.2-only.
+- **OWNER-IMPLEMENTATION-DECISION:** separate exact-scope owner decision remains required after review and correction; no adapter/schema/DB/runtime implementation is authorized by the existing design-direction approval alone.
+- **SEMANTIC-EXECUTION:** no adapter exists; A01–A30 semantic execution, legacy parity, failure injection and rollback remain NOT RUN.
+- **CI-EVIDENCE:** no combined status entries were returned for PR #18 HEAD; do not claim CI pass.
+
 ## Session 321 — independent review gate (2026-12-07)
 
 - **INDEPENDENT-REVIEW:** packet prepared, but no independent reviewer has completed the design review. Implementing senior must not self-certify. The B2G-7.2 exception is 7.2-only.
