@@ -1884,3 +1884,8 @@ A new exact 12-group follow-up proposal has been published from existing residua
 - **B2G7.3-COMPAT-06 — Consumer compatibility:** OPEN. Repository-wide consumer/generated-output search and consumer-by-consumer adapter/rollback matrix not complete.
 - **B2G7.3-FIXTURE-07 — Executable fixture harness:** OPEN. 30 synthetic test vectors published; not executed. Exact isolated harness and run scope must be recorded before execution.
 - **B2G7.3-REVIEW-08 — Independent review:** OPEN / REQUIRED. The 7.2-only exception does not carry forward.
+## B2G-7.3 consumer inventory update — Session 315 (2026-12-07)
+
+- **B2G7.3-COMPAT-06 — Consumer compatibility:** PARTIALLY ADVANCED. Bounded path-level matrix published after 3,442-blob tree enumeration and principal consumer inspection. Exhaustive source-content search and generated-output parity remain OPEN.
+- **B2G7.3-HARNESS-09 — Safe offline fixture harness:** OPEN. Existing Phase 1.5 candidate-tests.mjs uses hard-coded `/home/user/` paths; do not run as-is. A temporary-root isolated harness is required.
+- **B2G7.3-GENERATOR-RISK-10 — Side-effect boundary:** CONTROL DOCUMENTED. Jobs build deletes/rebuilds generated public/jobs; syllabus-map generator fetches Supabase and writes exports/seed; editor has live DB write/publish actions. None were executed.
