@@ -1829,3 +1829,8 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md` — committed editorial/learning ID parity and 225-record candidate bundle difference; separate historical Wave 2 snapshot.
 - `docs/b2g/B2G-7.3_FIELD_TO_EVIDENCE_MAPPING_SESSION312_2026-12-07.md` and `B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md` — source/cycle/field map and Phase 1.5 candidate registry reconciliation.
 - `docs/project-control/session-reports/SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md` — session findings, limits, status and next steps.
+## Session 314 evidence additions (2026-12-07)
+
+- `docs/b2g/B2G-7.3_OWNER_APPROVED_IDENTITY_AND_PROVENANCE_CONTRACT_SESSION314_2026-12-07.md` — owner-approved route-specific Cycle / optional evidence-backed RecruitmentEvent design; source roles and provenance, OfficialItem state axes, variable-depth hierarchy, namespace crosswalks and reversible adapter/rollback proposal.
+- `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 test vectors; design specification only, not executed.
+- `docs/project-control/session-reports/SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md` — session findings, exact Phase 1.5 validator inspection and remaining gates.
