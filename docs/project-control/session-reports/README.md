@@ -1,3 +1,7 @@
+## Session 312 — consolidated B2G-7.3 hierarchy model
+
+See [B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md). It consolidates around the existing Phase 1.5 candidate registry as a preferred baseline, while preserving separate official-evidence, learning-taxonomy, Supabase study-map, editorial blueprint, Life Engine and Jobs compatibility layers. No schema freeze or implementation.
+
 ## Session 312 architecture reconciliation addendum
 
 The B2G-7.3 inventory also now records the Phase 1.5 candidate registry and its NOT_READY / fail-closed status. See [B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md). The Session 311 schema is a reconciliation draft only; no competing registry should be created.
