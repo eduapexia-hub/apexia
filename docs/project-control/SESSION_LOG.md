@@ -1,3 +1,12 @@
+## Senior Session 308 — B2G-7.2 crosswalk structural-integrity correction (2026-12-07)
+
+- Repository-only structural QA of six current source/reconciliation/custody CSVs. Found one malformed NP-12 row in the Session 303 NP-to-17-group/69-candidate crosswalk: unquoted comma in disposition caused 12 parsed fields against 11 headers.
+- Quoted the complete disposition field; no text, association or mapping semantics changed. Post-fix parser confirms 13×11 and 12 unique NP IDs.
+- Other QA: Session 305 crosswalk 13×8; source pass 14×10; extract register 9×8; 7.1 normalized register 89×25; custody manifest 89×17.
+- Chronology guard: Session 303 no-extraction state remains historical; Session 305 later source pass is current evidence delta. B4C-066/067 remain provisional overlap across distinct court cycles.
+- No external source, byte custody/hash, candidate adjudication, denominator freeze, independent review, tests, canonical/runtime/DB/production changes.
+- B2G-7.2 remains IN PROGRESS / NOT SEALED; independent review OUTSTANDING. Report: docs/project-control/session-reports/SESSION-2026-12-07-308-senior-B2G7-2-crosswalk-structural-integrity.md.
+
 ## Senior Session 307 — B2G-7.2 independent-review packet preparation (2026-12-07)
 
 - Continued from verified development branch checkpoint `90f0d02cf8dfa32ccefec5e77339f086e1a01c75`.
