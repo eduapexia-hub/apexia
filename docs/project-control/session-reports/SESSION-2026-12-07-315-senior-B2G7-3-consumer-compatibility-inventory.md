@@ -41,3 +41,7 @@ The inventory is bounded to path-tree enumeration and selected source inspection
 - Obtain independent review before schema freeze or implementation recommendation.
 
 **Status:** B2G-7.3 IN PROGRESS. B2-F G-11 remains DEFERRED. M5 NOT ACCEPTED.
+
+## 6. Session 312 archive-path branch reconciliation
+
+A final exact-ref check found that the Session 312 report path is **valid on the current PR #15 base head** `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`: it resolves to a 10,926-byte Session 312 report with the expected B2G-7.3 content and route/cycle cardinality addendum. The stale PR #16 fork at its older base `3e4bcb9bb0afb862d055f1259ca6d0b3cb28f2ac` resolves the same path to WORK_REGISTER.csv content. Therefore, Session 313's archive-integrity note describes the stale fork snapshot, not the latest PR #15 branch. Do not overwrite the valid Session 312 report on PR #15. This consolidated continuation branch is based on the latest PR #15 head to retain the valid archive.
