@@ -7,7 +7,7 @@ Artifacts:
 - docs/b2g/B2G-7.2_RESIDUAL_OFFICIAL_SCHEME_EXTRACTS_2026-12-07.csv
 - docs/project-control/session-reports/SESSION-2026-12-07-305-senior-B2G7-2-approved-residual-official-source-pass.md
 
-No source bytes retained or hashed; no canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes; no tests or independent CSV QA claimed. 7.2 remains IN PROGRESS / NOT SEALED; source-byte custody and detailed syllabus coverage PARTIAL/OPEN; cycle and syllabus denominators NOT FROZEN; independent review OUTSTANDING. B2G-1 owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged. Next: structural CSV QA, cross-artifact residual reconciliation and independent-review packet.
+No source bytes retained or hashed; no canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes; no automated tests, source authenticity hashing or semantic independent review claimed; quote-aware CSV structural QA passed after publication. 7.2 remains IN PROGRESS / NOT SEALED; source-byte custody and detailed syllabus coverage PARTIAL/OPEN; cycle and syllabus denominators NOT FROZEN; independent review OUTSTANDING. B2G-1 owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged. Next: structural CSV QA, cross-artifact residual reconciliation and independent-review packet.
 
 ## Senior Session 304 — B2G-7.2 residual owner decision packet (2026-12-07)
 
