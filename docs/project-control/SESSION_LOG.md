@@ -1,3 +1,7 @@
+### Session 312 addendum — route/cycle cardinality evidence
+
+30 cycles across 26 routes; four routes have multiple cycles. Shared general index source is not shared-event proof; seven distinct advertisements are indexed. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per route-scoped Cycle, many cycles per route; explicit RecruitmentEvent group only where exact notice evidence supports it.
+
 ### Session 312 addendum — editorial artifact parity discrepancy
 
 Three committed blueprint/topic-index files have identical ordered IDs at 260 topics / 2,306 unique sub-concepts. Wave 3 Part 3 candidate test/seal artifacts report 260 / 2,081 for bundle `ae57...`; difference 225 unresolved, no hash match to committed files. Candidate release gate NOT_READY. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`. No artifact mutation.
