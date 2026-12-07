@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 323)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-323-senior-B2G7-3-review-scope-reconciliation-and-phase15-gate.md](SESSION-2026-12-08-323-senior-B2G7-3-review-scope-reconciliation-and-phase15-gate.md) | Sole Senior — review-SHA reconciliation and Phase 1.5 gate | Confirms the reported review SHA 29850e... predates 106 commits through current PR #18 HEAD 5dcf396...; the current design additions need explicit review coverage. Reconciles Phase 1.5 candidate baseline and keeps implementation gated. |
+
 ## New report — 2026-12-07 (Session 322)
 
 | Report | Agent / task | Summary |
