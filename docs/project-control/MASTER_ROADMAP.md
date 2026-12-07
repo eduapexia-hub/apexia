@@ -1,3 +1,7 @@
+## B2G-7.3 — Phase 1.5 candidate registry reconciliation (Session 312, 2026-12-07)
+
+Discovered the existing Phase 1.5 candidate registry; reconciled its entity groups, counts and fail-closed release status against the Session 311 schema proposal. The 2026-11-06 registry is open/incomplete, not canonical. 30 cycles, 41 stages, 23 review-required scheme versions, 257 official items (231 unresolved), 142 provisional mappings, 38 provisional lesson mappings and 0 review decisions. Official export remains 0 publishable / 142 blocked. Next: consolidate one candidate model and resolve cycle↔route cardinality; no parallel registry.
+
 ## B2G-7.3 — internal syllabus-map consumer discovery (Session 312, 2026-12-07)
 
 Expanded the consumer inventory to include Supabase `public.syllabus_map`, `SyllabusMapEditor`, `gen-syllabus-map.mjs`, `lib/syllabus-export.json`, `lib/examPaths.ts` and generated draft SQL seed. The committed export is provisional fallback; generated seed contains 6,015 draft/provisional rows across 43 slugs and 6 profiles; only 7 exact slug overlaps with 35 Jobs family slugs. No live Supabase access or mutation. Logical design now separates official SyllabusNode, internal StudyRequirementMap and Life Engine eligibility/window models.
