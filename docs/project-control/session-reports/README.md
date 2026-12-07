@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 324)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md](SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md) | GPT-6 AI review agent — pinned-HEAD adversarial design review | Completes a fresh technical review at exact SHA 5842202... with CONDITIONAL verdict. Finds A18 positive byte-identity fixture inadequate and machine-readable H2 oracle missing; clarifies A27/A29, bounded H4 and network isolation. Explicitly does not claim human independent-review sign-off. |
+
 ## New report — 2026-12-08 (Session 323)
 
 | Report | Agent / task | Summary |
