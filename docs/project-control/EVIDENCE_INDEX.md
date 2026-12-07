@@ -1,3 +1,11 @@
+## Session 316 — B2G-7.3 fixture structure evidence (2026-12-07)
+
+- Artifact: `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` at PR #18 validation head `23db2f2b839de08eb4fa474f5b0b1a310063264d`; blob SHA `b70add6f14976e66707c86d77db13a26b46dae44`.
+- Validation: 10 structural assertions PASS (schema/status, exactly 30 sequential unique A01–A30 IDs, synthetic flags, required fields, invariant arrays and prohibited-inference list). Connector-side JS parse/assertion; not a local CLI run.
+- Limitation: semantic cases, candidate validator and adapter remain NOT EXECUTED.
+- Report: `session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md`.
+
+
 ## Session 295 — B2G-7.1 residual and acceptance package (2026-12-07)
 
 - [Consolidated residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md): 88-row source/custody package, 146-link lineage, 69 candidate IDs, 35 family outcomes, explicit seven no-overlay residuals, custody qualifications and retained PDF hash verification.

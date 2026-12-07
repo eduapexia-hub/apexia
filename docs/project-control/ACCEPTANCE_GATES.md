@@ -1,3 +1,17 @@
+## Senior Session 316 — B2G-7.3 checkpoint (2026-12-07)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner-approved working architecture | PASS — design direction only | Session 314 owner decision; not implementation approval |
+| A01–A30 fixture document structure | PASS — 10/10 structural assertions | Exact JSON blob SHA `b70add6f14976e66707c86d77db13a26b46dae44`; semantic cases NOT EXECUTED |
+| Semantic fixture/adapter validation | NOT RUN | No adapter implementation or semantic runner |
+| Repository-wide consumer/write inventory | PARTIAL | Session 315 bounded 3,442-path inventory; remaining source-level search open |
+| Isolated offline harness | NOT BUILT / NOT RUN | Existing candidate test script has hard-coded `/home/user/` paths |
+| Independent review | OUTSTANDING | 7.2-only exception does not apply |
+| Schema/adapter implementation approval | NOT REQUESTED / NOT GRANTED | Separate owner decision required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
 ## Session 311 — B2G-7.2 owner-qualified seal; B2G-7.3 controlled start (2026-12-07)
 
 | Gate | Status | Evidence / qualification |

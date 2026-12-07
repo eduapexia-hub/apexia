@@ -1,3 +1,11 @@
+## Session 316 — B2G-7.3 open gates (2026-12-07)
+
+- **Semantic validation:** A01–A30 are structurally valid design vectors, but no executable semantic harness or adapter exists; do not call the 10/10 structural pass a semantic test pass.
+- **Harness safety:** existing `syllabus-engine-phase15/candidate-tests.mjs` uses hard-coded `/home/user/` paths. A reviewed temporary-root, no-network, no-write-outside-root harness contract is required before execution.
+- **Review/authority:** independent review is outstanding; separate owner approval is required before schema freeze, adapter/runtime/DB changes or consumer switching.
+- **Inventory:** Session 315 is explicitly bounded, not exhaustive; remaining source-level consumer/write paths and generated-output ownership require investigation.
+
+
 ## Session 295 — B2G-7.1 closure blockers (2026-12-07)
 
 The technical normalization/custody package is ready for independent review and owner decision, but **B2G-7.1 remains NOT SEALED**. Outstanding:
