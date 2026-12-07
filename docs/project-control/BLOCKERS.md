@@ -1874,3 +1874,13 @@ A new exact 12-group follow-up proposal has been published from existing residua
 - **B2G7.3-OFFICIALITEM-03 — Evidence state separation:** OFFICIAL-EXPLICIT is not verification; 231 candidate OfficialItems remain unresolved. Required: separate evidence kind, verification, extraction completeness and content disposition.
 - **B2G7.3-EDITORIAL-04 — Editorial artifact parity:** committed snapshots 260/2,306 differ from candidate bundle 260/2,081 by 225 sub-concept IDs; historical Wave 2 record is 238/1,905. Preserve all snapshots; no regeneration/publication until exact inputs and ID-set differences are reconciled. This is not official syllabus coverage.
 - **B2G7.3-ARCHIVE-05 — Session 312 archive integrity:** Session 312 report path resolves to WORK_REGISTER.csv content and was not indexed. Preserve the original blob; Session 313 is the append-only follow-on record. Correct archive representation without overwriting history.
+## B2G-7.3 blocker disposition — Session 314 (2026-12-07)
+
+- **B2G7.3-IDENTITY-01 — RecruitmentEvent / Cycle cardinality:** OWNER-APPROVED WORKING DIRECTION. Route-specific Cycle; optional shared RecruitmentEvent only for an exact common originating advertisement/notification established by evidence. Detailed field/cardinality contract remains draft; no schema freeze.
+- **B2G7.3-SOURCE-02 — Source role and scope:** DESIGN DRAFT PUBLISHED. SourceArtifact/Version/Locator/EvidenceSpan distinctions and role-labelled, scope-aware SourceEvidenceLink proposed. Implementation and validator coverage remain open.
+- **B2G7.3-OFFICIALITEM-03 — Evidence state separation:** DESIGN DRAFT PUBLISHED. Evidence kind, source verification, extraction state and content disposition separated; 231 unresolved OfficialItems remain unadjudicated.
+- **B2G7.3-EDITORIAL-04 — Editorial artifact parity:** OPEN / SEPARATE. 260/2,306 vs 260/2,081 remains unresolved; no regeneration/publication.
+- **B2G7.3-ARCHIVE-05 — Session 312 archive integrity:** HISTORICAL ISSUE PRESERVED. Original blob/path unchanged; Session 313/314 are separate follow-on records.
+- **B2G7.3-COMPAT-06 — Consumer compatibility:** OPEN. Repository-wide consumer/generated-output search and consumer-by-consumer adapter/rollback matrix not complete.
+- **B2G7.3-FIXTURE-07 — Executable fixture harness:** OPEN. 30 synthetic test vectors published; not executed. Exact isolated harness and run scope must be recorded before execution.
+- **B2G7.3-REVIEW-08 — Independent review:** OPEN / REQUIRED. The 7.2-only exception does not carry forward.
