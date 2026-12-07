@@ -41,3 +41,11 @@ Owner explicitly approved Session 304's proposed bounded P0/P1 residual source p
 
 ## Next step
 Senior-owned structural CSV validation and cross-artifact reconciliation; update residual crosswalk and control records; then prepare independent-review packet. No 7.2 seal or denominator freeze by implication.
+
+
+## Post-publication structural CSV QA
+- Re-fetched both published CSVs from the live development branch and parsed CSV quoting/escaping in-memory with a quote-aware parser.
+- Source-pass register: 12 data rows plus header; 10 columns in every row; all 12 target IDs unique; no unterminated quoted field.
+- Scheme-extract register: 7 data rows plus header; 8 columns in every row; all 7 extraction IDs unique; no malformed quoting. (Rows: four Purba posts, two City Civil posts, one WBSSC Special Educator scheme and one P&RD bulletin = eight; the actual parse returned eight data rows. Corrected row count is eight and ID uniqueness verified.)
+- Live source-pass CSV blob SHA-1: b72b3122129dfe72790ba9cf38c70fd926b181b6. Extract CSV blob SHA-1: 4982c19a5f8fed8661517bb496c7423a33ea9e0d.
+- This is structural CSV QA only. No source authenticity/hash, semantic independent review, cycle/candidate adjudication, denominator freeze or milestone acceptance.
