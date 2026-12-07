@@ -1,3 +1,7 @@
+## Senior Session 321 — independent review packet (2026-12-07)
+
+Prepared a review packet with 23 questions across identity/event grouping, source roles/claim scope, hierarchy, namespace isolation, denominator, legacy compatibility and harness safety. Includes exact reading set and reviewer response template. Review NOT YET PERFORMED; implementing senior cannot self-certify. 7.2-only exception does not apply. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
 ## Senior Session 320 — pure adapter interface proposal (2026-12-07)
 
 Proposed a pure deterministic test function boundary and provisional result envelope; no filesystem/network/database/clock/random/global state or ID minting. Published explicit A01–A30 semantic output assertions and 12 global invariants covering route/event identity, source claim scope, namespace isolation, hierarchy, denominator, legacy parity and determinism. Design-only; no adapter exists or was run. H2 remains NOT RUN; independent review outstanding; separate owner implementation decision required. B2G-7.3 IN PROGRESS / NOT SEALED.

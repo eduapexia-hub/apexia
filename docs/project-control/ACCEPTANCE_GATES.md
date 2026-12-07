@@ -1,3 +1,16 @@
+## Senior Session 321 — independent review gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Design-review packet | PREPARED | 23 questions and exact artifact set |
+| Independent reviewer appointed | NOT RECORDED | No reviewer identified in this session |
+| Independent design review | NOT PERFORMED | Implementing senior cannot self-certify |
+| Review corrections/re-check | NOT STARTED | Gated on actual review |
+| Separate owner implementation decision | NOT REQUESTED / NOT GRANTED | Required before code/schema/DB/runtime work |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+
+
 ## Senior Session 320 — semantic interface gate (2026-12-07)
 
 | Gate | Status | Qualification |

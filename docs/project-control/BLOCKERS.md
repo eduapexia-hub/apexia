@@ -1,3 +1,10 @@
+## Session 321 — independent review gate (2026-12-07)
+
+- **INDEPENDENT-REVIEW:** packet prepared, but no independent reviewer has completed the design review. Implementing senior must not self-certify. The B2G-7.2 exception is 7.2-only.
+- **OWNER-IMPLEMENTATION-DECISION:** after review, separate owner decision must name exact implementation scope before code/schema/DB/runtime work.
+- **SEMANTIC-EXECUTION:** no adapter implementation; A01–A30 remain NOT EXECUTED.
+
+
 ## Session 320 — adapter and semantic execution blockers (2026-12-07)
 
 - **PURE-ADAPTER-NOT-IMPLEMENTED:** Interface and A01–A30 assertion oracle are specified, but no executable adapter/reference function exists.

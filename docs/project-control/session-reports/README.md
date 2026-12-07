@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 321)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md](SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md) | Sole Senior — independent design review packet | Prepares exact reading set, 23 review questions and reviewer response template. Review is not performed; implementing senior cannot self-certify. |
+
+
+
 ## New report — 2026-12-07 (Session 320)
 
 | Report | Agent / task | Summary |

@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 321 (2026-12-07)
+
+Session 321 prepared a self-contained independent design-review packet for the owner-approved architecture, provenance contract, structured A01–A30 fixtures, offline harness and pure adapter test interface. Review is **NOT YET PERFORMED**; no independent reviewer has certified the design. B2G-7.3 remains IN PROGRESS / NOT SEALED. After review, a separate owner implementation decision is required before code/schema/DB/runtime work. See [Session 321](session-reports/SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md) and [review packet](../b2g/B2G-7.3_INDEPENDENT_DESIGN_REVIEW_PACKET_SESSION321_2026-12-07.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 320 (2026-12-07)
 
 Session 320 published a provisional pure adapter test interface and exact semantic assertion oracle for A01–A30. This is design-only; no adapter implementation or semantic execution exists. The structured fixture draft has 30 cases, 8/8 structural/fidelity checks and zero unintended extended reference defects. Independent review and a separate owner implementation decision remain outstanding. See [Session 320](session-reports/SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md) and [interface contract](../b2g/B2G-7.3_PURE_ADAPTER_INTERFACE_AND_SEMANTIC_ASSERTION_CONTRACT_SESSION320_2026-12-07.md).
