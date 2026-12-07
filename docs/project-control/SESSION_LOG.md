@@ -1,3 +1,7 @@
+### Session 311 addendum — B2G-7.3 first repository-structure inspection
+
+Read governing blueprint §7.3 and inspected current public exam/authority/post/relations snapshots. Current exam records are family-like with free-text stages/subjects/posts_covered; relations exam_cycles and exam_cycle_authority are empty; existing exam_post and exam_authority edges remain family-level. Published initial design-only contract draft `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md`. No canonical/schema/DB/app/runtime/Actions/deployment/billing changes; no tests run. Next: full read-only consumer/relationship inventory and compatibility mapping.
+
 ## Senior Session 311 — B2G-7.2 owner-qualified seal and B2G-7.3 controlled start (2026-12-07)
 
 - Owner explicitly approved sealing B2G-7.2 with six qualifications, accepting the independent-review exception for 7.2 only, and proceeding to B2G-7.3.
