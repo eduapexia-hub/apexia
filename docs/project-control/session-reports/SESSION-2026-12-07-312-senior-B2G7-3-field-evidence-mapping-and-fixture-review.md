@@ -83,3 +83,16 @@ No canonical JSON/CSV, database, schema, app/runtime, generated output, GitHub A
 Continue with a bounded repository-wide consumer search and build an explicit compatibility matrix for every consumer that reads or emits exam family, cycle, post, authority, syllabus, rule or window data. Then create the executable offline fixture suite in a separate test-only change and run it only in a verified repository test environment. Keep all work additive and read-only until review and owner authorization.
 
 **Session 312 disposition:** technical design evidence advanced; no milestone seal or schema freeze recommended yet.
+
+
+## 10. Session 312 addendum — additional Supabase syllabus-map discovery
+
+A broader consumer search found a distinct internal learning-alignment model omitted from the first inventory:
+- `supabase/step579_syllabus_map_v2.sql` defines an additive `public.syllabus_map` extension while retaining legacy UUID FK columns.
+- `components/SyllabusMapEditor.tsx` is the owner/editor interface for internal exam-to-syllabus-requirement mapping.
+- `scripts/gen-syllabus-map.mjs` reads published Supabase rows; absent published rows, it falls back to `lib/examPaths.ts`, writes `lib/syllabus-export.json`, and generates a draft SQL seed.
+- Current committed export is version 2, `source=examPaths-fallback`, provisional, with 43 exam slugs and 6 profiles.
+- Generated seed has 6,015 rows across 43 exam slugs; every generated row is `draft` and `provisional`.
+- The 43 study-map slugs have only 7 exact string intersections with the 35 Jobs family slugs. This is not an identity/cycle proof. 28 Jobs slugs and 36 study-map slugs are unmatched.
+
+No live Supabase query, SQL execution, migration or seed application occurred. 7.3 schema proposal now separates official source-backed SyllabusNode from internal StudyRequirementMap and Life Engine cycle/eligibility records. This discovery is recorded as a correction/addendum to the initial Session 311 inventory; no canonical or runtime change.
