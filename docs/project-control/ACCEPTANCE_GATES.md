@@ -10,7 +10,7 @@
 | Candidate associations | PROVISIONAL / NOT ADJUDICATED | Crosswalks retained unchanged |
 | B4C-066 / B4C-067 overlap | UNRESOLVED / PROVISIONAL | Three distinct court cycles retained |
 | B2G-7.2 overall | **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** | Controlled scope exit; six qualifications carried forward |
-| B2G-7.3 | **STARTED — SCOPE / CONTRACT DESIGN ONLY** | Repository-only canonical hierarchy/schema design; no implementation authority |
+| B2G-7.3 | **STARTED — INITIAL CONTRACT DRAFT PUBLISHED** | Repository-only draft; full consumer inventory and compatibility map next; no implementation authority |
 
 ## Senior Session 295 — B2G-7.1 consolidated exit assessment (2026-12-07)
 
