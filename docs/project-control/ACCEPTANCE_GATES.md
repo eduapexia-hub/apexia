@@ -1,3 +1,18 @@
+## Senior Session 320 — semantic interface gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Structured A01–A30 inputs | PASS — draft QA | 30 cases; exact original descriptions/outcomes/invariants preserved |
+| Extended fixture reference audit | PASS | Zero unintended route/cycle/event/source/role/hierarchy/lesson/lineage reference defects |
+| Pure adapter interface | PROPOSED | Test boundary only; no implementation or production schema freeze |
+| A01–A30 semantic assertions | SPECIFIED | No semantic runner executed |
+| H2 semantic execution | NOT RUN | Independent review and separate implementation decision pending |
+| Legacy output parity / rollback | NOT RUN | H4/H5 still open |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not apply |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
 ## Senior Session 319 — structured fixture gate (2026-12-07)
 
 | Gate | Status | Qualification |

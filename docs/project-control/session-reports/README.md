@@ -1,3 +1,11 @@
+## New report — 2026-12-07 (Session 320)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md](SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md) | Sole Senior — pure adapter test interface and semantic oracle | Specifies a provisional pure input/output interface and detailed expected assertions for A01–A30 plus global invariants. No adapter implementation or semantic execution. |
+
+
+
 ## New report — 2026-12-07 (Session 319)
 
 | Report | Agent / task | Summary |

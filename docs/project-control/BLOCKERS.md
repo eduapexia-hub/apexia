@@ -1,3 +1,11 @@
+## Session 320 — adapter and semantic execution blockers (2026-12-07)
+
+- **PURE-ADAPTER-NOT-IMPLEMENTED:** Interface and A01–A30 assertion oracle are specified, but no executable adapter/reference function exists.
+- **INDEPENDENT-REVIEW:** Structured fixtures and provisional interface require independent review before semantic implementation/testing.
+- **OWNER-IMPLEMENTATION-DECISION:** Architecture approval does not authorize schema freeze, adapter implementation, DB migration, runtime integration or consumer switch; separate exact owner decision remains required.
+- **H2-H5:** semantic execution, legacy parity and failure-injection/rollback remain NOT RUN.
+
+
 ## Session 319 — structured fixture / semantic execution blockers (2026-12-07)
 
 - **FIXTURE-INPUT:** Original A01–A30 `input` fields are human-readable descriptions. Session 319 created a separate structured synthetic input draft; original vectors unchanged.

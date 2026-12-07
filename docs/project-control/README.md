@@ -1,3 +1,7 @@
+## Current B2G-7.3 checkpoint — Senior Session 320 (2026-12-07)
+
+Session 320 published a provisional pure adapter test interface and exact semantic assertion oracle for A01–A30. This is design-only; no adapter implementation or semantic execution exists. The structured fixture draft has 30 cases, 8/8 structural/fidelity checks and zero unintended extended reference defects. Independent review and a separate owner implementation decision remain outstanding. See [Session 320](session-reports/SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md) and [interface contract](../b2g/B2G-7.3_PURE_ADAPTER_INTERFACE_AND_SEMANTIC_ASSERTION_CONTRACT_SESSION320_2026-12-07.md).
+
 ## Current B2G-7.3 checkpoint — Senior Session 319 (2026-12-07)
 
 Session 319 found that original A01–A30 `input` values are descriptive strings, so they were not directly executable. A separate structured synthetic input draft now contains 30 object inputs; exact IDs/titles/descriptions/expected outcomes/invariants are preserved. 8/8 structural/fidelity assertions pass, with zero unintended core reference-integrity problems. The new draft remains NOT EXECUTED and is not a production schema. See [Session 319](session-reports/SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md), [structured fixture JSON](../b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json), and [input contract](../b2g/B2G-7.3_STRUCTURED_FIXTURE_INPUT_CONTRACT_SESSION319_2026-12-07.md).

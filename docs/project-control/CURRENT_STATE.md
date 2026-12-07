@@ -1,3 +1,7 @@
+## Senior Session 320 — pure adapter interface proposal (2026-12-07)
+
+Proposed a pure deterministic test function boundary and provisional result envelope; no filesystem/network/database/clock/random/global state or ID minting. Published explicit A01–A30 semantic output assertions and 12 global invariants covering route/event identity, source claim scope, namespace isolation, hierarchy, denominator, legacy parity and determinism. Design-only; no adapter exists or was run. H2 remains NOT RUN; independent review outstanding; separate owner implementation decision required. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ## Senior Session 319 — structured fixture input draft (2026-12-07)
 
 Original A01–A30 `input` fields were descriptive strings. A separate test-only structured JSON draft now supplies 30 input objects with arrays for route/event/cycle/source/provenance/hierarchy/namespace/editorial cases. Exact original IDs, titles, descriptions, expected outcomes and invariant arrays are preserved 30/30. Final QA: 8/8 structural/fidelity assertions PASS; zero unintended core route/cycle/event/source/locator/span/link reference problems. Intentional negative cases remain. The file remains `STRUCTURED_SYNTHETIC_INPUT_DRAFT_NOT_EXECUTED`; production schema not frozen; no semantic execution. See Session 319.
