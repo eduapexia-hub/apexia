@@ -1,3 +1,7 @@
+### Session 312 addendum — editorial artifact parity discrepancy
+
+Three committed blueprint/topic-index files have identical ordered IDs at 260 topics / 2,306 unique sub-concepts. Wave 3 Part 3 candidate test/seal artifacts report 260 / 2,081 for bundle `ae57...`; difference 225 unresolved, no hash match to committed files. Candidate release gate NOT_READY. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`. No artifact mutation.
+
 ### Session 312 addendum — consolidated hierarchy model
 
 Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Consolidates the design around the Phase 1.5 candidate registry as a preferred existing baseline (not canonical), with separate source-backed official items, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine eligibility/window records and Jobs family compatibility. Multi-route notice cardinality remains open. Bounded registry integrity subset returned zero duplicate IDs, zero broken primary references, zero route authority/family mismatches, zero officialItem stage/scheme cycle mismatches and zero duplicate route-cycle/scheme keys; not full candidate engine validation. No canonical/runtime mutation.
