@@ -1,3 +1,13 @@
+## Senior Session 310 — B2G-7.2 crosswalk reconciliation and independent-review packet update (2026-12-07)
+
+- Read complete Library master v2.0 and current repository archive/control records; starting live PR #15 head 84dc689c1a1a04ee3cc2ac0647f85aac3b7230d0.
+- Appended Session 309 evidence deltas to Session 305 NP-to-prior-register and Session 303 NP-to-17-group/69-candidate crosswalks; preserved all existing B4C links exactly. All NP-01..10 candidate-association and denominator-change flags false; NP-11/12 explicitly outside Session 309 scope.
+- Preserved provisional B4C-066/067 overlap and separate Bankura 01-2024, Purba Medinipur 01/DRC 2025 and City Civil Court 01-2024 cycles.
+- Extended Session 306 independent-review packet with Session 309 claim checks; created 10-row NP-01..10 reviewer worksheet, all PENDING_NOT_REVIEWED.
+- Structural QA: prior-register crosswalk 13×13; candidate crosswalk 13×16; reviewer worksheet 11×11 including header. Candidate link parity exact across all 12 rows.
+- No independent review, candidate adjudication, denominator freeze, source-byte custody, new syllabus extraction, canonical/app/DB/runtime/Actions/deployment/billing/merge action. B2G-7.2 remains IN PROGRESS / NOT SEALED.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-310-senior-B2G7-2-crosswalk-and-review-packet-update.md.
+
 ## Senior Session 309 — approved NP-01..NP-10 residual official-source follow-up (2026-12-07)
 
 - Owner-approved scope: remaining NP-01..NP-10 only; manual public official-source checks, $0/read-only, exact cycles/locators, no login, mirror promotion, adjacent-cycle substitution, byte capture, candidate adjudication, denominator freeze or production changes.
