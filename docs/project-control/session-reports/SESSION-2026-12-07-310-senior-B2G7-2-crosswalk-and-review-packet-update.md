@@ -52,3 +52,7 @@ Owner instruction: reconcile NP-01..NP-10 Session 309 evidence into existing sou
 **Session 310 reconciliation and reviewer-packet update COMPLETE WITH QUALIFICATIONS.** B2G-7.2 remains IN PROGRESS / NOT SEALED. Source-byte custody and detailed syllabus coverage remain PARTIAL/OPEN; recruitment-cycle and syllabus denominators remain NOT FROZEN; independent review remains OUTSTANDING. B2G-7.1 remains owner-accepted/sealed with qualifications; B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 remains GATED.
 
 Next: obtain a genuinely separate reviewer for the combined packet and worksheet. Senior reviews independent deliverables and returns any defects for correction. No milestone seal or denominator freeze before evidence-based review and applicable owner decision.
+
+
+## Control-register structural QA addendum
+Post-publication validation of WORK_REGISTER.csv found eight inherited B2G-5.1..5.8 rows with nine parsed fields against the eleven-column header. Added two empty trailing fields to those eight rows only; no existing value was inferred or changed. The Session 310 work row already matched the 11-column header. Fetch-back parser now confirms 161 rows including header, all 11 columns, and Session 310 work ID present. This correction is documented separately and does not change the prior work-item statuses or meaning.
