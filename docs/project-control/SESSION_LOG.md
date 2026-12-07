@@ -2113,3 +2113,10 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Published docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md; Session 301 report docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md.
 - Proposal commit 811cfaf073860cba3f3534d29c86877ba3b3e340; Session 301 report commit 7f4bedc39e104670b21b8366218c511768e34f8b. PENDING OWNER APPROVAL; no new external source acquisition authorized.
 - Current 7.2-D has one official HRB GNM syllabus heading extraction (12 items/page 1); original bytes not retained, no hash/size/MIME claim; 16 other source groups remain not extracted/notice-only. 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding.
+### Senior Sessions 313–315 — B2G-7.3 design approval and compatibility
+
+- Session 313 completed exact Phase 1.5 registry/validator adversarial review; added A01–A30; recommended route-specific Cycle and optional evidence-backed RecruitmentEvent; no schema freeze.
+- Session 314 records owner approval of that working architecture; exact validator uniqueness key `routeId|year|sourceId` is not canonical identity; published identity/provenance contract and 30 synthetic vectors (not executed).
+- Session 315 enumerated 3,442 repository blob paths and inspected principal Jobs, Life Engine, StudyRequirementMap, editorial and Phase 1.5 consumers; published compatibility/rollback matrix. Identified destructive build, network-writing generator, live DB editor and unsafe hard-coded test paths; none run.
+- Archive branch correction: Session 312 report path is valid on latest PR #15 base `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`; stale PR #16 fork at `3e4bcb9bb0afb862d055f1259ca6d0b3cb28f2ac` has CSV content at that path. Preserve latest valid report.
+- Next: complete source-content/output inventory, safe offline fixture harness, projection parity/rollback and independent review. B2G-7.3 IN PROGRESS; no canonical/runtime/DB/test/deployment/billing action.
