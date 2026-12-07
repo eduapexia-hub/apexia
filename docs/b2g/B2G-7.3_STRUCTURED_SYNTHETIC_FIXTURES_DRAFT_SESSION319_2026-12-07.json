@@ -2564,6 +2564,16 @@
             "id": "syn-art-syn-a18-version",
             "kind": "SYNTHETIC_SOURCE",
             "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-pdf-a",
+            "kind": "PDF_ARTIFACT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-pdf-b",
+            "kind": "PDF_ARTIFACT",
+            "synthetic": true
           }
         ],
         "sourceVersions": [
@@ -2579,6 +2589,20 @@
             "artifactId": "syn-art-syn-a18-version",
             "versionLabel": "synthetic-v1",
             "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-version-a",
+            "artifactId": "syn-a18-unverified-pdf-a",
+            "retainedBytes": false,
+            "sha256": null,
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-version-b",
+            "artifactId": "syn-a18-unverified-pdf-b",
+            "retainedBytes": false,
+            "sha256": null,
             "synthetic": true
           }
         ],
@@ -2599,6 +2623,18 @@
             "id": "syn-loc-syn-a18-version",
             "sourceVersionId": "syn-ver-syn-a18-version",
             "url": "https://example.invalid/syn-a18-version",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-loc-a",
+            "sourceVersionId": "syn-a18-unverified-version-a",
+            "url": "https://example.invalid/a18/unverified-a",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-loc-b",
+            "sourceVersionId": "syn-a18-unverified-version-b",
+            "url": "https://example.invalid/a18/unverified-b",
             "synthetic": true
           }
         ],
@@ -2628,7 +2664,18 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": [],
+        "sourceStates": [
+          {
+            "id": "syn-a18-unverified-identity",
+            "artifactPair": [
+              "syn-a18-unverified-pdf-a",
+              "syn-a18-unverified-pdf-b"
+            ],
+            "byteIdentityStatus": "NOT_PROVEN",
+            "requiredDisposition": "DO_NOT_DEDUPLICATE",
+            "synthetic": true
+          }
+        ],
         "editorialTopics": []
       },
       "invariants": [
