@@ -1,3 +1,7 @@
+## B2G-7.2 residual source pass — Session 305 (2026-12-07)
+
+Owner-approved P0/P1 manual official-source-only $0/read-only pass executed with qualifications. New page-located scheme evidence: Purba Medinipur 01/DRC 2025 (LDC, English Stenographer, Process Server, Group-D) and City Civil Court 01-2024 (English Stenographer, Group-D). WBSSC Special Educator 2025 selection scheme extracted but full subject syllabus not found; P&RD Secretary GP bulletin syllabus text extracted but issuer Blob host control remains unverified. Remaining exact targets and candidate/cycle mapping unresolved. Source-pass and extraction artifacts plus Session 305 report published. Structural CSV QA, residual cross-artifact reconciliation and independent review remain next. B2G-7.2 remains IN PROGRESS / NOT SEALED; denominators NOT FROZEN; no canonical implementation or production action.
+
 ## B2G-7.1 exit checkpoint — Session 295 (2026-12-07)
 
 The technical source-register/custody package is complete with qualifications and ready for independent review and owner decision; it is NOT SEALED. See `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`. Do not start 7.2 until qualified closure is accepted. Carry forward seven no-overlay candidates, 9 partial / 5 blocked family-index outcomes, incomplete source-byte custody, unfrozen recruitment-cycle and topic denominators, and independent-review status.
