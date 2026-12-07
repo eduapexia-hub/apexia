@@ -1,3 +1,7 @@
+## Session 311 addendum — B2G-7.3 logical schema draft published (2026-12-07)
+
+Published `docs/b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md`: storage-neutral candidate model for recruitment cycles, cycle-specific post routes, typed syllabus nodes, immutable revisions, source/evidence spans and explicit Life Engine crosswalk. Includes proposed cardinalities, state semantics and 24 adversarial fixture cases. No IDs, cardinalities, schema version or storage technology frozen; no fixtures/tests executed; no canonical data/schema/DB/app/runtime/generated output changed. Next: map proposed fields to evidence, validate fixtures and compatibility, independent 7.3 review.
+
 ## Session 311 addendum — B2G-7.3 hierarchy consumer inventory and sequence reconciliation (2026-12-07)
 
 Read-only inventory published at `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md`. Controlling sequence confirmed: 7.2 official scheme/syllabus extraction; 7.3 canonical hierarchy/schema; 7.4 coverage denominator/gap matrix. The short sequence summary in the 2026-12-06 blueprint had a numbering typo and was corrected to match its own detailed §7.3/§7.4 and D-B2G-022 / D-B2G-026. Key risk: Jobs cycle arrays are empty while Life Engine rules/windows carry a separate cycle model; IDs/populations are not proven equivalent. Legacy Next.js exam seed is editorial/provisional and separate. Updated 7.3 draft now links consumer inventory and questions. No tests run; no canonical/schema/DB/app/generated data mutation.
