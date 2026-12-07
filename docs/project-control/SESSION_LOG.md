@@ -1,3 +1,12 @@
+## Senior Session 305 — approved B2G-7.2 residual official-source pass (2026-12-07)
+
+- Owner approved the exact Session 304 bounded P0/P1 official-source-only manual $0/read-only pass. Read Library ApexjobmasterGPT.md v2.0 and Session 304 packet/report; verified development branch exists; no local checkout or test result claimed.
+- Assessed all 12 target groups. Opened official 10-page Purba Medinipur 01/DRC 2025 PDF and extracted post-wise scheme/syllabus for LDC, English Stenographer, Process Server and Group-D (pp.4–6). Opened official 7-page City Civil Court 01-2024 PDF and extracted Stenographer/Group-D scheme (pp.2–3). Opened 9-page WBSSC Special Educator 1st SLST 2025 notice and extracted selection scheme, not full subject syllabus. Opened one-page P&RD Secretary GP bulletin and extracted syllabus, with Blob issuer control unverified.
+- Corroborated official WBSSC NTS track/memo 1803/7014/CSSC/ESTT/2025, WBPSC indicative MVI 18/2024 and 17/2024, Audit & Accounts 10/2024 indicative ad/current syllabus index, and WBHRB Pharmacist 10/2023 archive/notice identity. Bankura original scheme, NTS originating scheme, detailed MVI/AA schemes, HRB original PDF, WBMSC issuer originals, P&RD host proof, KPS exact cycle and HRB candidate mapping remain open.
+- Published source pass CSV, scheme-extract CSV and Session 305 report. No source bytes retained/hash claims, canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes. No tests or independent CSV QA claimed.
+- 7.2 remains IN PROGRESS / NOT SEALED; source custody and detailed syllabus coverage PARTIAL/OPEN; cycle/syllabus denominator NOT FROZEN; independent review OUTSTANDING. Next: structural CSV QA, cross-artifact reconciliation and independent-review packet.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-305-senior-B2G7-2-approved-residual-official-source-pass.md.
+
 ## Senior Session 304 — B2G-7.2 residual owner decision packet (2026-12-07)
 
 - Recovered and followed Library ApexJobMasterGPT.md v2.0 senior governance; continued from verified Session 303 branch HEAD 004dbe104760cc05582bc84318092623254ecb9c.
