@@ -1866,3 +1866,13 @@ Remaining open: 16 of 17 acquisition groups still lack page-level syllabus extra
 ## Session 301 — next source follow-up approval gate
 
 A new exact 12-group follow-up proposal has been published from existing residuals: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. **PENDING OWNER APPROVAL — NO NEW EXTERNAL SOURCE CHECK OR RETRIEVAL AUTHORIZED.** If approved, execute one manual/read-only/$0 pass on NP-01..12 only and stop on blocked/access/host ambiguity; if declined, continue repository-only residual disposition. The current 7.2-D/7.2-E deliverables are complete with qualifications, but 7.2 overall remains IN PROGRESS / NOT SEALED due 16 unextracted/notices-only groups, original-byte custody gap, cycle/topic denominator not frozen and independent review outstanding.
+## B2G-7.3 Sessions 313–315 consolidated blocker status (2026-12-07)
+
+- **IDENTITY-01:** OWNER-APPROVED WORKING DIRECTION — route-specific Cycle; optional RecruitmentEvent only for exact evidence-backed common originating event. Detailed schema remains draft.
+- **SOURCE-02:** DESIGN DRAFT PUBLISHED — SourceArtifact/Version/Locator/EvidenceSpan and role/scope links; no implementation.
+- **OFFICIALITEM-03:** DESIGN DRAFT PUBLISHED — evidence kind, verification, extraction and disposition separated; 231 unresolved OfficialItems remain.
+- **COMPAT-06:** PARTIALLY ADVANCED — bounded 3,442-blob tree/path inventory and principal consumer matrix; exhaustive source-content search and generated-output parity remain open.
+- **FIXTURE-07 / HARNESS-09:** OPEN — 30 synthetic vectors published; not executed. Existing candidate test script has hard-coded `/home/user/` paths; a safe temporary-root harness is required.
+- **GENERATOR-RISK-10:** CONTROL DOCUMENTED — Jobs build deletes/rebuilds generated pages; syllabus-map generator fetches Supabase and writes files; editor has live DB write/publish; none run.
+- **REVIEW-08:** OPEN / REQUIRED — independent review not obtained; 7.2-only exception does not carry forward.
+- **ARCHIVE-05:** CORRECTED BRANCH QUALIFICATION — Session 312 report is valid on current PR #15 base; stale PR #16 fork snapshot contains CSV content. Preserve valid PR #15 report; do not overwrite.
