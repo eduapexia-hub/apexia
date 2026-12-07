@@ -1,3 +1,7 @@
+## Session 310 control-register structural QA addendum (2026-12-07)
+
+Post-publication fetch-back found eight inherited B2G-5.1..5.8 rows in WORK_REGISTER.csv had nine parsed fields against the existing eleven-column header. No values were inferred or rewritten: two empty trailing cells were appended to each of those eight legacy rows. The new Session 310 row already matched all eleven header fields. Quote-aware parser now confirms 161 rows including header, all 11 columns, and the Session 310 work ID is present. This was a structural alignment only; the eight prior work-item meanings/statuses were not changed.
+
 ## Senior Session 310 — B2G-7.2 crosswalk reconciliation and independent-review packet update (2026-12-07)
 
 - Read complete Library master v2.0 and current repository archive/control records; starting live PR #15 head 84dc689c1a1a04ee3cc2ac0647f85aac3b7230d0.
