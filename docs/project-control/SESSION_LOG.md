@@ -2120,3 +2120,7 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Session 315 enumerated 3,442 repository blob paths and inspected principal Jobs, Life Engine, StudyRequirementMap, editorial and Phase 1.5 consumers; published compatibility/rollback matrix. Identified destructive build, network-writing generator, live DB editor and unsafe hard-coded test paths; none run.
 - Archive branch correction: Session 312 report path is valid on latest PR #15 base `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`; stale PR #16 fork at `3e4bcb9bb0afb862d055f1259ca6d0b3cb28f2ac` has CSV content at that path. Preserve latest valid report.
 - Next: complete source-content/output inventory, safe offline fixture harness, projection parity/rollback and independent review. B2G-7.3 IN PROGRESS; no canonical/runtime/DB/test/deployment/billing action.
+
+### Consolidated B2G-7.3 publication — PR #18
+
+Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`, carrying Sessions 313–315 and preserving the valid Session 312 report path. Opened Draft PR #18 (OPEN / UNMERGED; mergeable against immediate PR #15 base at last check). PR #16/#17 remain open on stale stacked branches; no merge/rebase/closure action taken.
