@@ -1,3 +1,7 @@
+## B2G-7.3 — initial hierarchy/normalization contract draft (Session 311, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md` after read-only inspection of current family records and relation arrays. The draft proposes family → cycle → post/route → stage → paper/component → subject → topic → subtopic, source provenance, separate official/editorial labels, stable identity, version/supersession and validation. Current `exams.json` remains family-like/free-text; `relations.json` cycle arrays remain empty. No IDs/cardinalities are frozen and no canonical mutation is authorized. Next: full consumer and relationship inventory plus compatibility mapping.
+
 ## B2G-7.3 — controlled start after owner-qualified B2G-7.2 seal (2026-12-07)
 
 Session 311 records the owner's explicit acceptance of B2G-7.2 with six qualifications and a 7.2-only independent-review exception. The milestone is SEALED WITH QUALIFICATIONS; it does not certify complete source-byte custody, detailed syllabus coverage, candidate adjudication or recruitment-cycle/syllabus denominators. Existing provisional associations and B4C-066/067 overlap remain unchanged. See `docs/project-control/session-reports/SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md`.
