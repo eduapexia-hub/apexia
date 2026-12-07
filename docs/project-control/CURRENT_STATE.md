@@ -1,3 +1,7 @@
+## Session 312 addendum — Phase 1.5 candidate registry reconciliation (2026-12-07)
+
+Found existing Phase 1.5 candidate registry (2026-11-06 open/incomplete snapshot) with 30 cycles, 41 stages, 23 review-required schemes, 257 official items (231 unresolved), 142 provisional mappings, 38 provisional lesson mappings and zero review decisions. Wave3-part3 release gate NOT_READY; official export fail-closed. The Session 311 schema is a reconciliation draft only; reuse/reconcile the existing candidate model rather than create a parallel hierarchy. See `docs/b2g/B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md`. No validator or live DB action.
+
 ## Session 312 addendum — Supabase internal syllabus map discovered (2026-12-07)
 
 The initial consumer inventory omitted `public.syllabus_map` and its owner/editor, generator, export and draft seed. Session 312 correction/addendum is recorded in the B2G-7.3 inventory, field map, logical schema and report. The committed export is provisional `examPaths-fallback`; generated SQL has 6,015 draft/provisional rows across 43 exam slugs and 6 profiles; only 7 exact slug intersections with the 35 Jobs families. No live Supabase query or mutation. Keep official SyllabusNode, internal StudyRequirementMap and Life Engine eligibility/window records separate.
