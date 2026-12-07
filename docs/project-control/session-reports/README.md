@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 308)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-308-senior-B2G7-2-crosswalk-structural-integrity.md](SESSION-2026-12-07-308-senior-B2G7-2-crosswalk-structural-integrity.md) | Sole Senior — B2G-7.2 crosswalk structural-integrity correction | Fixes one unquoted comma in Session 303 NP-12 disposition; restores 13×11 CSV structure with no semantic/mapping change. Six-artifact structural QA recorded; 7.2 remains open, independent review outstanding. |
+
 ## New report — 2026-12-07 (Session 307)
 | Report | Agent / task | Summary |
 |---|---|---|
