@@ -1,3 +1,7 @@
+## Session 312 — Phase 1.5 editorial artifact parity gap
+
+See [B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md). Committed prototype/canonical/topic-index files agree at 260/2,306; Wave 3 Part 3 candidate proof reports 260/2,081. The 225-record delta is unresolved; candidate release remains NOT_READY. No artifacts changed.
+
 ## Session 312 — consolidated B2G-7.3 hierarchy model
 
 See [B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md). It consolidates around the existing Phase 1.5 candidate registry as a preferred baseline, while preserving separate official-evidence, learning-taxonomy, Supabase study-map, editorial blueprint, Life Engine and Jobs compatibility layers. No schema freeze or implementation.
