@@ -57,3 +57,8 @@ Initial bounded work:
 ## Session outcome
 
 The repeated 7.2 review loop is closed by explicit owner decision. The six residuals are carried forward without reopening 7.2 absent material contradiction or broken invariant. B2G-7.3 is the next active sub-milestone, initially limited to repository-only hierarchy/schema design.
+
+
+## Session 311 addendum — initial B2G-7.3 contract draft
+
+The first repository-only 7.3 inspection and draft publication are recorded in `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md`. The current public snapshot uses family-like exam records with free-text stage/subject/post fields; cycle arrays in relations are empty. The draft proposes a source-traceable hierarchy and validation/compatibility rules, but freezes no IDs/cardinalities and changes no canonical data/schema. Full consumer inventory and independent 7.3 review remain outstanding.
