@@ -1,3 +1,19 @@
+## Senior Session 309 — approved NP-01..NP-10 residual official-source follow-up (2026-12-07)
+
+- Owner-approved scope: remaining NP-01..NP-10 only; manual public official-source checks, $0/read-only, exact cycles/locators, no login, mirror promotion, adjacent-cycle substitution, byte capture, candidate adjudication, denominator freeze or production changes.
+- Starting branch HEAD verified identical: `c6de9d489f59d3c21d430ca1d766bc23fb887c8f`.
+- NP-01: official PSC index currently lists Audit & Accounts 18/2023, not 10/2024; exact 10/2024 indicative ad says scheme/syllabus to follow. No 2023 substitution.
+- NP-02/03: official indicative PDFs for MVI Technical 18/2024 and Non-Technical 17/2024 re-opened; both say details follow; keep streams separate.
+- NP-04: official Kolkata Gazette NTS Rules 2025 found; official 2026 Clerk and Group-D notices cite originating 1803/7014/CSSC/ESTT/2025 dated 09-10-2025; origin notice and detailed post schemes still open.
+- NP-05: Special Educator originating issuer-authored notice and official downstream citation reconfirmed; detailed syllabus absent; host control unverified.
+- NP-06: official HRB homepage/archive confirm Pharmacist 10/2023 and Memo 1027/HFW-53099/22/2023; direct PDF body inaccessible.
+- NP-07: official MSC portal open failed; exact three 2025 originals remain blocked/unrecovered.
+- NP-08: official P&RD portal links wbprms recruitment portal; no public target bulletin or Blob host-control proof surfaced.
+- NP-09: official WBAT judgment corroborates historical KPS Advertisement 04/WBSSC/2016, but not intended candidate cycle; original issuer notice not recovered; third-party copy excluded.
+- NP-10: official HRB archive separates HMO 5/2024 from Physiotherapist 03/2021; homepage mislabels HMO notice summary as Food Safety Officer despite HMO ad ID/title; linked PDF inaccessible; candidate mapping remains open.
+- Created `docs/b2g/B2G-7.2_NP01-10_APPROVED_RESIDUAL_FOLLOWUP_PASS_2026-12-07.csv`, 10 records × 10 columns (11×10 including header). No new primary scheme/syllabus extract; no source bytes/hash, tests, candidate adjudication, denominator freeze, independent review or runtime/DB/production changes.
+- B2G-7.2 remains IN PROGRESS / NOT SEALED. Report: docs/project-control/session-reports/SESSION-2026-12-07-309-senior-B2G7-2-approved-NP01-10-residual-followup.md.
+
 ## Senior Session 308 — B2G-7.2 crosswalk structural-integrity correction (2026-12-07)
 
 - Repository-only structural QA of six current source/reconciliation/custody CSVs. Found one malformed NP-12 row in the Session 303 NP-to-17-group/69-candidate crosswalk: unquoted comma in disposition caused 12 parsed fields against 11 headers.
