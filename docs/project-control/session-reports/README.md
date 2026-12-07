@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 311)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md](SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md) | Sole Senior — owner-qualified 7.2 seal and 7.3 controlled start | Records explicit owner acceptance of B2G-7.2 with six qualifications and a 7.2-only independent-review exception; starts B2G-7.3 at repository-only scope/contract design. No completeness, denominator, source-byte custody or independent-review claim. |
+
 ## New report — 2026-12-07 (Session 310)
 | Report | Agent / task | Summary |
 |---|---|---|
