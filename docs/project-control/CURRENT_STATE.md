@@ -1,3 +1,7 @@
+## Senior Session 322 — live gate recovery (2026-12-07)
+
+Reverified PR #18 and the Session 321 review packet against GitHub. PR #18 is OPEN / DRAFT / UNMERGED at the Session 321 HEAD; no reviewer is requested, zero submitted reviews and zero review threads. No combined status entries were returned. Independent design review remains NOT PERFORMED; adapter implementation and semantic execution remain NOT STARTED / NOT RUN. A separate owner implementation decision is still required after review. B2G-7.3 remains IN PROGRESS / NOT SEALED. See Session 322 report.
+
 ## Senior Session 321 — independent review packet (2026-12-07)
 
 Prepared a review packet with 23 questions across identity/event grouping, source roles/claim scope, hierarchy, namespace isolation, denominator, legacy compatibility and harness safety. Includes exact reading set and reviewer response template. Review NOT YET PERFORMED; implementing senior cannot self-certify. 7.2-only exception does not apply. B2G-7.3 remains IN PROGRESS / NOT SEALED.
