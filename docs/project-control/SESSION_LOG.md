@@ -2109,3 +2109,16 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Published docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md; Session 301 report docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md.
 - Proposal commit 811cfaf073860cba3f3534d29c86877ba3b3e340; Session 301 report commit 7f4bedc39e104670b21b8366218c511768e34f8b. PENDING OWNER APPROVAL; no new external source acquisition authorized.
 - Current 7.2-D has one official HRB GNM syllabus heading extraction (12 items/page 1); original bytes not retained, no hash/size/MIME claim; 16 other source groups remain not extracted/notice-only. 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding.
+
+## 2026-12-07 — Senior Session 313: B2G-7.3 adversarial hierarchy and Phase 1.5 model review
+
+- Starting PR #15 head: `3e4bcb9bb0afb862d055f1259ca6d0b3cb28f2ac`; created isolated branch `senior/b2g73-adversarial-review-2026-12-07` to avoid concurrent writes on PR #15.
+- Static JSON parse of Phase 1.5 `registry.json` and source inspection of `engine.mjs`; no candidate validator execution.
+- Confirmed 12 authorities, 25 organisations, 26 post families, 25 posts, 26 routes, 30 cycles, 41 stages, 23 scheme versions, 44 sources, 257 OfficialItems, 142 provisional requirement mappings, 38 provisional lesson mappings, 0 review decisions and 29 exceptions.
+- Identified `src-c28-wbpsc-index` reused across seven unrelated route/cycle records; source reuse must not create an event or cycle merge. Recommended route-specific Cycle plus optional evidence-backed RecruitmentEvent grouping for a single originating advertisement covering multiple routes; B4C-048 remains a discovery-only adversarial example.
+- Added A01–A30 expected outcomes; clarified source-role links, cycle identity, OfficialItem evidence-state separation, variable hierarchy parentage and cross-namespace non-inference.
+- Reconciled editorial parity note: 260/2,306 committed snapshots vs 260/2,081 candidate bundle (225 difference), plus historical Wave 2 238/1,905. Separate from official syllabus completeness; no artifact regeneration.
+- Found Session 312 report path misfiled with WORK_REGISTER.csv content and missing archive index entry. Preserved original path/blob; Session 313 report is the append-only follow-on correction record.
+- Created review artifact commit `6c57759f7f65a0dc8e09a572c0feee59dd971d85`; Session 313 report commit `cf2954cd78695b994361de703c70324980990c35`.
+- No canonical data, schema, DB/Supabase, app/runtime, generated output, tests, Actions, secrets, deployment, billing, merge or PR #15 lifecycle action. A01–A30 remain design-only; independent review outstanding.
+- Next: owner/senior disposition of event/cardinality/source-link rules; executable offline fixtures; consumer/compatibility map; reversible additive adapter/rollback proposal; independent review before freeze/implementation.
