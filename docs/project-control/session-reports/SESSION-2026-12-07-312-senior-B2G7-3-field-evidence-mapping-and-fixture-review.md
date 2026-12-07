@@ -117,3 +117,10 @@ Next bounded work:
 7. Obtain independent review and owner approval before schema freeze or implementation.
 
 **Session 312 disposition:** design evidence substantially advanced; no schema freeze, implementation or milestone seal recommended.
+
+
+## 11. Session 312 addendum — route/cycle cardinality evidence
+
+The 30 Phase 1.5 cycles reference 26 distinct routes; four routes have multiple cycles over time (WBCS, WBPSC Clerkship, Hooghly DRP, WBCSC Librarian). One general WBPSC index source is shared by seven cycles across seven routes, but each has a different advertisement number/year; this is not one common recruitment event. Hooghly DRP July/October 2025 has separate source IDs; the change event notes October references July and reapplies for two themes, but does not establish legal supersession.
+
+Recommendation (not frozen): retain one route per route-scoped Cycle and allow multiple cycles per route. Add a parent RecruitmentEvent/event-group only where an exact official notice proves a common event across multiple routes. A shared index URL alone is insufficient. Revise fixture F02 accordingly.
