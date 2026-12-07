@@ -1,3 +1,7 @@
+## B2G-7.3 — route/cycle cardinality evidence (Session 312, 2026-12-07)
+
+30 candidate cycles reference 26 routes; four routes have multiple cycles. Shared index URLs do not prove shared recruitment events; seven WBPSC index-linked cycles carry distinct advertisements. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per Cycle, multiple Cycles per Route; optional RecruitmentEvent group only when exact official notice establishes common event. No schema freeze.
+
 ## B2G-7.3 — Phase 1.5 editorial artifact parity gap (Session 312, 2026-12-07)
 
 Committed prototype/canonical/topic-index artifacts agree at 260 topics / 2,306 unique sub-concepts. Wave 3 Part 3 candidate test/seal artifacts report 260 / 2,081 for bundle `ae57...`; the 225 difference is unresolved and no matching hash links it to the committed files. Candidate release remains NOT_READY. Next: identify exact candidate inputs and reconcile the 225 records without overwriting committed artifacts. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`.
