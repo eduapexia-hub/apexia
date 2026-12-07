@@ -1266,3 +1266,8 @@ A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduape
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md](SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md) | Sole Senior — incorporate owner-approved B2G-7.3 identity architecture and define provenance/normalization contract | Records approved route-specific Cycles with optional evidence-backed RecruitmentEvent grouping; confirms Phase 1.5 validator uniqueness-key gap; specifies source-role links, OfficialItem state separation, variable-depth hierarchy, namespace crosswalks and reversible adapter direction. Adds 30 synthetic vectors, not executed. No schema freeze, implementation or canonical mutation. |
+## New report — 2026-12-07 (Session 315)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md](SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md) | Sole Senior — bounded B2G-7.3 consumer compatibility inventory | Enumerates 3,442 repository blob paths and inspects principal Jobs, Life Engine, Supabase syllabus-map, editorial learning and Phase 1.5 consumers. Documents destructive/network/DB side-effect hazards; no tests or generators executed. Exhaustive search and generated-output parity remain open. |
