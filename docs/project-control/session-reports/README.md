@@ -1249,3 +1249,11 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md](SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md) | Sole Senior — prepare next exact source scope from 7.2 residuals | Publishes a 12-group NP-01..12 official-source follow-up proposal using existing known locators; no new source checks/retrieval. Includes one-pass manual/read-only/$0 method, custody/extraction fields and strict stop rules. Pending owner approval; 7.2 remains NOT SEALED. |
+
+## New report — 2026-12-07 (Session 313)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md](SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md) | Sole Senior — B2G-7.3 adversarial hierarchy and Phase 1.5 model review | Reconciles the actual Phase 1.5 registry/validator with Jobs, Life Engine, StudyRequirementMap and editorial artifacts. Adds A01–A30 design fixtures; recommends route-specific Cycles with optional evidence-backed RecruitmentEvent grouping and role-labelled source links. No schema freeze, executable fixtures, canonical/DB/runtime change or independent review. |
+
+**Archive correction:** the Session 312 report path `SESSION-2026-12-07-312-senior-B2G7-3-field-evidence-mapping-and-fixture-review.md` currently resolves to WORK_REGISTER.csv content, not a session report. Preserve the original blob/path; do not overwrite it. Session 313 is the correctly formed follow-on report. Session 312's separate Phase 1.5 editorial artifact parity gap is documented at `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`.
