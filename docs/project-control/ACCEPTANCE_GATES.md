@@ -1582,3 +1582,21 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Design review only; no denominator freeze or canonical mutation |
 
 No schema, canonical data, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR #15 lifecycle action occurred in Session 313.
+## Session 314 — B2G-7.3 owner-approved design gate (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Route-specific Cycle + optional evidence-backed RecruitmentEvent | OWNER-APPROVED WORKING DESIGN | Owner approved exact direction; not schema freeze |
+| Cycle identity vs legacy uniqueness key | DESIGN RULE DEFINED | `routeId|year|sourceId` is not canonical identity |
+| Source artifact/version/locator/evidence span | DESIGN DRAFT PUBLISHED | No implementation or source custody change |
+| Role-labelled, scope-aware source links | DESIGN DRAFT PUBLISHED | Existing singular sourceId retained for compatibility |
+| OfficialItem evidence/verification/extraction/disposition | DESIGN DRAFT PUBLISHED | 231 unresolved candidate items remain |
+| Variable-depth source parentage | DESIGN DRAFT PUBLISHED | Synthetic intermediate nodes prohibited |
+| Namespace-qualified crosswalks | DESIGN RULE DEFINED | No automatic Jobs/Life Engine/Phase1.5/StudyMap joins |
+| Reversible additive adapter/read-model and rollback | DESIGN PROPOSAL PUBLISHED | No adapter or migration implemented |
+| Synthetic A01–A30 vectors | PUBLISHED — NOT EXECUTED | Machine-readable test specification only |
+| Repository-wide consumer/generated-output inventory | OPEN | Named inventory is bounded, not exhaustive |
+| Independent review | OUTSTANDING | 7.2 exception does not carry forward |
+| B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Remaining compatibility, executable QA and independent review gates open |
+
+No canonical data, schema, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR lifecycle action occurred in Session 314.
