@@ -785,3 +785,11 @@ Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_
 ## B2G-7.2 next source scope decision — Session 301 (2026-12-07)
 
 Published a 12-group exact official-source follow-up proposal from existing residuals only: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. Status PROPOSED / OWNER APPROVAL REQUIRED; no new external check or retrieval. If approved, one manual/read-only/$0 issuer-index/direct-source pass, exact target groups only, stop on blocked/unverified host, preserve custody/extraction uncertainty. No adjacent crawl, retry, alternate host, mirror promotion, Azure Blob access, canonical/schema/app/DB/runtime/Actions/deployment/billing/merge/denominator/M5/M6 action. If declined, repository-only residual disposition. 7.2 remains IN PROGRESS / NOT SEALED.
+## B2G-7.3 — Sessions 313–315 consolidated design and compatibility checkpoint (2026-12-07)
+
+- Session 313: Phase 1.5 adversarial review; A01–A30 design extension; source/cycle identity, OfficialItem and provenance findings.
+- Session 314: owner approved route-specific Cycles with optional shared RecruitmentEvent only when the exact common originating advertisement/notification is evidence-established; identity/provenance contract and 30 synthetic vectors published (not executed).
+- Session 315: bounded consumer compatibility and reversible-adapter matrix published after 3,442-blob tree enumeration and principal consumer inspection. Destructive build, network-writing syllabus generator, live DB editor and hard-coded candidate test paths were identified and not run.
+- Archive correction: Session 312 report path is valid on current PR #15 base `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`; the stale PR #16 fork's older snapshot is the one with CSV content at that path. Preserve the valid PR #15 report.
+
+**Next:** complete source-content and generated-output inventory; define safe temporary-root offline fixture harness; prepare projection parity/failure-injection/rollback checks; obtain independent review. B2G-7.3 remains IN PROGRESS; no schema freeze, implementation, denominator freeze or canonical mutation.
