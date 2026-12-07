@@ -1,3 +1,7 @@
+### Session 311 addendum — B2G-7.3 hierarchy consumer inventory
+
+Published `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md`; expanded the 7.3 draft with current Jobs/Life Engine/legacy Next.js consumer constraints. Resolved a numbering typo in the short sequence summary of the 2026-12-06 blueprint: 7.2 is official extraction, 7.3 canonical hierarchy, 7.4 coverage denominator. Detailed sections and D-B2G-022/D-B2G-026 were already consistent. Jobs and Life Engine cycle models are distinct pending explicit crosswalk; editorial Next.js seed is not official syllabus. No tests run and no canonical/runtime mutation.
+
 ### Session 311 addendum — B2G-7.3 first repository-structure inspection
 
 Read governing blueprint §7.3 and inspected current public exam/authority/post/relations snapshots. Current exam records are family-like with free-text stages/subjects/posts_covered; relations exam_cycles and exam_cycle_authority are empty; existing exam_post and exam_authority edges remain family-level. Published initial design-only contract draft `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md`. No canonical/schema/DB/app/runtime/Actions/deployment/billing changes; no tests run. Next: full read-only consumer/relationship inventory and compatibility mapping.
