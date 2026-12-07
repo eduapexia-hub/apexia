@@ -86,7 +86,7 @@
             "id": "syn-a01-cycle-1",
             "routeId": "syn-a01-route-1",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -95,7 +95,7 @@
             "id": "syn-a01-cycle-2",
             "routeId": "syn-a01-route-2",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -104,7 +104,7 @@
             "id": "syn-a01-cycle-3",
             "routeId": "syn-a01-route-3",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -113,7 +113,7 @@
             "id": "syn-a01-cycle-4",
             "routeId": "syn-a01-route-4",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -122,7 +122,7 @@
             "id": "syn-a01-cycle-5",
             "routeId": "syn-a01-route-5",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -131,7 +131,7 @@
             "id": "syn-a01-cycle-6",
             "routeId": "syn-a01-route-6",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -140,7 +140,7 @@
             "id": "syn-a01-cycle-7",
             "routeId": "syn-a01-route-7",
             "year": 2025,
-            "sourceId": "syn-a01-index",
+            "sourceId": "syn-art-a01-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -170,7 +170,17 @@
             "synthetic": true
           }
         ],
-        "evidenceSpans": [],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a01-index",
+            "sourceVersionId": "syn-ver-a01-index",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a01-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
@@ -186,7 +196,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -262,7 +273,7 @@
             "id": "syn-a02-cycle-1",
             "routeId": "syn-a02-route-1",
             "year": 2025,
-            "sourceId": "syn-a02-ad",
+            "sourceId": "syn-art-a02-ad",
             "eventId": "syn-a02-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -271,7 +282,7 @@
             "id": "syn-a02-cycle-2",
             "routeId": "syn-a02-route-2",
             "year": 2025,
-            "sourceId": "syn-a02-ad",
+            "sourceId": "syn-art-a02-ad",
             "eventId": "syn-a02-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -280,7 +291,7 @@
             "id": "syn-a02-cycle-3",
             "routeId": "syn-a02-route-3",
             "year": 2025,
-            "sourceId": "syn-a02-ad",
+            "sourceId": "syn-art-a02-ad",
             "eventId": "syn-a02-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -348,7 +359,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -389,7 +401,9 @@
             "issuerAuthorityId": "syn-a03-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-001",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a03-event-1-evidence"
+            ],
             "synthetic": true
           },
           {
@@ -397,7 +411,9 @@
             "issuerAuthorityId": "syn-a03-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-002",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a03-event-2-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -406,7 +422,7 @@
             "id": "syn-a03-cycle-1",
             "routeId": "syn-a03-route",
             "year": 2025,
-            "sourceId": "syn-a03-ad-1",
+            "sourceId": "syn-art-a03-ad-1",
             "eventId": "syn-a03-event-1",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -415,7 +431,7 @@
             "id": "syn-a03-cycle-2",
             "routeId": "syn-a03-route",
             "year": 2025,
-            "sourceId": "syn-a03-ad-2",
+            "sourceId": "syn-art-a03-ad-2",
             "eventId": "syn-a03-event-2",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -429,6 +445,16 @@
           },
           {
             "id": "syn-art-a03-ad-2",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a03-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a03-event-2-evidence",
             "kind": "ORIGINATING_ADVERTISEMENT",
             "synthetic": true
           }
@@ -449,11 +475,112 @@
             "sha256": null,
             "accessState": "AVAILABLE",
             "synthetic": true
+          },
+          {
+            "id": "syn-ver-a03-event-1-evidence",
+            "artifactId": "syn-art-a03-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a03-event-2-evidence",
+            "artifactId": "syn-art-a03-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a03-ad-1",
+            "sourceVersionId": "syn-ver-a03-ad-1",
+            "url": "https://example.invalid/a03-ad-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-ad-2",
+            "sourceVersionId": "syn-ver-a03-ad-2",
+            "url": "https://example.invalid/a03-ad-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-event-1-evidence",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "url": "https://example.invalid/a03-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-event-2-evidence",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "url": "https://example.invalid/a03-event-2-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a03-ad-1",
+            "sourceVersionId": "syn-ver-a03-ad-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-ad-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-ad-2",
+            "sourceVersionId": "syn-ver-a03-ad-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-ad-2",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-event-1-evidence",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-event-2-evidence",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a03-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a03-event-1",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a03-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a03-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a03-event-2",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a03-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [],
@@ -468,7 +595,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -509,7 +637,9 @@
             "issuerAuthorityId": "syn-a04-issuer",
             "originatingIdentifierVerbatim": "ADV-2024-001",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a04-event-2024-evidence"
+            ],
             "synthetic": true
           },
           {
@@ -517,7 +647,9 @@
             "issuerAuthorityId": "syn-a04-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-001",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a04-event-2025-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -526,7 +658,7 @@
             "id": "syn-a04-cycle-2024",
             "routeId": "syn-a04-route",
             "year": 2024,
-            "sourceId": "syn-a04-ad-2024",
+            "sourceId": "syn-art-a04-ad-2024",
             "eventId": "syn-a04-event-2024",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -535,17 +667,154 @@
             "id": "syn-a04-cycle-2025",
             "routeId": "syn-a04-route",
             "year": 2025,
-            "sourceId": "syn-a04-ad-2025",
+            "sourceId": "syn-art-a04-ad-2025",
             "eventId": "syn-a04-event-2025",
             "identityStatus": "VERIFIED",
             "synthetic": true
           }
         ],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a04-ad-2024",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-ad-2025",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-event-2024-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-event-2025-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a04-ad-2024",
+            "artifactId": "syn-art-a04-ad-2024",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-ad-2025",
+            "artifactId": "syn-art-a04-ad-2025",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-event-2024-evidence",
+            "artifactId": "syn-art-a04-event-2024-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-event-2025-evidence",
+            "artifactId": "syn-art-a04-event-2025-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a04-ad-2024",
+            "sourceVersionId": "syn-ver-a04-ad-2024",
+            "url": "https://example.invalid/a04-ad-2024",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-ad-2025",
+            "sourceVersionId": "syn-ver-a04-ad-2025",
+            "url": "https://example.invalid/a04-ad-2025",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-event-2024-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "url": "https://example.invalid/a04-event-2024-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-event-2025-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "url": "https://example.invalid/a04-event-2025-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a04-ad-2024",
+            "sourceVersionId": "syn-ver-a04-ad-2024",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-ad-2024",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-ad-2025",
+            "sourceVersionId": "syn-ver-a04-ad-2025",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-ad-2025",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-event-2024-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-event-2024-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-event-2025-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-event-2025-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a04-event-2024-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a04-event-2024",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a04-event-2024-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a04-event-2025-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a04-event-2025",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a04-event-2025-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [],
@@ -560,7 +829,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -595,13 +865,24 @@
             "synthetic": true
           }
         ],
-        "events": [],
+        "events": [
+          {
+            "id": "syn-a05-event",
+            "issuerAuthorityId": "syn-a05-issuer",
+            "originatingIdentifierVerbatim": "SYNTHETIC-UNRESOLVED-EVENT",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a05-event-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
         "cycles": [
           {
             "id": "syn-a05-cycle",
             "routeId": "syn-a05-route",
             "year": 2025,
-            "sourceId": "syn-a05-ad",
+            "sourceId": "syn-art-a05-ad",
             "eventId": "syn-a05-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -626,6 +907,11 @@
           {
             "id": "syn-art-a05-memo",
             "kind": "DOWNSTREAM_PROCESS_NOTICE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a05-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
             "synthetic": true
           }
         ],
@@ -661,10 +947,94 @@
             "sha256": null,
             "accessState": "AVAILABLE",
             "synthetic": true
+          },
+          {
+            "id": "syn-ver-a05-event-evidence",
+            "artifactId": "syn-art-a05-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a05-ad",
+            "sourceVersionId": "syn-ver-a05-ad",
+            "url": "https://example.invalid/a05-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-scheme",
+            "sourceVersionId": "syn-ver-a05-scheme",
+            "url": "https://example.invalid/a05-scheme",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-corr",
+            "sourceVersionId": "syn-ver-a05-corr",
+            "url": "https://example.invalid/a05-corr",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-memo",
+            "sourceVersionId": "syn-ver-a05-memo",
+            "url": "https://example.invalid/a05-memo",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-event-evidence",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "url": "https://example.invalid/a05-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a05-ad",
+            "sourceVersionId": "syn-ver-a05-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-scheme",
+            "sourceVersionId": "syn-ver-a05-scheme",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-scheme",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-corr",
+            "sourceVersionId": "syn-ver-a05-corr",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-corr",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-memo",
+            "sourceVersionId": "syn-ver-a05-memo",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-memo",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-event-evidence",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [
           {
             "id": "syn-link-a05-ad",
@@ -713,6 +1083,18 @@
               "syn-span-a05-memo"
             ],
             "synthetic": true
+          },
+          {
+            "id": "syn-link-a05-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a05-event",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a05-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
           }
         ],
         "authorityRoleLinks": [],
@@ -729,7 +1111,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -782,7 +1165,9 @@
             "issuerAuthorityId": "syn-a06-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-006",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a06-event-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -791,7 +1176,7 @@
             "id": "syn-a06-cycle-1",
             "routeId": "syn-a06-route-1",
             "year": 2025,
-            "sourceId": "syn-a06-ad",
+            "sourceId": "syn-art-a06-ad",
             "eventId": "syn-a06-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
@@ -800,17 +1185,88 @@
             "id": "syn-a06-cycle-2",
             "routeId": "syn-a06-route-2",
             "year": 2025,
-            "sourceId": "syn-a06-ad",
+            "sourceId": "syn-art-a06-ad",
             "eventId": "syn-a06-event",
             "identityStatus": "VERIFIED",
             "synthetic": true
           }
         ],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a06-ad",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a06-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a06-ad",
+            "artifactId": "syn-art-a06-ad",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a06-event-evidence",
+            "artifactId": "syn-art-a06-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a06-ad",
+            "sourceVersionId": "syn-ver-a06-ad",
+            "url": "https://example.invalid/a06-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a06-event-evidence",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "url": "https://example.invalid/a06-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a06-ad",
+            "sourceVersionId": "syn-ver-a06-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a06-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a06-event-evidence",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a06-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a06-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a06-event",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a06-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [
           {
@@ -851,7 +1307,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -878,7 +1335,9 @@
             "issuerAuthorityId": "syn-a07-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-007",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a07-event-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -886,6 +1345,11 @@
         "sourceArtifacts": [
           {
             "id": "syn-art-a07-ad",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a07-event-evidence",
             "kind": "ORIGINATING_ADVERTISEMENT",
             "synthetic": true
           }
@@ -898,11 +1362,63 @@
             "sha256": null,
             "accessState": "AVAILABLE",
             "synthetic": true
+          },
+          {
+            "id": "syn-ver-a07-event-evidence",
+            "artifactId": "syn-art-a07-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a07-ad",
+            "sourceVersionId": "syn-ver-a07-ad",
+            "url": "https://example.invalid/a07-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a07-event-evidence",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "url": "https://example.invalid/a07-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a07-ad",
+            "sourceVersionId": "syn-ver-a07-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a07-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a07-event-evidence",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a07-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a07-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a07-event",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a07-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [],
@@ -917,7 +1433,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -944,7 +1461,9 @@
             "issuerAuthorityId": "syn-a08-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-081",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a08-event-1-evidence"
+            ],
             "synthetic": true
           },
           {
@@ -952,7 +1471,9 @@
             "issuerAuthorityId": "syn-a08-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-082",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a08-event-2-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -962,11 +1483,122 @@
             "id": "syn-art-a08-index",
             "kind": "PORTAL_INDEX",
             "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-event-2-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-ad-1",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-ad-2",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
           }
         ],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a08-event-1-evidence",
+            "artifactId": "syn-art-a08-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-event-2-evidence",
+            "artifactId": "syn-art-a08-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-ad-1",
+            "artifactId": "syn-art-a08-ad-1",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-ad-2",
+            "artifactId": "syn-art-a08-ad-2",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a08-event-1-evidence",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "url": "https://example.invalid/a08-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-event-2-evidence",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "url": "https://example.invalid/a08-event-2-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-ad-1",
+            "sourceVersionId": "syn-ver-a08-ad-1",
+            "url": "https://example.invalid/a08-ad-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-ad-2",
+            "sourceVersionId": "syn-ver-a08-ad-2",
+            "url": "https://example.invalid/a08-ad-2",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a08-event-1-evidence",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-event-2-evidence",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-ad-1",
+            "sourceVersionId": "syn-ver-a08-ad-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-ad-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-ad-2",
+            "sourceVersionId": "syn-ver-a08-ad-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-ad-2",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [
           {
             "id": "syn-link-a08-ad-1",
@@ -991,6 +1623,30 @@
               "syn-span-a08-ad-2"
             ],
             "synthetic": true
+          },
+          {
+            "id": "syn-link-a08-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-1",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a08-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a08-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-2",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a08-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
           }
         ],
         "authorityRoleLinks": [],
@@ -1007,7 +1663,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1055,7 +1712,8 @@
             "synthetic": true
           }
         ],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1098,7 +1756,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1141,7 +1800,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1185,7 +1845,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1235,7 +1896,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1305,7 +1967,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1328,7 +1991,12 @@
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
-        "stages": [],
+        "stages": [
+          {
+            "id": "syn-a15-stage",
+            "synthetic": true
+          }
+        ],
         "papers": [
           {
             "id": "syn-a15-paper",
@@ -1354,7 +2022,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1402,7 +2071,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1456,7 +2126,8 @@
             "state": "UNRESOLVED_CONFLICT",
             "synthetic": true
           }
-        ]
+        ],
+        "editorialTopics": []
       }
     },
     {
@@ -1477,14 +2148,26 @@
             "id": "syn-a18-pdf",
             "kind": "PDF_ARTIFACT",
             "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a18-version",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
           }
         ],
         "sourceVersions": [
           {
             "id": "syn-a18-version",
-            "artifactId": "syn-a18-pdf",
+            "artifactId": "syn-art-syn-a18-version",
             "retainedBytes": true,
             "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a18-version",
+            "artifactId": "syn-art-syn-a18-version",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
             "synthetic": true
           }
         ],
@@ -1500,9 +2183,25 @@
             "sourceVersionId": "syn-a18-version",
             "url": "https://example.invalid/a18/two",
             "synthetic": true
+          },
+          {
+            "id": "syn-loc-syn-a18-version",
+            "sourceVersionId": "syn-ver-syn-a18-version",
+            "url": "https://example.invalid/syn-a18-version",
+            "synthetic": true
           }
         ],
-        "evidenceSpans": [],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-syn-a18-version",
+            "sourceVersionId": "syn-ver-syn-a18-version",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a18-version",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
@@ -1518,7 +2217,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1638,7 +2338,8 @@
             "coverageStatus": "PARTIAL",
             "synthetic": true
           }
-        ]
+        ],
+        "editorialTopics": []
       }
     },
     {
@@ -1689,7 +2390,8 @@
             "sourceState": "INACCESSIBLE",
             "synthetic": true
           }
-        ]
+        ],
+        "editorialTopics": []
       }
     },
     {
@@ -1740,7 +2442,8 @@
             "synthetic": true
           }
         ],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1784,7 +2487,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1828,7 +2532,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -1879,16 +2584,62 @@
             "issuerAuthorityId": "syn-a24-issuer",
             "originatingIdentifierVerbatim": "JOINT-2025-024",
             "identityStatus": "VERIFIED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a24-event-evidence"
+            ],
             "synthetic": true
           }
         ],
         "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a24-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a24-event-evidence",
+            "artifactId": "syn-art-a24-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a24-event-evidence",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "url": "https://example.invalid/a24-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a24-event-evidence",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a24-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a24-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a24-event",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a24-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [
           {
             "id": "syn-a24-role-1",
@@ -1936,7 +2687,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2005,7 +2757,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2048,7 +2801,8 @@
         ],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2069,23 +2823,52 @@
             "id": "syn-a27-artifact",
             "kind": "ORIGINATING_ADVERTISEMENT",
             "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a27-version",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
           }
         ],
         "sourceVersions": [
           {
             "id": "syn-a27-version",
-            "artifactId": "syn-a27-artifact",
+            "artifactId": "syn-art-syn-a27-version",
             "retainedBytes": true,
             "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
             "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a27-version",
+            "artifactId": "syn-art-syn-a27-version",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-syn-a27-version",
+            "sourceVersionId": "syn-ver-syn-a27-version",
+            "url": "https://example.invalid/syn-a27-version",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-syn-a27-version",
+            "sourceVersionId": "syn-ver-syn-a27-version",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a27-version",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [
           {
             "id": "syn-a27-link",
-            "sourceVersionId": "syn-a27-version",
+            "sourceVersionId": "syn-ver-syn-a27-version",
             "evidenceSpanIds": [],
             "verificationStatus": "REVIEW_REQUIRED",
             "synthetic": true
@@ -2105,7 +2888,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2157,7 +2941,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2173,26 +2958,110 @@
         "routes": [],
         "events": [],
         "cycles": [],
-        "sourceArtifacts": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-syn-a29-version-1",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a29-version-2",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a29-version-3",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          }
+        ],
         "sourceVersions": [
           {
             "id": "syn-a29-version-1",
-            "artifactId": "syn-a29-artifact-1",
+            "artifactId": "syn-art-syn-a29-version-1",
             "synthetic": true
           },
           {
             "id": "syn-a29-version-2",
-            "artifactId": "syn-a29-artifact-2",
+            "artifactId": "syn-art-syn-a29-version-2",
             "synthetic": true
           },
           {
             "id": "syn-a29-version-3",
-            "artifactId": "syn-a29-artifact-3",
+            "artifactId": "syn-art-syn-a29-version-3",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a29-version-1",
+            "artifactId": "syn-art-syn-a29-version-1",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a29-version-2",
+            "artifactId": "syn-art-syn-a29-version-2",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a29-version-3",
+            "artifactId": "syn-art-syn-a29-version-3",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
             "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-syn-a29-version-1",
+            "sourceVersionId": "syn-ver-syn-a29-version-1",
+            "url": "https://example.invalid/syn-a29-version-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-syn-a29-version-2",
+            "sourceVersionId": "syn-ver-syn-a29-version-2",
+            "url": "https://example.invalid/syn-a29-version-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-syn-a29-version-3",
+            "sourceVersionId": "syn-ver-syn-a29-version-3",
+            "url": "https://example.invalid/syn-a29-version-3",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-syn-a29-version-1",
+            "sourceVersionId": "syn-ver-syn-a29-version-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-syn-a29-version-2",
+            "sourceVersionId": "syn-ver-syn-a29-version-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-2",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-syn-a29-version-3",
+            "sourceVersionId": "syn-ver-syn-a29-version-3",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-3",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
@@ -2227,7 +3096,8 @@
           }
         ],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     },
     {
@@ -2268,7 +3138,9 @@
             "issuerAuthorityId": "syn-a30-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-301",
             "identityStatus": "REVIEW_REQUIRED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a30-event-1-evidence"
+            ],
             "synthetic": true
           },
           {
@@ -2276,7 +3148,9 @@
             "issuerAuthorityId": "syn-a30-issuer",
             "originatingIdentifierVerbatim": "ADV-2025-302",
             "identityStatus": "REVIEW_REQUIRED",
-            "evidenceLinkIds": [],
+            "evidenceLinkIds": [
+              "syn-link-a30-event-2-evidence"
+            ],
             "synthetic": true
           }
         ],
@@ -2285,7 +3159,7 @@
             "id": "syn-a30-cycle-1",
             "routeId": "syn-a30-route",
             "year": 2025,
-            "sourceId": "syn-a30-index",
+            "sourceId": "syn-art-a30-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -2294,7 +3168,7 @@
             "id": "syn-a30-cycle-2",
             "routeId": "syn-a30-route",
             "year": 2025,
-            "sourceId": "syn-a30-index",
+            "sourceId": "syn-art-a30-index",
             "eventId": null,
             "identityStatus": "UNRESOLVED",
             "synthetic": true
@@ -2304,6 +3178,16 @@
           {
             "id": "syn-art-a30-index",
             "kind": "PORTAL_INDEX",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a30-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a30-event-2-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
             "synthetic": true
           }
         ],
@@ -2315,11 +3199,97 @@
             "sha256": null,
             "accessState": "AVAILABLE",
             "synthetic": true
+          },
+          {
+            "id": "syn-ver-a30-event-1-evidence",
+            "artifactId": "syn-art-a30-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a30-event-2-evidence",
+            "artifactId": "syn-art-a30-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
           }
         ],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a30-index",
+            "sourceVersionId": "syn-ver-a30-index",
+            "url": "https://example.invalid/a30-index",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a30-event-1-evidence",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "url": "https://example.invalid/a30-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a30-event-2-evidence",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "url": "https://example.invalid/a30-event-2-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a30-index",
+            "sourceVersionId": "syn-ver-a30-index",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-index",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a30-event-1-evidence",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a30-event-2-evidence",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a30-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a30-event-1",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a30-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a30-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a30-event-2",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a30-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [],
@@ -2334,7 +3304,8 @@
         "scopeCandidates": [],
         "lineageEdges": [],
         "namespaceRecords": [],
-        "sourceStates": []
+        "sourceStates": [],
+        "editorialTopics": []
       }
     }
   ]
