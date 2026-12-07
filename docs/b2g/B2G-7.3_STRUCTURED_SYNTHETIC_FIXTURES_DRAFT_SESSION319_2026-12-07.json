@@ -1880,16 +1880,90 @@
       "inputDescription": "source explicitly names selection stage only",
       "expectedDisposition": "SELECTION_FACT; ZERO_INVENTED_TOPICS",
       "input": {
-        "authorities": [],
-        "posts": [],
-        "routes": [],
+        "authorities": [
+          {
+            "id": "syn-a13-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a13-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a13-route",
+            "authorityId": "syn-a13-issuer",
+            "postId": "syn-a13-post",
+            "employerId": "syn-a13-issuer",
+            "synthetic": true
+          }
+        ],
         "events": [],
-        "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "cycles": [
+          {
+            "id": "syn-a13-cycle",
+            "routeId": "syn-a13-route",
+            "year": 2025,
+            "sourceId": "syn-art-a13-stage-source",
+            "eventId": null,
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a13-stage-source",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a13-stage-source",
+            "artifactId": "syn-art-a13-stage-source",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a13-stage-source",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "url": "https://example.invalid/a13-stage-source",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a13-stage-source",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a13-stage-source",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a13-stage-source",
+            "targetType": "CYCLE",
+            "targetId": "syn-a13-cycle",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a13-stage-source"
+            ],
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [
@@ -1897,7 +1971,8 @@
             "id": "syn-a13-stage",
             "label": "Written examination",
             "sourceState": "VERIFIED",
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a13-cycle"
           }
         ],
         "papers": [],
@@ -1908,7 +1983,8 @@
             "stageId": "syn-a13-stage",
             "itemKind": "SELECTION_STAGE",
             "exactWording": "Written examination",
-            "synthetic": true
+            "synthetic": true,
+            "sourceVersionId": "syn-ver-a13-stage-source"
           }
         ],
         "lifeRules": [],
@@ -1933,26 +2009,89 @@
       "inputDescription": "same label under distinct parent/revision identities",
       "expectedDisposition": "DISTINCT_NODES; NO_TITLE_ONLY_DEDUP",
       "input": {
-        "authorities": [],
-        "posts": [],
-        "routes": [],
+        "authorities": [
+          {
+            "id": "syn-a14-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a14-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a14-route",
+            "authorityId": "syn-a14-issuer",
+            "postId": "syn-a14-post",
+            "employerId": "syn-a14-issuer",
+            "synthetic": true
+          }
+        ],
         "events": [],
-        "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "cycles": [
+          {
+            "id": "syn-a14-cycle",
+            "routeId": "syn-a14-route",
+            "year": 2025,
+            "sourceId": "syn-art-a14-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a14-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a14-index",
+            "artifactId": "syn-art-a14-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a14-index",
+            "sourceVersionId": "syn-ver-a14-index",
+            "url": "https://example.invalid/a14-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a14-index",
+            "sourceVersionId": "syn-ver-a14-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a14-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [
           {
             "id": "syn-a14-stage-1",
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a14-cycle"
           },
           {
             "id": "syn-a14-stage-2",
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a14-cycle"
           }
         ],
         "papers": [
@@ -2006,15 +2145,76 @@
       "inputDescription": "source parent is paper/component",
       "expectedDisposition": "DIRECT_TOPIC_PARENT; NO_SYNTHETIC_SUBJECT",
       "input": {
-        "authorities": [],
-        "posts": [],
-        "routes": [],
+        "authorities": [
+          {
+            "id": "syn-a15-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a15-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a15-route",
+            "authorityId": "syn-a15-issuer",
+            "postId": "syn-a15-post",
+            "employerId": "syn-a15-issuer",
+            "synthetic": true
+          }
+        ],
         "events": [],
-        "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "cycles": [
+          {
+            "id": "syn-a15-cycle",
+            "routeId": "syn-a15-route",
+            "year": 2025,
+            "sourceId": "syn-art-a15-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a15-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a15-index",
+            "artifactId": "syn-art-a15-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a15-index",
+            "sourceVersionId": "syn-ver-a15-index",
+            "url": "https://example.invalid/a15-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a15-index",
+            "sourceVersionId": "syn-ver-a15-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a15-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
@@ -2063,22 +2263,84 @@
       "inputDescription": "source parent is stage",
       "expectedDisposition": "DIRECT_SUBJECT_PARENT; NO_SYNTHETIC_PAPER",
       "input": {
-        "authorities": [],
-        "posts": [],
-        "routes": [],
+        "authorities": [
+          {
+            "id": "syn-a16-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a16-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a16-route",
+            "authorityId": "syn-a16-issuer",
+            "postId": "syn-a16-post",
+            "employerId": "syn-a16-issuer",
+            "synthetic": true
+          }
+        ],
         "events": [],
-        "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
+        "cycles": [
+          {
+            "id": "syn-a16-cycle",
+            "routeId": "syn-a16-route",
+            "year": 2025,
+            "sourceId": "syn-art-a16-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a16-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a16-index",
+            "artifactId": "syn-art-a16-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a16-index",
+            "sourceVersionId": "syn-ver-a16-index",
+            "url": "https://example.invalid/a16-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a16-index",
+            "sourceVersionId": "syn-ver-a16-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a16-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
         "stages": [
           {
             "id": "syn-a16-stage",
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a16-cycle"
           }
         ],
         "papers": [],
@@ -2114,29 +2376,145 @@
       "inputDescription": "two versions with unresolved conflict/supersession",
       "expectedDisposition": "PRESERVE_BOTH; NO_LATEST_DATE_WINS",
       "input": {
-        "authorities": [],
-        "posts": [],
-        "routes": [],
+        "authorities": [
+          {
+            "id": "syn-a17-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a17-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a17-route",
+            "authorityId": "syn-a17-issuer",
+            "postId": "syn-a17-post",
+            "employerId": "syn-a17-issuer",
+            "synthetic": true
+          }
+        ],
         "events": [],
-        "cycles": [],
-        "sourceArtifacts": [],
-        "sourceVersions": [],
-        "sourceLocators": [],
-        "evidenceSpans": [],
-        "sourceEvidenceLinks": [],
+        "cycles": [
+          {
+            "id": "syn-a17-cycle",
+            "routeId": "syn-a17-route",
+            "year": 2025,
+            "sourceId": "syn-art-a17-scheme-v1",
+            "eventId": null,
+            "identityStatus": "REVIEW_REQUIRED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a17-scheme-v1",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a17-scheme-v2",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a17-scheme-v1",
+            "artifactId": "syn-art-a17-scheme-v1",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a17-scheme-v2",
+            "artifactId": "syn-art-a17-scheme-v2",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a17-scheme-v1",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "url": "https://example.invalid/a17-scheme-v1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a17-scheme-v2",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "url": "https://example.invalid/a17-scheme-v2",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a17-scheme-v1",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a17-scheme-v1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a17-scheme-v2",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a17-scheme-v2",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a17-scheme-v1",
+            "targetType": "CYCLE",
+            "targetId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a17-scheme-v1"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a17-scheme-v2",
+            "targetType": "CYCLE",
+            "targetId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a17-scheme-v2"
+            ],
+            "synthetic": true
+          }
+        ],
         "authorityRoleLinks": [],
         "schemeVersions": [
           {
             "id": "syn-a17-scheme-v1",
             "status": "CONFLICTING_EVIDENCE",
             "supersedesId": null,
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v1"
           },
           {
             "id": "syn-a17-scheme-v2",
             "status": "CONFLICTING_EVIDENCE",
             "supersedesId": null,
-            "synthetic": true
+            "synthetic": true,
+            "cycleId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v2"
           }
         ],
         "stages": [],
@@ -2576,7 +2954,13 @@
         "lineageEdges": [],
         "namespaceRecords": [],
         "sourceStates": [],
-        "editorialTopics": []
+        "editorialTopics": [
+          {
+            "id": "syn-editorial-topic",
+            "title": "Synthetic editorial topic",
+            "synthetic": true
+          }
+        ]
       },
       "invariants": [
         "A23"
