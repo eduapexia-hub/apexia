@@ -46,9 +46,9 @@ Primary continuity artifacts:
 ```text
 B2G-7.0 denominator/entry gate
   -> B2G-7.1 route/candidate adjudication
-  -> B2G-7.2 source-to-cycle evidence ledger
-  -> B2G-7.3 official scheme/syllabus extraction
-  -> B2G-7.4 hierarchy and coverage matrix
+  -> B2G-7.2 official scheme/syllabus source inventory, extraction and transcription
+  -> B2G-7.3 canonical hierarchy and normalization contract
+  -> B2G-7.4 coverage denominator and gap matrix
   -> B2G-7.5 learning-engine crosswalk
   -> B2G-7.6 adversarial QA / review
   -> B2G-7.7 handoff and qualified package close
