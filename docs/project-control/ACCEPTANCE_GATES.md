@@ -1564,3 +1564,20 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | Detailed topics/subtopics/marks/full scheme | NOT ESTABLISHED | PDF heading list only; no inference |
 | 17-group register structural revalidation | PASS WITH QUALIFICATIONS | 17 rows/15 fields; unique groups; valid widths; raw-byte false/SHA blank throughout; ACQ-09 extracted, 16 other rows not extracted/notice-only |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | One syllabus heading set; other source/cycle gaps, custody and independent review remain open |
+## Sessions 313–315 — B2G-7.3 design/compatibility gates (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Phase 1.5 adversarial review A01–A30 | DESIGN COMPLETE WITH QUALIFICATIONS | Session 313; not executable tests |
+| Cycle/Event architecture | OWNER-APPROVED WORKING DESIGN | Session 314; not schema freeze |
+| Source role/version/locator/evidence-span model | DESIGN DRAFT PUBLISHED | No source custody or canonical changes |
+| OfficialItem state separation | DESIGN DRAFT PUBLISHED | 231 unresolved candidate items |
+| Variable-depth parentage and namespace crosswalk | DESIGN RULES PUBLISHED | No automatic joins |
+| 30 synthetic test vectors | PUBLISHED — NOT EXECUTED | Safe offline harness not yet built |
+| Consumer compatibility matrix | COMPLETE WITH QUALIFICATIONS | Bounded 3,442-blob tree and principal source inspection; not exhaustive |
+| Generated-output parity / exact consumer coverage | OPEN | No generator/build executed |
+| Reversible additive adapter and rollback | DESIGN PROPOSAL PUBLISHED | No adapter/migration implemented |
+| Independent review | OUTSTANDING | Required before 7.3 seal/freeze |
+| B2G-7.3 seal | NOT ELIGIBLE | Design, executable QA and independent-review gates remain |
+
+No tests/build/generator/network/DB/canonical mutation, deployment, billing or merge occurred in Sessions 313–315.
