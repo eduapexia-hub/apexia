@@ -1,3 +1,13 @@
+## Senior Session 311 — B2G-7.2 owner-qualified seal; B2G-7.3 started (2026-12-07)
+
+**Owner decision:** Explicit approval to seal B2G-7.2 with the six qualifications recorded in Session 311, accept the independent-review exception for 7.2 only, and proceed to 7.3.
+
+**B2G-7.2: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** This is a controlled scope exit. Independent review was not performed; its exception applies only to 7.2. Source-byte custody and detailed syllabus extraction remain partial/open. Recruitment-cycle and syllabus denominators remain NOT FROZEN. Candidate associations remain provisional. B4C-066/B4C-067 overlap remains unresolved across three distinct court cycles. No completeness certification is implied.
+
+**B2G-7.3: STARTED — SCOPE / CONTRACT DESIGN ONLY.** Next: repository-only reconciliation of existing canonical data structures and contracts, then propose canonical hierarchy/schema, stable identity, cycle scoping, provenance/versioning, validation and compatibility. No canonical data/schema/database/app/runtime/Actions/deployment/billing mutation is authorized by this kickoff.
+
+B2-F G-11 remains DEFERRED / OPEN / NOT SEALED; M5 remains NOT ACCEPTED; PR #15 remains OPEN / DRAFT / UNMERGED; strict $0 boundary remains. Report: `docs/project-control/session-reports/SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md`.
+
 ## Session 310 control-register structural QA addendum (2026-12-07)
 
 Post-publication fetch-back found eight inherited B2G-5.1..5.8 rows in WORK_REGISTER.csv had nine parsed fields against the existing eleven-column header. No values were inferred or rewritten: two empty trailing cells were appended to each of those eight legacy rows. The new Session 310 row already matched all eleven header fields. Quote-aware parser now confirms 161 rows including header, all 11 columns, and the Session 310 work ID is present. This was a structural alignment only; the eight prior work-item meanings/statuses were not changed.
