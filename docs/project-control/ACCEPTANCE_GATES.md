@@ -1564,3 +1564,21 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | Detailed topics/subtopics/marks/full scheme | NOT ESTABLISHED | PDF heading list only; no inference |
 | 17-group register structural revalidation | PASS WITH QUALIFICATIONS | 17 rows/15 fields; unique groups; valid widths; raw-byte false/SHA blank throughout; ACQ-09 extracted, 16 other rows not extracted/notice-only |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | One syllabus heading set; other source/cycle gaps, custody and independent review remain open |
+
+## Session 313 — B2G-7.3 adversarial design gate (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Phase 1.5 candidate registry static inventory | COMPLETE WITH QUALIFICATIONS | Registry parsed; candidate snapshot is open/incomplete, not canonical |
+| Candidate validator / release gate | NOT RUN | Source inspected only; no executable validation claim |
+| Cycle / route / event identity | OPEN | Source index reuse and multi-route advertisement cases require explicit cardinality decision |
+| Source provenance roles and evidence spans | OPEN | Existing singular sourceId semantics are insufficient for all evidence roles |
+| OfficialItem evidence vs verification vs disposition | OPEN | 231 unresolved items; evidence label alone is not verification |
+| A01–A30 adversarial matrix | DESIGN COMPLETE WITH QUALIFICATIONS | Expected outcomes documented; executable tests NOT RUN |
+| Jobs / Life Engine / StudyRequirementMap crosswalk | NOT ESTABLISHED | Namespaces remain separate; no inferred joins |
+| Editorial artifact parity | OPEN / SEPARATE | 260/2,306 vs 260/2,081; historical 238/1,905; not official coverage |
+| Consumer compatibility / reversible adapter | NOT COMPLETE | Must be completed before implementation recommendation |
+| Independent review | OUTSTANDING | 7.2-only exception does not carry forward |
+| B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Design review only; no denominator freeze or canonical mutation |
+
+No schema, canonical data, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR #15 lifecycle action occurred in Session 313.
