@@ -2122,3 +2122,7 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 - Created review artifact commit `6c57759f7f65a0dc8e09a572c0feee59dd971d85`; Session 313 report commit `cf2954cd78695b994361de703c70324980990c35`.
 - No canonical data, schema, DB/Supabase, app/runtime, generated output, tests, Actions, secrets, deployment, billing, merge or PR #15 lifecycle action. A01–A30 remain design-only; independent review outstanding.
 - Next: owner/senior disposition of event/cardinality/source-link rules; executable offline fixtures; consumer/compatibility map; reversible additive adapter/rollback proposal; independent review before freeze/implementation.
+
+### Session 313 post-publication integration status
+
+A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduapexia-hub/apexia/pull/16), base `senior/b2g-1-data-foundation-2026-12-01`, head `senior/b2g73-adversarial-review-2026-12-07`. It is OPEN / DRAFT / UNMERGED. PR #15 remains OPEN / DRAFT / UNMERGED and advanced after the isolated branch was forked; GitHub currently reports PR #16 `mergeable=false`. Do not merge. Refresh/rebase the documentation branch against the latest PR #15 head and recheck conflicts before any integration. No PR #15 files or lifecycle state were changed by Session 313.
