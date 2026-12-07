@@ -1,3 +1,7 @@
+## B2G-7.3 — Phase 1.5 editorial artifact parity gap (Session 312, 2026-12-07)
+
+Committed prototype/canonical/topic-index artifacts agree at 260 topics / 2,306 unique sub-concepts. Wave 3 Part 3 candidate test/seal artifacts report 260 / 2,081 for bundle `ae57...`; the 225 difference is unresolved and no matching hash links it to the committed files. Candidate release remains NOT_READY. Next: identify exact candidate inputs and reconcile the 225 records without overwriting committed artifacts. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`.
+
 ## B2G-7.3 — consolidated hierarchy model draft (Session 312, 2026-12-07)
 
 Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Preferred design direction: reconcile/reuse Phase 1.5 candidate registry, not a competing hierarchy; keep official source evidence, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine rules/windows and Jobs family catalogue distinct. Multi-route notice cardinality remains open. Bounded static integrity subset against candidate registry found no duplicate IDs, broken primary references, route authority/family mismatches, officialItem stage/scheme cycle mismatches or duplicate route-cycle/scheme keys. This is not full engine validation. Next: resolve cycle/route event semantics, build executable fixtures, compatibility/rollback plan and independent review.
