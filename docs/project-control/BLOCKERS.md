@@ -1,3 +1,18 @@
+## B2G-7.3 — Session 324 adversarial review corrections (2026-12-08)
+
+**Status: OPEN / BLOCKING H2 and implementation.** AI review verdict CONDITIONAL; formal human independent review remains outstanding.
+
+- **A18 positive dedup fixture:** currently one retained SourceVersion with two Locators; it does not test two independent byte-retained observations with equal hashes reconciled to one Artifact. Correct fixture and retain the no-byte-identity negative pair.
+- **Machine-readable oracle:** A01–A30 expected outputs remain prose plus `expectedDisposition` strings/invariant IDs. Add a complete structured expected-output oracle before H2.
+- **A27 version isolation:** explicitly prove that a locator/EvidenceSpan belonging to a different SourceVersion cannot locate the retained custody-only version.
+- **A29 version alignment:** remove or explain parallel SourceVersion sets; align lineage edges, locators and spans.
+- **H4 parity:** inventory is bounded and no full pinned output baseline/H4 execution exists.
+- **Network isolation:** static dependency checks/fetch sentinel are not OS-level network isolation; use a network-disabled sandbox or state NOT PROVEN.
+- **Human review:** GPT-6 AI review is not a natural person and does not satisfy the Session 321 independent-person requirement. Obtain a named human reviewer on corrected exact HEAD.
+- **Owner implementation decision:** still separate and exact-scope; no adapter/schema/DB/runtime implementation authorized.
+
+See Session 324 report. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — independent review scope / SHA not reconciled (Session 323, 2026-12-08)
 
 **Status: OPEN / BLOCKING implementation.** The review SHA supplied in chat (`29850e115ea707c31bf75d2afbf2211c10c7d342`) is 106 commits behind current PR #18 HEAD `5dcf396c6b9899ea2126cb4429535cadbb71f3b4`. The intervening design additions include the final independent-review packet and structured fixtures/harness/adapter contracts. A review of the older SHA is limited historical evidence and cannot be upgraded to a review of current HEAD. Required: completed independent report with reviewer identity/role, independence statement, exact SHA, findings and final verdict; if only older SHA reviewed, obtain delta review through current HEAD. After that, a separate owner implementation decision is required. Do not implement adapter/schema/DB/runtime while blocked. See Session 323 report.
