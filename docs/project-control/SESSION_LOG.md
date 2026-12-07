@@ -2126,3 +2126,12 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 ### Session 313 post-publication integration status
 
 A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduapexia-hub/apexia/pull/16), base `senior/b2g-1-data-foundation-2026-12-01`, head `senior/b2g73-adversarial-review-2026-12-07`. It is OPEN / DRAFT / UNMERGED. PR #15 remains OPEN / DRAFT / UNMERGED and advanced after the isolated branch was forked; GitHub currently reports PR #16 `mergeable=false`. Do not merge. Refresh/rebase the documentation branch against the latest PR #15 head and recheck conflicts before any integration. No PR #15 files or lifecycle state were changed by Session 313.
+### Senior Session 314 — owner-approved B2G-7.3 identity/provenance design
+
+- Owner approved route-specific RecruitmentCycles with optional shared RecruitmentEvent grouping only where the exact same originating advertisement/notification is established by evidence. Design direction only; no schema freeze or implementation authority.
+- Inspected exact Phase 1.5 `engine.mjs`: Cycle references are `routeId` and singular `sourceId`; existing uniqueness key is `routeId|year|sourceId`; no RecruitmentEvent/source-role link collection exists.
+- Reconfirmed candidate registry remains NOT_READY: 30 cycles, 26 routes, 44 sources, 257 OfficialItems, 23 review-required schemes, 142 provisional mappings, 38 provisional lesson mappings, zero review decisions.
+- Published Session 314 identity/provenance contract addendum and 30 machine-readable synthetic A01–A30 vectors (not executed).
+- Defined role/scope source links, artifact/version/locator/evidence-span separation, OfficialItem state axes, variable-depth hierarchy, namespace-qualified crosswalks and reversible additive adapter/rollback direction.
+- No canonical JSON/CSV, Phase 1.5 registry/validator, SQL/Supabase, DB, app/runtime, generated output, executable tests, Actions, secrets, deployment, billing, source acquisition or merge.
+- B2G-7.3 remains IN PROGRESS; consumer compatibility inventory, isolated fixture execution, independent review and integration reconciliation remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
