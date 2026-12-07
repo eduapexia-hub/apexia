@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 309)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-309-senior-B2G7-2-approved-NP01-10-residual-followup.md](SESSION-2026-12-07-309-senior-B2G7-2-approved-NP01-10-residual-followup.md) | Sole Senior — approved NP-01..NP-10 residual official-source follow-up | Rechecks exact WBPSC, WBSSC, WBHRB, WBMSC, P&RD and KPS gaps; publishes a 10-row delta register. No new full scheme extract, byte custody, candidate adjudication or denominator freeze; 7.2 remains open. |
+
 ## New report — 2026-12-07 (Session 308)
 | Report | Agent / task | Summary |
 |---|---|---|
