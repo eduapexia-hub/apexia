@@ -1,3 +1,12 @@
+## Senior Session 307 — B2G-7.2 independent-review packet preparation (2026-12-07)
+
+- Continued from verified development branch checkpoint `90f0d02cf8dfa32ccefec5e77339f086e1a01c75`.
+- Prepared `docs/b2g/B2G-7.2_INDEPENDENT_REVIEW_PACKET_SESSION306_2026-12-07.md`, a reviewer-ready packet covering eight extraction rows, 12 NP groups, primary-source locators/page references, the corrected Purba URLs, provisional B4C-066/067 overlap, unresolved gaps, row-level review checklist and required independent reviewer outputs.
+- This is preparation only; no separate reviewer engaged, no independent review result, no source-byte custody/hash, candidate adjudication or denominator freeze.
+- No canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes; no tests run.
+- B2G-7.2 remains IN PROGRESS / NOT SEALED; independent review OUTSTANDING; M5 NOT ACCEPTED; M6 GATED.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-307-senior-B2G7-2-independent-review-packet.md.
+
 ## Senior Session 306 — B2G-7.2 semantic review and locator correction (2026-12-07)
 
 - Read Library master v2.0, archive index, current state, Session 305 report, Session 304 decision packet and Session 303 crosswalk/report. Verified live development branch `senior/b2g-1-data-foundation-2026-12-01` at starting HEAD `a416e7967b7c4500433e2569b61f43025cbcf54b` by branch comparison; PR #15 remains OPEN / DRAFT / UNMERGED.
