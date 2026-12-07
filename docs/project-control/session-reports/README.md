@@ -1,3 +1,8 @@
+## New B2G-7.3 logical schema draft — 2026-12-07 (Session 311)
+| Document | Scope | Summary |
+|---|---|---|
+| [B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md](../../b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md) | Storage-neutral schema proposal | Candidate cycle, route, syllabus-node, revision, evidence and Life Engine crosswalk model; proposed cardinalities, state semantics and 24 adversarial fixtures. Not owner-approved or canonical. |
+
 ## New B2G-7.3 inventory — 2026-12-07 (Session 311)
 | Document | Scope | Summary |
 |---|---|---|
