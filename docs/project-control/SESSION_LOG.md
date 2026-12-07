@@ -1,3 +1,7 @@
+### Session 311 addendum — B2G-7.3 logical schema draft
+
+Published `docs/b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md`, a storage-neutral proposal covering cycle identity, cycle-specific post routes, typed stage/paper/subject/topic hierarchy, node revisions, evidence spans and explicit Life Engine crosswalk, with 24 adversarial fixtures. Recommendations only; no IDs/cardinalities/storage technology frozen. No tests run or canonical/runtime changes. Next: field-to-evidence mapping, fixture and compatibility validation, independent review.
+
 ### Session 311 addendum — B2G-7.3 hierarchy consumer inventory
 
 Published `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md`; expanded the 7.3 draft with current Jobs/Life Engine/legacy Next.js consumer constraints. Resolved a numbering typo in the short sequence summary of the 2026-12-06 blueprint: 7.2 is official extraction, 7.3 canonical hierarchy, 7.4 coverage denominator. Detailed sections and D-B2G-022/D-B2G-026 were already consistent. Jobs and Life Engine cycle models are distinct pending explicit crosswalk; editorial Next.js seed is not official syllabus. No tests run and no canonical/runtime mutation.
