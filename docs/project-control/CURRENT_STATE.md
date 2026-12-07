@@ -1,3 +1,7 @@
+## Senior Session 323 — review-scope reconciliation (2026-12-08)
+
+Verified development branch `senior/b2g73-integrated-design-2026-12-07` is exactly at `5dcf396c6b9899ea2126cb4429535cadbb71f3b4`. PR #18 review endpoints still show zero submitted reviews and zero inline threads. The review SHA previously supplied in chat (`29850e115ea707c31bf75d2afbf2211c10c7d342`) is 106 commits behind current HEAD; intervening design additions include the approved identity/provenance contract, Phase 1.5 reconciliation, 30 structured fixtures, H0–H6 harness contract, pure adapter assertions and Session 321 packet. A review only of 29850e... cannot certify the current packet/HEAD. Complete independent review and separate owner implementation decision remain outstanding. Phase 1.5 remains the preferred incomplete candidate baseline; no parallel hierarchy or implementation. B2G-7.3 IN PROGRESS / NOT SEALED. See Session 323 report.
+
 ## Senior Session 322 — live gate recovery (2026-12-07)
 
 Reverified PR #18 and the Session 321 review packet against GitHub. PR #18 is OPEN / DRAFT / UNMERGED at the Session 321 HEAD; no reviewer is requested, zero submitted reviews and zero review threads. No combined status entries were returned. Independent design review remains NOT PERFORMED; adapter implementation and semantic execution remain NOT STARTED / NOT RUN. A separate owner implementation decision is still required after review. B2G-7.3 remains IN PROGRESS / NOT SEALED. See Session 322 report.
