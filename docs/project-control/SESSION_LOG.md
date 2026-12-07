@@ -1,3 +1,13 @@
+## Senior Session 311 — B2G-7.2 owner-qualified seal and B2G-7.3 controlled start (2026-12-07)
+
+- Owner explicitly approved sealing B2G-7.2 with six qualifications, accepting the independent-review exception for 7.2 only, and proceeding to B2G-7.3.
+- **B2G-7.2: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** Independent review was NOT performed; the exception is limited to 7.2. Source-byte custody and detailed syllabus extraction remain partial/open; recruitment-cycle and syllabus denominators remain NOT FROZEN; candidate associations remain provisional; B4C-066/067 overlap remains unresolved across three distinct court cycles.
+- Preserved Sessions 297–310 evidence, including the 17-group source inventory, limited HRB GNM extraction, Session 305 extracts, NP-01..10 follow-up, unchanged candidate crosswalks, Session 310 review packet and pending reviewer worksheet.
+- No candidate adjudication, denominator freeze, additional source acquisition, canonical/schema/app/DB/runtime/Actions/secrets/deployment/billing/merge/PR-close action.
+- **B2G-7.3: STARTED — SCOPE / CONTRACT DESIGN ONLY.** Next work is repository-only reconciliation and proposal for canonical hierarchy/schema, stable identity, cycle scoping, provenance, versioning, validation and compatibility. No implementation or canonical mutation is authorized by this kickoff.
+- B2-F G-11 remains DEFERRED / OPEN / NOT SEALED; M5 remains NOT ACCEPTED; PR #15 remains OPEN / DRAFT / UNMERGED; strict $0 boundary preserved.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-07-311-senior-B2G7-2-owner-qualified-seal-and-B2G7-3-start.md`.
+
 ## Session 310 control-register structural QA addendum (2026-12-07)
 
 Post-publication fetch-back found eight inherited B2G-5.1..5.8 rows in WORK_REGISTER.csv had nine parsed fields against the existing eleven-column header. No values were inferred or rewritten: two empty trailing cells were appended to each of those eight legacy rows. The new Session 310 row already matched all eleven header fields. Quote-aware parser now confirms 161 rows including header, all 11 columns, and the Session 310 work ID is present. This was a structural alignment only; the eight prior work-item meanings/statuses were not changed.
