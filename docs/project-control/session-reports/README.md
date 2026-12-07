@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 310)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-310-senior-B2G7-2-crosswalk-and-review-packet-update.md](SESSION-2026-12-07-310-senior-B2G7-2-crosswalk-and-review-packet-update.md) | Sole Senior — Session 309 crosswalk reconciliation and independent-review packet update | Appends NP-01..NP-10 evidence deltas to both crosswalks without changing provisional candidate links; extends reviewer packet and adds ten-row Session 309 worksheet. Independent review remains pending; 7.2 remains open. |
+
 ## New report — 2026-12-07 (Session 309)
 | Report | Agent / task | Summary |
 |---|---|---|
