@@ -67,3 +67,8 @@ The first repository-only 7.3 inspection and draft publication are recorded in `
 ## Session 311 addendum — B2G-7.3 hierarchy consumer inventory
 
 The detailed read-only inventory is `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md`. It documents the Jobs family/cycle/post/authority model, build/search/shelf consumers, Life Engine rules/windows/coverage and syllabus consumers, legacy editorial Next.js exam catalogue, and existing test constraints. It also records and corrects the inconsistent short sequence summary in the 2026-12-06 blueprint: 7.2 extraction, 7.3 canonical hierarchy, 7.4 coverage. No tests were run and no canonical data/schema/runtime was changed.
+
+
+## Session 311 addendum — logical schema and field dictionary draft
+
+Published `docs/b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md`. It is a storage-neutral candidate model for cycle identity, cycle-specific routes, typed syllabus hierarchy, immutable revisions, source evidence references and Life Engine cycle crosswalk. It contains 24 proposed adversarial fixtures and ten senior design recommendations. No schema, IDs, cardinalities or storage technology are frozen; no fixtures or tests were executed; no canonical or runtime change occurred.
