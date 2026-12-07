@@ -1,3 +1,12 @@
+## Senior Session 303 — B2G-7.2 NP / 17-group / 69-candidate reconciliation (2026-12-07)
+
+- Re-fetched and reconciled NP-01..12 register (12 rows), ACQ-01..17 register (17 rows), 69-row source/cycle/syllabus matrix and 88-row custody manifest; parsed CSV structure and checked unique IDs.
+- Published provisional evidence association crosswalk docs/b2g/B2G-7.2-NP-01-12_TO_17_GROUP_69_CANDIDATE_RECONCILIATION_2026-12-07.csv and residual review docs/b2g/B2G-7.2-E_NP17_69_CANDIDATE_RESIDUAL_RECONCILIATION_2026-12-07.md.
+- No new syllabus extraction or source-byte custody. ACQ-09 remains one official 12-heading HRB GNM 7/2025 page-1 extract; ACQ-06 is notice inspection only. NP-11/12 court overlap and candidate mapping are qualified, not adjudicated.
+- B2G-7.2-E repository reconciliation COMPLETE WITH QUALIFICATIONS; 7.2 overall IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review outstanding. B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged.
+- No external source retrieval, canonical data/schema/app/DB/runtime/Actions/secrets/deployment/billing/paid service/merge/PR lifecycle change. No local checkout status or tests claimed.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-303-senior-B2G7-2-NP17-69-candidate-reconciliation.md.
+
 ## Senior Session 295 — B2G-7.1 residual and acceptance assessment (2026-12-07)
 
 - Published `docs/b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md`, consolidating the 88-row register/manifest, 146-link lineage matrix, all 69 candidate IDs, 35 family review outcomes, custody partition and two retained PDF hashes.
