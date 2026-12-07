@@ -1950,3 +1950,7 @@ Key exact-code finding: Phase 1.5 candidate validator uses Cycle refs `routeId` 
 **Archive branch correction:** Session 312's report path is valid on current PR #15 base head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52` (10,926-byte actual report). The stale PR #16 fork at older base `3e4bcb9bb0afb862d055f1259ca6d0b3cb28f2ac` has WORK_REGISTER.csv content at that path. Session 313's archive note is therefore fork-specific; preserve the valid PR #15 report and do not overwrite it.
 
 Consolidated continuation branch `senior/b2g73-integrated-design-2026-12-07` is based on the latest PR #15 head to retain its valid report/archive state. B2G-7.3 remains IN PROGRESS. Executable fixture harness, exhaustive consumer/output search, independent review and schema/implementation gates remain open. No tests/build/generator/network/DB/canonical mutation occurred. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+
+### Consolidated publication status — PR #18
+
+A clean consolidated continuation branch `senior/b2g73-integrated-design-2026-12-07` was created from current PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`, preserving the valid Session 312 report/archive state. Draft PR #18: https://github.com/eduapexia-hub/apexia/pull/18 — OPEN / DRAFT / UNMERGED; mergeable against PR #15's current head at last check. PR #16 and PR #17 remain OPEN / DRAFT / UNMERGED on older stacked branches; no merge/rebase/closure action taken.
