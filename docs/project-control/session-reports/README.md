@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 304)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-304-senior-B2G7-2-residual-owner-decision-packet.md](SESSION-2026-12-07-304-senior-B2G7-2-residual-owner-decision-packet.md) | Sole Senior — B2G-7.2 residual owner decision packet | Recovered master v2.0 and prepared an exact bounded P0/P1 official-source-only $0/read-only proposed pass, custody approval boundary and residual decision options. No new source retrieval; owner authorization required before the next source pass. 7.2 remains open/not sealed. |
+
 ## New report — 2026-12-07 (Session 303)
 | Report | Agent / task | Summary |
 |---|---|---|
