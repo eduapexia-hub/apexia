@@ -1,3 +1,17 @@
+## Session 311 — B2G-7.2 owner-qualified seal; B2G-7.3 controlled start (2026-12-07)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| B2G-7.2 owner acceptance | PASS — explicit owner approval | D-B2G-026; Session 311 report |
+| Independent review for 7.2 | EXCEPTION ACCEPTED — NOT PERFORMED | Exception applies to 7.2 only; no independent sign-off claimed |
+| Source-byte custody | PARTIAL / OPEN | Original bytes not retained for outstanding observations; no hash/size/MIME inference |
+| Detailed syllabus extraction | PARTIAL / OPEN | Limited extracts only; no complete syllabus coverage claim |
+| Recruitment-cycle / syllabus denominators | NOT FROZEN | Candidate/family/lead inventories are not complete denominators |
+| Candidate associations | PROVISIONAL / NOT ADJUDICATED | Crosswalks retained unchanged |
+| B4C-066 / B4C-067 overlap | UNRESOLVED / PROVISIONAL | Three distinct court cycles retained |
+| B2G-7.2 overall | **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** | Controlled scope exit; six qualifications carried forward |
+| B2G-7.3 | **STARTED — SCOPE / CONTRACT DESIGN ONLY** | Repository-only canonical hierarchy/schema design; no implementation authority |
+
 ## Senior Session 295 — B2G-7.1 consolidated exit assessment (2026-12-07)
 
 | Gate | Verdict |
