@@ -1,3 +1,7 @@
+### Session 312 — B2G-7.3 field-to-evidence mapping and fixture review
+
+Published `docs/b2g/B2G-7.3_FIELD_TO_EVIDENCE_MAPPING_SESSION312_2026-12-07.md` and `docs/project-control/session-reports/SESSION-2026-12-07-312-senior-B2G7-3-field-evidence-mapping-and-fixture-review.md`. Completed proposed-field evidence mapping and static repository snapshot reconciliation (35 families; 268 authorities; 348 posts; 145 family exam-post; 59 legacy exam-authority; zero Jobs cycles/role edges; 30 Life Engine rules / 8 cycle IDs; 8 windows / 4 cycle IDs, all four matching rule IDs; 35 syllabus rows with zero topic corpus entries). Reviewed 24 fixture expectations for design consistency only; no executable tests run. No canonical/schema/DB/app/runtime/generated-output mutation. Next: repository-wide consumer/output compatibility matrix, executable offline fixtures, reversible adapter/rollback, independent review.
+
 ### Session 311 addendum — B2G-7.3 logical schema draft
 
 Published `docs/b2g/B2G-7.3_LOGICAL_SCHEMA_AND_FIELD_DICTIONARY_DRAFT_SESSION311_2026-12-07.md`, a storage-neutral proposal covering cycle identity, cycle-specific post routes, typed stage/paper/subject/topic hierarchy, node revisions, evidence spans and explicit Life Engine crosswalk, with 24 adversarial fixtures. Recommendations only; no IDs/cardinalities/storage technology frozen. No tests run or canonical/runtime changes. Next: field-to-evidence mapping, fixture and compatibility validation, independent review.
