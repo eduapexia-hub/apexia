@@ -1,3 +1,7 @@
+## B2G-7.3 — internal syllabus-map consumer discovery (Session 312, 2026-12-07)
+
+Expanded the consumer inventory to include Supabase `public.syllabus_map`, `SyllabusMapEditor`, `gen-syllabus-map.mjs`, `lib/syllabus-export.json`, `lib/examPaths.ts` and generated draft SQL seed. The committed export is provisional fallback; generated seed contains 6,015 draft/provisional rows across 43 slugs and 6 profiles; only 7 exact slug overlaps with 35 Jobs family slugs. No live Supabase access or mutation. Logical design now separates official SyllabusNode, internal StudyRequirementMap and Life Engine eligibility/window models.
+
 ## B2G-7.3 — field-to-evidence mapping and fixture review (Session 312, 2026-12-07)
 
 Published `docs/b2g/B2G-7.3_FIELD_TO_EVIDENCE_MAPPING_SESSION312_2026-12-07.md` and Session 312 report. Static snapshot reconciliation confirms the current Jobs cycle arrays are empty while Life Engine has 8 rule-cycle IDs and 4 matching window-cycle IDs; this is internal Life Engine agreement only, not a Jobs crosswalk. 35 syllabus completeness rows have zero topic corpus entries. All 24 fixture expectations received design-level consistency review; no executable tests were run. Next: repository-wide consumer/output compatibility matrix, executable offline fixtures, reversible adapter/rollback plan and independent review. 7.3 remains IN PROGRESS; no canonical mutation.
