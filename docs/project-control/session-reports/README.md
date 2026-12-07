@@ -1,3 +1,8 @@
+## New report — 2026-12-07 (Session 305)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-305-senior-B2G7-2-approved-residual-official-source-pass.md](SESSION-2026-12-07-305-senior-B2G7-2-approved-residual-official-source-pass.md) | Sole Senior — owner-approved B2G-7.2 residual official-source pass | Assesses exact 12 P0/P1 targets. Extracts page-located schemes for four Purba Medinipur posts and two City Civil Court posts; WBSSC Special Educator selection scheme and P&RD Secretary GP bulletin content with host-control qualification. Other issuer source/syllabus gaps remain open; no bytes retained/hash, denominator freeze, canonical changes or 7.2 seal. |
+
 ## New report — 2026-12-07 (Session 304)
 | Report | Agent / task | Summary |
 |---|---|---|
