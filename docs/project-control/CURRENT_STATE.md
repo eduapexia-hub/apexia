@@ -1,3 +1,7 @@
+## Session 312 addendum — route/cycle cardinality review (2026-12-07)
+
+30 Phase 1.5 cycles reference 26 routes; four routes have multiple cycles over time. A shared general WBPSC index URL covers seven different advertisements across seven routes and does not prove one common recruitment event. Hooghly DRP July/October 2025 records remain separate; October references July but no legal supersession is established. Senior recommendation: one route per route-scoped Cycle, multiple cycles per Route, optional RecruitmentEvent group only with exact notice evidence. See B2G-7.3_PHASE15_CANDIDATE_REGISTRY_RECONCILIATION_SESSION312_2026-12-07.md.
+
 ## Session 312 addendum — Phase 1.5 editorial artifact parity gap (2026-12-07)
 
 The committed public blueprint, Phase 1.5 canonical editorial blueprint and learning-engine topic index share identical ordered IDs: 260 topics / 2,306 unique sub-concepts. Separate Wave 3 Part 3 candidate tests/seal verification report 260 / 2,081 for bundle `ae57...`; the 225-record difference is unresolved and no hash match proves it is the same committed artifact. Candidate release gate NOT_READY. See `docs/b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md`. No blueprint/index mutation.
