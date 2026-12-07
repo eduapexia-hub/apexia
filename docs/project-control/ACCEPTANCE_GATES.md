@@ -1582,3 +1582,38 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Design review only; no denominator freeze or canonical mutation |
 
 No schema, canonical data, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR #15 lifecycle action occurred in Session 313.
+## Session 314 — B2G-7.3 owner-approved design gate (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Route-specific Cycle + optional evidence-backed RecruitmentEvent | OWNER-APPROVED WORKING DESIGN | Owner approved exact direction; not schema freeze |
+| Cycle identity vs legacy uniqueness key | DESIGN RULE DEFINED | `routeId|year|sourceId` is not canonical identity |
+| Source artifact/version/locator/evidence span | DESIGN DRAFT PUBLISHED | No implementation or source custody change |
+| Role-labelled, scope-aware source links | DESIGN DRAFT PUBLISHED | Existing singular sourceId retained for compatibility |
+| OfficialItem evidence/verification/extraction/disposition | DESIGN DRAFT PUBLISHED | 231 unresolved candidate items remain |
+| Variable-depth source parentage | DESIGN DRAFT PUBLISHED | Synthetic intermediate nodes prohibited |
+| Namespace-qualified crosswalks | DESIGN RULE DEFINED | No automatic Jobs/Life Engine/Phase1.5/StudyMap joins |
+| Reversible additive adapter/read-model and rollback | DESIGN PROPOSAL PUBLISHED | No adapter or migration implemented |
+| Synthetic A01–A30 vectors | PUBLISHED — NOT EXECUTED | Machine-readable test specification only |
+| Repository-wide consumer/generated-output inventory | OPEN | Named inventory is bounded, not exhaustive |
+| Independent review | OUTSTANDING | 7.2 exception does not carry forward |
+| B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Remaining compatibility, executable QA and independent review gates open |
+
+No canonical data, schema, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR lifecycle action occurred in Session 314.
+## Session 315 — B2G-7.3 consumer compatibility gate (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Repository tree path enumeration | COMPLETE WITH QUALIFICATIONS | 3,442 blob paths; relevant paths filtered |
+| Principal Jobs consumers inspected | COMPLETE WITH QUALIFICATIONS | Build, cycle contract, feeds, CSV, search and legacy family data |
+| Life Engine separation inspected | COMPLETE WITH QUALIFICATIONS | Rules/windows remain independent; no crosswalk |
+| Supabase StudyRequirementMap consumers inspected | COMPLETE WITH QUALIFICATIONS | Editor/generator/export/fallback; no live DB query |
+| Editorial learning consumers inspected | COMPLETE WITH QUALIFICATIONS | Exam seed, exam detail, syllabus prototype and topic index |
+| Phase 1.5 validator/test hazards inspected | COMPLETE WITH QUALIFICATIONS | Candidate validator read; candidate test script hard-coded paths |
+| Exhaustive source-content search | OPEN | Tree/path inventory is not complete code search |
+| Generated-output parity/consumer map | OPEN | No generators or builds run |
+| Isolated offline fixture harness | NOT BUILT | A01–A30 remain specifications only |
+| Independent review | OUTSTANDING | Mandatory for 7.3 |
+| B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Compatibility and QA gates remain open |
+
+No tests, build, generator, network, DB, canonical mutation, deployment, billing or merge action occurred in Session 315.

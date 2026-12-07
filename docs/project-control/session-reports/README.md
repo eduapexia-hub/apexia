@@ -1261,3 +1261,13 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 ### Session 313 post-publication integration status
 
 A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduapexia-hub/apexia/pull/16), base `senior/b2g-1-data-foundation-2026-12-01`, head `senior/b2g73-adversarial-review-2026-12-07`. It is OPEN / DRAFT / UNMERGED. PR #15 remains OPEN / DRAFT / UNMERGED and advanced after the isolated branch was forked; GitHub currently reports PR #16 `mergeable=false`. Do not merge. Refresh/rebase the documentation branch against the latest PR #15 head and recheck conflicts before any integration. No PR #15 files or lifecycle state were changed by Session 313.
+## New report — 2026-12-07 (Session 314)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md](SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md) | Sole Senior — incorporate owner-approved B2G-7.3 identity architecture and define provenance/normalization contract | Records approved route-specific Cycles with optional evidence-backed RecruitmentEvent grouping; confirms Phase 1.5 validator uniqueness-key gap; specifies source-role links, OfficialItem state separation, variable-depth hierarchy, namespace crosswalks and reversible adapter direction. Adds 30 synthetic vectors, not executed. No schema freeze, implementation or canonical mutation. |
+## New report — 2026-12-07 (Session 315)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md](SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md) | Sole Senior — bounded B2G-7.3 consumer compatibility inventory | Enumerates 3,442 repository blob paths and inspects principal Jobs, Life Engine, Supabase syllabus-map, editorial learning and Phase 1.5 consumers. Documents destructive/network/DB side-effect hazards; no tests or generators executed. Exhaustive search and generated-output parity remain open. |
