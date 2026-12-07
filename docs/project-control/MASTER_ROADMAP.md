@@ -1,3 +1,7 @@
+## B2G-7.3 — consolidated hierarchy model draft (Session 312, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_CONSOLIDATED_HIERARCHY_MODEL_DRAFT_SESSION312_2026-12-07.md`. Preferred design direction: reconcile/reuse Phase 1.5 candidate registry, not a competing hierarchy; keep official source evidence, learning taxonomy, Supabase StudyRequirementMap, editorial blueprint, Life Engine rules/windows and Jobs family catalogue distinct. Multi-route notice cardinality remains open. Bounded static integrity subset against candidate registry found no duplicate IDs, broken primary references, route authority/family mismatches, officialItem stage/scheme cycle mismatches or duplicate route-cycle/scheme keys. This is not full engine validation. Next: resolve cycle/route event semantics, build executable fixtures, compatibility/rollback plan and independent review.
+
 ## B2G-7.3 — Phase 1.5 candidate registry reconciliation (Session 312, 2026-12-07)
 
 Discovered the existing Phase 1.5 candidate registry; reconciled its entity groups, counts and fail-closed release status against the Session 311 schema proposal. The 2026-11-06 registry is open/incomplete, not canonical. 30 cycles, 41 stages, 23 review-required scheme versions, 257 official items (231 unresolved), 142 provisional mappings, 38 provisional lesson mappings and 0 review decisions. Official export remains 0 publishable / 142 blocked. Next: consolidate one candidate model and resolve cycle↔route cardinality; no parallel registry.
