@@ -1600,3 +1600,20 @@ No schema, canonical data, DB, app/runtime, generated output, tests, Actions, de
 | B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Remaining compatibility, executable QA and independent review gates open |
 
 No canonical data, schema, DB, app/runtime, generated output, tests, Actions, deployment, billing or PR lifecycle action occurred in Session 314.
+## Session 315 — B2G-7.3 consumer compatibility gate (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Repository tree path enumeration | COMPLETE WITH QUALIFICATIONS | 3,442 blob paths; relevant paths filtered |
+| Principal Jobs consumers inspected | COMPLETE WITH QUALIFICATIONS | Build, cycle contract, feeds, CSV, search and legacy family data |
+| Life Engine separation inspected | COMPLETE WITH QUALIFICATIONS | Rules/windows remain independent; no crosswalk |
+| Supabase StudyRequirementMap consumers inspected | COMPLETE WITH QUALIFICATIONS | Editor/generator/export/fallback; no live DB query |
+| Editorial learning consumers inspected | COMPLETE WITH QUALIFICATIONS | Exam seed, exam detail, syllabus prototype and topic index |
+| Phase 1.5 validator/test hazards inspected | COMPLETE WITH QUALIFICATIONS | Candidate validator read; candidate test script hard-coded paths |
+| Exhaustive source-content search | OPEN | Tree/path inventory is not complete code search |
+| Generated-output parity/consumer map | OPEN | No generators or builds run |
+| Isolated offline fixture harness | NOT BUILT | A01–A30 remain specifications only |
+| Independent review | OUTSTANDING | Mandatory for 7.3 |
+| B2G-7.3 seal / schema freeze | NOT ELIGIBLE | Compatibility and QA gates remain open |
+
+No tests, build, generator, network, DB, canonical mutation, deployment, billing or merge action occurred in Session 315.
