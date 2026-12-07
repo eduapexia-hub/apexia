@@ -791,3 +791,10 @@ Next sequence within 7.3: resolve identity/cardinality/source-link decisions; bu
 ### Session 313 post-publication integration status
 
 A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduapexia-hub/apexia/pull/16), base `senior/b2g-1-data-foundation-2026-12-01`, head `senior/b2g73-adversarial-review-2026-12-07`. It is OPEN / DRAFT / UNMERGED. PR #15 remains OPEN / DRAFT / UNMERGED and advanced after the isolated branch was forked; GitHub currently reports PR #16 `mergeable=false`. Do not merge. Refresh/rebase the documentation branch against the latest PR #15 head and recheck conflicts before any integration. No PR #15 files or lifecycle state were changed by Session 313.
+## B2G-7.3 — Session 314 owner-approved design checkpoint (2026-12-07)
+
+Owner approved route-specific RecruitmentCycles with optional shared RecruitmentEvent grouping only where an exact common originating advertisement/notification is evidenced. Approval is working architecture direction only; schema freeze, implementation and canonical mutation remain unauthorized.
+
+Session 314 published the identity/provenance contract addendum and 30 synthetic A01–A30 machine-readable test vectors. Exact Phase 1.5 validator inspection confirms existing `routeId|year|sourceId` uniqueness is insufficient as canonical identity; source-index reuse cannot group cycles. SourceArtifact/Version/Locator/EvidenceSpan, role/scope evidence links, OfficialItem state axes, variable-depth parentage and namespace-qualified crosswalks are specified as design recommendations. Reversible additive adapter/read-model and rollback approach is documented.
+
+**Next:** repository-wide consumer/generated-output inventory; consumer-by-consumer compatibility matrix; define isolated offline fixture harness and separately authorize/run it; prepare independent-review packet. B2G-7.3 remains IN PROGRESS. No schema freeze, implementation, denominator freeze or canonical data mutation. 7.4 remains gated on 7.3 exit.
