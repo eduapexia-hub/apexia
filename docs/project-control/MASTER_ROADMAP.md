@@ -1,3 +1,7 @@
+## B2G-7.3 — consumer inventory and sequence reconciliation (Session 311, 2026-12-07)
+
+Published `docs/b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md` and expanded the 7.3 draft. Confirmed controlling order 7.2 extraction → 7.3 canonical hierarchy → 7.4 coverage denominator; corrected the inconsistent short sequence summary in the 2026-12-06 blueprint. Main design constraint: the Jobs additive cycle arrays are empty, whereas Life Engine rules/windows have separate cycle IDs and semantics; no ID namespace/population equivalence is assumed. The legacy Next.js syllabus seed remains editorial and separate. Next: resolve schema design questions and complete repository-wide consumer search. No implementation or canonical mutation.
+
 ## B2G-7.3 — initial hierarchy/normalization contract draft (Session 311, 2026-12-07)
 
 Published `docs/b2g/B2G-7.3_CANONICAL_HIERARCHY_AND_NORMALIZATION_CONTRACT_DRAFT_2026-12-07.md` after read-only inspection of current family records and relation arrays. The draft proposes family → cycle → post/route → stage → paper/component → subject → topic → subtopic, source provenance, separate official/editorial labels, stable identity, version/supersession and validation. Current `exams.json` remains family-like/free-text; `relations.json` cycle arrays remain empty. No IDs/cardinalities are frozen and no canonical mutation is authorized. Next: full consumer and relationship inventory plus compatibility mapping.
