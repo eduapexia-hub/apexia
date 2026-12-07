@@ -1,3 +1,14 @@
+## Senior Session 306 — B2G-7.2 semantic review and locator correction (2026-12-07)
+
+- Read Library master v2.0, archive index, current state, Session 305 report, Session 304 decision packet and Session 303 crosswalk/report. Verified live development branch `senior/b2g-1-data-foundation-2026-12-01` at starting HEAD `a416e7967b7c4500433e2569b61f43025cbcf54b` by branch comparison; PR #15 remains OPEN / DRAFT / UNMERGED.
+- Semantic review found exactly two bad host strings in the Session 305 extraction CSV: PURBA-02 and PURBA-04 used `.gov.cn`; canonical issuer PDF is on `.gov.in`. The correct PDF opens and identifies Purba Medinipur Employment Notification 01/DRC dated 30-01-2025; the mistyped URL fails. Corrected only these two source_url cells.
+- Reconciled NP-11/12 against Session 303 provisional crosswalk. B4C-066/067 overlap remains provisional; maintain Bankura, Purba Medinipur and City Civil as distinct cycles and do not double-count or adjudicate candidate mappings.
+- Rechecked extract limitations: WBSSC Special Educator is selection scheme only and host control unverified; P&RD bulletin content extracted but Blob host control unverified; City Civil PDF could not be independently re-opened by current reader, so prior Session 305 page inspection is retained with qualification. No bytes/hash/custody claim.
+- Quote-aware CSV QA on corrected extract: 9 total rows, 8 columns each, no malformed quoting; four Purba rows use the same canonical `.gov.in` host. No automated repository tests, source authenticity hashing, independent review or candidate adjudication.
+- Updated only the extraction CSV locator cells plus project-control/session archive records. No canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/production changes. 7.2 remains IN PROGRESS / NOT SEALED; denominator NOT FROZEN; independent review OUTSTANDING.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-306-senior-B2G7-2-semantic-review-and-locator-correction.md.
+
+## Senior Session 305 — approved B2G-7.2 residual official-source pass (2026-12-07)
 ## Senior Session 305 — approved B2G-7.2 residual official-source pass (2026-12-07)
 
 - Owner approved the exact Session 304 bounded P0/P1 official-source-only manual $0/read-only pass. Read Library ApexjobmasterGPT.md v2.0 and Session 304 packet/report; verified development branch exists; no local checkout or test result claimed.
