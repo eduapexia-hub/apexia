@@ -1,3 +1,8 @@
+## New B2G-7.3 inventory — 2026-12-07 (Session 311)
+| Document | Scope | Summary |
+|---|---|---|
+| [B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md](../../b2g/B2G-7.3_EXISTING_HIERARCHY_CONSUMER_INVENTORY_SESSION311_2026-12-07.md) | Read-only hierarchy/consumer inventory | Maps Jobs canonical data, Jobs generator/search/shelf consumers, Life Engine cycle/rule/window/coverage structures, legacy editorial exam seed, current contracts/tests and design questions. Corrects blueprint sequence-summary numbering to 7.2 extraction → 7.3 hierarchy → 7.4 coverage. |
+
 ## New report — 2026-12-07 (Session 311)
 | Report | Agent / task | Summary |
 |---|---|---|
