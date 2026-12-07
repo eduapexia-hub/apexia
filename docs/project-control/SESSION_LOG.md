@@ -1,3 +1,12 @@
+## Senior Session 304 — B2G-7.2 residual owner decision packet (2026-12-07)
+
+- Recovered and followed Library ApexJobMasterGPT.md v2.0 senior governance; continued from verified Session 303 branch HEAD 004dbe104760cc05582bc84318092623254ecb9c.
+- Prepared bounded P0/P1 official-source-only $0/read-only proposed next pass and owner choices in docs/b2g/B2G-7.2_OWNER_DECISION_PACKET_RESIDUAL_SOURCE_ACQUISITION_2026-12-07.md. It separates inspection/extraction from source-byte custody and states stop conditions, evidence requirements and no canonical/production changes.
+- No new web/source retrieval or download, no canonical data/schema/overlay/app/DB/runtime/Actions/secrets/deployment/billing/merge/PR lifecycle change. No denominator freeze or 7.2 seal.
+- B2G-7.2 remains IN PROGRESS / NOT SEALED; source custody and detailed syllabus extraction PARTIAL/OPEN; denominator NOT FROZEN; independent review OUTSTANDING. B2G-7.1 owner-sealed with qualifications; B2-F G-11 deferred; M5 not accepted; M6 gated; PR #15 open/draft/unmerged.
+- Owner decision is now required to authorize bounded official-source pass, decline and pursue qualified residual acceptance, or narrow targets.
+- Report: docs/project-control/session-reports/SESSION-2026-12-07-304-senior-B2G7-2-residual-owner-decision-packet.md.
+
 ## Senior Session 303 — B2G-7.2 NP / 17-group / 69-candidate reconciliation (2026-12-07)
 
 - Re-fetched and reconciled NP-01..12 register (12 rows), ACQ-01..17 register (17 rows), 69-row source/cycle/syllabus matrix and 88-row custody manifest; parsed CSV structure and checked unique IDs.
