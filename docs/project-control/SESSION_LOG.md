@@ -2135,3 +2135,10 @@ A documentation-only follow-on PR was opened: [PR #16](https://github.com/eduape
 - Defined role/scope source links, artifact/version/locator/evidence-span separation, OfficialItem state axes, variable-depth hierarchy, namespace-qualified crosswalks and reversible additive adapter/rollback direction.
 - No canonical JSON/CSV, Phase 1.5 registry/validator, SQL/Supabase, DB, app/runtime, generated output, executable tests, Actions, secrets, deployment, billing, source acquisition or merge.
 - B2G-7.3 remains IN PROGRESS; consumer compatibility inventory, isolated fixture execution, independent review and integration reconciliation remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+### Senior Session 315 — bounded consumer compatibility inventory
+
+- Enumerated 3,442 repository blob paths and inspected principal Jobs, Life Engine, Supabase syllabus-map, editorial learning and Phase 1.5 candidate consumers.
+- Published `docs/b2g/B2G-7.3_CONSUMER_COMPATIBILITY_AND_REVERSIBLE_ADAPTER_MATRIX_SESSION315_2026-12-07.md` and Session 315 report.
+- Confirmed Jobs build deletes/rebuilds generated `public/jobs`; syllabus-map generator performs a Supabase fetch and writes export/seed; SyllabusMapEditor has live DB write/publish; Phase 1.5 candidate-tests.mjs uses hard-coded `/home/user/` paths. None were run.
+- Bounded inventory only; exhaustive source-content search and generated-output parity remain open. No tests/build/generator/network/DB/canonical mutation.
+- Next: isolated temporary-root offline harness, projection parity/rollback checks and independent review.
