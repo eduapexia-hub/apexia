@@ -5,6 +5,7 @@ on:
     branches:
       - senior/b2g84-network-status-live-region-2026-12-08
       - senior/b2g84-admineditors-hardening-2026-12-08
+      - senior/b2g84-admineditors-audit-2026-12-08
     paths:
       - "app/**"
       - "components/**"
