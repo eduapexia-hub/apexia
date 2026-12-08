@@ -31,3 +31,37 @@ test("owner resources expose request failure and retry instead of silently hidin
   assert.match(db, /Owner-uploaded resources could not be reached/i);
   assert.match(db, /Retry resources/i);
 });
+
+test("live exam route distinguishes fetch failure from successful missing and retries same slug", () => {
+  const exam = source("../../app/exams/live/page.tsx");
+  assert.match(exam, /"missing" \| "error"/);
+  assert.match(exam, /fetchDbExam\(slug\).*catch/s);
+  assert.match(exam, /does not confirm the exam is missing or unpublished/i);
+  assert.match(exam, /\[slug, retry\]/);
+  assert.match(exam, /Retry this exam/i);
+});
+
+test("live test route distinguishes fetch failure from successful missing and retries slug lookup", () => {
+  const liveTest = source("../../app/tests/live/page.tsx");
+  assert.match(liveTest, /"missing" \| "error"/);
+  assert.match(liveTest, /fetchDbTests\(\).*catch/s);
+  assert.match(liveTest, /does not mean your requested test is unpublished or missing/i);
+  assert.match(liveTest, /\[slug, retry\]/);
+  assert.match(liveTest, /Retry this test/i);
+});
+
+test("syllabus prototype retry reuses existing selection/filter state", () => {
+  const syllabus = source("../../app/syllabus-prototype/page.tsx");
+  assert.match(syllabus, /\[retry\]/);
+  assert.match(syllabus, /Retry blueprint data/i);
+  assert.match(syllabus, /setPrimary\(1\)/);
+  assert.match(syllabus, /setLang\('en'\)/);
+  assert.match(syllabus, /setQuery\(''\)/);
+});
+
+test("blueprint inspector exposes retry for failed static data request", () => {
+  const inspector = source("../../components/BlueprintInspector.tsx");
+  assert.match(inspector, /\[retry\]/);
+  assert.match(inspector, /Retry blueprint data/i);
+  assert.match(inspector, /request failed; this does not mean the dataset is empty/i);
+});
