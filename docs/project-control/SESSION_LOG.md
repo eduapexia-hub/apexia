@@ -2370,3 +2370,8 @@ Verified private repo `eduapexia-hub/apexia`, PR #20 OPEN/DRAFT/UNMERGED and bra
 ## Senior Session 350 — B2G-8.3 dataset cache eligibility review (2026-12-08)
 
 Fetched all 13 public Jobs data files at PR #20 source head `2c7923afc1ab38b908c281ebf262f0b459f76a73`; parsed JSON structures/counts/nulls and inspected CSV projections. Notices/vacancies explicitly network-only; search index not admitted due mixed classes; remaining data not admitted pending generation/provenance/freshness/trust and runtime validation. Published Session 350 assessment/report. No code, data, cache writes, tests/build/Actions/browser/device/DB/auth/production/deployment/billing change. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: producer-chain and exact build-asset mapping.
+
+
+## Senior Session 351 — B2G-8.3 asset and producer-chain mapping (2026-12-08)
+
+Fetched nine static assets, search payloads, Life Engine sources/catalogue and exact generator source at PR #20 tree. All candidate assets/payloads remain NOT_ADMITTED; no trusted release-wide generation manifest or transfer/device budget proven. Identified Life Engine localStorage profile/attempt/milestone state (`apexia.life.profile.v1`) as NEVER CACHE. Generator raw/gzip report is build-only, not device measurement. Published mapping and report. No code/cache/DB/auth/secret/production/deployment/billing changes or tests/build/Actions/runtime run. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
