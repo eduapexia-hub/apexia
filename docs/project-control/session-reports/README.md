@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 339)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md](SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md) | Senior — H0–H6 and legacy parity completion | H0–H6 test gates pass with scope qualifications; H4 pinned legacy projection + 5/5 CSV parity pass; H5 rollback and H6 disposable-root/network-isolated tests pass. Actions run 48022165810, 74/74 tests. Exact-HEAD independent human review and owner acceptance remain outstanding; not sealed. |
+
 ## New report — 2026-12-08 (Session 338)
 
 | Report | Agent / task | Summary |
