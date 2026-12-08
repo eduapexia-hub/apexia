@@ -1,3 +1,9 @@
+### B2G-8.4 — Session 355 route-level audit addendum
+
+- 37/37 route entry files enumerated; nested child/form retry semantics remain OPEN.
+- /exams/live and /tests/live map request failure to missing/unpublished; /daily-quiz maps sampler rejection to empty questions; /practice copy suggests device cache/offline availability despite network-only SW; /resources lacks catch for published resource fetch; /syllabus-prototype has no retry.
+- See B2G-8.4 contract §9. Implementation must preserve route/input state and distinguish empty from unavailable.
+
 ### B2G-8.4 — Session 355 shared-component audit addendum
 
 - LiveBoard can fall back to SYSTEM_ITEMS after live DB/feed failure; UI must distinguish fallback/static data from live updates. Its 60-second sessionStorage value is not Cache Storage and is not an offline guarantee.
