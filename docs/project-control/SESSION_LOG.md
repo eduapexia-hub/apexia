@@ -1,3 +1,13 @@
+### Senior Session 339 — B2G-7.3 H0–H6 and H4 legacy parity (2026-12-08)
+
+- Added pinned Node/fixture/oracle preflight checks; H0/H1 PASS.
+- Added actual pinned legacy Jobs JSON pass-through and five static CSV byte-parity checks; H4 PASS, no-diff guard PASS.
+- Added temp-root atomic write, pre/post-commit failure injection and rollback; H5 PASS.
+- Added traversal/symlink rejection, input/output SHA-256 attestation, sentinel cleanup and Docker `--network=none` read-only test execution; H6 PASS with checkout/image pull-before-isolation qualification.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810` SUCCESS; 74/74 tests, 5/5 CSV.
+- Independent human exact-HEAD review and owner acceptance remain outstanding; no 7.3 seal.
+- Report: `session-reports/SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md`.
+
 ### Senior Session 338 — B2G-7.3 12 global invariants executed (2026-12-08)
 
 - Recovered canonical 12 assertions from Session 326 / oracle `globalAssertions`; corrected Session 337's incomplete lookup note.
