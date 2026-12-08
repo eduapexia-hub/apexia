@@ -2339,3 +2339,10 @@ B2G-8.5 remains IN PROGRESS / NOT SEALED. Execute the exact Session 356 checklis
 - **NETWORK-AND-LIFECYCLE — OPEN / NOT RUN:** airplane mode, origin/API failure while online, reconnect/retry/input preservation, storage pressure/clear-data/reinstall, push/deep-link, no-JS and service-worker update/multi-tab lifecycle.
 
 B2G-8.5 remains IN PROGRESS / NOT SEALED. Keep all manual items NOT RUN until reproducible evidence is recorded.
+
+
+## B2G-8.5 — Session 372 automated blocker resolved
+
+**AUTOMATED-BUILD: CLOSED / PASS** at exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`, Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS: 7/7 B2G-8.5, 28/28 network UX, 16/16 AdminEditors, TypeScript, production build, 1,300 pages, R18/gallery/editable reasoning 88/88 and snapshot manifest 10/10. Subsequent 11 commits to current PR head are documentation-only. This resolves automated source/build execution only.
+
+**Still OPEN / NOT RUN:** physical Android/browser installability/standalone launch; rendered portrait/landscape/200% zoom/safe-area; keyboard/focus/TalkBack/desktop screen reader; rendered contrast; airplane-mode/origin/API failure/reconnect; storage/clear-data/reinstall; push/deep-link/no-JS and service-worker multi-tab lifecycle. B2G-8.5 remains IN PROGRESS / NOT SEALED.
