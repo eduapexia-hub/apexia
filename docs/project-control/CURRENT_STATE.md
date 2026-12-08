@@ -1,3 +1,9 @@
+## Senior Session 343 — B2G-8.0 route sensitivity sample (2026-12-08)
+
+Continued the read-only PWA inventory by inspecting 11 representative route sources. Login imports Supabase and profile persistence; dashboard reads local profile/progress/history/follows/mistakes; admin uses OwnerGate plus local/session storage and dynamic editor/live-bridge components; desk redirects to admin; onboarding, notifications, exam, test, lesson, practice and syllabus routes mix static shells with client components or live/data fetches. Exact paths/SHAs and qualifications are in Session 343.
+
+The current service worker excludes /api, /admin and /auth only. /login, /dashboard, /desk and /onboarding are not explicitly excluded. This is a cache-eligibility concern, not proof private server responses are cached. Explicit route and response/data allowlisting is required before implementation. B2G-8.0 remains IN PROGRESS / PARTIAL SOURCE REVIEW / NOT SEALED; inspect remaining routes and child components, then define 8.1/8.2 contracts. No code/runtime/tests/build/device/deployment action.
+
 ## Senior Session 342 — B2G-8.0 first-pass PWA inventory (2026-12-08)
 
 B2G-7.3 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026; independent human review was WAIVED BY OWNER — NOT PERFORMED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
