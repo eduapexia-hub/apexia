@@ -1930,3 +1930,19 @@ No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACC
 | B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 349 report and path-class disposition document |
 
 PR #20 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No app, runtime, DB/Supabase, auth/RLS, secrets, production, deployment or billing changes.
+
+
+## Senior Session 350 — B2G-8.3 dataset cache eligibility (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 13 dataset source/schema inspection | COMPLETE WITH QUALIFICATIONS | JSON row/key/null counts and CSV source structure inspected |
+| Notices and vacancies offline cache | EXCLUDED | Current/live official notice, dates, deadline and status must remain network-only |
+| Search index cache admission | NOT_ADMITTED | Mixed entity classes; generation snapshot binding and freshness not established |
+| Other public dataset admission | NOT_ADMITTED | Provenance, version/freshness, trusted manifest, response validation and budgets open |
+| Generation/snapshot binding | OPEN | Producer chain and cross-file atomicity not proven |
+| Trust-root/authenticity | OPEN | Same-origin verifier limitation remains |
+| Browser/Android/offline/update/accessibility/performance | NOT RUN | No runtime evidence |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 350 report/assessment |
+
+B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; PR #20 OPEN/DRAFT/UNMERGED.
