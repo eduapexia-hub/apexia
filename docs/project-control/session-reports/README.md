@@ -1,3 +1,16 @@
+## New report — 2026-12-08 (Session 360)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md](SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md) | Sole Senior — B2G-8.4 request-state recovery and exact-head validation | Fixes escaped-apostrophe test and DbExamExtras null guard; pins daily quiz date across retries; distinguishes onboarding device-local save from account sync; 17/17 source-contract tests, TypeScript and production build pass at exact HEAD. B2G-8.4 remains not sealed pending nested form/state and manual validation gates. |
+
+## New reports — 2026-12-08 (Sessions 358–359)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md](SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md) | Sole Senior — B2G-8.4 exact-revision validation | Records first exact-commit CI workflow, nine focused source checks, TypeScript/build success and remaining full-contract blockers. Later branch commits supersede its 9-test count; Session 360 is current. |
+| [SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md](SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md) | Sole Senior — B2G-8.4 remaining request-state audit | Records shared component failure/empty ambiguity, helper error contracts, retry/input preservation and exact-head validation gaps that informed later implementation. |
+
 ## New report — 2026-12-08 (Session 357)
 
 | Report | Agent / task | Summary |
