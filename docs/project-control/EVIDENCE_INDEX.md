@@ -1,3 +1,14 @@
+## Session 339 — B2G-7.3 H0–H6 and H4 legacy parity evidence (2026-12-08)
+
+- Preflight: `tests/b2g73/pinned-preflight.test.mjs`; Node v22.23.5 and pinned fixture/oracle blob SHA-1 PASS.
+- Legacy compatibility: `tests/b2g73/legacy-compatibility.test.mjs`; six legacy JSON input blobs and five CSV output blobs pinned; 35 exam families, 268 authorities, 348 posts; exact adapter pass-through.
+- Static CSV: workflow runs `node app/jobs/_gen/static-csv.mjs --check`; authorities/exams/posts/notices/registers 5/5 byte-identical; `git diff --exit-code -- public/data/jobs` PASS.
+- Rollback: `tests/b2g73/disposable-harness.mjs`, `tests/b2g73/harness-safety.test.mjs`; pre/post-commit injected failure and rollback PASS.
+- Disposable root/network isolation: temp root, symlink/traversal rejection, SHA-256 attestation, sentinel cleanup; Docker `--network=none`, read-only root/workspace, tmpfs /tmp; namespace check only loopback and zero routes.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810`, 74/74 tests, final SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md`.
+- Remaining: independent human review of exact final HEAD and owner acceptance; no seal.
+
 ## Session 338 — B2G-7.3 12 global invariant execution (2026-12-08)
 
 - Global invariant suite: `tests/b2g73/global-invariants.test.mjs`; all 12 canonical oracle `globalAssertions` execute and pass.
