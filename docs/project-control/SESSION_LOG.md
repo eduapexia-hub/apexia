@@ -2384,3 +2384,13 @@ Fetched nine static assets, search payloads, Life Engine sources/catalogue and e
 - Proposed split disposition: safety interlock COMPLETE WITH QUALIFICATIONS; offline-cache product NOT COMPLETE; full B2G-8.3 NOT SEALED absent owner acceptance and feature gates.
 - No cache paths admitted, budget claimed, signing key/secret created, staging/commit/rollback implemented, or browser/device validation performed. No app/runtime/DB/auth/production/deployment/billing change.
 - PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Senior Session 353 — Owner acceptance of qualified safety disposition (2026-12-08)
+
+- Owner explicitly accepted Session 352 recommendation and split boundary.
+- Safety interlock/containment baseline CLOSED WITH QUALIFICATIONS; network-only worker and Cache Storage reads/writes disabled remain the posture.
+- Offline-cache product delivery NOT COMPLETE; B2G-8.3 overall feature milestone NOT SEALED / NOT ACCEPTED as offline-cache delivery.
+- No app/runtime/cache/DB/auth/secret/production/deployment/billing change, tests/build/Actions/browser/device validation, or PR merge performed.
+- All Session 352 feature gates remain open; separate scope approval required before cache feature implementation. See Session 353 owner acceptance report.
+- B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
