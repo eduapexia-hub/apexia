@@ -131,8 +131,8 @@ function LessonsEditor() {
   const [subs, setSubs] = useState<DbRow[]>([]); const [chas, setChas] = useState<DbRow[]>([]); const [less, setLess] = useState<DbRow[]>([]);
   const [subId, setSubId] = useState(""); const [chaId, setChaId] = useState("");
   const [sf, setSf] = useState<F>({}); const [cf, setCf] = useState<F>({});
-  const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false); const [lessonsLoaded, setLessonsLoaded] = useState(false);
-  const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [subjectLoadError, setSubjectLoadError] = useState(""); const [chapterLoadError, setChapterLoadError] = useState(""); const [lessonLoadError, setLessonLoadError] = useState(""); const [loaded, setLoaded] = useState(false); const [lessonsLoaded, setLessonsLoaded] = useState(false);
+  const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setSubjectLoadError(""); } else setSubjectLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void loadSubs(); }, [loadSubs]);
   useEffect(() => {
     let active = true;
@@ -140,10 +140,10 @@ function LessonsEditor() {
     if (!subId) return () => { active = false; };
     void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => {
       if (!active) return;
-      if (r.ok) { setChas(r.data ?? []); setLoadError(""); }
-      else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
+      if (r.ok) { setChas(r.data ?? []); setSubjectLoadError(""); }
+      else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
     }).catch((error) => {
-      if (active) setLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
+      if (active) setChapterLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
     });
     return () => { active = false; };
   }, [subId]);
@@ -153,17 +153,17 @@ function LessonsEditor() {
     setLess([]); setLessonsLoaded(false);
     void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => {
       if (!active) return;
-      if (r.ok) { setLess(r.data ?? []); setLoadError(""); }
-      else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
+      if (r.ok) { setLess(r.data ?? []); setSubjectLoadError(""); }
+      else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
       setLessonsLoaded(true);
     }).catch((error) => {
       if (!active) return;
-      setLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`);
+      setLessonLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`);
       setLessonsLoaded(true);
     });
     return () => { active = false; };
   }, [chaId]);
-  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
+  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
   const addSubjectAction = useActionLock();
   const addChapterAction = useActionLock();
   const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
@@ -180,7 +180,7 @@ function LessonsEditor() {
   return (
     <div className="card-gold mt-5 p-6">
       <h3 className="font-black text-[var(--color-cocoa)]">📚 Subjects → Chapters → Lessons</h3>
-      <LoadRetry message={loadError} onRetry={() => void retryLoad()} />
+      <LoadRetry message={[subjectLoadError, chapterLoadError, lessonLoadError].filter(Boolean).join(" ")} onRetry={() => void retryLoad()} />
       <div className="mt-3 grid gap-3 md:grid-cols-2">
         <Sel label="1 · Subject" v={subId} set={setSubId} options={[["", "— choose subject —"], ...subs.map((x) => [String(x.id), `${String(x.icon ?? "📘")} ${String(x.name_en)}`] as [string, string])]} />
         <Sel label="2 · Chapter" v={chaId} set={setChaId} options={[["", subId ? "— choose chapter —" : "pick a subject first"], ...chas.map((x) => [String(x.id), String(x.title_en)] as [string, string])]} />
@@ -190,7 +190,7 @@ function LessonsEditor() {
         <Txt label="New chapter slug" f={cf} k="slug" set={setCf} ph="percentage" /><Txt label="New chapter title" f={cf} k="title_en" set={setCf} /><div className="flex items-end md:col-span-2"><button onClick={() => void addChapterAction.run(addChapter)} disabled={addChapterAction.busy} className="btn-cream !min-h-[44px] w-full">➕ Add Chapter to selected Subject</button></div>
       </div>
       <div className="mt-4 space-y-1.5 max-h-[260px] overflow-auto pr-1">{less.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${r.is_free === false ? "🔒 Premium" : "FREE"} · ${String(r.mins ?? 10)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("lessons", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); const l = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (l.ok) setLess(l.data ?? []); }} />)}</div>
-      <EmptyNotice empty={lessonsLoaded && less.length === 0 && !loadError && Boolean(chaId)} label="lessons in this chapter" />
+      <EmptyNotice empty={lessonsLoaded && less.length === 0 && !lessonLoadError && Boolean(chaId)} label="lessons in this chapter" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <Txt label="Lesson slug *" f={f} k="slug" set={setF} /><Txt label="Title (English) *" f={f} k="title_en" set={setF} />
         <Txt label="শিরোনাম (Bengali)" f={f} k="title_bn" set={setF} /><Txt label="शीर्षक (Hindi)" f={f} k="title_hi" set={setF} />
