@@ -284,3 +284,11 @@ test("service-worker registration and update failures are visible and retryable 
   assert.match(pwa, /role="region" aria-label="Apexia update ready"/);
   assert.doesNotMatch(pwa, /skipWaiting|clients\.claim/);
 });
+
+test("exam mock route distinguishes shard failure from an empty blueprint and retries", () => {
+  const exam = source("../../app/tests/exam/page.tsx");
+  assert.match(exam, /const \{ pool, error, loading, retry \} = useShardPool/);
+  assert.match(exam, /if \(error\)/);
+  assert.match(exam, /does not mean the exam paper is empty/i);
+  assert.match(exam, /Retry exam question-bank load/i);
+});
