@@ -14,6 +14,8 @@ export default function LearnJourney({ items }: { items: JourneyItem[] }) {
   const [last, setLast] = useState<string | null>(null);
   const [lookup, setLookup] = useState<LookupItem[]>([]);
   const [lookupError, setLookupError] = useState(false);
+  const [lookupBusy, setLookupBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
   const [counts, setCounts] = useState<Record<string, number>>({});
 
   useEffect(() => {
@@ -25,16 +27,23 @@ export default function LearnJourney({ items }: { items: JourneyItem[] }) {
     for (const a of all) { map[a.key] = a.state; c[a.state] = (c[a.state] ?? 0) + 1; }
     setStates(map); setCounts(c); setLast(recent); setReady(true);
     if (all.length || recent) {
+      setLookupError(false);
+      setLookupBusy(true);
       fetch("/learn-journey-index.json")
         .then((r) => { if (!r.ok) throw new Error("Lookup unavailable"); return r.json(); })
         .then((data: unknown) => {
           if (!Array.isArray(data) || !data.every((i) => i && typeof i.key === "string" && typeof i.href === "string" && i.href.startsWith("/learn/") && typeof i.title === "string" && typeof i.subject === "string")) throw new Error("Invalid lookup");
           if (active) setLookup(data as LookupItem[]);
         })
-        .catch(() => { if (active) setLookupError(true); });
+        .catch(() => { if (active) setLookupError(true); })
+        .finally(() => { if (active) setLookupBusy(false); });
+    } else {
+      setLookupError(false);
+      setLookupBusy(false);
+      setLookup([]);
     }
     return () => { active = false; };
-  }, [items]);
+  }, [items, retry]);
 
   if (!ready) return null;
   const available: LookupItem[] = lookup.length ? lookup : items;
@@ -78,7 +87,8 @@ export default function LearnJourney({ items }: { items: JourneyItem[] }) {
           </div>
         </div>
       )}
-      {lookupError && <p className="mt-3 text-[.85rem] font-medium" role="status">The full lesson lookup is unavailable right now, so some continue or revision links may be missing. Your saved progress has not been removed. Try again when connected.</p>}
+      {lookupBusy && <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Checking the full lesson lookup…</p>}
+      {lookupError && <div className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>The full lesson lookup is unavailable right now, so some continue or revision links may be missing. Your saved progress has not been removed.</p><button type="button" disabled={lookupBusy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{lookupBusy ? "Retrying…" : "Retry lesson lookup"}</button></div>}
     </section>
   );
 }
