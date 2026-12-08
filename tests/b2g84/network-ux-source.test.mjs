@@ -169,3 +169,20 @@ test("daily quiz keeps its original IST date key for retries across midnight", (
   assert.ok(retryEffect, "retry must re-fetch the sampler");
   assert.doesNotMatch(retryEffect[1], /new Date\(|dayKey\s*=/, "retry must not recalculate the date key");
 });
+
+test("push heartbeat and subscription failures stay operation-specific and retryable", () => {
+  const push = source("../../components/PushSetup.tsx");
+  assert.match(push, /if \(!response\.ok\) throw new Error\("Push service request failed"\)/);
+  assert.match(push, /mode: "heartbeat"/);
+  assert.match(push, /setHeartbeatIssue\(true\)/);
+  assert.match(push, /Retry alert check/i);
+  assert.match(push, /mode: "subscribe"/);
+  assert.match(push, /getSubscription\(\)/);
+  assert.match(push, /existing \?\? await reg\.pushManager\.subscribe/);
+  assert.match(push, /Retry setup/i);
+  assert.match(push, /page connectivity is separate from this alert-service result/i);
+  assert.match(push, /disabled=\{busy\}/);
+  assert.match(push, /if \(busy\) return/);
+  assert.match(push, /role="alert"/);
+  assert.doesNotMatch(push, /\.catch\(\(\) => \{\}\)/);
+});
