@@ -1592,3 +1592,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md](SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md) | Sole Senior — B2G-8.4 TestsEditor attached-question request ordering | Separates attached-question errors from editor-list errors and prevents stale test-question reads from overwriting a newly selected test. Adds source-contract coverage; exact-candidate Actions validation pending. Runtime/browser/API, durable cleanup, native-language and 8.5/8.6 gates remain open; 8.4 not sealed. |
+
+## New report — 2026-12-09 (Session 371)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md](SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md) | Sole Senior — B2G-8.5 install prompt responsive/accessibility remediation | Install prompt now wraps within viewport, respects bottom safe-area, uses 44px controls and accessible group/name. Six focused source checks added and registered; exact Actions/runtime/device execution not returned. 8.5 remains IN PROGRESS / NOT SEALED. |
