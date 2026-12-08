@@ -273,3 +273,14 @@ test("admin question-bank count reports unavailable and offers a same-operation 
   assert.match(admin, /count is unavailable, not zero/i);
   assert.match(admin, /Retry question-bank count/i);
 });
+
+test("service-worker registration and update failures are visible and retryable without forced activation", () => {
+  const pwa = source("../../components/PwaSetup.tsx");
+  assert.match(pwa, /setRegistrationError\(true\)/);
+  assert.match(pwa, /Retry update check/i);
+  assert.match(pwa, /await reg\.update\(\)/);
+  assert.match(pwa, /updateRef\.current\) return/);
+  assert.match(pwa, /service-worker update/);
+  assert.match(pwa, /role="region" aria-label="Apexia update ready"/);
+  assert.doesNotMatch(pwa, /skipWaiting|clients\.claim/);
+});
