@@ -2443,3 +2443,12 @@ Published the device/installability/accessibility checklist and source-level pre
 - Session report: `session-reports/SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md`. Contract updated with exact scope and open gates.
 - No service-worker/cache, persistence, DB/auth, secrets, billing, Cloudflare control, production or deployment changes.
 - Next: exact-head diff review and run narrow test command; then address live exam/test route error distinction, syllabus retry and remaining shared-component/form preservation audit.
+
+
+### Session 357 continuation — live routes and blueprint retries (2026-12-08)
+
+- Added distinct network request failure vs successful missing lookup states and manual same-slug retry to `app/exams/live/page.tsx` and `app/tests/live/page.tsx`.
+- Added retry on static blueprint data failure in `app/syllabus-prototype/page.tsx`; existing language, primary/target, segment and search state remain unreset.
+- Added failure/retry state to `components/BlueprintInspector.tsx`.
+- Expanded `tests/b2g84/network-ux-source.test.mjs` from four to eight static source-contract checks.
+- Tests remain NOT RUN. No build, CI, browser/device, accessibility or runtime validation. B2G-8.4 in progress/not sealed.
