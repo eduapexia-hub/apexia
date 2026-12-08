@@ -1,3 +1,19 @@
+## B2G-7.3 — Session 327 initial implementation follow-up (2026-12-08)
+
+**Owner approval:** received for isolated adapter/harness, synthetic A01–A30 execution, namespace/provenance/semantic validation, legacy parity, failure injection and rollback only. Explicitly excluded: production schema freeze, canonical mutation, DB/Supabase migration, consumer switch, deployment, billing/paid services.
+
+- **INITIAL-ADAPTER:** test-only pure reference adapter now exists, but only implements a partial contract. No production use.
+- **EXECUTION:** Node suite and semantic fixtures NOT RUN in this session; no runtime attestation.
+- **ORACLE-PREDICATES:** 97 per-case assertions and 12 global invariants not yet fully translated to executable checks.
+- **H3:** namespace/provenance/hierarchy validation PARTIAL / NOT RUN.
+- **H4:** pinned legacy output baseline and parity NOT RUN.
+- **H5:** failure injection/rollback NOT IMPLEMENTED / NOT RUN.
+- **H6:** temp-root containment, hash attestation and cleanup NOT IMPLEMENTED / NOT RUN.
+- **NETWORK-ISOLATION:** OS-level hard isolation NOT PROVEN; code-level purity is not sandbox proof.
+- **IMPLEMENTATION-REVIEW:** exact-HEAD review of adapter/harness not yet recorded.
+
+Session 327 report records PASS (source inspection only), CONDITIONAL, FAIL (none observed; no execution), and NOT VERIFIED separately. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — Session 324 adversarial review corrections (2026-12-08)
 
 **Status: OPEN / BLOCKING H2 and implementation.** AI review verdict CONDITIONAL; formal human independent review remains outstanding.
