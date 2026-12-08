@@ -157,7 +157,12 @@ export function evaluateB2G73Fixture(input, options = {}) {
     officialCompulsoryClaim: false,
     officialCoverageClaim: false,
     editorialLessonMappings: clone(input.lessonMappings ?? []),
+    lessonMappings: clone(input.lessonMappings ?? []),
+    translations: clone((input.lessonMappings ?? []).filter(x => x.displayTranslation !== undefined).map(x => ({mappingId:x.id,officialItemId:x.officialItemId ?? null,displayTranslation:x.displayTranslation,translationLanguage:x.translationLanguage,classification:x.classification}))),
+    originalScriptItems: clone((input.officialItems ?? []).filter(x => x.sourceLanguage || x.exactWording !== undefined).map(x => ({id:x.id,originalScriptVerbatim:x.exactWording,sourceLanguage:x.sourceLanguage,evidenceKind:x.evidenceKind}))),
     officialItemsCreatedFromMapping: [],
+    scopeReviewCandidates: clone((input.scopeCandidates ?? []).map(x => ({...x,status:"REVIEW_REQUIRED"}))),
+    unlocatedClaims: clone((input.sourceEvidenceLinks ?? []).filter(x => !x.sourceLocatorId && (!Array.isArray(x.evidenceSpanIds) || x.evidenceSpanIds.length===0)).map(x => ({linkId:x.id,status:"UNLOCATED"}))),
     authorityRoleCapacity: clone([
       ...(events.flatMap(event => event.issuerAuthorityId ? [{eventId:event.id,authorityId:event.issuerAuthorityId,role:"ISSUER",source:"EVENT_ISSUER_FIELD"}] : [])),
       ...(input.authorityRoleLinks ?? []).map(link => ({eventId:link.eventId,authorityId:link.authorityId,role:link.role,source:"EXPLICIT_AUTHORITY_ROLE_LINK"}))
@@ -170,7 +175,7 @@ export function evaluateB2G73Fixture(input, options = {}) {
     namespaceCrosswalks: explicitCrosswalks, artifactIdentityCandidates,
     acceptedLineageEdges: lineageCycle ? [] : clone(input.lineageEdges ?? []),
     supersessionEdges: lineageCycle ? [] : clone(input.lineageEdges ?? []),
-    denominator: { verifiedCycleIds, excludedCandidateIds },
+    denominator: { verifiedCycleIds, excludedCandidateIds: [...excludedCandidateIds, ...(input.scopeCandidates ?? []).filter(x=>x.verifiedDenominatorEligible===false).map(x=>x.id)] },
     legacyProjection: { familyRows:clone(input.legacyFamilyRows ?? []), legacyRelations:clone(input.legacyRelations ?? []) },
     diagnostics
   };
