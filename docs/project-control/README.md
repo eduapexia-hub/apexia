@@ -1,3 +1,9 @@
+## Current B2G-7.3 checkpoint — Senior Session 341 (2026-12-08)
+
+B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed the package and explicitly waived the second-person independent review for this sub-milestone only. Independent review is recorded honestly as **WAIVED BY OWNER — NOT PERFORMED**; PR #18 still has zero submitted reviews and zero threads. Technical evidence remains 97/97 per-case, 12/12 global, H0–H6 with H6 qualification, 74/74 tests and 5/5 static CSV parity. See [Session 341](session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md).
+
+B2G-8 is eligible for its own controlled planning/bootstrap after recovery of its exact plan and entry criteria. No implementation approval is implied. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
+
 ## Current B2G-7.3 checkpoint — Senior Session 324 (2026-12-08)
 
 Session 324 completed a fresh AI adversarial design review at exact HEAD `5842202d57d9000f45b38e67974b90548d4a4c69`. Verdict **CONDITIONAL**: architecture direction is coherent, but A18's positive byte-identity fixture and the machine-readable H2 expected-output oracle require correction; A27/A29 need clarification; H4 parity and OS-level network isolation remain unproven. The reviewer is AI, not a natural person, so formal independent-person review remains outstanding. No adapter/semantic execution or implementation is authorized. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 324](session-reports/SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md).
