@@ -1,3 +1,22 @@
+## Senior Session 366 — B2G-8.4 exact-head gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| LessonsEditor normal nested request ordering | PASS — SOURCE + SOURCE CONTRACT | Effect lifecycle/generation guards prevent stale chapter/lesson success/error results from updating current lists. |
+| LessonsEditor manual retry ordering | PASS — SOURCE + SOURCE CONTRACT | Retry shares request generations, captures selected IDs, checks current selection after awaits, and is invalidated by effect cleanup/unmount. |
+| AdminEditors focused source-contract suite | PASS — EXACT SHA | Actions run 48146684143 on `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`: 15/15. |
+| B2G-8.4 network UX suite | PASS — EXACT SHA | Same run: 28/28. |
+| TypeScript / production build | PASS — EXACT SHA | Same run: TypeScript PASS; production build PASS; 1,300/1,300 static pages and repository assertions PASS. |
+| Repository build assertions | PASS — EXACT SHA | Snapshot 10/10; NUMBERS 138 values/11 identities/6 files; performance, R18, gallery and editable reasoning export assertions PASS. |
+| Rendered delayed-response React/component/browser testing | NOT RUN | Source-contract checks do not execute real React effects, event scheduling or delayed database responses. |
+| Live non-production API fault injection | NOT RUN | No safe staging/API failure injection executed. |
+| Durable resource cleanup recovery | OPEN / QUALIFIED | Existing retry state is component-state based, not a durable orphan-recovery queue. |
+| Native Bengali/Hindi review | OPEN | Genuine native reviewer evidence absent. |
+| B2G-8.5 Android/browser/installability/accessibility | NOT RUN | Device/browser installability, keyboard, screen reader/TalkBack, contrast, 200% zoom/reflow and reduced-motion evidence absent. |
+| B2G-8.6 performance/regression | NOT RUN | Downstream acceptance gate remains open. |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** Exact candidate CI passes, but runtime/manual acceptance is not complete. PR #24 remains OPEN / DRAFT / UNMERGED.
+
 ## Senior Session 364 — B2G-8.4 exact-head update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
