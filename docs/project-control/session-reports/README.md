@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 347)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md](SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md) | Sole Senior — B2G-8.3 initial fail-closed cache-safety implementation | Replaces broad same-origin cache interception with a network-only safety worker, removes only the exact legacy cache on activation, preserves push, corrects offline copy and adds 5/5 focused Node VM tests. Full offline cache pipeline, trust model, byte budgets and browser/device validation remain open; 8.3 not sealed. |
+
 ## New report — 2026-12-08 (Session 346)
 
 | Report | Agent / task | Summary |
