@@ -1,3 +1,7 @@
+### Session 355 addendum — 37-route entry audit
+
+Enumerated all 37 Next.js route page entry points and inspected high-risk request paths. Additional defects: /exams/live and /tests/live conflate request failure with missing/unpublished; /daily-quiz converts sampler failure to empty questions; /practice retry copy overstates offline caching; /resources does not catch rejected resource fetches; /syllabus-prototype has no retry. See B2G-8.4 contract §9. Nested child/form behavior remains open; design only, no implementation.
+
 ### Session 355 addendum — shared-component failure audit
 
 Focused exact-source review of LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup found: LiveBoard has a 60-second sessionStorage entry (not SW Cache Storage) and falls back to SYSTEM_ITEMS when live requests fail; DbPublic/LiveStrips swallow several errors and render nothing; LearnJourney exposes an error but lacks retry; BlueprintInspector has error/loading but no retry; OnboardingWizard treats remote sync as best-effort; PushSetup failures are separate from page connectivity. See B2G-8.4 contract §8. This is not exhaustive route coverage. Next: complete route-level error/loading/empty/retry/input-preservation inventory before implementation.
