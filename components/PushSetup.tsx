@@ -2,7 +2,7 @@
 /* 🔔 One-tap phone alerts (Step 531).
    Push subscription/heartbeat is an operation-specific service, not a proxy for
    page connectivity. Report its own failures and never claim a silent success. */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { PUSH_FN, VAPID_PUBLIC_KEY, urlB64ToUint8 } from "@/lib/push";
 import { getProfile, profileTargets, getFollows } from "@/lib/student";
 
@@ -24,8 +24,12 @@ export default function PushSetup() {
   const [status, setStatus] = useState("");
   const [heartbeatIssue, setHeartbeatIssue] = useState(false);
   const [heartbeatBusy, setHeartbeatBusy] = useState(false);
+  const heartbeatRef = useRef(false);
+  const enableRef = useRef(false);
 
   const retryHeartbeat = async () => {
+    if (heartbeatRef.current) return;
+    heartbeatRef.current = true;
     setHeartbeatBusy(true);
     try {
       const reg = await navigator.serviceWorker.ready;
@@ -36,6 +40,7 @@ export default function PushSetup() {
     } catch {
       setHeartbeatIssue(true);
     } finally {
+      heartbeatRef.current = false;
       setHeartbeatBusy(false);
     }
   };
@@ -71,7 +76,8 @@ export default function PushSetup() {
   }, []);
 
   const enable = async () => {
-    if (busy) return;
+    if (enableRef.current) return;
+    enableRef.current = true;
     setBusy(true);
     setStatus("");
     try {
@@ -103,6 +109,7 @@ export default function PushSetup() {
     } catch {
       setStatus("Apexia could not complete push-alert setup. Your page connectivity is separate from this alert-service result. Please retry; your selected exams and other page state are unchanged.");
     } finally {
+      enableRef.current = false;
       setBusy(false);
     }
   };
