@@ -1,3 +1,9 @@
+## B2G-8.2 — cache integrity, privacy/security and update design (Session 346, 2026-12-08)
+
+**Disposition: DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — NOT IMPLEMENTED / NOT RUNTIME-VALIDATED.** Design contract: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`. Defines deny-by-default request/response allowlists; Cache Storage exclusions; trusted-manifest integrity limits; per-class asset/lesson/seed-test/bank-shard validation; staged commit marker and active pointer; quota/eviction recovery; concurrent-tab staged activation and rollback; corruption/interruption recovery; no-JS/route boundaries; and exact-SHA implementation gates.
+
+Open before 8.3 proposal: trusted manifest authenticity/key custody; measured asset/device byte budgets; exact-current-source reconciliation; browser-specific validation. 8.3 implementation remains NOT AUTHORIZED and requires separate explicit owner approval. 8.4 UX, 8.5 device/accessibility and 8.6 performance/regression/qualified close remain downstream. B2F G-11 deferred; M5 not accepted; no M6.
+
 ## B2G-7.3 — Session 316 fixture-document structural validation and next gates (2026-12-07)
 
 A01–A30 JSON document passed 10/10 structural assertions against its exact PR #18 blob. This does not execute semantic cases or validate an adapter. Continue remaining bounded consumer/write inventory, specify a no-network temporary-root harness and old/new projection/failure-injection assertions, then obtain independent review. Schema freeze, adapter/runtime/DB work and consumer switching remain gated on separate owner implementation approval. 7.3 NOT SEALED.
