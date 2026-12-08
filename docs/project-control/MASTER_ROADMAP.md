@@ -865,3 +865,15 @@ Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currentl
 - **8.6:** performance, integrity, regression and qualified B2G-8 close; downstream of 8.5.
 
 B2G-8.4 does not authorize cache functionality, key/secret creation, production deployment, database/auth changes, billing or paid services. The overall B2G-8 offline experience remains open until the 8.4–8.6 gates and explicit disposition are complete. B2-F G-11 remains deferred; M5 not accepted; M6 ineligible.
+
+
+## B2G-8 — Session 355 continuation
+
+- **8.3:** safety interlock CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache feature NOT COMPLETE / NOT SEALED; Cache Storage reads/writes disabled.
+- **8.4:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — repository UX inventory, state-transition matrix, truthful copy, accessibility semantics, lifecycle constraints and deterministic test plan published. NOT IMPLEMENTED.
+- **8.4 next:** inspect route/component request-failure, loading, empty, retry and input-preservation behavior; then prepare implementation packet. Cache-dependent states remain unavailable until a separately approved feature exists.
+- **8.5:** device/installability/accessibility validation remains downstream.
+- **8.6:** performance, integrity, regression and qualified B2G-8 close remains downstream.
+
+B2G-8 overall remains IN PROGRESS / NOT SEALED. No offline feature claim, cache writes, key/secret, production deployment, DB/auth, paid service or billing action is implied.
+
