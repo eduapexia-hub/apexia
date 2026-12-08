@@ -2081,3 +2081,6 @@ Machine-readable test-only oracle expanded to 97 unique A01–A30 per-case asser
 **B2G-8.1: IN PROGRESS — CONTRACT DRAFT / NOT APPROVED / NOT SEALED.** Draft `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_DRAFT_2026-12-08.md` defines truthful offline capability, data privacy exclusions, cache candidate classes and freshness semantics. Numeric TTLs remain open. 8.2 design follows; 8.3 implementation separately gated. No code/runtime/tests/build/Actions/DB/deployment/billing change.
 
 B2G-7.3 remains owner-qualified sealed; B2-F G-11 deferred; M5 not accepted; M6 gated. Report: `session-reports/SESSION-2026-12-08-344-senior-B2G8-0-qualified-close-and-B2G8-1-contract-draft.md`.
+
+
+**Publication:** Draft PR #19 opened: https://github.com/eduapexia-hub/apexia/pull/19 — OPEN / DRAFT / UNMERGED, targeting the Session 343 continuation branch. PR head at creation: `77a37196755fd0522a2d6f61c6eeeb492930f428`. No merge performed.
