@@ -1,3 +1,7 @@
+### Session 355 addendum — route-level findings
+
+The 37-route entry pass found concrete UX gaps in /daily-quiz, /exams/live, /tests/live, /practice, /resources and /syllabus-prototype. These are recorded in B2G-8.4 contract §9. Full nested child/form review remains open; no application code has changed.
+
 ### Session 355 addendum — concrete shared-component gaps
 
 B2G-8.4's focused component audit found live-data failure/empty ambiguity in DbPublic and LiveStrips; LiveBoard's 60-second sessionStorage cache is distinct from service-worker Cache Storage and falls back to SYSTEM_ITEMS on live failure; LearnJourney and BlueprintInspector lack user-initiated retry; onboarding remote sync is best-effort. See B2G-8.4 contract §8. Route-level inventory remains open.
