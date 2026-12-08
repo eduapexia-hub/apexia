@@ -1,3 +1,20 @@
+## Senior Session 333 — B2G-7.3 semantic oracle reconciliation checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A05 evidence-link count | PASS — wording reconciled | Four cycle-targeted links; separate fifth event-identity link retained |
+| A24 role-capacity count | PASS — wording reconciled | Event issuer plus four explicit AuthorityRoleLinks; no inferred fifth edge |
+| Oracle/coverage matrix synchronization | PASS | Same assertion IDs retained; requirement descriptions synchronized |
+| Isolated harness | PASS — 14 authored tests | Actions run 48014535889 on exact SHA 5335adb169270a68671b4bd24c311e413955c584 |
+| 97 per-case semantic predicates | NOT IMPLEMENTED / NOT EXECUTED | Structural inventory does not count as semantic execution |
+| 12 global invariants | NOT COMPLETE | Full executable coverage outstanding |
+| H3 namespace/provenance/hierarchy | PARTIAL | More semantic assertions required |
+| H4 legacy parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Disposable failure-path proof outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven by hosted Actions |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
 ## Senior Session 321 — independent review gate (2026-12-07)
 
 | Gate | Status | Qualification |
