@@ -1990,3 +1990,12 @@ Consolidated continuation branch `senior/b2g73-integrated-design-2026-12-07` is 
 ### Consolidated publication status — PR #18
 
 A clean consolidated continuation branch `senior/b2g73-integrated-design-2026-12-07` was created from current PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`, preserving the valid Session 312 report/archive state. Draft PR #18: https://github.com/eduapexia-hub/apexia/pull/18 — OPEN / DRAFT / UNMERGED; mergeable against PR #15's current head at last check. PR #16 and PR #17 remain OPEN / DRAFT / UNMERGED on older stacked branches; no merge/rebase/closure action taken.
+
+
+## Senior Session 325 — fixture/oracle corrections (2026-12-08)
+
+Corrected A18 positive byte-identity case to use two independently retained synthetic source versions with equal hashes and distinct locators, preserving a separate NOT_PROVEN negative pair. Clarified A27 custody-only version vs separate locator/span-bearing version and no evidence transfer. Corrected A29 to one SourceVersion identity set with lineage/locator/span refs aligned. Fixture schema v2 remains synthetic/draft/not executed; original A01–A30 source fixture blob SHA preserved.
+
+Added `docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json`: 30 case entries mapping expected disposition and invariant IDs, plus targeted A18/A27/A29 assertions. This is a specification oracle; complete deep semantic object/count/relationship assertions still need expansion, and no adapter/semantic execution occurred. GitHub fetch-back JSON structural QA: 10/10 checks PASS (30 sequential unique IDs; oracle coverage/order; A18 equal hashes and distinct locators; A27 no locator/span on retained custody version; A29 unique versions and resolving locator/span refs; special assertions present; source fixture hash preserved).
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md`. B2G-7.3 remains IN PROGRESS / NOT SEALED; human independent review and separate owner implementation decision remain open. CA-05 pinned compatibility baseline and CA-06 network-isolation qualification remain open. No adapter, harness execution, build/generator, DB/Supabase, canonical/runtime/output, Actions, secret, deployment, billing, merge or PR lifecycle action. B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
