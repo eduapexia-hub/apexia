@@ -2158,3 +2158,15 @@ Overall B2G-8.4 remains IN PROGRESS / NOT SEALED. Source-contract passes do not 
 
 B2G-8.4 remains IN PROGRESS / NOT SEALED; do not treat source guards as runtime acceptance.
 
+
+## Session 365 addendum — scoped nested list errors (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Subject/chapter/lesson errors isolated | SOURCE FIX IMPLEMENTED; LATEST BUILD PENDING | Candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; subject/chapter/lesson each own error state; successful sibling reads no longer clear another list's error |
+| Exact-head focused checks | PASS | Actions run #216 `48141169333`: network UX 28/28, AdminEditors 14/14, TypeScript PASS |
+| Production build and repository assertions | IN PROGRESS at update | Must verify run #216 final result before acceptance |
+| Delayed-response component/browser and live API failure injection | NOT RUN | Source-contract tests do not establish rendered behavior |
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED.
+
