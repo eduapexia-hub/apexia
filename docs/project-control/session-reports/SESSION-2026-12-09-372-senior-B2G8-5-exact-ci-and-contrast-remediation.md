@@ -72,3 +72,19 @@ No junior task was assigned; senior-owned source and CI configuration changes on
 3. Execute the Session 356 manual matrix on named Android/browser/desktop combinations with screenshots/logs and exact SHA; owner/device access may be needed for physical-device portions.
 4. Keep B2G-8.5 IN PROGRESS / NOT SEALED until automated and manual evidence is reviewed. Preserve all unrun items as NOT RUN.
 
+
+
+## Final exact-head Actions result — Session 372
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) completed **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56` (push event, run 4). Job `focused-and-build` and all steps completed successfully:
+- `npm ci`: PASS.
+- B2G-8.5 installability/accessibility source suite: **7/7 PASS**.
+- B2G-8.4 network UX suite: **28/28 PASS**.
+- B2G-8.4 AdminEditors safety suite: **16/16 PASS**.
+- `npx tsc --noEmit`: PASS.
+- `npm run build`: PASS; Next.js compile PASS; static pages **1,300/1,300**; R18, gallery, editable reasoning export **88/88**, and snapshot manifest **10/10** assertions PASS.
+- Snapshot validator explicitly reports atomic consistency remains `NOT_PROVEN_NON_ATOMIC`; integrity does not prove atomic generation.
+
+Post-test PR #25 head is `e9480716c266ac2e28d5cb8820f2293e04702db7`. GitHub compare confirms the 11 commits after tested SHA `7a57d672...` are documentation/control-record-only changes; no application/test/workflow files changed after the successful run. This preserves exact tested source evidence for the current PR head.
+
+**Automated source/build gate: PASS at exact application candidate.** This does not close manual/browser/device gates. Physical Android/browser installability, standalone launch, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, offline/reconnect/API fault injection, storage lifecycle, push/deep-link and no-JS checks remain **NOT RUN**. B2G-8.5 remains IN PROGRESS / NOT SEALED pending manual evidence and disposition.
