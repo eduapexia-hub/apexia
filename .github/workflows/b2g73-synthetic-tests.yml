@@ -34,9 +34,28 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Run isolated B2G-7.3 adapter tests only
+      - name: Probe OS-level network namespace isolation
+        id: netns
+        shell: bash
+        run: |
+          if command -v unshare >/dev/null 2>&1 && unshare -n -- sh -c 'test -z "$(ip route)" && test "$(ip -o link | wc -l)" -eq 1' >/dev/null 2>&1; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+            echo "OS-level network namespace isolation is available."
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "OS-level network namespace isolation is NOT PROVEN on this runner."
+          fi
+      - name: Run isolated B2G-7.3 adapter tests in network namespace
+        if: steps.netns.outputs.available == 'true'
+        run: unshare -n -- node --test tests/b2g73/*.test.mjs
+      - name: Run isolated B2G-7.3 adapter tests without network namespace
+        if: steps.netns.outputs.available != 'true'
         run: node --test tests/b2g73/*.test.mjs
-      - name: Run read-only legacy static CSV parity check
+      - name: Run read-only legacy static CSV parity check in network namespace
+        if: steps.netns.outputs.available == 'true'
+        run: unshare -n -- node app/jobs/_gen/static-csv.mjs --check
+      - name: Run read-only legacy static CSV parity check without network namespace
+        if: steps.netns.outputs.available != 'true'
         run: node app/jobs/_gen/static-csv.mjs --check
       - name: Verify legacy source and generated outputs remain unchanged
         run: git diff --exit-code -- public/data/jobs
