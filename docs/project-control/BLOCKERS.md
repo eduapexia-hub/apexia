@@ -2130,3 +2130,15 @@ B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry 
 - Install icons exist but actual PNG dimensions/maskable safe zone and browser/device installability are not verified.
 - Offline banner wording may overstate coverage; registration failure is silent and no explicit update UX is visible.
 - No runtime/browser/device/build tests were run. Keep B2G-8.0 open; do not implement before route classification and 8.1/8.2 contracts.
+
+
+## B2G-8.3 Session 351 — dataset/asset and producer-chain blockers (2026-12-08)
+
+- All 13 public Jobs data files inspected; no dataset admitted. Notices JSON/CSV and vacancies CSV are network-only under 8.1 live/current notice/deadline/status policy. Search index mixes multiple classes and requires versioned generation binding. Other data files need source provenance, schema/identity/freshness, response validation and trusted manifest.
+- Nine static asset candidates (640,803 Git bytes) remain NOT_ADMITTED; current URLs are unversioned and exact build-manifest identity, hashes/lengths, HTTP transfer and device measurements are open.
+- Additional generated payloads `/jobs/search.json`, `/jobs/search-terms.json`, `/jobs/life/data/catalogue.json` require separate manifest/class/freshness validation. Life catalogue schema/build timestamp observed but corpus/rules/build provenance not independently proven.
+- Life Engine candidate profile, attempts and milestones in localStorage key `apexia.life.profile.v1` are NEVER CACHE.
+- Jobs generator source identified; no release-wide deterministic manifest/snapshot binding all data, relations, rule/corpus inputs, generated pages/search/Life catalogue and static assets is proven.
+- Same-origin manifest/digest/key does not anchor against compromised-origin/deployment substitution. No signing key created; trust-root/key custody remains OPEN.
+- Actual transfer/decoded/device budget, schema/identity/timestamp/hash/header validation, staged commit/pointer, rollback, quota recovery, browser/Android Cache Storage/offline/update, accessibility/performance and independent review remain OPEN/NOT RUN.
+- Interim worker remains network-only. No path/resource admitted. B2G-8.3 IN PROGRESS / NOT SEALED.
