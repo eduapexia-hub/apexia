@@ -2299,3 +2299,12 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - These are source-level observations/questions, not runtime exploit findings. Route sensitivity classification and exact cache allowlist remain open. No tests/build/generator/browser/device/offline simulation/Actions/network/DB/deployment/billing or code mutation occurred.
 - B2G-8.0 FIRST-PASS INVENTORY RECORDED / NOT COMPLETE / NOT SEALED. Next: map route/data classes and cache eligibility; prepare 8.1 offline/freshness contract. B2G-7.3 owner-qualified seal retained; B2-F G-11 deferred; M5 not accepted.
 - Report: `session-reports/SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md`.
+
+
+### Senior Session 343 — B2G-8.0 route sensitivity sample (2026-12-08)
+
+- Inspected 11 representative route sources: login, onboarding, notifications, dynamic exam/test/lesson, practice, syllabus prototype, dashboard, admin and desk. Recorded exact blob SHAs and source-level persistence/network observations in Session 343 report.
+- Login imports Supabase/profile save; dashboard reads profile/progress/history/follows/mistakes from student storage; admin uses OwnerGate and local/session storage; desk redirects to admin. Several public routes combine static shells with client/live components.
+- Current worker excludes /api, /admin and /auth only; /login, /dashboard, /desk and /onboarding are not explicitly excluded. This is a cache eligibility risk requiring route/data classification, not proof of private response caching.
+- B2G-8.0 remains IN PROGRESS / PARTIAL / NOT SEALED. Next inspect child components/storage/bank client and remaining route files; no implementation until offline/security contracts. No runtime/tests/build/browser/device/network/DB/deployment/billing action.
+- Report: `session-reports/SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md`.
