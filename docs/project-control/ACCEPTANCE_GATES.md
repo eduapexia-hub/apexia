@@ -2245,3 +2245,21 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED.
 | Independent second-person review | NOT PERFORMED | No independent human reviewer; owner accepted qualified disposition |
 
 **B2G-8.4: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. B2G-8.5: RELEASED TO PROCEED; NOT SEALED. B2G-8 overall: IN PROGRESS / NOT SEALED.** PR #24 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See D-B2G-028 and Session 369 report.
+
+
+## Session 370 — B2G-8.5 source reconciliation (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Offline notice live-region semantics | PASS — SOURCE ONLY | Current source uses role=status, aria-live=polite and aria-atomic=true; prior Session 356 source-gap finding superseded |
+| Truthful offline copy / no-cache promise | PASS — SOURCE ONLY | Explicitly says live requests may fail and no offline content is guaranteed; worker remains network-only |
+| Service-worker registration/update error UX | SOURCE PRESENT; RUNTIME NOT RUN | Registration error, update-ready, failure/retry and active status branches exist; browser lifecycle not exercised |
+| Install pill reflow/focus/contrast | OPEN / NOT RUN | Fixed positioning and nowrap label require rendered narrow viewport, landscape, safe-area and 200% zoom checks |
+| Android/browser installability and standalone launch | NOT RUN | Device/browser platform evidence required |
+| Airplane mode, endpoint failure and reconnect/retry | NOT RUN | Real network transition/API fault injection required |
+| Storage pressure/clear data/reinstall | NOT RUN | Disposable browser profile/device evidence required |
+| Keyboard/focus and screen reader | NOT RUN | Rendered keyboard and TalkBack/desktop screen-reader evidence required |
+| Contrast/200% zoom/reflow/reduced motion | NOT RUN | Computed/rendered colors and viewport/device evidence required |
+| Push/deep-link and no-JS route checks | NOT RUN | Separate configured runtime and browser tests required |
+
+**B2G-8.5: IN PROGRESS / NOT SEALED.** Session 370 closes source reconciliation only. All manual/runtime items remain NOT RUN until evidence is attached. B2G-8.4 remains SEALED WITH QUALIFICATIONS under D-B2G-028; B2G-8 overall remains NOT SEALED.
