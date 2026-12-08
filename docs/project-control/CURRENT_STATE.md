@@ -1,3 +1,16 @@
+## Senior Session 366 — B2G-8.4 nested editor retry-order remediation (2026-12-09)
+
+- Continued from Session 365 on `senior/b2g84-admineditors-audit-2026-12-08`; PR #24 remains OPEN / DRAFT / UNMERGED.
+- Found a residual race in manual `retryLoad`: delayed chapter/lesson retry responses could overwrite lists after the selected subject/chapter changed, despite the normal effects already having generation/lifecycle guards.
+- Added synchronous selected-ID refs, shared chapter/lesson request-generation guards, retry selection checks after awaited reads, and cleanup invalidation on selection change/unmount. Added one AdminEditors regression assertion and updated prior assertions to verify generation-aware cleanup/guards.
+- Exact code/test candidate: `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`. Actions run #236 (`48146684143`) SUCCESS: network UX 28/28, AdminEditors 15/15, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository build assertions PASS. Snapshot manifest 10/10, NUMBERS 138 values/11 identities/6 files, performance, R18, gallery and editable reasoning export assertions PASS.
+- Earlier runs #229/#230 and #232 failed only stale source-test expectations after the implementation changed from boolean cleanup to generation-aware invalidation; those expectations were corrected, not removed. The final exact candidate passed.
+- `npm ci` reports 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades.
+- Still OPEN: rendered delayed-response component/browser tests, live non-production API fault injection, durable storage-cleanup recovery, genuine native BN/HI review, browser/service-worker lifecycle, B2G-8.5 device/accessibility and B2G-8.6 performance/regression. Static tests/build are not runtime proof.
+- No live DB/schema/RLS/auth/secrets/billing/production deployment/Cloudflare production-control/merge changes. Worker remains network-only. No junior assignment; no independent human review claimed.
+- B2G-8.4 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; B2G-8 overall and M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md`.
+
 ## Senior Session 365 addendum — scoped nested list errors (2026-12-09)
 
 - Fixed the remaining source-level LessonsEditor cross-list error coupling: subject, chapter and lesson reads now own independent error state; each success clears only its own error; the retry banner aggregates remaining errors; the lesson empty-state uses only lesson-load failure.
