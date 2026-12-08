@@ -2360,3 +2360,9 @@ The prior Install and Dismiss control borders (#B28700) calculated below 3:1 aga
 Exact current candidate: e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Actions run 48158453887: npm ci, B2G-8.5 source suite (8 tests), inherited network UX and AdminEditors suites PASS; TypeScript and production build remain in progress at checkpoint. Do not call the current candidate fully validated until the run completes successfully.
 
 Still OPEN / NOT RUN: physical Android/browser installability and standalone launch; rendered portrait/landscape/200% zoom/safe-area/reflow; keyboard/focus and TalkBack/desktop screen reader; rendered text/non-text contrast; airplane-mode/API failure/reconnect/retry; storage/clear-data/reinstall; service-worker waiting/activation/multi-tab; push/deep-link and no-JS. B2G-8.5 remains IN PROGRESS / NOT SEALED. See Session 373 report.
+
+### Session 373 exact-head CI disposition
+
+**AUTOMATED SOURCE/BUILD: PASS** at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1, Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS: npm ci, eight B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions all passed. Current PR #25 head 4432875a631a8f1c1e2153e8a55b44de25772029 is six documentation-only commits ahead; application/test/package/workflow tree is unchanged from tested candidate.
+
+**Still OPEN / NOT RUN:** physical Android/browser installability and standalone launch; rendered portrait/landscape/200% zoom/safe-area/reflow; keyboard/focus and TalkBack/desktop screen reader; rendered text/non-text contrast; airplane-mode/API failure/reconnect/retry; storage/clear-data/reinstall; service-worker waiting/activation/multi-tab; push/deep-link and no-JS. B2G-8.5 remains IN PROGRESS / NOT SEALED. See Session 373 report.
