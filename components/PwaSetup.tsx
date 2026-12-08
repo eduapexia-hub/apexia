@@ -140,8 +140,8 @@ export default function PwaSetup() {
         >
           <span style={{ flex: "1 1 100%", minWidth: 0, fontSize: 13, fontWeight: 800, whiteSpace: "normal", overflowWrap: "anywhere", textAlign: "center" }}>📲 Install Apexia — 50,000+ questions free</span>
           {installError && <span role="alert" style={{ flex: "1 1 100%", textAlign: "center" }}>Install prompt failed. Try again.</span>}
-          <button type="button" onClick={install} style={{ minHeight: 44, background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#654000", border: "2px solid #B28700", borderRadius: 999, padding: "8px 16px", fontWeight: 900, fontSize: 13, cursor: "pointer" }}>Install</button>
-          <button type="button" onClick={dismiss} aria-label="Dismiss install prompt" style={{ minWidth: 44, minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center", background: "transparent", border: "1px solid #B28700", borderRadius: 999, color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
+          <button type="button" onClick={install} style={{ minHeight: 44, background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#654000", border: "2px solid #654000", borderRadius: 999, padding: "8px 16px", fontWeight: 900, fontSize: 13, cursor: "pointer" }}>Install</button>
+          <button type="button" onClick={dismiss} aria-label="Dismiss install prompt" style={{ minWidth: 44, minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center", background: "transparent", border: "1px solid #654000", borderRadius: 999, color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
         </div>
       )}
     </>
