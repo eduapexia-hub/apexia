@@ -1,3 +1,18 @@
+## Senior Session 339 — B2G-7.3 H0–H6 verification checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| H0 pinned preflight | PASS | Node v22.23.5, exact commit checkout, fixed adapter policy |
+| H1 fixture integrity | PASS | Pinned fixture/oracle Git blob SHA-1 checks; 30 unique cases |
+| H2 pure semantic execution | PASS | 97/97 per-case + 12/12 global assertions |
+| H3 namespace/provenance/hierarchy | PASS — synthetic scope | Test-only reference adapter; not production schema adoption |
+| H4 legacy projection parity | PASS | Pinned JSON baseline; read-only CSV check 5/5 byte-identical; no-diff guard |
+| H5 failure injection/rollback | PASS | Pre/post-commit failures restore prior output; successful staged replacement |
+| H6 disposable-root/hash/cleanup/network isolation | PASS — scope-qualified | Traversal/symlink guards, SHA-256 attestation, sentinel cleanup; Docker network=none, read-only root/workspace, tmpfs /tmp; checkout/image pull before isolation |
+| Independent human review | OUTSTANDING | Natural-person reviewer other than implementing senior must inspect exact final HEAD |
+| Owner acceptance | OUTSTANDING | Required after independent review |
+| B2G-7.3 overall | NOT SEALED | Independent review and owner acceptance are mandatory |
+
 ## Senior Session 338 — B2G-7.3 semantic oracle and global invariant checkpoint (2026-12-08)
 
 | Gate | Status | Qualification |
