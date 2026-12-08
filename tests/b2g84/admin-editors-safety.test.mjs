@@ -119,3 +119,23 @@ test("nested subject, chapter and lesson failures clear only their own error sta
   assert.match(lessons, /!lessonLoadError && Boolean\(chaId\)/);
   assert.match(lessons, /\[subjectLoadError, chapterLoadError, lessonLoadError\]\.filter\(Boolean\)/);
 });
+
+test("manual nested-list retries are invalidated by newer selections and requests", () => {
+  const start = editors.indexOf("function LessonsEditor()");
+  const end = editors.indexOf("/* ============ ", start + 1);
+  const lessons = editors.slice(start, end < 0 ? undefined : end);
+  assert.ok(lessons.includes('const selectionRef = useRef({ subjectId: "", chapterId: "" });'));
+  assert.ok(lessons.includes("const chapterRequestRef = useRef(0);"));
+  assert.ok(lessons.includes("const lessonRequestRef = useRef(0);"));
+  assert.ok(lessons.includes("set={changeSubject}"));
+  assert.ok(lessons.includes("set={changeChapter}"));
+  const retryStart = lessons.indexOf("const retryLoad = async () =>");
+  const retryEnd = lessons.indexOf("  const addSubjectAction", retryStart);
+  const retry = lessons.slice(retryStart, retryEnd);
+  assert.ok(retry.includes("requestedSubjectId = selectionRef.current.subjectId"));
+  assert.ok(retry.includes("requestedChapterId = selectionRef.current.chapterId"));
+  assert.equal(retry.split("requestId !== chapterRequestRef.current").length - 1, 1);
+  assert.equal(retry.split("requestId !== lessonRequestRef.current").length - 1, 1);
+  assert.ok(retry.includes("selectionRef.current.subjectId !== requestedSubjectId"));
+  assert.ok(retry.includes("selectionRef.current.chapterId !== requestedChapterId"));
+});
