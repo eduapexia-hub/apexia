@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 334)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md](SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md) | Senior — A01–A08 semantic oracle execution | Adds executable predicates for 24/97 per-case assertions and updates the isolated workflow to run all test files. Actions run 48015140692 succeeds on 433c1209...; 73 predicates, 12 global invariants and H3–H6 remain open. |
+
 ## New report — 2026-12-08 (Session 333)
 
 | Report | Agent / task | Summary |
