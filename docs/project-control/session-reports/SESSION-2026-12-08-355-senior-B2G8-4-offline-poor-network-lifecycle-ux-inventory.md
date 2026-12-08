@@ -52,3 +52,8 @@ This is source inventory/design only. Route-level component retry/loading/empty-
 ## 6. Next action
 
 Complete route/component-level retry and input-preservation inventory against the exact current source, then prepare an implementation packet and tests. Do not add cache reads/writes or promise offline content. Any cache-enabling scope requires separate security/owner approval.
+
+
+## 7. Publication addendum
+
+Created draft PR #21: https://github.com/eduapexia-hub/apexia/pull/21. It targets PR #20's B2G-8.3 branch as its base, preserving the intended stacked sequence. At PR creation, head SHA was 07618a8e433681dc03538ed06fee51d6cb6b9347; PR #21 is OPEN / DRAFT / UNMERGED. GitHub reported mergeable=false at creation, which is not treated as a defect or a merge request because the base PR #20 remains open. The PR contains the B2G-8.4 contract, Session 355 report and project-control synchronization only. No application code changed.
