@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 342)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md](SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md) | Senior — B2G-8.0 first-pass PWA inventory | Read-only inventory of manifest, service worker, PWA setup, push setup, root integration, 37 route files and build boundary. Identifies broad same-origin runtime caching, missing freshness/quota/update UX and route-classification questions. No tests/build/runtime/deployment; 8.0 remains in progress. |
+
 ## New report — 2026-12-08 (Session 341)
 
 | Report | Agent / task | Summary |
