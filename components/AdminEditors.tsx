@@ -34,7 +34,7 @@ function ListHead({ title, n, onNew }: { title: string; n: number; onNew: () => 
 function useActionLock() {
   const lock = useRef(false);
   const [busy, setBusy] = useState(false);
-  const run = useCallback(async (action: () => Promise<unknown>) => {
+  const run = useCallback(async (action: () => unknown | Promise<unknown>) => {
     if (lock.current) return;
     lock.current = true;
     setBusy(true);
