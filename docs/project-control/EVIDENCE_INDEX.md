@@ -1937,3 +1937,14 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - Inventory generated from recursive Git tree at Session 348 source head `9595bdc445f60925d534dccf501c02a3e966cb0a`; follow-on documentation commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
 
 - Session 348 publication commits: `b899cad7d11be8f275e655088c38280a165f4667` (report/control); `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25` (762-row resource CSV); `6d625f2a256be1ee2697342fee76946ebe15ebed` (report/assessment/evidence/current-state addendum). Exact-head Cloudflare check in progress at last retrieval.
+
+## B2G-8.3 Sessions 349–351 — path, dataset and asset disposition (2026-12-08)
+
+- `docs/b2g/B2G-8.3_SESSION349_PATH_CLASS_DISPOSITION_2026-12-08.md`: 762-row inventory arithmetic and path-class disposition; 761 NOT_ADMITTED, 1 EXCLUDED.
+- `docs/project-control/session-reports/SESSION-2026-12-08-349-senior-B2G8-3-path-class-disposition.md`: Session 349 exact repo/PR reconciliation, inventory QA, trust and next gate.
+- `docs/b2g/B2G-8.3_SESSION350_DATASET_CACHE_ELIGIBILITY_REVIEW_2026-12-08.md`: all 13 public Jobs data files; schema/null/row counts; notices/vacancies network-only; no cache admission.
+- `docs/project-control/session-reports/SESSION-2026-12-08-350-senior-B2G8-3-dataset-cache-eligibility-review.md`: Session 350 dataset source review.
+- `docs/b2g/B2G-8.3_SESSION351_ASSET_AND_PRODUCER_CHAIN_MAPPING_2026-12-08.md`: nine static assets, search payloads, Life catalogue, localStorage boundary and Jobs generator; all candidates NOT_ADMITTED.
+- `docs/project-control/session-reports/SESSION-2026-12-08-351-senior-B2G8-3-asset-and-producer-chain-mapping.md`: Session 351 asset/producer-chain review.
+
+Sessions 349–351 are read-only source/metadata investigations and project-control records. No resource allowlist or cache writes, no trust key/secret, no app/DB/auth/production/deployment/billing change, and no browser/Android/runtime test. B2G-8.3 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
