@@ -2258,3 +2258,10 @@ The Session 362 source-level AdminEditors blockers have been **REMEDIATED AT SOU
 **QUALIFICATION / STILL OPEN:** no rendered React interaction or live API fault injection; storage retry is component-state based rather than a durable cleanup queue; native Bengali/Hindi review remains open; browser/Android/accessibility/performance gates remain pending for 8.5/8.6. Preserve the original Session 362 findings as history; this addendum records remediation, not a retroactive claim that those earlier observations were wrong.
 
 B2G-8.4 remains IN PROGRESS / NOT SEALED. PR #24 OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## Session 365 — nested editor stale-response race (2026-12-09)
+
+A source review found that subject/chapter changes could leave older nested list requests active; late results could overwrite the currently selected chapters/lessons. Remediated with effect lifecycle cleanup and active guards in both nested effects, plus a source-contract regression test. Initial run #192 failed only because the new test expected two cleanup paths while the implementation correctly has four (normal and no-selection branches); corrected assertion is at candidate `e0d99096b1d2f0b861901f234b304a2c5767f117`, Actions run #194 `48139885920` pending at report creation.
+
+**Still open:** LessonsEditor has a shared `loadError` for subject/chapter/lesson reads; a successful sibling read may clear another list's error. Need separate scoped error state and deterministic delayed-response runtime test. Browser/API fault injection, native BN/HI review, durable cleanup recovery and 8.5/8.6 gates remain open. B2G-8.4 NOT SEALED.
+
