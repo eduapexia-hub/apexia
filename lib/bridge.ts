@@ -208,8 +208,16 @@ export async function uploadResourceFile(file: File): Promise<BridgeResult<{ pat
     return { ok: true, data: { path, url: data.publicUrl } };
   } catch (e) { return { ok: false, error: errMsg(e) }; }
 }
-export async function deleteResourceFile(path: string): Promise<void> {
-  try { await getSupabase()?.storage.from("resources").remove([path]); } catch {}
+export async function deleteResourceFile(path: string): Promise<BridgeResult<null>> {
+  const sb = getSupabase();
+  if (!sb) return { ok: false, error: "Database/storage client unavailable." };
+  try {
+    const { error } = await sb.storage.from("resources").remove([path]);
+    if (error) return { ok: false, error: error.message };
+    return { ok: true, data: null };
+  } catch (error) {
+    return { ok: false, error: error instanceof Error ? error.message : "Unknown storage cleanup failure." };
+  }
 }
 export async function fetchPublishedResources(): Promise<ResourceRow[]> {
   const rows = await dbPublishedStrict("resources", { order: "created_at", limit: 60 });

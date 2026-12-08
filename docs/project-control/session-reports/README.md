@@ -1,3 +1,27 @@
+## New report — 2026-12-09 (Session 369)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md](SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md) | Sole Senior — B2G-8.4 qualified seal and B2G-8.5 release | Owner-requested qualified seal recorded at exact SHA 0da1fcec; Actions run 48151872322 SUCCESS: network 28/28, AdminEditors 16/16, TypeScript/build, 1,300 pages and repository assertions. Runtime/API, durable cleanup, native-language and device/accessibility/performance limitations remain visible; 8.5 released to proceed. |
+
+## New report — 2026-12-09 (Session 368)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-368-senior-B2G8-4-exact-ci-failure-diagnosis-and-test-contract-correction.md](SESSION-2026-12-09-368-senior-B2G8-4-exact-ci-failure-diagnosis-and-test-contract-correction.md) | Sole Senior — B2G-8.4 exact-CI failure diagnosis and test-contract correction | Diagnoses exact run 48148736606: network UX 28/28 PASS; AdminEditors 15/16 due an incorrect six-vs-five direct retry assertion after TestsEditor combined two error states. Corrected only the assertion at commit 01f08e10163d6c091c28f5fbb013c69b410d182b; corrected exact-head Actions rerun pending. Runtime/API, durable cleanup, native-language, device/accessibility and performance gates remain open; 8.4 not sealed. |
+
+## New report — 2026-12-09 (Session 366)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md](SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md) | Sole Senior — B2G-8.4 nested editor manual-retry request-order remediation | Prevents stale manual chapter/lesson retry responses from overwriting the current subject/chapter selection; request generations coordinate normal effects, retries and cleanup/unmount. Exact Actions run 48146684143 SUCCESS: network 28/28, AdminEditors 15/15, TypeScript/build, 1,300 pages and repository assertions PASS. Runtime/browser/API, durable cleanup, native-language, device/accessibility and performance acceptance remain open; B2G-8.4 not sealed. |
+
+## New report — 2026-12-09 (Session 364)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md](SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md) | Sole Senior — B2G-8.4 AdminEditors initial-load empty-state correction | Corrects five premature empty-state messages; asserts all seven editors wait for initial reads. Exact Actions run 48137696265 SUCCESS on `be21011a`: network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300 pages and repository assertions pass. Runtime/API/native-language/device acceptance remains open; B2G-8.4 not sealed. |
+
 ## New report — 2026-12-08 (Session 361)
 
 | Report | Agent / task | Summary |
@@ -1537,3 +1561,28 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 ### Session 359 validation outcome update
 
 Session 359's GitHub Actions run `48114157476` subsequently completed SUCCESS: npm ci, 9/9 focused tests, TypeScript and production build passed on code SHA `3178e68ad9be74158419083d721540b61eec22b2`. Six later commits are documentation-only. Remaining 8.4 implementation and manual gates are still open.
+\n\n## New report — 2026-12-08 (Session 362)\n\n| Report | Agent / task | Summary |\n|---|---|---|\n| [SESSION-2026-12-08-362-senior-B2G8-4-admineditors-nested-mutation-audit.md](SESSION-2026-12-08-362-senior-B2G8-4-admineditors-nested-mutation-audit.md) | Sole Senior — B2G-8.4 AdminEditors nested mutation audit | Read-only exact-source audit of all AdminEditors CRUD, delete, nested create, CSV import, bulk test generation, question-link and resource upload/delete operations. Identifies duplicate-submit, unsafe partial-import retry/input clearing, orphan test/storage cleanup and list-load error/empty gaps; adds operation-specific remediation and deterministic test plan. No app/test/runtime changes; 8.4 remains unsealed. |\n
+
+## New report — 2026-12-08 (Session 363)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md](SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md) | Sole Senior — B2G-8.4 AdminEditors mutation-safety remediation | Implements source-level mutation locks, partial CSV retry safety, test-generation compensation, explicit resource cleanup/retry, all-seven-editor load error/retry/empty states and accessible feedback. Exact Actions run 48135043358 SUCCESS: network 28/28, AdminEditors 12/12, TypeScript and production build PASS, 1,300 pages. Runtime/API/browser/manual acceptance remains open; B2G-8.4 not sealed. |
+
+
+## New report — 2026-12-09 (Session 365)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md](SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md) | Sole Senior — B2G-8.4 nested editor request-order race correction | Prevents stale subject/chapter database responses from overwriting the current nested editor selection; adds source-contract regression coverage. First CI exposed an incorrect cleanup-count expectation, transparently corrected; exact-head run #194 SUCCESS (network 28/28, AdminEditors 13/13, TypeScript/build and 1,300 pages). Runtime/browser/API, native-language and downstream device/performance gates remain open; 8.4 not sealed. |
+
+
+### Session 365 follow-up — scoped nested error state
+
+LessonsEditor subject, chapter and lesson load failures now have independent state; success clears only the matching error. Candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; run #216 focused tests (network 28/28, AdminEditors 14/14) and TypeScript PASS, build/repository assertions PASS in run #216; production build and 1,300/1,300 static pages. Report addendum is in the Session 365 report above. Runtime/browser/API, native-language, durable cleanup, device/accessibility and performance acceptance remain open.
+
+## New report — 2026-12-09 (Session 367)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md](SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md) | Sole Senior — B2G-8.4 TestsEditor attached-question request ordering | Separates attached-question errors from editor-list errors and prevents stale test-question reads from overwriting a newly selected test. Adds source-contract coverage; exact-candidate Actions validation pending. Runtime/browser/API, durable cleanup, native-language and 8.5/8.6 gates remain open; 8.4 not sealed. |

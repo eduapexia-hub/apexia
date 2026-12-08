@@ -1,3 +1,51 @@
+## Senior Session 367 — B2G-8.4 attached-question request-order correction (2026-12-09)
+
+- Found TestsEditor attached-question reads shared the general list error state and lacked request-order/unmount invalidation; delayed results could replace the linked set for a newer selected test.
+- Added independent `linkedLoadError`, a generation-guarded `loadLinked(testId)`, effect cleanup invalidation and combined retry wiring. Added one AdminEditors source-contract assertion.
+- Candidate HEAD: `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`. Component commit `b2bb2a4523a8282d725cedb09dc5aa7e42069c92`; test commits `0f23025da8171e38d3a1ef7ba5fa46b865f80e41` and `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`.
+- Exact candidate Actions lookup returned no associated push or pull_request run; no local npm execution was available. Validation is PENDING; do not reuse Session 366's pass as evidence for this newer candidate.
+- Full report: `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`.
+- Still OPEN: rendered React delayed-response tests; non-production API fault injection; durable orphan-storage recovery; native BN/HI review; offline/reconnect and service-worker lifecycle; B2G-8.5 device/accessibility; B2G-8.6 performance; npm audit triage (8 previously reported vulnerabilities).
+- No production/DB/schema/RLS/auth/secrets/billing/deployment/merge changes. Worker remains network-only. PR #24 OPEN/DRAFT/UNMERGED. B2G-8.4 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## Senior Session 366 — B2G-8.4 nested editor retry-order remediation (2026-12-09)
+
+- Continued from Session 365 on `senior/b2g84-admineditors-audit-2026-12-08`; PR #24 remains OPEN / DRAFT / UNMERGED.
+- Found a residual race in manual `retryLoad`: delayed chapter/lesson retry responses could overwrite lists after the selected subject/chapter changed, despite the normal effects already having generation/lifecycle guards.
+- Added synchronous selected-ID refs, shared chapter/lesson request-generation guards, retry selection checks after awaited reads, and cleanup invalidation on selection change/unmount. Added one AdminEditors regression assertion and updated prior assertions to verify generation-aware cleanup/guards.
+- Exact code/test candidate: `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`. Actions run #236 (`48146684143`) SUCCESS: network UX 28/28, AdminEditors 15/15, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository build assertions PASS. Snapshot manifest 10/10, NUMBERS 138 values/11 identities/6 files, performance, R18, gallery and editable reasoning export assertions PASS.
+- Earlier runs #229/#230 and #232 failed only stale source-test expectations after the implementation changed from boolean cleanup to generation-aware invalidation; those expectations were corrected, not removed. The final exact candidate passed.
+- `npm ci` reports 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades.
+- Still OPEN: rendered delayed-response component/browser tests, live non-production API fault injection, durable storage-cleanup recovery, genuine native BN/HI review, browser/service-worker lifecycle, B2G-8.5 device/accessibility and B2G-8.6 performance/regression. Static tests/build are not runtime proof. Package/lockfile inspection found no React component/browser test harness (Testing Library, React Test Renderer, Playwright, Puppeteer, jsdom, Vitest, Jest or happy-dom); no dependency was added.
+- No live DB/schema/RLS/auth/secrets/billing/production deployment/Cloudflare production-control/merge changes. Worker remains network-only. No junior assignment; no independent human review claimed.
+- B2G-8.4 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; B2G-8 overall and M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md`.
+
+## Senior Session 365 addendum — scoped nested list errors (2026-12-09)
+
+- Fixed the remaining source-level LessonsEditor cross-list error coupling: subject, chapter and lesson reads now own independent error state; each success clears only its own error; the retry banner aggregates remaining errors; the lesson empty-state uses only lesson-load failure.
+- Exact code/test candidate `0a82ec09719361ab84923d6c28d5f460b580704b`. Actions run #216 (`48141169333`): network UX 28/28, AdminEditors 14/14, TypeScript PASS; production build/repository assertions PASS: exact-head run #216 SUCCESS, 1,300/1,300 pages and repository assertions PASS. Earlier run #213 failed two stale assertions expecting shared loadError; corrected.
+- Latest PR #24 remains OPEN/DRAFT/UNMERGED. Do not rely on earlier run #194 as validation of this newer candidate.
+- Runtime delayed-response browser/component test, live API fault injection, native BN/HI review, durable cleanup recovery and B2G-8.5/8.6 gates remain open. B2G-8.4 NOT SEALED.
+
+## Senior Session 365 — B2G-8.4 nested editor request-order correction (2026-12-09)
+
+- **Candidate:** `e0d99096b1d2f0b861901f234b304a2c5767f117` on `senior/b2g84-admineditors-audit-2026-12-08`; PR #24 OPEN / DRAFT / UNMERGED.
+- Fixed stale nested chapter/lesson read responses in `components/AdminEditors.tsx`: effect cleanup invalidates prior requests; stale success/error continuations cannot overwrite current selections; old lesson rows clear while the new chapter loads.
+- Added regression source-contract test. First run #192 (`48139687192`) exposed an assertion-count error only (12 existing AdminEditors tests + network 28/28 passed); corrected the expected cleanup count. Corrected exact-head Actions run #194 (`48139885920`) SUCCESS on `e0d99096b1d2f0b861901f234b304a2c5767f117`: network UX 28/28, AdminEditors 13/13, TypeScript, production build, 1,300/1,300 pages and repository assertions PASS.
+- Remaining known source residual: LessonsEditor still shares one load-error string across subjects, chapters and lessons; sibling success can clear another list's error. Need scoped errors and runtime delayed-response testing.
+- Native Bengali/Hindi review, durable cleanup recovery, browser/API fault injection, B2G-8.5 device/accessibility, B2G-8.6 performance remain open. B2G-8.4 NOT SEALED; no production/DB/merge changes.
+- Report: `session-reports/SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md`.
+
+## Senior Session 364 — B2G-8.4 AdminEditors initial-load empty-state correction (2026-12-09)
+
+- **Verified branch/head:** `senior/b2g84-admineditors-audit-2026-12-08` at `be21011aac728b46a4f9d3748a5a89369564f220`; PR #24 OPEN / DRAFT / UNMERGED, base `senior/b2g84-network-status-live-region-2026-12-08`.
+- Found five AdminEditors empty-state expressions that could announce an empty database before initial reads completed. Added `loaded` gates to all five; all seven editor empty states now require initial load completion. Added a regression assertion enumerating all seven conditions.
+- Exact Actions run #183 (`48137696265`) SUCCESS on the exact head: network UX 28/28, AdminEditors 12/12, TypeScript PASS, production build PASS, 1,300/1,300 static pages, repository assertions PASS. `npm ci` still reports 8 vulnerabilities (1 moderate, 7 high).
+- Full report: `session-reports/SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md`.
+- **Remaining:** rendered browser/API fault injection; AdminEditors nested request-order/error-state runtime review; genuine native Bengali/Hindi review; durable resource-cleanup recovery strategy; B2G-8.5 device/browser/installability/accessibility; B2G-8.6 performance/regression. No production data, schema, RLS/auth, secrets, deployment or merge changes.
+- **Disposition:** B2G-8.4 IN PROGRESS / NOT SEALED; PR #24 remains draft/unmerged. B2-F G-11 DEFERRED; B2G-8 overall and M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 361 — B2G-8.4 request-state and lifecycle hardening (2026-12-08)
 
 **Current disposition: B2G-8.4 IN PROGRESS / NOT SEALED.** Exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN / DRAFT / UNMERGED. Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS at this exact SHA: 28/28 B2G-8.4 source-contract tests, TypeScript no-emit, production build, 1,300/1,300 static pages and repository assertions PASS.
@@ -2232,3 +2280,27 @@ Added `.github/workflows/b2g84-network-ux.yml` with read-only permissions, locke
 ### Session 359 validation result addendum
 
 GitHub Actions run `48114157476` completed **SUCCESS** on exact code SHA `3178e68ad9be74158419083d721540b61eec22b2`: npm ci PASS; focused B2G-8.4 tests 9/9 PASS; TypeScript no-emit PASS; full repository production build PASS. Current branch HEAD `c19d0a1` is six commits ahead of tested SHA; `compare_commits` confirms all six are documentation-only (no app/test/workflow source changes). Cloudflare PR preview for latest docs HEAD was still BUILD IN PROGRESS when checked. This does not resolve the remaining implementation gaps listed above; B2G-8.4 remains NOT SEALED.
+\n\n### Senior Session 362 — AdminEditors audit checkpoint (2026-12-08)\n\nB2G-8.4 remains **IN PROGRESS / NOT SEALED**. Exact PR #23 source HEAD remains `f6ad095a19396a3f63ed73349eabd44ca0f087fc`; tested application SHA remains `649f168ae98c02821116170ffd955817afe3c5e2` (28/28 focused tests, TypeScript, production build and 1,300 static pages PASS in Session 361). Session 362 audited `components/AdminEditors.tsx` exact blob `2c50a9e1cafa775d336af82bf4236c2f2a394121`. New concrete findings: unguarded duplicate CRUD/delete/subject/chapter/import/generate/attach/detach operations; partial CSV import clears the input despite failed rows; bulk test generation may leave published tests without links; resource cleanup can silently leave orphan storage objects; list-load failures can appear empty. No code/tests/build/Actions/runtime/DB/deployment changes in Session 362. Full report is indexed in session archive. Next: implement retry-safe mutation guards and tests on an isolated branch from PR #23 head. PR #23 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; worker remains network-only/no Cache Storage reads or writes.\n
+
+### Senior Session 363 — AdminEditors source remediation checkpoint (2026-12-08)
+
+Session 362's AdminEditors source audit has been remediated at source level on `senior/b2g84-admineditors-audit-2026-12-08`. Final tested code SHA `1ba01b96dfef24ad6b95c46edae0d1b0f221e5e9`; Actions run `48135043358` SUCCESS: network UX 28/28, AdminEditors safety 12/12, TypeScript PASS, production build and repository assertions PASS, static pages 1,300/1,300. Changes cover synchronous duplicate guards, partial CSV retry, test-generation compensation, explicit resource cleanup/retry, all-seven-editor load failure/retry/empty-state handling and accessible feedback. Tests are source-contract checks only; no rendered component/API fault-injection, browser/device/accessibility/performance tests. Storage cleanup retry remains component-state based, not a durable queue. Native Bengali/Hindi review remains open. PR #24 OPEN/DRAFT/UNMERGED; B2G-8.4 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; no production deployment or live data mutation.
+
+
+## Senior Session 368 — B2G-8.4 exact-CI failure diagnosis and assertion correction (2026-12-09)
+
+Recovered `ApexjobmasterGPT.md`, the session archive and current control records; continued on PR #24 branch `senior/b2g84-admineditors-audit-2026-12-08`. Exact candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` Actions run `48148736606`: npm ci PASS; network UX 28/28 PASS; AdminEditors 15/16 FAIL. Failure was a stale test expectation: six direct `LoadRetry message={loadError}` controls were expected, but TestsEditor intentionally combines list + attached-question errors into one control. The existing combined-error assertion already covers that editor. TypeScript/build were skipped after the focused test failure.
+
+Corrected only `tests/b2g84/admin-editors-safety.test.mjs` (direct retry count 6 → 5 with explanation; combined TestsEditor error assertion retained). Correction commit `01f08e10163d6c091c28f5fbb013c69b410d182b`; fetch-back blob `ef3ea9fc7ccd38401af6611825d379352529d28a`. Exact-head Actions run for the corrected commit was not returned by the commit-run queries at report time; focused suite, TypeScript, production build and repository assertions remain PENDING. No app source/dependency/workflow/lockfile/DB/production changes, local runtime claims, production deployment or merge.
+
+B2G-8.4 remains **IN PROGRESS / NOT SEALED**. Remaining: corrected exact-head Actions; rendered delayed-response React/browser testing; safe non-production API fault injection; durable orphan-storage cleanup/recovery; native Bengali/Hindi review; offline/reconnect and service-worker lifecycle; B2G-8.5 Android/installability/accessibility/device checks; B2G-8.6 performance/regression; npm vulnerability triage (prior 8: 1 moderate, 7 high). PR #24 OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; B2G-8 and M5 NOT ACCEPTED; M6 ineligible. Session report: `docs/project-control/session-reports/SESSION-2026-12-09-368-senior-B2G8-4-exact-ci-failure-diagnosis-and-test-contract-correction.md`.
+
+
+
+## Senior Session 369 — B2G-8.4 owner-approved qualified seal and B2G-8.5 release (2026-12-09)
+
+Owner explicitly requested sealing B2G-8.4 to proceed to 8.5. Recorded D-B2G-028: **B2G-8.4 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**, not a claim that unrun runtime/manual gates passed. Exact final PR #24 head `0da1fcec95907fe0451d845418fc079e70007aa2`; Actions run `48151872322` SUCCESS: network UX 28/28, AdminEditors 16/16, TypeScript, production build, 1,300/1,300 pages, repository assertions and B2G-1 snapshot manifest 10/10. Source correction also clears stale attached-question links while a new test loads and disables toggles until the read completes.
+
+**Carry-forward qualifications (NOT PASS):** rendered React/browser delayed-response tests and non-production API fault injection not run; storage cleanup retry is component-local/not durable; native Bengali/Hindi review open; offline/reconnect/service-worker update lifecycle not run; B2G-8.5 device/installability/accessibility/physical-device checks not run; B2G-8.6 performance/integrity/regression not run; npm audit triage open (prior 8: 1 moderate, 7 high); no independent second-person review. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview remained IN PROGRESS at last check; no deployment success claimed.
+
+PR #24 remains OPEN/DRAFT/UNMERGED. Existing PR #21–#24 stack inspected; next 8.5 work should start on a fresh isolated branch based on exact sealed SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, not by modifying a parent branch under the existing stack. B2-F G-11 DEFERRED; B2G-8.4 sealed with qualifications; B2G-8.5 now released to proceed; B2G-8 overall remains IN PROGRESS / NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. Decision D-B2G-028; Session report `docs/project-control/session-reports/SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md`.

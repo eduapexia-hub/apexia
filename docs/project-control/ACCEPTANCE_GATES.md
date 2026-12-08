@@ -1,3 +1,51 @@
+## Senior Session 367 — B2G-8.4 TestsEditor attached-question lifecycle
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Attached-question read error isolation | PASS — SOURCE REVIEW | Separate linked-question error state; successful linked read cannot clear unrelated test/exam/question list error. |
+| Attached-question request ordering | PASS — SOURCE IMPLEMENTATION | Generation guard rejects stale success/error continuations; effect cleanup invalidates pending work on selected-test change/unmount. |
+| Focused regression assertion | ADDED — NOT EXECUTED | Source-contract assertion added; exact candidate Actions run not discoverable yet. |
+| TypeScript / production build / repository assertions | PENDING | Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` has not been validated by a discovered Actions run. |
+| Rendered delayed-response React/browser test | NOT RUN | Source-contract assertion is not runtime proof. |
+
+Candidate report: `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`.
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** All prior runtime, API, native-language, durable-cleanup, device/accessibility and performance blockers remain open.
+
+## Senior Session 366 — B2G-8.4 exact-head gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| LessonsEditor normal nested request ordering | PASS — SOURCE + SOURCE CONTRACT | Effect lifecycle/generation guards prevent stale chapter/lesson success/error results from updating current lists. |
+| LessonsEditor manual retry ordering | PASS — SOURCE + SOURCE CONTRACT | Retry shares request generations, captures selected IDs, checks current selection after awaits, and is invalidated by effect cleanup/unmount. |
+| AdminEditors focused source-contract suite | PASS — EXACT SHA | Actions run 48146684143 on `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`: 15/15. |
+| B2G-8.4 network UX suite | PASS — EXACT SHA | Same run: 28/28. |
+| TypeScript / production build | PASS — EXACT SHA | Same run: TypeScript PASS; production build PASS; 1,300/1,300 static pages and repository assertions PASS. |
+| Repository build assertions | PASS — EXACT SHA | Snapshot 10/10; NUMBERS 138 values/11 identities/6 files; performance, R18, gallery and editable reasoning export assertions PASS. |
+| Rendered delayed-response React/component/browser testing | NOT RUN | Source-contract checks do not execute real React effects, event scheduling or delayed database responses. |
+| Live non-production API fault injection | NOT RUN | No safe staging/API failure injection executed. |
+| Durable resource cleanup recovery | OPEN / QUALIFIED | Existing retry state is component-state based, not a durable orphan-recovery queue. |
+| Native Bengali/Hindi review | OPEN | Genuine native reviewer evidence absent. |
+| B2G-8.5 Android/browser/installability/accessibility | NOT RUN | Device/browser installability, keyboard, screen reader/TalkBack, contrast, 200% zoom/reflow and reduced-motion evidence absent. |
+| B2G-8.6 performance/regression | NOT RUN | Downstream acceptance gate remains open. |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** Exact candidate CI passes, but runtime/manual acceptance is not complete. PR #24 remains OPEN / DRAFT / UNMERGED.
+
+## Senior Session 364 — B2G-8.4 exact-head update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| AdminEditors initial empty-state correctness | PASS — SOURCE CONTRACT | All seven EmptyNotice conditions now wait for initial load completion; five premature conditions corrected; enumerating regression assertion added. |
+| B2G-8.4 focused automated validation | PASS — EXACT SHA | Actions run 48137696265 on `be21011aac728b46a4f9d3748a5a89369564f220`: network UX 28/28, AdminEditors 12/12, TypeScript PASS. |
+| Production build / repository assertions | PASS — EXACT SHA | Same run SUCCESS; 1,300/1,300 static pages generated; repository assertions PASS. |
+| Rendered AdminEditors interactions / live API fault injection | NOT RUN | Source-contract tests do not simulate real component interaction, network faults, partial DB commits or cleanup failures. |
+| Native Bengali/Hindi content review | OPEN | Genuine native-language reviewer evidence not yet supplied. |
+| Resource cleanup durable recovery | OPEN / QUALIFIED | Retry is component-state based, not a durable orphan-recovery queue. |
+| B2G-8.5 Android/browser/installability/accessibility | NOT RUN | Requires supported-device/browser validation. |
+| B2G-8.6 performance/regression | NOT RUN | Downstream after 8.4/8.5 gates. |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** PR #24 remains draft/unmerged. Source-contract and build success do not close runtime/manual gates.
+
 ## Senior Session 361 — B2G-8.4 gate update (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
@@ -2111,3 +2159,89 @@ Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-0
 | Contrast/200% zoom/reflow/reduced motion | NOT RUN | Rendered UI/device checks required; fixed/nowrap pill risk recorded |
 | Push/deep-link | NOT RUN | Separate configured service/device test required |
 | B2G-8.5 overall | **NOT SEALED** | Checklist complete; manual validation evidence and 8.4 implementation remain open |
+\n\n## Senior Session 362 — B2G-8.4 AdminEditors audit gate update (2026-12-08)\n\n| Gate | Status | Evidence / qualification |\n|---|---|---|\n| AdminEditors CRUD busy/duplicate guards | OPEN — SOURCE AUDIT FOUND GAPS | Exams/Lessons/Questions/Tests/Notices/Current Affairs save handlers lack in-flight guards and consistent disabled feedback |\n| AdminEditors row delete guards | OPEN — SOURCE AUDIT FOUND GAPS | Shared RowItem delete callbacks have no row-level pending state/duplicate suppression |\n| Nested subject/chapter create guards | OPEN — SOURCE AUDIT FOUND GAPS | Both insert handlers have no busy/duplicate guard |\n| CSV bulk import partial failure/retry | HIGH / OPEN | Partial success clears original CSV; retry may duplicate successful rows and failed input is lost |\n| Bulk test generation partial link failure | HIGH / OPEN | Published test insert and question-link insert are separate; no compensation/reconciliation for orphan test |\n| Test question attach/detach | OPEN — SOURCE AUDIT FOUND GAPS | No per-question pending guard; stale sort index possible under overlapping toggles |\n| Resource upload/delete storage cleanup | OPEN — SOURCE AUDIT FOUND GAPS | Cleanup is fire-and-forget; cleanup failure is not visible or retryable |\n| Admin list loading failure vs empty | OPEN — SOURCE AUDIT FOUND GAPS | Several nested loaders do not expose error/retry states |\n| Session 362 remediation runtime/tests | NOT RUN | Read-only audit only; no app/test change or Actions run |\n\nOverall B2G-8.4 remains IN PROGRESS / NOT SEALED. Session 361 automated evidence remains exact-SHA scoped to `649f168ae98c02821116170ffd955817afe3c5e2`; it does not close AdminEditors.\n
+
+## Session 363 — AdminEditors remediation evidence (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Seven editor save handlers: duplicate guard and pending state | PASS — SOURCE CONTRACT | Exact SHA `1ba01b96dfef24ad6b95c46edae0d1b0f221e5e9`; AdminEditors test #2; runtime interaction not tested |
+| Row delete / nested subject and chapter creation guards | PASS — SOURCE CONTRACT | AdminEditors tests #3–4; browser/API fault injection not run |
+| CSV partial-import retry preserves failed rows and excludes successful rows | PASS — SOURCE CONTRACT | AdminEditors test #5; no live database failure injection |
+| Bulk test generation compensation and orphan disclosure | PASS — SOURCE CONTRACT | AdminEditors test #6; no live partial-commit injection; not an atomic transaction |
+| Question attach/detach serialization | PASS — SOURCE CONTRACT | AdminEditors test #7; no live API race injection |
+| Resource storage cleanup result, retry and deletion order | PASS — SOURCE CONTRACT WITH QUALIFICATION | Tests #8–10; retry state is not durable across page abandonment |
+| Seven editor load errors, retry and post-load empty states | PASS — SOURCE CONTRACT | Test #11; no rendered-browser network failure test |
+| Accessible status/error semantics | PASS — SOURCE CONTRACT | Test #12; screen-reader/TalkBack/manual keyboard checks not run |
+| Exact-candidate CI | PASS | Run `48135043358`: network 28/28; AdminEditors 12/12; TypeScript; production build; 1,300/1,300 pages; repository assertions |
+| Live browser/API fault injection and rendered interaction | NOT RUN | Required before B2G-8.4 acceptance |
+| Native Bengali/Hindi review | OPEN | Content/terminology review still required |
+
+Overall B2G-8.4 remains IN PROGRESS / NOT SEALED. Source-contract passes do not replace runtime/manual acceptance.
+
+## Session 365 — nested editor request ordering (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Subject change invalidates prior chapter-list request | PASS — SOURCE IMPLEMENTATION / TEST PENDING | Both nested effects now use cleanup-scoped active guards; source-contract regression added; candidate `e0d99096b1d2f0b861901f234b304a2c5767f117`; run #194 `48139885920` SUCCESS: network 28/28, AdminEditors 13/13, TypeScript, production build, 1,300 pages and repo assertions |
+| Chapter change invalidates prior lesson-list request | PASS — SOURCE IMPLEMENTATION / TEST PENDING | Same cleanup guard; old lesson rows cleared while new chapter loads |
+| Cross-list error isolation | OPEN | Shared LessonsEditor loadError can still be cleared by a successful sibling read |
+| Delayed-response component/browser test | NOT RUN | Source regex checks are not rendered interaction or real API fault injection |
+| Native Bengali/Hindi review | OPEN | Qualified native-language reviewers/evidence not yet available |
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED; do not treat source guards as runtime acceptance.
+
+
+## Session 365 addendum — scoped nested list errors (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Subject/chapter/lesson errors isolated | SOURCE FIX IMPLEMENTED; PASS — EXACT-HEAD CI | Candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; subject/chapter/lesson each own error state; successful sibling reads no longer clear another list's error |
+| Exact-head focused checks | PASS | Actions run #216 `48141169333`: network UX 28/28, AdminEditors 14/14, TypeScript PASS |
+| Production build and repository assertions | IN PROGRESS at update | Must verify run #216 final result before acceptance |
+| Delayed-response component/browser and live API failure injection | NOT RUN | Source-contract tests do not establish rendered behavior |
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED.
+
+
+
+## Session 368 — B2G-8.4 exact-candidate validation and residual acceptance (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Session 367 attached-question request-order source fix | PASS — SOURCE IMPLEMENTATION | Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; independent linked-question error; request generation; selection/unmount invalidation |
+| Candidate `40dfb69d` exact Actions | FAIL — TEST ASSERTION | Run `48148736606`: npm ci PASS; network UX 28/28 PASS; AdminEditors 15/16. One count assertion expected six direct single-error LoadRetry controls but TestsEditor combines its two errors in one control. TypeScript/build skipped. |
+| Corrected assertion | SOURCE CORRECTION FETCH-BACK PASS | Commit `01f08e10163d6c091c28f5fbb013c69b410d182b`; direct control count 5; existing combined TestsEditor error assertion retained; blob `ef3ea9fc7ccd38401af6611825d379352529d28a` |
+| Corrected candidate exact Actions | PENDING | No exact-head run returned at Session 368 close. Must verify focused tests, TypeScript, production build and repository assertions at exact correction SHA. |
+| Rendered React delayed-response behavior | NOT RUN | No component/browser harness execution or manual interaction evidence |
+| Non-production API failure/retry injection | NOT RUN | No controlled backend fault injection |
+| Durable storage orphan recovery | OPEN / NOT IMPLEMENTED | Current retry is component-local; durable queue/record would require separate reviewed design and any schema/RLS approval |
+| Native Bengali/Hindi review | OPEN | Qualified native reviewers not evidenced |
+| Offline/reconnect and service-worker lifecycle | NOT RUN | Browser/runtime evidence absent |
+| B2G-8.5 device/installability/accessibility | NOT RUN | Android/browser, keyboard, screen reader, contrast, 200% zoom/reflow and reduced motion remain downstream |
+| B2G-8.6 performance/regression | NOT RUN | Performance and regression evidence absent |
+| Dependency audit | OPEN | Prior npm audit: 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** PR #24 OPEN/DRAFT/UNMERGED. Do not advance the 8.5 acceptance gate or infer 8.4 completion from source-contract checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 368 report.
+
+
+## Session 369 — B2G-8.4 qualified seal and 8.5 release (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| B2G-8.4 source UX and AdminEditors remediation | ACCEPTED — QUALIFIED SEAL | Owner instruction to seal 8.4; D-B2G-028; exact SHA `0da1fcec95907fe0451d845418fc079e70007aa2` |
+| Exact-candidate focused suites | PASS | Actions run `48151872322`: network UX 28/28; AdminEditors 16/16 |
+| TypeScript / production build | PASS | Same exact-head run; `npx tsc --noEmit` and `npm run build` succeeded |
+| Static generation / repository assertions | PASS | 1,300/1,300 pages; R18, gallery, editable reasoning export assertions pass |
+| B2G-1 snapshot manifest | PASS WITH QUALIFICATION | 10/10 exact committed Git blob hashes; atomicity remains `NOT_PROVEN_NON_ATOMIC` |
+| Rendered React/browser delayed-response tests | NOT RUN — CARRY FORWARD | No component/browser runtime harness evidence |
+| Non-production API failure/retry/upload/delete injection | NOT RUN — CARRY FORWARD | No controlled backend fault injection |
+| Durable orphan-storage recovery | OPEN — CARRY FORWARD | Retry is component-local, not durable across reload/page abandonment |
+| Native Bengali/Hindi review | OPEN — CARRY FORWARD | Native content/terminology review not evidenced |
+| Offline/reconnect/service-worker update lifecycle | NOT RUN — CARRY FORWARD | Browser lifecycle evidence absent |
+| B2G-8.5 device/installability/accessibility | NEXT WORKSTREAM — NOT RUN | Android/browser install, keyboard, screen reader, contrast, 200% zoom/reflow, reduced-motion and physical-device matrix |
+| B2G-8.6 performance/integrity/regression | NEXT WORKSTREAM — NOT RUN | No performance/regression acceptance evidence |
+| Dependency audit | OPEN — CARRY FORWARD | Prior npm audit: 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades |
+| Independent second-person review | NOT PERFORMED | No independent human reviewer; owner accepted qualified disposition |
+
+**B2G-8.4: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. B2G-8.5: RELEASED TO PROCEED; NOT SEALED. B2G-8 overall: IN PROGRESS / NOT SEALED.** PR #24 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See D-B2G-028 and Session 369 report.

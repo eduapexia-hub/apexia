@@ -1994,3 +1994,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - npm ci PASS; `npm run test:b2g84-network-ux` PASS (9/9); `npx tsc --noEmit` PASS; `npm run build` PASS.
 - Current branch HEAD at comparison time `c19d0a160ec763a86cfa06e839f07b8512361398` is six commits ahead and zero behind; all six commits are documentation-only. The tested app/test/workflow source is unchanged since the passing SHA.
 - Cloudflare PR preview on latest docs HEAD was BUILD IN PROGRESS at last query; do not claim preview completion.
+\n\n### Session 362 — AdminEditors nested mutation audit\n\n- Exact source HEAD: `f6ad095a19396a3f63ed73349eabd44ca0f087fc`; AdminEditors blob SHA: `2c50a9e1cafa775d336af82bf4236c2f2a394121`.\n- PR #23 remains OPEN/DRAFT/UNMERGED.\n- Read-only source inventory found unguarded CRUD/deletes/nested creates/import/generate/attach/detach, unsafe partial CSV retry/input clearing, possible published test orphans on link failure, untracked storage cleanup failure and admin list error/empty ambiguity.\n- No tests/build/Actions/runtime/DB/deployment run in Session 362. See `session-reports/SESSION-2026-12-08-362-senior-B2G8-4-admineditors-nested-mutation-audit.md`.\n
+
+### Session 363 — AdminEditors remediation and exact-candidate validation
+
+- Branch `senior/b2g84-admineditors-audit-2026-12-08`; final tested code SHA `1ba01b96dfef24ad6b95c46edae0d1b0f221e5e9`.
+- GitHub Actions run [48135043358](https://github.com/eduapexia-hub/apexia/actions/runs/48135043358) SUCCESS: B2G-8.4 network UX 28/28; AdminEditors safety 12/12; `npx tsc --noEmit` PASS; `npm run build` PASS; 1,300/1,300 static pages; repository build assertions PASS.
+- AdminEditors tests cover guards, failed-row CSV retry, generation compensation, question-link serialization, resource cleanup, all-seven-editor load error/empty states and accessible status semantics. These are source-contract tests, not live API/browser interaction evidence.
+- Dependency install still reports 8 vulnerabilities (1 moderate, 7 high); no upgrades applied. See `session-reports/SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md`.

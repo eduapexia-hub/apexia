@@ -1,3 +1,15 @@
+### B2G-8.4 — Session 367 TestsEditor attached-question request ordering (2026-12-09)
+
+TestsEditor attached-question reads now have an independent error state and generation-based stale-response invalidation when the selected test changes or the editor unmounts. Added source-contract regression coverage. Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; exact-candidate Actions run was not discoverable, so tests/TypeScript/build are PENDING. This is not runtime proof. See `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 remain sequential downstream gates.
+
+### B2G-8.4 — Session 366 nested editor retry-order remediation (2026-12-09)
+
+Manual retry requests for LessonsEditor chapter/lesson lists now share request-generation invalidation with normal selection effects; captured subject/chapter IDs are checked after awaits, and cleanup/unmount invalidates pending retries. Exact candidate `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`, Actions run 48146684143 SUCCESS: network 28/28, AdminEditors 15/15, TypeScript/build, 1,300/1,300 static pages and repository assertions PASS. This is source/CI evidence only. Delayed-response component/browser tests, live non-production API fault injection, durable cleanup recovery, native BN/HI review and manual lifecycle validation remain open. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 stay sequential downstream gates.
+
+### B2G-8.4 — Session 364 AdminEditors initial-load correction (2026-12-09)
+
+Five premature empty-state conditions in AdminEditors now wait for initial reads to complete; a focused regression assertion enumerates all seven editors. Exact Actions run 48137696265 succeeds at `be21011aac728b46a4f9d3748a5a89369564f220` (network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300 static pages, repository assertions). This is source/CI evidence only. B2G-8.4 remains IN PROGRESS / NOT SEALED pending browser/API fault injection, native Bengali/Hindi review, nested request-order validation and manual lifecycle checks. B2G-8.5 and 8.6 remain sequential downstream gates; do not bypass 8.4 acceptance.
+
 ### B2G-8.4 Session 355 route audit addendum
 
 All 37 route page entry points were enumerated. High-risk issues: /exams/live and /tests/live conflate failure with missing; /daily-quiz turns sampler failure into empty content; /practice contains outdated offline-cache wording; /resources lacks rejection handling; /syllabus-prototype has no retry. Full nested child/form behavior remains open. See B2G-8.4 contract §9; no code implementation yet.
@@ -890,3 +902,22 @@ B2G-8 overall remains IN PROGRESS / NOT SEALED. No offline feature claim, cache 
 ## B2G-8.5 — Session 356 validation precheck (2026-12-08)
 
 Published a source-level PWA/device/accessibility validation packet and manual checklist. PwaSetup, manifest, network-only worker and root layout reviewed. Source gap: offline notice has no explicit status live-region semantics; fixed/nowrap install pill needs rendered keyboard, zoom, reflow and contrast validation. Android/browser installability, airplane-mode, reconnect, storage, keyboard, screen-reader, contrast, 200% zoom, reduced-motion and push tests remain NOT RUN. B2G-8.4 is still design-only/not implemented, so proposed retry/recovery UX cannot yet be validated. B2G-8.5 NOT SEALED; proceed by implementing bounded 8.4 fixes/tests, then execute the manual matrix on real supported devices/browsers.
+
+## B2G-8.4 — Session 365 continuation (2026-12-09)
+
+Nested subject/chapter request-order race corrected at source: stale chapter/lesson requests are invalidated on effect cleanup and cannot overwrite the active selection. Regression source-contract test added; exact-head run #194 `48139885920` on candidate `e0d99096b1d2f0b861901f234b304a2c5767f117` SUCCESS: network 28/28, AdminEditors 13/13, TypeScript, production build, 1,300 pages and repo assertions. Next: verify CI, split LessonsEditor load errors by subject/chapter/lesson, add delayed-response runtime coverage where feasible, then reconcile browser/API fault injection, native BN/HI review and durable cleanup recovery. 8.4 remains NOT SEALED. 8.5 and 8.6 remain sequential downstream; no milestone skip.
+
+
+
+## B2G-8 sequencing checkpoint — Session 368 (2026-12-09)
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED. Session 367's TestsEditor attached-question request-order source fix is present, but exact candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` Actions run `48148736606` failed one AdminEditors source-contract assertion (15/16; network suite 28/28). The assertion count was corrected in test-only commit `01f08e10163d6c091c28f5fbb013c69b410d182b`; corrected exact-head Actions remains pending. Do not treat source-contract success as browser/runtime acceptance.
+
+**Next dependency order:** (1) obtain corrected exact-head focused/TypeScript/build/repository-assertion PASS; (2) complete rendered delayed-response and non-production API failure/retry evidence; (3) resolve durable orphan-storage recovery design or record a bounded, owner-approved qualification without altering DB/schema; (4) obtain native Bengali/Hindi review; (5) finish offline/reconnect/service-worker lifecycle and B2G-8.5 device/installability/accessibility gates; (6) B2G-8.6 performance/regression. Keep PR #24 OPEN/DRAFT/UNMERGED until objective gates and owner acceptance are satisfied. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 remains ineligible.
+
+
+## B2G-8.4 qualified close / B2G-8.5 release — Session 369 (2026-12-09)
+
+B2G-8.4 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-028. Final exact SHA `0da1fcec95907fe0451d845418fc079e70007aa2`; Actions run `48151872322` SUCCESS (network 28/28, AdminEditors 16/16, TypeScript, production build, 1,300 pages and repository assertions). This closes the source UX delivery gate only. Rendered React/API fault injection, durable orphan cleanup, native Bengali/Hindi review and lifecycle/device/performance tests remain visible qualifications; none is a PASS.
+
+**Next:** B2G-8.5 device/installability/accessibility validation is released to proceed. Create a fresh branch based on the exact sealed 8.4 SHA rather than modifying the existing PR #21–#24 parent stack. Reconcile the Session 356 manual checklist against current source; the offline notice now has live-region semantics, while install-pill focus/zoom/reflow/contrast and actual installability still need rendered/device evidence. Execute the manual matrix with exact device/browser/OS and evidence; retain unrun items as NOT RUN. B2G-8.6 performance/integrity/regression remains after 8.5. B2G-8 overall and M5 remain NOT ACCEPTED; B2-F G-11 DEFERRED; M6 ineligible.
