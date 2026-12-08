@@ -79,3 +79,10 @@ The service worker remains network-only. No Cache Storage or offline-content pro
 3. Obtain reproducible manual evidence against the exact resulting application SHA using named Android/browser/OS and desktop browser/screen-reader combinations. Do not infer device acceptance from source assertions or Actions.
 4. Keep B2G-8.5 IN PROGRESS / NOT SEALED until manual evidence is reviewed or the owner explicitly accepts a documented qualified disposition.
 
+## Final exact-head Actions result and relay verification
+
+Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) completed **SUCCESS** on exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`. The job and all steps succeeded: locked dependency installation; B2G-8.5 source suite (eight tests); inherited B2G-8.4 network UX; inherited AdminEditors safety; TypeScript validation; production build and repository assertions. The cancelled intermediate run 48158387324 on `eb82528...` is not acceptance evidence.
+
+At final relay verification PR #25 remains OPEN / DRAFT / UNMERGED at head `4432875a631a8f1c1e2153e8a55b44de25772029`. GitHub compare from tested application candidate `e7b5b53...` reports six commits ahead, with changes limited to project-control/session-report documents; no application source, tests, package manifest/lockfile or workflow changed after the successful run. Run 48158453887 therefore remains exact application-candidate evidence for the current PR head.
+
+**Automated source/build gate: PASS at exact application candidate.** This does not establish rendered accessibility or device installability. All manual/device/network/storage/push/no-JS items in the Session 356 checklist remain NOT RUN. B2G-8.5 remains IN PROGRESS / NOT SEALED. No merge or deployment was performed.
