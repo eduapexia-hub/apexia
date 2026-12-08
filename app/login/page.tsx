@@ -62,15 +62,15 @@ export default function LoginPage() {
 
           <label className="mt-4 block font-black text-[var(--color-cocoa)]">My qualification</label>
           <div className="mt-1.5 flex flex-wrap gap-2">
-            {["Class 8", "Madhyamik", "Higher Secondary", "Graduate", "Post Graduate"].map((q) => <button key={q} onClick={() => setForm({ ...form, qualification: q })} className={form.qualification === q ? "btn-gold !min-h-[40px] !px-3.5 !text-[.82rem]" : "btn-cream !min-h-[40px] !px-3.5 !text-[.82rem]"}>{q}</button>)}
+            {["Class 8", "Madhyamik", "Higher Secondary", "Graduate", "Post Graduate"].map((q) => <button type="button" key={q} onClick={() => setForm({ ...form, qualification: q })} className={form.qualification === q ? "btn-gold !min-h-[40px] !px-3.5 !text-[.82rem]" : "btn-cream !min-h-[40px] !px-3.5 !text-[.82rem]"}>{q}</button>)}
           </div>
 
           <label className="mt-4 block font-black text-[var(--color-cocoa)]">I learn best in</label>
           <div className="mt-1.5 flex gap-2">
-            {([["en", "English"], ["bn", "বাংলা"], ["hi", "हिन्दी"]] as const).map(([v, l]) => <button key={v} onClick={() => setForm({ ...form, lang: v })} className={form.lang === v ? "btn-gold !min-h-[40px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[40px] !px-4 !text-[.85rem]"}>{l}</button>)}
+            {([["en", "English"], ["bn", "বাংলা"], ["hi", "हिन्दी"]] as const).map(([v, l]) => <button type="button" key={v} onClick={() => setForm({ ...form, lang: v })} className={form.lang === v ? "btn-gold !min-h-[40px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[40px] !px-4 !text-[.85rem]"}>{l}</button>)}
           </div>
 
-          {msg && <p className="mt-4 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]" role="status" aria-live="polite" aria-atomic="true">{msg}</p>}
+          {msg && <p id="login-status" className="mt-4 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]" role="status" aria-live="polite" aria-atomic="true">{msg}</p>}
           <button type="button" onClick={start} className="btn-gold mt-6 w-full !text-lg">🚀 Create My Free Account</button>
           <p className="mt-3 text-center text-[.8rem] font-medium text-[var(--color-toffee)]">Free forever for 80–90% of Apexia. Your data stays on your device until you connect an email.</p>
         </div>
@@ -98,10 +98,11 @@ export default function LoginPage() {
           </div>
           <p className="mt-3.5 rounded-xl bg-[#FEF3C7] px-3.5 py-2 text-center text-[.84rem] font-black text-[var(--color-copper)]">Serious aspirants keep their Apexia ID on — one link, lifetime of preparation. 🌟</p>
           <div className="mt-4 flex gap-2">
-            <input id="login-email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
+            <label htmlFor="login-email" className="sr-only">Email address</label>
+            <input id="login-email" aria-describedby="login-status" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
             <button type="button" onClick={emailLogin} disabled={emailBusy} className="btn-gold shrink-0 !min-h-[44px]">{emailBusy ? "Sending…" : "Send My Link ✨"}</button>
           </div>
-          <p className="mt-2.5 text-[.78rem] font-medium text-[var(--color-toffee)]" role="status" aria-live="polite" aria-atomic="true">We respect toppers: no spam, no selling your data — only your exam, your progress, your success. {supabaseReady ? "" : "Device account above is fully working today."}</p>
+          <p className="mt-2.5 text-[.78rem] font-medium text-[var(--color-toffee)]">We respect toppers: no spam, no selling your data — only your exam, your progress, your success. {supabaseReady ? "" : "Device account above is fully working today."}</p>
         </div>
       </main>
       <BottomNav />
