@@ -1,3 +1,11 @@
+## Senior Session 354 — B2G-8.3 qualified safety closure and 8.4 handoff (2026-12-08)
+
+- Recovered full Library operating prompt and Sessions 352–353; verified PR #20 OPEN/DRAFT/UNMERGED, source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233, zero PR reviews/threads, empty Actions workflow/status lookups, and preview-only Cloudflare success comment.
+- Fetched current public/sw.js, components/PwaSetup.tsx and focused test source. Confirmed network-only worker/no fetch interception/no Cache Storage reads or writes/exact legacy cache deletion/push retention/truthful offline notice. 5/5 tests are prior evidence, not rerun.
+- Reconciled Session 353 owner decision: safety interlock CLOSED WITH QUALIFICATIONS; offline-cache feature NOT COMPLETE; overall 8.3 NOT SEALED. Updated control centre and report index.
+- Next: B2G-8.4 repository-only UX state inventory, state/copy/accessibility matrix and deterministic test design. Cache-dependent behavior remains unavailable; separate scope/security approval required before enabling cache functionality.
+- No app/runtime/cache/DB/auth/secrets/production/deployment/billing/PR lifecycle change; no tests or Actions run.
+
 ### Senior Session 348 — B2G-8.3 trust-root and resource inventory (2026-12-08)
 
 - Read full Library `ApexJobMasterGPT.md`; recovered Session 347 report, archive and control records at PR head.
