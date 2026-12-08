@@ -1,3 +1,18 @@
+## Senior Session 364 — B2G-8.4 exact-head update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| AdminEditors initial empty-state correctness | PASS — SOURCE CONTRACT | All seven EmptyNotice conditions now wait for initial load completion; five premature conditions corrected; enumerating regression assertion added. |
+| B2G-8.4 focused automated validation | PASS — EXACT SHA | Actions run 48137696265 on `be21011aac728b46a4f9d3748a5a89369564f220`: network UX 28/28, AdminEditors 12/12, TypeScript PASS. |
+| Production build / repository assertions | PASS — EXACT SHA | Same run SUCCESS; 1,300/1,300 static pages generated; repository assertions PASS. |
+| Rendered AdminEditors interactions / live API fault injection | NOT RUN | Source-contract tests do not simulate real component interaction, network faults, partial DB commits or cleanup failures. |
+| Native Bengali/Hindi content review | OPEN | Genuine native-language reviewer evidence not yet supplied. |
+| Resource cleanup durable recovery | OPEN / QUALIFIED | Retry is component-state based, not a durable orphan-recovery queue. |
+| B2G-8.5 Android/browser/installability/accessibility | NOT RUN | Requires supported-device/browser validation. |
+| B2G-8.6 performance/regression | NOT RUN | Downstream after 8.4/8.5 gates. |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** PR #24 remains draft/unmerged. Source-contract and build success do not close runtime/manual gates.
+
 ## Senior Session 361 — B2G-8.4 gate update (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
