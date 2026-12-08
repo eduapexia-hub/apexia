@@ -2375,3 +2375,12 @@ Fetched all 13 public Jobs data files at PR #20 source head `2c7923afc1ab38b908c
 ## Senior Session 351 — B2G-8.3 asset and producer-chain mapping (2026-12-08)
 
 Fetched nine static assets, search payloads, Life Engine sources/catalogue and exact generator source at PR #20 tree. All candidate assets/payloads remain NOT_ADMITTED; no trusted release-wide generation manifest or transfer/device budget proven. Identified Life Engine localStorage profile/attempt/milestone state (`apexia.life.profile.v1`) as NEVER CACHE. Generator raw/gzip report is build-only, not device measurement. Published mapping and report. No code/cache/DB/auth/secret/production/deployment/billing changes or tests/build/Actions/runtime run. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Senior Session 352 — B2G-8.3 blocker-clearing and closure assessment (2026-12-08)
+
+- Exact assessed PR #20 head: `f058cadd025d59619d83ecdd63293be39d0552d5`; report: `docs/project-control/session-reports/SESSION-2026-12-08-352-senior-B2G8-3-blocker-clearing-and-closure-assessment.md` (commit `738a2faebbb1d1487ac87d26d3838805e33dd232`).
+- Recommended containment: keep Cache Storage reads/writes disabled. This removes the active cache pipeline's trust/quota/partial-write/stale-response risk but is not offline-cache delivery.
+- Proposed split disposition: safety interlock COMPLETE WITH QUALIFICATIONS; offline-cache product NOT COMPLETE; full B2G-8.3 NOT SEALED absent owner acceptance and feature gates.
+- No cache paths admitted, budget claimed, signing key/secret created, staging/commit/rollback implemented, or browser/device validation performed. No app/runtime/DB/auth/production/deployment/billing change.
+- PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
