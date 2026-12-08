@@ -1,3 +1,11 @@
+## B2G-8.3 — Session 347 remaining implementation blockers (2026-12-08)
+
+- **Trusted release-manifest authenticity/key custody — OPEN.** No approved signing-key custody, release-signing workflow or independent trust root exists. A manifest and digest served from the same compromised origin do not independently authenticate one another. No key was generated or stored. Required: define a zero-cost trust root and explicit compromise limitations before enabling resource caching.
+- **Measured resource inventory and numeric byte budgets — OPEN.** The referenced blueprint JSON contains 17,144,211 UTF-8 text characters and is excluded from precache. Complete compressed/decoded sizes for all candidate static, lesson, test and bank resources and supported-device storage measurements are not available. Required: exact resource inventory and measurements before setting budgets.
+- **Full cache implementation/runtime proof — OPEN.** Current worker is intentionally network-only. No lesson/topic, seed-test, bank-shard or hashed-build-asset cache pipeline exists. Browser/Android Cache Storage, offline, multi-tab, quota, update/rollback, accessibility and performance tests remain NOT RUN.
+- **Independent review — OPEN.** Session 347 was performed by the sole senior; no independent human review was available/performed.
+- **Impact:** Offline saved-page/lesson capability is not promised. Existing live features continue to require network; push behaviour is retained at source level. Do not claim B2G-8.3 complete or enable caching until the gates above are evidenced.
+
 ## B2G-7.3 — Session 340 final review gate
 
 - All executable gates PASS: 97/97 per-case, 12/12 global, H0–H6 (H6 scope-qualified), 74/74 tests, 5/5 legacy CSV parity.
