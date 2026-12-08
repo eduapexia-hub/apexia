@@ -26,7 +26,7 @@ function StatusSel({ f, set }: { f: F; set: (f: F) => void }) {
 }
 function Msg({ m }: { m: string }) {
   if (!m) return null;
-  return <p className={`mt-3 rounded-xl px-4 py-2.5 font-bold ${m.startsWith("❌") || m.startsWith("⚠️") ? "bg-[#FFF1E6] text-[#9A3412]" : "bg-[#F7FEE7] text-[#3F6212]"}`}>{m}</p>;
+  return <p role="status" aria-live="polite" className={`mt-3 rounded-xl px-4 py-2.5 font-bold ${m.startsWith("❌") || m.startsWith("⚠️") ? "bg-[#FFF1E6] text-[#9A3412]" : "bg-[#F7FEE7] text-[#3F6212]"}`}>{m}</p>;
 }
 function LoadRetry({ message, onRetry }: { message: string; onRetry: () => void }) {
   const retryAction = useActionLock();
