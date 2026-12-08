@@ -937,3 +937,8 @@ The install prompt now constrains width, wraps label/content, respects the botto
 ## B2G-8.5 — Session 372 exact-head CI and contrast correction
 
 A dedicated branch-scoped workflow is active and run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) targets exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`. Seven B2G-8.5 source checks, inherited B2G-8.4 network/AdminEditors suites and TypeScript passed; production build/repository assertions were still in progress at the checkpoint. Install-button text foreground corrected to `#654000` (calculated 5.12:1 on darkest gradient stop) and a regression assertion added. Next: obtain final build conclusion, then execute Session 356 physical-device/browser/accessibility matrix. Do not infer rendered contrast or installability from source calculations. B2G-8.5 remains IN PROGRESS / NOT SEALED; 8.6 stays downstream.
+
+
+### Session 372 final CI result
+
+The dedicated workflow passed at exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`, run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333): B2G-8.5 7/7, inherited network UX 28/28, AdminEditors 16/16, TypeScript, production build, 1,300 static pages and repository assertions PASS. Current PR head `e9480716c266ac2e28d5cb8820f2293e04702db7` differs only by 11 documentation/control-record commits. Manual/device/browser acceptance remains downstream and NOT RUN; 8.5 not sealed.
