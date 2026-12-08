@@ -1845,3 +1845,19 @@ No B2G-8 implementation, build, runtime, Actions, DB, deployment or billing acti
 | B2G-8.3 implementation | NOT AUTHORIZED | Separate implementation gate required |
 
 No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACCEPTED or M6 gate.
+
+## Senior Session 345 — B2G-8.1 disposition (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Numeric freshness policy | PASS — contract baseline | Max ages and stale ceilings defined per content class |
+| Provenance/time semantics | PASS — contract baseline | checkedAt, publishedAt and contentVersion distinguished |
+| Route/data matrix | PASS — source-level | All 37 entry points mapped; 8.2 must derive exact child request allowlists |
+| Privacy/local-account exclusions | PASS — contract baseline | Auth/account/admin/personal/notifications/Supabase/live responses excluded |
+| Offline/stale/failure states | PASS — contract baseline | No generic home fallback; no empty-success substitution |
+| Update/rollback requirements | PASS — requirements only | Mechanism design remains in 8.2 |
+| English/Bengali/Hindi copy | PASS — proposed | Native-language review before release |
+| Independent human review | NOT PERFORMED | Owner-authorised single-reviewer route; no independent reviewer engaged |
+| Runtime/device/accessibility validation | NOT PERFORMED | Later 8.5/8.6 |
+| B2G-8.1 overall | **COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE** | No implementation authority |
+
