@@ -94,3 +94,14 @@ test("operation feedback and load failures are announced accessibly", () => {
   assert.match(editors, /role="status" aria-live="polite"/);
   assert.match(editors, /role="alert" aria-live="assertive"/);
 });
+
+test("nested subject and chapter reads ignore responses after selection changes", () => {
+  const lessonsStart = editors.indexOf("function LessonsEditor()");
+  const lessonsEnd = editors.indexOf("/* ============ ", lessonsStart + 1);
+  const lessons = editors.slice(lessonsStart, lessonsEnd < 0 ? undefined : lessonsEnd);
+  assert.equal((lessons.match(/let active = true;/g) ?? []).length, 2, "chapter and lesson effects each own a request lifecycle");
+  assert.equal((lessons.match(/return \(\) => \{ active = false; \};/g) ?? []).length, 2, "both effects invalidate on cleanup");
+  assert.equal((lessons.match(/if \(!active\) return;/g) ?? []).length, 3, "late success/error continuations cannot overwrite the current selection");
+  assert.match(lessons, /if \(active\) setLoadError\(`Could not load chapters:/);
+  assert.match(lessons, /if \(!active\) return;[\s\S]*?setLoadError\(`Could not load lessons:/);
+});
