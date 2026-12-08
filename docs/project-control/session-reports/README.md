@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 343)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md](SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md) | Senior — B2G-8.0 route sensitivity sample | Inspects 11 representative routes across login, onboarding, notifications, exam/test/lesson/practice, syllabus, dashboard, admin and desk. Finds mixed static/dynamic and personalized flows; confirms explicit route/data cache eligibility is required. 8.0 remains partial; no runtime or code changes. |
+
 ## New report — 2026-12-08 (Session 342)
 
 | Report | Agent / task | Summary |
