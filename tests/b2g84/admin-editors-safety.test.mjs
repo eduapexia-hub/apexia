@@ -77,21 +77,12 @@ test("resource deletion checks storage cleanup before deleting its database row"
 });
 
 test("all seven editors distinguish unavailable lists from genuine empty results", () => {
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \\[loadError, setLoadError\\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \[loadError, setLoadError\] = useState\(" "\);/g) ?? []).length, 0);
-  assert.equal((editors.match(/const \[loadError, setLoadError\] = useState\(\"\"\);/g) ?? []).length, 7);
+  assert.equal(editors.split('const [loadError, setLoadError] = useState("");').length - 1, 7);
   assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 7);
   assert.equal((editors.match(/<EmptyNotice empty=/g) ?? []).length, 7);
-  assert.match(editors, /Could not load chapters:/);
-  assert.match(editors, /Could not load lessons:/);
-  assert.match(editors, /Could not load attached questions:/);
+  assert.ok(editors.includes("Could not load chapters:"));
+  assert.ok(editors.includes("Could not load lessons:"));
+  assert.ok(editors.includes("Could not load attached questions:"));
 });
 
 test("operation feedback and load failures are announced accessibly", () => {
