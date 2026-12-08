@@ -1,3 +1,15 @@
+## B2G-7.3 — Session 338 global semantic assertions passed; H4–H6 open (2026-12-08)
+
+- **SEMANTIC-ORACLE:** 97/97 A01–A30 per-case assertions PASS and 12/12 canonical global assertions PASS on exact SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`; Actions run `48020178519` SUCCESS; 61/61 tests passed.
+- **GLOBAL-ASSERTION-SOURCE:** recovered from Session 326 / oracle `globalAssertions`; Session 337's incomplete-lookup discrepancy corrected.
+- **H2:** pure semantic execution PASS within test-only synthetic adapter.
+- **H3:** namespace/provenance/hierarchy PASS within test-only synthetic fixture scope.
+- **H4:** pinned legacy output parity NOT VERIFIED.
+- **H5:** failure injection, staged atomic output and rollback NOT IMPLEMENTED / NOT VERIFIED.
+- **H6:** disposable-root containment, input/output hashes, cleanup attestation and hard network isolation NOT VERIFIED. Hosted Actions is not proof of OS-level network isolation.
+- H0/H1 source hash/attestation checklist needs independent confirmation. Exact-current-HEAD independent human review and owner acceptance outstanding.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 337 per-case semantic oracle complete; invariant source discrepancy (2026-12-08)
 
 - **PER-CASE-ORACLE:** 97/97 assertions A01–A30 implemented and passed on exact SHA `8c945f41022da0ad22ea70cdf356841a14386651`; Actions run `48019192596` SUCCESS.
