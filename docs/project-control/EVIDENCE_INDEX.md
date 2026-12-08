@@ -1948,3 +1948,13 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/project-control/session-reports/SESSION-2026-12-08-351-senior-B2G8-3-asset-and-producer-chain-mapping.md`: Session 351 asset/producer-chain review.
 
 Sessions 349–351 are read-only source/metadata investigations and project-control records. No resource allowlist or cache writes, no trust key/secret, no app/DB/auth/production/deployment/billing change, and no browser/Android/runtime test. B2G-8.3 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+
+
+## Session 358 — B2G-8.4 exact-head source audit (2026-12-08)
+
+- Primary: GitHub PR #23 https://github.com/eduapexia-hub/apexia/pull/23 and branch `senior/b2g84-network-status-live-region-2026-12-08`, exact reviewed HEAD `61901c3f4fbc3c1142cd8a2e7df59560c4bf342f`.
+- PR metadata: OPEN/DRAFT/UNMERGED, 28 commits, 16 files, 340 additions / 30 deletions.
+- Cloudflare PR comment for commit `61901c3`: BUILD IN PROGRESS only. Exact-head combined status empty; Actions workflow-run query empty.
+- Reviewed source: `components/PwaSetup.tsx`, `app/practice/page.tsx`, `app/daily-quiz/page.tsx`, `components/DbPublic.tsx`, `components/LiveStrips.tsx`, `app/exams/live/page.tsx`, `app/tests/live/page.tsx`, `app/syllabus-prototype/page.tsx`, `components/BlueprintInspector.tsx`, `lib/livepool.ts`, `components/LearnJourney.tsx`, `components/PushSetup.tsx`.
+- Nine static source-contract tests authored but not executed. Session 358 report records residual silent-failure consumers and required next validation. Source review is not runtime evidence.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md` (commit `6b6c2d0e3a326ee2879acdf05c7270b06d78fe5d`).
