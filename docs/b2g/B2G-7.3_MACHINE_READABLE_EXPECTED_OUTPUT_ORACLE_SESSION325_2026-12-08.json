@@ -1,12 +1,12 @@
 {
-  "oracleSchemaVersion": 1,
-  "status": "TEST_ONLY_EXPECTED_OUTPUT_ORACLE_NOT_EXECUTED",
+  "oracleSchemaVersion": 2,
+  "status": "TEST_ONLY_EXPECTED_OUTPUT_ASSERTION_SPECIFICATION_NOT_EXECUTED",
   "syntheticOnly": true,
   "fixturePath": "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json",
   "fixtureSchemaVersion": 2,
   "sourceFixturePath": "docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json",
   "sourceFixtureBlobSha": "b70add6f14976e66707c86d77db13a26b46dae44",
-  "coverage": "A01-A30 complete disposition and invariant mapping; explicit structural assertions for A18/A27/A29; specification oracle, not semantic execution or production schema",
+  "coverage": "A01-A30 per-case semantic output requirements expanded into machine-readable assertion entries, derived from Session 320 oracle contract; these are still assertion specifications, not computed expected output snapshots or executable test predicates.",
   "cases": [
     {
       "id": "A01",
@@ -16,7 +16,26 @@
           "A01"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "cycles.count=7",
+          "events.count=0",
+          "all cycle.routeId distinct"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A01-E01",
+            "requirement": "cycles.count=7"
+          },
+          {
+            "assertionId": "A01-E02",
+            "requirement": "events.count=0"
+          },
+          {
+            "assertionId": "A01-E03",
+            "requirement": "all cycle.routeId distinct"
+          }
+        ]
       }
     },
     {
@@ -27,7 +46,31 @@
           "A02"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "events.count=1",
+          "cycles.count=3",
+          "distinct cycle.routeId count=3",
+          "each cycle.eventId references the same event"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A02-E01",
+            "requirement": "events.count=1"
+          },
+          {
+            "assertionId": "A02-E02",
+            "requirement": "cycles.count=3"
+          },
+          {
+            "assertionId": "A02-E03",
+            "requirement": "distinct cycle.routeId count=3"
+          },
+          {
+            "assertionId": "A02-E04",
+            "requirement": "each cycle.eventId references the same event"
+          }
+        ]
       }
     },
     {
@@ -38,7 +81,26 @@
           "A03"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "cycles.count=2",
+          "distinct originating advertisement IDs=2",
+          "no cycle merge"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A03-E01",
+            "requirement": "cycles.count=2"
+          },
+          {
+            "assertionId": "A03-E02",
+            "requirement": "distinct originating advertisement IDs=2"
+          },
+          {
+            "assertionId": "A03-E03",
+            "requirement": "no cycle merge"
+          }
+        ]
       }
     },
     {
@@ -49,7 +111,21 @@
           "A04"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "cycles.count=2",
+          "years remain distinct"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A04-E01",
+            "requirement": "cycles.count=2"
+          },
+          {
+            "assertionId": "A04-E02",
+            "requirement": "years remain distinct"
+          }
+        ]
       }
     },
     {
@@ -60,7 +136,26 @@
           "A05"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "sourceEvidenceLinks.count=4",
+          "each link has sourceRole and claimScope",
+          "no downstream memo scheme/syllabus claim"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A05-E01",
+            "requirement": "sourceEvidenceLinks.count=4"
+          },
+          {
+            "assertionId": "A05-E02",
+            "requirement": "each link has sourceRole and claimScope"
+          },
+          {
+            "assertionId": "A05-E03",
+            "requirement": "no downstream memo scheme/syllabus claim"
+          }
+        ]
       }
     },
     {
@@ -71,7 +166,31 @@
           "A06"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "events.count=1",
+          "cycles.count=2",
+          "schemeVersion/officialItem records remain cycle scoped",
+          "no inheritance"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A06-E01",
+            "requirement": "events.count=1"
+          },
+          {
+            "assertionId": "A06-E02",
+            "requirement": "cycles.count=2"
+          },
+          {
+            "assertionId": "A06-E03",
+            "requirement": "schemeVersion/officialItem records remain cycle scoped"
+          },
+          {
+            "assertionId": "A06-E04",
+            "requirement": "no inheritance"
+          }
+        ]
       }
     },
     {
@@ -82,7 +201,26 @@
           "A07"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "events.count=1",
+          "verifiedCycles.count=0",
+          "diagnostic ROUTE_IDENTITY_UNRESOLVED"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A07-E01",
+            "requirement": "events.count=1"
+          },
+          {
+            "assertionId": "A07-E02",
+            "requirement": "verifiedCycles.count=0"
+          },
+          {
+            "assertionId": "A07-E03",
+            "requirement": "diagnostic ROUTE_IDENTITY_UNRESOLVED"
+          }
+        ]
       }
     },
     {
@@ -93,7 +231,21 @@
           "A08"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "events.count=2",
+          "shared portal index does not merge events"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A08-E01",
+            "requirement": "events.count=2"
+          },
+          {
+            "assertionId": "A08-E02",
+            "requirement": "shared portal index does not merge events"
+          }
+        ]
       }
     },
     {
@@ -104,7 +256,31 @@
           "A09"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "lifeRules preserved",
+          "jobsCycles.count=0",
+          "phase15Cycles.count=0",
+          "namespaceCrosswalks.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A09-E01",
+            "requirement": "lifeRules preserved"
+          },
+          {
+            "assertionId": "A09-E02",
+            "requirement": "jobsCycles.count=0"
+          },
+          {
+            "assertionId": "A09-E03",
+            "requirement": "phase15Cycles.count=0"
+          },
+          {
+            "assertionId": "A09-E04",
+            "requirement": "namespaceCrosswalks.count=0"
+          }
+        ]
       }
     },
     {
@@ -115,7 +291,31 @@
           "A10"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "applicationWindows.count=1",
+          "examSlug=null",
+          "exams.count=0",
+          "cycles.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A10-E01",
+            "requirement": "applicationWindows.count=1"
+          },
+          {
+            "assertionId": "A10-E02",
+            "requirement": "examSlug=null"
+          },
+          {
+            "assertionId": "A10-E03",
+            "requirement": "exams.count=0"
+          },
+          {
+            "assertionId": "A10-E04",
+            "requirement": "cycles.count=0"
+          }
+        ]
       }
     },
     {
@@ -126,7 +326,21 @@
           "A11"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "legacyFamilyRows deep-equal input",
+          "officialHierarchy nodes.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A11-E01",
+            "requirement": "legacyFamilyRows deep-equal input"
+          },
+          {
+            "assertionId": "A11-E02",
+            "requirement": "officialHierarchy nodes.count=0"
+          }
+        ]
       }
     },
     {
@@ -137,7 +351,31 @@
           "A12"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "officialItems.count=1",
+          "item.verificationStatus not VERIFIED",
+          "item.publishable=false",
+          "diagnostic unresolved source"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A12-E01",
+            "requirement": "officialItems.count=1"
+          },
+          {
+            "assertionId": "A12-E02",
+            "requirement": "item.verificationStatus not VERIFIED"
+          },
+          {
+            "assertionId": "A12-E03",
+            "requirement": "item.publishable=false"
+          },
+          {
+            "assertionId": "A12-E04",
+            "requirement": "diagnostic unresolved source"
+          }
+        ]
       }
     },
     {
@@ -148,7 +386,31 @@
           "A13"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "selectionFacts.count=1",
+          "topics.count=0",
+          "subjects.count=0",
+          "papers.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A13-E01",
+            "requirement": "selectionFacts.count=1"
+          },
+          {
+            "assertionId": "A13-E02",
+            "requirement": "topics.count=0"
+          },
+          {
+            "assertionId": "A13-E03",
+            "requirement": "subjects.count=0"
+          },
+          {
+            "assertionId": "A13-E04",
+            "requirement": "papers.count=0"
+          }
+        ]
       }
     },
     {
@@ -159,7 +421,26 @@
           "A14"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "nodes.count=2",
+          "distinct parent IDs=2",
+          "title-only dedup count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A14-E01",
+            "requirement": "nodes.count=2"
+          },
+          {
+            "assertionId": "A14-E02",
+            "requirement": "distinct parent IDs=2"
+          },
+          {
+            "assertionId": "A14-E03",
+            "requirement": "title-only dedup count=0"
+          }
+        ]
       }
     },
     {
@@ -170,7 +451,26 @@
           "A15"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "topic.parentType=PAPER",
+          "subjects.count=0",
+          "no synthesized subject"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A15-E01",
+            "requirement": "topic.parentType=PAPER"
+          },
+          {
+            "assertionId": "A15-E02",
+            "requirement": "subjects.count=0"
+          },
+          {
+            "assertionId": "A15-E03",
+            "requirement": "no synthesized subject"
+          }
+        ]
       }
     },
     {
@@ -181,7 +481,26 @@
           "A16"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "subject.parentType=STAGE",
+          "papers.count=0",
+          "no synthesized paper"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A16-E01",
+            "requirement": "subject.parentType=STAGE"
+          },
+          {
+            "assertionId": "A16-E02",
+            "requirement": "papers.count=0"
+          },
+          {
+            "assertionId": "A16-E03",
+            "requirement": "no synthesized paper"
+          }
+        ]
       }
     },
     {
@@ -192,7 +511,31 @@
           "A17"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "sourceVersions.count=2",
+          "supersessionEdges.count=0",
+          "diagnostic conflict",
+          "latest-date-wins=false"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A17-E01",
+            "requirement": "sourceVersions.count=2"
+          },
+          {
+            "assertionId": "A17-E02",
+            "requirement": "supersessionEdges.count=0"
+          },
+          {
+            "assertionId": "A17-E03",
+            "requirement": "diagnostic conflict"
+          },
+          {
+            "assertionId": "A17-E04",
+            "requirement": "latest-date-wins=false"
+          }
+        ]
       }
     },
     {
@@ -203,7 +546,36 @@
           "A18"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "positivePair.artifactCount=1",
+          "positivePair.versionCount=2",
+          "positivePair.locatorCount=2",
+          "negativePair.artifactCount=2",
+          "negativePair.dedup=false"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A18-E01",
+            "requirement": "positivePair.artifactCount=1"
+          },
+          {
+            "assertionId": "A18-E02",
+            "requirement": "positivePair.versionCount=2"
+          },
+          {
+            "assertionId": "A18-E03",
+            "requirement": "positivePair.locatorCount=2"
+          },
+          {
+            "assertionId": "A18-E04",
+            "requirement": "negativePair.artifactCount=2"
+          },
+          {
+            "assertionId": "A18-E05",
+            "requirement": "negativePair.dedup=false"
+          }
+        ]
       }
     },
     {
@@ -214,7 +586,31 @@
           "A19"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "coverage.inspected=8",
+          "coverage.expected=10",
+          "coverage.status=PARTIAL",
+          "completeSourceClaim=false"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A19-E01",
+            "requirement": "coverage.inspected=8"
+          },
+          {
+            "assertionId": "A19-E02",
+            "requirement": "coverage.expected=10"
+          },
+          {
+            "assertionId": "A19-E03",
+            "requirement": "coverage.status=PARTIAL"
+          },
+          {
+            "assertionId": "A19-E04",
+            "requirement": "completeSourceClaim=false"
+          }
+        ]
       }
     },
     {
@@ -225,7 +621,21 @@
           "A20"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "states exactly NOT_PUBLISHED, NOT_LOCATED, INACCESSIBLE",
+          "no state collapse"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A20-E01",
+            "requirement": "states exactly NOT_PUBLISHED, NOT_LOCATED, INACCESSIBLE"
+          },
+          {
+            "assertionId": "A20-E02",
+            "requirement": "no state collapse"
+          }
+        ]
       }
     },
     {
@@ -236,7 +646,26 @@
           "A21"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "namespaceRecords.count=3",
+          "same literal ID retained in each namespace",
+          "crosswalks.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A21-E01",
+            "requirement": "namespaceRecords.count=3"
+          },
+          {
+            "assertionId": "A21-E02",
+            "requirement": "same literal ID retained in each namespace"
+          },
+          {
+            "assertionId": "A21-E03",
+            "requirement": "crosswalks.count=0"
+          }
+        ]
       }
     },
     {
@@ -247,7 +676,26 @@
           "A22"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "studyRequirementMap.must/full preserved",
+          "officialCompulsoryClaim=false",
+          "officialCoverageClaim=false"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A22-E01",
+            "requirement": "studyRequirementMap.must/full preserved"
+          },
+          {
+            "assertionId": "A22-E02",
+            "requirement": "officialCompulsoryClaim=false"
+          },
+          {
+            "assertionId": "A22-E03",
+            "requirement": "officialCoverageClaim=false"
+          }
+        ]
       }
     },
     {
@@ -258,7 +706,21 @@
           "A23"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "editorialLessonMappings.count=1",
+          "officialItemsCreatedFromMapping.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A23-E01",
+            "requirement": "editorialLessonMappings.count=1"
+          },
+          {
+            "assertionId": "A23-E02",
+            "requirement": "officialItemsCreatedFromMapping.count=0"
+          }
+        ]
       }
     },
     {
@@ -269,7 +731,21 @@
           "A24"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "authorityRoleLinks.count=5",
+          "roles distinct issuer/employer/conductor/appointing/publisher"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A24-E01",
+            "requirement": "authorityRoleLinks.count=5"
+          },
+          {
+            "assertionId": "A24-E02",
+            "requirement": "roles distinct issuer/employer/conductor/appointing/publisher"
+          }
+        ]
       }
     },
     {
@@ -280,7 +756,31 @@
           "A25"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "posts.count=1",
+          "routes.count=2",
+          "employerId distinct",
+          "no route merge"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A25-E01",
+            "requirement": "posts.count=1"
+          },
+          {
+            "assertionId": "A25-E02",
+            "requirement": "routes.count=2"
+          },
+          {
+            "assertionId": "A25-E03",
+            "requirement": "employerId distinct"
+          },
+          {
+            "assertionId": "A25-E04",
+            "requirement": "no route merge"
+          }
+        ]
       }
     },
     {
@@ -291,7 +791,26 @@
           "A26"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "scopeCandidate.status=REVIEW_REQUIRED",
+          "verifiedDenominator.count=0",
+          "excludedCandidateIds contains candidate"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A26-E01",
+            "requirement": "scopeCandidate.status=REVIEW_REQUIRED"
+          },
+          {
+            "assertionId": "A26-E02",
+            "requirement": "verifiedDenominator.count=0"
+          },
+          {
+            "assertionId": "A26-E03",
+            "requirement": "excludedCandidateIds contains candidate"
+          }
+        ]
       }
     },
     {
@@ -302,7 +821,36 @@
           "A27"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "versionA.retainedBytes=true",
+          "versionA.sha256 present",
+          "versionA.locatorCount=0",
+          "versionA.evidenceSpanCount=0",
+          "claim.status=UNLOCATED"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A27-E01",
+            "requirement": "versionA.retainedBytes=true"
+          },
+          {
+            "assertionId": "A27-E02",
+            "requirement": "versionA.sha256 present"
+          },
+          {
+            "assertionId": "A27-E03",
+            "requirement": "versionA.locatorCount=0"
+          },
+          {
+            "assertionId": "A27-E04",
+            "requirement": "versionA.evidenceSpanCount=0"
+          },
+          {
+            "assertionId": "A27-E05",
+            "requirement": "claim.status=UNLOCATED"
+          }
+        ]
       }
     },
     {
@@ -313,7 +861,26 @@
           "A28"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "originalScriptVerbatim preserved",
+          "editorialTranslation separate",
+          "translation.classification=EDITORIAL"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A28-E01",
+            "requirement": "originalScriptVerbatim preserved"
+          },
+          {
+            "assertionId": "A28-E02",
+            "requirement": "editorialTranslation separate"
+          },
+          {
+            "assertionId": "A28-E03",
+            "requirement": "translation.classification=EDITORIAL"
+          }
+        ]
       }
     },
     {
@@ -324,7 +891,26 @@
           "A29"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "outcome=REJECTED",
+          "diagnostic LINEAGE_CYCLE",
+          "acceptedLineageEdges.count=0"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A29-E01",
+            "requirement": "outcome=REJECTED"
+          },
+          {
+            "assertionId": "A29-E02",
+            "requirement": "diagnostic LINEAGE_CYCLE"
+          },
+          {
+            "assertionId": "A29-E03",
+            "requirement": "acceptedLineageEdges.count=0"
+          }
+        ]
       }
     },
     {
@@ -335,7 +921,26 @@
           "A30"
         ],
         "syntheticOnly": true,
-        "failClosedOnUnresolvedEvidence": true
+        "failClosedOnUnresolvedEvidence": true,
+        "assertions": [
+          "cycles.count=2",
+          "route/year/source key collision does not merge",
+          "identityStatus=UNRESOLVED"
+        ],
+        "expectedCountsOrRelations": [
+          {
+            "assertionId": "A30-E01",
+            "requirement": "cycles.count=2"
+          },
+          {
+            "assertionId": "A30-E02",
+            "requirement": "route/year/source key collision does not merge"
+          },
+          {
+            "assertionId": "A30-E03",
+            "requirement": "identityStatus=UNRESOLVED"
+          }
+        ]
       }
     }
   ],
@@ -381,5 +986,20 @@
     "special assertion IDs resolve to fixture data",
     "structural checks are not represented as semantic adapter execution",
     "production schema remains unfrozen"
+  ],
+  "assertionSource": "docs/b2g/B2G-7.3_PURE_ADAPTER_INTERFACE_AND_SEMANTIC_ASSERTION_CONTRACT_SESSION320_2026-12-07.md",
+  "globalAssertions": [
+    "input deep-equal before and after evaluation",
+    "all references resolve except explicit expected negative diagnostics",
+    "no event merge absent exact common originating-ad evidence",
+    "cycle remains route-specific and has zero/one optional event",
+    "source role/claim scope/span do not leak",
+    "namespace equality never creates crosswalk",
+    "official hierarchy requires explicit source-backed facts; editorial mappings create no official nodes",
+    "variable-depth parentage source-explicit only",
+    "contradictory/unavailable states remain distinct",
+    "verified denominator includes only in-scope adjudicated evidence-backed cycles",
+    "legacy Jobs projection remains unchanged",
+    "two fixed-option runs yield byte-equivalent canonical JSON"
   ]
 }
