@@ -1,3 +1,7 @@
+### B2G-8.4 — Session 366 nested editor retry-order remediation (2026-12-09)
+
+Manual retry requests for LessonsEditor chapter/lesson lists now share request-generation invalidation with normal selection effects; captured subject/chapter IDs are checked after awaits, and cleanup/unmount invalidates pending retries. Exact candidate `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`, Actions run 48146684143 SUCCESS: network 28/28, AdminEditors 15/15, TypeScript/build, 1,300/1,300 static pages and repository assertions PASS. This is source/CI evidence only. Delayed-response component/browser tests, live non-production API fault injection, durable cleanup recovery, native BN/HI review and manual lifecycle validation remain open. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 stay sequential downstream gates.
+
 ### B2G-8.4 — Session 364 AdminEditors initial-load correction (2026-12-09)
 
 Five premature empty-state conditions in AdminEditors now wait for initial reads to complete; a focused regression assertion enumerates all seven editors. Exact Actions run 48137696265 succeeds at `be21011aac728b46a4f9d3748a5a89369564f220` (network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300 static pages, repository assertions). This is source/CI evidence only. B2G-8.4 remains IN PROGRESS / NOT SEALED pending browser/API fault injection, native Bengali/Hindi review, nested request-order validation and manual lifecycle checks. B2G-8.5 and 8.6 remain sequential downstream gates; do not bypass 8.4 acceptance.
