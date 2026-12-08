@@ -2321,3 +2321,11 @@ These are visible qualifications, not silent waivers. PR #24 remains OPEN/DRAFT/
 - **ACCESSIBILITY:** keyboard order/visible focus, TalkBack and desktop screen reader, computed contrast, 200% zoom/reflow and reduced motion NOT RUN.
 
 B2G-8.5 remains IN PROGRESS / NOT SEALED. Execute the exact Session 356 checklist with named device/browser/OS and captured evidence. Do not infer manual PASS from source inspection or the 8.4 Actions build.
+
+## B2G-8.5 — Session 371 carry-forward
+
+- **Exact-head CI not executed:** GitHub Actions lookups for push and pull_request at package commit `a6a50273ab1f057da79545e7b948e42cc20e9aa2` returned no runs. Six new source checks, TypeScript and production build remain NOT RUN.
+- **Rendered layout/a11y NOT RUN:** narrow portrait, landscape, 200% zoom, enlarged text, safe-area, keyboard/focus, TalkBack/desktop screen reader and computed contrast require real browser/device evidence.
+- **Install lifecycle NOT RUN:** install UI/standalone launch/icon safe area/update/reinstall, offline/reconnect/API failure, storage pressure, push/deep-link and no-JS matrix remains open.
+- Source remediation committed: wrapping/constrained install panel, safe-area bottom offset, 44px touch targets and labelled dismiss/group. These changes do not close manual acceptance.
+- Owner/device access is the only likely external prerequisite for physical tests; continue source/CI work meanwhile. B2G-8.5 remains IN PROGRESS / NOT SEALED.
