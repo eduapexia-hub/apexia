@@ -18,10 +18,15 @@ function seededPick(dayKey: string, n: number, bankUnique: ShardQ[]) {
 }
 
 export default function DailyQuizPage() {
-  const now = new Date();
-  const ist = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
-  const dayKey = ist.toISOString().slice(0, 10);
-  const label = ist.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const [dailyDate] = useState(() => {
+    const now = new Date();
+    const ist = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
+    return {
+      dayKey: ist.toISOString().slice(0, 10),
+      label: ist.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" }),
+    };
+  });
+  const { dayKey, label } = dailyDate;
   /* Step 578: daily set is drawn from the light sampler shard, not the
      whole bank bundle. Same date-seed => same 10 for every student. */
   const [sampler, setSampler] = useState<ShardQ[] | null>(null);

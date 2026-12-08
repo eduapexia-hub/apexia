@@ -34,6 +34,8 @@ test("daily quiz distinguishes request failure from empty content and retries", 
   assert.match(daily, /today(?:'|&apos;)s set is empty or saved offline/i);
   assert.match(daily, /setRetry\(\(n\) => n \+ 1\)/);
   assert.match(daily, /\[retry\]/);
+  assert.match(daily, /const \[dailyDate\] = useState\(\(\) =>/);
+  assert.match(daily, /const \{ dayKey, label \} = dailyDate;/);
 });
 
 test("owner resources expose request failure and retry instead of silently hiding it", () => {
@@ -145,4 +147,16 @@ test("livepool propagates exam/test transport errors so UI can distinguish failu
   assert.match(livepool, /if \(qs\.error\) throw qs\.error/);
   assert.doesNotMatch(livepool.match(/export async function fetchDbExam[\s\S]*?export type ExamHubData/)?.[0] ?? "", /catch\s*\{\s*return null/);
   assert.doesNotMatch(livepool.match(/export async function fetchDbTests[\s\S]*?export type DbLesson/)?.[0] ?? "", /catch\s*\{\s*return \[\]/);
+});
+
+test("onboarding separates device-local profile save from confirmed account sync", () => {
+  const wizard = source("../../components/OnboardingWizard.tsx");
+  assert.match(wizard, /saveProfile\(profile\)/);
+  assert.match(wizard, /profileSyncError/);
+  assert.match(wizard, /setFinishStatus\(syncStatus\)/);
+  assert.match(wizard, /Profile saved on this device/i);
+  assert.match(wizard, /account sync request failed/i);
+  assert.match(wizard, /Continue to dashboard/i);
+  assert.match(wizard, /disabled=\{syncBusy\}/);
+  assert.match(wizard, /finishing\.current/);
 });
