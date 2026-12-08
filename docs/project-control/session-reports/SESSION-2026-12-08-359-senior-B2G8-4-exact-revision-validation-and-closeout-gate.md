@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-08  
 **Workstream:** M5 / B2G-G / B2G-8.4  
-**Status:** IN PROGRESS — FOCUSED TESTS + TYPECHECK PASS; PRODUCTION BUILD PENDING; NOT SEALED  
+**Status:** IN PROGRESS — FOCUSED TESTS + TYPECHECK + PRODUCTION BUILD PASS; NOT SEALED  
 **Branch:** `senior/b2g84-network-status-live-region-2026-12-08`  
 **Exact tested HEAD:** `3178e68ad9be74158419083d721540b61eec22b2`  
 **PR:** #23 OPEN / DRAFT / UNMERGED; base is Session 356 branch `senior/b2g85-device-accessibility-validation-2026-12-08`
@@ -18,7 +18,9 @@ GitHub Actions workflow run: [48114157476](https://github.com/eduapexia-hub/apex
 - `npm ci`: PASS.
 - `npm run test:b2g84-network-ux`: PASS, 9/9.
 - `npx tsc --noEmit`: PASS.
-- `npm run build`: IN PROGRESS at last query; no conclusion yet. Do not claim build pass.
+- `npm run build`: PASS.
+- Workflow run conclusion: SUCCESS; all seven job steps completed successfully.
+- The tested code SHA `3178e68` is six commits behind current branch HEAD `c19d0a1`; compare confirms all six later commits are documentation-only. No application/workflow/test source changed after the tested SHA.
 - A prior run at SHA `78b4345d819fc7d80d42cb6c4e236862711fede8` failed 8/9 because the syllabus test expected nonexistent hard-coded setters (`setPrimary(1)`, etc.). This was a test defect. Replaced it with assertions that check actual useState-controlled selections, retry-effect dependency, absence of selection/filter resets in that effect, and explicit retry action. The corrected exact-head run passes 9/9.
 - No browser, Android, screen-reader, keyboard, 200% zoom/reflow, reduced-motion, offline/reconnect or performance validation was performed.
 
@@ -39,7 +41,7 @@ The governing contract `docs/b2g/B2G-8.4_OFFLINE_POOR_NETWORK_AND_LIFECYCLE_UX_C
 
 No PR merge, production deployment, Cloudflare control, worker/cache behavior, new persistence, DB/Supabase schema/RLS/auth, push secrets, billing or paid service changes. Worker remains network-only and B2-F G-11 remains deferred.
 
-**B2G-8.4 NOT SEALED.** Focused static tests and TypeScript pass on exact SHA `3178e68ad9be74158419083d721540b61eec22b2`; production build has not yet returned a result. Broader contract requirements above are not implemented/validated. PR #23 remains draft/unmerged. B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible.
+**B2G-8.4 NOT SEALED.** Focused static tests and TypeScript pass on exact SHA `3178e68ad9be74158419083d721540b61eec22b2`; production build passed. Broader contract requirements above are not implemented/validated. PR #23 remains draft/unmerged. B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible.
 
 ## 5. Next steps
 
