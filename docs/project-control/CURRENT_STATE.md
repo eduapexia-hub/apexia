@@ -1,3 +1,11 @@
+## Senior Session 354 — B2G-8.3 qualified safety closure and B2G-8.4 handoff (2026-12-08)
+
+**B2G-8.3 safety interlock: CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED (Session 353). B2G-8.3 offline-cache delivery: NOT COMPLETE / NOT SEALED.** Cache Storage reads/writes remain disabled. PR #20 remains OPEN/DRAFT/UNMERGED at source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233 at Session 354 start. Exact source review confirms network-only worker, exact legacy-cache deletion only, retained push/deep-link handlers and truthful offline notice. Five focused mocked Node VM tests are present (5/5 inherited from Session 347; NOT rerun in Session 354). Exact-SHA Actions lookup and combined status are empty; Cloudflare reports a successful branch preview for this commit, not production or offline runtime proof. See Session 354 report.
+
+**Next: B2G-8.4 offline/poor-network states and lifecycle UX**, beginning with repository-only state inventory, UX matrix, copy/accessibility contract and deterministic test design. Cache-dependent states must remain explicitly unavailable while 8.3 is network-only; no cache functionality, signing key/secret, DB, deployment or production action without separate scope/security approval.
+
+B2G-8.0 COMPLETE WITH QUALIFICATIONS; 8.1 COMPLETE WITH QUALIFICATIONS; 8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains ineligible.
+
 ## Senior Session 348 — B2G-8.3 trust-root and resource inventory (2026-12-08)
 
 B2G-8.3 remains IN PROGRESS / NOT SEALED. Exact-head tree: 762 public blobs / 22,218,709 Git bytes; `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. These are repository bytes, not transfer/device measurements. No cache path allowlist or numeric budget is approved. Same-origin digests or a key in a replaceable same-origin worker cannot protect against compromised-origin/deployment substitution. No key created; keep worker network-only. PR #20 head `9595bdc445f60925d534dccf501c02a3e966cb0a`, 0 reviews/comments; Cloudflare exact-head check IN_PROGRESS when queried. See Session 348 report and assessment. No test/build/Actions/runtime/DB/auth/production/billing action.
