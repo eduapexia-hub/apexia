@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "ALL_PER_CASE_AND_GLOBAL_SEMANTIC_ASSERTIONS_EXECUTED",
+  "status": "ALL_H0_H1_H2_H3_H4_H5_H6_TEST_GATES_PASS_HUMAN_REVIEW_PENDING",
   "syntheticOnly": true,
   "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json",
   "adapterPath": "tests/b2g73/evaluate-b2g73-fixture.mjs",
   "testPath": "tests/b2g73/evaluate-b2g73-fixture.test.mjs",
-  "explanation": "All 97/97 per-case assertions A01-A30 and all 12/12 canonical global assertions are implemented and passed on exact commit c9d7b004427a924a86e64daedf4ace819e6225fb. H3-H6, structural validation/compatibility gates, independent human review and owner acceptance remain separate and outstanding; this is not a 7.3 seal.",
+  "explanation": "Exact SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 passes all 97 per-case assertions, 12 global assertions, H0-H6 isolated harness checks, and H4 legacy CSV parity. GitHub Actions run 48022165810: 74/74 Node tests pass; all five legacy CSV projections are byte-identical; static CSV check and git diff confirm no legacy source/output writes. Tests and parity run inside node:22.23.5-bookworm-slim with Docker --network=none, --read-only root/workspace and tmpfs /tmp; in-container network check reports only loopback and zero routes. Independent human review and owner acceptance remain outstanding; this matrix does not authorize production schema, DB, consumer or deployment changes.",
   "perCase": [
     {
       "fixtureId": "A01",
@@ -19,8 +19,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -32,8 +32,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -45,8 +45,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -63,8 +63,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -76,8 +76,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -89,8 +89,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -102,8 +102,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -120,8 +120,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -133,8 +133,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -146,8 +146,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -164,8 +164,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -177,8 +177,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -195,8 +195,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -208,8 +208,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -221,8 +221,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -239,8 +239,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -252,8 +252,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -265,8 +265,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -278,8 +278,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -296,8 +296,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -309,8 +309,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -322,8 +322,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -340,8 +340,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -353,8 +353,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
-            "workflowRun": 48015140692
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -371,8 +371,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -384,8 +384,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -397,8 +397,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -410,8 +410,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -428,8 +428,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -441,8 +441,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -454,8 +454,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -467,8 +467,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -485,8 +485,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -498,8 +498,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -516,8 +516,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -529,8 +529,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -542,8 +542,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -555,8 +555,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -573,8 +573,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -586,8 +586,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -599,8 +599,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -612,8 +612,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -630,8 +630,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -643,8 +643,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -656,8 +656,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -674,8 +674,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -687,8 +687,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -700,8 +700,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -718,8 +718,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -731,8 +731,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -744,8 +744,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -762,8 +762,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -775,8 +775,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -788,8 +788,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -801,8 +801,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "a7e7656ba9387c14a1fb0e2a630b534f6268c1ae",
-            "workflowRun": 48018308706
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -819,8 +819,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -832,8 +832,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -845,8 +845,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -858,8 +858,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -871,8 +871,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -889,8 +889,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -902,8 +902,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -915,8 +915,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -928,8 +928,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -946,8 +946,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -959,8 +959,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -977,8 +977,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -990,8 +990,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1003,8 +1003,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1021,8 +1021,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1034,8 +1034,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1047,8 +1047,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1065,8 +1065,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1078,8 +1078,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1096,8 +1096,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1109,8 +1109,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "d5e6212d83d7ff3bc28635f4c03469924ff07d06",
-            "workflowRun": 48018764642
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1127,8 +1127,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1140,8 +1140,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1153,8 +1153,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1166,8 +1166,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1184,8 +1184,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1197,8 +1197,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1210,8 +1210,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1228,8 +1228,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1241,8 +1241,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1254,8 +1254,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1267,8 +1267,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1280,8 +1280,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1298,8 +1298,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1311,8 +1311,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1324,8 +1324,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1342,8 +1342,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1355,8 +1355,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1368,8 +1368,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1386,8 +1386,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1399,8 +1399,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         },
         {
@@ -1412,8 +1412,8 @@
           ],
           "runtimeStatus": "PASS",
           "runtimeEvidence": {
-            "commit": "8c945f41022da0ad22ea70cdf356841a14386651",
-            "workflowRun": 48019192596
+            "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+            "workflowRun": 48022165810
           }
         }
       ]
@@ -1429,8 +1429,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1442,8 +1442,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1455,8 +1455,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1468,8 +1468,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1481,8 +1481,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1494,8 +1494,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1507,8 +1507,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1520,8 +1520,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1533,8 +1533,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1546,8 +1546,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1559,8 +1559,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     },
     {
@@ -1572,8 +1572,8 @@
       ],
       "runtimeStatus": "PASS",
       "runtimeEvidence": {
-        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
-        "workflowRun": 48020178519
+        "commit": "5ce88423cd35964f0c323ad9073dbddec7c410d2",
+        "workflowRun": 48022165810
       }
     }
   ],
@@ -1581,6 +1581,48 @@
     "perCaseAssertions": 97,
     "perCasePassed": 97,
     "globalAssertions": 12,
-    "globalPassed": 12
+    "globalPassed": 12,
+    "nodeTests": 74,
+    "nodeTestsPassed": 74,
+    "legacyCsvProjections": 5,
+    "legacyCsvProjectionsPassed": 5
+  },
+  "acceptanceGates": {
+    "H0": {
+      "status": "PASS",
+      "evidence": "Node v22.23.5 pinned preflight and exact commit checkout"
+    },
+    "H1": {
+      "status": "PASS",
+      "evidence": "Pinned fixture and oracle Git blob SHA-1 checks; 30 unique fixture cases"
+    },
+    "H2": {
+      "status": "PASS",
+      "evidence": "97/97 per-case and 12/12 global assertions"
+    },
+    "H3": {
+      "status": "PASS",
+      "evidence": "Namespace, provenance, reference, hierarchy and denominator invariants in synthetic fixtures"
+    },
+    "H4": {
+      "status": "PASS",
+      "evidence": "Pinned legacy JSON/CSV blob checks; read-only static-csv --check; 5/5 byte-identical CSV projections; no-diff check"
+    },
+    "H5": {
+      "status": "PASS",
+      "evidence": "Pre-commit and post-commit failure injection restore prior output; successful atomic replacement verified"
+    },
+    "H6": {
+      "status": "PASS_WITH_SCOPE",
+      "evidence": "Disposable temp root, path traversal/symlink rejection, input/output SHA-256 attestation, sentinel cleanup; test execution in Docker --network=none, read-only root/workspace, tmpfs /tmp; network namespace has only lo and zero routes"
+    },
+    "independentHumanReview": {
+      "status": "OUTSTANDING",
+      "evidence": "Required natural-person review of exact final HEAD; implementing senior cannot self-certify"
+    },
+    "ownerAcceptance": {
+      "status": "OUTSTANDING",
+      "evidence": "Required after independent review"
+    }
   }
 }
