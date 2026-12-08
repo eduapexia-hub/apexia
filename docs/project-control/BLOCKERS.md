@@ -1,3 +1,11 @@
+## B2G-8.3 — Session 354 disposition (2026-12-08)
+
+- **Safety interlock / containment:** CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED in Session 353. The network-only worker prevents new service-worker cache reads/writes; this is containment, not offline delivery.
+- **Offline-cache feature:** NOT COMPLETE / NOT SEALED. No resource is admitted; trust-root authenticity, release manifest/snapshot binding, validators, measured budgets, staged commit/rollback/quota recovery and browser/Android validation remain unresolved or unimplemented.
+- **Current evidence limits:** 5/5 focused mocked Node tests are inherited, not rerun in Session 354. No full build, Actions, browser/device, accessibility/performance or offline runtime proof. Cloudflare branch preview is not production/runtime proof.
+- **Next work:** B2G-8.4 UX state/copy/accessibility inventory. While worker remains network-only, do not display or imply cached/expired/partial snapshots. Any cache-enabling work requires separately reviewed scope/security approval.
+- B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## B2G-8.3 — Session 348 update (2026-12-08)
 
 - **Independent trust anchor — OPEN / SECURITY CRITICAL.** Same-origin manifest+digest and a key embedded only in a replaceable same-origin worker cannot defend against compromised-origin/deployment substitution. No key was created. Keep cache writes disabled pending accepted threat boundary or independently anchored verifier.
