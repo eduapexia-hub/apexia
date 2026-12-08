@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 340)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md](SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md) | Senior — final independent-review handoff | Consolidates 97/97 + 12/12 semantic PASS and H0–H6 test gates; 74/74 Actions tests and 5/5 legacy CSV parity. Final independent human review and owner acceptance remain outstanding; B2G-7.3 not sealed. |
+
 ## New report — 2026-12-08 (Session 339)
 
 | Report | Agent / task | Summary |
