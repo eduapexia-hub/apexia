@@ -75,6 +75,16 @@ test("learning journey retries lookup without discarding device-local progress",
   assert.match(journey, /Your saved progress has not been removed/i);
 });
 
+test("live board distinguishes live-feed failure from system fallback and retries", () => {
+  const board = source("../../components/LiveBoard.tsx");
+  assert.match(board, /setLiveError\(true\)/);
+  assert.match(board, /system fallback and may not include the latest live updates/i);
+  assert.match(board, /Retry live updates/i);
+  assert.match(board, /\[retry\]/);
+  assert.match(board, /short-lived copy held in this tab's session only/i);
+  assert.match(board, /not an offline-saved copy/i);
+});
+
 test("blueprint inspector exposes retry for failed static data request", () => {
   const inspector = source("../../components/BlueprintInspector.tsx");
   assert.match(inspector, /\[retry\]/);
