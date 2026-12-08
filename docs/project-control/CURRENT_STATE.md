@@ -2084,3 +2084,13 @@ B2G-7.3 remains owner-qualified sealed; B2-F G-11 deferred; M5 not accepted; M6 
 
 
 **Publication:** Draft PR #19 opened: https://github.com/eduapexia-hub/apexia/pull/19 — OPEN / DRAFT / UNMERGED, targeting the Session 343 continuation branch. PR head at creation: `77a37196755fd0522a2d6f61c6eeeb492930f428`. No merge performed.
+
+## Senior Session 345 — B2G-8.1 contract completion and qualified seal (2026-12-08)
+
+**B2G-8.1: COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE.** Final contract: `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_2026-12-08.md`. It resolves numeric freshness maxima, checkedAt/publishedAt/version semantics, stale limits, a route-by-route matrix for all 37 entry points, hard privacy exclusions, local-vs-account state boundaries, offline state rules, update/rollback requirements and English/Bengali/Hindi copy proposals.
+
+Owner instruction in this session: “start off with 8.1 and seal it off completely.” This is recorded as acceptance of the conservative product-contract baseline. Independent human review was not performed; no independent sign-off is claimed. Native-language copy review remains a release qualification. B2G-8.1 authorises no implementation.
+
+**Key policy:** no Cache Storage for auth/account/admin/personal/notifications or Supabase/database/live responses; exact public allowlist only. Legal pages 7-day freshness / 30-day stale ceiling; public lesson/topic 7-day / 30-day; seed test content 24-hour / 7-day; bank manifest 12-hour refresh / 72-hour maximum offline age; immutable bank shards only under current/previous validated manifests; hashed assets retained current + one previous build. Full limits and exceptions are in the contract.
+
+B2G-8.2 may begin as design-only. B2G-8.3 implementation remains separately gated and requires explicit owner approval. No application/service-worker/manifest/UI/server/DB/auth/RLS/push code, build, tests, browser/offline/device/accessibility validation, Actions, deployment or billing action occurred.
