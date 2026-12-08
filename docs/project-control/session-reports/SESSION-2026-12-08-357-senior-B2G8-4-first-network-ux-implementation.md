@@ -108,3 +108,18 @@ After the initial checkpoint, continued the same Session 357 branch and added:
 - Expanded `tests/b2g84/network-ux-source.test.mjs` with four more source-contract checks for exam/test distinction and retry, syllabus state retention, and inspector retry. Eight source checks now exist in the file.
 
 **Important:** These are source edits and authored static checks only. Tests still NOT RUN; no build/typecheck/browser/device validation. A source assertion is not proof of React runtime behavior. Remaining broader component/form audit and accessibility/busy/focus checks remain open.
+
+
+### Critical follow-through — error propagation in livepool
+
+Review of `lib/livepool.ts` found a deeper correctness issue: `fetchDbExam` swallowed Supabase errors and returned `null`; `fetchDbTests` swallowed failures and returned an empty array. This would make the new route error UI ineffective because transport failure looked like a successful missing/empty result.
+
+Fixed:
+- `fetchDbExam` now throws on unavailable client or Supabase request error, while still returning `null` for a successful no-row lookup.
+- `fetchDbTests` now checks published-test query, test-question links and published-question query errors and throws on failures; successful no-test/no-link result remains empty.
+- The routes can now truthfully distinguish rejected fetch from successful no-match using their catch branches.
+- Added one more static source-contract test guarding error propagation from livepool. Nine checks are authored total.
+
+Scope note: `fetchExamHubData` has its own catch and still returns null for its separate aggregate consumer; this patch only makes the lower-level fetch contract observable to direct callers. No DB schema, RLS, auth or service-worker changes.
+
+Tests remain NOT RUN. This deeper helper behavior is source-reviewed only; run the narrow suite and build/typecheck before considering runtime correctness.
