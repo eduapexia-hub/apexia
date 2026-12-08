@@ -2279,3 +2279,19 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED.
 | Offline/reconnect/API fault injection, storage lifecycle, push/deep-link and no-JS routes | NOT RUN | Retain Session 356 matrix; no runtime execution claimed. |
 
 **Overall B2G-8.5: IN PROGRESS / NOT SEALED.** Session 371 is a bounded source remediation only. Exact-head test execution and all manual/device evidence remain open. PR #25 remains draft/unmerged; worker remains network-only.
+
+
+## Session 372 — B2G-8.5 exact-head automated validation checkpoint
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-head workflow availability | PASS | `.github/workflows/b2g85-installability.yml` active; run 48155821333 targets exact SHA `7a57d672c09c653b485a71c394f6ea0590855c56` |
+| B2G-8.5 source-contract suite | PASS — WORKFLOW STEP | Seven source tests in `test:b2g85-installability`; rendered behavior not established |
+| Inherited B2G-8.4 network UX suite | PASS — WORKFLOW STEP | Exact candidate workflow step completed successfully |
+| Inherited B2G-8.4 AdminEditors safety suite | PASS — WORKFLOW STEP | Exact candidate workflow step completed successfully |
+| TypeScript | PASS — WORKFLOW STEP | `npx tsc --noEmit` completed successfully |
+| Production build/repository assertions | IN PROGRESS AT CHECKPOINT | Run 48155821333; do not promote to PASS until run conclusion |
+| Install-button text contrast | SOURCE CALCULATION + REGRESSION ASSERTION | `#654000` on darkest `#FFB300` ≈5.12:1; browser-computed/rendered measurement NOT RUN |
+| Android/browser installability, screen reader, keyboard, zoom/reflow, network/storage/push/no-JS | NOT RUN | Session 356 manual matrix still required |
+
+**B2G-8.5 remains IN PROGRESS / NOT SEALED.** See Session 372 report.
