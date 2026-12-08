@@ -1,3 +1,12 @@
+## B2G-8.4 — Session 360 status and remaining blockers
+
+- **Automated source/build gate: PASS at exact HEAD `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`.** Actions run 48118871169 (run 56): 17/17 focused source-contract tests, TypeScript no-emit, production build and 1,300/1,300 static pages PASS.
+- **Implemented source areas:** truthful PWA offline live-region copy; daily quiz failure/retry with mounted-session IST date pin; practice cache-claim correction; live exam/test failure-vs-missing and same-slug retry; owner resources, DbPublic and LiveStrips strict read/error/retry states; syllabus and BlueprintInspector retry; LearnJourney retry; LiveBoard fallback/session-snapshot provenance; strict livepool error propagation; onboarding local-save vs remote-sync outcome and duplicate finish guard; DbExamExtras null render guard.
+- **Still OPEN:** nested child/form and route-local inventory; stale-data labeling on failed refresh; all mutation/duplicate-submit and focus/busy/status behavior; final PushSetup heartbeat/subscription operation-specific feedback review; native Bengali/Hindi copy review; live browser/service-worker update/multi-tab tests; B2G-8.5 Android/browser/installability/keyboard/screen-reader/contrast/200% zoom/reflow/reduced-motion gates; B2G-8.6 performance/regression gates.
+- Static source tests are not runtime/component/E2E evidence. No manual/browser/device test was performed.
+- `npm ci` reported 8 dependency vulnerabilities (1 moderate, 7 high); triage separately.
+- PR #23 remains OPEN/DRAFT/UNMERGED. Do not merge/deploy. B2G-8.4 NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Worker stays network-only; no Cache Storage reads/writes.
+
 ### B2G-8.4 — Session 355 route-level audit addendum
 
 - 37/37 route entry files enumerated; nested child/form retry semantics remain OPEN.
