@@ -2093,3 +2093,12 @@ A new exact 12-group follow-up proposal has been published from existing residua
 - **OWNER-IMPLEMENTATION-DECISION:** Separate explicit owner approval required after human review for exact adapter/harness scope. No schema, canonical data, DB, runtime, consumer switch or production mutation authorized.
 
 Session 326 report provides human-review scope and owner review response template. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
+
+## Session 341 — B2G-7.3 closure disposition (2026-12-08)
+
+The prior HUMAN-INDEPENDENT-REVIEW blocker is closed **by owner-approved exception only**, not by completion of an independent review. Owner reviewed and accepted the B2G-7.3 package and explicitly approved proceeding without a second reviewer. Record status: WAIVED BY OWNER — NOT PERFORMED. PR #18 still has zero reviews and zero threads. No independent-review claim is made.
+
+The technical evidence and remaining qualifications are retained in Session 341 and D-B2G-026. Bounded compatibility coverage, limited legacy projection parity, synthetic-only scope and H6 pre-isolation checkout/image acquisition remain qualifications. No production adoption/schema/data/DB/consumer/deployment/merge or M5 acceptance follows from this closure.
+
+B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry gates must be recovered before work is selected. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
