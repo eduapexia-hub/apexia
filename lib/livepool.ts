@@ -151,9 +151,9 @@ export type ExamHubData = {
 
 /** STEP 20: everything a full Exam Hub needs for a database exam —
     its verified notices, its playable tests and its verified PYQs. */
-export async function fetchExamHubData(slug: string): Promise<ExamHubData | null> {
+export async function fetchExamHubData(slug: string, strict = false): Promise<ExamHubData | null> {
   try {
-    const sb = getSupabase(); if (!sb) return null;
+    const sb = getSupabase(); if (!sb) { if (strict) throw new Error("Supabase client unavailable"); return null; }
     const exam = await fetchDbExam(slug);
     if (!exam) return null;
     const examId = str(exam.id);
@@ -163,9 +163,13 @@ export async function fetchExamHubData(slug: string): Promise<ExamHubData | null
       sb.from("questions").select("*").eq("pyq_exam_id", examId).eq("source_type", "PYQ").eq("status", "published"),
       subjectNameMap(),
     ]);
+    if (strict && noticesRes.error) throw noticesRes.error;
+    if (strict && testsRes.error) throw testsRes.error;
+    if (strict && pyqRes.error) throw pyqRes.error;
     const tests: ExamHubData["tests"] = [];
     for (const t of testsRes.data ?? []) {
       const cnt = await sb.from("test_questions").select("*", { count: "exact", head: true }).eq("test_id", str((t as DbRow).id));
+      if (strict && cnt.error) throw cnt.error;
       tests.push({ slug: str((t as DbRow).slug), title: str((t as DbRow).title_en), minutes: num((t as DbRow).minutes, 20), free: (t as DbRow).is_free !== false, count: cnt.count ?? 0 });
     }
     const pyqs: BankQ[] = (pyqRes.data ?? []).map((r) => {
@@ -178,5 +182,5 @@ export async function fetchExamHubData(slug: string): Promise<ExamHubData | null
       };
     }).filter((q) => q.q && q.options.length >= 2);
     return { exam, notices: (noticesRes.data ?? []) as DbRow[], tests: tests.filter((t) => t.count > 0), pyqs };
-  } catch { return null; }
+  } catch (error) { if (strict) throw error; return null; }
 }
