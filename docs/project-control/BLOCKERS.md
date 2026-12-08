@@ -2142,3 +2142,12 @@ B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry 
 - Same-origin manifest/digest/key does not anchor against compromised-origin/deployment substitution. No signing key created; trust-root/key custody remains OPEN.
 - Actual transfer/decoded/device budget, schema/identity/timestamp/hash/header validation, staged commit/pointer, rollback, quota recovery, browser/Android Cache Storage/offline/update, accessibility/performance and independent review remain OPEN/NOT RUN.
 - Interim worker remains network-only. No path/resource admitted. B2G-8.3 IN PROGRESS / NOT SEALED.
+
+
+## B2G-8.3 — Session 352 blocker disposition (2026-12-08)
+
+**Resolved by containment, not feature completion:** keeping the worker network-only and Cache Storage reads/writes disabled removes the active cache pipeline's immediate trust, quota, partial-write and stale-response exposure. This avoids introducing an untrusted cache path while no independent trust anchor, resource allowlist or measured budgets exist.
+
+**Still OPEN / NOT CLEARED for offline-cache delivery:** separately anchored trust/authenticity and key custody; deterministic release manifest/snapshot binding; semantic per-resource allowlist and schema/identity/freshness/response validation; measured HTTP transfer/decoded/device storage budgets; staged commit, active pointer, failure injection, quota recovery and previous-known-good rollback; browser/Android offline/update/multi-tab validation; full build/regression/CI, accessibility/performance; independent review.
+
+No cache resource is admitted. No budget or authenticity claim is made. Full B2G-8.3 remains NOT SEALED. Recommended split disposition (safety interlock complete with qualifications; offline-cache product incomplete) requires explicit owner acceptance before any qualified seal is recorded. See Session 352 report. PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
