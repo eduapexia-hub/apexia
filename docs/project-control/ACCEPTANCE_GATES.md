@@ -2112,3 +2112,21 @@ Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-0
 | Push/deep-link | NOT RUN | Separate configured service/device test required |
 | B2G-8.5 overall | **NOT SEALED** | Checklist complete; manual validation evidence and 8.4 implementation remain open |
 \n\n## Senior Session 362 — B2G-8.4 AdminEditors audit gate update (2026-12-08)\n\n| Gate | Status | Evidence / qualification |\n|---|---|---|\n| AdminEditors CRUD busy/duplicate guards | OPEN — SOURCE AUDIT FOUND GAPS | Exams/Lessons/Questions/Tests/Notices/Current Affairs save handlers lack in-flight guards and consistent disabled feedback |\n| AdminEditors row delete guards | OPEN — SOURCE AUDIT FOUND GAPS | Shared RowItem delete callbacks have no row-level pending state/duplicate suppression |\n| Nested subject/chapter create guards | OPEN — SOURCE AUDIT FOUND GAPS | Both insert handlers have no busy/duplicate guard |\n| CSV bulk import partial failure/retry | HIGH / OPEN | Partial success clears original CSV; retry may duplicate successful rows and failed input is lost |\n| Bulk test generation partial link failure | HIGH / OPEN | Published test insert and question-link insert are separate; no compensation/reconciliation for orphan test |\n| Test question attach/detach | OPEN — SOURCE AUDIT FOUND GAPS | No per-question pending guard; stale sort index possible under overlapping toggles |\n| Resource upload/delete storage cleanup | OPEN — SOURCE AUDIT FOUND GAPS | Cleanup is fire-and-forget; cleanup failure is not visible or retryable |\n| Admin list loading failure vs empty | OPEN — SOURCE AUDIT FOUND GAPS | Several nested loaders do not expose error/retry states |\n| Session 362 remediation runtime/tests | NOT RUN | Read-only audit only; no app/test change or Actions run |\n\nOverall B2G-8.4 remains IN PROGRESS / NOT SEALED. Session 361 automated evidence remains exact-SHA scoped to `649f168ae98c02821116170ffd955817afe3c5e2`; it does not close AdminEditors.\n
+
+## Session 363 — AdminEditors remediation evidence (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Seven editor save handlers: duplicate guard and pending state | PASS — SOURCE CONTRACT | Exact SHA `1ba01b96dfef24ad6b95c46edae0d1b0f221e5e9`; AdminEditors test #2; runtime interaction not tested |
+| Row delete / nested subject and chapter creation guards | PASS — SOURCE CONTRACT | AdminEditors tests #3–4; browser/API fault injection not run |
+| CSV partial-import retry preserves failed rows and excludes successful rows | PASS — SOURCE CONTRACT | AdminEditors test #5; no live database failure injection |
+| Bulk test generation compensation and orphan disclosure | PASS — SOURCE CONTRACT | AdminEditors test #6; no live partial-commit injection; not an atomic transaction |
+| Question attach/detach serialization | PASS — SOURCE CONTRACT | AdminEditors test #7; no live API race injection |
+| Resource storage cleanup result, retry and deletion order | PASS — SOURCE CONTRACT WITH QUALIFICATION | Tests #8–10; retry state is not durable across page abandonment |
+| Seven editor load errors, retry and post-load empty states | PASS — SOURCE CONTRACT | Test #11; no rendered-browser network failure test |
+| Accessible status/error semantics | PASS — SOURCE CONTRACT | Test #12; screen-reader/TalkBack/manual keyboard checks not run |
+| Exact-candidate CI | PASS | Run `48135043358`: network 28/28; AdminEditors 12/12; TypeScript; production build; 1,300/1,300 pages; repository assertions |
+| Live browser/API fault injection and rendered interaction | NOT RUN | Required before B2G-8.4 acceptance |
+| Native Bengali/Hindi review | OPEN | Content/terminology review still required |
+
+Overall B2G-8.4 remains IN PROGRESS / NOT SEALED. Source-contract passes do not replace runtime/manual acceptance.
