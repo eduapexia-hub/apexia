@@ -14,7 +14,7 @@ function AutoInner() {
   const sp = useSearchParams();
   const subject = sp.get("subject") ?? "";
   const n = Math.max(1, Number(sp.get("n") ?? 1) || 1);
-  const { pool, error, loading, retry } = useShardPool(subject === "__full__" ? "__full__" : subject ? [subject] : null);
+  const { pool, error, loading, supplementError, retry } = useShardPool(subject === "__full__" ? "__full__" : subject ? [subject] : null);
   const test = useMemo(() => (!pool ? null : subject === "__full__" ? makeFullMock(n, pool) : makeSubjectTest(subject, n, pool)), [subject, n, pool]);
   if (!subject) return <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">Choose a subject or full-syllabus series from the test catalogue.<Link href="/tests" className="btn-gold mt-4">Back to tests</Link></main>;
   if (error) return (
@@ -32,7 +32,7 @@ function AutoInner() {
       <Link href="/tests" className="btn-gold mt-5">🏆 See All Mock Tests</Link>
     </main>
   );
-  return <TestPlayer test={test} />;
+  return <>{supplementError && <p className="mx-auto mt-3 max-w-4xl rounded-xl bg-[#FFF7D6] p-3 text-sm font-medium" role="status" aria-live="polite">Live admin-published questions could not be reached. This paper uses the available static question bank only.</p>}<TestPlayer test={test} /></>;
 }
 
 export default function AutoTestPage() {
