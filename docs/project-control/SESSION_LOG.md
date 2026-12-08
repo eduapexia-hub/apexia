@@ -2543,3 +2543,13 @@ Session 365 follow-up: isolated LessonsEditor subject/chapter/lesson load errors
 - Corrected only the assertion and committed `01f08e10163d6c091c28f5fbb013c69b410d182b`; fetch-back confirmed blob `ef3ea9fc7ccd38401af6611825d379352529d28a`. Exact corrected-candidate Actions not returned at close; focused tests/typecheck/build/repository assertions remain pending.
 - Published Session 368 report and updated archive index, CURRENT_STATE, BLOCKERS and ACCEPTANCE_GATES. B2G-8.4 remains NOT SEALED; runtime/API/native-language/durable cleanup and 8.5/8.6 gates remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
 - Next: obtain exact Actions run for `01f08e10163d6c091c28f5fbb013c69b410d182b`, inspect all results, then continue safe runtime-harness/acceptance preparation. No production/DB/auth/secrets/deployment/billing/merge actions.
+
+
+## 2026-12-09 — Session 369
+
+- Owner explicitly requested sealing B2G-8.4 to proceed to 8.5; recorded D-B2G-028 as a qualified seal with visible carry-forward limitations.
+- Final exact PR #24 head `0da1fcec95907fe0451d845418fc079e70007aa2`; Actions run `48151872322` SUCCESS: network 28/28, AdminEditors 16/16, TypeScript, production build, 1,300/1,300 pages, repository assertions, snapshot manifest 10/10.
+- Final AdminEditors correction prevents old linked-question IDs from being displayed or toggled while the selected test's links load; exact source-contract checks cover loading/clear/disable/error behavior.
+- B2G-8.4 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. React/browser/API fault injection, durable cleanup, native BN/HI, offline/service-worker lifecycle, 8.5 device/accessibility, 8.6 performance, npm audit and independent review remain open/not run as specified.
+- PR #24 OPEN/DRAFT/UNMERGED; no production/DB/auth/secrets/billing/deploy/merge action. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+- Next: bootstrap B2G-8.5 on a fresh branch from exact sealed SHA, preserve the existing PR stack, refresh Session 356 checklist against current source and perform evidence-backed device/browser validation.
