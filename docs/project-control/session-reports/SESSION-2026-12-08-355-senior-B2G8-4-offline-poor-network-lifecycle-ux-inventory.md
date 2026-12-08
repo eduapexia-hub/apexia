@@ -70,3 +70,16 @@ Inspected LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector and 
 - PushSetup network failures are separate from page connectivity and must not imply subscription success.
 
 This is a focused shared-component pass, not exhaustive route-level coverage. It improves the 8.4 contract/test matrix; implementation and exact route inventory remain open.
+
+
+## 9. Route-entry and request-failure inventory addendum
+
+Enumerated all 37 current Next.js route page entry points and inspected the high-risk network-dependent route/page surfaces. The B2G-8.4 contract §9 records the route-group matrix and exact acceptance cases. Key findings:
+- /exams/live and /tests/live map request rejection to “missing/unpublished” with no retry.
+- /daily-quiz maps sampler failure to an empty array and renders Practice without a distinct error/retry state.
+- /practice has an explicit retry control but its error copy says offline availability depends on device cache, which conflicts with the current network-only service-worker guarantee.
+- /resources' DbResources fetch has no catch and renders nothing for empty rows.
+- /syllabus-prototype has an error state but no retry.
+- Home/daily/calendar LiveBoard fallback, and the mixed seed/live surfaces described in §8, need explicit source freshness/failure distinction.
+
+37/37 route entry files have been enumerated; nested child/form retry semantics and all route-specific empty/error states remain open. No application code or tests changed/run.
