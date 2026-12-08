@@ -32,6 +32,7 @@ export function DbLearnLibrary() {
   return (
     <section className="mt-12">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published lessons could not be reached. This does not mean the lesson library is empty.</p>{tree.length > 0 && <p className="mt-1 font-semibold">Previously loaded lessons remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry lesson library"}</button></div>}
+      {busy && tree.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing published lessons; the previously loaded list remains visible until the request completes.</p>}
       {busy && !tree.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published lessons…</p>}
       {!tree.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional lessons have been published yet.</p>}
       {tree.length > 0 && <><div className="flex items-center gap-3">
@@ -86,6 +87,8 @@ export function DbPyqList() {
   return (
     <section className="mt-10">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published questions could not be reached. This does not mean there are no verified PYQs.</p>{rows.length > 0 && <p className="mt-1 font-semibold">Previously loaded questions remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry verified PYQs"}</button></div>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing verified questions; the previously loaded list remains visible until the request completes.</p>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing current affairs; the previously loaded list remains visible until the request completes.</p>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading verified questions…</p>}
       {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No verified PYQs have been published here yet.</p>}
       {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified PYQs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
@@ -112,6 +115,7 @@ export function DbTestsSection() {
   return (
     <section className="mt-10">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published mock tests could not be reached. This does not mean there are no published tests.</p>{tests.length > 0 && <p className="mt-1 font-semibold">Previously loaded tests remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry mock tests"}</button></div>}
+      {busy && tests.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing published tests; the previously loaded list remains visible until the request completes.</p>}
       {busy && !tests.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published mock tests…</p>}
       {!tests.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No published admin mock tests are available yet.</p>}
       {tests.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">🆕 Admin Mock Tests <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
@@ -179,6 +183,7 @@ export function DbExamExtras({ slug }: { slug: string }) {
   return (
     <>
       {error && <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p>{hub && <p className="mt-1 font-semibold">Previously loaded exam additions remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>}
+      {busy && hub && <p className="mt-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing exam additions; previously loaded information remains visible until the request completes.</p>}
       {busy && !hub && <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>}
       {hub && !hub.notices.length && !hub.tests.length && !hub.pyqs.length && !error && <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">No additional notices, mock tests or PYQs have been published for this exam yet.</p>}
       {hub.notices.length > 0 && (
@@ -251,6 +256,7 @@ export function DbResources() {
   if (!rows.length && !loadError) return <p className="mt-10 text-[.82rem] font-medium text-[var(--color-toffee)]">No owner-uploaded resources are currently published.</p>;
   return (
     <section className="mt-10">
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing owner-uploaded files; previously loaded files remain visible until the request completes.</p>}
       {loadError && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Resource refresh failed. Previously loaded files remain visible and may be out of date.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] disabled:opacity-50">{busy ? "Retrying…" : "Retry resources"}</button></div>}
       <span className="chip">📥 From Your Apexia Desk · Owner Uploads</span>
       <h2 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Notes & Files <span className="gold-text">Uploaded For You</span></h2>
