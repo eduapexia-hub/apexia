@@ -167,10 +167,16 @@ export function DbCurrentAffairs() {
    only the sections that actually have published database content. ---------- */
 export function DbExamExtras({ slug }: { slug: string }) {
   const [hub, setHub] = useState<ExamHubData | null>(null);
-  useEffect(() => { let on = true; fetchExamHubData(slug).then((h) => { if (on) setHub(h); }).catch(() => {}); return () => { on = false; }; }, [slug]);
-  if (!hub || (!hub.notices.length && !hub.tests.length && !hub.pyqs.length)) return null;
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setBusy(true); setError(false); fetchExamHubData(slug, true).then((h) => { if (on) setHub(h); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [slug, retry]);
+  if (!hub && !error && !busy) return null;
+  if (hub && !hub.notices.length && !hub.tests.length && !hub.pyqs.length && !error) return null;
   return (
     <>
+      {error && <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>}
+      {busy && !hub && <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>}
       {hub.notices.length > 0 && (
         <section className="mt-8">
           <h2 className="text-xl font-black text-[var(--color-cocoa)]">📢 Official Updates for This Exam <span className="chip ml-1 !text-[.65rem]">VERIFIED · LIVE</span></h2>
