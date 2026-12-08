@@ -1,3 +1,10 @@
+### Senior Session 355 addendum — shared component error-state audit
+
+- Inspected LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup.
+- Identified LiveBoard 60-second sessionStorage behavior and SYSTEM_ITEMS fallback on live request failure; silent failure/empty ambiguity in DbPublic and LiveStrips; missing retry controls in LearnJourney and BlueprintInspector; local-vs-remote save distinction in onboarding; push errors separate from page connectivity.
+- Added exact source blob SHAs, risks and deterministic acceptance cases to B2G-8.4 contract §8 and Session 355 report.
+- This remains focused shared-component source review; no app code or tests changed/run. Full route-level review remains open.
+
 ## Senior Session 355 — B2G-8.4 offline/poor-network and lifecycle UX design (2026-12-08)
 
 - Started from PR #20 accepted safety-baseline head 84afba456d307809edb77d96f62ff8af0dcfb2de on separate branch senior/b2g84-offline-lifecycle-ux-2026-12-08.
