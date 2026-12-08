@@ -2206,3 +2206,14 @@ Owner accepted the qualified split closure. The safety interlock/containment bas
 - **B2G84-AGGREGATE-CONSUMER:** fetchExamHubData has a separate catch/null contract and is not covered by the direct live exam route error UI; review its consumers before changing shared API semantics.
 
 B2G-8.4 remains IN PROGRESS / NOT VALIDATED / NOT SEALED. Session 358 report is the current source audit. PR #23 remains OPEN/DRAFT/UNMERGED. No code/runtime validation claimed.
+
+
+## B2G-8.4 — Session 359 validation and remaining seal blockers (2026-12-08)
+
+- **B2G84-BUILD-PENDING:** GitHub Actions run `48114157476` at SHA `3178e68ad9be74158419083d721540b61eec22b2`: npm ci, 9/9 focused tests and TypeScript pass; production build was still in progress at last query. Retrieve final logs/result; no pass may be claimed yet.
+- **B2G84-REMAINING-LIVE-COMPONENTS:** DbLearnLibrary/DbPyqList/DbTestsSection/DbCurrentAffairs/DbExamExtras, LiveStrips, LearnJourney and LiveBoard still contain silent request failure, missing retry, or ambiguous fallback/empty behavior. Strict shared helper contracts require caller audit first.
+- **B2G84-LIFECYCLE-UX:** waiting-worker detection, update-ready state, activation failure, multi-tab and safe reload UX not implemented. Do not add skipWaiting/client claim or Cache Storage reads/writes.
+- **B2G84-ONBOARDING-PUSH:** local profile vs remote sync status and push subscription/heartbeat errors need distinct truthful feedback; do not conflate with page connectivity.
+- **B2G84-NESTED-FORMS-MANUAL:** nested form/mutation preservation and busy/focus/deduplication audit incomplete. Browser/Android, screen-reader, keyboard, 200% zoom/reflow, reduced-motion, offline/reconnect and performance checks not run.
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED. See Session 359 report. PR #23 remains OPEN/DRAFT/UNMERGED.
