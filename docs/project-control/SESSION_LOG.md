@@ -2561,3 +2561,8 @@ Session 365 follow-up: isolated LessonsEditor subject/chapter/lesson load errors
 - Reconciled Session 356 checklist against current `PwaSetup.tsx`: offline live-region semantics and truthful no-cache copy now present; service-worker registration/update feedback source present; fixed/nowrap install-pill rendered risks remain.
 - Updated 8.5 manual checklist and project-control records. No physical-device/browser/manual validation run; all installability/offline/storage/keyboard/screen-reader/contrast/zoom/reduced-motion/push/no-JS items remain NOT RUN.
 - B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8.4 SEALED WITH QUALIFICATIONS under D-B2G-028; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+
+
+### Session 370 PR handoff
+
+Opened PR #25 `https://github.com/eduapexia-hub/apexia/pull/25` as OPEN/DRAFT/UNMERGED, based on the existing PR #24 branch. PR #21–#24 remain untouched and unmerged. Manual 8.5 tests remain NOT RUN.
