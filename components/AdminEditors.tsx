@@ -344,30 +344,37 @@ function QuestionsEditor() {
 /* ============ TESTS ============ */
 function TestsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]); const [qs, setQs] = useState<DbRow[]>([]); const [linked, setLinked] = useState<Set<string>>(new Set());
-  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [linkedLoadError, setLinkedLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [linkedLoadError, setLinkedLoadError] = useState(""); const [linkedLoading, setLinkedLoading] = useState(false); const [loaded, setLoaded] = useState(false);
   const linkedRequestRef = useRef(0);
   const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("tests", { order: "created_at" }), dbList("exams", { order: "name_en" }), dbList("questions", { eq: ["status", "published"], limit: 500 })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load test editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setExamsDb(b.data ?? []); if (c.ok) setQs(c.data ?? []); setLoaded(true); }, []);
   const loadLinked = useCallback(async (testId: string) => {
     const requestId = ++linkedRequestRef.current;
+    setLinkedLoading(true);
+    setLinkedLoadError("");
     const sb = getSupabase();
-    if (!sb) { setLinkedLoadError("Could not load attached questions: database unavailable."); return; }
+    if (!sb) { setLinkedLoadError("Could not load attached questions: database unavailable."); setLinkedLoading(false); return; }
     try {
       const { data, error } = await sb.from("test_questions").select("question_id").eq("test_id", testId);
       if (requestId !== linkedRequestRef.current) return;
-      if (error) { setLinkedLoadError(`Could not load attached questions: ${error.message}`); return; }
+      if (error) { setLinkedLoadError(\`Could not load attached questions: \${error.message}\`); setLinkedLoading(false); return; }
       setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id))));
       setLinkedLoadError("");
+      setLinkedLoading(false);
     } catch (error) {
-      if (requestId === linkedRequestRef.current) setLinkedLoadError(`Could not load attached questions: ${error instanceof Error ? error.message : "request failed"}`);
+      if (requestId === linkedRequestRef.current) {
+        setLinkedLoadError(\`Could not load attached questions: \${error instanceof Error ? error.message : "request failed"}\`);
+        setLinkedLoading(false);
+      }
     }
   }, []);
   useEffect(() => { void load(); }, [load]);
   useEffect(() => {
-    if (!id) { linkedRequestRef.current++; setLinked(new Set()); setLinkedLoadError(""); return; }
+    if (!id) { linkedRequestRef.current++; setLinked(new Set()); setLinkedLoadError(""); setLinkedLoading(false); return; }
+    setLinked(new Set());
     void loadLinked(id);
     return () => { linkedRequestRef.current++; };
   }, [id, loadLinked]);
-  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), exam_id: String(r.exam_id ?? ""), minutes: String(r.minutes ?? 20), negative: String(r.negative ?? 0.25), is_free: r.is_free === false ? "no" : "yes", status: String(r.status ?? "draft") }); };
+  const edit = (r: DbRow) => { const nextId = String(r.id); if (nextId !== id) { setLinked(new Set()); setLinkedLoadError(""); setLinkedLoading(true); } setId(nextId); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), exam_id: String(r.exam_id ?? ""), minutes: String(r.minutes ?? 20), negative: String(r.negative ?? 0.25), is_free: r.is_free === false ? "no" : "yes", status: String(r.status ?? "draft") }); };
   const saveAction = useActionLock();
   const save = async () => {
     if (!f.slug || !f.title_en) { setMsg("❌ Test needs slug + title."); return; }
@@ -437,11 +444,11 @@ function TestsEditor() {
       <button onClick={() => void saveAction.run(save)} disabled={saveAction.busy} className="btn-gold mt-4">{id ? "💾 Update Test" : "➕ Create Test"}</button>
       {id && (
         <div className="mt-5">
-          <h4 className="font-black text-[var(--color-cocoa)]">🧩 Attach Published Questions ({linked.size} attached · {qs.length} available)</h4>
+          <h4 className="font-black text-[var(--color-cocoa)]">🧩 Attach Published Questions ({linkedLoading ? "Loading attached questions…" : `${linked.size} attached · ${qs.length} available`})</h4>
           {qs.length === 0 && <p className="mt-1 text-[.88rem] font-medium">No published questions yet — add some in the ❓ Questions editor and mark them Published.</p>}
           <div className="mt-2 space-y-1.5 max-h-[260px] overflow-auto pr-1">{qs.map((q) => (
             <label key={String(q.id)} className="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3.5 py-2">
-              <input type="checkbox" checked={linked.has(String(q.id))} disabled={toggleAction.busy} onChange={(e) => void toggleQ(String(q.id), e.target.checked)} className="h-5 w-5 accent-[#F59E0B]" />
+              <input type="checkbox" checked={linked.has(String(q.id))} disabled={toggleAction.busy || linkedLoading} onChange={(e) => void toggleQ(String(q.id), e.target.checked)} className="h-5 w-5 accent-[#F59E0B]" />
               <span className="text-[.88rem] font-medium">{String(q.q_en).slice(0, 100)} <span className="text-[var(--color-toffee)]">· {String(q.topic ?? "General")}</span></span>
             </label>
           ))}</div>
