@@ -2150,3 +2150,12 @@ Read the full Library `ApexJobMasterGPT.md` v2.0; verified and read the immutabl
 ### Consolidated B2G-7.3 publication — PR #18
 
 Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`, carrying Sessions 313–315 and preserving the valid Session 312 report path. Opened Draft PR #18 (OPEN / UNMERGED; mergeable against immediate PR #15 base at last check). PR #16/#17 remain open on stale stacked branches; no merge/rebase/closure action taken.
+
+
+### Senior Session 325 — B2G-7.3 fixture/oracle corrective pass (2026-12-08)
+
+- Corrected structured synthetic A18 to two independently retained source versions with equal synthetic SHA-256 and separate locators; retained NOT_PROVEN negative pair. Corrected A27 version isolation/no evidence transfer. Corrected A29 duplicate SourceVersion identity and aligned lineage/locator/span references.
+- Added machine-readable test-only expected-output oracle covering A01–A30 disposition and invariant IDs plus targeted A18/A27/A29 assertions. Deep object/count/relationship assertions remain to be completed; this is not a semantic evaluator.
+- GitHub fetch-back JSON QA: 10/10 structural checks PASS; source A01–A30 blob SHA preserved. Fixture blob d5afecb383b074b66f786a30dc05a1618e3f7a28; oracle blob 658dd418d389bb756880798c5347b2c790382b7a.
+- Published report docs/project-control/session-reports/SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md. No adapter/harness, semantic execution, build/generator, DB/Supabase, canonical/runtime/output, Actions, deployment, billing or PR lifecycle action.
+- B2G-7.3 IN PROGRESS / NOT SEALED. Human independent review, CA-05 pinned compatibility baseline, CA-06 network-isolation qualification and separate owner implementation decision remain open. B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
