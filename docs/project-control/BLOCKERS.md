@@ -2310,3 +2310,14 @@ PR #24 remains OPEN / DRAFT / UNMERGED. B2-F G-11 remains DEFERRED; M5 remains N
 Carry-forward items remain OPEN / NOT RUN and must not be reported as PASS: rendered React/browser delayed-response tests; non-production API fault injection; durable orphan-storage recovery (current retry is component-local); native Bengali/Hindi review; offline/reconnect/service-worker update lifecycle; B2G-8.5 device/installability/accessibility/physical-device matrix; B2G-8.6 performance/integrity/regression; npm audit triage (prior 8 vulnerabilities: 1 moderate, 7 high); independent second-person review unavailable/not performed. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview not verified complete at last check.
 
 These are visible qualifications, not silent waivers. PR #24 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED. See D-B2G-028 and Session 369 report.
+
+
+## B2G-8.5 — Session 370 source reconciliation (2026-12-09)
+
+- **SOURCE-RECONCILIATION:** Session 356's offline notice live-region gap is now fixed in the current 8.4 source: `role=status`, `aria-live=polite`, `aria-atomic=true`. Treat this as PASS — SOURCE ONLY; TalkBack/desktop screen-reader behavior remains NOT RUN.
+- **INSTALL-PILL-REFLOW:** fixed-position/centred install pill and nowrap label remain a rendered viewport/200% zoom/text scaling/landscape/safe-area risk. Contrast and focus obscuration are NOT RUN.
+- **INSTALLABILITY:** Android/browser install prompt, standalone launch, maskable icon safe-area and update/reopen tests NOT RUN.
+- **NETWORK-LIFECYCLE:** real airplane mode, online-but-origin/API-failure, reconnect, endpoint retry/input preservation, storage pressure, clear data/reinstall, service-worker waiting/update/multi-tab and push/deep-link tests NOT RUN.
+- **ACCESSIBILITY:** keyboard order/visible focus, TalkBack and desktop screen reader, computed contrast, 200% zoom/reflow and reduced motion NOT RUN.
+
+B2G-8.5 remains IN PROGRESS / NOT SEALED. Execute the exact Session 356 checklist with named device/browser/OS and captured evidence. Do not infer manual PASS from source inspection or the 8.4 Actions build.
