@@ -77,8 +77,9 @@ test("resource deletion checks storage cleanup before deleting its database row"
 });
 
 test("all seven editors distinguish unavailable lists from genuine empty results", () => {
-  assert.equal(editors.split('const [loadError, setLoadError] = useState("");').length - 1, 7);
-  assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 7);
+  assert.equal(editors.split('const [loadError, setLoadError] = useState("");').length - 1, 6);
+  assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 6);
+  assert.ok(editors.includes('message={[subjectLoadError, chapterLoadError, lessonLoadError].filter(Boolean).join(" ")}'));
   assert.equal((editors.match(/<EmptyNotice empty=/g) ?? []).length, 7);
   assert.equal(editors.split('const [loaded, setLoaded] = useState(false);').length - 1, 7);
   assert.ok(editors.includes("lessonsLoaded && less.length === 0"));
@@ -102,7 +103,7 @@ test("nested subject and chapter reads ignore responses after selection changes"
   assert.equal((lessons.match(/let active = true;/g) ?? []).length, 2, "chapter and lesson effects each own a request lifecycle");
   assert.equal((lessons.match(/return \(\) => \{ active = false; \};/g) ?? []).length, 4, "both effects invalidate on normal cleanup and their no-selection branches");
   assert.equal((lessons.match(/if \(!active\) return;/g) ?? []).length, 3, "late success/error continuations cannot overwrite the current selection");
-  assert.match(lessons, /if \(active\) setLoadError\(`Could not load chapters:/);
+  assert.match(lessons, /if \(active\) setChapterLoadError\(`Could not load chapters:/);
   assert.match(lessons, /if \(!active\) return;[\s\S]*?setLessonLoadError\(`Could not load lessons:/);
 });
 
