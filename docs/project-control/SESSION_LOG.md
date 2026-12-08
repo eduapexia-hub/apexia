@@ -1,3 +1,26 @@
+### Senior Session 355 addendum — 37-route entry and request failure pass
+
+- Enumerated all 37 Next.js route page entry files and inspected high-risk network-dependent routes.
+- Found /exams/live and /tests/live conflate request rejection with missing/unpublished; /daily-quiz maps fetchSampler failure to empty questions; /practice retry copy overstates offline cache; /resources DbResources lacks a catch; /syllabus-prototype has no retry.
+- Added route matrix and ten deterministic acceptance cases to B2G-8.4 contract §9 and Session 355 report.
+- Nested child/form retry semantics remain OPEN. No app code or tests changed/run.
+
+### Senior Session 355 addendum — shared component error-state audit
+
+- Inspected LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup.
+- Identified LiveBoard 60-second sessionStorage behavior and SYSTEM_ITEMS fallback on live request failure; silent failure/empty ambiguity in DbPublic and LiveStrips; missing retry controls in LearnJourney and BlueprintInspector; local-vs-remote save distinction in onboarding; push errors separate from page connectivity.
+- Added exact source blob SHAs, risks and deterministic acceptance cases to B2G-8.4 contract §8 and Session 355 report.
+- This remains focused shared-component source review; no app code or tests changed/run. Full route-level review remains open.
+
+## Senior Session 355 — B2G-8.4 offline/poor-network and lifecycle UX design (2026-12-08)
+
+- Started from PR #20 accepted safety-baseline head 84afba456d307809edb77d96f62ff8af0dcfb2de on separate branch senior/b2g84-offline-lifecycle-ux-2026-12-08.
+- Inspected current service worker, PwaSetup, PushSetup, app layout, not-found route, components directory, repository tree, B2G-8.1 contract and B2G-8.2 security/update design.
+- Found navigator.onLine-only global indicator, no explicit aria-live status semantics, no service-worker update-ready/waiting/controllerchange/rollback UI, no app/error.tsx or app/global-error.tsx, and no reusable offline/retry component identified by component filename.
+- Published B2G-8.4 state-transition matrix, truthful copy/accessibility rules, lifecycle constraints and deterministic test plan. Cache-dependent states remain unavailable while worker is network-only.
+- No application implementation, tests/build/Actions/browser/Android/a11y/performance/runtime/DB/auth/secret/deployment/billing changes.
+- Next: complete route/component retry and input-preservation inventory, then implementation packet and tests; 8.5 device/accessibility and 8.6 performance/regression follow later.
+
 ## Senior Session 354 — B2G-8.3 qualified safety closure and 8.4 handoff (2026-12-08)
 
 - Recovered full Library operating prompt and Sessions 352–353; verified PR #20 OPEN/DRAFT/UNMERGED, source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233, zero PR reviews/threads, empty Actions workflow/status lookups, and preview-only Cloudflare success comment.

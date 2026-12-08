@@ -1,3 +1,8 @@
+## New report — 2026-12-08 (Session 355)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-355-senior-B2G8-4-offline-poor-network-lifecycle-ux-inventory.md](SESSION-2026-12-08-355-senior-B2G8-4-offline-poor-network-lifecycle-ux-inventory.md) | Sole Senior — B2G-8.4 offline/poor-network and lifecycle UX inventory | Documents current PWA/offline UI, online-state limitations, missing update/retry/accessibility semantics, plus focused shared-component findings: LiveBoard fallback/sessionStorage, DbPublic/LiveStrips silent errors, LearnJourney/BlueprintInspector retry gaps, onboarding sync and push boundaries. Design only; no app implementation or runtime validation. |
+
 ## New report — 2026-12-08 (Session 354)
 | Report | Agent / task | Summary |
 |---|---|---|

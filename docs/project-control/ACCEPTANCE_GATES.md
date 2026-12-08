@@ -1,3 +1,26 @@
+### Senior Session 355 addendum — route entry audit
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Next.js route page entry inventory | PASS — 37/37 enumerated | Exact branch tree |
+| Exam/test live route failure vs missing | OPEN | Rejections currently map to missing/unpublished |
+| Daily quiz load failure vs empty | OPEN | Sampler rejection maps to [] |
+| Practice offline copy truthfulness | OPEN | Error text references device cache |
+| Resources rejection/empty distinction | OPEN | DbResources has no catch |
+| Syllabus prototype retry | OPEN | Error shown, no retry |
+| Nested child/form input preservation | OPEN | Not exhaustive |
+
+### Senior Session 355 addendum — shared-component review
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| LiveBoard live-vs-system fallback distinction | OPEN | 60-second sessionStorage is separate from SW cache; live failure falls back to SYSTEM_ITEMS |
+| DbPublic / LiveStrips empty-vs-error distinction | OPEN | Several DB read errors are swallowed; UI renders nothing |
+| LearnJourney / BlueprintInspector retry | OPEN | Error state exists but no user retry control |
+| Onboarding local-vs-remote save disclosure | OPEN | Remote profile sync best-effort; local profile retained |
+| Push-vs-page connectivity distinction | DESIGN SPECIFIED | Push network operations remain separate |
+| Full route-level retry/input preservation | OPEN | Focused shared-component pass only |
+
 ## Senior Session 348 — B2G-8.3 trust-root and inventory checkpoint (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
@@ -2011,3 +2034,19 @@ Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-0
 | Cloudflare | PREVIEW ONLY | Successful branch preview comment for 79f6ea6; not production or offline runtime proof |
 | B2G-8.4 | NEXT — DESIGN/UX AUDIT ONLY | Offline/poor-network and lifecycle UX state matrix; cache-dependent states remain unavailable |
 | B2G-8 overall | IN PROGRESS / NOT SEALED | 8.4–8.6 remain |
+
+
+## Senior Session 355 — B2G-8.4 UX design checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Current PWA/worker source inventory | PASS — SOURCE ONLY | Exact branch-start blobs recorded in Session 355 |
+| Network state truthfulness | PARTIAL / DESIGN COMPLETE | navigator.onLine is a hint; request-level service reachability remains to implement |
+| Offline/poor-network state matrix | PASS — DESIGN ONLY | B2G-8.4 UX contract; no runtime implementation |
+| Retry/input preservation | DESIGN SPECIFIED / INVENTORY OPEN | Route/component behavior still to be inspected |
+| Service-worker update/lifecycle UX | NOT IMPLEMENTED | No update-ready/waiting/rollback UI |
+| Accessibility announcements | DESIGN SPECIFIED / NOT IMPLEMENTED | Current notice lacks explicit live-region semantics |
+| Cache-dependent states | NOT APPLICABLE / NOT IMPLEMENTED | Cache Storage reads/writes disabled by accepted 8.3 safety baseline |
+| Native-language review | OPEN | EN/BN/HI release copy needs appropriate review |
+| Browser/device/a11y/performance validation | NOT RUN | 8.5/8.6 downstream |
+| B2G-8.4 overall | DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — NOT IMPLEMENTED | Session 355 |

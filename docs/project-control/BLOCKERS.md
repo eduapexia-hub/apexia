@@ -1,3 +1,26 @@
+### B2G-8.4 — Session 355 route-level audit addendum
+
+- 37/37 route entry files enumerated; nested child/form retry semantics remain OPEN.
+- /exams/live and /tests/live map request failure to missing/unpublished; /daily-quiz maps sampler rejection to empty questions; /practice copy suggests device cache/offline availability despite network-only SW; /resources lacks catch for published resource fetch; /syllabus-prototype has no retry.
+- See B2G-8.4 contract §9. Implementation must preserve route/input state and distinguish empty from unavailable.
+
+### B2G-8.4 — Session 355 shared-component audit addendum
+
+- LiveBoard can fall back to SYSTEM_ITEMS after live DB/feed failure; UI must distinguish fallback/static data from live updates. Its 60-second sessionStorage value is not Cache Storage and is not an offline guarantee.
+- DbPublic/LiveStrips silently swallow database errors and can make failure look like no published rows.
+- LearnJourney/BlueprintInspector lack explicit retry controls; onboarding must distinguish local profile save from remote sync; push errors must remain separate from page connectivity.
+- Full route-by-route loading/error/empty/retry/input-preservation inventory remains OPEN. See B2G-8.4 contract §8.
+
+## B2G-8.4 — Session 355 design baseline and remaining blockers (2026-12-08)
+
+- **Design contract:** COMPLETE WITH QUALIFICATIONS — source inventory and UX state/copy/accessibility/test design only. No UI implementation or runtime proof.
+- **Connectivity truth:** navigator.onLine is a hint, not proof the origin/API/Supabase is reachable; request-level failure handling and retry behavior require route/component inventory.
+- **Accessibility:** current PwaSetup offline notice has no explicit role=status/aria-live/aria-atomic; keyboard/screen-reader/zoom/reduced-motion validation remains open.
+- **Lifecycle:** updatefound/waiting/controllerchange/update-ready/activation failure/multi-tab/rollback UX is not implemented or validated.
+- **Cache boundary:** partial/expired/corrupt/quota/stale/saved states are NOT APPLICABLE / NOT IMPLEMENTED while B2G-8.3 worker remains network-only. Do not claim cached offline availability.
+- **Remaining 8.4:** route-level loading/error/empty/retry/input-preservation inventory; approved EN/BN/HI copy; implementation and deterministic tests.
+- **Downstream:** 8.5 device/installability/accessibility; 8.6 performance/regression/qualified close. B2G-8 not sealed.
+
 ## B2G-8.3 — Session 354 disposition (2026-12-08)
 
 - **Safety interlock / containment:** CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED in Session 353. The network-only worker prevents new service-worker cache reads/writes; this is containment, not offline delivery.

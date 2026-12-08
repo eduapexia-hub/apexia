@@ -1,3 +1,19 @@
+### Session 355 addendum — 37-route entry audit
+
+Enumerated all 37 Next.js route page entry points and inspected high-risk request paths. Additional defects: /exams/live and /tests/live conflate request failure with missing/unpublished; /daily-quiz converts sampler failure to empty questions; /practice retry copy overstates offline caching; /resources does not catch rejected resource fetches; /syllabus-prototype has no retry. See B2G-8.4 contract §9. Nested child/form behavior remains open; design only, no implementation.
+
+### Session 355 addendum — shared-component failure audit
+
+Focused exact-source review of LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup found: LiveBoard has a 60-second sessionStorage entry (not SW Cache Storage) and falls back to SYSTEM_ITEMS when live requests fail; DbPublic/LiveStrips swallow several errors and render nothing; LearnJourney exposes an error but lacks retry; BlueprintInspector has error/loading but no retry; OnboardingWizard treats remote sync as best-effort; PushSetup failures are separate from page connectivity. See B2G-8.4 contract §8. This is not exhaustive route coverage. Next: complete route-level error/loading/empty/retry/input-preservation inventory before implementation.
+
+## Senior Session 355 — B2G-8.4 UX design baseline (2026-12-08)
+
+**B2G-8.3:** safety interlock CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache delivery NOT COMPLETE / NOT SEALED; Cache Storage reads/writes disabled. **B2G-8.4:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — SOURCE INVENTORY / UX CONTRACT ONLY; NOT IMPLEMENTED. New contract: docs/b2g/B2G-8.4_OFFLINE_POOR_NETWORK_AND_LIFECYCLE_UX_CONTRACT_SESSION355_2026-12-08.md. Branch senior/b2g84-offline-lifecycle-ux-2026-12-08, starting SHA 84afba456d307809edb77d96f62ff8af0dcfb2de; see Session 355 report.
+
+Key findings: PwaSetup relies on navigator.onLine (not proof of origin/API availability), current offline notice lacks explicit live-region semantics, and update-ready/waiting-worker/rollback UX is not implemented. Cache-dependent states are NOT APPLICABLE / NOT IMPLEMENTED while the worker is network-only. Route-level retry/input-preservation inventory, native-language review, implementation, browser/device/accessibility/performance validation remain open.
+
+**Next:** finish route/component retry and input-preservation inventory, then prepare a bounded implementation packet and deterministic tests. Do not enable cache reads/writes or imply offline content. B2G-8.5 device/accessibility and 8.6 performance/regression/qualified close remain downstream. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 354 — B2G-8.3 qualified safety closure and B2G-8.4 handoff (2026-12-08)
 
 **B2G-8.3 safety interlock: CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED (Session 353). B2G-8.3 offline-cache delivery: NOT COMPLETE / NOT SEALED.** Cache Storage reads/writes remain disabled. PR #20 remains OPEN/DRAFT/UNMERGED at source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233 at Session 354 start. Exact source review confirms network-only worker, exact legacy-cache deletion only, retained push/deep-link handlers and truthful offline notice. Five focused mocked Node VM tests are present (5/5 inherited from Session 347; NOT rerun in Session 354). Exact-SHA Actions lookup and combined status are empty; Cloudflare reports a successful branch preview for this commit, not production or offline runtime proof. See Session 354 report.

@@ -1,3 +1,11 @@
+### B2G-8.4 Session 355 route audit addendum
+
+All 37 route page entry points were enumerated. High-risk issues: /exams/live and /tests/live conflate failure with missing; /daily-quiz turns sampler failure into empty content; /practice contains outdated offline-cache wording; /resources lacks rejection handling; /syllabus-prototype has no retry. Full nested child/form behavior remains open. See B2G-8.4 contract §9; no code implementation yet.
+
+### B2G-8.4 Session 355 addendum
+
+The focused shared-component audit identified live-vs-static fallback and empty-vs-error ambiguity (LiveBoard, DbPublic, LiveStrips), retry gaps (LearnJourney, BlueprintInspector), local-vs-remote sync distinction (OnboardingWizard), and separate push-network failures (PushSetup). Incorporate these into route-level UX implementation and regression tests. This is not exhaustive route coverage; 8.4 remains design-only/not implemented.
+
 ## B2G-8.3 — initial fail-closed cache-safety implementation (Session 347, 2026-12-08)
 
 **Status: IN PROGRESS — SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED.** Owner explicitly approved implementation. The broad same-origin fetch cache was removed; the worker no longer intercepts fetches or reads/writes Cache Storage, deletes only the exact legacy namespace after activation, and retains push notification behaviour. Offline copy is now qualified. Focused Node VM suite: 5/5 PASS on fetched-back source copies.
@@ -865,3 +873,15 @@ Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currentl
 - **8.6:** performance, integrity, regression and qualified B2G-8 close; downstream of 8.5.
 
 B2G-8.4 does not authorize cache functionality, key/secret creation, production deployment, database/auth changes, billing or paid services. The overall B2G-8 offline experience remains open until the 8.4–8.6 gates and explicit disposition are complete. B2-F G-11 remains deferred; M5 not accepted; M6 ineligible.
+
+
+## B2G-8 — Session 355 continuation
+
+- **8.3:** safety interlock CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache feature NOT COMPLETE / NOT SEALED; Cache Storage reads/writes disabled.
+- **8.4:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — repository UX inventory, state-transition matrix, truthful copy, accessibility semantics, lifecycle constraints and deterministic test plan published. NOT IMPLEMENTED.
+- **8.4 next:** inspect route/component request-failure, loading, empty, retry and input-preservation behavior; then prepare implementation packet. Cache-dependent states remain unavailable until a separately approved feature exists.
+- **8.5:** device/installability/accessibility validation remains downstream.
+- **8.6:** performance, integrity, regression and qualified B2G-8 close remains downstream.
+
+B2G-8 overall remains IN PROGRESS / NOT SEALED. No offline feature claim, cache writes, key/secret, production deployment, DB/auth, paid service or billing action is implied.
+
