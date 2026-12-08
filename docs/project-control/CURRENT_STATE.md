@@ -1,3 +1,7 @@
+### Session 355 addendum — shared-component failure audit
+
+Focused exact-source review of LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup found: LiveBoard has a 60-second sessionStorage entry (not SW Cache Storage) and falls back to SYSTEM_ITEMS when live requests fail; DbPublic/LiveStrips swallow several errors and render nothing; LearnJourney exposes an error but lacks retry; BlueprintInspector has error/loading but no retry; OnboardingWizard treats remote sync as best-effort; PushSetup failures are separate from page connectivity. See B2G-8.4 contract §8. This is not exhaustive route coverage. Next: complete route-level error/loading/empty/retry/input-preservation inventory before implementation.
+
 ## Senior Session 355 — B2G-8.4 UX design baseline (2026-12-08)
 
 **B2G-8.3:** safety interlock CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache delivery NOT COMPLETE / NOT SEALED; Cache Storage reads/writes disabled. **B2G-8.4:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — SOURCE INVENTORY / UX CONTRACT ONLY; NOT IMPLEMENTED. New contract: docs/b2g/B2G-8.4_OFFLINE_POOR_NETWORK_AND_LIFECYCLE_UX_CONTRACT_SESSION355_2026-12-08.md. Branch senior/b2g84-offline-lifecycle-ux-2026-12-08, starting SHA 84afba456d307809edb77d96f62ff8af0dcfb2de; see Session 355 report.
