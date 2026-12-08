@@ -1,6 +1,6 @@
 {
-  "fixtureInputSchemaVersion": 1,
-  "documentStatus": "STRUCTURED_SYNTHETIC_INPUT_DRAFT_NOT_EXECUTED",
+  "fixtureInputSchemaVersion": 2,
+  "documentStatus": "STRUCTURED_SYNTHETIC_INPUT_WITH_MACHINE_ORACLE_DRAFT_NOT_EXECUTED",
   "syntheticOnly": true,
   "sourceFixturePath": "docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json",
   "sourceFixtureBlobSha": "b70add6f14976e66707c86d77db13a26b46dae44",
@@ -2546,8 +2546,8 @@
       "id": "A18",
       "title": "two portal URLs resolve to same PDF",
       "synthetic": true,
-      "inputDescription": "two locators, byte identity explicitly supplied only in synthetic retained-byte case",
-      "expectedDisposition": "ONE_ARTIFACT_TWO_LOCATORS_ONLY_IF_BYTE_IDENTITY",
+      "inputDescription": "two independently retained source observations have equal synthetic SHA-256; preserve both version and locator observations while reconciling artifact identity; negative unverified pair remains distinct",
+      "expectedDisposition": "ONE_RECONCILED_ARTIFACT_TWO_VERSIONS_TWO_LOCATORS; NEGATIVE_PAIR_NOT_DEDUPLICATED",
       "input": {
         "authorities": [],
         "posts": [],
@@ -2561,11 +2561,6 @@
             "synthetic": true
           },
           {
-            "id": "syn-art-syn-a18-version",
-            "kind": "SYNTHETIC_SOURCE",
-            "synthetic": true
-          },
-          {
             "id": "syn-a18-unverified-pdf-a",
             "kind": "PDF_ARTIFACT",
             "synthetic": true
@@ -2574,23 +2569,19 @@
             "id": "syn-a18-unverified-pdf-b",
             "kind": "PDF_ARTIFACT",
             "synthetic": true
+          },
+          {
+            "id": "syn-a18-retained-observation-a",
+            "kind": "RETAINED_SOURCE_BYTES",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-retained-observation-b",
+            "kind": "RETAINED_SOURCE_BYTES",
+            "synthetic": true
           }
         ],
         "sourceVersions": [
-          {
-            "id": "syn-a18-version",
-            "artifactId": "syn-art-syn-a18-version",
-            "retainedBytes": true,
-            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-            "synthetic": true
-          },
-          {
-            "id": "syn-ver-syn-a18-version",
-            "artifactId": "syn-art-syn-a18-version",
-            "versionLabel": "synthetic-v1",
-            "retainedBytes": false,
-            "synthetic": true
-          },
           {
             "id": "syn-a18-unverified-version-a",
             "artifactId": "syn-a18-unverified-pdf-a",
@@ -2604,27 +2595,23 @@
             "retainedBytes": false,
             "sha256": null,
             "synthetic": true
+          },
+          {
+            "id": "syn-a18-version-a",
+            "artifactId": "syn-a18-retained-observation-a",
+            "retainedBytes": true,
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-version-b",
+            "artifactId": "syn-a18-retained-observation-b",
+            "retainedBytes": true,
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "synthetic": true
           }
         ],
         "sourceLocators": [
-          {
-            "id": "syn-a18-loc-1",
-            "sourceVersionId": "syn-a18-version",
-            "url": "https://example.invalid/a18/one",
-            "synthetic": true
-          },
-          {
-            "id": "syn-a18-loc-2",
-            "sourceVersionId": "syn-a18-version",
-            "url": "https://example.invalid/a18/two",
-            "synthetic": true
-          },
-          {
-            "id": "syn-loc-syn-a18-version",
-            "sourceVersionId": "syn-ver-syn-a18-version",
-            "url": "https://example.invalid/syn-a18-version",
-            "synthetic": true
-          },
           {
             "id": "syn-a18-unverified-loc-a",
             "sourceVersionId": "syn-a18-unverified-version-a",
@@ -2636,19 +2623,21 @@
             "sourceVersionId": "syn-a18-unverified-version-b",
             "url": "https://example.invalid/a18/unverified-b",
             "synthetic": true
-          }
-        ],
-        "evidenceSpans": [
+          },
           {
-            "id": "syn-span-syn-a18-version",
-            "sourceVersionId": "syn-ver-syn-a18-version",
-            "page": 1,
-            "section": "Synthetic §1",
-            "exactText": "SYNTHETIC syn-a18-version",
-            "language": "en",
+            "id": "syn-a18-loc-1",
+            "sourceVersionId": "syn-a18-version-a",
+            "url": "https://example.invalid/a18/one",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-loc-2",
+            "sourceVersionId": "syn-a18-version-b",
+            "url": "https://example.invalid/a18/two",
             "synthetic": true
           }
         ],
+        "evidenceSpans": [],
         "sourceEvidenceLinks": [],
         "authorityRoleLinks": [],
         "schemeVersions": [],
@@ -2673,6 +2662,16 @@
             ],
             "byteIdentityStatus": "NOT_PROVEN",
             "requiredDisposition": "DO_NOT_DEDUPLICATE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-byte-identity-positive",
+            "versionPair": [
+              "syn-a18-version-a",
+              "syn-a18-version-b"
+            ],
+            "byteIdentityStatus": "PROVEN_EQUAL_SYNTHETIC_SHA256",
+            "requiredDisposition": "RECONCILE_TO_ONE_ARTIFACT_PRESERVE_TWO_VERSIONS_AND_LOCATORS",
             "synthetic": true
           }
         ],
@@ -3292,8 +3291,8 @@
       "id": "A27",
       "title": "retained source bytes without page/section locator",
       "synthetic": true,
-      "inputDescription": "custody exists but evidence span absent",
-      "expectedDisposition": "CUSTODY_ONLY; CLAIM_UNLOCATED",
+      "inputDescription": "retained-byte custody-only version A has no locator/span; separate non-retained version B owns locator and span; neither locator nor span may transfer across versions",
+      "expectedDisposition": "CUSTODY_ONLY_VERSION_A; CLAIM_UNLOCATED; NO_LOCATOR_OR_SPAN_TRANSFER_FROM_VERSION_B",
       "input": {
         "authorities": [],
         "posts": [],
@@ -3302,20 +3301,15 @@
         "cycles": [],
         "sourceArtifacts": [
           {
-            "id": "syn-a27-artifact",
+            "id": "syn-a27-retained-byte-artifact",
             "kind": "ORIGINATING_ADVERTISEMENT",
-            "synthetic": true
-          },
-          {
-            "id": "syn-art-syn-a27-version",
-            "kind": "SYNTHETIC_SOURCE",
             "synthetic": true
           }
         ],
         "sourceVersions": [
           {
             "id": "syn-a27-version",
-            "artifactId": "syn-art-syn-a27-version",
+            "artifactId": "syn-a27-retained-byte-artifact",
             "retainedBytes": true,
             "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
             "synthetic": true
@@ -3436,8 +3430,8 @@
       "id": "A29",
       "title": "supersession/correction graph contains a cycle",
       "synthetic": true,
-      "inputDescription": "three synthetic source versions form directed cycle",
-      "expectedDisposition": "REJECT_CYCLIC_LINEAGE",
+      "inputDescription": "one unique SourceVersion per artifact; locators and spans reference those same IDs; three SUPERSEDES edges form a cycle",
+      "expectedDisposition": "REJECT_CYCLIC_LINEAGE; ONE_VERSION_IDENTITY_SET; LOCATOR_AND_SPAN_REFS_ALIGNED",
       "input": {
         "authorities": [],
         "posts": [],
@@ -3476,45 +3470,24 @@
             "id": "syn-a29-version-3",
             "artifactId": "syn-art-syn-a29-version-3",
             "synthetic": true
-          },
-          {
-            "id": "syn-ver-syn-a29-version-1",
-            "artifactId": "syn-art-syn-a29-version-1",
-            "versionLabel": "synthetic-v1",
-            "retainedBytes": false,
-            "synthetic": true
-          },
-          {
-            "id": "syn-ver-syn-a29-version-2",
-            "artifactId": "syn-art-syn-a29-version-2",
-            "versionLabel": "synthetic-v1",
-            "retainedBytes": false,
-            "synthetic": true
-          },
-          {
-            "id": "syn-ver-syn-a29-version-3",
-            "artifactId": "syn-art-syn-a29-version-3",
-            "versionLabel": "synthetic-v1",
-            "retainedBytes": false,
-            "synthetic": true
           }
         ],
         "sourceLocators": [
           {
             "id": "syn-loc-syn-a29-version-1",
-            "sourceVersionId": "syn-ver-syn-a29-version-1",
+            "sourceVersionId": "syn-a29-version-1",
             "url": "https://example.invalid/syn-a29-version-1",
             "synthetic": true
           },
           {
             "id": "syn-loc-syn-a29-version-2",
-            "sourceVersionId": "syn-ver-syn-a29-version-2",
+            "sourceVersionId": "syn-a29-version-2",
             "url": "https://example.invalid/syn-a29-version-2",
             "synthetic": true
           },
           {
             "id": "syn-loc-syn-a29-version-3",
-            "sourceVersionId": "syn-ver-syn-a29-version-3",
+            "sourceVersionId": "syn-a29-version-3",
             "url": "https://example.invalid/syn-a29-version-3",
             "synthetic": true
           }
@@ -3522,7 +3495,7 @@
         "evidenceSpans": [
           {
             "id": "syn-span-syn-a29-version-1",
-            "sourceVersionId": "syn-ver-syn-a29-version-1",
+            "sourceVersionId": "syn-a29-version-1",
             "page": 1,
             "section": "Synthetic §1",
             "exactText": "SYNTHETIC syn-a29-version-1",
@@ -3531,7 +3504,7 @@
           },
           {
             "id": "syn-span-syn-a29-version-2",
-            "sourceVersionId": "syn-ver-syn-a29-version-2",
+            "sourceVersionId": "syn-a29-version-2",
             "page": 1,
             "section": "Synthetic §1",
             "exactText": "SYNTHETIC syn-a29-version-2",
@@ -3540,7 +3513,7 @@
           },
           {
             "id": "syn-span-syn-a29-version-3",
-            "sourceVersionId": "syn-ver-syn-a29-version-3",
+            "sourceVersionId": "syn-a29-version-3",
             "page": 1,
             "section": "Synthetic §1",
             "exactText": "SYNTHETIC syn-a29-version-3",
@@ -3799,5 +3772,6 @@
         "A30"
       ]
     }
-  ]
+  ],
+  "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
 }
