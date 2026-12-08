@@ -2280,3 +2280,12 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - OS-level network-disabled sandbox remains NOT VERIFIED; fetch sentinel/static guards are not equivalent. CA-06 NOT PROVEN.
 - Human exact-HEAD review scope and owner review/go-ahead guidance documented in Session 326 report. Reviewer must be a natural person distinct from implementing senior, classify PASS/CONDITIONAL/FAIL/NOT VERIFIED, name exact SHA and findings/conditions. Separate exact-scope owner implementation decision follows review.
 - No adapter/harness execution, semantic tests, build/generator, DB, canonical/production output, CI, deployment, billing or merge. B2G-7.3 not sealed; B2-F G-11 deferred; B2G-8 gated; M5 not accepted.
+
+
+### Senior Session 341 — owner-reviewed qualified B2G-7.3 seal (2026-12-08)
+
+- Owner explicitly stated they personally reviewed the B2G-7.3 package, found it satisfactory, had no second reviewer available and approved proceeding on their own review/approval. Recorded D-B2G-026: owner-approved exception to independent human review for B2G-7.3 only.
+- B2G-7.3 disposition: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Independent natural-person review status is WAIVED BY OWNER — NOT PERFORMED; PR #18 review endpoints remain zero reviews/threads. No independent review is claimed.
+- Reconciled evidence: 97/97 A01–A30, 12/12 global, H0–H6 PASS with H6 qualification, Actions run 48022165810 (74/74), 5/5 static CSV parity, tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2. Session 340 checkpoint 644a1e2b85ae4f0365426c9f949164da35e98c24; ten commits from tested SHA to checkpoint were docs/control-only.
+- B2G-8 gate released for its own controlled planning/bootstrap only; recover exact plan/entry criteria/dependencies first. No implementation scope implied. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
+- Report: `session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md`.
