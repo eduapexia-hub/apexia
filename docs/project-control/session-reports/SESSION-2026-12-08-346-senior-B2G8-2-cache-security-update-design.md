@@ -55,3 +55,12 @@ No tests, build, runtime, browser, device, offline simulation, accessibility, Ac
 Next: exact-source reconcile current worker/manifest; specify trusted release-manifest authenticity/key custody; measure assets and establish byte budgets with supported-device/browser evidence; prepare a file-scoped 8.3 implementation plan and obtain explicit owner approval before any code change.
 
 B2G-8.3 is NOT AUTHORIZED by this session. B2G-8.4/8.5/8.6 remain not started. B2-F G-11 remains deferred. M5 remains not accepted. No M6 start.
+
+
+## 7. End-of-session publication verification
+
+- Session 346 source/control artifacts were fetched back from the same branch after publication: B2G-8.2 design, this report, CURRENT_STATE, SESSION_LOG, MASTER_ROADMAP, ACCEPTANCE_GATES, WORK_REGISTER and archive README.
+- Final pre-report-closeout branch head: `024af34232c6ee53086d20c4fc8fcafd7d992d73`; the report amendment is the final closeout commit on this branch.
+- PR #19 rechecked: OPEN / DRAFT / UNMERGED; base `senior/b2g73-integrated-design-2026-12-07`; head `senior/b2g80-close-b2g81-entry-2026-12-08`. No merge or deployment.
+- Exact-head pull_request workflow-run lookup returned an empty list; no CI/Actions execution is claimed.
+- No test or runtime evidence was produced in this documentation-only session.
