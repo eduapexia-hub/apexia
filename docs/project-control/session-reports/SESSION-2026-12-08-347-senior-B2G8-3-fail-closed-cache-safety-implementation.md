@@ -93,3 +93,14 @@ This is a conservative security transition, not delivery of the full offline pro
 6. Keep 8.3 open until all applicable 8.2 acceptance gates are evidenced; then proceed to 8.4.
 
 B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains ineligible.
+
+
+## 8. End-of-session publication verification
+
+- Session 347 implementation and control artifacts were published on `senior/b2g83-cache-safety-baseline-2026-12-08`.
+- Final pre-report-closeout branch head: `2c003d4692d11b13bd2e963589833ee60984e2a4`. The final report amendment is the closeout commit after this checkpoint.
+- PR #20: OPEN / DRAFT / UNMERGED; base branch `senior/b2g80-close-b2g81-entry-2026-12-08`, base SHA `5c51313f01bb171d8435246ab37f6020aab267e6`; head branch `senior/b2g83-cache-safety-baseline-2026-12-08`. No merge or deployment.
+- PR #19 remains OPEN / DRAFT / UNMERGED; it was not modified or merged.
+- Exact-head Actions/CI execution was not initiated. No Actions result is claimed.
+- Source files, test file, B2G-8.3 implementation record and project-control/session archive updates were published through GitHub and are subject to final fetch-back verification.
+- No full build, browser/device/offline, accessibility/performance, database/Supabase, auth/RLS, secret, deployment or billing action occurred.
