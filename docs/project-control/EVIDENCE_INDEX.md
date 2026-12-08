@@ -1968,3 +1968,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Initial run at SHA `78b4345d819fc7d80d42cb6c4e236862711fede8` failed due an invalid source-test expectation. Fixed assertion to verify actual state declarations and no state reset in retry effect; corrected run passes.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md` (report commit `58b0db54e77cb9823db720fbc2bf248278fa5a35`).
 - Remaining 8.4 implementation and manual gates are recorded in the report; milestone NOT SEALED.
+
+
+### Session 359 final CI result
+
+- Workflow run [48114157476](https://github.com/eduapexia-hub/apexia/actions/runs/48114157476) completed SUCCESS on exact code SHA `3178e68ad9be74158419083d721540b61eec22b2`.
+- npm ci PASS; `npm run test:b2g84-network-ux` PASS (9/9); `npx tsc --noEmit` PASS; `npm run build` PASS.
+- Current branch HEAD at comparison time `c19d0a160ec763a86cfa06e839f07b8512361398` is six commits ahead and zero behind; all six commits are documentation-only. The tested app/test/workflow source is unchanged since the passing SHA.
+- Cloudflare PR preview on latest docs HEAD was BUILD IN PROGRESS at last query; do not claim preview completion.
