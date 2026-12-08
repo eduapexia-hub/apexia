@@ -97,6 +97,15 @@ export function evaluateB2G73Fixture(input, options = {}) {
     if (!link.sourceVersionId && !link.sourceLocatorId) diagnostics.push(diagnostic("SOURCE_VERSION_CONFLICT","REVIEW_REQUIRED","SourceEvidenceLink",link.id,link.claimScope ?? null,"Evidence link lacks a source version or explicitly limited locator."));
     if (!Array.isArray(link.evidenceSpanIds) || link.evidenceSpanIds.length === 0) diagnostics.push(diagnostic("SOURCE_SPAN_MISSING","REVIEW_REQUIRED","SourceEvidenceLink",link.id,link.claimScope ?? null,"Claim has no linked evidence span; do not extend its claim scope."));
   }
+  for (const item of input.officialItems ?? []) {
+    if (item.sourceVersionId && !versionIndex.has(item.sourceVersionId)) {
+      diagnostics.push(diagnostic("OFFICIAL_ITEM_SOURCE_UNRESOLVED","REVIEW_REQUIRED","OfficialItem",item.id,null,"Official item source version is unresolved; retain as unverified and non-publishable."));
+    }
+  }
+  const conflictingSchemeVersions = (input.schemeVersions ?? []).filter(x => x.status === "CONFLICTING_EVIDENCE");
+  if (conflictingSchemeVersions.length > 1 || (input.sourceStates ?? []).some(x => x.state === "UNRESOLVED_CONFLICT")) {
+    diagnostics.push(diagnostic("SCHEME_VERSION_CONFLICT","REVIEW_REQUIRED","SchemeVersion",null,"scheme","Conflicting scheme evidence is retained; latest-date-wins is prohibited."));
+  }
   for (const roleLink of input.authorityRoleLinks ?? []) {
     requireReference(linkIndex,roleLink.sourceEvidenceLinkId,"ROLE_EVIDENCE_UNRESOLVED","AuthorityRoleLink",roleLink.id,diagnostics,"Authority-role claim must reference source evidence explicitly.");
   }
@@ -128,8 +137,23 @@ export function evaluateB2G73Fixture(input, options = {}) {
     sourceArtifacts, sourceVersions, sourceLocators, evidenceSpans:clone(input.evidenceSpans ?? []), sourceEvidenceLinks: links,
     authorityRoleLinks: clone(input.authorityRoleLinks ?? []),
     officialHierarchy: { schemeVersions:clone(input.schemeVersions ?? []), stages:clone(input.stages ?? []), papers:clone(input.papers ?? []), subjects:clone(input.subjects ?? []), officialItems:clone(input.officialItems ?? []) },
+    exams: clone(input.exams ?? []),
+    lifeRules: clone(input.lifeRules ?? []),
+    applicationWindows: clone(input.applicationWindows ?? []),
+    studyRequirementMappings: clone(input.studyRequirementMappings ?? []),
+    lessonMappings: clone(input.lessonMappings ?? []),
+    scopeCandidates: clone(input.scopeCandidates ?? []),
+    namespaceRecords: clone(input.namespaceRecords ?? []),
+    sourceStates: clone(input.sourceStates ?? []),
+    editorialTopics: clone(input.editorialTopics ?? []),
+    jobsCycles: clone((input.namespaceRecords ?? []).filter(x => x.namespace === "JOBS")),
+    phase15Cycles: clone((input.namespaceRecords ?? []).filter(x => x.namespace === "PHASE15")),
+    selectionFacts: clone((input.officialItems ?? []).filter(x => x.itemKind === "SELECTION_STAGE")),
+    topics: clone((input.officialItems ?? []).filter(x => x.itemKind === "TOPIC" || x.parentType === "PAPER")),
+    conflictResolution: { unresolved: conflictingSchemeVersions.length > 1 || (input.sourceStates ?? []).some(x => x.state === "UNRESOLVED_CONFLICT"), latestDateWins: false },
     namespaceCrosswalks: explicitCrosswalks, artifactIdentityCandidates,
     acceptedLineageEdges: lineageCycle ? [] : clone(input.lineageEdges ?? []),
+    supersessionEdges: lineageCycle ? [] : clone(input.lineageEdges ?? []),
     denominator: { verifiedCycleIds, excludedCandidateIds },
     legacyProjection: { familyRows:clone(input.legacyFamilyRows ?? []), legacyRelations:clone(input.legacyRelations ?? []) },
     diagnostics
