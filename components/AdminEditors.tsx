@@ -143,7 +143,7 @@ function LessonsEditor() {
     let active = true;
     const requestId = ++chapterRequestRef.current;
     setChaId(""); setChas([]); setLess([]); setLessonsLoaded(false); setChapterLoadError(""); setLessonLoadError("");
-    if (!subId) return () => { active = false; if (chapterRequestRef.current === requestId) chapterRequestRef.current++; };
+    if (!subId) return () => { active = false; chapterRequestRef.current++; };
     void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => {
       if (!active || requestId !== chapterRequestRef.current) return;
       if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); }
@@ -151,12 +151,12 @@ function LessonsEditor() {
     }).catch((error) => {
       if (active && requestId === chapterRequestRef.current) setChapterLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
     });
-    return () => { active = false; if (chapterRequestRef.current === requestId) chapterRequestRef.current++; };
+    return () => { active = false; chapterRequestRef.current++; };
   }, [subId]);
   useEffect(() => {
     let active = true;
     const requestId = ++lessonRequestRef.current;
-    if (!chaId) { setLess([]); setLessonsLoaded(false); setLessonLoadError(""); return () => { active = false; if (lessonRequestRef.current === requestId) lessonRequestRef.current++; }; }
+    if (!chaId) { setLess([]); setLessonsLoaded(false); setLessonLoadError(""); return () => { active = false; lessonRequestRef.current++; }; }
     setLess([]); setLessonsLoaded(false); setLessonLoadError("");
     void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => {
       if (!active || requestId !== lessonRequestRef.current) return;
@@ -168,7 +168,7 @@ function LessonsEditor() {
       setLessonLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`);
       setLessonsLoaded(true);
     });
-    return () => { active = false; if (lessonRequestRef.current === requestId) lessonRequestRef.current++; };
+    return () => { active = false; lessonRequestRef.current++; };
   }, [chaId]);
   const retryLoad = async () => {
     const requestedSubjectId = selectionRef.current.subjectId;
