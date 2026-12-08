@@ -206,7 +206,15 @@ export function DbExamExtras({ slug }: { slug: string }) {
 /* ---------- STEP 28: Owner-uploaded resources (PDFs/images from Admin) ---------- */
 export function DbResources() {
   const [rows, setRows] = useState<ResourceRow[]>([]);
-  useEffect(() => { void fetchPublishedResources().then(setRows); }, []);
+  const [loadError, setLoadError] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    let on = true;
+    setLoadError(false);
+    fetchPublishedResources().then((items) => { if (on) setRows(items); }).catch(() => { if (on) setLoadError(true); });
+    return () => { on = false; };
+  }, [retry]);
+  if (loadError) return <section className="card-gold mt-10 p-5" role="status" aria-live="polite"><h2 className="font-black text-[var(--color-cocoa)]">Owner-uploaded resources could not be reached.</h2><p className="mt-1 font-medium">A request failed. This does not mean there are no published files. Retry to check again.</p><button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry resources</button></section>;
   if (!rows.length) return null;
   return (
     <section className="mt-10">
