@@ -2335,3 +2335,8 @@ Corrected install-button foreground to `#654000`; calculated contrast against da
 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) at exact candidate: npm ci, B2G-8.5 source tests, inherited B2G-8.4 network UX, inherited AdminEditors safety and TypeScript steps PASS; production build/repository assertions IN PROGRESS at checkpoint. Do not claim overall CI PASS until build completes.
 
 Physical Android/browser installability, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/storage/push/no-JS and service-worker lifecycle remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8.4 qualified seal unchanged; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 372 report.
+
+
+### Session 372 final validation addendum
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact application candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 pages; R18/gallery/editable-reasoning (88/88)/snapshot-manifest (10/10) assertions PASS. Eleven subsequent commits to PR #25 head `e9480716c266ac2e28d5cb8820f2293e04702db7` are documentation/control-record-only by GitHub compare; tested application candidate unchanged. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Manual/device/browser/accessibility/network/storage/push/no-JS matrix remains NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED.
