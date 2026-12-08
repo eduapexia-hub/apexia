@@ -2340,3 +2340,8 @@ Physical Android/browser installability, rendered responsive/200% zoom/safe-area
 ### Session 372 final validation addendum
 
 Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact application candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 pages; R18/gallery/editable-reasoning (88/88)/snapshot-manifest (10/10) assertions PASS. Eleven subsequent commits to PR #25 head `e9480716c266ac2e28d5cb8820f2293e04702db7` are documentation/control-record-only by GitHub compare; tested application candidate unchanged. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Manual/device/browser/accessibility/network/storage/push/no-JS matrix remains NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+### Session 372 final validation addendum
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `e9480716c266ac2e28d5cb8820f2293e04702db7` is 11 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
