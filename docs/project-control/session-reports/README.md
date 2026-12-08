@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 325)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md](SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md) | Senior — B2G-7.3 fixture/oracle corrections | Corrects A18 byte-identity positive/negative representation, A27 version evidence isolation and A29 duplicate version identities. Adds a test-only machine-readable A01–A30 disposition/invariant oracle; fetch-back structural QA 10/10 PASS. Semantic execution, deep oracle completeness, human independent review and adapter approval remain outstanding. |
+
 ## New report — 2026-12-08 (Session 324)
 
 | Report | Agent / task | Summary |
