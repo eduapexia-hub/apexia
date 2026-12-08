@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 338)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md](SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md) | Senior — 12 global invariant execution | Executes all 12 canonical global assertions; 97/97 per-case + 12/12 global PASS, Actions run 48020178519 on c9d7b004... (61/61 tests). H4–H6 and independent review remain open; not sealed. |
+
 ## New report — 2026-12-08 (Session 337)
 
 | Report | Agent / task | Summary |
