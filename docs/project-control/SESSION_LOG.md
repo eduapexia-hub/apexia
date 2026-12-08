@@ -1,3 +1,11 @@
+### Senior Session 337 — B2G-7.3 A01–A30 per-case semantic oracle completion (2026-12-08)
+
+- Implemented and executed final 21/97 per-case predicates A25–A30; total A01–A30 = 97/97 PASS.
+- Exact tested SHA `8c945f41022da0ad22ea70cdf356841a14386651`; Actions run `48019192596` SUCCESS.
+- Found source discrepancy: handover said 12 global invariants, canonical matrix list empty, contract §8 lists ten validation targets. Do not invent the twelve; retrieve authoritative source and reconcile.
+- H3–H6, exact-HEAD independent human review and owner acceptance remain open. No seal.
+- Report: `session-reports/SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md`.
+
 ### Senior Session 336 — B2G-7.3 semantic oracle A18–A24 (2026-12-08)
 
 - Implemented and executed 21/97 additional one-to-one per-case predicates for A18–A24; total 76/97 PASS.
