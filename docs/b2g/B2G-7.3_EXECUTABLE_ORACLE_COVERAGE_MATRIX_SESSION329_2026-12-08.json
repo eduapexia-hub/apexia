@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "COVERAGE_INVENTORY_NOT_SEMANTIC_EXECUTION",
+  "status": "PARTIAL_SEMANTIC_EXECUTION",
   "syntheticOnly": true,
   "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json",
   "adapterPath": "tests/b2g73/evaluate-b2g73-fixture.mjs",
   "testPath": "tests/b2g73/evaluate-b2g73-fixture.test.mjs",
-  "explanation": "Coverage is classified by whether a dedicated test currently checks the stated behavior. A test authored but not run is still not executed coverage. Partial means a targeted regression assertion covers only part of the requirement. No assertion is marked PASS until runtime execution returns.",
+  "explanation": "24 of 97 per-case oracle predicates are implemented and passed on the recorded exact commit; 73 per-case predicates remain unimplemented/not executed. Structural inventory is not semantic execution. Twelve global invariants remain separately incomplete.",
   "perCase": [
     {
       "fixtureId": "A01",
@@ -13,23 +13,41 @@
         {
           "assertionId": "A01-E01",
           "requirement": "cycles.count=7",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A01-E02",
           "requirement": "events.count=0",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A01-E03",
           "requirement": "all cycle.routeId distinct",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -39,30 +57,54 @@
         {
           "assertionId": "A02-E01",
           "requirement": "events.count=1",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A02-E02",
           "requirement": "cycles.count=3",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A02-E03",
           "requirement": "distinct cycle.routeId count=3",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A02-E04",
           "requirement": "each cycle.eventId references the same event",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -72,23 +114,41 @@
         {
           "assertionId": "A03-E01",
           "requirement": "cycles.count=2",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A03-E02",
           "requirement": "distinct originating advertisement IDs=2",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A03-E03",
           "requirement": "no cycle merge",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -98,16 +158,28 @@
         {
           "assertionId": "A04-E01",
           "requirement": "cycles.count=2",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A04-E02",
           "requirement": "years remain distinct",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -117,23 +189,41 @@
         {
           "assertionId": "A05-E01",
           "requirement": "cycle-targeted sourceEvidenceLinks.count=4",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A05-E02",
           "requirement": "each link has sourceRole and claimScope",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A05-E03",
           "requirement": "no downstream memo scheme/syllabus claim",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -143,30 +233,54 @@
         {
           "assertionId": "A06-E01",
           "requirement": "events.count=1",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A06-E02",
           "requirement": "cycles.count=2",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A06-E03",
           "requirement": "schemeVersion/officialItem records remain cycle scoped",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A06-E04",
           "requirement": "no inheritance",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -176,23 +290,41 @@
         {
           "assertionId": "A07-E01",
           "requirement": "events.count=1",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A07-E02",
           "requirement": "verifiedCycles.count=0",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A07-E03",
           "requirement": "diagnostic ROUTE_IDENTITY_UNRESOLVED",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
@@ -202,16 +334,28 @@
         {
           "assertionId": "A08-E01",
           "requirement": "events.count=2",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         },
         {
           "assertionId": "A08-E02",
           "requirement": "shared portal index does not merge events",
-          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
-          "testRefs": [],
-          "runtimeStatus": "NOT_RUN"
+          "coverage": "IMPLEMENTED_AND_EXECUTED",
+          "testRefs": [
+            "tests/b2g73/semantic-oracle-a01-a08.test.mjs"
+          ],
+          "runtimeStatus": "PASS",
+          "runtimeEvidence": {
+            "commit": "433c1209d2455e51afc8fe4bca813fdd95866161",
+            "workflowRun": 48015140692
+          }
         }
       ]
     },
