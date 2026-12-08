@@ -16,6 +16,7 @@ function AutoInner() {
   const n = Math.max(1, Number(sp.get("n") ?? 1) || 1);
   const { pool, error, loading, retry } = useShardPool(subject === "__full__" ? "__full__" : subject ? [subject] : null);
   const test = useMemo(() => (!pool ? null : subject === "__full__" ? makeFullMock(n, pool) : makeSubjectTest(subject, n, pool)), [subject, n, pool]);
+  if (!subject) return <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">Choose a subject or full-syllabus series from the test catalogue.<Link href="/tests" className="btn-gold mt-4">Back to tests</Link></main>;
   if (error) return (
     <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
       <p className="font-black text-[var(--color-cocoa)]" role="alert">The selected question bank could not be loaded. This does not mean the series is empty.</p>
