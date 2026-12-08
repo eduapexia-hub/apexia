@@ -1,3 +1,13 @@
+## B2G-7.3 — Session 339 H0–H6 pass; independent review is final blocking gate (2026-12-08)
+
+- **SEMANTIC-ORACLE:** 97/97 per-case + 12/12 global PASS.
+- **H0/H1/H2/H3:** PASS within pinned Node/test-only synthetic adapter scope.
+- **H4:** PASS — pinned legacy Jobs JSON baseline and 5/5 static CSV projections byte-identical; `--check` read-only; no-diff guard passes.
+- **H5:** PASS — pre-commit and post-commit injected failures restore previous output; staged atomic replacement works in disposable root.
+- **H6:** PASS WITH SCOPE QUALIFICATION — path traversal/symlink guard, SHA-256 attestation, sentinel cleanup, read-only container/workspace, writable tmpfs, Docker `--network=none`; namespace check only lo/zero routes. Checkout and image pull precede isolation.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810` SUCCESS; 74/74 tests.
+- **FINAL-BLOCKER:** independent human review of exact final HEAD outstanding; PR #18 review endpoints show zero reviews/threads. Owner acceptance follows review. Do not seal or advance B2G-8.
+
 ## B2G-7.3 — Session 338 global semantic assertions passed; H4–H6 open (2026-12-08)
 
 - **SEMANTIC-ORACLE:** 97/97 A01–A30 per-case assertions PASS and 12/12 canonical global assertions PASS on exact SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`; Actions run `48020178519` SUCCESS; 61/61 tests passed.
