@@ -92,7 +92,7 @@ test("live board distinguishes live-feed failure from system fallback and retrie
   assert.match(board, /system fallback and may not include the latest live updates/i);
   assert.match(board, /Retry live updates/i);
   assert.match(board, /\[retry\]/);
-  assert.match(board, /short-lived copy held in this tab's session only/i);
+  assert.match(board, /short-lived copy held in this tab(?:'|&apos;)s session only/i);
   assert.match(board, /not an offline-saved copy/i);
 });
 
