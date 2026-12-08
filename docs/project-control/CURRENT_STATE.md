@@ -2324,3 +2324,14 @@ PR #25 is now OPEN / DRAFT / UNMERGED: `https://github.com/eduapexia-hub/apexia/
 Current 8.5 branch: `senior/b2g85-device-accessibility-validation-2026-12-09`; application changes are committed: PWA `65d6521bc0437bd34793fcd2c0564d626886912d`, source tests `6b76b27e890908e73f0e4146401cb4ef59a7d0c5`, package script `a6a50273ab1f057da79545e7b948e42cc20e9aa2`. Session report: `session-reports/SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md`.
 
 Install prompt now wraps within a constrained viewport, respects bottom safe-area, provides 44px controls and accessible dismiss/group names. Six source-contract assertions added. Actions lookups at exact package commit returned no push or pull_request run; tests/build not executed. All rendered/device/manual accessibility/installability checks remain NOT RUN. PR #25 stays OPEN/DRAFT/UNMERGED; B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8.4 remains owner-accepted SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 372 — B2G-8.5 exact-head CI enablement and contrast correction (2026-12-09)
+
+Branch `senior/b2g85-device-accessibility-validation-2026-12-09`; PR #25 OPEN/DRAFT/UNMERGED; candidate SHA `7a57d672c09c653b485a71c394f6ea0590855c56`. Added `.github/workflows/b2g85-installability.yml` scoped to the 8.5 branch and PR #25's actual base branch, read-only permissions, Node 22/locked npm ci, B2G-8.5 source tests, inherited 8.4 network/AdminEditors suites, TypeScript and production build. Workflow commit `961c3935bce18cb97aba9708edb6e61b271eb6cb`.
+
+Corrected install-button foreground to `#654000`; calculated contrast against darkest gradient stop `#FFB300` is approximately 5.12:1 (previous `#6D4C00`: 4.36:1). Added seventh source assertion. Source commit `1a521b7575ded3e5158860566d89a7f45d393917`; test/candidate commit `7a57d672c09c653b485a71c394f6ea0590855c56`.
+
+Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) at exact candidate: npm ci, B2G-8.5 source tests, inherited B2G-8.4 network UX, inherited AdminEditors safety and TypeScript steps PASS; production build/repository assertions IN PROGRESS at checkpoint. Do not claim overall CI PASS until build completes.
+
+Physical Android/browser installability, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/storage/push/no-JS and service-worker lifecycle remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8.4 qualified seal unchanged; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 372 report.
