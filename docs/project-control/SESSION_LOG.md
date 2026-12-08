@@ -1,3 +1,11 @@
+### Senior Session 338 — B2G-7.3 12 global invariants executed (2026-12-08)
+
+- Recovered canonical 12 assertions from Session 326 / oracle `globalAssertions`; corrected Session 337's incomplete lookup note.
+- Added global-invariants test suite and adapter typed-reference diagnostics; tightened verified denominator to require route/source/event evidence resolution.
+- 97/97 per-case assertions + 12/12 global assertions PASS. Exact tested SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`; Actions run `48020178519` SUCCESS; TAP 61/61 passed.
+- H2 PASS; H3 PASS within synthetic fixture scope; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open. H0/H1 hash/attestation qualification and independent review remain.
+- Report: `session-reports/SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md`.
+
 ### Senior Session 337 — B2G-7.3 A01–A30 per-case semantic oracle completion (2026-12-08)
 
 - Implemented and executed final 21/97 per-case predicates A25–A30; total A01–A30 = 97/97 PASS.
