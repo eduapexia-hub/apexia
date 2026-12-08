@@ -64,6 +64,17 @@ test("syllabus prototype retry re-fetches without resetting selection or filters
   assert.match(syllabus, /onClick=\{\(\)=>setRetry\(n=>n\+1\)\}/);
 });
 
+
+test("learning journey retries lookup without discarding device-local progress", () => {
+  const journey = source("../../components/LearnJourney.tsx");
+  assert.match(journey, /allProgress\(\)/);
+  assert.match(journey, /lastOpenedKey\(\)/);
+  assert.match(journey, /\[items, retry\]/);
+  assert.match(journey, /Retry lesson lookup/i);
+  assert.match(journey, /setRetry\(\(n\) => n \+ 1\)/);
+  assert.match(journey, /Your saved progress has not been removed/i);
+});
+
 test("blueprint inspector exposes retry for failed static data request", () => {
   const inspector = source("../../components/BlueprintInspector.tsx");
   assert.match(inspector, /\[retry\]/);
