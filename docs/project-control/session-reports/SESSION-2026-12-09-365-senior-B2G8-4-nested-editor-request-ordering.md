@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09 (Asia/Kolkata)  
 **Workstream:** M5 → B2 → B2G-8.4  
-**Disposition:** SOURCE CORRECTION IMPLEMENTED; EXACT-HEAD VALIDATION PENDING  
+**Disposition:** SOURCE CORRECTION AND EXACT-HEAD CI PASS; RUNTIME/MANUAL ACCEPTANCE OPEN  
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g84-admineditors-audit-2026-12-08`  
 **Starting HEAD:** `223a1e6586f21df40e99fef4ab3c65606e6cbd0e` (Session 364 report/control HEAD)  
@@ -31,7 +31,7 @@ Added a focused regression contract in `tests/b2g84/admin-editors-safety.test.mj
 - `2382b55a9e1629c3cbccd3f0604eff294403b91f` — nested chapter/lesson request lifecycle correction.
 - `9e500f01d12856c5c9b3bfe9dddd1cb6dc5b3119` — initial regression assertion.
 - Actions run `48139687192` failed only the new test's cleanup-count expectation: implementation has four cleanup return paths (normal and early-return branches), while the first assertion expected two. Existing 12 AdminEditors tests and network UX 28/28 passed; type/build steps were skipped after test failure. This failure is retained and disclosed.
-- `e0d99096b1d2f0b861901f234b304a2c5767f117` — corrected assertion to account for all four cleanup paths. Exact-head Actions run `48139885920` was queued/in progress at report preparation; outcome must be verified before claiming validation.
+- `e0d99096b1d2f0b861901f234b304a2c5767f117` — corrected assertion to account for all four cleanup paths. Exact-head Actions run `48139885920` completed SUCCESS on `e0d99096b1d2f0b861901f234b304a2c5767f117`: network UX 28/28, AdminEditors safety 13/13, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository assertions PASS. The earlier failed run #192 remains in history as the assertion correction event.
 
 ## 4. Remaining acceptance limitations
 
