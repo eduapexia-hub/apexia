@@ -36,3 +36,5 @@ jobs:
           node-version: "22"
       - name: Run isolated B2G-7.3 adapter tests only
         run: node --test tests/b2g73/*.test.mjs
+      - name: Run read-only legacy static CSV parity check
+        run: node app/jobs/_gen/static-csv.mjs --check
