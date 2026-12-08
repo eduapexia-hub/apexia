@@ -186,3 +186,16 @@ test("push heartbeat and subscription failures stay operation-specific and retry
   assert.match(push, /role="alert"/);
   assert.doesNotMatch(push, /\.catch\(\(\) => \{\}\)/);
 });
+
+test("login email-link request preserves local profile and exposes busy, failure and retry states", () => {
+  const login = source("../../app/login/page.tsx");
+  assert.match(login, /emailSubmitting\.current\) return/);
+  assert.match(login, /setEmailBusy\(true\)/);
+  assert.match(login, /disabled=\{emailBusy\}/);
+  assert.match(login, /signInWithOtp\(\{ email: address \}\)/);
+  assert.match(login, /catch \{/);
+  assert.match(login, /device profile remains saved/i);
+  assert.match(login, /role="status" aria-live="polite" aria-atomic="true"/);
+  assert.match(login, /htmlFor="login-email"/);
+  assert.match(login, /type="button"/);
+});
