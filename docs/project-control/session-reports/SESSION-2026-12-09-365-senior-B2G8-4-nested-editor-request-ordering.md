@@ -54,3 +54,14 @@ No live Supabase/database writes, schema/RLS/auth changes, secrets, billing, Clo
 B2G-8.4 remains **IN PROGRESS / NOT SEALED**. Verify Actions run `48139885920` on exact candidate `e0d99096b1d2f0b861901f234b304a2c5767f117`; repair any assertion/test failure without weakening behavior. Then address the known cross-list error-state coupling and decide whether an isolated component-level harness can provide deterministic delayed-response tests without adding dependencies or touching live services. Do not start 8.5 until 8.4 source/runtime acceptance has been reconciled; do not claim native-language or physical-device validation without actual reviewers/devices.
 
 B2-F G-11 remains DEFERRED. B2G-8.3 remains owner-accepted with qualifications. B2G-8 overall and M5 remain NOT ACCEPTED; M6 remains ineligible.
+
+
+## Session 365 follow-up — isolate nested list errors
+
+A follow-up review confirmed the LessonsEditor still used one shared `loadError` for subject, chapter and lesson reads. This allowed one successful sibling read to clear another list's failure message. Replaced it with independent `subjectLoadError`, `chapterLoadError` and `lessonLoadError` states; each read clears only its own error. The retry banner combines outstanding errors, and the lesson empty-state is suppressed only by a lesson-list failure (not an unrelated subject/chapter error).
+
+- Source commit: `9beff92c4ae9e3127120aaaedba1fdd881c0af69` (initial scoped-state conversion), corrected in `0e0d181ed688e5fe9dea3c781f0f24f3b096b5d3`.
+- Regression assertions added/updated in `b38ac99a644afa5260689432da3ff27ca548a50e`, `a57dbe941dabfe1287b30694a29cd5a7dbb19771`, and `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f`.
+- Exact-head Actions run `48140954188` on `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f` was queued at this addendum's preparation; verify before claiming CI success.
+
+The prior cross-list error coupling is therefore corrected at source, but runtime delayed-response behavior is still unproven. Do not treat static source-contract assertions as browser/component integration evidence.
