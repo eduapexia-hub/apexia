@@ -85,8 +85,8 @@ function parseCsv(text: string): string[][] {
 /* ============ EXAMS ============ */
 function ExamsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [fams, setFams] = useState<DbRow[]>([]);
-  const [f, setF] = useState<F>({ status: "draft" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
-  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("exams", { order: "name_en" }), dbList("exam_families", { order: "sort" })]); const errors = [a, b].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load exam editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setFams(b.data ?? []); }, []);
+  const [f, setF] = useState<F>({ status: "draft" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("exams", { order: "name_en" }), dbList("exam_families", { order: "sort" })]); const errors = [a, b].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load exam editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setFams(b.data ?? []); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), name_en: String(r.name_en ?? ""), name_bn: String(r.name_bn ?? ""), family_id: String(r.family_id ?? ""), body: String(r.body ?? ""), qualification: String(r.qualification ?? ""), exam_type: String(r.exam_type ?? "FULL_PREP"), in_short_en: String(r.in_short_en ?? ""), status: String(r.status ?? "draft"), source_url: String(r.source_url ?? ""), notification_no: String(r.notification_no ?? ""), published_date: String(r.published_date ?? ""), last_verified_at: String(r.last_verified_at ?? "") }); };
   const saveAction = useActionLock();
@@ -102,7 +102,7 @@ function ExamsEditor() {
       <ListHead title="🏛️ Exams in Database" n={rows.length} onNew={() => { setId(null); setF({ status: "draft" }); }} />
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <div className="mt-3 space-y-1.5 max-h-[300px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.name_en)} sub={String(r.slug)} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("exams", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="exams" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="exams" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <Txt label="Slug (auto web address)" f={f} k="slug" set={setF} ph="wb-police-constable" />
         <Txt label="Exam name (English) *" f={f} k="name_en" set={setF} />
@@ -131,12 +131,12 @@ function LessonsEditor() {
   const [subs, setSubs] = useState<DbRow[]>([]); const [chas, setChas] = useState<DbRow[]>([]); const [less, setLess] = useState<DbRow[]>([]);
   const [subId, setSubId] = useState(""); const [chaId, setChaId] = useState("");
   const [sf, setSf] = useState<F>({}); const [cf, setCf] = useState<F>({});
-  const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
-  const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); }, []);
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false); const [lessonsLoaded, setLessonsLoaded] = useState(false);
+  const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void loadSubs(); }, [loadSubs]);
   useEffect(() => { setChaId(""); setLess([]); if (!subId) { setChas([]); return; } void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => { if (r.ok) { setChas(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); }).catch((error) => setLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`)); }, [subId]);
-  useEffect(() => { if (!chaId) { setLess([]); return; } void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => { if (r.ok) { setLess(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); }).catch((error) => setLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`)); }, [chaId]);
-  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); } };
+  useEffect(() => { if (!chaId) { setLess([]); setLessonsLoaded(false); return; } setLessonsLoaded(false); void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => { if (r.ok) { setLess(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); }).catch((error) => { setLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`); setLessonsLoaded(true); }); }, [chaId]);
+  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
   const addSubjectAction = useActionLock();
   const addChapterAction = useActionLock();
   const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
@@ -163,7 +163,7 @@ function LessonsEditor() {
         <Txt label="New chapter slug" f={cf} k="slug" set={setCf} ph="percentage" /><Txt label="New chapter title" f={cf} k="title_en" set={setCf} /><div className="flex items-end md:col-span-2"><button onClick={() => void addChapterAction.run(addChapter)} disabled={addChapterAction.busy} className="btn-cream !min-h-[44px] w-full">➕ Add Chapter to selected Subject</button></div>
       </div>
       <div className="mt-4 space-y-1.5 max-h-[260px] overflow-auto pr-1">{less.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${r.is_free === false ? "🔒 Premium" : "FREE"} · ${String(r.mins ?? 10)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("lessons", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); const l = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (l.ok) setLess(l.data ?? []); }} />)}</div>
-      <EmptyNotice empty={less.length === 0 && !loadError && Boolean(chaId)} label="lessons in this chapter" />
+      <EmptyNotice empty={lessonsLoaded && less.length === 0 && !loadError && Boolean(chaId)} label="lessons in this chapter" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <Txt label="Lesson slug *" f={f} k="slug" set={setF} /><Txt label="Title (English) *" f={f} k="title_en" set={setF} />
         <Txt label="শিরোনাম (Bengali)" f={f} k="title_bn" set={setF} /><Txt label="शीर्षक (Hindi)" f={f} k="title_hi" set={setF} />
@@ -192,7 +192,7 @@ function LessonsEditor() {
 /* ============ QUESTIONS ============ */
 function QuestionsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [subs, setSubs] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]);
-  const [f, setF] = useState<F>({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
+  const [f, setF] = useState<F>({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
   const [csv, setCsv] = useState(""); const [csvStatus, setCsvStatus] = useState("draft");
   const importAction = useActionLock();
   const bulkImport = async () => {
@@ -220,7 +220,7 @@ function QuestionsEditor() {
     }
     if (ok) void load();
   };
-  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("questions", { order: "created_at", limit: 200 }), dbList("subjects", { order: "sort" }), dbList("exams", { order: "name_en" })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load question editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setSubs(b.data ?? []); if (c.ok) setExamsDb(c.data ?? []); }, []);
+  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("questions", { order: "created_at", limit: 200 }), dbList("subjects", { order: "sort" }), dbList("exams", { order: "name_en" })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load question editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setSubs(b.data ?? []); if (c.ok) setExamsDb(c.data ?? []); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   const edit = (r: DbRow) => { const o = Array.isArray(r.options_en) ? (r.options_en as string[]) : ["", "", "", ""]; const ob = Array.isArray(r.options_bn) ? (r.options_bn as string[]) : []; const oh = Array.isArray(r.options_hi) ? (r.options_hi as string[]) : []; setId(String(r.id)); setF({ q_en: String(r.q_en ?? ""), o0: String(o[0] ?? ""), o1: String(o[1] ?? ""), o2: String(o[2] ?? ""), o3: String(o[3] ?? ""), answer_idx: String(r.answer_idx ?? 0), why_en: String(r.why_en ?? ""), topic: String(r.topic ?? ""), difficulty: String(r.difficulty ?? 1), source_type: String(r.source_type ?? "ORIGINAL"), pyq_exam_id: String(r.pyq_exam_id ?? ""), pyq_year: String(r.pyq_year ?? ""), subject_id: String(r.subject_id ?? ""), status: String(r.status ?? "draft"), q_bn: String(r.q_bn ?? ""), b0: String(ob[0] ?? ""), b1: String(ob[1] ?? ""), b2: String(ob[2] ?? ""), b3: String(ob[3] ?? ""), why_bn: String(r.why_bn ?? ""), q_hi: String(r.q_hi ?? ""), h0: String(oh[0] ?? ""), h1: String(oh[1] ?? ""), h2: String(oh[2] ?? ""), h3: String(oh[3] ?? ""), why_hi: String(r.why_hi ?? "") }); };
   const saveAction = useActionLock();
@@ -290,8 +290,8 @@ function QuestionsEditor() {
 /* ============ TESTS ============ */
 function TestsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]); const [qs, setQs] = useState<DbRow[]>([]); const [linked, setLinked] = useState<Set<string>>(new Set());
-  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
-  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("tests", { order: "created_at" }), dbList("exams", { order: "name_en" }), dbList("questions", { eq: ["status", "published"], limit: 500 })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load test editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setExamsDb(b.data ?? []); if (c.ok) setQs(c.data ?? []); }, []);
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("tests", { order: "created_at" }), dbList("exams", { order: "name_en" }), dbList("questions", { eq: ["status", "published"], limit: 500 })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load test editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setExamsDb(b.data ?? []); if (c.ok) setQs(c.data ?? []); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   useEffect(() => { if (!id) { setLinked(new Set()); return; } const sb = getSupabase(); if (!sb) return; void sb.from("test_questions").select("question_id").eq("test_id", id).then(({ data, error }) => { if (error) { setLoadError(`Could not load attached questions: ${error.message}`); return; } setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id)))); setLoadError(""); }, (error: unknown) => setLoadError(`Could not load attached questions: ${error instanceof Error ? error.message : "request failed"}`)); }, [id]);
   const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), exam_id: String(r.exam_id ?? ""), minutes: String(r.minutes ?? 20), negative: String(r.negative ?? 0.25), is_free: r.is_free === false ? "no" : "yes", status: String(r.status ?? "draft") }); };
@@ -392,8 +392,8 @@ function TestsEditor() {
 /* ============ NOTICES ============ */
 function NoticesEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]);
-  const [f, setF] = useState<F>({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
-  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("notifications_posts", { order: "created_at" }), dbList("exams", { order: "name_en" })]); const errors = [a, b].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load notice editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setExamsDb(b.data ?? []); }, []);
+  const [f, setF] = useState<F>({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("notifications_posts", { order: "created_at" }), dbList("exams", { order: "name_en" })]); const errors = [a, b].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load notice editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setExamsDb(b.data ?? []); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   const edit = (r: DbRow) => { setId(String(r.id)); setF(Object.fromEntries(["slug", "post_type", "title_en", "title_bn", "body_en", "source_url", "notification_no", "status"].map((k) => [k, String(r[k] ?? "")])) as F); setF((p) => ({ ...p, exam_id: String(r.exam_id ?? ""), vacancy: String(r.vacancy ?? ""), fee_text: String(r.fee_text ?? ""), apply_start: String(r.apply_start ?? ""), apply_last: String(r.apply_last ?? ""), exam_date: String(r.exam_date ?? ""), published_date: String(r.published_date ?? ""), last_verified_at: String(r.last_verified_at ?? "") })); };
   const saveAction = useActionLock();
@@ -437,8 +437,8 @@ function NoticesEditor() {
 /* ============ CURRENT AFFAIRS ============ */
 function CaEditor() {
   const [rows, setRows] = useState<DbRow[]>([]);
-  const [f, setF] = useState<F>({ status: "draft", ca_date: today(), category: "West Bengal" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState("");
-  const load = useCallback(async () => { const r = await dbList("current_affairs", { order: "ca_date" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); setLoadError(r.ok ? "" : `Could not load current affairs: ${r.error ?? "database request failed"}`); }, []);
+  const [f, setF] = useState<F>({ status: "draft", ca_date: today(), category: "West Bengal" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const load = useCallback(async () => { const r = await dbList("current_affairs", { order: "ca_date" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); setLoadError(r.ok ? "" : `Could not load current affairs: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   const edit = (r: DbRow) => { setId(String(r.id)); setF({ ca_date: String(r.ca_date ?? ""), category: String(r.category ?? ""), title_en: String(r.title_en ?? ""), title_bn: String(r.title_bn ?? ""), points: Array.isArray(r.points_en) ? (r.points_en as string[]).join("\n") : "", why_en: String(r.why_en ?? ""), source_url: String(r.source_url ?? ""), source_name: String(r.source_name ?? ""), status: String(r.status ?? "draft") }); };
   const saveAction = useActionLock();
@@ -484,8 +484,8 @@ export function ResourcesEditor() {
   const [cleanupPath, setCleanupPath] = useState<string | null>(null);
   const cleanupAction = useActionLock();
   const [msg, setMsg] = useState("");
-  const [loadError, setLoadError] = useState("");
-  const load = useCallback(async () => { const r = await dbList("resources", { order: "created_at" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); setLoadError(r.ok ? "" : `Could not load resources: ${r.error ?? "database request failed"}`); }, []);
+  const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const load = useCallback(async () => { const r = await dbList("resources", { order: "created_at" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); setLoadError(r.ok ? "" : `Could not load resources: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void load(); }, [load]);
   const saveAction = useActionLock();
   const save = async () => {
