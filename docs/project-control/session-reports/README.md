@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 368)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-368-senior-B2G8-4-exact-ci-failure-diagnosis-and-test-contract-correction.md](SESSION-2026-12-09-368-senior-B2G8-4-exact-ci-failure-diagnosis-and-test-contract-correction.md) | Sole Senior — B2G-8.4 exact-CI failure diagnosis and test-contract correction | Diagnoses exact run 48148736606: network UX 28/28 PASS; AdminEditors 15/16 due an incorrect six-vs-five direct retry assertion after TestsEditor combined two error states. Corrected only the assertion at commit 01f08e10163d6c091c28f5fbb013c69b410d182b; corrected exact-head Actions rerun pending. Runtime/API, durable cleanup, native-language, device/accessibility and performance gates remain open; 8.4 not sealed. |
+
 ## New report — 2026-12-09 (Session 366)
 
 | Report | Agent / task | Summary |
