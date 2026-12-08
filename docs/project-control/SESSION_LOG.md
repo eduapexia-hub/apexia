@@ -2452,3 +2452,7 @@ Published the device/installability/accessibility checklist and source-level pre
 - Added failure/retry state to `components/BlueprintInspector.tsx`.
 - Expanded `tests/b2g84/network-ux-source.test.mjs` from four to eight static source-contract checks.
 - Tests remain NOT RUN. No build, CI, browser/device, accessibility or runtime validation. B2G-8.4 in progress/not sealed.
+
+
+- Found and corrected underlying `lib/livepool.ts` swallowed-error contract: `fetchDbExam` now throws request/client failures while returning null for successful no-row; `fetchDbTests` checks test, link and question query errors and propagates them. This makes route-level missing-vs-unavailable states truthful.
+- Added a ninth source-contract assertion for this error-propagation contract. No test execution yet.
