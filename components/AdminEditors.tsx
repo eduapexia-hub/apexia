@@ -136,11 +136,11 @@ function LessonsEditor() {
   useEffect(() => { void loadSubs(); }, [loadSubs]);
   useEffect(() => {
     let active = true;
-    setChaId(""); setChas([]); setLess([]); setLessonsLoaded(false);
+    setChaId(""); setChas([]); setLess([]); setLessonsLoaded(false); setChapterLoadError(""); setLessonLoadError("");
     if (!subId) return () => { active = false; };
     void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => {
       if (!active) return;
-      if (r.ok) { setChas(r.data ?? []); setSubjectLoadError(""); }
+      if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); }
       else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
     }).catch((error) => {
       if (active) setChapterLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
@@ -149,11 +149,11 @@ function LessonsEditor() {
   }, [subId]);
   useEffect(() => {
     let active = true;
-    if (!chaId) { setLess([]); setLessonsLoaded(false); return () => { active = false; }; }
-    setLess([]); setLessonsLoaded(false);
+    if (!chaId) { setLess([]); setLessonsLoaded(false); setLessonLoadError(""); return () => { active = false; }; }
+    setLess([]); setLessonsLoaded(false); setLessonLoadError("");
     void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => {
       if (!active) return;
-      if (r.ok) { setLess(r.data ?? []); setSubjectLoadError(""); }
+      if (r.ok) { setLess(r.data ?? []); setLessonLoadError(""); }
       else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
       setLessonsLoaded(true);
     }).catch((error) => {
@@ -163,7 +163,7 @@ function LessonsEditor() {
     });
     return () => { active = false; };
   }, [chaId]);
-  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
+  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); } else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) { setLess(r.data ?? []); setLessonLoadError(""); } else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
   const addSubjectAction = useActionLock();
   const addChapterAction = useActionLock();
   const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
