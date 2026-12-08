@@ -133,11 +133,15 @@ export default function PwaSetup() {
       )}
       {updateActive && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline || registrationError ? 120 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The updated version is now active in this tab. Refresh visible content when it is safe to do so.</div>}
       {deferred && !dismissed && (
-        <div style={{ position: "fixed", bottom: 92, left: "50%", transform: "translateX(-50%)", zIndex: 9998, display: "flex", gap: 8, alignItems: "center", background: "linear-gradient(135deg,#FFE082,#FFC400)", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 999, padding: "8px 10px 8px 16px", boxShadow: "0 8px 24px rgba(180,120,0,.45)", maxWidth: "92vw" }}>
-          <span style={{ fontSize: 13, fontWeight: 800, whiteSpace: "nowrap" }}>📲 Install Apexia — 50,000+ questions free</span>
-          {installError && <span role="alert">Install prompt failed. Try again.</span>}
-          <button type="button" onClick={install} style={{ background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, fontSize: 13, cursor: "pointer" }}>Install</button>
-          <button type="button" onClick={dismiss} aria-label="Dismiss" style={{ background: "transparent", border: "none", color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
+        <div
+          role="group"
+          aria-label="Install Apexia"
+          style={{ position: "fixed", bottom: "calc(16px + env(safe-area-inset-bottom, 0px))", left: "50%", transform: "translateX(-50%)", zIndex: 9998, display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: 8, background: "linear-gradient(135deg,#FFE082,#FFC400)", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 20, padding: "10px 12px", boxShadow: "0 8px 24px rgba(180,120,0,.45)", width: "min(92vw, 34rem)", maxWidth: "calc(100vw - 24px)", boxSizing: "border-box" }}
+        >
+          <span style={{ flex: "1 1 100%", minWidth: 0, fontSize: 13, fontWeight: 800, whiteSpace: "normal", overflowWrap: "anywhere", textAlign: "center" }}>📲 Install Apexia — 50,000+ questions free</span>
+          {installError && <span role="alert" style={{ flex: "1 1 100%", textAlign: "center" }}>Install prompt failed. Try again.</span>}
+          <button type="button" onClick={install} style={{ minHeight: 44, background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "8px 16px", fontWeight: 900, fontSize: 13, cursor: "pointer" }}>Install</button>
+          <button type="button" onClick={dismiss} aria-label="Dismiss install prompt" style={{ minWidth: 44, minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center", background: "transparent", border: "1px solid #B28700", borderRadius: 999, color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
         </div>
       )}
     </>
