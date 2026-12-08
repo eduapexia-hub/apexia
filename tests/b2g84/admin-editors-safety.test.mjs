@@ -154,4 +154,9 @@ test("attached-question reads are isolated from list errors and stale test selec
   assert.ok(tests.includes("message={[loadError, linkedLoadError].filter(Boolean).join(\" \")}"));
   assert.equal((tests.match(/<LoadRetry message=\{\[loadError, linkedLoadError\]/g) ?? []).length, 1, "TestsEditor exposes exactly one retry control for both list and attached-question errors");
   assert.ok(tests.includes("if (id) void loadLinked(id)"));
+  assert.ok(tests.includes('const [linkedLoading, setLinkedLoading] = useState(false)'));
+  assert.ok(tests.includes('if (nextId !== id) { setLinked(new Set()); setLinkedLoadError(""); setLinkedLoading(true); }'));
+  assert.ok(tests.includes('disabled={toggleAction.busy || linkedLoading}'));
+  assert.ok(tests.includes('linkedLoading ? "Loading attached questions…"'));
+  assert.ok(tests.includes('setLinked(new Set()); setLinkedLoadError(""); setLinkedLoading(false)'));
 });
