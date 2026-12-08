@@ -90,7 +90,8 @@ export default function PwaSetup() {
       registrationRef.current = reg;
       await reg.update();
       setRegistrationError(false);
-      setUpdateFailed(false);
+      // update() only completes a check; updatefound/installed/controllerchange
+      // are the evidence that an update actually progressed. Keep failure visible otherwise.
     } catch {
       setUpdateFailed(true);
     } finally {
