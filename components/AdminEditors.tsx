@@ -240,7 +240,7 @@ function QuestionsEditor() {
       <ListHead title="❓ Question Bank (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); }} />
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <div className="mt-3 space-y-1.5 max-h-[300px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.q_en).slice(0, 90)} sub={`${String(r.topic ?? "General")} · ${String(r.source_type)}${r.source_type === "PYQ" ? ` ${String(r.pyq_year ?? "")}` : ""} · L${String(r.difficulty ?? 1)}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("questions", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="questions" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="questions" />
       <div className="mt-5"><Area label="Question (English) *" f={f} k="q_en" set={setF} rows={2} /></div>
       <div className="mt-3 grid gap-3 md:grid-cols-2">
         {[0, 1, 2, 3].map((i) => (
@@ -354,7 +354,7 @@ function TestsEditor() {
       <ListHead title="🏆 Mock Tests (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); }} />
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <div className="mt-3 space-y-1.5 max-h-[240px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${String(r.minutes)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("tests", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="tests" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="tests" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <Txt label="Test slug *" f={f} k="slug" set={setF} /><Txt label="Test title *" f={f} k="title_en" set={setF} />
         <Sel label="For exam" v={f.exam_id ?? ""} set={(v) => setF({ ...f, exam_id: v })} options={[["", "— general —"], ...examsDb.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
@@ -410,7 +410,7 @@ function NoticesEditor() {
       <ListHead title="📢 Notifications / Admit / Results (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); }} />
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.post_type)} · ${String(r.published_date ?? "")}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("notifications_posts", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="notices" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="notices" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <Txt label="Slug *" f={f} k="slug" set={setF} /><Sel label="Exam" v={f.exam_id ?? ""} set={(v) => setF({ ...f, exam_id: v })} options={[["", "— choose —"], ...examsDb.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
         <Txt label="Title (English) *" f={f} k="title_en" set={setF} /><Sel label="Type" v={f.post_type ?? "Notification"} set={(v) => setF({ ...f, post_type: v })} options={[["Notification", "📢 Notification"], ["Admit Card", "🎫 Admit Card"], ["Answer Key", "🔑 Answer Key"], ["Result", "🏆 Result"]]} />
@@ -455,7 +455,7 @@ function CaEditor() {
       <ListHead title="📰 Current Affairs (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", ca_date: today(), category: "West Bengal" }); }} />
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.ca_date)} · ${String(r.category)}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("current_affairs", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="current affairs items" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="current affairs items" />
       <div className="mt-5 grid gap-3 md:grid-cols-3">
         <Txt label="Date *" f={f} k="ca_date" set={setF} type="date" />
         <Sel label="Category" v={f.category ?? "West Bengal"} set={(v) => setF({ ...f, category: v })} options={["West Bengal", "India", "Sports", "Awards", "Schemes", "Science", "Economy"].map((c) => [c, c] as [string, string])} />
@@ -514,7 +514,7 @@ export function ResourcesEditor() {
       <LoadRetry message={loadError} onRetry={() => void load()} />
       <p className="mt-2 text-[.9rem] font-medium">Upload a PDF or image (max 20 MB). The file is stored securely — only the signed-in owner can upload or delete (database-locked). Published files appear instantly on the student <strong>Resources</strong> page.</p>
       <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title)} sub={`${String(r.file_kind)} · ${r.is_premium ? "👑 Premium" : "FREE"}${r.subject ? " · " + String(r.subject) : ""}`} status={String(r.status)} onEdit={() => setMsg("ℹ️ To change a file, delete it and upload again — safer for students' saved links.")} onDel={async () => { if (r.storage_path) { const cleanup = await deleteResourceFile(String(r.storage_path)); if (!cleanup.ok) { setMsg(`❌ File cleanup failed; resource record retained for retry: ${cleanup.error}`); return; } } const d = await dbDelete("resources", String(r.id)); setMsg(d.ok ? "🗑️ Resource file and record deleted." : `⚠️ File removed but database record remains; retry record deletion: ${d.error}`); void load(); }} />)}</div>
-      <EmptyNotice empty={rows.length === 0 && !loadError} label="resources" />
+      <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="resources" />
       <div className="mt-5"><Txt label="Title *" f={f} k="title" set={setF} ph="e.g. WB Police Maths Formula Notes" /></div>
       <div className="mt-3"><Area label="Short description (what will the student get?)" f={f} k="description" set={setF} rows={2} /></div>
       <div className="mt-3 grid gap-3 md:grid-cols-3">
