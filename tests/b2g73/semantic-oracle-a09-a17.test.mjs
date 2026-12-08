@@ -56,7 +56,7 @@ test("A14 — same-title topic nodes retain distinct parents and identities (E01
   const {out}=output("A14");
   assert.equal(out.topics.length,2); mark("A14-E01");
   assert.equal(new Set(out.topics.map(x=>x.parentId)).size,2); mark("A14-E02");
-  assert.equal(out.topics.length-new Set(out.topics.map(x=>x.label)).size,0); mark("A14-E03");
+  assert.equal(new Set(out.topics.map(x=>x.label)).size,1);\n  assert.equal(new Set(out.topics.map(x=>x.id)).size,2); mark("A14-E03");
 });
 
 test("A15 — topic keeps direct PAPER parent; no subject is synthesized (E01-E03)", () => {
