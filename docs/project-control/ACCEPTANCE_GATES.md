@@ -1962,3 +1962,24 @@ B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; PR #20 OPEN/DRAFT/UNMERGED.
 | B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 351 mapping/report |
 
 PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 352 — B2G-8.3 disposition (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Broad worker fetch/cache behavior removed | PASS — SOURCE | Network-only worker; no fetch handler or Cache Storage content reads/writes |
+| Exact legacy cache cleanup | PASS — NODE MOCK / SOURCE | Exact namespace and awaited activation; browser/device cache removal not proven |
+| Push display and deep-link preservation | PASS — NODE MOCK | Prior focused suite 5/5; no native browser test |
+| Resource eligibility / trusted allowlist | OPEN | 0 paths admitted; inventory only |
+| Manifest authenticity / independent trust root | OPEN | Same-origin trust limitation documented; no key or signing service |
+| Numeric transfer / decoded / device budgets | OPEN | Git blob sizes are not these measurements |
+| Cache staged commit / quota / rollback | NOT IMPLEMENTED | No cache writes enabled |
+| Browser / Android offline, update, multi-tab, rollback | NOT RUN | No runtime evidence |
+| Full build / regression / CI | NOT RUN | No Actions dispatch or full build |
+| Accessibility / performance | NOT RUN | No runtime evidence |
+| Independent human review | NOT PERFORMED | No independent reviewer result |
+| Safety interlock | COMPLETE WITH QUALIFICATIONS — PROPOSED | Requires owner acceptance of split disposition |
+| B2G-8.3 offline-cache product | NOT COMPLETE / NOT SEALED | Cannot be sealed as delivered offline feature |
+
+Session 352 recommends keeping Cache Storage reads/writes disabled as the zero-cost, fail-closed containment posture. This clears the immediate risk by not operating a cache, not by implementing the offline feature. Full B2G-8.3 seal remains pending explicit owner acceptance of a qualified safety-baseline closure and resolution/explicit deferral of the feature gates. Report: `docs/project-control/session-reports/SESSION-2026-12-08-352-senior-B2G8-3-blocker-clearing-and-closure-assessment.md`.
