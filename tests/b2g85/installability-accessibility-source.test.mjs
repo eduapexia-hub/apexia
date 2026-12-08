@@ -14,6 +14,11 @@ test("install prompt is constrained to the viewport and wraps its content", () =
   assert.doesNotMatch(pwa, /fontSize: 13, fontWeight: 800, whiteSpace: "nowrap"/);
 });
 
+test("install button text meets normal-text contrast against its darkest gradient stop", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /color: "#654000", border: "2px solid #B28700", borderRadius: 999, padding: "8px 16px"/);
+});
+
 test("install prompt respects the bottom safe area", () => {
   const pwa = read("../../components/PwaSetup.tsx");
   assert.match(pwa, /bottom: "calc\(16px \+ env\(safe-area-inset-bottom, 0px\)\)"/);
