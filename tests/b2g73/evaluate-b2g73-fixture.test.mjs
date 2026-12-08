@@ -134,3 +134,23 @@ test("all 30 synthetic fixtures retain their declared case identity and disposit
     assert.equal(oracleCase.expected.syntheticOnly,true,fixture.id+" oracle not synthetic-only");
   }
 });
+
+
+test("A05 oracle counts four cycle-scoped evidence links, excluding the event-identity link", () => {
+  const fixture=fixtures.fixtures.find(x=>x.id==="A05");
+  const cycleLinks=fixture.input.sourceEvidenceLinks.filter(x=>x.targetType==="CYCLE");
+  assert.equal(cycleLinks.length,4);
+  assert.equal(fixture.input.sourceEvidenceLinks.length,5);
+  assert.equal(oracle.cases.find(x=>x.id==="A05").expected.expectedCountsOrRelations.find(x=>x.assertionId==="A05-E01").requirement,"cycle-targeted sourceEvidenceLinks.count=4");
+});
+
+test("A24 oracle counts the event issuer plus four separate authority role links", () => {
+  const fixture=fixtures.fixtures.find(x=>x.id==="A24");
+  const event=fixture.input.events[0];
+  const roleLinks=fixture.input.authorityRoleLinks;
+  const roleCapacities=new Set(["ISSUER",...roleLinks.map(x=>x.role)]);
+  assert.equal(roleLinks.length,4);
+  assert.equal(roleCapacities.size,5);
+  assert.equal(event.issuerAuthorityId,"syn-a24-issuer");
+  assert.equal(oracle.cases.find(x=>x.id==="A24").expected.expectedCountsOrRelations.find(x=>x.assertionId==="A24-E01").requirement,"event issuer plus authorityRoleLinks.count=5 distinct role capacities");
+});
