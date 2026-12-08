@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09 (Asia/Kolkata)  
 **Workstream:** M5 → B2 → B2G-8.4  
-**Disposition:** SOURCE FIX COMMITTED; FOCUSED TESTS AND TYPESCRIPT PASS; PRODUCTION BUILD RUNNING AT REPORT TIME; RUNTIME/MANUAL ACCEPTANCE OPEN  
+**Disposition:** SOURCE FIX AND EXACT-HEAD CI PASS; RUNTIME/MANUAL ACCEPTANCE OPEN  
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g84-admineditors-audit-2026-12-08`  
 **Starting PR head:** `02e6b5eba00fa0f0e8e8369861c3284e7e01c4e5`  
@@ -43,10 +43,10 @@ GitHub Actions run #183: [48137696265](https://github.com/eduapexia-hub/apexia/a
 - Existing B2G-8.4 network UX source-contract suite: PASS.
 - AdminEditors safety suite: PASS (12/12).
 - TypeScript `npx tsc --noEmit`: PASS.
-- Production build and repository assertions: IN PROGRESS at report creation; do not claim a build pass until the workflow completes successfully.
+- Production build and repository assertions: PASS; 1,300/1,300 static pages generated.
 - Independent source inspection reproduced seven empty-state conditions; all seven now contain the appropriate `loaded` / `lessonsLoaded` gate.
 
-The previous intermediate failure run is retained in workflow history. The latest exact-head run is the acceptance evidence to use once completed.
+The previous intermediate failure run is retained in workflow history. The latest exact-head run completed SUCCESS and is the acceptance evidence for this source-level correction.
 
 ## 5. Remaining blockers and limitations
 
