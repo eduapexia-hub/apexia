@@ -1,3 +1,13 @@
+### Senior Session 327 — initial adapter and harness implementation (2026-12-08)
+
+- Received owner approval for the exact bounded implementation scope in chat; exclusions explicitly preserved (no production schema freeze, canonical data, DB/Supabase migration, consumer switch, deployment, billing or paid services).
+- Added test-only pure reference adapter `tests/b2g73/evaluate-b2g73-fixture.mjs` and initial Node harness `tests/b2g73/evaluate-b2g73-fixture.test.mjs`.
+- Adapter preserves supplied event/cycle identity and order, source/legacy projection content, defaults crosswalks to empty, excludes unresolved route candidates and rejects cyclic lineage; no ID minting/IO/network/database/clock/random calls in source.
+- Initial tests authored for fixture/oracle 30-case structure, deterministic repeat/input immutability, legacy projection preservation, no automatic crosswalk, denominator exclusion and cyclic-lineage rejection.
+- No Node execution/runtime available during this session: tests and semantic execution remain NOT RUN. 97 oracle assertions/12 global invariants are not fully executable yet; H3 partial, H4–H6 not implemented/run; OS-level network isolation NOT PROVEN.
+- GitHub commits: adapter `c3bd95d787d0d2148bad34d1f7d13b131ec40730`; tests `28ceff54a9039ee654c5a03ca97e5ea12eb661c1`; report `58c11f2f47752291128c860e3fa1286c860ab918`; current state update `01a0b1e4b848cff1e122132c8f38f95b364a524f`; blockers update `9adfe7e109628d7e7e909716c50081706501d712`.
+- Report: `session-reports/SESSION-2026-12-08-327-senior-B2G7-3-initial-adapter-and-harness-implementation.md`. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ### Senior Session 324 — B2G-7.3 adversarial design review (2026-12-08)
 
 - Reviewed exact PR #18 branch HEAD `5842202d57d9000f45b38e67974b90548d4a4c69` and the Session 321 packet, owner contract, A01–A30 structured fixtures, adapter oracle, offline harness, consumer matrix and source/output addendum.
