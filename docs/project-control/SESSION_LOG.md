@@ -2430,3 +2430,16 @@ Fetched nine static assets, search payloads, Life Engine sources/catalogue and e
 ## Session 356 — B2G-8.5 source precheck and manual validation packet (2026-12-08)
 
 Published the device/installability/accessibility checklist and source-level precheck report. No device/browser runtime validation was executed. Offline status live-region gap and fixed/nowrap pill responsiveness risks recorded. 8.5 remains NOT SEALED; 8.4 remains design-only. See Session 356 report.
+
+
+## Senior Session 357 — B2G-8.4 first network UX implementation (2026-12-08)
+
+- Started isolated branch `senior/b2g84-network-status-live-region-2026-12-08` from Session 356 device/accessibility precheck branch.
+- Added polite atomic status semantics and truthful browser-offline notice with wrapping/max-width in `components/PwaSetup.tsx`.
+- Removed unsupported offline-cache claim from practice retry copy.
+- Daily quiz now distinguishes fetch rejection from successful empty data and offers same-date retry; `DbResources` distinguishes unavailable fetch from empty and offers retry.
+- Added four static source-contract tests and `npm run test:b2g84-network-ux`.
+- Test/build/Actions/browser/device/accessibility/performance execution NOT RUN; no milestone seal.
+- Session report: `session-reports/SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md`. Contract updated with exact scope and open gates.
+- No service-worker/cache, persistence, DB/auth, secrets, billing, Cloudflare control, production or deployment changes.
+- Next: exact-head diff review and run narrow test command; then address live exam/test route error distinction, syllabus retry and remaining shared-component/form preservation audit.
