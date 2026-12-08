@@ -85,6 +85,11 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 - `npm run build`: PASS; Next.js compile PASS; static pages **1,300/1,300**; R18, gallery, editable reasoning export **88/88**, and snapshot manifest **10/10** assertions PASS.
 - Snapshot validator explicitly reports atomic consistency remains `NOT_PROVEN_NON_ATOMIC`; integrity does not prove atomic generation.
 
-Post-test PR #25 head is `e9480716c266ac2e28d5cb8820f2293e04702db7`. GitHub compare confirms the 11 commits after tested SHA `7a57d672...` are documentation/control-record-only changes; no application/test/workflow files changed after the successful run. This preserves exact tested source evidence for the current PR head.
+Post-test PR #25 head is `1309fcff49bcd72f46238f25a7e59995488a464d`. GitHub compare confirms the 30 commits after tested SHA `7a57d672...` are documentation/control-record-only changes; no application/test/workflow files changed after the successful run. This preserves exact tested source evidence for the current PR head.
 
 **Automated source/build gate: PASS at exact application candidate.** This does not close manual/browser/device gates. Physical Android/browser installability, standalone launch, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, offline/reconnect/API fault injection, storage lifecycle, push/deep-link and no-JS checks remain **NOT RUN**. B2G-8.5 remains IN PROGRESS / NOT SEALED pending manual evidence and disposition.
+
+
+## Final relay-head verification
+
+After all Session 372 control-centre and archive updates, PR #25 remains OPEN / DRAFT / UNMERGED at current head `1309fcff49bcd72f46238f25a7e59995488a464d`. GitHub compare from tested application candidate `7a57d672c09c653b485a71c394f6ea0590855c56` shows 30 commits ahead and every changed file is a project-control/session-report/checklist document; no application source, test, package or workflow file changed after the successful Actions run. Run 48155821333 therefore remains the exact application candidate validation evidence for current PR #25. No merge or deployment performed.
