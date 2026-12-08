@@ -1958,3 +1958,13 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Reviewed source: `components/PwaSetup.tsx`, `app/practice/page.tsx`, `app/daily-quiz/page.tsx`, `components/DbPublic.tsx`, `components/LiveStrips.tsx`, `app/exams/live/page.tsx`, `app/tests/live/page.tsx`, `app/syllabus-prototype/page.tsx`, `components/BlueprintInspector.tsx`, `lib/livepool.ts`, `components/LearnJourney.tsx`, `components/PushSetup.tsx`.
 - Nine static source-contract tests authored but not executed. Session 358 report records residual silent-failure consumers and required next validation. Source review is not runtime evidence.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md` (commit `6b6c2d0e3a326ee2879acdf05c7270b06d78fe5d`).
+
+
+## Session 359 — B2G-8.4 exact-revision CI validation (2026-12-08)
+
+- Workflow: `.github/workflows/b2g84-network-ux.yml` (read-only contents permission; npm ci; focused tests; TypeScript; production build).
+- Exact tested SHA: `3178e68ad9be74158419083d721540b61eec22b2`.
+- GitHub Actions PR run: [48114157476](https://github.com/eduapexia-hub/apexia/actions/runs/48114157476). npm ci PASS; `npm run test:b2g84-network-ux` PASS (9/9); `npx tsc --noEmit` PASS; `npm run build` IN PROGRESS at last query; no build result may be inferred.
+- Initial run at SHA `78b4345d819fc7d80d42cb6c4e236862711fede8` failed due an invalid source-test expectation. Fixed assertion to verify actual state declarations and no state reset in retry effect; corrected run passes.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md` (report commit `58b0db54e77cb9823db720fbc2bf248278fa5a35`).
+- Remaining 8.4 implementation and manual gates are recorded in the report; milestone NOT SEALED.
