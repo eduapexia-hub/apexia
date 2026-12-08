@@ -1,3 +1,23 @@
+## B2G-8.4 — Session 361 status and remaining blockers
+
+- **Automated source/build gate: PASS at exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`.** Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS: 28/28 tests, TypeScript, production build, 1,300/1,300 static pages and repository assertions PASS.
+- **Newly hardened:** PushSetup operation-specific heartbeat/subscription failures, retry and duplicate POST guards; login OTP and OwnerGate auth unavailable/denied states; stale live-data disclosure and refresh announcements; LiveBoard strict DB/feed errors and retained stale data; manifest/shard cache eviction and retries for mock series; static-only disclosure when live supplements fail; admin question-bank count retry; Practice result duplicate-write guard; PWA registration/update failure retry.
+- **Still OPEN:** AdminEditors nested create/update/import/delete action inventory, busy/disabled state, duplicate mutation guard, failure retention and retry semantics. OwnerGate/admin count improvements do not close all editor child actions.
+- Native Bengali/Hindi copy review requires genuine native reviewer evidence.
+- No live API fault injection, browser online-with-failed-request, offline/reconnect, service-worker update/waiting/multi-tab, no-JS, component/E2E or device runtime validation.
+- B2G-8.5 Android/browser/installability/accessibility checks and B2G-8.6 performance checks remain downstream and unperformed.
+- `npm ci` reports 8 vulnerabilities (1 moderate, 7 high); separate triage required.
+- PR #23 remains OPEN/DRAFT/UNMERGED. B2G-8.4 NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Worker remains network-only, with no Cache Storage reads/writes.
+
+## B2G-8.4 — Session 360 status and remaining blockers
+
+- **Automated source/build gate: PASS at exact HEAD `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`.** Actions run 48118871169 (run 56): 17/17 focused source-contract tests, TypeScript no-emit, production build and 1,300/1,300 static pages PASS.
+- **Implemented source areas:** truthful PWA offline live-region copy; daily quiz failure/retry with mounted-session IST date pin; practice cache-claim correction; live exam/test failure-vs-missing and same-slug retry; owner resources, DbPublic and LiveStrips strict read/error/retry states; syllabus and BlueprintInspector retry; LearnJourney retry; LiveBoard fallback/session-snapshot provenance; strict livepool error propagation; onboarding local-save vs remote-sync outcome and duplicate finish guard; DbExamExtras null render guard.
+- **Still OPEN:** nested child/form and route-local inventory; stale-data labeling on failed refresh; all mutation/duplicate-submit and focus/busy/status behavior; final PushSetup heartbeat/subscription operation-specific feedback review; native Bengali/Hindi copy review; live browser/service-worker update/multi-tab tests; B2G-8.5 Android/browser/installability/keyboard/screen-reader/contrast/200% zoom/reflow/reduced-motion gates; B2G-8.6 performance/regression gates.
+- Static source tests are not runtime/component/E2E evidence. No manual/browser/device test was performed.
+- `npm ci` reported 8 dependency vulnerabilities (1 moderate, 7 high); triage separately.
+- PR #23 remains OPEN/DRAFT/UNMERGED. Do not merge/deploy. B2G-8.4 NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Worker stays network-only; no Cache Storage reads/writes.
+
 ### B2G-8.4 — Session 355 route-level audit addendum
 
 - 37/37 route entry files enumerated; nested child/form retry semantics remain OPEN.
@@ -2195,3 +2215,30 @@ Owner accepted the qualified split closure. The safety interlock/containment bas
 - Source gap: PwaSetup offline notice lacks explicit role=status / aria-live=polite / aria-atomic=true. Fixed-position install/offline pills and nowrap install label require rendered zoom, focus, viewport and contrast validation.
 - B2G-8.4 is design-only/not implemented; 8.5 cannot validate the planned request-specific retry/recovery UX yet.
 - Do not claim installability/accessibility PASS from source/manifest presence. See Session 356 checklist/report. B2G-8.5 NOT SEALED.
+
+
+## B2G-8.4 — Session 358 residual UX and validation blockers (2026-12-08)
+
+- **B2G84-TESTS-NOT-EXECUTED:** Nine static source-contract tests exist but no exact-head Node execution, typecheck, lint or build result. Cloudflare is only reported IN PROGRESS; Actions/status query empty. Run narrow test in isolated runtime and capture output.
+- **B2G84-SILENT-LIVE-ERRORS:** DbLearnLibrary, DbPyqList, LiveStrips notice/exam strips, DbCurrentAffairs and some shared livepool fetchers still swallow request failures and render as empty/absent. Audit all callers and helper contracts before adding retry UX; preserve successful empty semantics and seed fallback.
+- **B2G84-TEST-ASSERTION-QUALITY:** Syllabus source test matches incidental state setter tokens rather than proving retry does not reset selection/filter state. Tighten assertions; static checks remain weaker than component/runtime tests.
+- **B2G84-DATE-AND-ACCESSIBILITY:** Daily quiz date-key/midnight behavior, retry busy state, focus handling, duplicate request protection, live-region semantics and rendered browser/screen-reader/reflow behavior not validated.
+- **B2G84-AGGREGATE-CONSUMER:** fetchExamHubData has a separate catch/null contract and is not covered by the direct live exam route error UI; review its consumers before changing shared API semantics.
+
+B2G-8.4 remains IN PROGRESS / NOT VALIDATED / NOT SEALED. Session 358 report is the current source audit. PR #23 remains OPEN/DRAFT/UNMERGED. No code/runtime validation claimed.
+
+
+## B2G-8.4 — Session 359 validation and remaining seal blockers (2026-12-08)
+
+- **B2G84-BUILD-PENDING:** GitHub Actions run `48114157476` at SHA `3178e68ad9be74158419083d721540b61eec22b2`: npm ci, 9/9 focused tests and TypeScript pass; production build was still in progress at last query. Retrieve final logs/result; no pass may be claimed yet.
+- **B2G84-REMAINING-LIVE-COMPONENTS:** DbLearnLibrary/DbPyqList/DbTestsSection/DbCurrentAffairs/DbExamExtras, LiveStrips, LearnJourney and LiveBoard still contain silent request failure, missing retry, or ambiguous fallback/empty behavior. Strict shared helper contracts require caller audit first.
+- **B2G84-LIFECYCLE-UX:** waiting-worker detection, update-ready state, activation failure, multi-tab and safe reload UX not implemented. Do not add skipWaiting/client claim or Cache Storage reads/writes.
+- **B2G84-ONBOARDING-PUSH:** local profile vs remote sync status and push subscription/heartbeat errors need distinct truthful feedback; do not conflate with page connectivity.
+- **B2G84-NESTED-FORMS-MANUAL:** nested form/mutation preservation and busy/focus/deduplication audit incomplete. Browser/Android, screen-reader, keyboard, 200% zoom/reflow, reduced-motion, offline/reconnect and performance checks not run.
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED. See Session 359 report. PR #23 remains OPEN/DRAFT/UNMERGED.
+
+
+### Session 359 validation status update
+
+The earlier pending-build blocker is **CLEARED**: workflow run `48114157476` SUCCESS on code SHA `3178e68ad9be74158419083d721540b61eec22b2`; npm ci, 9/9 focused tests, TypeScript and production build all pass. Six subsequent commits through `c19d0a1` are documentation-only. Cloudflare PR preview for latest docs HEAD was still in progress. All other implementation/manual blockers above remain OPEN; this is not a B2G-8.4 seal.

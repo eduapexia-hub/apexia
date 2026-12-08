@@ -1,3 +1,21 @@
+## Session 361 — B2G-8.4 exact-head evidence
+
+- Exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
+- Push Actions run [48125440377](https://github.com/eduapexia-hub/apexia/actions/runs/48125440377) and PR run [48125455507](https://github.com/eduapexia-hub/apexia/actions/runs/48125455507): focused-and-build jobs SUCCESS at exact SHA.
+- 28/28 `test:b2g84-network-ux`; TypeScript no-emit PASS; production build PASS; 1,300/1,300 static pages; NUMBERS, performance, learning-topic, R18, gallery, editable-reasoning and snapshot-manifest assertions PASS.
+- 10 committed snapshot artifacts match Git blob hashes; atomicity remains `NOT_PROVEN_NON_ATOMIC`.
+- `npm ci`: 8 vulnerabilities (1 moderate, 7 high); not remediated.
+- See Session 361 report for implementation detail and unclosed manual/runtime gates.
+
+## Session 360 — B2G-8.4 exact-head implementation and validation
+
+- Exact tested source HEAD: `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
+- GitHub Actions run [48118871169](https://github.com/eduapexia-hub/apexia/actions/runs/48118871169), run 56, event push, head SHA matched exactly: 17/17 `test:b2g84-network-ux`; TypeScript no-emit PASS; `npm run build` PASS; 1,300/1,300 static pages generated; repository assertions PASS.
+- Key commits: `d80ef64dc0980259f7e87988a34b905fa93bcf31` (escaped apostrophe assertion); `ddfb030ec12d261b4ae2d55e0f7a4c717a9751ea` (DbExamExtras null guard); `0c3b04813c4db32a0bb3daabf3b1a1376a8056ab` (daily date pin + onboarding sync outcome); `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa` (date/onboarding assertions and exact-head test run).
+- Snapshot manifest: 10 exact Git blob hashes PASS; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`.
+- Dependency install reports 8 vulnerabilities (1 moderate, 7 high); not remediated in this task.
+- No browser/Android/a11y/offline/reconnect/performance runtime validation. See Session 360 report.
+
 ## Session 348 — B2G-8.3 resource inventory and trust assessment
 
 - Exact head `9595bdc445f60925d534dccf501c02a3e966cb0a`; tree `truncated=false`; 762 public blobs / 22,218,709 Git bytes. `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. Git bytes are not transfer/device measurements.
@@ -1948,3 +1966,31 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/project-control/session-reports/SESSION-2026-12-08-351-senior-B2G8-3-asset-and-producer-chain-mapping.md`: Session 351 asset/producer-chain review.
 
 Sessions 349–351 are read-only source/metadata investigations and project-control records. No resource allowlist or cache writes, no trust key/secret, no app/DB/auth/production/deployment/billing change, and no browser/Android/runtime test. B2G-8.3 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+
+
+## Session 358 — B2G-8.4 exact-head source audit (2026-12-08)
+
+- Primary: GitHub PR #23 https://github.com/eduapexia-hub/apexia/pull/23 and branch `senior/b2g84-network-status-live-region-2026-12-08`, exact reviewed HEAD `61901c3f4fbc3c1142cd8a2e7df59560c4bf342f`.
+- PR metadata: OPEN/DRAFT/UNMERGED, 28 commits, 16 files, 340 additions / 30 deletions.
+- Cloudflare PR comment for commit `61901c3`: BUILD IN PROGRESS only. Exact-head combined status empty; Actions workflow-run query empty.
+- Reviewed source: `components/PwaSetup.tsx`, `app/practice/page.tsx`, `app/daily-quiz/page.tsx`, `components/DbPublic.tsx`, `components/LiveStrips.tsx`, `app/exams/live/page.tsx`, `app/tests/live/page.tsx`, `app/syllabus-prototype/page.tsx`, `components/BlueprintInspector.tsx`, `lib/livepool.ts`, `components/LearnJourney.tsx`, `components/PushSetup.tsx`.
+- Nine static source-contract tests authored but not executed. Session 358 report records residual silent-failure consumers and required next validation. Source review is not runtime evidence.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md` (commit `6b6c2d0e3a326ee2879acdf05c7270b06d78fe5d`).
+
+
+## Session 359 — B2G-8.4 exact-revision CI validation (2026-12-08)
+
+- Workflow: `.github/workflows/b2g84-network-ux.yml` (read-only contents permission; npm ci; focused tests; TypeScript; production build).
+- Exact tested SHA: `3178e68ad9be74158419083d721540b61eec22b2`.
+- GitHub Actions PR run: [48114157476](https://github.com/eduapexia-hub/apexia/actions/runs/48114157476). npm ci PASS; `npm run test:b2g84-network-ux` PASS (9/9); `npx tsc --noEmit` PASS; `npm run build` IN PROGRESS at last query; no build result may be inferred.
+- Initial run at SHA `78b4345d819fc7d80d42cb6c4e236862711fede8` failed due an invalid source-test expectation. Fixed assertion to verify actual state declarations and no state reset in retry effect; corrected run passes.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md` (report commit `58b0db54e77cb9823db720fbc2bf248278fa5a35`).
+- Remaining 8.4 implementation and manual gates are recorded in the report; milestone NOT SEALED.
+
+
+### Session 359 final CI result
+
+- Workflow run [48114157476](https://github.com/eduapexia-hub/apexia/actions/runs/48114157476) completed SUCCESS on exact code SHA `3178e68ad9be74158419083d721540b61eec22b2`.
+- npm ci PASS; `npm run test:b2g84-network-ux` PASS (9/9); `npx tsc --noEmit` PASS; `npm run build` PASS.
+- Current branch HEAD at comparison time `c19d0a160ec763a86cfa06e839f07b8512361398` is six commits ahead and zero behind; all six commits are documentation-only. The tested app/test/workflow source is unchanged since the passing SHA.
+- Cloudflare PR preview on latest docs HEAD was BUILD IN PROGRESS at last query; do not claim preview completion.

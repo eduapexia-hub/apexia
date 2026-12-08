@@ -1,0 +1,61 @@
+name: B2G-8.4 network UX validation
+
+on:
+  push:
+    branches:
+      - senior/b2g84-network-status-live-region-2026-12-08
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "tests/b2g84/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g84-network-ux.yml"
+  pull_request:
+    branches:
+      - senior/b2g85-device-accessibility-validation-2026-12-08
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "tests/b2g84/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g84-network-ux.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g84-network-ux-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  focused-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out exact tested revision
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run B2G-8.4 network UX source-contract tests
+        run: npm run test:b2g84-network-ux
+
+      - name: TypeScript validation
+        run: npx tsc --noEmit
+
+      - name: Production build and repository build assertions
+        run: npm run build

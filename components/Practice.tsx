@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { PracticeQ } from "@/lib/lessons";
 import { recordResult, getProgress, getState, STATE_META } from "@/lib/learnProgress";
 
@@ -11,8 +11,10 @@ export default function Practice({ questions, lessonKey, progressKey }: { questi
   const [submitted, setSubmitted] = useState(false);
   const [stateLabel, setStateLabel] = useState("");
   const [hadPrevious, setHadPrevious] = useState(false);
+  const [saveError, setSaveError] = useState(false);
+  const finishRef = useRef(false);
   const sig = `${questions.length}|${questions[0]?.q ?? ""}|${questions[questions.length - 1]?.q ?? ""}`;
-  useEffect(() => { setPicked(Array(questions.length).fill(null)); setSubmitted(false); }, [sig, questions.length, lessonKey]);
+  useEffect(() => { setPicked(Array(questions.length).fill(null)); setSubmitted(false); setSaveError(false); finishRef.current = false; }, [sig, questions.length, lessonKey]);
   useEffect(() => {
     setHadPrevious(Boolean(getProgress(key)?.finishedAt));
     setStateLabel(STATE_META[getState(key)].label);
@@ -21,14 +23,21 @@ export default function Practice({ questions, lessonKey, progressKey }: { questi
   const score = picked.reduce((acc: number, p, i) => acc + (p === questions[i].answer ? 1 : 0), 0);
   const answered = picked.filter((p) => p !== null).length;
   const finish = () => {
-    if (answered !== questions.length || submitted) return;
-    recordResult(key, score, questions.length);
-    setStateLabel(STATE_META[getState(key)].label);
-    setHadPrevious(true);
-    setSubmitted(true);
-    import("@/lib/student").then(m => m.logStudyDay()).catch(() => {});
+    if (answered !== questions.length || submitted || finishRef.current) return;
+    finishRef.current = true;
+    setSaveError(false);
+    try {
+      recordResult(key, score, questions.length);
+      setStateLabel(STATE_META[getState(key)].label);
+      setHadPrevious(true);
+      setSubmitted(true);
+      import("@/lib/student").then(m => m.logStudyDay()).catch(() => {});
+    } catch {
+      finishRef.current = false;
+      setSaveError(true);
+    }
   };
-  const retry = () => { setPicked(Array(questions.length).fill(null)); setSubmitted(false); };
+  const retry = () => { finishRef.current = false; setSaveError(false); setPicked(Array(questions.length).fill(null)); setSubmitted(false); };
 
   return (
     <div>
@@ -61,8 +70,9 @@ export default function Practice({ questions, lessonKey, progressKey }: { questi
           );
         })}
       </div>
-      {answered === questions.length && !submitted && <button onClick={finish} className="btn-gold mt-5 w-full">Finish this check — {score}/{questions.length}</button>}
-      {submitted && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">Check submitted: {score}/{questions.length}</p><p className="mt-1 font-medium">Latest lesson state: <strong>{stateLabel}</strong>. A short check can guide revision; repeating the same questions does not by itself prove mastery.</p><button onClick={retry} className="btn-cream mt-3">Try this check again</button></div>}
+      {saveError && <p className="mt-3 rounded-xl bg-[#FFF7D6] p-3 text-sm font-semibold" role="alert">This check could not be saved on this device. Your answers are still on this page; retry the save after checking browser storage settings.</p>}
+      {answered === questions.length && !submitted && <button type="button" onClick={finish} className="btn-gold mt-5 w-full">Finish this check — {score}/{questions.length}</button>}
+      {submitted && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">Check submitted: {score}/{questions.length}</p><p className="mt-1 font-medium">Latest lesson state: <strong>{stateLabel}</strong>. A short check can guide revision; repeating the same questions does not by itself prove mastery.</p><button type="button" onClick={retry} className="btn-cream mt-3">Try this check again</button></div>}
     </div>
   );
 }

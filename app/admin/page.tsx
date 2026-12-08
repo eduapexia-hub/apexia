@@ -36,7 +36,14 @@ function AdminStudio() {
   const [s, setS] = useState<SiteSettings | null>(null);
   const [saved, setSaved] = useState("");
   const [bankCount, setBankCount] = useState<number | null>(null);
-  useEffect(() => { fetchBankManifest().then((m) => setBankCount(m.total)).catch(() => {}); }, []);
+  const [bankError, setBankError] = useState(false);
+  const [bankRetry, setBankRetry] = useState(0);
+  useEffect(() => {
+    let active = true;
+    setBankCount(null); setBankError(false);
+    fetchBankManifest().then((m) => { if (active) setBankCount(m.total); }).catch(() => { if (active) setBankError(true); });
+    return () => { active = false; };
+  }, [bankRetry]);
 
   useEffect(() => { setPinSet(!!localStorage.getItem(PIN_KEY)); setUnlocked(sessionStorage.getItem("apexia-admin") === "1"); setS(loadSettings()); }, []);
 
@@ -84,10 +91,11 @@ function AdminStudio() {
       {tab === "overview" && (
         <div className="mt-6">
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-            {[["🏛️ Exams live", exams.length], ["📚 Lessons", `${fullLessons} full / ${lessonCount} listed`], ["❓ Questions", bankCount ?? "…"], ["🏆 Mock Tests", mockTests.length]].map(([k, v]) => (
+            {[["🏛️ Exams live", exams.length], ["📚 Lessons", `${fullLessons} full / ${lessonCount} listed`], ["❓ Questions", bankError ? "Unavailable" : bankCount ?? "Loading…"], ["🏆 Mock Tests", mockTests.length]].map(([k, v]) => (
               <div key={k as string} className="card-gold p-5 text-center"><p className="text-[.75rem] font-black text-[var(--color-toffee)]">{k}</p><p className="mt-1 text-2xl font-black text-[var(--color-cocoa)]">{v}</p></div>
             ))}
           </div>
+          {bankError && <div className="mt-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="alert"><p>Question-bank catalogue could not be reached. The count is unavailable, not zero.</p><button type="button" onClick={() => setBankRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[44px]">Retry question-bank count</button></div>}
           <div className="card-gold mt-5 p-5">
             <h2 className="font-black text-[var(--color-cocoa)]">✅ Publishing Checklist (Honesty System)</h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 font-medium">
@@ -149,7 +157,7 @@ function AdminStudio() {
         <div className="card-gold mt-6 p-6">
           <h2 className="font-black text-[var(--color-cocoa)]">📚 Content Desk</h2>
           <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
-            {[["📖 Subjects", `${subjectsFull.length} subjects · ${lessonCount} lessons (${fullLessons} full with practice)`], ["❓ Question Bank", `${bankCount ?? "…"} explained questions (auto-pooled, shard-delivered)`], ["🏆 Tests", `${mockTests.length} mock tests live`]].map(([t, d]) => <div key={t} className="rounded-2xl bg-[#FEF3C7]/70 p-4"><p className="font-black text-[var(--color-cocoa)]">{t}</p><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>)}
+            {[["📖 Subjects", `${subjectsFull.length} subjects · ${lessonCount} lessons (${fullLessons} full with practice)`], ["❓ Question Bank", `${bankError ? "Count unavailable" : bankCount ?? "Loading count…"} explained questions (auto-pooled, shard-delivered)`], ["🏆 Tests", `${mockTests.length} mock tests live`]].map(([t, d]) => <div key={t} className="rounded-2xl bg-[#FEF3C7]/70 p-4"><p className="font-black text-[var(--color-cocoa)]">{t}</p><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>)}
           </div>
           <ul className="mt-4 list-disc space-y-1.5 pl-5 font-medium">
             <li>Rich lesson editor (EN/বাংলা/हिन्दी tabs), question bulk-import (CSV) and PYQ manager arrive with Supabase tables — no content will need re-entry.</li>

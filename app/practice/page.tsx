@@ -151,7 +151,7 @@ export default function PracticePage() {
         </div>}
 
         {loadErr && (
-          <div className="card-gold mt-5 p-5 text-center"><span className="text-4xl">📶</span><p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Questions could not load.</strong> Check your connection and try again. Offline availability depends on what your device has cached.</p><button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry</button></div>
+          <div className="card-gold mt-5 p-5 text-center"><span className="text-4xl">📶</span><p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Questions could not load.</strong> Check your connection and retry. This question bank requires successful requests; offline availability is not guaranteed.</p><button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry</button></div>
         )}
 
         {!topicSet && pyqOnly && !loading && filtered.length === 0 && (

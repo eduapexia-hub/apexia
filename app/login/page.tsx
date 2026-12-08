@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
@@ -11,6 +11,8 @@ export default function LoginPage() {
   const router = useRouter();
   const [form, setForm] = useState<Profile>({ name: "", targetExam: "wb-police-constable", qualification: "Madhyamik", lang: "en" });
   const [email, setEmail] = useState(""); const [msg, setMsg] = useState("");
+  const [emailBusy, setEmailBusy] = useState(false);
+  const emailSubmitting = useRef(false);
   const supabaseReady = true; // Supabase project is live; publishable key ships in the client bundle by design (RLS secures data)
 
   const start = () => {
@@ -18,10 +20,27 @@ export default function LoginPage() {
     saveProfile(form); router.push("/onboarding");
   };
   const emailLogin = async () => {
+    if (emailSubmitting.current) return;
+    const address = email.trim();
+    if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(address)) {
+      setMsg("Enter a valid email address before requesting a sign-in link.");
+      return;
+    }
     const sb = getSupabase();
-    if (!sb) { setMsg("Your free account below works fully right now — connect your email anytime and nothing is ever lost."); return; }
-    const { error } = await sb.auth.signInWithOtp({ email });
-    setMsg(error ? "Something went wrong. Check the email and try again." : "✉️ Done! Check your inbox — your secure Apexia sign-in link is on its way. One tap and you're in, no password ever.");
+    if (!sb) { setMsg("Email sign-in is temporarily unavailable. Your device profile remains saved; please try again later."); return; }
+    emailSubmitting.current = true;
+    setEmailBusy(true);
+    setMsg("Requesting your secure sign-in link…");
+    try {
+      const { error } = await sb.auth.signInWithOtp({ email: address });
+      if (error) throw error;
+      setMsg("✉️ If this address can receive Apexia sign-in links, check its inbox. You can request another link if it does not arrive.");
+    } catch {
+      setMsg("Apexia could not complete the sign-in-link request. Your device profile remains saved; check the address and retry.");
+    } finally {
+      emailSubmitting.current = false;
+      setEmailBusy(false);
+    }
   };
 
   return (
@@ -33,26 +52,26 @@ export default function LoginPage() {
           <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)]">Your journey <span className="gold-text">starts here</span></h1>
           <p className="mt-2 font-medium">Create your free account in 20 seconds. No password headache, no fees — just your name and your dream exam.</p>
 
-          <label className="mt-6 block font-black text-[var(--color-cocoa)]">Your name</label>
-          <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="e.g. Priya Sharma" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
+          <label htmlFor="login-name" className="mt-6 block font-black text-[var(--color-cocoa)]">Your name</label>
+          <input id="login-name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="e.g. Priya Sharma" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
 
-          <label className="mt-4 block font-black text-[var(--color-cocoa)]">My dream exam</label>
-          <select value={form.targetExam} onChange={(e) => setForm({ ...form, targetExam: e.target.value })} className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none">
+          <label htmlFor="login-target-exam" className="mt-4 block font-black text-[var(--color-cocoa)]">My dream exam</label>
+          <select id="login-target-exam" value={form.targetExam} onChange={(e) => setForm({ ...form, targetExam: e.target.value })} className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none">
             {exams.slice(0, 20).map((e) => <option key={e.slug} value={e.slug}>{e.name}</option>)}
           </select>
 
           <label className="mt-4 block font-black text-[var(--color-cocoa)]">My qualification</label>
           <div className="mt-1.5 flex flex-wrap gap-2">
-            {["Class 8", "Madhyamik", "Higher Secondary", "Graduate", "Post Graduate"].map((q) => <button key={q} onClick={() => setForm({ ...form, qualification: q })} className={form.qualification === q ? "btn-gold !min-h-[40px] !px-3.5 !text-[.82rem]" : "btn-cream !min-h-[40px] !px-3.5 !text-[.82rem]"}>{q}</button>)}
+            {["Class 8", "Madhyamik", "Higher Secondary", "Graduate", "Post Graduate"].map((q) => <button type="button" key={q} onClick={() => setForm({ ...form, qualification: q })} className={form.qualification === q ? "btn-gold !min-h-[40px] !px-3.5 !text-[.82rem]" : "btn-cream !min-h-[40px] !px-3.5 !text-[.82rem]"}>{q}</button>)}
           </div>
 
           <label className="mt-4 block font-black text-[var(--color-cocoa)]">I learn best in</label>
           <div className="mt-1.5 flex gap-2">
-            {([["en", "English"], ["bn", "বাংলা"], ["hi", "हिन्दी"]] as const).map(([v, l]) => <button key={v} onClick={() => setForm({ ...form, lang: v })} className={form.lang === v ? "btn-gold !min-h-[40px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[40px] !px-4 !text-[.85rem]"}>{l}</button>)}
+            {([["en", "English"], ["bn", "বাংলা"], ["hi", "हिन्दी"]] as const).map(([v, l]) => <button type="button" key={v} onClick={() => setForm({ ...form, lang: v })} className={form.lang === v ? "btn-gold !min-h-[40px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[40px] !px-4 !text-[.85rem]"}>{l}</button>)}
           </div>
 
-          {msg && <p className="mt-4 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]">{msg}</p>}
-          <button onClick={start} className="btn-gold mt-6 w-full !text-lg">🚀 Create My Free Account</button>
+          {msg && <p id="login-status" className="mt-4 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]" role="status" aria-live="polite" aria-atomic="true">{msg}</p>}
+          <button type="button" onClick={start} className="btn-gold mt-6 w-full !text-lg">🚀 Create My Free Account</button>
           <p className="mt-3 text-center text-[.8rem] font-medium text-[var(--color-toffee)]">Free forever for 80–90% of Apexia. Your data stays on your device until you connect an email.</p>
         </div>
 
@@ -79,8 +98,9 @@ export default function LoginPage() {
           </div>
           <p className="mt-3.5 rounded-xl bg-[#FEF3C7] px-3.5 py-2 text-center text-[.84rem] font-black text-[var(--color-copper)]">Serious aspirants keep their Apexia ID on — one link, lifetime of preparation. 🌟</p>
           <div className="mt-4 flex gap-2">
-            <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
-            <button onClick={emailLogin} className="btn-gold shrink-0 !min-h-[44px]">Send My Link ✨</button>
+            <label htmlFor="login-email" className="sr-only">Email address</label>
+            <input id="login-email" aria-describedby="login-status" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
+            <button type="button" onClick={emailLogin} disabled={emailBusy} className="btn-gold shrink-0 !min-h-[44px]">{emailBusy ? "Sending…" : "Send My Link ✨"}</button>
           </div>
           <p className="mt-2.5 text-[.78rem] font-medium text-[var(--color-toffee)]">We respect toppers: no spam, no selling your data — only your exam, your progress, your success. {supabaseReady ? "" : "Device account above is fully working today."}</p>
         </div>

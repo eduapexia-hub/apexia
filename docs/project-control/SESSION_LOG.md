@@ -1,3 +1,24 @@
+## Senior Session 361 — B2G-8.4 continuation (2026-12-08)
+
+- Continued from Session 360; exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 remains draft/unmerged.
+- Improved PushSetup operation-specific failures/retry and duplicate POST guards; login/OwnerGate auth request states; stale live-data disclosure; strict LiveBoard reads; question-bank retry cache eviction and mock route states; admin count retry; Practice local result duplicate guard; PWA registration/update retry without forced activation.
+- Exact-head Actions push run 48125440377 and PR run 48125455507: focused-and-build jobs SUCCESS; 28/28 focused tests, TypeScript and production build PASS; 1,300 static pages and repository assertions PASS.
+- Remaining: AdminEditors nested mutation audit, native BN/HI review, browser/API/device/accessibility and performance gates. 8 npm vulnerabilities remain. No cache, DB/schema/RLS/auth configuration, secrets, billing or deployment changes.
+- B2G-8.4 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md`.
+
+## Senior Session 360 — B2G-8.4 exact-head implementation and validation (2026-12-08)
+
+- Recovered Library operating instructions, Sessions 357–359, PR #23 and current branch source; resumed on `senior/b2g84-network-status-live-region-2026-12-08`.
+- Fixed the HTML-escaped apostrophe source assertion and the nullable `DbExamExtras` render path.
+- Pinned the daily quiz's IST date key for the mounted session so retry across midnight keeps the original deterministic set.
+- Updated onboarding to distinguish device-local profile save from confirmed Supabase account sync, inspect the upsert's returned error, retain entered state and guard duplicate finish submissions.
+- Added source-contract assertions for date pinning and onboarding sync outcomes.
+- Exact tested HEAD: `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`; Actions run 48118871169 (run 56) SUCCESS; 17/17 focused tests, TypeScript, production build and 1,300 static pages PASS. Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC.
+- `npm ci` reported 8 dependency vulnerabilities (1 moderate, 7 high); separate triage required.
+- B2G-8.4 remains IN PROGRESS / NOT SEALED: nested child/form audit, stale-result labeling, PushSetup operation-specific review, native-language review and B2G-8.5/8.6 manual gates remain open. PR #23 remains draft/unmerged; no deployment or service-worker/cache change.
+- Full report: `session-reports/SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md`.
+
 ### Senior Session 355 addendum — 37-route entry and request failure pass
 
 - Enumerated all 37 Next.js route page entry files and inspected high-risk network-dependent routes.
@@ -2430,3 +2451,44 @@ Fetched nine static assets, search payloads, Life Engine sources/catalogue and e
 ## Session 356 — B2G-8.5 source precheck and manual validation packet (2026-12-08)
 
 Published the device/installability/accessibility checklist and source-level precheck report. No device/browser runtime validation was executed. Offline status live-region gap and fixed/nowrap pill responsiveness risks recorded. 8.5 remains NOT SEALED; 8.4 remains design-only. See Session 356 report.
+
+
+## Senior Session 357 — B2G-8.4 first network UX implementation (2026-12-08)
+
+- Started isolated branch `senior/b2g84-network-status-live-region-2026-12-08` from Session 356 device/accessibility precheck branch.
+- Added polite atomic status semantics and truthful browser-offline notice with wrapping/max-width in `components/PwaSetup.tsx`.
+- Removed unsupported offline-cache claim from practice retry copy.
+- Daily quiz now distinguishes fetch rejection from successful empty data and offers same-date retry; `DbResources` distinguishes unavailable fetch from empty and offers retry.
+- Added four static source-contract tests and `npm run test:b2g84-network-ux`.
+- Test/build/Actions/browser/device/accessibility/performance execution NOT RUN; no milestone seal.
+- Session report: `session-reports/SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md`. Contract updated with exact scope and open gates.
+- No service-worker/cache, persistence, DB/auth, secrets, billing, Cloudflare control, production or deployment changes.
+- Next: exact-head diff review and run narrow test command; then address live exam/test route error distinction, syllabus retry and remaining shared-component/form preservation audit.
+
+
+### Session 357 continuation — live routes and blueprint retries (2026-12-08)
+
+- Added distinct network request failure vs successful missing lookup states and manual same-slug retry to `app/exams/live/page.tsx` and `app/tests/live/page.tsx`.
+- Added retry on static blueprint data failure in `app/syllabus-prototype/page.tsx`; existing language, primary/target, segment and search state remain unreset.
+- Added failure/retry state to `components/BlueprintInspector.tsx`.
+- Expanded `tests/b2g84/network-ux-source.test.mjs` from four to eight static source-contract checks.
+- Tests remain NOT RUN. No build, CI, browser/device, accessibility or runtime validation. B2G-8.4 in progress/not sealed.
+
+
+- Found and corrected underlying `lib/livepool.ts` swallowed-error contract: `fetchDbExam` now throws request/client failures while returning null for successful no-row; `fetchDbTests` checks test, link and question query errors and propagates them. This makes route-level missing-vs-unavailable states truthful.
+- Added a ninth source-contract assertion for this error-propagation contract. No test execution yet.
+
+
+## Senior Session 358 — B2G-8.4 remaining request-state and recovery audit (2026-12-08)
+
+Read Library ApexJobMasterGPT.md and live PR #23 relay/control records; verified branch and exact head `61901c3f4fbc3c1142cd8a2e7df59560c4bf342f`. PR #23 OPEN/DRAFT/UNMERGED, 28 commits/16 files. Cloudflare comment for exact SHA reported build in progress, not pass; combined status and Actions runs empty. Source-audited PwaSetup, practice, daily quiz, DbPublic, live exam/test, syllabus prototype, BlueprintInspector and livepool. Found remaining silent-failure cases in DbLearnLibrary, DbPyqList, LiveStrips, DbCurrentAffairs and shared livepool helper contracts; flagged static-test brittleness, date-boundary, focus/busy/accessibility and aggregate-consumer gaps. Published Session 358 report. Nine tests remain NOT RUN; no build/typecheck/browser/device/Actions/deployment. No app code changed this session. B2G-8.4 IN PROGRESS/NOT VALIDATED/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: strengthen tests, implement bounded live-section error/retry without losing existing data/input, then exact-head runtime validation.
+
+
+## Senior Session 359 — B2G-8.4 exact-revision validation and closeout gate (2026-12-08)
+
+Added `.github/workflows/b2g84-network-ux.yml` with locked dependency install, focused test, TypeScript and production build steps. Exact tested SHA `3178e68ad9be74158419083d721540b61eec22b2`; Actions run `48114157476` (pull_request): npm ci PASS; focused tests 9/9 PASS; `npx tsc --noEmit` PASS; `npm run build` IN PROGRESS at last query. Initial test run at `78b4345` found one faulty test assumption (`setPrimary(1)`); corrected it to verify existing state tuples, retry dependency and absence of setters in retry effect. Session 359 report created. Broader 8.4 blockers remain: silent live-data failures in DbPublic/LiveStrips/shared livepool, LearnJourney retry, LiveBoard fallback provenance, onboarding/push truthful status, waiting-worker/update lifecycle UX, nested form audit and manual accessibility/device checks. No app source changes this session, no merge/deploy/DB/auth/cache changes. B2G-8.4 NOT SEALED; PR #23 draft/unmerged; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Session 359 final validation addendum
+
+Workflow run `48114157476` completed SUCCESS on exact code SHA `3178e68ad9be74158419083d721540b61eec22b2`: npm ci, nine focused tests, TypeScript and full `npm run build` all PASS. Current branch HEAD `c19d0a1` is six commits ahead; comparison confirms these are documentation-only. Cloudflare PR preview for latest docs HEAD still reported BUILD IN PROGRESS at last check. No app source changed after tested SHA. B2G-8.4 remains NOT SEALED because contract implementation/manual acceptance gaps remain; PR #23 stays draft/unmerged.

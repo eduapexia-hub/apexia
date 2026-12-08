@@ -1,3 +1,28 @@
+## New report — 2026-12-08 (Session 361)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md](SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md) | Sole Senior — B2G-8.4 push/auth/live-refresh/mock-retry and lifecycle hardening | Push/auth failures and duplicate actions; stale live-data disclosure; strict LiveBoard reads; question-bank retry cache eviction; mock route/admin count states; PWA registration/update retry. 28/28 focused tests, TypeScript and production build pass at exact HEAD. B2G-8.4 remains not sealed pending AdminEditors nested mutation audit, native review and manual/runtime gates. |
+
+## New report — 2026-12-08 (Session 360)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md](SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md) | Sole Senior — B2G-8.4 request-state recovery and exact-head validation | Fixes escaped-apostrophe test and DbExamExtras null guard; pins daily quiz date across retries; distinguishes onboarding device-local save from account sync; 17/17 source-contract tests, TypeScript and production build pass at exact HEAD. B2G-8.4 remains not sealed pending nested form/state and manual validation gates. |
+
+## New reports — 2026-12-08 (Sessions 358–359)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md](SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md) | Sole Senior — B2G-8.4 exact-revision validation | Records first exact-commit CI workflow, nine focused source checks, TypeScript/build success and remaining full-contract blockers. Later branch commits supersede its 9-test count; Session 360 is current. |
+| [SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md](SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md) | Sole Senior — B2G-8.4 remaining request-state audit | Records shared component failure/empty ambiguity, helper error contracts, retry/input preservation and exact-head validation gaps that informed later implementation. |
+
+## New report — 2026-12-08 (Session 357)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md](SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md) | Sole Senior — B2G-8.4 bounded network UX implementation | Adds accessible truthful browser-offline status, removes practice cache claim, distinguishes daily quiz and owner-resource request failure from empty state, and adds retry/source-contract checks. Tests/build/Actions/browser/device/accessibility not run; 8.4 remains IN PROGRESS / NOT SEALED. |
+
 ## New report — 2026-12-08 (Session 355)
 | Report | Agent / task | Summary |
 |---|---|---|
@@ -1493,3 +1518,22 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 
 
 - [Session 356 — B2G-8.5 device/accessibility validation precheck](SESSION-2026-12-08-356-senior-B2G8-5-device-accessibility-validation-precheck.md) — source review + manual checklist; runtime/device validation not run; 8.5 not sealed.
+
+
+## New report — 2026-12-08 (Session 358)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md](SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md) | Sole Senior — B2G-8.4 remaining request-state and recovery audit | Reconciles exact PR #23 head and pending Cloudflare build; audits implemented error/retry states and livepool propagation; identifies remaining silent-failure consumers, test brittleness and midnight/input/accessibility checks. No code/runtime validation; 8.4 remains open. |
+
+
+## New report — 2026-12-08 (Session 359)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md](SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md) | Sole Senior — B2G-8.4 exact-revision validation and closeout gate | Adds a read-only GitHub Actions validation workflow; corrects a brittle syllabus retry assertion; exact-head focused tests 9/9 and TypeScript pass; production build pending; enumerates remaining live-component, lifecycle, form and manual acceptance blockers. 8.4 remains unsealed. |
+
+
+### Session 359 validation outcome update
+
+Session 359's GitHub Actions run `48114157476` subsequently completed SUCCESS: npm ci, 9/9 focused tests, TypeScript and production build passed on code SHA `3178e68ad9be74158419083d721540b61eec22b2`. Six later commits are documentation-only. Remaining 8.4 implementation and manual gates are still open.

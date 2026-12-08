@@ -80,6 +80,15 @@ export function routeTier(o: { official: boolean; notifNo?: string; hasDate: boo
   return 2;
 }
 
+/** Strict student-facing read: transport, Supabase and configuration errors must reach the caller. */
+export async function feedPublishedStrict(limit = 30): Promise<DbRow[]> {
+  const sb = getSupabase();
+  if (!sb) throw new Error("Feed service is unavailable");
+  const { data, error } = await sb.from("feed_items").select("*").eq("status", "published").order("priority_score", { ascending: false }).limit(limit);
+  if (error) throw error;
+  return (data ?? []) as DbRow[];
+}
+
 export async function feedPublished(limit = 30): Promise<DbRow[]> {
   try {
     const sb = getSupabase(); if (!sb) return [];

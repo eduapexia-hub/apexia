@@ -5,7 +5,7 @@
    stand as before. This is the read-bridge: Admin → Database → Student. */
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { dbPublished, fetchPublishedResources, type DbRow, type ResourceRow } from "@/lib/bridge";
+import { dbPublishedStrict, fetchPublishedResources, type DbRow, type ResourceRow } from "@/lib/bridge";
 import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, fetchExamHubData, type DbSubject, type DbLesson, type ExamHubData } from "@/lib/livepool";
 import { useLang, type Lang } from "@/lib/lang";
 
@@ -24,12 +24,18 @@ const S = (v: unknown, d = "") => (v === null || v === undefined ? d : String(v)
 export function DbLearnLibrary() {
   const [tree, setTree] = useState<DbSubject[]>([]);
   const [open, setOpen] = useState<string | null>(null);
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
   const lang = useLang();
-  useEffect(() => { let on = true; fetchDbLearnTree().then((t) => { if (on) setTree(t); }).catch(() => {}); return () => { on = false; }; }, []);
-  if (!tree.length) return null;
+  useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbLearnTree(true).then((t) => { if (on) setTree(t); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
   return (
     <section className="mt-12">
-      <div className="flex items-center gap-3">
+      {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published lessons could not be reached. This does not mean the lesson library is empty.</p>{tree.length > 0 && <p className="mt-1 font-semibold">Previously loaded lessons remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry lesson library"}</button></div>}
+      {busy && tree.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing published lessons; the previously loaded list remains visible until the request completes.</p>}
+      {busy && !tree.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published lessons…</p>}
+      {!tree.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional lessons have been published yet.</p>}
+      {tree.length > 0 && <><div className="flex items-center gap-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-b from-[#FFE066] to-[#F59E0B] text-xl shadow-[inset_0_1px_1px_#fff,inset_0_-2px_0_#B45309,0_6px_14px_rgba(146,64,14,.25)]">🆕</span>
         <div><h2 className="text-xl font-black text-[var(--color-cocoa)]">Fresh Lessons from Admin</h2><p className="text-[.8rem] font-bold text-[var(--color-toffee)]">Published live from the database — tap a lesson to read it here</p></div>
       </div>
@@ -66,7 +72,7 @@ export function DbLearnLibrary() {
             ))}
           </div>
         ))}
-      </div>
+      </div></>}
     </section>
   );
 }
@@ -74,11 +80,18 @@ export function DbLearnLibrary() {
 /* ---------- PYQ: verified database PYQs ---------- */
 export function DbPyqList() {
   const [rows, setRows] = useState<BankQ[]>([]);
-  useEffect(() => { let on = true; fetchDbQuestions().then((qs) => { if (on) setRows(qs.filter((q) => q.sourceType === "PYQ")); }).catch(() => {}); return () => { on = false; }; }, []);
-  if (!rows.length) return null;
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbQuestions(true).then((qs) => { if (on) setRows(qs.filter((q) => q.sourceType === "PYQ")); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
   return (
     <section className="mt-10">
-      <h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified PYQs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published questions could not be reached. This does not mean there are no verified PYQs.</p>{rows.length > 0 && <p className="mt-1 font-semibold">Previously loaded questions remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry verified PYQs"}</button></div>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing verified questions; the previously loaded list remains visible until the request completes.</p>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing current affairs; the previously loaded list remains visible until the request completes.</p>}
+      {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading verified questions…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No verified PYQs have been published here yet.</p>}
+      {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified PYQs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 space-y-3">
         {rows.map((q, i) => (
           <details key={i} className="card-gold p-5">
@@ -87,7 +100,7 @@ export function DbPyqList() {
             <p className="mt-3 rounded-xl bg-[#FEF3C7]/80 p-3 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Why:</strong> {q.why}</p>
           </details>
         ))}
-      </div>
+      </div></>}
     </section>
   );
 }
@@ -95,11 +108,17 @@ export function DbPyqList() {
 /* ---------- Tests: playable database mocks ---------- */
 export function DbTestsSection() {
   const [tests, setTests] = useState<MockTest[]>([]);
-  useEffect(() => { let on = true; fetchDbTests().then((t) => { if (on) setTests(t); }).catch(() => {}); return () => { on = false; }; }, []);
-  if (!tests.length) return null;
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbTests().then((t) => { if (on) setTests(t); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
   return (
     <section className="mt-10">
-      <h2 className="text-xl font-black text-[var(--color-cocoa)]">🆕 Admin Mock Tests <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published mock tests could not be reached. This does not mean there are no published tests.</p>{tests.length > 0 && <p className="mt-1 font-semibold">Previously loaded tests remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry mock tests"}</button></div>}
+      {busy && tests.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing published tests; the previously loaded list remains visible until the request completes.</p>}
+      {busy && !tests.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published mock tests…</p>}
+      {!tests.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No published admin mock tests are available yet.</p>}
+      {tests.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">🆕 Admin Mock Tests <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
         {tests.map((t) => (
           <article key={t.slug} className="card-gold flex flex-col p-6">
@@ -113,7 +132,7 @@ export function DbTestsSection() {
             <Link href={`/tests/live?slug=${encodeURIComponent(t.slug.replace(/^db-/, ""))}`} className="btn-gold mt-4 w-full">▶ Start This Test</Link>
           </article>
         ))}
-      </div>
+      </div></>}
     </section>
   );
 }
@@ -121,11 +140,16 @@ export function DbTestsSection() {
 /* ---------- Current Affairs: published database items ---------- */
 export function DbCurrentAffairs() {
   const [rows, setRows] = useState<DbRow[]>([]);
-  useEffect(() => { let on = true; dbPublished("current_affairs", { order: "ca_date", limit: 60 }).then((r) => { if (on) setRows(r.slice().reverse()); }).catch(() => {}); return () => { on = false; }; }, []);
-  if (!rows.length) return null;
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setBusy(true); setError(false); dbPublishedStrict("current_affairs", { order: "ca_date", limit: 60 }).then((r) => { if (on) setRows(r.slice().reverse()); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
   return (
     <section className="mt-8">
-      <h2 className="text-xl font-black text-[var(--color-cocoa)]">📰 Latest Current Affairs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Current affairs could not be reached. This does not mean there are no published updates.</p>{rows.length > 0 && <p className="mt-1 font-semibold">Previously loaded updates remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry current affairs"}</button></div>}
+      {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading current affairs…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No current-affairs updates have been published here yet.</p>}
+      {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">📰 Latest Current Affairs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
         {rows.map((r) => (
           <article key={S(r.id)} className="card-gold p-5">
@@ -137,7 +161,7 @@ export function DbCurrentAffairs() {
             {r.source_url && S(r.source_url) !== "DRAFT-NO-SOURCE" ? <p className="mt-3 text-[.8rem] font-bold">🔗 <a href={S(r.source_url)} target="_blank" rel="noopener noreferrer" className="underline">{S(r.source_name, "Official source")}</a></p> : null}
           </article>
         ))}
-      </div>
+      </div></>}
     </section>
   );
 }
@@ -147,10 +171,21 @@ export function DbCurrentAffairs() {
    only the sections that actually have published database content. ---------- */
 export function DbExamExtras({ slug }: { slug: string }) {
   const [hub, setHub] = useState<ExamHubData | null>(null);
-  useEffect(() => { let on = true; fetchExamHubData(slug).then((h) => { if (on) setHub(h); }).catch(() => {}); return () => { on = false; }; }, [slug]);
-  if (!hub || (!hub.notices.length && !hub.tests.length && !hub.pyqs.length)) return null;
+  const [error, setError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setBusy(true); setError(false); fetchExamHubData(slug, true).then((h) => { if (on) setHub(h); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [slug, retry]);
+  if (!hub) {
+    if (!error && !busy) return null;
+    if (error) return <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p>{hub && <p className="mt-1 font-semibold">Previously loaded exam additions remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>;
+    return <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>;
+  }
   return (
     <>
+      {error && <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p>{hub && <p className="mt-1 font-semibold">Previously loaded exam additions remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>}
+      {busy && hub && <p className="mt-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing exam additions; previously loaded information remains visible until the request completes.</p>}
+      {busy && !hub && <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>}
+      {hub && !hub.notices.length && !hub.tests.length && !hub.pyqs.length && !error && <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">No additional notices, mock tests or PYQs have been published for this exam yet.</p>}
       {hub.notices.length > 0 && (
         <section className="mt-8">
           <h2 className="text-xl font-black text-[var(--color-cocoa)]">📢 Official Updates for This Exam <span className="chip ml-1 !text-[.65rem]">VERIFIED · LIVE</span></h2>
@@ -206,10 +241,23 @@ export function DbExamExtras({ slug }: { slug: string }) {
 /* ---------- STEP 28: Owner-uploaded resources (PDFs/images from Admin) ---------- */
 export function DbResources() {
   const [rows, setRows] = useState<ResourceRow[]>([]);
-  useEffect(() => { void fetchPublishedResources().then(setRows); }, []);
-  if (!rows.length) return null;
+  const [loadError, setLoadError] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    let on = true;
+    setLoadError(false);
+    setBusy(true);
+    fetchPublishedResources().then((items) => { if (on) setRows(items); }).catch(() => { if (on) setLoadError(true); }).finally(() => { if (on) setBusy(false); });
+    return () => { on = false; };
+  }, [retry]);
+  if (loadError && !rows.length) return <section className="card-gold mt-10 p-5" role="status" aria-live="polite"><h2 className="font-black text-[var(--color-cocoa)]">Owner-uploaded resources could not be reached.</h2><p className="mt-1 font-medium">A request failed. This does not mean there are no published files. Retry to check again.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px] disabled:opacity-50">{busy ? "Retrying…" : "↻ Retry resources"}</button></section>;
+  if (!rows.length && !loadError && busy) return <p className="mt-10 text-[.85rem] font-medium" role="status" aria-live="polite">Loading owner-uploaded resources…</p>;
+  if (!rows.length && !loadError) return <p className="mt-10 text-[.82rem] font-medium text-[var(--color-toffee)]">No owner-uploaded resources are currently published.</p>;
   return (
     <section className="mt-10">
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing owner-uploaded files; previously loaded files remain visible until the request completes.</p>}
+      {loadError && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Resource refresh failed. Previously loaded files remain visible and may be out of date.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] disabled:opacity-50">{busy ? "Retrying…" : "Retry resources"}</button></div>}
       <span className="chip">📥 From Your Apexia Desk · Owner Uploads</span>
       <h2 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Notes & Files <span className="gold-text">Uploaded For You</span></h2>
       <p className="mt-2 max-w-2xl font-medium">Fresh PDFs and images added directly by the Apexia team from the Admin Desk — download and study anywhere.</p>

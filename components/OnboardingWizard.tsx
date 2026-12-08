@@ -4,7 +4,7 @@
    (category feeds the Eligibility Meter + age relaxations). Step 3: email
    alert preferences (powers the S6 Brevo lifeline). Saves locally, syncs to
    Supabase profiles when a signed-in session exists. Never blocks: Skip works. */
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { exams } from "@/lib/exams";
@@ -30,12 +30,18 @@ export default function OnboardingWizard() {
   const [digest, setDigest] = useState(existing?.emailDigest ?? true);
   const [q, setQ] = useState("");
   const [msg, setMsg] = useState("");
+  const [syncBusy, setSyncBusy] = useState(false);
+  const [finishStatus, setFinishStatus] = useState<"synced" | "local-only" | "unavailable" | null>(null);
+  const finishing = useRef(false);
 
   const shown = exams.filter((e) => !q || (e.name + " " + e.body).toLowerCase().includes(q.toLowerCase()));
   const toggle = (slug: string) => setTargets((t) => t.includes(slug) ? t.filter((x) => x !== slug) : [...t, slug]);
 
   const finish = async () => {
     if (!name.trim()) { setMsg("Please write your name — we greet you by it every day 😊"); setStep(2); return; }
+    if (finishing.current) return;
+    finishing.current = true;
+    setSyncBusy(true);
     const chosen = targets.length ? targets : ["wb-police-constable"];
     const profile: Profile = {
       name: name.trim(), targetExam: chosen[0], targets: chosen, qualification, lang,
@@ -43,30 +49,51 @@ export default function OnboardingWizard() {
     };
     saveProfile(profile);
     saveFollows(chosen);
-    // Sync to Supabase when signed in (profiles RLS: own row only). Fire-and-forget.
+    let syncStatus: "synced" | "local-only" | "unavailable" = "local-only";
     try {
       const sb = getSupabase();
       const user = (await sb?.auth.getUser())?.data.user;
       if (sb && user) {
-        // Approximate signup area from IP (city/region only — never GPS, never
-        // exact location). Best-effort: any failure simply skips it.
         let geo: { city?: string; region?: string } = {};
         try {
           const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 2500);
           const g = await (await fetch("https://ipapi.co/json/", { signal: ctl.signal })).json();
           clearTimeout(t); geo = { city: g?.city, region: g?.region };
-        } catch { /* offline/blocked — fine */ }
-        await sb.from("profiles").upsert({
+        } catch { /* optional area lookup; profile sync can continue without it */ }
+        const { error: profileSyncError } = await sb.from("profiles").upsert({
           id: user.id, name: profile.name, target_exam: profile.targetExam, target_exams: chosen,
           qualification, lang, applicant_category: category, alert_email: email.trim() || null,
           email_alerts: alerts, email_digest: digest, onboarded_at: new Date().toISOString(),
           district: district || null, signup_city: geo.city ?? null, signup_region: geo.region ?? null,
           last_seen_at: new Date().toISOString(),
         });
+        if (profileSyncError) throw profileSyncError;
+        syncStatus = "synced";
       }
-    } catch { /* local profile still saved — nothing is lost */ }
-    router.push("/dashboard");
+    } catch { syncStatus = "unavailable"; }
+    setFinishStatus(syncStatus);
+    setSyncBusy(false);
   };
+
+  if (finishStatus) {
+    return (
+      <div className="card-gold hero-glow p-6 md:p-8">
+        <section role="status" aria-live="polite">
+          <h2 className="text-2xl font-black text-[var(--color-cocoa)]">
+            {finishStatus === "synced" ? "Profile saved and synced" : "Profile saved on this device"}
+          </h2>
+          <p className="mt-3 font-medium">
+            {finishStatus === "synced"
+              ? "Your profile was saved on this device and the account sync request succeeded."
+              : finishStatus === "local-only"
+                ? "You are not signed in, so no account sync was completed. Your profile is saved on this device."
+                : "The account sync request failed. Your profile is saved on this device, but it may not be available on your other devices."}
+          </p>
+        </section>
+        <button type="button" onClick={() => router.push("/dashboard")} className="btn-gold mt-5 w-full !min-h-[48px]">Continue to dashboard</button>
+      </div>
+    );
+  }
 
   return (
     <div className="card-gold hero-glow p-6 md:p-8">
@@ -150,7 +177,7 @@ export default function OnboardingWizard() {
           <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.85rem] font-bold text-[var(--color-copper)]">🔒 No spam, ever. One-tap unsubscribe in every email. Alerts switch on fully with the Email Lifeline sprint.</p>
           <div className="mt-5 flex gap-2">
             <button onClick={() => setStep(2)} className="btn-cream !min-h-[52px] !px-5">← Back</button>
-            <button onClick={finish} className="btn-gold flex-1 !text-lg">🚀 Build My Dashboard</button>
+            <button onClick={finish} disabled={syncBusy} className="btn-gold flex-1 !text-lg disabled:opacity-50">{syncBusy ? "Saving your profile…" : "🚀 Build My Dashboard"}</button>
           </div>
         </>
       )}
