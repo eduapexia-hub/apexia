@@ -279,6 +279,9 @@ test("service-worker registration and update failures are visible and retryable 
   assert.match(pwa, /setRegistrationError\(true\)/);
   assert.match(pwa, /Retry update check/i);
   assert.match(pwa, /await reg\.update\(\)/);
+  const retryUpdate = pwa.match(/const retryUpdate = async \(\) => \{([\s\S]*?)\n  \};/);
+  assert.ok(retryUpdate);
+  assert.doesNotMatch(retryUpdate[1], /setUpdateFailed\(false\)/, "an update check alone is not proof that the worker advanced");
   assert.match(pwa, /updateRef\.current\) return/);
   assert.match(pwa, /service-worker update/);
   assert.match(pwa, /role="region" aria-label="Apexia update ready"/);
