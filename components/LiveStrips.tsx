@@ -23,6 +23,8 @@ export function DbPublishedNotices() {
   return (
     <section className="mt-8">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live notices could not be reached. This does not mean there are no published notices.</p>{rows.length > 0 && <p className="mt-1 font-semibold">Previously loaded notices remain visible and may be out of date.</p>}<button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry live notices"}</button></div>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing live notices; previously loaded notices remain visible until the request completes.</p>}
+      {busy && rows.length > 0 && <p className="mb-2 text-[.82rem] font-medium" role="status" aria-live="polite">Refreshing live exam additions; previously loaded entries remain visible until the request completes.</p>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published notices…</p>}
       {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional admin-published notices are available right now.</p>}
       {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">✅ Verified & Published by Admin <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
