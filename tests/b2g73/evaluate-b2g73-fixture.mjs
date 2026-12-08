@@ -100,6 +100,9 @@ export function evaluateB2G73Fixture(input, options = {}) {
   for (const roleLink of input.authorityRoleLinks ?? []) {
     requireReference(linkIndex,roleLink.sourceEvidenceLinkId,"ROLE_EVIDENCE_UNRESOLVED","AuthorityRoleLink",roleLink.id,diagnostics,"Authority-role claim must reference source evidence explicitly.");
   }
+  if (events.length > 0 && (input.routes ?? []).length === 0 && cycles.length === 0) {
+    for (const event of events) diagnostics.push(diagnostic("ROUTE_IDENTITY_UNRESOLVED","REVIEW_REQUIRED","RecruitmentEvent",event.id,"route","Event identity is retained, but no route is established by the supplied evidence."));
+  }
   if (detectLineageCycle(input.lineageEdges ?? [])) diagnostics.push(diagnostic("LINEAGE_CYCLE","ERROR","Lineage",null,"supersession","Cyclic lineage is rejected; no partial lineage is accepted."));
 
   const explicitCrosswalks = Array.isArray(options.explicitNamespaceCrosswalks) ? clone(options.explicitNamespaceCrosswalks) : [];
@@ -121,7 +124,8 @@ export function evaluateB2G73Fixture(input, options = {}) {
   const result = {
     contractVersion: RESULT_VERSION,
     outcome: lineageCycle || diagnostics.some(d=>d.severity==="ERROR") ? "REJECTED" : diagnostics.length ? "REVIEW_REQUIRED" : "ACCEPTED",
-    events, cycles, sourceArtifacts, sourceVersions, sourceLocators, evidenceSpans:clone(input.evidenceSpans ?? []), sourceEvidenceLinks: links,
+    events, cycles, routes:clone(input.routes ?? []), posts:clone(input.posts ?? []), authorities:clone(input.authorities ?? []),
+    sourceArtifacts, sourceVersions, sourceLocators, evidenceSpans:clone(input.evidenceSpans ?? []), sourceEvidenceLinks: links,
     authorityRoleLinks: clone(input.authorityRoleLinks ?? []),
     officialHierarchy: { schemeVersions:clone(input.schemeVersions ?? []), stages:clone(input.stages ?? []), papers:clone(input.papers ?? []), subjects:clone(input.subjects ?? []), officialItems:clone(input.officialItems ?? []) },
     namespaceCrosswalks: explicitCrosswalks, artifactIdentityCandidates,
