@@ -9,6 +9,7 @@ export default function PwaSetup() {
   const [offline, setOffline] = useState(false);
   const [updateReady, setUpdateReady] = useState(false);
   const [updateActive, setUpdateActive] = useState(false);
+  const [updateFailed, setUpdateFailed] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -17,14 +18,16 @@ export default function PwaSetup() {
     const onPrompt = (e: any) => { e.preventDefault(); setDeferred(e); };
     const onOnline = () => setOffline(false);
     const onOffline = () => setOffline(true);
-    const onControllerChange = () => { setUpdateReady(false); setUpdateActive(true); };
-    const onUpdateFound = () => {
-      if (!registration) return;
-      installing = registration.installing;
-      installing?.addEventListener("statechange", onInstallingState);
-    };
+    const onControllerChange = () => { setUpdateReady(false); setUpdateFailed(false); setUpdateActive(true); };
     const onInstallingState = () => {
       if (installing?.state === "installed" && navigator.serviceWorker.controller) setUpdateReady(true);
+      if (installing?.state === "redundant") setUpdateFailed(true);
+    };
+    const onUpdateFound = () => {
+      if (!registration) return;
+      setUpdateFailed(false);
+      installing = registration.installing;
+      installing?.addEventListener("statechange", onInstallingState);
     };
     window.addEventListener("beforeinstallprompt", onPrompt);
     window.addEventListener("online", onOnline);
@@ -76,6 +79,7 @@ export default function PwaSetup() {
           <button type="button" onClick={reloadForUpdate} style={{ marginTop: 8, background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, cursor: "pointer" }}>Reload page</button>
         </div>
       )}
+      {updateFailed && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The update could not be installed. This version remains available; you can keep working and check again later.</div>}
       {updateActive && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The updated version is now active in this tab. Refresh visible content when it is safe to do so.</div>}
       {deferred && !dismissed && (
         <div style={{ position: "fixed", bottom: 92, left: "50%", transform: "translateX(-50%)", zIndex: 9998, display: "flex", gap: 8, alignItems: "center", background: "linear-gradient(135deg,#FFE082,#FFC400)", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 999, padding: "8px 10px 8px 16px", boxShadow: "0 8px 24px rgba(180,120,0,.45)", maxWidth: "92vw" }}>
