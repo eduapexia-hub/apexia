@@ -41,6 +41,11 @@ export default function PwaSetup() {
         registration = reg;
         if (reg.waiting && navigator.serviceWorker.controller) setUpdateReady(true);
         reg.addEventListener("updatefound", onUpdateFound);
+        if (reg.installing) {
+          installing = reg.installing;
+          installing.addEventListener("statechange", onInstallingState);
+          onInstallingState();
+        }
       }).catch(() => {});
     }
     return () => {
