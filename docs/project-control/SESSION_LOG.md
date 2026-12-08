@@ -1,3 +1,15 @@
+### Senior Session 347 — B2G-8.3 initial fail-closed cache-safety implementation (2026-12-08)
+
+- Owner explicitly approved B2G-8.3 implementation under the B2G-8.2 security constraints and zero-cost/no-production boundary.
+- Recovered ApexJobMasterGPT.md, Session 346, 8.2 design, 8.1 contract, 8.0 inventory, control centre and archive.
+- Source audit found broad same-origin GET caching, unvalidated bank-shard caching, homepage fallback, unawaited cache writes, unconditional skipWaiting/client claim and broad cache deletion in the old worker.
+- Isolated branch replaces fetch/cache behaviour with a fail-closed network-only worker; deletes only the exact known legacy cache after activation; retains push notification/deep-link handlers; corrects offline banner copy.
+- Added five focused Node VM tests and `npm run test:b2g83-sw`; local isolated run: 5/5 PASS. Not browser/Android/Cache Storage runtime proof.
+- Trusted manifest authenticity/key custody and byte budgets remain OPEN; large 17,144,211-character blueprint JSON excluded. Full offline cache implementation remains NOT COMPLETE.
+- Report: `session-reports/SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md`; design record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`.
+- Branch `senior/b2g83-cache-safety-baseline-2026-12-08`; PR #20 OPEN/DRAFT/UNMERGED stacked on PR #19. No merge, deployment, Actions, build, DB/Supabase, auth/RLS, secrets or billing action.
+- Next: establish zero-cost trust root; complete exact asset/resource inventory and measured byte budgets; implement staged verified cache classes and rollback tests; browser/Android validation; keep 8.3 open until all gates pass.
+
 ### Senior Session 346 — B2G-8.2 cache integrity/privacy/security/update design (2026-12-08)
 
 - Recovered ApexJobMasterGPT.md, Session 345, 8.1 contract, B2G-7-to-9 blueprint and live PR #19.
