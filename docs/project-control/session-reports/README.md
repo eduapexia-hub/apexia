@@ -1568,3 +1568,9 @@ Session 359's GitHub Actions run `48114157476` subsequently completed SUCCESS: n
 ### Session 365 follow-up — scoped nested error state
 
 LessonsEditor subject, chapter and lesson load failures now have independent state; success clears only the matching error. Candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; run #216 focused tests (network 28/28, AdminEditors 14/14) and TypeScript PASS, build/repository assertions PASS in run #216; production build and 1,300/1,300 static pages. Report addendum is in the Session 365 report above. Runtime/browser/API, native-language, durable cleanup, device/accessibility and performance acceptance remain open.
+
+## New report — 2026-12-09 (Session 367)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md](SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md) | Sole Senior — B2G-8.4 TestsEditor attached-question request ordering | Separates attached-question errors from editor-list errors and prevents stale test-question reads from overwriting a newly selected test. Adds source-contract coverage; exact-candidate Actions validation pending. Runtime/browser/API, durable cleanup, native-language and 8.5/8.6 gates remain open; 8.4 not sealed. |
