@@ -59,3 +59,51 @@ test("invalid input and unsupported policy reject deterministically", () => {
   assert.equal(evaluateB2G73Fixture(null).outcome,"REJECTED");
   assert.equal(evaluateB2G73Fixture({}, {policyVersion:"future/unsupported"}).outcome,"REJECTED");
 });
+
+test("A18 equal retained hashes reconcile artifact identity only, retaining version and locator records", () => {
+  const fixture=fixtures.fixtures.find(x=>x.id==="A18");
+  const out=evaluateB2G73Fixture(fixture.input);
+  assert.equal(out.artifactIdentityCandidates.length,1);
+  assert.equal(out.artifactIdentityCandidates[0].sourceVersionIds.length,2);
+  assert.equal(out.artifactIdentityCandidates[0].disposition,"RECONCILE_ARTIFACT_IDENTITY_ONLY_PRESERVE_VERSIONS_LOCATORS");
+  assert.equal(out.sourceVersions.length,fixture.input.sourceVersions.length);
+  assert.equal(out.sourceLocators.length,fixture.input.sourceLocators.length);
+  const negative=fixture.input.sourceStates.find(x=>x.byteIdentityStatus==="NOT_PROVEN");
+  assert.equal(negative.requiredDisposition,"DO_NOT_DEDUPLICATE");
+});
+
+test("A27 custody-only version receives no locator or span from another version", () => {
+  const fixture=fixtures.fixtures.find(x=>x.id==="A27");
+  const out=evaluateB2G73Fixture(fixture.input);
+  const custody=out.sourceVersions.find(x=>x.id==="syn-a27-version");
+  assert.equal(custody.retainedBytes,true);
+  assert.equal(out.sourceLocators.some(x=>x.sourceVersionId===custody.id),false);
+  assert.equal(out.evidenceSpans.some(x=>x.sourceVersionId===custody.id),false);
+  assert.equal(out.sourceEvidenceLinks.find(x=>x.id==="syn-a27-link").sourceVersionId,"syn-ver-syn-a27-version");
+});
+
+test("A29 rejects cyclic lineage and preserves three distinct version/locator/span identities", () => {
+  const fixture=fixtures.fixtures.find(x=>x.id==="A29");
+  const out=evaluateB2G73Fixture(fixture.input);
+  assert.equal(out.outcome,"REJECTED");
+  assert.ok(out.diagnostics.some(x=>x.code==="LINEAGE_CYCLE"));
+  assert.equal(out.sourceVersions.length,3);
+  assert.equal(out.sourceLocators.length,3);
+  assert.equal(out.evidenceSpans.length,3);
+  for(const version of out.sourceVersions){
+    assert.ok(out.sourceLocators.some(x=>x.sourceVersionId===version.id));
+    assert.ok(out.evidenceSpans.some(x=>x.sourceVersionId===version.id));
+  }
+});
+
+test("source evidence link span/version references are checked, not transferred", () => {
+  const input={
+    sourceArtifacts:[{id:"art",synthetic:true}],
+    sourceVersions:[{id:"v1",artifactId:"art",synthetic:true},{id:"v2",artifactId:"art",synthetic:true}],
+    sourceLocators:[{id:"loc-v1",sourceVersionId:"v1",synthetic:true}],
+    evidenceSpans:[{id:"span-v2",sourceVersionId:"v2",synthetic:true}],
+    sourceEvidenceLinks:[{id:"link-v1",sourceVersionId:"v1",sourceLocatorId:"loc-v1",evidenceSpanIds:["span-v2"],claimScope:"synthetic-scope",synthetic:true}]
+  };
+  const out=evaluateB2G73Fixture(input);
+  assert.ok(out.diagnostics.some(x=>x.code==="LINK_SPAN_UNRESOLVED" && x.entityId==="link-v1"));
+});
