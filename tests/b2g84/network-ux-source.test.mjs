@@ -50,13 +50,18 @@ test("live test route distinguishes fetch failure from successful missing and re
   assert.match(liveTest, /Retry this test/i);
 });
 
-test("syllabus prototype retry reuses existing selection/filter state", () => {
+test("syllabus prototype retry re-fetches without resetting selection or filters", () => {
   const syllabus = source("../../app/syllabus-prototype/page.tsx");
   assert.match(syllabus, /\[retry\]/);
   assert.match(syllabus, /Retry blueprint data/i);
-  assert.match(syllabus, /setPrimary\(1\)/);
-  assert.match(syllabus, /setLang\('en'\)/);
-  assert.match(syllabus, /setQuery\(''\)/);
+  for (const state of ["primary", "target", "segment", "lang", "query", "libraryQuery", "levelFilter"]) {
+    assert.match(syllabus, new RegExp("\\[" + state + ",\\s*set" + state[0].toUpperCase() + state.slice(1) + "\\\\]"));
+  }
+  const retryEffect = syllabus.match(/useEffect\(\(\)=>\{([\s\S]*?)\},\[retry\]\);/);
+  assert.ok(retryEffect, "retry must re-run the data-fetch effect");
+  assert.doesNotMatch(retryEffect[1], /set(?:Primary|Target|Segment|Lang|Query|LibraryQuery|LevelFilter)\s*\(/,
+    "the retry effect must not reset the user's selections or filters");
+  assert.match(syllabus, /onClick=\{\(\)=>setRetry\(n=>n\+1\)\}/);
 });
 
 test("blueprint inspector exposes retry for failed static data request", () => {
