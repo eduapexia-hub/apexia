@@ -1,3 +1,11 @@
+## Senior Session 366 — B2G-8.4 nested editor retry-order update (2026-12-09)
+
+- **Source defect remediated:** manual chapter/lesson retry requests now share generation guards with selection effects, check captured subject/chapter IDs after awaits, and are invalidated by effect cleanup/unmount.
+- **Automated gate PASS at exact code/test SHA** `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`; Actions run `48146684143` SUCCESS: network UX 28/28, AdminEditors 15/15, TypeScript, production build, 1,300/1,300 pages and repository assertions PASS.
+- **Still OPEN:** rendered delayed-response React/browser validation; safe non-production API fault injection; durable orphan-storage cleanup/recovery; native Bengali/Hindi review; browser offline/reconnect and service-worker update/multi-tab validation; B2G-8.5 Android/browser/installability/accessibility; B2G-8.6 performance/regression.
+- Dependency install reports 8 vulnerabilities (1 moderate, 7 high); no uncontrolled dependency upgrades. No production DB/schema/RLS/auth/secrets/billing/deployment/merge actions.
+- B2G-8.4 remains IN PROGRESS / NOT SEALED; PR #24 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 364 — B2G-8.4 AdminEditors initial-load correction (2026-12-09)
 
 - Five editor empty-state conditions were missing their initial `loaded` gate. The UI could transiently announce no rows before its first request completed. Corrected all five; verified seven total `EmptyNotice` conditions now require `loaded` or selected-chapter `lessonsLoaded`.
