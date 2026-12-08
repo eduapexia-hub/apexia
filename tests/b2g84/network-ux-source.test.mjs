@@ -160,3 +160,12 @@ test("onboarding separates device-local profile save from confirmed account sync
   assert.match(wizard, /disabled=\{syncBusy\}/);
   assert.match(wizard, /finishing\.current/);
 });
+
+test("daily quiz keeps its original IST date key for retries across midnight", () => {
+  const daily = source("../../app/daily-quiz/page.tsx");
+  assert.match(daily, /const \[dailyDate\] = useState\(\(\) =>/);
+  assert.match(daily, /seededPick\(dayKey, 10, sampler\)/);
+  const retryEffect = daily.match(/useEffect\(\(\) => \{([\s\S]*?)\}, \[retry\]\);/);
+  assert.ok(retryEffect, "retry must re-fetch the sampler");
+  assert.doesNotMatch(retryEffect[1], /new Date\(|dayKey\s*=/, "retry must not recalculate the date key");
+});
