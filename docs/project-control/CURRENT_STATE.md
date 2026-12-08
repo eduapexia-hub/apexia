@@ -1,3 +1,11 @@
+## Senior Session 341 — B2G-7.3 owner-reviewed qualified seal (2026-12-08)
+
+**B2G-7.3: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** The owner explicitly stated they had personally reviewed the work, found it satisfactory and approved proceeding without a second reviewer. This is an owner-approved exception: independent human review is **WAIVED BY OWNER — NOT PERFORMED**; PR #18 review endpoints remain zero reviews / zero threads. No independent review is claimed.
+
+Accepted technical evidence remains pinned to tested code/workflow SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`, Actions run `48022165810`: 97/97 per-case, 12/12 global, H0–H6 PASS with H6 scope qualification, 74/74 tests and 5/5 legacy CSV parity. Session 340 checkpoint was `644a1e2b85ae4f0365426c9f949164da35e98c24`; ten intervening commits to that checkpoint were documentation/control-only. See Session 341 report.
+
+**B2G-8: GATE RELEASED FOR ITS OWN CONTROLLED ENTRY/PLANNING ONLY.** Recover its plan, entry criteria and dependencies before selecting work. No B2G-8 implementation, production adoption, schema freeze, canonical data, DB/Supabase, consumer switch, deployment, billing, PR merge or M5 acceptance is authorized by this qualified seal. **B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED.**
+
 ## Senior Session 340 — final B2G-7.3 independent-review handoff (2026-12-08)
 
 All executable semantic and harness gates pass: A01–A30 97/97, GLOBAL-01–12 12/12, H0–H6 PASS with H6 scope qualification. Exact tested code/workflow SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810`, 74/74 tests, 5/5 static CSV parity, Docker `--network=none` execution with only loopback and zero routes. Legacy JSON/CSV baseline unchanged. Final independent human review packet: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`. Session 340 handoff report: `session-reports/SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md`. PR #18 review endpoints: zero reviews, zero threads; OPEN/DRAFT/UNMERGED. Independent natural-person review and owner acceptance are the only remaining formal acceptance gates. B2G-7.3 NOT SEALED; B2-F G-11 DEFERRED; B2G-8 GATED; M5 NOT ACCEPTED. No production actions.
