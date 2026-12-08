@@ -1,3 +1,12 @@
+### Senior Session 346 — B2G-8.2 cache integrity/privacy/security/update design (2026-12-08)
+
+- Recovered ApexJobMasterGPT.md, Session 345, 8.1 contract, B2G-7-to-9 blueprint and live PR #19.
+- Verified PR #19 OPEN/DRAFT/UNMERGED; starting branch `senior/b2g80-close-b2g81-entry-2026-12-08`, SHA `6308b79556b34fb163b328d7fdd9f9142d64bc85`.
+- Added B2G-8.2 design: explicit allowlists, privacy exclusions, trusted-manifest/digest validation, staged snapshot commit, quota/eviction, multi-tab activation/rollback and failure matrix.
+- Design only. No app/worker/manifest/UI/server/auth/DB/Supabase/push/Actions/runtime/device/deployment/billing action. No tests claimed.
+- B2G-8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS; 8.3 implementation requires separate explicit owner approval.
+- Report: `session-reports/SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md`.
+
 ### Senior Session 340 — final B2G-7.3 independent-review handoff (2026-12-08)
 
 - Consolidated all test gate results: 97/97 per-case, 12/12 global, H0–H6 PASS with H6 scope qualification, 74/74 Actions tests and 5/5 legacy CSV parity.
