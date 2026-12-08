@@ -78,7 +78,7 @@ test("resource deletion checks storage cleanup before deleting its database row"
 
 test("all seven editors distinguish unavailable lists from genuine empty results", () => {
   assert.equal(editors.split('const [loadError, setLoadError] = useState("");').length - 1, 6);
-  assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 6);
+  assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 5, "five editors use the single-list error; TestsEditor combines its list and attached-question errors below");
   assert.ok(editors.includes('message={[subjectLoadError, chapterLoadError, lessonLoadError].filter(Boolean).join(" ")}'));
   assert.equal((editors.match(/<EmptyNotice empty=/g) ?? []).length, 7);
   assert.equal(editors.split('const [loaded, setLoaded] = useState(false);').length - 1, 7);
