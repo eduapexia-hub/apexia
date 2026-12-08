@@ -65,3 +65,14 @@ A follow-up review confirmed the LessonsEditor still used one shared `loadError`
 - Exact-head Actions run `48140954188` on `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f` was queued at this addendum's preparation; verify before claiming CI success.
 
 The prior cross-list error coupling is therefore corrected at source, but runtime delayed-response behavior is still unproven. Do not treat static source-contract assertions as browser/component integration evidence.
+
+
+## Session 365 follow-up — cross-list error isolation and revalidation
+
+The shared LessonsEditor error-state coupling identified above has now been corrected at source. Subject, chapter and lesson requests each have independent error state; successful reads clear only the matching list's error; the retry banner presents all outstanding list errors; and the lesson empty-state depends only on the lesson request's error.
+
+The first validation attempt after this change, run #213 (`48140954188`), failed two older source-contract assertions because they still assumed a single shared load-error state. The new isolation assertion itself passed. The assertions were updated to reflect the three independent states. Corrected candidate code/test SHA: `0a82ec09719361ab84923d6c28d5f460b580704b`; Actions run #216 (`48141169333`) has network UX 28/28, AdminEditors 14/14 and TypeScript PASS; production build/repository assertions were still running at this addendum's preparation. Do not call the latest candidate fully validated until the final build step completes successfully.
+
+Updated exact files: `components/AdminEditors.tsx` and `tests/b2g84/admin-editors-safety.test.mjs`. Latest branch/PR head may be later because documentation commits follow the tested code SHA. PR #24 remains open/draft/unmerged.
+
+The cross-list error-coupling source defect is no longer an open source blocker, but runtime delayed-response testing remains unperformed. Browser/API fault injection, native Bengali/Hindi review, durable resource-cleanup recovery, B2G-8.5 physical-device/accessibility and B2G-8.6 performance gates remain open.
