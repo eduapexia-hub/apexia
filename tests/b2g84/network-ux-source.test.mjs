@@ -199,3 +199,22 @@ test("login email-link request preserves local profile and exposes busy, failure
   assert.match(login, /htmlFor="login-email"/);
   assert.match(login, /type="button"/);
 });
+
+test("live refresh failures are strict and retained data is explicitly labelled stale", () => {
+  const board = source("../../components/LiveBoard.tsx");
+  assert.match(board, /dbPublishedStrict\("notifications_posts"/);
+  assert.match(board, /feedPublishedStrict\(30\)/);
+  assert.match(board, /Previously loaded live items remain visible and may be out of date/i);
+  assert.match(board, /if \(dbItems === null\) setDbItems\(\[\]\)/);
+  const feed = source("../../lib/feed.ts");
+  assert.match(feed, /export async function feedPublishedStrict/);
+  assert.match(feed, /if \(!sb\) throw new Error/);
+  assert.match(feed, /if \(error\) throw error/);
+  const db = source("../../components/DbPublic.tsx");
+  for (const label of ["Previously loaded lessons", "Previously loaded questions", "Previously loaded tests", "Previously loaded updates", "Previously loaded files"]) {
+    assert.match(db, new RegExp(label));
+  }
+  const strips = source("../../components/LiveStrips.tsx");
+  assert.match(strips, /Previously loaded notices remain visible and may be out of date/i);
+  assert.match(strips, /Previously loaded exam entries remain visible and may be out of date/i);
+});
