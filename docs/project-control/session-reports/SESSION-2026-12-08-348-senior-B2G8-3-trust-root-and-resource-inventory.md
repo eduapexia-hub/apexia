@@ -44,3 +44,8 @@ Added the Session 348 resource inventory/trust assessment and this report. Updat
 Next: continue path-level classification without enabling writes; resolve the trust boundary; measure actual transfer/device storage; then implement staged validation/recovery and browser/Android verification. Keep PR #20 open/draft/unmerged.
 
 B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED. M6 remains ineligible.
+
+
+## 9. Path-level inventory addendum
+
+Generated `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv` from the exact-head recursive Git tree. It contains all 762 public blobs with path, byte size, blob SHA, provisional bucket, disposition and reason. One blueprint row is EXCLUDED; 761 other resources are NOT_ADMITTED. This is not an allowlist and does not establish transfer/device budgets. The file was committed in a follow-on documentation commit after the main Session 348 report/control update.

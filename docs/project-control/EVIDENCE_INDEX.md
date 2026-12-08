@@ -1929,3 +1929,9 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 vectors; not executed.
 - `docs/b2g/B2G-7.3_CONSUMER_COMPATIBILITY_AND_REVERSIBLE_ADAPTER_MATRIX_SESSION315_2026-12-07.md` — bounded consumer read/write matrix and reversible adapter/rollback design.
 - Session reports 313, 314 and 315 are indexed in `docs/project-control/session-reports/README.md`.
+
+
+## Session 348 — path-level public resource inventory
+
+- `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: 762 public blobs, exact path + Git blob size + blob SHA + provisional bucket/disposition/reason. One blueprint excluded; 761 resources not admitted pending semantic review. This is not a cache allowlist and Git blob sizes are not transfer/device measurements.
+- Inventory generated from recursive Git tree at Session 348 source head `9595bdc445f60925d534dccf501c02a3e966cb0a`; follow-on documentation commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.

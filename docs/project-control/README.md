@@ -578,3 +578,8 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 - **M5:** NOT ACCEPTED. **B2-F G-11:** DEFERRED. **M6:** remains gated.
 - **Report:** [Session 345](session-reports/SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md).
 
+
+
+### Session 348 path-level inventory addendum
+
+Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: all 762 public blobs are listed with path, Git size, blob SHA and provisional disposition. One blueprint excluded; 761 others not admitted. The CSV is an inventory only, not a cache allowlist or device budget. Follow-on documentation commit: `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.

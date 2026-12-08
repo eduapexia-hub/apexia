@@ -2116,3 +2116,8 @@ Owner instruction in this session: “start off with 8.1 and seal it off complet
 **Key policy:** no Cache Storage for auth/account/admin/personal/notifications or Supabase/database/live responses; exact public allowlist only. Legal pages 7-day freshness / 30-day stale ceiling; public lesson/topic 7-day / 30-day; seed test content 24-hour / 7-day; bank manifest 12-hour refresh / 72-hour maximum offline age; immutable bank shards only under current/previous validated manifests; hashed assets retained current + one previous build. Full limits and exceptions are in the contract.
 
 B2G-8.2 may begin as design-only. B2G-8.3 implementation remains separately gated and requires explicit owner approval. No application/service-worker/manifest/UI/server/DB/auth/RLS/push code, build, tests, browser/offline/device/accessibility validation, Actions, deployment or billing action occurred.
+
+
+### Session 348 path-level inventory addendum
+
+Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: all 762 public blobs are listed with path, Git size, blob SHA and provisional disposition. One blueprint excluded; 761 others not admitted. The CSV is an inventory only, not a cache allowlist or device budget. Follow-on documentation commit: `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
