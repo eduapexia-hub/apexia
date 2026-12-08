@@ -5,8 +5,8 @@
    Skeleton shimmer prevents layout shift (performance gate, docs/07 §7). */
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { dbPublished, type DbRow } from "@/lib/bridge";
-import { feedPublished } from "@/lib/feed";
+import { dbPublishedStrict, type DbRow } from "@/lib/bridge";
+import { feedPublishedStrict } from "@/lib/feed";
 import { SYSTEM_ITEMS, daysUntil, fmtDate, sortLive, type LiveItem } from "@/lib/liveboard";
 
 function kindFromTitle(title: string, fallback: LiveItem["kind"]): LiveItem["kind"] {
@@ -96,8 +96,8 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
     setRefreshing(true);
     setUsingSessionSnapshot(false);
     Promise.all([
-      dbPublished("notifications_posts", { order: "published_date", limit: 30 }),
-      feedPublished(30),
+      dbPublishedStrict("notifications_posts", { order: "published_date", limit: 30 }),
+      feedPublishedStrict(30),
     ])
       .then(([rows, feed]) => {
         if (!on) return;
@@ -121,7 +121,7 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
         setLiveError(false);
         try { sessionStorage.setItem("apexia-liveboard", JSON.stringify({ t: Date.now(), items })); } catch {}
       })
-      .catch(() => { if (on) { setDbItems([]); setLiveError(true); } })
+      .catch(() => { if (on) { if (dbItems === null) setDbItems([]); setLiveError(true); } })
       .finally(() => { if (on) setRefreshing(false); });
     return () => { on = false; };
   }, [retry]);
@@ -159,7 +159,7 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
         </div>
       )}
       {usingSessionSnapshot && <p className="mt-3 text-[.8rem] font-medium text-[var(--color-toffee)]" role="status">Showing a short-lived copy held in this tab&apos;s session only. It is not an offline-saved copy.</p>}
-      {liveError && <div className="mt-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>The live feed could not be refreshed. The list below uses the system fallback and may not include the latest live updates.</p><button type="button" disabled={refreshing} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{refreshing ? "Retrying…" : "Retry live updates"}</button></div>}
+      {liveError && <div className="mt-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>The live feed could not be refreshed. {dbItems?.length ? "Previously loaded live items remain visible and may be out of date." : "The list below uses the system fallback and may not include the latest live updates."}</p><button type="button" disabled={refreshing} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{refreshing ? "Retrying…" : "Retry live updates"}</button></div>}
       {refreshing && dbItems !== null && <p className="mt-2 text-[.8rem] font-medium" role="status" aria-live="polite">Refreshing live updates…</p>}
       {dbItems === null ? (
         <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3" aria-hidden>
