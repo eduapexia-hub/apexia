@@ -1,3 +1,10 @@
+## New report — 2026-12-08 (Session 329)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-329-senior-B2G7-3-test-only-actions-workflow.md](SESSION-2026-12-08-329-senior-B2G7-3-test-only-actions-workflow.md) | Senior — isolated test runtime workflow | Adds read-only Node 22 Actions workflow running only the B2G-7.3 test suite. Source inspection PASS; workflow run absent, tests NOT RUN, hard network isolation and cost allowance NOT VERIFIED. |
+
+
 ## New report — 2026-12-08 (Session 328)
 
 | Report | Agent / task | Summary |
