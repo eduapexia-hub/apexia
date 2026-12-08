@@ -41,8 +41,8 @@ export default function PwaSetup() {
   return (
     <>
       {offline && (
-        <div style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 9999, background: "linear-gradient(135deg,#FFF3C4,#FFD54F)", color: "#7A4d00", border: "2px solid #E8A100", borderRadius: 999, padding: "6px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.35)" }}>
-          📴 You’re offline. Online-only pages and live updates may be unavailable.
+        <div role="status" aria-live="polite" aria-atomic="true" style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 9999, background: "linear-gradient(135deg,#FFF3C4,#FFD54F)", color: "#7A4d00", border: "2px solid #E8A100", borderRadius: 16, padding: "8px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.35)", width: "max-content", maxWidth: "92vw", whiteSpace: "normal", textAlign: "center" }}>
+          📴 Your browser reports that you’re offline. Live requests may fail; no offline content is guaranteed.
         </div>
       )}
       {deferred && !dismissed && (
