@@ -2566,3 +2566,13 @@ Session 365 follow-up: isolated LessonsEditor subject/chapter/lesson load errors
 ### Session 370 PR handoff
 
 Opened PR #25 `https://github.com/eduapexia-hub/apexia/pull/25` as OPEN/DRAFT/UNMERGED, based on the existing PR #24 branch. PR #21–#24 remain untouched and unmerged. Manual 8.5 tests remain NOT RUN.
+
+## Senior Session 371 — B2G-8.5 install-prompt responsive/accessibility remediation (2026-12-09)
+
+- Recovered ApexJobMasterGPT.md, Session 370 report/archive, Session 356 checklist and current 8.5 source/control records.
+- Corrected PWA install panel wrapping, viewport width, safe-area bottom spacing, 44px touch targets and dismiss accessible name/group.
+- Added six source-contract checks in tests/b2g85/installability-accessibility-source.test.mjs and package script test:b2g85-installability.
+- Commits: PWA source 65d6521bc0437bd34793fcd2c0564d626886912d; tests 6b76b27e890908e73f0e4146401cb4ef59a7d0c5; package registration a6a50273ab1f057da79545e7b948e42cc20e9aa2. Session report 57304350f47725f1bad8d7267f3312761ce12084; subsequent control-record commits follow.
+- Exact commit Actions lookups for push and pull_request returned no runs. New tests, typecheck/build, rendered browser, Android, screen-reader, contrast and zoom checks are NOT RUN.
+- PR #25 remains OPEN/DRAFT/UNMERGED; PR #24 remains OPEN/DRAFT/UNMERGED. No production/deployment/DB/auth/secrets/billing/merge change; service worker remains network-only.
+- Next: fetch-back and diff review; obtain exact-head CI execution; execute Session 356 manual matrix with named device/browser and evidence. B2G-8.5 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
