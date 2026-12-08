@@ -1,3 +1,11 @@
+## B2G-8.3 — Session 348 update (2026-12-08)
+
+- **Independent trust anchor — OPEN / SECURITY CRITICAL.** Same-origin manifest+digest and a key embedded only in a replaceable same-origin worker cannot defend against compromised-origin/deployment substitution. No key was created. Keep cache writes disabled pending accepted threat boundary or independently anchored verifier.
+- **Path eligibility — OPEN.** 762 public blobs / 22,218,709 Git bytes; static location does not establish semantic eligibility. No path allowlist.
+- **Transfer/device budgets — OPEN.** Git blob sizes are not HTTP transfer, decoded size or Cache Storage quota.
+- **Cache pipeline/runtime — OPEN.** Worker remains network-only; staging, commit, quota recovery and browser/Android validation not implemented/run.
+- See Session 348 assessment and report.
+
 ## B2G-8.3 — Session 347 remaining implementation blockers (2026-12-08)
 
 - **Trusted release-manifest authenticity/key custody — OPEN.** No approved signing-key custody, release-signing workflow or independent trust root exists. A manifest and digest served from the same compromised origin do not independently authenticate one another. No key was generated or stored. Required: define a zero-cost trust root and explicit compromise limitations before enabling resource caching.

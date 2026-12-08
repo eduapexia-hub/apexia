@@ -1,3 +1,19 @@
+## Senior Session 348 — B2G-8.3 trust-root and inventory checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-head public-tree inventory | PASS — METADATA ONLY | 762 public blobs / 22,218,709 Git bytes; not transfer/device measurements |
+| Worker/manifest/PWA reconciliation | PASS — SOURCE ONLY | Exact PR-head blobs; worker network-only |
+| Trust-root compromise boundary | PARTIAL / OPEN | Same-origin trust limitations documented; independent verifier unresolved |
+| Path-level cache allowlist | OPEN | No paths admitted |
+| Transfer/decoded sizes and device budgets | OPEN | Not measured |
+| Cache validation/staging/rollback | NOT IMPLEMENTED | No cache writes |
+| Browser/Android offline/update validation | NOT RUN | No runtime tests |
+| Independent human review | NOT PERFORMED | 0 PR reviews / 0 inline comments |
+| B2G-8.3 overall | **IN PROGRESS / NOT SEALED** | Fail-closed interlock only |
+
+No code/runtime/cache writes, build, Actions dispatch, DB/Supabase, auth/RLS, secrets, production deployment, merge or billing action.
+
 ## Senior Session 347 — B2G-8.3 implementation checkpoint (2026-12-08)
 
 | Gate | Status | Evidence / qualification |

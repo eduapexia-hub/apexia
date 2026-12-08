@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 348)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-348-senior-B2G8-3-trust-root-and-resource-inventory.md](SESSION-2026-12-08-348-senior-B2G8-3-trust-root-and-resource-inventory.md) | Sole Senior — B2G-8.3 trust-root and exact-head resource inventory | 762 public files / 22,218,709 Git blob bytes inventoried; same-origin trust limitations documented; cache writes remain disabled; no allowlist or numeric device budget. |
+
 ## New report — 2026-12-08 (Session 347)
 
 | Report | Agent / task | Summary |

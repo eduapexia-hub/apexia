@@ -1,3 +1,7 @@
+## Current checkpoint — Senior Session 348 (2026-12-08)
+
+B2G-8.3 remains **IN PROGRESS / NOT SEALED**. Session 348 inventoried 762 public files / 22,218,709 Git blob bytes and documented the same-origin trust limitation. No resource path or numeric budget is approved; worker remains network-only. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_AND_TRUST_ROOT_ASSESSMENT_SESSION348_2026-12-08.md` and Session 348 report. PR #20 OPEN/DRAFT/UNMERGED; 0 reviews; exact-head Cloudflare check IN_PROGRESS at retrieval. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Current checkpoint — Senior Session 347 (2026-12-08)
 
 B2G-8.3 implementation is **IN PROGRESS — FAIL-CLOSED SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED**. Owner explicitly approved implementation. The prior broad same-origin fetch/cache worker was replaced with a network-only worker that deletes only the exact known legacy cache after activation, retains push notifications and removes the unsupported saved-pages/lessons offline claim. Five focused Node VM tests pass; no browser/Android runtime proof exists.

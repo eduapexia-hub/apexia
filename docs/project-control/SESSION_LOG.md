@@ -1,3 +1,11 @@
+### Senior Session 348 — B2G-8.3 trust-root and resource inventory (2026-12-08)
+
+- Read full Library `ApexJobMasterGPT.md`; recovered Session 347 report, archive and control records at PR head.
+- PR #20 OPEN/DRAFT/UNMERGED at `9595bdc445f60925d534dccf501c02a3e966cb0a`; 0 reviews/comments. Exact-head Cloudflare check IN_PROGRESS; earlier successful preview comment refers to `2c003d4692d11b13bd2e963589833ee60984e2a4`.
+- Exact-head public tree: 762 blobs / 22,218,709 Git bytes; `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint excluded. No path allowlist or numeric budget.
+- Same-origin trust limitation documented; no key created; worker remains network-only. No tests/build/Actions/runtime/DB/auth/production/billing action.
+- Report and assessment paths recorded in Session 348 artifacts.
+
 ### Senior Session 347 — B2G-8.3 initial fail-closed cache-safety implementation (2026-12-08)
 
 - Owner explicitly approved B2G-8.3 implementation under the B2G-8.2 security constraints and zero-cost/no-production boundary.

@@ -1,3 +1,7 @@
+## Senior Session 348 — B2G-8.3 trust-root and resource inventory (2026-12-08)
+
+B2G-8.3 remains IN PROGRESS / NOT SEALED. Exact-head tree: 762 public blobs / 22,218,709 Git bytes; `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. These are repository bytes, not transfer/device measurements. No cache path allowlist or numeric budget is approved. Same-origin digests or a key in a replaceable same-origin worker cannot protect against compromised-origin/deployment substitution. No key created; keep worker network-only. PR #20 head `9595bdc445f60925d534dccf501c02a3e966cb0a`, 0 reviews/comments; Cloudflare exact-head check IN_PROGRESS when queried. See Session 348 report and assessment. No test/build/Actions/runtime/DB/auth/production/billing action.
+
 ## Senior Session 347 — B2G-8.3 initial fail-closed cache-safety implementation (2026-12-08)
 
 **B2G-8.3 is IN PROGRESS — FAIL-CLOSED SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED.** Owner explicitly approved B2G-8.3 implementation in Session 347. The isolated branch replaces the broad same-origin service-worker cache with a network-only worker, removes only the exact known legacy cache after activation, preserves push notification delivery, and corrects the offline banner so it no longer promises saved pages/lessons. Five focused Node VM tests pass (5/5) on fetched-back source copies. This is not browser/Android or deployed runtime evidence.

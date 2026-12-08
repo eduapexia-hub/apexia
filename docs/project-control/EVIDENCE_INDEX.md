@@ -1,3 +1,10 @@
+## Session 348 — B2G-8.3 resource inventory and trust assessment
+
+- Exact head `9595bdc445f60925d534dccf501c02a3e966cb0a`; tree `truncated=false`; 762 public blobs / 22,218,709 Git bytes. `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. Git bytes are not transfer/device measurements.
+- Exact source blobs: worker `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`; manifest `9a63db483080c9d694cb0fab09864cd8628d803f`; PWA setup `e04fa127e780cb94740d0310e5c07cb5284d2ecd`; package `46d733feb88e5d53158d88c97611aca9ea877d91`.
+- PR #20 0 reviews / 0 inline comments; exact-head Cloudflare check IN_PROGRESS at query time.
+- Assessment `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_AND_TRUST_ROOT_ASSESSMENT_SESSION348_2026-12-08.md`; report Session 348.
+
 ## Session 347 — B2G-8.3 fail-closed cache-safety implementation
 
 - Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`.
