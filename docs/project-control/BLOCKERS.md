@@ -1,3 +1,13 @@
+## B2G-8.4 — Session 355 design baseline and remaining blockers (2026-12-08)
+
+- **Design contract:** COMPLETE WITH QUALIFICATIONS — source inventory and UX state/copy/accessibility/test design only. No UI implementation or runtime proof.
+- **Connectivity truth:** navigator.onLine is a hint, not proof the origin/API/Supabase is reachable; request-level failure handling and retry behavior require route/component inventory.
+- **Accessibility:** current PwaSetup offline notice has no explicit role=status/aria-live/aria-atomic; keyboard/screen-reader/zoom/reduced-motion validation remains open.
+- **Lifecycle:** updatefound/waiting/controllerchange/update-ready/activation failure/multi-tab/rollback UX is not implemented or validated.
+- **Cache boundary:** partial/expired/corrupt/quota/stale/saved states are NOT APPLICABLE / NOT IMPLEMENTED while B2G-8.3 worker remains network-only. Do not claim cached offline availability.
+- **Remaining 8.4:** route-level loading/error/empty/retry/input-preservation inventory; approved EN/BN/HI copy; implementation and deterministic tests.
+- **Downstream:** 8.5 device/installability/accessibility; 8.6 performance/regression/qualified close. B2G-8 not sealed.
+
 ## B2G-8.3 — Session 354 disposition (2026-12-08)
 
 - **Safety interlock / containment:** CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED in Session 353. The network-only worker prevents new service-worker cache reads/writes; this is containment, not offline delivery.
