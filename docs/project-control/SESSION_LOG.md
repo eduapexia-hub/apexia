@@ -1,3 +1,11 @@
+### Senior Session 334 — B2G-7.3 semantic oracle A01–A08 (2026-12-08)
+
+- Implemented and executed 24/97 one-to-one per-case predicates for A01–A08; updated the coverage matrix only for these passing IDs.
+- Added route/post/authority result preservation and fail-closed A07 unresolved-route diagnostic; workflow now executes every isolated test file.
+- Exact tested SHA `433c1209d2455e51afc8fe4bca813fdd95866161`; Actions run `48015140692` SUCCESS; 23 authored Node test cases across both test files.
+- 73/97 predicates, 12 global invariants, H3–H6 and exact-HEAD human independent review remain open. No 7.3 seal.
+- Report: `session-reports/SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md`.
+
 ### Senior Session 333 — B2G-7.3 oracle/fixture reconciliation and CI guard (2026-12-08)
 
 - Reconciled A05-E01 to count four cycle-targeted evidence links (the fixture's fifth link is event-identity evidence); reconciled A24-E01 to count event issuer plus four explicit role links as five role capacities.
