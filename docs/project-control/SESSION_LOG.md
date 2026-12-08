@@ -1,3 +1,10 @@
+### Senior Session 332 — B2G-7.3 runtime failure correction and first green CI (2026-12-08)
+
+- Recovered the actual isolated workflow and inspected its failed run. Initial run 47996196869 failed 3/12: optional legacyRelations absent-vs-empty assertion, A29 fixture lineage endpoint format mismatch, and missing cross-Version span binding validation.
+- Corrected adapter and tests. Final exact code SHA: `c171d43266f1bc982dfba429c73e0e3c71e31ef0`; Actions push run 47998336224: 12/12 PASS, 0 fail, Node 22.23.5.
+- Green result is limited to the 12 existing harness tests. The 97 case-specific oracle predicates and 12 global invariants remain incomplete; H3 semantic coverage, H4 parity, H5 rollback, H6 disposable-root/hash/cleanup/network isolation and exact-HEAD human independent review remain open.
+- Report: `session-reports/SESSION-2026-12-08-332-senior-B2G7-3-runtime-corrections-and-green-ci.md`. Report commit: `b0cd30bbb5fc17d9c59410ac41e158130fac522e`. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ### Senior Session 331 — fixture preservation and oracle integrity tests (2026-12-08)
 
 - Expanded the 12-case authored Node suite to check preserved source Artifact/Version/Locator/Span, source evidence and role links, official hierarchy, legacy rows/relations, all 30 synthetic fixture IDs/dispositions, and all 97 unique oracle assertion IDs.
