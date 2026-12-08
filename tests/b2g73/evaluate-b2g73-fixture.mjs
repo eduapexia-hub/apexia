@@ -81,7 +81,17 @@ export function evaluateB2G73Fixture(input, options = {}) {
   for (const link of links) {
     requireReference(versionIndex,link.sourceVersionId,"LINK_VERSION_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link source version must resolve.");
     requireReference(locatorIndex,link.sourceLocatorId,"LINK_LOCATOR_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link locator must resolve.");
-    for (const spanId of link.evidenceSpanIds ?? []) requireReference(spanIndex,spanId,"LINK_SPAN_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence span must resolve to its declared version; do not transfer evidence across versions.");
+    for (const spanId of link.evidenceSpanIds ?? []) {
+      requireReference(spanIndex,spanId,"LINK_SPAN_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence span must resolve to its declared version; do not transfer evidence across versions.");
+      const span = spanIndex.get(spanId);
+      if (span && link.sourceVersionId && span.sourceVersionId !== link.sourceVersionId) {
+        diagnostics.push(diagnostic("LINK_SPAN_VERSION_MISMATCH","ERROR","SourceEvidenceLink",link.id,link.claimScope ?? null,"Evidence span belongs to a different SourceVersion; cross-version evidence transfer is prohibited."));
+      }
+    }
+    const locator = locatorIndex.get(link.sourceLocatorId);
+    if (locator && link.sourceVersionId && locator.sourceVersionId !== link.sourceVersionId) {
+      diagnostics.push(diagnostic("LINK_LOCATOR_VERSION_MISMATCH","ERROR","SourceEvidenceLink",link.id,link.claimScope ?? null,"Locator belongs to a different SourceVersion; cross-version locator transfer is prohibited."));
+    }
     if (!link.sourceVersionId && !link.sourceLocatorId) diagnostics.push(diagnostic("SOURCE_VERSION_CONFLICT","REVIEW_REQUIRED","SourceEvidenceLink",link.id,link.claimScope ?? null,"Evidence link lacks a source version or explicitly limited locator."));
     if (!Array.isArray(link.evidenceSpanIds) || link.evidenceSpanIds.length === 0) diagnostics.push(diagnostic("SOURCE_SPAN_MISSING","REVIEW_REQUIRED","SourceEvidenceLink",link.id,link.claimScope ?? null,"Claim has no linked evidence span; do not extend its claim scope."));
   }
@@ -105,13 +115,15 @@ export function evaluateB2G73Fixture(input, options = {}) {
   const artifactIdentityCandidates = [...retainedHashGroups.entries()]
     .filter(([,ids])=>ids.length>1)
     .map(([sha256,sourceVersionIds])=>({sha256,sourceVersionIds,disposition:"RECONCILE_ARTIFACT_IDENTITY_ONLY_PRESERVE_VERSIONS_LOCATORS"}));
+  const lineageCycle = detectLineageCycle(input.lineageEdges ?? []);
   const result = {
     contractVersion: RESULT_VERSION,
-    outcome: diagnostics.some(d=>d.severity==="ERROR") ? "REJECTED" : diagnostics.length ? "REVIEW_REQUIRED" : "ACCEPTED",
+    outcome: lineageCycle || diagnostics.some(d=>d.severity==="ERROR") ? "REJECTED" : diagnostics.length ? "REVIEW_REQUIRED" : "ACCEPTED",
     events, cycles, sourceArtifacts, sourceVersions, sourceLocators, evidenceSpans:clone(input.evidenceSpans ?? []), sourceEvidenceLinks: links,
     authorityRoleLinks: clone(input.authorityRoleLinks ?? []),
     officialHierarchy: { schemeVersions:clone(input.schemeVersions ?? []), stages:clone(input.stages ?? []), papers:clone(input.papers ?? []), subjects:clone(input.subjects ?? []), officialItems:clone(input.officialItems ?? []) },
     namespaceCrosswalks: explicitCrosswalks, artifactIdentityCandidates,
+    acceptedLineageEdges: lineageCycle ? [] : clone(input.lineageEdges ?? []),
     denominator: { verifiedCycleIds, excludedCandidateIds },
     legacyProjection: { familyRows:clone(input.legacyFamilyRows ?? []), legacyRelations:clone(input.legacyRelations ?? []) },
     diagnostics
