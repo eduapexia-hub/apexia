@@ -1946,3 +1946,19 @@ PR #20 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 inel
 | B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 350 report/assessment |
 
 B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; PR #20 OPEN/DRAFT/UNMERGED.
+
+
+## Senior Session 351 — B2G-8.3 asset/producer-chain gates (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Nine static asset path/role inventory | COMPLETE WITH QUALIFICATIONS | 640,803 Git bytes; no URL/hash release pin or transfer/device measurement |
+| Search index/terms and Life catalogue mapping | COMPLETE WITH QUALIFICATIONS | Generated payloads identified; generation/version/freshness trust binding open |
+| Producer chain | PARTIAL / OPEN | Build source identified; release-wide deterministic snapshot/manifest binding not proven |
+| Personal Life Engine localStorage state | NEVER CACHE | Profile/attempt/milestone data excluded from Cache Storage and cache manifest |
+| Trusted manifest/authenticity | OPEN | Same-origin trust-root weakness unresolved |
+| Transfer/device budgets and staged commit/recovery | OPEN / NOT IMPLEMENTED | No runtime evidence |
+| Browser/Android/offline/update/a11y/performance | NOT RUN | |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 351 mapping/report |
+
+PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
