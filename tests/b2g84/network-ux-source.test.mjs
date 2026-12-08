@@ -218,3 +218,21 @@ test("live refresh failures are strict and retained data is explicitly labelled 
   assert.match(strips, /Previously loaded notices remain visible and may be out of date/i);
   assert.match(strips, /Previously loaded exam entries remain visible and may be out of date/i);
 });
+
+test("mock series catalogue and question shards distinguish failures and permit real retries", () => {
+  const series = source("../../components/AutoSeries.tsx");
+  assert.match(series, /fetchBankManifest\(\)[\s\S]*\.catch\(\(\) => \{ if \(active\) setError\(true\); \}\)/);
+  assert.match(series, /Retry question-bank catalogue/i);
+  assert.match(series, /Promise\.all\(subjects\.map\(\(subject\) => fetchSubjectShard\(subject\)\)\)/);
+  assert.match(series, /setError\(true\)/);
+  assert.match(series, /Retry question-bank load/i);
+  const bank = source("../../lib/bankClient.ts");
+  assert.match(bank, /if \(manifestP === request\) manifestP = null/);
+  assert.match(bank, /if \(shardCache\.get\(subject\) === request\) shardCache\.delete\(subject\)/);
+  const auto = source("../../app/tests/auto/page.tsx");
+  assert.match(auto, /if \(error\)/);
+  assert.match(auto, /Retry question-bank load/i);
+  const index = source("../../app/tests/series/page.tsx");
+  assert.match(index, /if \(error \?\)/);
+  assert.match(index, /Retry catalogue/i);
+});
