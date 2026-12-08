@@ -1,3 +1,13 @@
+## B2G-7.3 — Session 333 oracle/fixture reconciliation and CI (2026-12-08)
+
+- **A05-E01:** clarified the count as four cycle-targeted links; the fixture has five total links because one separately supports event identity.
+- **A24-E01:** clarified five distinct role capacities as the event issuer plus four explicit AuthorityRoleLinks; no fifth synthetic edge is invented.
+- **GUARD-RUN:** Actions run `48014535889`, exact SHA `5335adb169270a68671b4bd24c311e413955c584`, final job SUCCESS; two new fixture/oracle guard tests added.
+- **LIMIT:** 14 authored harness tests are not the 97 semantic predicates. 97 per-case predicates and 12 global invariants remain incomplete.
+- H3 semantic matrix partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation not complete or not verified.
+- Exact-current-HEAD independent human review remains outstanding; PR #18 review endpoints currently show zero reviews/threads.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 332 runtime correction / first green test-only CI (2026-12-08)
 
 - **RUNTIME:** initial exact run `47996196869` exposed 3 failures / 9 passes. Corrected the optional legacyRelations comparison, A29 `from`/`to` lineage parsing, and cross-Version evidence span/locator validation.
