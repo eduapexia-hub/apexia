@@ -1,3 +1,12 @@
+## Session 361 — B2G-8.4 exact-head evidence
+
+- Exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
+- Push Actions run [48125440377](https://github.com/eduapexia-hub/apexia/actions/runs/48125440377) and PR run [48125455507](https://github.com/eduapexia-hub/apexia/actions/runs/48125455507): focused-and-build jobs SUCCESS at exact SHA.
+- 28/28 `test:b2g84-network-ux`; TypeScript no-emit PASS; production build PASS; 1,300/1,300 static pages; NUMBERS, performance, learning-topic, R18, gallery, editable-reasoning and snapshot-manifest assertions PASS.
+- 10 committed snapshot artifacts match Git blob hashes; atomicity remains `NOT_PROVEN_NON_ATOMIC`.
+- `npm ci`: 8 vulnerabilities (1 moderate, 7 high); not remediated.
+- See Session 361 report for implementation detail and unclosed manual/runtime gates.
+
 ## Session 360 — B2G-8.4 exact-head implementation and validation
 
 - Exact tested source HEAD: `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
