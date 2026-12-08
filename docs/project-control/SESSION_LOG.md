@@ -1,3 +1,13 @@
+## Senior Session 367 — B2G-8.4 attached-question request ordering (2026-12-09)
+
+- Recovered Session 366 report and project controls; continued on `senior/b2g84-admineditors-audit-2026-12-08`, PR #24.
+- Found TestsEditor attached-question reads shared list error state and lacked stale-response invalidation across test selection changes/unmount.
+- Added separate linked-question error state, generation-guarded `loadLinked(testId)`, effect cleanup invalidation, retry integration and one source-contract assertion.
+- Candidate HEAD `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; component commit `b2bb2a4523a8282d725cedb09dc5aa7e42069c92`; test commits `0f23025da8171e38d3a1ef7ba5fa46b865f80e41`, `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`.
+- No exact-candidate Actions run was returned for push or pull_request; no local npm execution available. Exact candidate validation is PENDING; do not reuse Session 366 CI result.
+- No production DB/schema/RLS/auth/secrets/billing/deployment/merge changes; worker remains network-only. PR #24 OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`.
+
 ## Senior Session 366 — B2G-8.4 nested editor retry-order remediation (2026-12-09)
 
 - Recovered `ApexJobMasterGPT.md`, Session 365 report/archive and current PR #24/control records. Starting PR head `f3c236586907355f5c8b176b6c8ca856affd14e9`.
