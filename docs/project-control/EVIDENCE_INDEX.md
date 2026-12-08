@@ -1,3 +1,12 @@
+## Session 335 — B2G-7.3 A09–A17 semantic oracle execution (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a09-a17.test.mjs`; 31/31 A09–A17 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; namespace projections, explicit lifecycle/legacy preservation, unresolved official-item source and scheme conflict diagnostics.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 55/97 per-case requirements (A01–A17) recorded as implemented/executed PASS; 42 remain incomplete.
+- GitHub Actions run `48018308706`, exact SHA `a7e7656ba9387c14a1fb0e2a630b534f6268c1ae`, final job SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md`.
+- Limit: no claim for 12 global invariants, H3–H6, independent human review or B2G-7.3 acceptance.
+
 ## Session 334 — B2G-7.3 A01–A08 semantic oracle execution (2026-12-08)
 
 - Semantic predicate suite: `tests/b2g73/semantic-oracle-a01-a08.test.mjs`; 24/24 A01–A08 assertion IDs execute and pass.
