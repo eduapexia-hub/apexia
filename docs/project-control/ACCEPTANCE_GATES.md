@@ -1,3 +1,17 @@
+## Senior Session 367 — B2G-8.4 TestsEditor attached-question lifecycle
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Attached-question read error isolation | PASS — SOURCE REVIEW | Separate linked-question error state; successful linked read cannot clear unrelated test/exam/question list error. |
+| Attached-question request ordering | PASS — SOURCE IMPLEMENTATION | Generation guard rejects stale success/error continuations; effect cleanup invalidates pending work on selected-test change/unmount. |
+| Focused regression assertion | ADDED — NOT EXECUTED | Source-contract assertion added; exact candidate Actions run not discoverable yet. |
+| TypeScript / production build / repository assertions | PENDING | Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` has not been validated by a discovered Actions run. |
+| Rendered delayed-response React/browser test | NOT RUN | Source-contract assertion is not runtime proof. |
+
+Candidate report: `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`.
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** All prior runtime, API, native-language, durable-cleanup, device/accessibility and performance blockers remain open.
+
 ## Senior Session 366 — B2G-8.4 exact-head gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
