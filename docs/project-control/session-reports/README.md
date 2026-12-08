@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 370)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-370-senior-B2G8-5-source-reconciliation-and-manual-validation-handoff.md](SESSION-2026-12-09-370-senior-B2G8-5-source-reconciliation-and-manual-validation-handoff.md) | Sole Senior — B2G-8.5 source reconciliation and manual validation handoff | Reconciles Session 356 checklist against the sealed 8.4 source: offline notice live-region semantics now present, truthful network-only copy/update UX source present; install-pill nowrap/fixed-position risks remain. All Android/browser install, offline/reconnect, storage, keyboard/screen-reader, contrast/200% zoom/reduced-motion and push tests remain NOT RUN; 8.5 not sealed. |
+
 ## New report — 2026-12-09 (Session 369)
 
 | Report | Agent / task | Summary |
