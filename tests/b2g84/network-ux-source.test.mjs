@@ -11,6 +11,17 @@ test("PWA offline notice is announced and avoids claiming offline content", () =
   assert.match(pwa, /no offline content is guaranteed/i);
 });
 
+test("PWA lifecycle UX is driven by browser-confirmed worker states without forced activation", () => {
+  const pwa = source("../../components/PwaSetup.tsx");
+  assert.match(pwa, /reg\.waiting && navigator\.serviceWorker\.controller/);
+  assert.match(pwa, /addEventListener\("updatefound"/);
+  assert.match(pwa, /addEventListener\("controllerchange"/);
+  assert.match(pwa, /installing\?\.state === "installed"/);
+  assert.match(pwa, /installing\?\.state === "redundant"/);
+  assert.match(pwa, /close other Apexia tabs/i);
+  assert.match(pwa, /window\.location\.reload\(\)/);
+  assert.doesNotMatch(pwa, /skipWaiting|clients\.claim/);
+});
 test("practice retry copy does not claim browser cache guarantees", () => {
   const practice = source("../../app/practice/page.tsx");
   assert.match(practice, /offline availability is not guaranteed/i);
