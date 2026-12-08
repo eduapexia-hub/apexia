@@ -2301,3 +2301,12 @@ Runtime delayed-response/browser/API validation, native BN/HI review, durable re
 - **B2G84-NPM-AUDIT — OPEN:** prior install reported 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrade performed.
 
 PR #24 remains OPEN / DRAFT / UNMERGED. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED. See Session 368 report.
+
+
+## B2G-8.4 — Session 369 qualified-seal disposition (2026-12-09)
+
+**B2G-8.4 is SEALED WITH QUALIFICATIONS under owner decision D-B2G-028.** The prior source-contract and exact-candidate CI blockers are resolved at final SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, Actions run `48151872322` SUCCESS (network 28/28; AdminEditors 16/16; TypeScript/build; 1,300 pages; repository assertions; snapshot manifest 10/10). This is source/build evidence only.
+
+Carry-forward items remain OPEN / NOT RUN and must not be reported as PASS: rendered React/browser delayed-response tests; non-production API fault injection; durable orphan-storage recovery (current retry is component-local); native Bengali/Hindi review; offline/reconnect/service-worker update lifecycle; B2G-8.5 device/installability/accessibility/physical-device matrix; B2G-8.6 performance/integrity/regression; npm audit triage (prior 8 vulnerabilities: 1 moderate, 7 high); independent second-person review unavailable/not performed. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview not verified complete at last check.
+
+These are visible qualifications, not silent waivers. PR #24 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED. See D-B2G-028 and Session 369 report.
