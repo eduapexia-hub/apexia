@@ -1,3 +1,12 @@
+## Senior Session 361 — B2G-8.4 continuation (2026-12-08)
+
+- Continued from Session 360; exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 remains draft/unmerged.
+- Improved PushSetup operation-specific failures/retry and duplicate POST guards; login/OwnerGate auth request states; stale live-data disclosure; strict LiveBoard reads; question-bank retry cache eviction and mock route states; admin count retry; Practice local result duplicate guard; PWA registration/update retry without forced activation.
+- Exact-head Actions push run 48125440377 and PR run 48125455507: focused-and-build jobs SUCCESS; 28/28 focused tests, TypeScript and production build PASS; 1,300 static pages and repository assertions PASS.
+- Remaining: AdminEditors nested mutation audit, native BN/HI review, browser/API/device/accessibility and performance gates. 8 npm vulnerabilities remain. No cache, DB/schema/RLS/auth configuration, secrets, billing or deployment changes.
+- B2G-8.4 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md`.
+
 ## Senior Session 360 — B2G-8.4 exact-head implementation and validation (2026-12-08)
 
 - Recovered Library operating instructions, Sessions 357–359, PR #23 and current branch source; resumed on `senior/b2g84-network-status-live-region-2026-12-08`.
