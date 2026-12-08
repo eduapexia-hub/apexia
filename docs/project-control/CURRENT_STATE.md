@@ -2130,3 +2130,11 @@ Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`
 - All artifacts were fetched back from PR-head `6d625f2a256be1ee2697342fee76946ebe15ebed`; PR #20 remained OPEN / DRAFT / UNMERGED.
 - Cloudflare Pages check for this exact head was IN_PROGRESS at the final check. No Actions workflow was dispatched and no production deployment/merge was performed.
 - This report closeout is committed as a fast-forward child of `6d625f2a256be1ee2697342fee76946ebe15ebed`; the resulting PR head is the session's final branch SHA.
+
+## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
+
+**B2G-8.3 remains IN PROGRESS / NOT SEALED.** Exact-head Session 348 public-resource inventory parsed and reconciled: 762 files / 22,218,709 Git blob bytes; 733 generated Jobs HTML, 13 public Jobs data, 9 static asset candidates, 6 control/navigation files and 1 oversized blueprint. Disposition: 761 NOT_ADMITTED, 1 EXCLUDED. Extension arithmetic and byte sum reconcile. Git blob bytes are not transfer/device measurements.
+
+Path-class review: generated pages are not blanket-cacheable; datasets need individual identity/schema/freshness/provenance validation; static assets need exact trusted build-manifest admission; control/navigation artifacts are not content-cache entries; blueprint remains excluded. **No resource is admitted; no allowlist created.** Trust-root authenticity/key custody, transfer/device budgets, validators, staged commit/rollback/quota recovery and browser/Android/a11y/performance validation remain open/not run. Network-only worker remains the safe interim.
+
+Session 349 report: `docs/project-control/session-reports/SESSION-2026-12-08-349-senior-B2G8-3-path-class-disposition.md`. Assessment: `docs/b2g/B2G-8.3_SESSION349_PATH_CLASS_DISPOSITION_2026-12-08.md`. PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No app/runtime/DB/auth/secrets/production/deployment/billing change.
