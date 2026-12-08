@@ -15,9 +15,15 @@ function ExamInner() {
   const exam = sp.get("exam") ?? "";
   const n = Math.max(1, Number(sp.get("n") ?? 1) || 1);
   const bpSubjects = EXAM_BLUEPRINTS[exam]?.parts.map(([s]) => s) ?? [];
-  const pool = useShardPool(bpSubjects.length ? bpSubjects : null);
+  const { pool, error, loading, retry } = useShardPool(bpSubjects.length ? bpSubjects : null);
   const test = useMemo(() => (!pool ? null : makeExamMock(exam, n, pool)), [exam, n, pool]);
-  if (!pool) return (<main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center font-black text-[var(--color-cocoa)]">Generating your exam paper…</main>);
+  if (error) return (
+    <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
+      <p className="font-black text-[var(--color-cocoa)]" role="alert">The question bank for this exam could not be loaded. This does not mean the exam paper is empty.</p>
+      <button type="button" onClick={retry} className="btn-gold mt-5 !min-h-[44px]">Retry exam question-bank load</button>
+    </main>
+  );
+  if (loading || !pool) return (<main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">Generating your exam paper…</main>);
   if (!test) return (
     <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
       <p className="text-4xl">🌱</p>
