@@ -2263,3 +2263,19 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED.
 | Push/deep-link and no-JS route checks | NOT RUN | Separate configured runtime and browser tests required |
 
 **B2G-8.5: IN PROGRESS / NOT SEALED.** Session 370 closes source reconciliation only. All manual/runtime items remain NOT RUN until evidence is attached. B2G-8.4 remains SEALED WITH QUALIFICATIONS under D-B2G-028; B2G-8 overall remains NOT SEALED.
+
+## Senior Session 371 — B2G-8.5 install-prompt responsive remediation (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Install prompt viewport constraint and wrapping | PASS — SOURCE CHANGE; TEST NOT RUN | `components/PwaSetup.tsx` uses constrained width, flex wrapping and normal/anywhere label wrapping. |
+| Bottom safe-area accommodation | PASS — SOURCE CHANGE; TEST NOT RUN | Bottom offset includes `env(safe-area-inset-bottom, 0px)`. |
+| Install/dismiss touch target and accessible name | PASS — SOURCE CHANGE; TEST NOT RUN | Install min-height 44px; dismiss min-width/min-height 44px and descriptive aria-label; group has accessible label. |
+| Focus-visible and reduced-motion source rules | PRESENT — SOURCE ONLY | Existing global CSS declarations are asserted by new source test; rendered focus/motion behavior NOT RUN. |
+| Six B2G-8.5 source assertions | ADDED — NOT EXECUTED | `tests/b2g85/installability-accessibility-source.test.mjs`; package script `test:b2g85-installability`. |
+| Exact-head GitHub Actions | NOT RUN / NO RUN RETURNED | Push and pull_request workflow-run lookups for package commit `a6a50273ab1f057da79545e7b948e42cc20e9aa2` returned empty. |
+| Physical Android/browser installability and standalone launch | NOT RUN | Named device/browser evidence required. |
+| Keyboard, screen reader/TalkBack, contrast, 200% zoom/reflow, landscape and safe-area rendered behavior | NOT RUN | Source changes are not rendered accessibility proof. |
+| Offline/reconnect/API fault injection, storage lifecycle, push/deep-link and no-JS routes | NOT RUN | Retain Session 356 matrix; no runtime execution claimed. |
+
+**Overall B2G-8.5: IN PROGRESS / NOT SEALED.** Session 371 is a bounded source remediation only. Exact-head test execution and all manual/device evidence remain open. PR #25 remains draft/unmerged; worker remains network-only.
