@@ -1,3 +1,10 @@
+## New report — 2026-12-08 (Session 331)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-331-senior-B2G7-3-fixture-preservation-and-oracle-integrity-tests.md](SESSION-2026-12-08-331-senior-B2G7-3-fixture-preservation-and-oracle-integrity-tests.md) | Senior — fixture preservation and oracle integrity tests | Expands test suite to preserve identity/provenance/legacy inputs across 30 fixtures and verify 97 unique oracle assertion IDs. Structural checks only; tests not run, semantic coverage remains incomplete. |
+
+
 ## New report — 2026-12-08 (Session 330)
 
 | Report | Agent / task | Summary |
