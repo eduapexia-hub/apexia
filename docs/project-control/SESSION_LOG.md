@@ -2425,3 +2425,8 @@ Fetched nine static assets, search payloads, Life Engine sources/catalogue and e
 - No app/runtime/cache/DB/auth/secret/production/deployment/billing change, tests/build/Actions/browser/device validation, or PR merge performed.
 - All Session 352 feature gates remain open; separate scope approval required before cache feature implementation. See Session 353 owner acceptance report.
 - B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Session 356 — B2G-8.5 source precheck and manual validation packet (2026-12-08)
+
+Published the device/installability/accessibility checklist and source-level precheck report. No device/browser runtime validation was executed. Offline status live-region gap and fixed/nowrap pill responsiveness risks recorded. 8.5 remains NOT SEALED; 8.4 remains design-only. See Session 356 report.

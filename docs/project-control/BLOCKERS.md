@@ -2187,3 +2187,11 @@ No cache resource is admitted. No budget or authenticity claim is made. Full B2G
 ## B2G-8.3 — Session 353 owner-approved disposition (2026-12-08)
 
 Owner accepted the qualified split closure. The safety interlock/containment baseline is CLOSED WITH QUALIFICATIONS while the worker remains network-only and Cache Storage reads/writes stay disabled. This is not offline-cache feature delivery: overall B2G-8.3 remains NOT SEALED / NOT ACCEPTED as an offline-cache milestone. All trust, manifest, allowlist, validation, budget, staged commit/quota/rollback, browser/Android, full build/CI, accessibility/performance and independent-review gates listed in Session 352 remain OPEN or NOT RUN. No cache resources admitted. Do not enable cache or claim offline readiness without separate approved implementation and evidence. See Session 353 owner acceptance report.
+
+
+## B2G-8.5 — Session 356 validation blockers
+
+- Manual Android install/launch/update, browser installability, airplane mode, reconnect, storage pressure, clear-data/reinstall, keyboard, TalkBack/screen reader, contrast, 200% zoom/reflow, reduced-motion and push/deep-link tests are NOT RUN; require supported devices/browser and evidence capture.
+- Source gap: PwaSetup offline notice lacks explicit role=status / aria-live=polite / aria-atomic=true. Fixed-position install/offline pills and nowrap install label require rendered zoom, focus, viewport and contrast validation.
+- B2G-8.4 is design-only/not implemented; 8.5 cannot validate the planned request-specific retry/recovery UX yet.
+- Do not claim installability/accessibility PASS from source/manifest presence. See Session 356 checklist/report. B2G-8.5 NOT SEALED.

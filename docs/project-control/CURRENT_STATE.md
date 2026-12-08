@@ -2182,3 +2182,8 @@ Exact assessed PR #20 head: `f058cadd025d59619d83ecdd63293be39d0552d5`; report c
 ## Senior Session 353 — Owner acceptance (2026-12-08)
 
 Owner explicitly accepts Session 352's split disposition. **B2G-8.3 safety interlock/containment baseline CLOSED WITH QUALIFICATIONS**: retain network-only worker and Cache Storage reads/writes disabled. **Offline-cache product delivery remains NOT COMPLETE; B2G-8.3 overall feature milestone remains NOT SEALED / NOT ACCEPTED as offline-cache delivery.** No cache resources admitted, cache functionality enabled, PR merged, deployment or runtime validation performed. All feature gates in Session 352 remain open. Owner acceptance record: `docs/project-control/session-reports/SESSION-2026-12-08-353-owner-acceptance-B2G8-3-qualified-safety-disposition.md`. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 356 — B2G-8.5 device/accessibility validation precheck (2026-12-08)
+
+B2G-8.5 source precheck and manual test packet published: `docs/b2g/B2G-8.5_DEVICE_INSTALLABILITY_ACCESSIBILITY_VALIDATION_SESSION356_2026-12-08.md`. Exact-source review covers PwaSetup, manifest, network-only service worker and root layout. Identified source gap: offline notice lacks explicit status live-region semantics; fixed/nowrap install pill needs keyboard/zoom/reflow/contrast checks; installability and maskable icon behavior not proven by manifest alone. Android/browser install, airplane mode, reconnect, storage, keyboard, screen reader, contrast, 200% zoom, reduced motion and push lifecycle manual tests NOT RUN. 8.5 NOT SEALED; 8.4 UX remains design-only/not implemented, so recovery UX validation is blocked. See Session 356 report.
