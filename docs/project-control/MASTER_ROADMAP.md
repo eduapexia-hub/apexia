@@ -826,3 +826,12 @@ Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currentl
 - **8.2 Cache integrity/security/update design:** NOT STARTED; depends on accepted 8.1.
 - **8.3 Reuse-first implementation:** separately gated; NOT AUTHORIZED by this inventory/draft.
 - **8.4 UX, 8.5 device/accessibility, 8.6 performance/regression/qualified closure:** NOT STARTED.
+
+## B2G-8 — Session 345 update
+
+- **8.0 Existing PWA implementation/claims inventory:** COMPLETE WITH QUALIFICATIONS — 37/37 route/page entry points source-classified; runtime/device/accessibility/cache-content validation unverified.
+- **8.1 Offline product contract/freshness semantics:** COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE. Final contract defines numeric freshness/stale maxima, checkedAt/publishedAt/version semantics, 37-route matrix, privacy exclusions, local/account boundary, offline states, cache validation requirements, update/rollback requirements and English/Bengali/Hindi copy proposals. Independent human review was not performed; native-language product review remains a release qualification.
+- **8.2 Cache integrity/security/update design:** NEXT — DESIGN ONLY. Must preserve 8.1 exclusions and freshness bounds; produce exact request allowlists, integrity/eviction design, threat model, update/rollback and test matrix.
+- **8.3 Reuse-first implementation:** NOT AUTHORIZED; separate explicit owner approval required.
+- **8.4 UX, 8.5 device/accessibility, 8.6 performance/regression/qualified closure:** NOT STARTED.
+
