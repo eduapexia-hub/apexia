@@ -103,9 +103,9 @@ test("nested subject and chapter reads ignore responses after selection changes"
   assert.equal((lessons.match(/let active = true;/g) ?? []).length, 2, "chapter and lesson effects each own a request lifecycle");
   assert.equal((lessons.match(/return \(\) => \{ active = false; chapterRequestRef\.current\+\+; \};/g) ?? []).length, 2, "chapter cleanup invalidates active reads and pending retries");
   assert.equal((lessons.match(/return \(\) => \{ active = false; lessonRequestRef\.current\+\+; \};/g) ?? []).length, 2, "lesson cleanup invalidates active reads and pending retries");
-  assert.equal((lessons.match(/if \(!active\) return;/g) ?? []).length, 3, "late success/error continuations cannot overwrite the current selection");
-  assert.match(lessons, /if \(active\) setChapterLoadError\(`Could not load chapters:/);
-  assert.match(lessons, /if \(!active\) return;[\s\S]*?setLessonLoadError\(`Could not load lessons:/);
+  assert.equal(lessons.split("if (!active || requestId !== ").length - 1, 3, "late success/error continuations cannot overwrite the current selection");
+  assert.match(lessons, /if \\(active && requestId === chapterRequestRef\\.current\\) setChapterLoadError/);
+  assert.match(lessons, /if \\(!active \\|\\| requestId !== lessonRequestRef\\.current\\) return;[\\s\\S]*?setLessonLoadError/);
 });
 
 test("nested subject, chapter and lesson failures clear only their own error state", () => {
