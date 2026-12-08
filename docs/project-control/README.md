@@ -1,3 +1,9 @@
+## Current B2G-8 checkpoint — Senior Session 342 (2026-12-08)
+
+B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed and explicitly waived the second-person review for B2G-7.3 only; independent human review is honestly recorded as **WAIVED BY OWNER — NOT PERFORMED**. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
+
+B2G-8.0 is **IN PROGRESS — FIRST-PASS REPOSITORY INVENTORY RECORDED**, not complete or sealed. Existing manifest, service worker, PWA setup and push setup were inspected. 37 Next app route/page entry files were counted. Broad same-origin runtime caching, route classification, freshness/quota handling and update lifecycle require further review. See [Session 342](session-reports/SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md). No code or production change was made.
+
 ## Current B2G-7.3 checkpoint — Senior Session 341 (2026-12-08)
 
 B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed the package and explicitly waived the second-person independent review for this sub-milestone only. Independent review is recorded honestly as **WAIVED BY OWNER — NOT PERFORMED**; PR #18 still has zero submitted reviews and zero threads. Technical evidence remains 97/97 per-case, 12/12 global, H0–H6 with H6 qualification, 74/74 tests and 5/5 static CSV parity. See [Session 341](session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md).
