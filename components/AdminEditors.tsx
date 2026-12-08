@@ -43,7 +43,7 @@ function useActionLock() {
   }, []);
   return { busy, run };
 }
-function RowItem({ title, sub, status, onEdit, onDel }: { title: string; sub?: string; status?: string; onEdit: () => void; onDel: () => void }) {
+function RowItem({ title, sub, status, onEdit, onDel }: { title: string; sub?: string; status?: string; onEdit: () => void; onDel: () => unknown | Promise<unknown> }) {
   const deleteAction = useActionLock();
   const handleDelete = () => {
     if (window.confirm(`Delete "${title}" permanently from the database?`)) void deleteAction.run(onDel);
