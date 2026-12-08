@@ -295,3 +295,15 @@ test("exam mock route distinguishes shard failure from an empty blueprint and re
   assert.match(exam, /does not mean the exam paper is empty/i);
   assert.match(exam, /Retry exam question-bank load/i);
 });
+
+test("static mock bank remains usable but discloses unavailable live question supplements", () => {
+  const series = source("../../components/AutoSeries.tsx");
+  assert.match(series, /fetchDbQuestions\(true\)/);
+  assert.match(series, /setSupplementError\(true\)/);
+  assert.match(series, /supplementError/);
+  for (const path of ["../../app/tests/auto/page.tsx", "../../app/tests/exam/page.tsx"]) {
+    const page = source(path);
+    assert.match(page, /Live admin-published questions could not be reached/i);
+    assert.match(page, /static question bank only/i);
+  }
+});
