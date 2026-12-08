@@ -171,7 +171,11 @@ export function DbExamExtras({ slug }: { slug: string }) {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); fetchExamHubData(slug, true).then((h) => { if (on) setHub(h); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [slug, retry]);
-  if (!hub && !error && !busy) return null;
+  if (!hub) {
+    if (!error && !busy) return null;
+    if (error) return <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>;
+    return <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>;
+  }
   return (
     <>
       {error && <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>}
