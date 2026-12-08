@@ -2358,3 +2358,6 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - No application, worker, manifest, UI, server header, Supabase/RLS, auth, push, DB, production, build/test, browser/offline/device/accessibility, Actions, deployment or billing change. No runtime success claim.
 - PR #19 remains OPEN / DRAFT / UNMERGED; no merge or deployment.
 
+
+
+- Session 348 publication: control/report commit `b899cad7d11be8f275e655088c38280a165f4667`; 762-row CSV commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`; final report/control addendum parent `6d625f2a256be1ee2697342fee76946ebe15ebed`. Exact-head check remained IN_PROGRESS; no production action.

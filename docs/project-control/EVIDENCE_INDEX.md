@@ -1935,3 +1935,5 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 
 - `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: 762 public blobs, exact path + Git blob size + blob SHA + provisional bucket/disposition/reason. One blueprint excluded; 761 resources not admitted pending semantic review. This is not a cache allowlist and Git blob sizes are not transfer/device measurements.
 - Inventory generated from recursive Git tree at Session 348 source head `9595bdc445f60925d534dccf501c02a3e966cb0a`; follow-on documentation commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
+
+- Session 348 publication commits: `b899cad7d11be8f275e655088c38280a165f4667` (report/control); `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25` (762-row resource CSV); `6d625f2a256be1ee2697342fee76946ebe15ebed` (report/assessment/evidence/current-state addendum). Exact-head Cloudflare check in progress at last retrieval.

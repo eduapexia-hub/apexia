@@ -2121,3 +2121,12 @@ B2G-8.2 may begin as design-only. B2G-8.3 implementation remains separately gate
 ### Session 348 path-level inventory addendum
 
 Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: all 762 public blobs are listed with path, Git size, blob SHA and provisional disposition. One blueprint excluded; 761 others not admitted. The CSV is an inventory only, not a cache allowlist or device budget. Follow-on documentation commit: `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
+
+## Session 348 publication closeout
+
+- Main Session 348 control/report commit: `b899cad7d11be8f275e655088c38280a165f4667`.
+- Exact-head 762-row public resource CSV commit: `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
+- Session 348 report/assessment/evidence/current-state addendum commit: `6d625f2a256be1ee2697342fee76946ebe15ebed`.
+- All artifacts were fetched back from PR-head `6d625f2a256be1ee2697342fee76946ebe15ebed`; PR #20 remained OPEN / DRAFT / UNMERGED.
+- Cloudflare Pages check for this exact head was IN_PROGRESS at the final check. No Actions workflow was dispatched and no production deployment/merge was performed.
+- This report closeout is committed as a fast-forward child of `6d625f2a256be1ee2697342fee76946ebe15ebed`; the resulting PR head is the session's final branch SHA.
