@@ -233,6 +233,6 @@ test("mock series catalogue and question shards distinguish failures and permit 
   assert.match(auto, /if \(error\)/);
   assert.match(auto, /Retry question-bank load/i);
   const index = source("../../app/tests/series/page.tsx");
-  assert.match(index, /if \(error \?\)/);
+  assert.match(index, /\{error \?/);
   assert.match(index, /Retry catalogue/i);
 });
