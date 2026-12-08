@@ -1,3 +1,10 @@
+## Session 340 — final independent-review handoff
+
+- Review packet: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
+- Handoff report: `session-reports/SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md`.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810`; 74/74 tests, 5/5 CSV parity, 97/97 per-case, 12/12 global, H0–H6 PASS with scope qualification.
+- PR #18 independent review endpoints currently return zero submitted reviews and zero threads; review remains outstanding.
+
 ## Session 339 — B2G-7.3 H0–H6 and H4 legacy parity evidence (2026-12-08)
 
 - Preflight: `tests/b2g73/pinned-preflight.test.mjs`; Node v22.23.5 and pinned fixture/oracle blob SHA-1 PASS.
