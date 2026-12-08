@@ -2195,3 +2195,14 @@ Owner accepted the qualified split closure. The safety interlock/containment bas
 - Source gap: PwaSetup offline notice lacks explicit role=status / aria-live=polite / aria-atomic=true. Fixed-position install/offline pills and nowrap install label require rendered zoom, focus, viewport and contrast validation.
 - B2G-8.4 is design-only/not implemented; 8.5 cannot validate the planned request-specific retry/recovery UX yet.
 - Do not claim installability/accessibility PASS from source/manifest presence. See Session 356 checklist/report. B2G-8.5 NOT SEALED.
+
+
+## B2G-8.4 — Session 358 residual UX and validation blockers (2026-12-08)
+
+- **B2G84-TESTS-NOT-EXECUTED:** Nine static source-contract tests exist but no exact-head Node execution, typecheck, lint or build result. Cloudflare is only reported IN PROGRESS; Actions/status query empty. Run narrow test in isolated runtime and capture output.
+- **B2G84-SILENT-LIVE-ERRORS:** DbLearnLibrary, DbPyqList, LiveStrips notice/exam strips, DbCurrentAffairs and some shared livepool fetchers still swallow request failures and render as empty/absent. Audit all callers and helper contracts before adding retry UX; preserve successful empty semantics and seed fallback.
+- **B2G84-TEST-ASSERTION-QUALITY:** Syllabus source test matches incidental state setter tokens rather than proving retry does not reset selection/filter state. Tighten assertions; static checks remain weaker than component/runtime tests.
+- **B2G84-DATE-AND-ACCESSIBILITY:** Daily quiz date-key/midnight behavior, retry busy state, focus handling, duplicate request protection, live-region semantics and rendered browser/screen-reader/reflow behavior not validated.
+- **B2G84-AGGREGATE-CONSUMER:** fetchExamHubData has a separate catch/null contract and is not covered by the direct live exam route error UI; review its consumers before changing shared API semantics.
+
+B2G-8.4 remains IN PROGRESS / NOT VALIDATED / NOT SEALED. Session 358 report is the current source audit. PR #23 remains OPEN/DRAFT/UNMERGED. No code/runtime validation claimed.
