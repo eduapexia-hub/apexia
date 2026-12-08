@@ -91,13 +91,27 @@ export function evaluateB2G73Fixture(input, options = {}) {
   if (detectLineageCycle(input.lineageEdges ?? [])) diagnostics.push(diagnostic("LINEAGE_CYCLE","ERROR","Lineage",null,"supersession","Cyclic lineage is rejected; no partial lineage is accepted."));
 
   const explicitCrosswalks = Array.isArray(options.explicitNamespaceCrosswalks) ? clone(options.explicitNamespaceCrosswalks) : [];
+  const sourceArtifacts = clone(input.sourceArtifacts ?? []);
+  const sourceVersions = clone(input.sourceVersions ?? []);
+  const sourceLocators = clone(input.sourceLocators ?? []);
+  const retainedHashGroups = new Map();
+  for (const version of sourceVersions) {
+    if (version.retainedBytes === true && typeof version.sha256 === "string" && /^[a-fA-F0-9]{64}$/.test(version.sha256)) {
+      const key = version.sha256.toLowerCase();
+      const group = retainedHashGroups.get(key) ?? [];
+      group.push(version.id); retainedHashGroups.set(key,group);
+    }
+  }
+  const artifactIdentityCandidates = [...retainedHashGroups.entries()]
+    .filter(([,ids])=>ids.length>1)
+    .map(([sha256,sourceVersionIds])=>({sha256,sourceVersionIds,disposition:"RECONCILE_ARTIFACT_IDENTITY_ONLY_PRESERVE_VERSIONS_LOCATORS"}));
   const result = {
     contractVersion: RESULT_VERSION,
     outcome: diagnostics.some(d=>d.severity==="ERROR") ? "REJECTED" : diagnostics.length ? "REVIEW_REQUIRED" : "ACCEPTED",
-    events, cycles, sourceEvidenceLinks: links,
+    events, cycles, sourceArtifacts, sourceVersions, sourceLocators, evidenceSpans:clone(input.evidenceSpans ?? []), sourceEvidenceLinks: links,
     authorityRoleLinks: clone(input.authorityRoleLinks ?? []),
     officialHierarchy: { schemeVersions:clone(input.schemeVersions ?? []), stages:clone(input.stages ?? []), papers:clone(input.papers ?? []), subjects:clone(input.subjects ?? []), officialItems:clone(input.officialItems ?? []) },
-    namespaceCrosswalks: explicitCrosswalks,
+    namespaceCrosswalks: explicitCrosswalks, artifactIdentityCandidates,
     denominator: { verifiedCycleIds, excludedCandidateIds },
     legacyProjection: { familyRows:clone(input.legacyFamilyRows ?? []), legacyRelations:clone(input.legacyRelations ?? []) },
     diagnostics
