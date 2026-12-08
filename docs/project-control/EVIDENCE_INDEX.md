@@ -1,3 +1,13 @@
+## Session 334 — B2G-7.3 A01–A08 semantic oracle execution (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a01-a08.test.mjs`; 24/24 A01–A08 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; explicit route/post/authority output preservation and A07 unresolved-route diagnostic.
+- Workflow: `.github/workflows/b2g73-synthetic-tests.yml`; now runs all `tests/b2g73/*.test.mjs`.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 24/97 per-case requirements recorded as implemented/executed PASS; 73 remain incomplete.
+- GitHub Actions run `48015140692`, exact SHA `433c1209d2455e51afc8fe4bca813fdd95866161`, final job SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md`.
+- Limit: no claim for 12 global invariants, H3–H6, independent human review or B2G-7.3 acceptance.
+
 ## Session 333 — B2G-7.3 oracle/fixture reconciliation and CI (2026-12-08)
 
 - Expected-output oracle: `docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json`; A05-E01 and A24-E01 wording clarified; original 97 assertion IDs retained.
