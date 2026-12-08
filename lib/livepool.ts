@@ -39,17 +39,21 @@ export async function fetchDbQuestions(): Promise<BankQ[]> {
 
 /** Published DB tests with attached questions → playable MockTest shapes. */
 export async function fetchDbTests(): Promise<MockTest[]> {
-  try {
-    const sb = getSupabase(); if (!sb) return [];
-    const tests = await dbPublished("tests", { limit: 200 });
+    const sb = getSupabase();
+    if (!sb) throw new Error("Supabase client unavailable");
+    const { data: testRows, error: testError } = await sb.from("tests").select("*").eq("status", "published").limit(200);
+    if (testError) throw testError;
+    const tests = (testRows ?? []) as DbRow[];
     if (!tests.length) return [];
     const names = await subjectNameMap();
     const out: MockTest[] = [];
     for (const t of tests) {
       const links = await sb.from("test_questions").select("question_id, sort").eq("test_id", str(t.id)).order("sort");
+      if (links.error) throw links.error;
       const ids = (links.data ?? []).map((l) => str((l as DbRow).question_id));
       if (!ids.length) continue;
       const qs = await sb.from("questions").select("*").in("id", ids).eq("status", "published");
+      if (qs.error) throw qs.error;
       const byId = new Map((qs.data ?? []).map((q) => [str((q as DbRow).id), q as DbRow]));
       const questions: TestQ[] = ids.map((id) => byId.get(id)).filter(Boolean).map((r) => ({
         q: str(r!.q_en), options: ((r!.options_en as unknown[]) ?? []).map((o) => str(o)), answer: num(r!.answer_idx),
@@ -63,7 +67,6 @@ export async function fetchDbTests(): Promise<MockTest[]> {
       });
     }
     return out;
-  } catch { return []; }
 }
 
 export type DbLesson = { id: string; slug: string; title: string; titleBn: string; titleHi: string; inShort: string; inShortBn: string; inShortHi: string; body: string; bodyBn: string; bodyHi: string; free: boolean; mins: number };
@@ -98,11 +101,11 @@ export async function fetchDbLearnTree(): Promise<DbSubject[]> {
 
 /** One published exam by slug (for the live exam viewer). */
 export async function fetchDbExam(slug: string): Promise<DbRow | null> {
-  try {
-    const sb = getSupabase(); if (!sb) return null;
-    const { data, error } = await sb.from("exams").select("*").eq("slug", slug).eq("status", "published").maybeSingle();
-    return error || !data ? null : (data as DbRow);
-  } catch { return null; }
+  const sb = getSupabase();
+  if (!sb) throw new Error("Supabase client unavailable");
+  const { data, error } = await sb.from("exams").select("*").eq("slug", slug).eq("status", "published").maybeSingle();
+  if (error) throw error;
+  return data ? (data as DbRow) : null;
 }
 
 export type ExamHubData = {
