@@ -610,4 +610,4 @@ Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`
 
 ### Session 372 final automated result
 
-B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS: 7/7 8.5 source checks, inherited 8.4 suites 28/28 and 16/16, TypeScript/build, 1,300 pages and repository assertions PASS at `7a57d672c09c653b485a71c394f6ea0590855c56`. Current PR head `e9480716c266ac2e28d5cb8820f2293e04702db7` adds documentation only. Manual/device/browser gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS: 7/7 8.5 source checks, inherited 8.4 suites 28/28 and 16/16, TypeScript/build, 1,300 pages and repository assertions PASS at `7a57d672c09c653b485a71c394f6ea0590855c56`. Current PR head `1309fcff49bcd72f46238f25a7e59995488a464d` adds documentation only. Manual/device/browser gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
