@@ -1983,3 +1983,16 @@ PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
 | B2G-8.3 offline-cache product | NOT COMPLETE / NOT SEALED | Cannot be sealed as delivered offline feature |
 
 Session 352 recommends keeping Cache Storage reads/writes disabled as the zero-cost, fail-closed containment posture. This clears the immediate risk by not operating a cache, not by implementing the offline feature. Full B2G-8.3 seal remains pending explicit owner acceptance of a qualified safety-baseline closure and resolution/explicit deferral of the feature gates. Report: `docs/project-control/session-reports/SESSION-2026-12-08-352-senior-B2G8-3-blocker-clearing-and-closure-assessment.md`.
+
+
+## Senior Session 353 — Owner acceptance (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner acceptance of split disposition | ACCEPTED | User explicitly approved Session 352 recommendation |
+| Safety interlock / containment baseline | CLOSED WITH QUALIFICATIONS | Network-only worker; Cache Storage reads/writes remain disabled |
+| Offline-cache product functionality | NOT COMPLETE | No resource admitted; no cache pipeline implemented |
+| Full B2G-8.3 feature milestone | NOT SEALED / NOT ACCEPTED | Owner accepted qualified safety closure only, not offline-cache delivery |
+| Remaining feature gates | OPEN / NOT RUN | Session 352 table remains applicable |
+
+Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-08-353-owner-acceptance-B2G8-3-qualified-safety-disposition.md`. No implementation, runtime validation, PR merge or deployment authorized by this acceptance.
