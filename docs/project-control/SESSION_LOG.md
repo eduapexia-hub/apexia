@@ -2361,3 +2361,7 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 
 
 - Session 348 publication: control/report commit `b899cad7d11be8f275e655088c38280a165f4667`; 762-row CSV commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`; final report/control addendum parent `6d625f2a256be1ee2697342fee76946ebe15ebed`. Exact-head check remained IN_PROGRESS; no production action.
+
+## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
+
+Verified private repo `eduapexia-hub/apexia`, PR #20 OPEN/DRAFT/UNMERGED and branch `senior/b2g83-cache-safety-baseline-2026-12-08`, start SHA `886671a499c8520de6c43704eb3c0a14ec92a20c`. Recovered Library ApexJobMasterGPT.md, PR-head relay records, 8.1 contract, 8.2 design and Session 348 inventory. Parsed 762 inventory rows and reconciled 22,218,709 Git bytes, extension counts and categories. Path-class review leaves all 761 non-blueprint resources NOT_ADMITTED; blueprint excluded. No cache allowlist or writes. Published Session 349 report and path-class assessment. No tests/build/Actions/browser/device/DB/auth/production/deployment/billing action. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: dataset-by-dataset and exact build-asset mapping, still no admission until trust and runtime gates pass.
