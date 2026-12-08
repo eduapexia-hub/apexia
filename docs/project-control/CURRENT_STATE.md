@@ -1,3 +1,13 @@
+## Senior Session 342 — B2G-8.0 first-pass PWA inventory (2026-12-08)
+
+B2G-7.3 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026; independent human review was WAIVED BY OWNER — NOT PERFORMED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+
+B2G-8.0 is now IN PROGRESS — FIRST-PASS REPOSITORY INVENTORY RECORDED, NOT COMPLETE / NOT ACCEPTED / NOT SEALED. Starting source checkpoint was branch `senior/b2g73-integrated-design-2026-12-07`, SHA `c37d2006f00bd9226890c5a6a267d79bbbf85f62`. Found existing `public/manifest.json`, `public/sw.js`, `components/PwaSetup.tsx`, `components/PushSetup.tsx`, root integration in `app/layout.tsx`, and 37 Next app route/page entry files. Session 342 records blob SHAs and source-level findings.
+
+Priority risks/questions for 8.0 completion: service worker runtime-caches broadly all same-origin GETs outside /api, /admin and /auth; route classes including /login, /dashboard and /desk need explicit classification; cache freshness/age/quota/eviction and response validation are not visible; update lifecycle is immediate skipWaiting + old-cache deletion; offline banner wording may overstate actual cached coverage. These are source observations, not runtime findings. No build/tests/browser/device/offline simulation or code changes were run.
+
+Next: finish route/data sensitivity classification and exact cache allowlist inventory, then prepare 8.1 offline/freshness contract. Do not implement or deploy in 8.0. See Session 342 report.
+
 ## Senior Session 341 — B2G-7.3 owner-reviewed qualified seal (2026-12-08)
 
 **B2G-7.3: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** The owner explicitly stated they had personally reviewed the work, found it satisfactory and approved proceeding without a second reviewer. This is an owner-approved exception: independent human review is **WAIVED BY OWNER — NOT PERFORMED**; PR #18 review endpoints remain zero reviews / zero threads. No independent review is claimed.
