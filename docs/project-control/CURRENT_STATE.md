@@ -2313,3 +2313,8 @@ B2G-8.4 is SEALED WITH QUALIFICATIONS under owner decision D-B2G-028 at exact co
 Session 370 reconciled the Session 356 checklist against `components/PwaSetup.tsx`: offline notice now has `role=status`, polite live region and atomic semantics; offline copy is truthful and worker remains network-only; service-worker registration/update failure UX is present at source. Install pill still has nowrap/fixed-position risks requiring rendered checks. Android/browser installability, airplane-mode/reconnect, storage, keyboard/focus, TalkBack/screen reader, contrast, 200% zoom/reflow, reduced motion, push/deep-link and no-JS manual tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED. See Session 370 report and checklist addendum.
 
 B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No production/DB/auth/secrets/deployment/billing/merge action.
+
+
+### Session 370 PR handoff addendum
+
+PR #25 is now OPEN / DRAFT / UNMERGED: `https://github.com/eduapexia-hub/apexia/pull/25`. Head branch `senior/b2g85-device-accessibility-validation-2026-12-09`; base is PR #24 branch `senior/b2g84-admineditors-audit-2026-12-08`. PR #24 remains OPEN / DRAFT / UNMERGED. No merge, retarget or production deployment.
