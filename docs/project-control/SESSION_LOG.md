@@ -2316,3 +2316,5 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - Key risk preserved: broad same-origin GET cache fallback with only /api, /admin, /auth exclusions. /login, /dashboard, /desk and /onboarding are not explicit exclusions. Cache eligibility concern only; private-response caching not established.
 - B2G-8.1 started: offline product contract/freshness draft published; not approved/sealed. TTLs and route-level final policy remain open. No implementation or runtime validation.
 - No code, build, tests, Actions, DB, deployment, billing or production change. Next: finish freshness proposals and owner-reviewable 8.1 contract.
+
+- Published through draft PR #19 (OPEN / DRAFT / UNMERGED), head at PR creation `77a37196755fd0522a2d6f61c6eeeb492930f428`; targets `senior/b2g73-integrated-design-2026-12-07`. No merge or deployment.
