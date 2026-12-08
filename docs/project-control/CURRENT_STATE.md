@@ -1,3 +1,13 @@
+## Senior Session 367 — B2G-8.4 attached-question request-order correction (2026-12-09)
+
+- Found TestsEditor attached-question reads shared the general list error state and lacked request-order/unmount invalidation; delayed results could replace the linked set for a newer selected test.
+- Added independent `linkedLoadError`, a generation-guarded `loadLinked(testId)`, effect cleanup invalidation and combined retry wiring. Added one AdminEditors source-contract assertion.
+- Candidate HEAD: `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`. Component commit `b2bb2a4523a8282d725cedb09dc5aa7e42069c92`; test commits `0f23025da8171e38d3a1ef7ba5fa46b865f80e41` and `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`.
+- Exact candidate Actions lookup returned no associated push or pull_request run; no local npm execution was available. Validation is PENDING; do not reuse Session 366's pass as evidence for this newer candidate.
+- Full report: `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`.
+- Still OPEN: rendered React delayed-response tests; non-production API fault injection; durable orphan-storage recovery; native BN/HI review; offline/reconnect and service-worker lifecycle; B2G-8.5 device/accessibility; B2G-8.6 performance; npm audit triage (8 previously reported vulnerabilities).
+- No production/DB/schema/RLS/auth/secrets/billing/deployment/merge changes. Worker remains network-only. PR #24 OPEN/DRAFT/UNMERGED. B2G-8.4 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 366 — B2G-8.4 nested editor retry-order remediation (2026-12-09)
 
 - Continued from Session 365 on `senior/b2g84-admineditors-audit-2026-12-08`; PR #24 remains OPEN / DRAFT / UNMERGED.
