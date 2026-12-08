@@ -2050,3 +2050,19 @@ Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-0
 | Native-language review | OPEN | EN/BN/HI release copy needs appropriate review |
 | Browser/device/a11y/performance validation | NOT RUN | 8.5/8.6 downstream |
 | B2G-8.4 overall | DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — NOT IMPLEMENTED | Session 355 |
+
+
+## Senior Session 356 — B2G-8.5 source precheck
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| PWA source/manifest precheck | PASS — SOURCE ONLY | PwaSetup, manifest, sw.js, layout fetched and reviewed |
+| Android install/launch/update | NOT RUN | Device/browser required |
+| Browser installability and maskable icon render | NOT RUN | Manifest declarations alone insufficient |
+| Airplane-mode/cold-offline/reconnect | NOT RUN | Real browser/device network transitions required |
+| Storage pressure/clear data/reinstall | NOT RUN | Browser/device lifecycle required |
+| Keyboard/focus | NOT RUN | Rendered UI and representative routes required |
+| Screen reader/live status | SOURCE GAP + NOT RUN | Offline notice lacks explicit live-region semantics; TalkBack/screen reader evidence absent |
+| Contrast/200% zoom/reflow/reduced motion | NOT RUN | Rendered UI/device checks required; fixed/nowrap pill risk recorded |
+| Push/deep-link | NOT RUN | Separate configured service/device test required |
+| B2G-8.5 overall | **NOT SEALED** | Checklist complete; manual validation evidence and 8.4 implementation remain open |
