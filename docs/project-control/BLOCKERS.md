@@ -1,3 +1,11 @@
+## Senior Session 367 — B2G-8.4 TestsEditor request-order update (2026-12-09)
+
+- **Source remediation:** attached-question reads now have independent error state and generation guards; stale responses after test selection changes/unmount are ignored.
+- Added a source-contract assertion for the selected-test request lifecycle and retry wiring.
+- Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` has **no exact-candidate Actions run discoverable yet**; focused tests, TypeScript and build are PENDING. Session 366 CI success does not validate this later candidate.
+- **Still OPEN:** rendered React/browser delayed-response tests; safe non-production API fault injection; durable storage orphan recovery; native Bengali/Hindi review; offline/reconnect and service-worker lifecycle; B2G-8.5 device/accessibility; B2G-8.6 performance/regression; dependency vulnerability triage (8 reported previously).
+- No live DB/schema/RLS/auth/secrets/billing/production deployment/merge actions. PR #24 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. B2G-8.4 remains IN PROGRESS / NOT SEALED.
+
 ## Senior Session 366 — B2G-8.4 nested editor retry-order update (2026-12-09)
 
 - **Source defect remediated:** manual chapter/lesson retry requests now share generation guards with selection effects, check captured subject/chapter IDs after awaits, and are invalidated by effect cleanup/unmount.
