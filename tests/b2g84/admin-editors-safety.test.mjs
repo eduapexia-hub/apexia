@@ -62,7 +62,7 @@ test("storage cleanup failures are returned rather than swallowed", () => {
 });
 
 test("resource upload cleanup has an explicit retry path", () => {
-  assert.match(editors, /const \\[cleanupPath, setCleanupPath\\] = useState<string \\| null>\\(null\\)/);
+  assert.ok(editors.includes("const [cleanupPath, setCleanupPath] = useState<string | null>(null)"));
   assert.match(editors, /const cleanup = await deleteResourceFile\(up\.data\.path\)/);
   assert.match(editors, /Retry file cleanup/);
   assert.match(editors, /cleanupAction\.run\(async/);
