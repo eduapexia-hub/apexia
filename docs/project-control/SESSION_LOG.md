@@ -1,3 +1,11 @@
+### Senior Session 336 — B2G-7.3 semantic oracle A18–A24 (2026-12-08)
+
+- Implemented and executed 21/97 additional one-to-one per-case predicates for A18–A24; total 76/97 PASS.
+- Added source coverage, non-official study claim, editorial mapping and issuer/authority role-capacity output semantics; verified byte-identity positive/negative pair treatment.
+- Exact tested SHA `d5e6212d83d7ff3bc28635f4c03469924ff07d06`; Actions run `48018764642` SUCCESS.
+- 21/97 predicates (A25–A30), 12 global invariants, H3–H6 and exact-HEAD independent review remain open. No 7.3 seal.
+- Report: `session-reports/SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md`.
+
 ### Senior Session 335 — B2G-7.3 semantic oracle A09–A17 (2026-12-08)
 
 - Implemented and executed 31/97 additional one-to-one per-case predicates for A09–A17; total 55/97 PASS.
