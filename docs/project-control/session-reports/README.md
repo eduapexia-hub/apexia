@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 364)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md](SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md) | Sole Senior — B2G-8.4 AdminEditors initial-load empty-state correction | Corrects five premature empty-state messages; asserts all seven editors wait for initial reads. Exact Actions run 48137696265 SUCCESS on `be21011a`: network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300 pages and repository assertions pass. Runtime/API/native-language/device acceptance remains open; B2G-8.4 not sealed. |
+
 ## New report — 2026-12-08 (Session 361)
 
 | Report | Agent / task | Summary |
