@@ -17,6 +17,7 @@ function ExamInner() {
   const bpSubjects = EXAM_BLUEPRINTS[exam]?.parts.map(([s]) => s) ?? [];
   const { pool, error, loading, retry } = useShardPool(bpSubjects.length ? bpSubjects : null);
   const test = useMemo(() => (!pool ? null : makeExamMock(exam, n, pool)), [exam, n, pool]);
+  if (!bpSubjects.length) return <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">This exam does not have a question blueprint yet.<Link href="/tests" className="btn-gold mt-4">Back to tests</Link></main>;
   if (error) return (
     <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
       <p className="font-black text-[var(--color-cocoa)]" role="alert">The question bank for this exam could not be loaded. This does not mean the exam paper is empty.</p>
