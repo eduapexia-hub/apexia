@@ -2365,3 +2365,8 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 ## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
 
 Verified private repo `eduapexia-hub/apexia`, PR #20 OPEN/DRAFT/UNMERGED and branch `senior/b2g83-cache-safety-baseline-2026-12-08`, start SHA `886671a499c8520de6c43704eb3c0a14ec92a20c`. Recovered Library ApexJobMasterGPT.md, PR-head relay records, 8.1 contract, 8.2 design and Session 348 inventory. Parsed 762 inventory rows and reconciled 22,218,709 Git bytes, extension counts and categories. Path-class review leaves all 761 non-blueprint resources NOT_ADMITTED; blueprint excluded. No cache allowlist or writes. Published Session 349 report and path-class assessment. No tests/build/Actions/browser/device/DB/auth/production/deployment/billing action. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: dataset-by-dataset and exact build-asset mapping, still no admission until trust and runtime gates pass.
+
+
+## Senior Session 350 — B2G-8.3 dataset cache eligibility review (2026-12-08)
+
+Fetched all 13 public Jobs data files at PR #20 source head `2c7923afc1ab38b908c281ebf262f0b459f76a73`; parsed JSON structures/counts/nulls and inspected CSV projections. Notices/vacancies explicitly network-only; search index not admitted due mixed classes; remaining data not admitted pending generation/provenance/freshness/trust and runtime validation. Published Session 350 assessment/report. No code, data, cache writes, tests/build/Actions/browser/device/DB/auth/production/deployment/billing change. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: producer-chain and exact build-asset mapping.
