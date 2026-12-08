@@ -1,0 +1,47 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const read = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
+
+test("install prompt is constrained to the viewport and wraps its content", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /width: "min\(92vw, 34rem\)"/);
+  assert.match(pwa, /maxWidth: "calc\(100vw - 24px\)"/);
+  assert.match(pwa, /flexWrap: "wrap"/);
+  assert.match(pwa, /whiteSpace: "normal"/);
+  assert.match(pwa, /overflowWrap: "anywhere"/);
+  assert.doesNotMatch(pwa, /fontSize: 13, fontWeight: 800, whiteSpace: "nowrap"/);
+});
+
+test("install prompt respects the bottom safe area", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /bottom: "calc\(16px \+ env\(safe-area-inset-bottom, 0px\)\)"/);
+});
+
+test("install and dismiss controls have usable touch targets and an accessible name", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /minHeight: 44/);
+  assert.match(pwa, /minWidth: 44, minHeight: 44/);
+  assert.match(pwa, /aria-label="Dismiss install prompt"/);
+  assert.match(pwa, /role="group"\s+aria-label="Install Apexia"/);
+});
+
+test("global focus-visible indicator remains present", () => {
+  const css = read("../../app/globals.css");
+  assert.match(css, /:focus-visible\s*\{[^}]*outline:\s*3px solid/);
+  assert.match(css, /outline-offset:\s*2px/);
+});
+
+test("reduced-motion preference disables the existing decorative motion", () => {
+  const css = read("../../app/globals.css");
+  assert.match(css, /@media\s*\(prefers-reduced-motion:\s*reduce\)/);
+  assert.match(css, /\.ticker-track, \.mega-throb, \.mega-pulse-card, \.mega-float, \.mega-dot \{ animation: none; \}/);
+});
+
+test("PWA offline state remains truthful and does not claim cached content", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /role="status" aria-live="polite" aria-atomic="true"/);
+  assert.match(pwa, /no offline content is guaranteed/i);
+  assert.doesNotMatch(pwa, /caches\.open|caches\.match|cache\.put/);
+});
