@@ -1,3 +1,11 @@
+## B2G-7.3 — Session 334 semantic oracle A01–A08 (2026-12-08)
+
+- **SEMANTIC-PREDICATES:** 24/97 per-case requirements (A01–A08) now have executable predicates and passed on exact SHA `433c1209d2455e51afc8fe4bca813fdd95866161`; Actions run `48015140692` SUCCESS.
+- **REMAINING-ORACLE:** 73/97 per-case predicates remain NOT IMPLEMENTED / NOT EXECUTED; 12 global invariants remain incomplete.
+- **WORKFLOW:** now runs all `tests/b2g73/*.test.mjs` files. The run remains test-only and does not establish production build, generator, DB, deployment or OS-level network isolation.
+- H3 semantic coverage partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open/not verified.
+- Exact-current-HEAD independent human review outstanding. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 333 oracle/fixture reconciliation and CI (2026-12-08)
 
 - **A05-E01:** clarified the count as four cycle-targeted links; the fixture has five total links because one separately supports event identity.
