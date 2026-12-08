@@ -1,3 +1,8 @@
+## New report — 2026-12-08 (Session 354)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md](SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md) | Sole Senior — reconcile Session 353 owner acceptance and hand off B2G-8.4 | Verifies exact PR #20 source/head, confirms network-only safety interlock and 5-test source suite presence, records empty exact-head Actions/status lookups and preview-only Cloudflare evidence, synchronizes qualified 8.3 safety disposition and defines 8.4 UX-only next scope. No application/runtime/cache/DB/deployment change. |
+
 ## New report — 2026-12-08 (Session 348)
 
 | Report | Agent / task | Summary |
