@@ -249,3 +249,18 @@ test("owner authentication distinguishes service failure from access denial and 
   assert.match(gate, /role="status" aria-live="polite" aria-atomic="true"/);
   assert.match(gate, /email remains in the field/i);
 });
+
+test("practice completion is duplicate-guarded and preserves answers if local save fails", () => {
+  const practice = source("../../components/Practice.tsx");
+  assert.match(practice, /finishRef\.current\) return/);
+  assert.match(practice, /finishRef\.current = true/);
+  assert.match(practice, /recordResult\(key, score, questions\.length\)/);
+  assert.match(practice, /finishRef\.current = false/);
+  assert.match(practice, /Your answers are still on this page/i);
+  assert.match(practice, /role="alert"/);
+});
+test("question bank loader makes no service-worker cache or offline guarantee", () => {
+  const bank = source("../../lib/bankClient.ts");
+  assert.match(bank, /network-only service worker provides no[\s\S]*Cache Storage or offline-availability guarantee/i);
+  assert.doesNotMatch(bank, /runtime-cached by the service worker/i);
+});
