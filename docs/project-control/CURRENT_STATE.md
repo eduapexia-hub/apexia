@@ -1,3 +1,11 @@
+## Senior Session 346 — B2G-8.2 design baseline (2026-12-08)
+
+**Current B2G track:** 8.0 COMPLETE WITH QUALIFICATIONS — source-level inventory; 8.1 COMPLETE WITH QUALIFICATIONS — owner-authorised offline contract baseline; 8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — cache integrity/privacy/security/update design, not implemented or runtime-validated. Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`. Session report: `session-reports/SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md`.
+
+PR #19 remains OPEN / DRAFT / UNMERGED; branch `senior/b2g80-close-b2g81-entry-2026-12-08`. Session 346 began at exact SHA `6308b79556b34fb163b328d7fdd9f9142d64bc85`; see PR head for current publication SHA. No merge/deployment.
+
+8.3 implementation is NOT AUTHORIZED. Before proposing it: reconcile exact current worker/manifest source; specify trusted manifest authenticity/key custody; measure asset sizes and define byte budgets; prepare file-scoped implementation/test/rollback plan; obtain explicit owner approval. No code/runtime/DB/auth/production/billing action. B2F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 343 — B2G-8.0 route sensitivity sample (2026-12-08)
 
 Continued the read-only PWA inventory by inspecting 11 representative route sources. Login imports Supabase and profile persistence; dashboard reads local profile/progress/history/follows/mistakes; admin uses OwnerGate plus local/session storage and dynamic editor/live-bridge components; desk redirects to admin; onboarding, notifications, exam, test, lesson, practice and syllabus routes mix static shells with client components or live/data fetches. Exact paths/SHAs and qualifications are in Session 343.
