@@ -20,11 +20,11 @@ export function DbPublishedNotices() {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); dbPublishedStrict("notifications_posts", { order: "published_date", limit: 30 }).then((r) => { if (on) setRows(r.slice().reverse()); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
-  if (!rows.length && !error && !busy) return null;
   return (
     <section className="mt-8">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live notices could not be reached. This does not mean there are no published notices.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry live notices"}</button></div>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published notices…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional admin-published notices are available right now.</p>}
       {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">✅ Verified & Published by Admin <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
         {rows.map((r) => (
@@ -70,11 +70,11 @@ export function DbPublishedExams() {
     }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); });
     return () => { on = false; };
   }, [retry]);
-  if (!rows.length && !error && !busy) return null;
   return (
     <section className="mt-10">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published additions.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry live exams"}</button></div>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published exams…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional admin-published exams are available right now.</p>}
       {rows.length > 0 && <><div className="flex items-center gap-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-b from-[#FFE066] to-[#F59E0B] text-xl shadow-[inset_0_1px_1px_#fff,inset_0_-2px_0_#B45309,0_6px_14px_rgba(146,64,14,.25)]">🆕</span>
         <div><h2 className="text-xl font-black text-[var(--color-cocoa)]">Just Added by Admin</h2><p className="text-[.8rem] font-bold text-[var(--color-toffee)]">Live from the database — full Exam Hubs for these open in the next wiring step</p></div>
