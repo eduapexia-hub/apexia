@@ -1,3 +1,11 @@
+## B2G-7.3 — Session 340 final review gate
+
+- All executable gates PASS: 97/97 per-case, 12/12 global, H0–H6 (H6 scope-qualified), 74/74 tests, 5/5 legacy CSV parity.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810` SUCCESS.
+- Final independent human review request packet prepared: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
+- **ONLY FORMAL BLOCKER:** natural-person independent review of current exact branch tip and owner acceptance after review. PR #18 review API currently reports 0 submitted reviews / 0 threads.
+- Do not self-certify, seal, merge, or advance B2G-8 before formal review/acceptance.
+
 ## B2G-7.3 — Session 339 H0–H6 pass; independent review is final blocking gate (2026-12-08)
 
 - **SEMANTIC-ORACLE:** 97/97 per-case + 12/12 global PASS.
