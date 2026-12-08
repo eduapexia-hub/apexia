@@ -1,0 +1,38 @@
+name: B2G-7.3 isolated synthetic adapter tests
+
+on:
+  pull_request:
+    paths:
+      - "tests/b2g73/**"
+      - "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json"
+      - "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
+      - ".github/workflows/b2g73-synthetic-tests.yml"
+  push:
+    branches:
+      - "senior/b2g73-integrated-design-2026-12-07"
+    paths:
+      - "tests/b2g73/**"
+      - "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json"
+      - "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
+      - ".github/workflows/b2g73-synthetic-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  isolated-synthetic-tests:
+    name: Test-only adapter (no build / no production generators)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run isolated B2G-7.3 adapter tests only
+        run: node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs
