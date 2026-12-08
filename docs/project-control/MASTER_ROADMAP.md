@@ -852,3 +852,16 @@ Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currentl
 ## B2G-8.3 continuation — Sessions 349–351 (2026-12-08)
 
 **Status: IN PROGRESS / NOT SEALED — source mapping and eligibility review only.** Session 349 reconciled the 762 public-resource inventory and grouped 733 generated pages, 13 public Jobs datasets, 9 static assets, 6 control/navigation and 1 excluded blueprint; 761 NOT_ADMITTED, 1 EXCLUDED. Session 350 inspected all 13 Jobs data files; notices/vacancies remain network-only and search index is not admitted due mixed classes. Session 351 mapped nine static assets, generated search payloads, Life catalogue and the Jobs producer; all remain NOT_ADMITTED. Life Engine local profile/attempt/milestone state in localStorage is NEVER CACHE. No trusted release-wide generation manifest, authenticity anchor, measured transfer/device budgets, cache pipeline, rollback/quota recovery or browser/Android proof established. Keep worker network-only. Next: source/build input provenance and deterministic release manifest design, trust boundary and exact test/rollback matrix; only then implementation/runtime acceptance. No seal; B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+
+
+## B2G-8 — Session 354 continuation (2026-12-08)
+
+- **8.0:** COMPLETE WITH QUALIFICATIONS — repository route/PWA inventory.
+- **8.1:** COMPLETE WITH QUALIFICATIONS — owner-authorised offline/freshness contract.
+- **8.2:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — no runtime implementation.
+- **8.3:** SAFETY INTERLOCK CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED (Session 353); offline-cache functionality remains NOT COMPLETE / NOT SEALED. Cache Storage reads/writes remain disabled.
+- **8.4 — NEXT:** offline/poor-network states and lifecycle UX. Start with repository-only inventory, truthful state matrix, copy/accessibility contract and deterministic test design. Do not imply cached/expired/partial snapshots while cache is disabled.
+- **8.5:** device/installability/accessibility validation; downstream of 8.4.
+- **8.6:** performance, integrity, regression and qualified B2G-8 close; downstream of 8.5.
+
+B2G-8.4 does not authorize cache functionality, key/secret creation, production deployment, database/auth changes, billing or paid services. The overall B2G-8 offline experience remains open until the 8.4–8.6 gates and explicit disposition are complete. B2-F G-11 remains deferred; M5 not accepted; M6 ineligible.
