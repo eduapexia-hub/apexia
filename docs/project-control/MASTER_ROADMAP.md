@@ -894,3 +894,8 @@ B2G-8 overall remains IN PROGRESS / NOT SEALED. No offline feature claim, cache 
 ## B2G-8.5 — Session 356 validation precheck (2026-12-08)
 
 Published a source-level PWA/device/accessibility validation packet and manual checklist. PwaSetup, manifest, network-only worker and root layout reviewed. Source gap: offline notice has no explicit status live-region semantics; fixed/nowrap install pill needs rendered keyboard, zoom, reflow and contrast validation. Android/browser installability, airplane-mode, reconnect, storage, keyboard, screen-reader, contrast, 200% zoom, reduced-motion and push tests remain NOT RUN. B2G-8.4 is still design-only/not implemented, so proposed retry/recovery UX cannot yet be validated. B2G-8.5 NOT SEALED; proceed by implementing bounded 8.4 fixes/tests, then execute the manual matrix on real supported devices/browsers.
+
+## B2G-8.4 — Session 365 continuation (2026-12-09)
+
+Nested subject/chapter request-order race corrected at source: stale chapter/lesson requests are invalidated on effect cleanup and cannot overwrite the active selection. Regression source-contract test added; exact-head run #194 `48139885920` on candidate `e0d99096b1d2f0b861901f234b304a2c5767f117` was pending at report creation. Next: verify CI, split LessonsEditor load errors by subject/chapter/lesson, add delayed-response runtime coverage where feasible, then reconcile browser/API fault injection, native BN/HI review and durable cleanup recovery. 8.4 remains NOT SEALED. 8.5 and 8.6 remain sequential downstream; no milestone skip.
+
