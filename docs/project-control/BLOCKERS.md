@@ -1,3 +1,10 @@
+### B2G-8.4 — Session 355 shared-component audit addendum
+
+- LiveBoard can fall back to SYSTEM_ITEMS after live DB/feed failure; UI must distinguish fallback/static data from live updates. Its 60-second sessionStorage value is not Cache Storage and is not an offline guarantee.
+- DbPublic/LiveStrips silently swallow database errors and can make failure look like no published rows.
+- LearnJourney/BlueprintInspector lack explicit retry controls; onboarding must distinguish local profile save from remote sync; push errors must remain separate from page connectivity.
+- Full route-by-route loading/error/empty/retry/input-preservation inventory remains OPEN. See B2G-8.4 contract §8.
+
 ## B2G-8.4 — Session 355 design baseline and remaining blockers (2026-12-08)
 
 - **Design contract:** COMPLETE WITH QUALIFICATIONS — source inventory and UX state/copy/accessibility/test design only. No UI implementation or runtime proof.
