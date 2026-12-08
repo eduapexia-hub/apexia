@@ -1,3 +1,12 @@
+## Senior Session 364 — B2G-8.4 AdminEditors initial-load correction (2026-12-09)
+
+- Continued from Session 363 on `senior/b2g84-admineditors-audit-2026-12-08`; starting PR head `02e6b5eba00fa0f0e8e8369861c3284e7e01c4e5`.
+- Corrected five editor empty-state conditions that could announce empty before the initial read completed; added a regression assertion enumerating all seven editor conditions.
+- Final head `be21011aac728b46a4f9d3748a5a89369564f220`; Actions run #183 (`48137696265`) SUCCESS: network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300/1,300 static pages and repository assertions PASS. `npm ci` reports 8 vulnerabilities (1 moderate, 7 high).
+- PR #24 remains OPEN / DRAFT / UNMERGED. No production deployment, live database writes, schema/RLS/auth changes, secrets or service-worker cache changes.
+- Remaining: browser/API fault injection, nested request-order/error-state runtime validation, native Bengali/Hindi review, durable cleanup recovery, B2G-8.5 device/accessibility and B2G-8.6 performance gates. B2G-8.4 remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: `session-reports/SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md`.
+
 ## Senior Session 361 — B2G-8.4 continuation (2026-12-08)
 
 - Continued from Session 360; exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 remains draft/unmerged.
