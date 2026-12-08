@@ -80,6 +80,8 @@ test("all seven editors distinguish unavailable lists from genuine empty results
   assert.equal(editors.split('const [loadError, setLoadError] = useState("");').length - 1, 7);
   assert.equal((editors.match(/<LoadRetry message=\{loadError\}/g) ?? []).length, 7);
   assert.equal((editors.match(/<EmptyNotice empty=/g) ?? []).length, 7);
+  assert.equal(editors.split('const [loaded, setLoaded] = useState(false);').length - 1, 7);
+  assert.ok(editors.includes("lessonsLoaded && less.length === 0"));
   assert.ok(editors.includes("Could not load chapters:"));
   assert.ok(editors.includes("Could not load lessons:"));
   assert.ok(editors.includes("Could not load attached questions:"));
