@@ -71,10 +71,14 @@ test("H6-03 — input/output SHA-256 attestation is stable and sentinel cleanup 
   const sandbox=await createSandboxRoot();
   const input=Buffer.from("synthetic-input");
   try {
+    await writeFile(join(sandbox.root,"attestation-input.bin"),input);
+    const inputBytes=await readFile(join(sandbox.root,"attestation-input.bin"));
     const result=await atomicWriteWithRollback(sandbox,"attestation/output.json",'{"synthetic":true}');
-    const attestation={inputSha256:sha256(input),outputSha256:result.sha256,outputPath:"attestation/output.json",sandboxSentinel:sandbox.token};
+    const attestation={inputSha256:sha256(inputBytes),outputSha256:result.sha256,outputPath:"attestation/output.json",sandboxSentinel:sandbox.token};
     assert.match(attestation.inputSha256,/^[a-f0-9]{64}$/);
     assert.match(attestation.outputSha256,/^[a-f0-9]{64}$/);
+    await writeFile(join(sandbox.root,"attestation.json"),JSON.stringify(attestation));
+    assert.deepEqual(JSON.parse(await readFile(join(sandbox.root,"attestation.json"),"utf8")),attestation);
     const cleaned=await cleanupSandbox(sandbox);
     assert.equal(cleaned.cleaned,true);
     await assert.rejects(()=>lstat(sandbox.root),{code:"ENOENT"});
@@ -82,4 +86,16 @@ test("H6-03 — input/output SHA-256 attestation is stable and sentinel cleanup 
     try { await cleanupSandbox(sandbox); } catch {}
     throw error;
   }
+});
+
+
+test("H6-04 — sentinel mismatch prevents sandbox cleanup", async () => {
+  const sandbox=await createSandboxRoot();
+  const original=sandbox.token;
+  sandbox.token="incorrect-token";
+  await assert.rejects(()=>cleanupSandbox(sandbox),/SANDBOX_SENTINEL_MISMATCH/);
+  await lstat(sandbox.root);
+  sandbox.token=original;
+  const result=await cleanupSandbox(sandbox);
+  assert.equal(result.cleaned,true);
 });
