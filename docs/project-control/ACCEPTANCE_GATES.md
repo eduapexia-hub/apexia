@@ -2314,3 +2314,7 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 - **MANUAL GATES:** Android/browser installability, standalone launch, maskable icon, responsive/reflow/200% zoom, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/reconnect/API fault injection, storage lifecycle, push/deep-link, service-worker multi-tab and no-JS checks remain NOT RUN.
 
 **B2G-8.5 remains IN PROGRESS / NOT SEALED.** Do not accept from source-only assertions or an in-progress Actions run. See Session 373 report.
+
+### Session 373 final automated gate result
+
+Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1: npm ci; eight B2G-8.5 source assertions; inherited B2G-8.4 network UX and AdminEditors suites; TypeScript; production build and repository assertions all PASS. Six commits after the tested candidate to current PR #25 head 4432875a631a8f1c1e2153e8a55b44de25772029 are project-control/session-report documentation only. Automated source/build gate is closed for this candidate; manual device/rendered accessibility/installability/network/storage/push/no-JS gates remain NOT RUN. B2G-8.5 remains IN PROGRESS / NOT SEALED.
