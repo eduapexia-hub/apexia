@@ -1,3 +1,7 @@
+### Session 355 addendum — concrete shared-component gaps
+
+B2G-8.4's focused component audit found live-data failure/empty ambiguity in DbPublic and LiveStrips; LiveBoard's 60-second sessionStorage cache is distinct from service-worker Cache Storage and falls back to SYSTEM_ITEMS on live failure; LearnJourney and BlueprintInspector lack user-initiated retry; onboarding remote sync is best-effort. See B2G-8.4 contract §8. Route-level inventory remains open.
+
 ## Current checkpoint — Senior Session 355 (2026-12-08)
 
 B2G-8.3 safety interlock remains CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache delivery remains NOT COMPLETE / NOT SEALED and Cache Storage reads/writes remain disabled. B2G-8.4 now has a **design baseline complete with qualifications — not implemented**: repository UX inventory and state/copy/accessibility/test contract are published at [B2G-8.4 contract](../b2g/B2G-8.4_OFFLINE_POOR_NETWORK_AND_LIFECYCLE_UX_CONTRACT_SESSION355_2026-12-08.md). Current gaps include navigator.onLine being only a connectivity hint, no explicit live-region announcement, and no update-ready/rollback UX. Cache-dependent states remain unavailable. Next: route-level retry/input-preservation inventory and bounded implementation packet. See [Session 355](session-reports/SESSION-2026-12-08-355-senior-B2G8-4-offline-poor-network-lifecycle-ux-inventory.md).
