@@ -13,9 +13,11 @@ function diagnostic(code, severity, entityType, entityId, claimScope, explanatio
 function detectLineageCycle(edges) {
   const graph = new Map();
   for (const edge of edges ?? []) {
-    if (!edge || !edge.fromId || !edge.toId) continue;
-    const list = graph.get(edge.fromId) ?? [];
-    list.push(edge.toId); graph.set(edge.fromId, list);
+    const fromId = edge?.fromId ?? edge?.from;
+    const toId = edge?.toId ?? edge?.to;
+    if (!fromId || !toId) continue;
+    const list = graph.get(fromId) ?? [];
+    list.push(toId); graph.set(fromId, list);
   }
   const visiting = new Set(), visited = new Set();
   function visit(id) {
