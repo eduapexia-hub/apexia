@@ -72,6 +72,7 @@ export function evaluateB2G73Fixture(input, options = {}) {
   const stageIndex = indexById(input.stages ?? [],"Stage",diagnostics);
   const paperIndex = indexById(input.papers ?? [],"Paper",diagnostics);
   const editorialTopicIndex = indexById(input.editorialTopics ?? [],"EditorialTopic",diagnostics);
+  const officialItemIndex = indexById(input.officialItems ?? [],"OfficialItem",diagnostics);
   for (const route of routeIndex.values()) {
     requireReference(authorityIndex,route.authorityId,"ROUTE_AUTHORITY_UNRESOLVED","Route",route.id,diagnostics,"Route authority must resolve.");
     requireReference(postIndex,route.postId,"ROUTE_POST_UNRESOLVED","Route",route.id,diagnostics,"Route post must resolve.");
@@ -107,7 +108,7 @@ export function evaluateB2G73Fixture(input, options = {}) {
   }
   for (const mapping of input.lessonMappings ?? []) {
     requireReference(editorialTopicIndex,mapping.topicId,"LESSON_TOPIC_UNRESOLVED","LessonMapping",mapping.id,diagnostics,"Editorial topic mapping target must resolve.");
-    requireReference(indexById(input.officialItems ?? [],"OfficialItem",diagnostics),mapping.officialItemId,"LESSON_OFFICIAL_ITEM_UNRESOLVED","LessonMapping",mapping.id,diagnostics,"Official item mapping target must resolve when supplied.");
+    requireReference(officialItemIndex,mapping.officialItemId,"LESSON_OFFICIAL_ITEM_UNRESOLVED","LessonMapping",mapping.id,diagnostics,"Official item mapping target must resolve when supplied.");
   }
   for (const edge of input.lineageEdges ?? []) {
     requireReference(versionIndex,edge.fromId ?? edge.from,"LINEAGE_FROM_UNRESOLVED","Lineage",edge.id,diagnostics,"Lineage source version must resolve.");
@@ -131,6 +132,8 @@ export function evaluateB2G73Fixture(input, options = {}) {
   }
 
   for (const link of links) {
+    if (link.targetType === "CYCLE") requireReference(cycleIndex,link.targetId,"LINK_TARGET_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link cycle target must resolve.");
+    if (link.targetType === "RECRUITMENT_EVENT") requireReference(eventIndex,link.targetId,"LINK_TARGET_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link event target must resolve.");
     requireReference(versionIndex,link.sourceVersionId,"LINK_VERSION_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link source version must resolve.");
     requireReference(locatorIndex,link.sourceLocatorId,"LINK_LOCATOR_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link locator must resolve.");
     for (const spanId of link.evidenceSpanIds ?? []) {
