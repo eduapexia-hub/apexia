@@ -85,6 +85,40 @@ test("live board distinguishes live-feed failure from system fallback and retrie
   assert.match(board, /not an offline-saved copy/i);
 });
 
+test("public database sections distinguish unavailable from empty and provide retries", () => {
+  const db = source("../../components/DbPublic.tsx");
+  assert.match(db, /fetchDbLearnTree\(true\)/);
+  assert.match(db, /fetchDbQuestions\(true\)/);
+  assert.match(db, /fetchExamHubData\(slug, true\)/);
+  assert.match(db, /dbPublishedStrict\("current_affairs"/);
+  assert.match(db, /Retry lesson library/i);
+  assert.match(db, /Retry verified PYQs/i);
+  assert.match(db, /Retry mock tests/i);
+  assert.match(db, /Retry current affairs/i);
+  assert.match(db, /Retry exam updates/i);
+});
+
+test("live strips use strict reads and preserve empty versus unavailable distinction", () => {
+  const strips = source("../../components/LiveStrips.tsx");
+  assert.match(strips, /dbPublishedStrict\("notifications_posts"/);
+  assert.match(strips, /dbPublishedStrict\("exams"/);
+  assert.match(strips, /Retry live notices/i);
+  assert.match(strips, /Retry live exams/i);
+  const bridge = source("../../lib/bridge.ts");
+  assert.match(bridge, /export async function dbPublishedStrict/);
+  assert.match(bridge, /if \(!r\.ok\) throw new Error/);
+  assert.match(bridge, /fetchPublishedResources[\s\S]*dbPublishedStrict\("resources"/);
+});
+
+test("livepool strict reads propagate request failures without changing legacy fallback callers", () => {
+  const pool = source("../../lib/livepool.ts");
+  assert.match(pool, /fetchDbQuestions\(strict = false\)/);
+  assert.match(pool, /if \(strict\) throw error/);
+  assert.match(pool, /fetchDbLearnTree\(strict = false\)/);
+  assert.match(pool, /fetchExamHubData\(slug: string, strict = false\)/);
+  assert.match(pool, /if \(strict && noticesRes\.error\)/);
+});
+
 test("blueprint inspector exposes retry for failed static data request", () => {
   const inspector = source("../../components/BlueprintInspector.tsx");
   assert.match(inspector, /\[retry\]/);
