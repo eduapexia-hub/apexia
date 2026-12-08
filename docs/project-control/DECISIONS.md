@@ -740,3 +740,15 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Affected files:** `public/sw.js`, `components/PwaSetup.tsx`, `package.json`, `tests/b2g83/service-worker-safety.test.mjs`, B2G-8.3 implementation record and Session 347 control/report artifacts.
 - **Approver:** Project owner, explicit current-conversation approval. No production adoption, merge or deployment.
 
+
+
+## D-B2G-028 — Owner-approved qualified B2G-8.4 seal and B2G-8.5 release (2026-12-09)
+
+- **Authority:** Owner explicitly instructed: “Plz seal off 8.4 so that we can proceed to 8.5.” This is recorded as approval for a qualified close with visible limitations, not as a claim that unrun tests passed.
+- **Decision:** **B2G-8.4 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** The source-level offline/poor-network and recovery UX, AdminEditors mutation safety, nested request ordering/error isolation, attached-question stale-response handling and loading-state correction are accepted at exact SHA `0da1fcec95907fe0451d845418fc079e70007aa2`.
+- **Evidence:** GitHub Actions run `48151872322` SUCCESS on the exact SHA: npm ci PASS; network UX 28/28; AdminEditors 16/16; TypeScript PASS; production build PASS; 1,300/1,300 static pages; repository assertions PASS; B2G-1 snapshot manifest 10/10. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview was IN PROGRESS at last check; no deployment success is claimed.
+- **Accepted qualifications (not PASS):** rendered React/browser delayed-response tests and non-production API fault injection NOT RUN; orphan-storage retry is component-local/not durable; native Bengali/Hindi review OPEN; actual offline/reconnect/service-worker update lifecycle NOT RUN; B2G-8.5 Android/browser installability/accessibility/device checks NOT RUN; B2G-8.6 performance/integrity/regression NOT RUN; npm audit triage OPEN (prior 8 vulnerabilities: 1 moderate, 7 high); no independent second-person review performed.
+- **Implications:** These unrun validations carry forward to B2G-8.5/8.6 and later operational acceptance as explicitly listed. They are not silently waived or represented as technically verified. No production rollout, Cache Storage enablement, database/schema/RLS/auth change, secret/billing action or deployment is authorized by this qualified seal.
+- **Boundaries:** PR #24 remains OPEN / DRAFT / UNMERGED. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 remains ineligible. No production DB writes or service-worker cache behavior change.
+- **Next:** Begin B2G-8.5 from a fresh branch based on exact sealed SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, preserving the existing PR #21–#24 draft stack and avoiding mutation of its parent branches.
+- **Record:** Session 369 report `docs/project-control/session-reports/SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md`.
