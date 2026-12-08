@@ -1913,3 +1913,20 @@ No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACC
 | Runtime/device/accessibility validation | NOT PERFORMED | Later 8.5/8.6 |
 | B2G-8.1 overall | **COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE** | No implementation authority |
 
+
+
+## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Session 348 inventory parse/count/extension arithmetic | PASS — METADATA ONLY | 762 rows, 22,218,709 Git blob bytes; not transfer/device measurements |
+| Path-class policy reconciliation | COMPLETE WITH QUALIFICATIONS | 733 generated pages, 13 datasets, 9 asset candidates, 6 control/navigation, 1 excluded blueprint; no resource admitted |
+| Semantic allowlist | OPEN — 0 ADMITTED | Each resource needs exact identity/class/freshness/provenance and response validation |
+| Trust-root authenticity/key custody | OPEN | Same-origin manifest/digest/key does not anchor compromised-origin verification |
+| Transfer/decoded/device budgets | OPEN | No measured HTTP/device evidence |
+| Validators/staged commit/rollback/quota recovery | NOT IMPLEMENTED | Network-only worker retained |
+| Browser/Android/offline/update/accessibility/performance | NOT RUN | No runtime evidence |
+| Independent human review | NOT PERFORMED | No independent reviewer |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 349 report and path-class disposition document |
+
+PR #20 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No app, runtime, DB/Supabase, auth/RLS, secrets, production, deployment or billing changes.
