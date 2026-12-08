@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 369)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md](SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md) | Sole Senior — B2G-8.4 qualified seal and B2G-8.5 release | Owner-requested qualified seal recorded at exact SHA 0da1fcec; Actions run 48151872322 SUCCESS: network 28/28, AdminEditors 16/16, TypeScript/build, 1,300 pages and repository assertions. Runtime/API, durable cleanup, native-language and device/accessibility/performance limitations remain visible; 8.5 released to proceed. |
+
 ## New report — 2026-12-09 (Session 368)
 
 | Report | Agent / task | Summary |
