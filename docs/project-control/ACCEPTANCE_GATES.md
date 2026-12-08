@@ -2305,3 +2305,12 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 ### Session 372 final automated result
 
 Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` is 30 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+### B2G-8.5 — Session 373 non-text contrast and exact-head CI
+
+- **SOURCE NON-TEXT CONTRAST REMEDIATION:** changed Install and Dismiss borders from #B28700 to #654000. Source-color calculations: 5.12:1 against #FFB300 and 5.75:1 against #FFC400; added eighth source assertion. Rendered/computed browser contrast remains NOT RUN.
+- **EXACT-HEAD CI:** run 48158453887 targets e7b5b53f8c6a7900fc6d0724ec75482529a738e1. npm ci, eight B2G-8.5 source tests, inherited network UX and AdminEditors suites PASS; TypeScript/build pending at report checkpoint. Prior successful run 48155821333 validates only 7a57d672c09c653b485a71c394f6ea0590855c56, before this source change.
+- **MANUAL GATES:** Android/browser installability, standalone launch, maskable icon, responsive/reflow/200% zoom, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/reconnect/API fault injection, storage lifecycle, push/deep-link, service-worker multi-tab and no-JS checks remain NOT RUN.
+
+**B2G-8.5 remains IN PROGRESS / NOT SEALED.** Do not accept from source-only assertions or an in-progress Actions run. See Session 373 report.
