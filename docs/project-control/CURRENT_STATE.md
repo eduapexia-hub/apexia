@@ -1,3 +1,13 @@
+## Senior Session 361 — B2G-8.4 request-state and lifecycle hardening (2026-12-08)
+
+**Current disposition: B2G-8.4 IN PROGRESS / NOT SEALED.** Exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN / DRAFT / UNMERGED. Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS at this exact SHA: 28/28 B2G-8.4 source-contract tests, TypeScript no-emit, production build, 1,300/1,300 static pages and repository assertions PASS.
+
+Session 361 hardens PushSetup heartbeat/subscription failures and duplicate POST guards; login OTP and OwnerGate auth states; stale live-data disclosure; strict LiveBoard reads; question-bank retry cache eviction and mock route states; optional live supplement disclosure; admin count retry; Practice duplicate result-write protection; PWA registration/update retry without forced activation. Report: `session-reports/SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md`.
+
+**Remaining:** AdminEditors nested create/update/import/delete audit and duplicate-mutation/busy/error/retry guards; native Bengali/Hindi review; live API/browser fault injection, offline/reconnect and service-worker multi-tab lifecycle tests; B2G-8.5 Android/browser/accessibility gates; B2G-8.6 performance gates. `npm ci` still reports 8 vulnerabilities (1 moderate, 7 high). Worker remains network-only; no Cache Storage reads/writes. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 360 — B2G-8.4 request-state recovery and exact-head validation (2026-12-08)
 
 **Current disposition: B2G-8.4 IN PROGRESS / NOT SEALED.** Exact tested branch HEAD `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN / DRAFT / UNMERGED, based on `senior/b2g85-device-accessibility-validation-2026-12-08`. GitHub Actions run [48118871169](https://github.com/eduapexia-hub/apexia/actions/runs/48118871169) passed at this exact SHA: 17/17 B2G-8.4 source-contract tests, `npx tsc --noEmit`, and production build with 1,300/1,300 static pages plus repository assertions. Tests cover truthful offline/live states, retry behavior, LiveBoard fallback provenance, shared strict DB reads, daily quiz date pinning across midnight, and onboarding local-save vs account-sync outcome.
