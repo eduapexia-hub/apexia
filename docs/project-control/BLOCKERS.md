@@ -1,3 +1,14 @@
+## B2G-7.3 — Session 328 provenance regression coverage (2026-12-08)
+
+- **PROVENANCE-REFS:** adapter now checks Artifact/Version, Version/Span, EvidenceLink Version/Locator/Span and AuthorityRoleLink evidence references. Cross-version span references produce review diagnostics.
+- **A18:** same valid SHA-256 on independently retained versions produces an artifact identity reconciliation candidate only; both version and locator records remain. NOT_PROVEN pair remains protected from deduplication.
+- **A27:** test verifies custody-only version has no own locator/span; evidence associated with a different version remains attached to that version.
+- **A29:** lineage detector supports fixture's `from`/`to` edge keys; test checks cyclic lineage rejection while preserving aligned three version/locator/span records.
+- **EXECUTION:** regression suite authored but NOT RUN. No GitHub Actions workflow run available for current commit.
+- **ORACLE:** 97 per-case requirements and 12 global invariants not yet fully executable; semantic coverage incomplete.
+- **H4/H5/H6:** legacy parity, failure injection/rollback and disposable-root/hash/cleanup not complete. OS-level network isolation NOT PROVEN.
+- **REVIEW:** exact current implementation HEAD review not recorded. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — Session 327 initial implementation follow-up (2026-12-08)
 
 **Owner approval:** received for isolated adapter/harness, synthetic A01–A30 execution, namespace/provenance/semantic validation, legacy parity, failure injection and rollback only. Explicitly excluded: production schema freeze, canonical mutation, DB/Supabase migration, consumer switch, deployment, billing/paid services.
