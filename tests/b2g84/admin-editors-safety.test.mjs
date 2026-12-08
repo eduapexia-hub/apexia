@@ -103,7 +103,7 @@ test("nested subject and chapter reads ignore responses after selection changes"
   assert.equal((lessons.match(/return \(\) => \{ active = false; \};/g) ?? []).length, 4, "both effects invalidate on normal cleanup and their no-selection branches");
   assert.equal((lessons.match(/if \(!active\) return;/g) ?? []).length, 3, "late success/error continuations cannot overwrite the current selection");
   assert.match(lessons, /if \(active\) setLoadError\(`Could not load chapters:/);
-  assert.match(lessons, /if \(!active\) return;[\s\S]*?setLoadError\(`Could not load lessons:/);
+  assert.match(lessons, /if \(!active\) return;[\s\S]*?setLessonLoadError\(`Could not load lessons:/);
 });
 
 test("nested subject, chapter and lesson failures clear only their own error state", () => {
