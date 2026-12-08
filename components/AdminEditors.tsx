@@ -132,38 +132,65 @@ function LessonsEditor() {
   const [subId, setSubId] = useState(""); const [chaId, setChaId] = useState("");
   const [sf, setSf] = useState<F>({}); const [cf, setCf] = useState<F>({});
   const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [subjectLoadError, setSubjectLoadError] = useState(""); const [chapterLoadError, setChapterLoadError] = useState(""); const [lessonLoadError, setLessonLoadError] = useState(""); const [loaded, setLoaded] = useState(false); const [lessonsLoaded, setLessonsLoaded] = useState(false);
+  const selectionRef = useRef({ subjectId: "", chapterId: "" });
+  const chapterRequestRef = useRef(0);
+  const lessonRequestRef = useRef(0);
+  const changeSubject = (value: string) => { selectionRef.current = { subjectId: value, chapterId: "" }; setSubId(value); setChaId(""); };
+  const changeChapter = (value: string) => { selectionRef.current = { ...selectionRef.current, chapterId: value }; setChaId(value); };
   const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setSubjectLoadError(""); } else setSubjectLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void loadSubs(); }, [loadSubs]);
   useEffect(() => {
     let active = true;
+    const requestId = ++chapterRequestRef.current;
     setChaId(""); setChas([]); setLess([]); setLessonsLoaded(false); setChapterLoadError(""); setLessonLoadError("");
-    if (!subId) return () => { active = false; };
+    if (!subId) return () => { active = false; if (chapterRequestRef.current === requestId) chapterRequestRef.current++; };
     void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => {
-      if (!active) return;
+      if (!active || requestId !== chapterRequestRef.current) return;
       if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); }
       else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
     }).catch((error) => {
-      if (active) setChapterLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
+      if (active && requestId === chapterRequestRef.current) setChapterLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
     });
-    return () => { active = false; };
+    return () => { active = false; if (chapterRequestRef.current === requestId) chapterRequestRef.current++; };
   }, [subId]);
   useEffect(() => {
     let active = true;
-    if (!chaId) { setLess([]); setLessonsLoaded(false); setLessonLoadError(""); return () => { active = false; }; }
+    const requestId = ++lessonRequestRef.current;
+    if (!chaId) { setLess([]); setLessonsLoaded(false); setLessonLoadError(""); return () => { active = false; if (lessonRequestRef.current === requestId) lessonRequestRef.current++; }; }
     setLess([]); setLessonsLoaded(false); setLessonLoadError("");
     void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => {
-      if (!active) return;
+      if (!active || requestId !== lessonRequestRef.current) return;
       if (r.ok) { setLess(r.data ?? []); setLessonLoadError(""); }
       else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
       setLessonsLoaded(true);
     }).catch((error) => {
-      if (!active) return;
+      if (!active || requestId !== lessonRequestRef.current) return;
       setLessonLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`);
       setLessonsLoaded(true);
     });
-    return () => { active = false; };
+    return () => { active = false; if (lessonRequestRef.current === requestId) lessonRequestRef.current++; };
   }, [chaId]);
-  const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); } else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) { setLess(r.data ?? []); setLessonLoadError(""); } else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
+  const retryLoad = async () => {
+    const requestedSubjectId = selectionRef.current.subjectId;
+    const requestedChapterId = selectionRef.current.chapterId;
+    await loadSubs();
+    if (selectionRef.current.subjectId !== requestedSubjectId) return;
+    if (requestedSubjectId) {
+      const requestId = ++chapterRequestRef.current;
+      const r = await dbList("chapters", { eq: ["subject_id", requestedSubjectId], order: "sort" });
+      if (requestId !== chapterRequestRef.current || selectionRef.current.subjectId !== requestedSubjectId) return;
+      if (r.ok) { setChas(r.data ?? []); setChapterLoadError(""); }
+      else setChapterLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
+    }
+    if (requestedChapterId) {
+      const requestId = ++lessonRequestRef.current;
+      const r = await dbList("lessons", { eq: ["chapter_id", requestedChapterId], order: "sort" });
+      if (requestId !== lessonRequestRef.current || selectionRef.current.subjectId !== requestedSubjectId || selectionRef.current.chapterId !== requestedChapterId) return;
+      if (r.ok) { setLess(r.data ?? []); setLessonLoadError(""); }
+      else setLessonLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
+      setLessonsLoaded(true);
+    }
+  };
   const addSubjectAction = useActionLock();
   const addChapterAction = useActionLock();
   const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
@@ -182,8 +209,8 @@ function LessonsEditor() {
       <h3 className="font-black text-[var(--color-cocoa)]">📚 Subjects → Chapters → Lessons</h3>
       <LoadRetry message={[subjectLoadError, chapterLoadError, lessonLoadError].filter(Boolean).join(" ")} onRetry={() => void retryLoad()} />
       <div className="mt-3 grid gap-3 md:grid-cols-2">
-        <Sel label="1 · Subject" v={subId} set={setSubId} options={[["", "— choose subject —"], ...subs.map((x) => [String(x.id), `${String(x.icon ?? "📘")} ${String(x.name_en)}`] as [string, string])]} />
-        <Sel label="2 · Chapter" v={chaId} set={setChaId} options={[["", subId ? "— choose chapter —" : "pick a subject first"], ...chas.map((x) => [String(x.id), String(x.title_en)] as [string, string])]} />
+        <Sel label="1 · Subject" v={subId} set={changeSubject} options={[["", "— choose subject —"], ...subs.map((x) => [String(x.id), `${String(x.icon ?? "📘")} ${String(x.name_en)}`] as [string, string])]} />
+        <Sel label="2 · Chapter" v={chaId} set={changeChapter} options={[["", subId ? "— choose chapter —" : "pick a subject first"], ...chas.map((x) => [String(x.id), String(x.title_en)] as [string, string])]} />
       </div>
       <div className="mt-3 grid gap-3 rounded-2xl bg-[#FEF3C7]/60 p-4 md:grid-cols-4">
         <Txt label="New subject slug" f={sf} k="slug" set={setSf} ph="mathematics" /><Txt label="New subject name" f={sf} k="name_en" set={setSf} /><Txt label="Icon" f={sf} k="icon" set={setSf} ph="🔢" /><div className="flex items-end"><button onClick={() => void addSubjectAction.run(addSubject)} disabled={addSubjectAction.busy} className="btn-cream !min-h-[44px] w-full">➕ Add Subject</button></div>
