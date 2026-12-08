@@ -2318,3 +2318,14 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - No code, build, tests, Actions, DB, deployment, billing or production change. Next: finish freshness proposals and owner-reviewable 8.1 contract.
 
 - Published through draft PR #19 (OPEN / DRAFT / UNMERGED), head at PR creation `77a37196755fd0522a2d6f61c6eeeb492930f428`; targets `senior/b2g73-integrated-design-2026-12-07`. No merge or deployment.
+
+### Senior Session 345 — B2G-8.1 contract completion and qualified seal (2026-12-08)
+
+- Completed the 8.1 contract from the Session 344 draft. Published `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_2026-12-08.md`.
+- Resolved numeric freshness maxima and stale ceilings; exact checkedAt/publishedAt/contentVersion semantics; route-level classification for all 37 entry points; cache privacy exclusions; local-vs-account boundary; offline startup/failure behaviour; cache validation requirements; update/rollback contract; English/Bengali/Hindi copy proposals.
+- Conservative contract: exact public allowlist only; no auth/account/admin/personal/notification/Supabase/database/live-response cache; bank shards only when manifest-bound and integrity-validated; bounded current/previous build/manifest retention.
+- Owner asked to complete and seal 8.1. Recorded owner-authorised contract-baseline acceptance. Independent human review was NOT performed; no independent sign-off claimed. Bengali/Hindi copy still needs native-language product review before release.
+- B2G-8.1 disposition: COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE. B2G-8.2 may start design-only. B2G-8.3 implementation is NOT AUTHORIZED by this seal.
+- No application, worker, manifest, UI, server header, Supabase/RLS, auth, push, DB, production, build/test, browser/offline/device/accessibility, Actions, deployment or billing change. No runtime success claim.
+- PR #19 remains OPEN / DRAFT / UNMERGED; no merge or deployment.
+
