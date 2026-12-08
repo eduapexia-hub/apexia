@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - senior/b2g84-network-status-live-region-2026-12-08
+      - senior/b2g84-admineditors-hardening-2026-12-08
     paths:
       - "app/**"
       - "components/**"
@@ -16,6 +17,7 @@ on:
   pull_request:
     branches:
       - senior/b2g85-device-accessibility-validation-2026-12-08
+      - senior/b2g84-network-status-live-region-2026-12-08
     paths:
       - "app/**"
       - "components/**"
@@ -53,6 +55,9 @@ jobs:
 
       - name: Run B2G-8.4 network UX source-contract tests
         run: npm run test:b2g84-network-ux
+
+      - name: Run B2G-8.4 AdminEditors safety tests
+        run: npm run test:b2g84-admin-editors
 
       - name: TypeScript validation
         run: npx tsc --noEmit
