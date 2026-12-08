@@ -1,3 +1,7 @@
+## Current checkpoint — Senior Session 372 (2026-12-09)
+
+B2G-8.5 exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`; PR #25 OPEN/DRAFT/UNMERGED. Dedicated workflow active; run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333): focused B2G-8.5 and inherited B2G-8.4 suites plus TypeScript PASS; production build in progress at checkpoint. Install-button contrast source correction added. Physical-device/rendered accessibility and installability checks remain NOT RUN; 8.5 not sealed. B2G-8.4 remains SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See [Session 372 report](session-reports/SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md).
+
 ### Session 355 addendum — route-level findings
 
 The 37-route entry pass found concrete UX gaps in /daily-quiz, /exams/live, /tests/live, /practice, /resources and /syllabus-prototype. These are recorded in B2G-8.4 contract §9. Full nested child/form review remains open; no application code has changed.
