@@ -932,3 +932,8 @@ B2G-8.4 is SEALED WITH QUALIFICATIONS under D-B2G-028; 8.5 is released to procee
 ## B2G-8.5 — Session 371 install prompt responsive/accessibility remediation
 
 The install prompt now constrains width, wraps label/content, respects the bottom safe-area and exposes 44px action targets with a descriptive dismiss name. Six source assertions were added and registered. Exact-head Actions lookups returned no runs, so automated execution/build remain NOT RUN; all rendered/device/manual gates remain NOT RUN. Continue exact-head CI and Session 356 device matrix. B2G-8.5 remains IN PROGRESS / NOT SEALED. See Session 371 report.
+
+
+## B2G-8.5 — Session 372 exact-head CI and contrast correction
+
+A dedicated branch-scoped workflow is active and run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) targets exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`. Seven B2G-8.5 source checks, inherited B2G-8.4 network/AdminEditors suites and TypeScript passed; production build/repository assertions were still in progress at the checkpoint. Install-button text foreground corrected to `#654000` (calculated 5.12:1 on darkest gradient stop) and a regression assertion added. Next: obtain final build conclusion, then execute Session 356 physical-device/browser/accessibility matrix. Do not infer rendered contrast or installability from source calculations. B2G-8.5 remains IN PROGRESS / NOT SEALED; 8.6 stays downstream.
