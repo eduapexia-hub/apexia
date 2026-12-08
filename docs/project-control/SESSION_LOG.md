@@ -2159,3 +2159,13 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - GitHub fetch-back JSON QA: 10/10 structural checks PASS; source A01–A30 blob SHA preserved. Fixture blob d5afecb383b074b66f786a30dc05a1618e3f7a28; oracle blob 658dd418d389bb756880798c5347b2c790382b7a.
 - Published report docs/project-control/session-reports/SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md. No adapter/harness, semantic execution, build/generator, DB/Supabase, canonical/runtime/output, Actions, deployment, billing or PR lifecycle action.
 - B2G-7.3 IN PROGRESS / NOT SEALED. Human independent review, CA-05 pinned compatibility baseline, CA-06 network-isolation qualification and separate owner implementation decision remain open. B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
+
+### Senior Session 326 — oracle assertion expansion and human review guide (2026-12-08)
+
+- Expanded test-only A01–A30 oracle with 97 individually identified per-case assertion requirements and 12 global invariants, based on Session 320 contract. Fetch-back structural audit PASS: 30 cases; all have assertions; assertion IDs unique; 97 per-case assertions; 12 global invariants. Oracle blob SHA f5d73570a4a70f1be190671f342fba98735ba62e.
+- These are machine-readable assertion requirements, not computed expected output snapshots, executable predicates, adapter or semantic test results. Human review must assess correctness/sufficiency.
+- Recovered Session 315/317/318 limits: consumer inventory bounded, not exhaustive; generated-output runtime parity unrun; Jobs build deletes public/jobs; feeds mutate CSV/RSS/sitemap; Life Engine generator writes output and uses module-derived root; npm build invokes Supabase fetching/writing generator; SyllabusMapEditor is live DB write surface; old candidate tests hard-code /home/user/ and contain missing case-sensitive import. None executed.
+- OS-level network-disabled sandbox remains NOT VERIFIED; fetch sentinel/static guards are not equivalent. CA-06 NOT PROVEN.
+- Human exact-HEAD review scope and owner review/go-ahead guidance documented in Session 326 report. Reviewer must be a natural person distinct from implementing senior, classify PASS/CONDITIONAL/FAIL/NOT VERIFIED, name exact SHA and findings/conditions. Separate exact-scope owner implementation decision follows review.
+- No adapter/harness execution, semantic tests, build/generator, DB, canonical/production output, CI, deployment, billing or merge. B2G-7.3 not sealed; B2-F G-11 deferred; B2G-8 gated; M5 not accepted.
