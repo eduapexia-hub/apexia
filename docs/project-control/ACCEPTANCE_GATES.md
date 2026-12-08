@@ -1,3 +1,23 @@
+## Senior Session 347 — B2G-8.3 implementation checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Explicit owner implementation approval | PASS | Current Session 347 conversation; scoped to 8.2 constraints |
+| Old broad same-origin GET cache removed | PASS — SOURCE IMPLEMENTATION | New worker has no fetch event handler |
+| Exact known legacy cache cleanup | PASS — NODE MOCK | Activation awaits deletion of only `apexia-v253-2026-11-06-wave36-editorial` |
+| Unknown cache namespaces preserved | PASS — SOURCE / NODE MOCK | No cache key enumeration or generic deletion |
+| Push display and deep link retained | PASS — NODE MOCK | Two focused tests |
+| Offline banner truthful | PASS — SOURCE ASSERTION | No saved-pages/lessons promise |
+| Focused Node safety tests | PASS | 5/5, 0 failures, 0 skipped; mocked VM only |
+| Trusted release-manifest authenticity/key custody | OPEN | No signing key or trust-root design approved/implemented |
+| Complete eligible-resource allowlist and integrity pipeline | NOT IMPLEMENTED | No lesson/test/bank/build-asset cache writes |
+| Numeric byte budgets | OPEN | Full asset inventory/device measurements not complete; large blueprint JSON excluded |
+| Browser/Android Cache Storage and offline/update/rollback | NOT RUN | No real browser/device runtime |
+| Full build, Actions, accessibility, performance | NOT RUN | No CI/build execution |
+| Independent human review | NOT PERFORMED | Sole-senior implementation; no independent reviewer |
+| B2G-8.3 overall | **IN PROGRESS / NOT SEALED** | Safety interlock only; full offline cache implementation remains open |
+
+No production, DB/Supabase, auth/RLS, secret, paid-service, deployment, billing or merge action.
 ## Senior Session 346 — B2G-8.2 design disposition (2026-12-08)
 
 | Gate | Status | Qualification |
