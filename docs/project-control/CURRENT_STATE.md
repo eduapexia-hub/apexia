@@ -2345,3 +2345,13 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 ### Session 372 final validation addendum
 
 Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` is 30 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+## Senior Session 373 — B2G-8.5 non-text contrast remediation (2026-12-09)
+
+- Independently recalculated installability UI contrast from fetched source. Prior Install/Dismiss borders #B28700 were approximately 1.84:1 against #FFB300 and 2.07:1 against #FFC400, below 3:1 non-text contrast where control boundaries are needed.
+- Updated both control borders to #654000; calculated ratios are approximately 5.12:1 against #FFB300 and 5.75:1 against #FFC400. Added an eighth source-contract assertion covering both borders.
+- Current exact PR #25 head: e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Commits: 810a68b (source), eb82528 (test addition), e7b5b53 (test formatting correction after fetch-back review).
+- Actions run 48158453887 at exact head: dependency install, B2G-8.5 source suite (8 tests), inherited network UX and AdminEditors suites PASS; TypeScript/build still in progress at checkpoint. Prior run 48155821333 remains SUCCESS only for prior candidate 7a57d672.
+- Current PR #25 OPEN/DRAFT/UNMERGED. B2G-8.5 remains IN PROGRESS / NOT SEALED. Rendered contrast, Android/browser installability, 200% zoom/reflow, keyboard/focus, TalkBack/desktop screen reader, network/storage/service-worker lifecycle, push/deep-link and no-JS manual checks remain NOT RUN. No merge/deployment/production/DB/auth/secrets/billing changes. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: session-reports/SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md.
