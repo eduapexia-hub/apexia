@@ -65,8 +65,55 @@ export function evaluateB2G73Fixture(input, options = {}) {
   const linkIndex = indexById(links,"SourceEvidenceLink",diagnostics);
   const verifiedCycleIds = [], excludedCandidateIds = [];
 
+  const authorityIndex = indexById(input.authorities ?? [],"Authority",diagnostics);
+  const postIndex = indexById(input.posts ?? [],"Post",diagnostics);
+  const routeIndex = routes;
+  const schemeVersionIndex = indexById(input.schemeVersions ?? [],"SchemeVersion",diagnostics);
+  const stageIndex = indexById(input.stages ?? [],"Stage",diagnostics);
+  const paperIndex = indexById(input.papers ?? [],"Paper",diagnostics);
+  const editorialTopicIndex = indexById(input.editorialTopics ?? [],"EditorialTopic",diagnostics);
+  for (const route of routeIndex.values()) {
+    requireReference(authorityIndex,route.authorityId,"ROUTE_AUTHORITY_UNRESOLVED","Route",route.id,diagnostics,"Route authority must resolve.");
+    requireReference(postIndex,route.postId,"ROUTE_POST_UNRESOLVED","Route",route.id,diagnostics,"Route post must resolve.");
+    requireReference(authorityIndex,route.employerId,"ROUTE_EMPLOYER_UNRESOLVED","Route",route.id,diagnostics,"Route employer must resolve.");
+  }
+  for (const event of eventIndex.values()) requireReference(authorityIndex,event.issuerAuthorityId,"EVENT_ISSUER_UNRESOLVED","RecruitmentEvent",event.id,diagnostics,"Event issuer authority must resolve.");
   for (const version of versionIndex.values()) requireReference(artifactIndex,version.artifactId,"ARTIFACT_VERSION_UNRESOLVED","SourceVersion",version.id,diagnostics,"SourceVersion must point to its own retained SourceArtifact.");
   for (const span of spanIndex.values()) requireReference(versionIndex,span.sourceVersionId,"SPAN_VERSION_UNRESOLVED","EvidenceSpan",span.id,diagnostics,"EvidenceSpan cannot be borrowed from another or missing SourceVersion.");
+  for (const locator of locatorIndex.values()) {
+    requireReference(versionIndex,locator.sourceVersionId,"LOCATOR_VERSION_UNRESOLVED","SourceLocator",locator.id,diagnostics,"SourceLocator version must resolve.");
+    requireReference(artifactIndex,locator.sourceArtifactId,"LOCATOR_ARTIFACT_UNRESOLVED","SourceLocator",locator.id,diagnostics,"SourceLocator artifact must resolve when supplied.");
+  }
+  for (const scheme of schemeVersionIndex.values()) {
+    requireReference(cycleIndex,scheme.cycleId,"SCHEME_CYCLE_UNRESOLVED","SchemeVersion",scheme.id,diagnostics,"Scheme version cycle must resolve.");
+    requireReference(routeIndex,scheme.routeId,"SCHEME_ROUTE_UNRESOLVED","SchemeVersion",scheme.id,diagnostics,"Scheme version route must resolve when supplied.");
+    requireReference(versionIndex,scheme.sourceVersionId,"SCHEME_SOURCE_VERSION_UNRESOLVED","SchemeVersion",scheme.id,diagnostics,"Scheme version source must resolve when supplied.");
+    requireReference(schemeVersionIndex,scheme.supersedesId,"SCHEME_SUPERSEDES_UNRESOLVED","SchemeVersion",scheme.id,diagnostics,"Superseded scheme version must resolve when supplied.");
+  }
+  for (const stage of input.stages ?? []) requireReference(cycleIndex,stage.cycleId,"STAGE_CYCLE_UNRESOLVED","Stage",stage.id,diagnostics,"Stage cycle must resolve when supplied.");
+  for (const paper of input.papers ?? []) requireReference(stageIndex,paper.stageId,"PAPER_STAGE_UNRESOLVED","Paper",paper.id,diagnostics,"Paper parent stage must resolve.");
+  for (const subject of input.subjects ?? []) {
+    const parentIndex = subject.parentType === "STAGE" ? stageIndex : subject.parentType === "PAPER" ? paperIndex : null;
+    if (parentIndex) requireReference(parentIndex,subject.parentId,"SUBJECT_PARENT_UNRESOLVED","Subject",subject.id,diagnostics,"Subject's explicit parent must resolve.");
+  }
+  for (const item of input.officialItems ?? []) {
+    requireReference(schemeVersionIndex,item.schemeVersionId,"OFFICIAL_ITEM_SCHEME_UNRESOLVED","OfficialItem",item.id,diagnostics,"Official item scheme version must resolve when supplied.");
+    requireReference(stageIndex,item.stageId,"OFFICIAL_ITEM_STAGE_UNRESOLVED","OfficialItem",item.id,diagnostics,"Official item stage must resolve when supplied.");
+    const parentIndex = item.parentType === "STAGE" ? stageIndex : item.parentType === "PAPER" ? paperIndex : null;
+    if (parentIndex) requireReference(parentIndex,item.parentId,"OFFICIAL_ITEM_PARENT_UNRESOLVED","OfficialItem",item.id,diagnostics,"Official item explicit parent must resolve.");
+  }
+  for (const mapping of input.studyRequirementMappings ?? []) for (const linkId of mapping.officialEvidenceLinkIds ?? []) {
+    requireReference(linkIndex,linkId,"STUDY_MAP_EVIDENCE_UNRESOLVED","StudyRequirementMap",mapping.id,diagnostics,"Study requirement evidence link must resolve.");
+  }
+  for (const mapping of input.lessonMappings ?? []) {
+    requireReference(editorialTopicIndex,mapping.topicId,"LESSON_TOPIC_UNRESOLVED","LessonMapping",mapping.id,diagnostics,"Editorial topic mapping target must resolve.");
+    requireReference(indexById(input.officialItems ?? [],"OfficialItem",diagnostics),mapping.officialItemId,"LESSON_OFFICIAL_ITEM_UNRESOLVED","LessonMapping",mapping.id,diagnostics,"Official item mapping target must resolve when supplied.");
+  }
+  for (const edge of input.lineageEdges ?? []) {
+    requireReference(versionIndex,edge.fromId ?? edge.from,"LINEAGE_FROM_UNRESOLVED","Lineage",edge.id,diagnostics,"Lineage source version must resolve.");
+    requireReference(versionIndex,edge.toId ?? edge.to,"LINEAGE_TO_UNRESOLVED","Lineage",edge.id,diagnostics,"Lineage target version must resolve.");
+  }
+
   for (const event of eventIndex.values()) for (const linkId of event.evidenceLinkIds ?? []) {
     requireReference(linkIndex,linkId,"EVENT_EVIDENCE_LINK_UNRESOLVED","RecruitmentEvent",event.id,diagnostics,"Event evidence link must resolve explicitly.");
   }
@@ -75,8 +122,11 @@ export function evaluateB2G73Fixture(input, options = {}) {
       diagnostics.push(diagnostic("CYCLE_ROUTE_UNRESOLVED","REVIEW_REQUIRED","RecruitmentCycle",cycle.id,null,"Cycle has no resolvable route; retain but exclude from verified denominator."));
       excludedCandidateIds.push(cycle.id ?? null); continue;
     }
+    if (cycle.sourceId) requireReference(artifactIndex,cycle.sourceId,"CYCLE_SOURCE_UNRESOLVED","RecruitmentCycle",cycle.id,diagnostics,"Cycle source artifact must resolve.");
+    else diagnostics.push(diagnostic("CYCLE_SOURCE_UNRESOLVED","REVIEW_REQUIRED","RecruitmentCycle",cycle.id,null,"Cycle lacks a source artifact; exclude from verified denominator."));
     if (cycle.eventId) requireReference(eventIndex,cycle.eventId,"EVENT_IDENTITY_UNPROVEN","RecruitmentCycle",cycle.id,diagnostics,"Cycle event reference is unresolved; do not infer event identity.");
-    if (cycle.identityStatus === "VERIFIED" && (!cycle.eventId || eventIndex.has(cycle.eventId))) verifiedCycleIds.push(cycle.id);
+    const sourceResolved = Boolean(cycle.sourceId && artifactIndex.has(cycle.sourceId));
+    if (cycle.identityStatus === "VERIFIED" && sourceResolved && (!cycle.eventId || eventIndex.has(cycle.eventId))) verifiedCycleIds.push(cycle.id);
     else excludedCandidateIds.push(cycle.id);
   }
 
