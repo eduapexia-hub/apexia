@@ -182,7 +182,8 @@ test("push heartbeat and subscription failures stay operation-specific and retry
   assert.match(push, /Retry setup/i);
   assert.match(push, /page connectivity is separate from this alert-service result/i);
   assert.match(push, /disabled=\{busy\}/);
-  assert.match(push, /if \(busy\) return/);
+  assert.match(push, /heartbeatRef\.current\) return/);
+  assert.match(push, /enableRef\.current\) return/);
   assert.match(push, /role="alert"/);
   assert.doesNotMatch(push, /\.catch\(\(\) => \{\}\)/);
 });
