@@ -1,3 +1,11 @@
+### Senior Session 333 — B2G-7.3 oracle/fixture reconciliation and CI guard (2026-12-08)
+
+- Reconciled A05-E01 to count four cycle-targeted evidence links (the fixture's fifth link is event-identity evidence); reconciled A24-E01 to count event issuer plus four explicit role links as five role capacities.
+- Updated oracle and coverage matrix; added two regression guards. No fixture rows or canonical/production data changed.
+- Exact tested HEAD `5335adb169270a68671b4bd24c311e413955c584`; Actions run `48014535889` SUCCESS; 14 authored Node tests.
+- 97 semantic predicates / 12 global invariants remain incomplete; H3–H6 and exact-HEAD human review remain open. B2G-7.3 not sealed.
+- Report: `session-reports/SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md`.
+
 ### Senior Session 332 — B2G-7.3 runtime failure correction and first green CI (2026-12-08)
 
 - Recovered the actual isolated workflow and inspected its failed run. Initial run 47996196869 failed 3/12: optional legacyRelations absent-vs-empty assertion, A29 fixture lineage endpoint format mismatch, and missing cross-Version span binding validation.
