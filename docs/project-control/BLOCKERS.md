@@ -1,3 +1,10 @@
+## Senior Session 364 — B2G-8.4 AdminEditors initial-load correction (2026-12-09)
+
+- Five editor empty-state conditions were missing their initial `loaded` gate. The UI could transiently announce no rows before its first request completed. Corrected all five; verified seven total `EmptyNotice` conditions now require `loaded` or selected-chapter `lessonsLoaded`.
+- Regression test enumerates all seven conditions. Exact Actions run #183 (`48137696265`) SUCCESS on `be21011aac728b46a4f9d3748a5a89369564f220`: network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300/1,300 static pages and repository assertions PASS.
+- **Still OPEN:** actual rendered React interactions and browser/API fault injection; nested subject/chapter request ordering and shared load-error behavior; native Bengali/Hindi content review; durable orphan-storage cleanup recovery; Android/browser installability/accessibility; performance/regression. No live Supabase writes or production tests.
+- PR #24 remains OPEN / DRAFT / UNMERGED. B2G-8.4 remains IN PROGRESS / NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## B2G-8.4 — Session 361 status and remaining blockers
 
 - **Automated source/build gate: PASS at exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`.** Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS: 28/28 tests, TypeScript, production build, 1,300/1,300 static pages and repository assertions PASS.
