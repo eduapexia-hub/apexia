@@ -1,3 +1,15 @@
+### Senior Session 355 addendum — route entry audit
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Next.js route page entry inventory | PASS — 37/37 enumerated | Exact branch tree |
+| Exam/test live route failure vs missing | OPEN | Rejections currently map to missing/unpublished |
+| Daily quiz load failure vs empty | OPEN | Sampler rejection maps to [] |
+| Practice offline copy truthfulness | OPEN | Error text references device cache |
+| Resources rejection/empty distinction | OPEN | DbResources has no catch |
+| Syllabus prototype retry | OPEN | Error shown, no retry |
+| Nested child/form input preservation | OPEN | Not exhaustive |
+
 ### Senior Session 355 addendum — shared-component review
 
 | Gate | Status | Evidence / qualification |
