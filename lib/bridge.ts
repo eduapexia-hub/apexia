@@ -212,7 +212,7 @@ export async function deleteResourceFile(path: string): Promise<void> {
   try { await getSupabase()?.storage.from("resources").remove([path]); } catch {}
 }
 export async function fetchPublishedResources(): Promise<ResourceRow[]> {
-  const rows = await dbPublished("resources", { order: "created_at", limit: 60 });
+  const rows = await dbPublishedStrict("resources", { order: "created_at", limit: 60 });
   return (rows as unknown as ResourceRow[]).slice().reverse();
 }
 
@@ -220,4 +220,11 @@ export async function fetchPublishedResources(): Promise<ResourceRow[]> {
 export async function dbPublished(table: string, opts: { order?: string; limit?: number } = {}): Promise<DbRow[]> {
   const r = await dbList(table, { eq: ["status", "published"], order: opts.order, limit: opts.limit ?? 50 });
   return r.ok ? (r.data ?? []) : [];
+}
+
+/** Strict public read for UI surfaces that must distinguish empty from unavailable. */
+export async function dbPublishedStrict(table: string, opts: { order?: string; limit?: number } = {}): Promise<DbRow[]> {
+  const r = await dbList(table, { eq: ["status", "published"], order: opts.order, limit: opts.limit ?? 50 });
+  if (!r.ok) throw new Error(r.error ?? `Published ${table} data is unavailable`);
+  return r.data ?? [];
 }
