@@ -30,6 +30,7 @@ export function useShardPool(subjects: string[] | "__full__" | null) {
   const [pool, setPool] = useState<Pool | null>(null);
   const [error, setError] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [supplementError, setSupplementError] = useState(false);
   const [retry, setRetry] = useState(0);
   const key = subjects === "__full__" ? "__full__" : subjects ? subjects.join("|") : "";
   useEffect(() => {
@@ -37,6 +38,7 @@ export function useShardPool(subjects: string[] | "__full__" | null) {
     let active = true;
     setPool(null);
     setError(false);
+    setSupplementError(false);
     setLoading(true);
     (async () => {
       try {
@@ -46,10 +48,11 @@ export function useShardPool(subjects: string[] | "__full__" | null) {
           : (await Promise.all(subjects.map((subject) => fetchSubjectShard(subject)))).flat();
         let merged = rows;
         try {
-          const db = await fetchDbQuestions();
+          const db = await fetchDbQuestions(true);
           if (db.length) merged = mergePool(db as Pool, rows);
         } catch {
-          // The static bank remains usable; this optional supplement is best-effort.
+          // Keep the static bank usable, but disclose that live admin additions were unavailable.
+          if (active) setSupplementError(true);
         }
         if (active) setPool(merged);
       } catch {
@@ -61,7 +64,7 @@ export function useShardPool(subjects: string[] | "__full__" | null) {
     return () => { active = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, retry]);
-  return { pool, error, loading, retry: () => setRetry((n) => n + 1) };
+  return { pool, error, loading, supplementError, retry: () => setRetry((n) => n + 1) };
 }
 
 export default function AutoSeries() {
