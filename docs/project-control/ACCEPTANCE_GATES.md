@@ -1,3 +1,18 @@
+## Senior Session 335 — B2G-7.3 semantic oracle A09–A17 checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A17 per-case oracle predicates | PASS — 55/55 | Executed one-to-one against synthetic fixture inputs and adapter outputs |
+| A18–A30 per-case oracle predicates | NOT IMPLEMENTED / NOT EXECUTED | 42 assertions remain |
+| 12 global invariants | NOT COMPLETE | Separate executable invariant suite required |
+| Isolated Actions suite | PASS | Run 48018308706; exact SHA a7e7656ba9387c14a1fb0e2a630b534f6268c1ae |
+| H3 namespace/provenance/hierarchy | PARTIAL | Additional semantic matrix required |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
 ## Senior Session 334 — B2G-7.3 semantic oracle A01–A08 checkpoint (2026-12-08)
 
 | Gate | Status | Qualification |
