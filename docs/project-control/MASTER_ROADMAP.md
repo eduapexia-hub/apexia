@@ -1,3 +1,7 @@
+## B2G-7.3 — Session 316 fixture-document structural validation and next gates (2026-12-07)
+
+A01–A30 JSON document passed 10/10 structural assertions against its exact PR #18 blob. This does not execute semantic cases or validate an adapter. Continue remaining bounded consumer/write inventory, specify a no-network temporary-root harness and old/new projection/failure-injection assertions, then obtain independent review. Schema freeze, adapter/runtime/DB work and consumer switching remain gated on separate owner implementation approval. 7.3 NOT SEALED.
+
 ## B2G-7.3 — route/cycle cardinality evidence (Session 312, 2026-12-07)
 
 30 candidate cycles reference 26 routes; four routes have multiple cycles. Shared index URLs do not prove shared recruitment events; seven WBPSC index-linked cycles carry distinct advertisements. Hooghly DRP July/October 2025 records remain separate pending review. Recommendation: one route per Cycle, multiple Cycles per Route; optional RecruitmentEvent group only when exact official notice establishes common event. No schema freeze.
@@ -785,3 +789,31 @@ Deliverables: docs/b2g/B2G-7.2-A_REPOSITORY_SOURCE_CYCLE_SYLLABUS_GAP_INVENTORY_
 ## B2G-7.2 next source scope decision — Session 301 (2026-12-07)
 
 Published a 12-group exact official-source follow-up proposal from existing residuals only: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. Status PROPOSED / OWNER APPROVAL REQUIRED; no new external check or retrieval. If approved, one manual/read-only/$0 issuer-index/direct-source pass, exact target groups only, stop on blocked/unverified host, preserve custody/extraction uncertainty. No adjacent crawl, retry, alternate host, mirror promotion, Azure Blob access, canonical/schema/app/DB/runtime/Actions/deployment/billing/merge/denominator/M5/M6 action. If declined, repository-only residual disposition. 7.2 remains IN PROGRESS / NOT SEALED.
+## B2G-7.3 — Sessions 313–315 consolidated design and compatibility checkpoint (2026-12-07)
+
+- Session 313: Phase 1.5 adversarial review; A01–A30 design extension; source/cycle identity, OfficialItem and provenance findings.
+- Session 314: owner approved route-specific Cycles with optional shared RecruitmentEvent only when the exact common originating advertisement/notification is evidence-established; identity/provenance contract and 30 synthetic vectors published (not executed).
+- Session 315: bounded consumer compatibility and reversible-adapter matrix published after 3,442-blob tree enumeration and principal consumer inspection. Destructive build, network-writing syllabus generator, live DB editor and hard-coded candidate test paths were identified and not run.
+- Archive correction: Session 312 report path is valid on current PR #15 base `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`; the stale PR #16 fork's older snapshot is the one with CSV content at that path. Preserve the valid PR #15 report.
+
+**Next:** complete source-content and generated-output inventory; define safe temporary-root offline fixture harness; prepare projection parity/failure-injection/rollback checks; obtain independent review. B2G-7.3 remains IN PROGRESS; no schema freeze, implementation, denominator freeze or canonical mutation.
+
+### B2G-7.3 integration branch — PR #18
+
+Sessions 313–315 are consolidated on `senior/b2g73-integrated-design-2026-12-07`, based on current PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`. Draft PR #18 is OPEN / UNMERGED and mergeable against PR #15's immediate base at last check. PR #16/#17 remain open on older stacked branches and are not merged or rewritten. No PR lifecycle action beyond opening #18.
+
+
+## B2G-7.3 / B2G-8 handoff — Session 341 (2026-12-08)
+
+B2G-7.3 is SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026. The owner personally reviewed and accepted the package and explicitly waived the second-person independent review for this sub-milestone only. The record explicitly states that independent review was NOT PERFORMED; PR #18 still has zero reviews and zero threads. Technical evidence: 97/97 per-case, 12/12 global, H0–H6 with H6 scope qualification, 74/74 Actions tests and 5/5 static CSV parity at tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 / run 48022165810.
+
+B2G-8 (PWA/offline experience, planned 8.0–8.6) is eligible for its own controlled planning/bootstrap. First recover its plan, dependencies, entry/exit criteria, current task status and safe boundaries; do not infer implementation authorization from the 7.3 seal. B2-F G-11 remains deferred. M5 remains not accepted.
+
+
+## B2G-8.0 first-pass inventory — Session 342 (2026-12-08)
+
+Read-only source inventory found existing manifest, service worker, PWA setup/install/offline UI, push setup and global root integration. Recursive tree: 4,530 entries, 37 Next app route/page entry files. Key source files and SHAs are recorded in Session 342.
+
+Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currently applies network-first caching to all same-origin GETs except /api, /admin and /auth; route-level sensitivity classification is not complete; cache age/entry limits/freshness/eviction/quota handling and response validation are not visible; immediate skipWaiting + old-cache deletion has no visible user-mediated update lifecycle; registration errors are silent; offline banner claim is broader than proven cached coverage. These are source-level observations, not runtime test findings.
+
+**8.0 remains IN PROGRESS / NOT ACCEPTED.** Next: classify all 37 routes and data sources, map cache eligibility/exclusions and user-specific content boundaries, verify install icon metadata and current product claims, then publish complete inventory. Only after that prepare 8.1 offline/freshness contract. No code/runtime change or deployment.

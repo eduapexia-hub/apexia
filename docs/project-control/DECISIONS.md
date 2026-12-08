@@ -707,3 +707,14 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Stop rules:** No adjacent year/family/post/domain crawl, no repeated retry, no alternate/ambiguous host workaround, no login/anti-bot bypass, no accounts/credentials, no paid services, no automated bulk requests or polling. Stop and mark blocked/not located if access/source authenticity fails.
 - **Not authorized by this approval:** Canonical syllabus/candidate data, hierarchy/schema, app, DB, production writes, runtime/Actions, deployment, billing, paid resource, main write, merge/PR lifecycle, denominator freeze, B2G-7.2 seal, M5 acceptance or M6 start. Further source acquisition beyond ACQ-01..17 needs a new exact owner scope.
 - **Result:** Session 298 bounded source/index inspection complete with qualifications; no new original bytes retained and no page-level syllabus extraction; 7.2-D custody/extraction partial/open. See Session 298 report and register.
+
+
+## D-B2G-026 — Owner-reviewed qualified B2G-7.3 seal and independent-review exception (2026-12-08)
+
+- **Authority:** Owner's explicit instruction: they personally reviewed B2G-7.3, found it satisfactory, stated no second reviewer was available, and approved proceeding on the basis of their own review and approval.
+- **Decision:** B2G-7.3 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. The second-natural-person independent review is **WAIVED BY OWNER — NOT PERFORMED** for B2G-7.3 only. This is not an independent review, independent senior sign-off, or GitHub APPROVE review. PR #18 remains with zero submitted reviews and zero review threads.
+- **Evidence accepted:** 97/97 A01–A30 assertions; 12/12 global assertions; H0–H6 PASS with H6 scope qualification; Actions run 48022165810 with 74/74 tests; 5/5 static CSV parity. Tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2. Session 340 checkpoint 644a1e2b85ae4f0365426c9f949164da35e98c24; ten intervening commits were documentation/control-only.
+- **Risk accepted:** No second natural person independently inspected the exact branch tip. The owner accepts this governance risk for this sub-milestone closure. Bounded compatibility inventory, static projection scope and H6 pre-isolation checkout/image-pull qualification remain explicit.
+- **Boundaries:** Test-only synthetic adapter/harness acceptance only. No production schema freeze, canonical data mutation, DB/Supabase action, consumer switch, production runtime, deployment, billing, PR merge or M5 acceptance. No automatic waiver for B2G-8, later sub-milestones or M5.
+- **Next:** B2G-8 may enter its own gated planning/bootstrap after its plan and entry criteria are recovered. B2-F G-11 remains deferred; M5 remains not accepted.
+- **Record:** Session 341 report `docs/project-control/session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md`.

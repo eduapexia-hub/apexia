@@ -1,3 +1,43 @@
+## Current B2G-8 checkpoint — Senior Session 342 (2026-12-08)
+
+B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed and explicitly waived the second-person review for B2G-7.3 only; independent human review is honestly recorded as **WAIVED BY OWNER — NOT PERFORMED**. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
+
+B2G-8.0 is **IN PROGRESS — FIRST-PASS REPOSITORY INVENTORY RECORDED**, not complete or sealed. Existing manifest, service worker, PWA setup and push setup were inspected. 37 Next app route/page entry files were counted. Broad same-origin runtime caching, route classification, freshness/quota handling and update lifecycle require further review. See [Session 342](session-reports/SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md). No code or production change was made.
+
+## Current B2G-7.3 checkpoint — Senior Session 341 (2026-12-08)
+
+B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed the package and explicitly waived the second-person independent review for this sub-milestone only. Independent review is recorded honestly as **WAIVED BY OWNER — NOT PERFORMED**; PR #18 still has zero submitted reviews and zero threads. Technical evidence remains 97/97 per-case, 12/12 global, H0–H6 with H6 qualification, 74/74 tests and 5/5 static CSV parity. See [Session 341](session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md).
+
+B2G-8 is eligible for its own controlled planning/bootstrap after recovery of its exact plan and entry criteria. No implementation approval is implied. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
+
+## Current B2G-7.3 checkpoint — Senior Session 324 (2026-12-08)
+
+Session 324 completed a fresh AI adversarial design review at exact HEAD `5842202d57d9000f45b38e67974b90548d4a4c69`. Verdict **CONDITIONAL**: architecture direction is coherent, but A18's positive byte-identity fixture and the machine-readable H2 expected-output oracle require correction; A27/A29 need clarification; H4 parity and OS-level network isolation remain unproven. The reviewer is AI, not a natural person, so formal independent-person review remains outstanding. No adapter/semantic execution or implementation is authorized. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 324](session-reports/SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 321 (2026-12-07)
+
+Session 321 prepared a self-contained independent design-review packet for the owner-approved architecture, provenance contract, structured A01–A30 fixtures, offline harness and pure adapter test interface. Review is **NOT YET PERFORMED**; no independent reviewer has certified the design. B2G-7.3 remains IN PROGRESS / NOT SEALED. After review, a separate owner implementation decision is required before code/schema/DB/runtime work. See [Session 321](session-reports/SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md) and [review packet](../b2g/B2G-7.3_INDEPENDENT_DESIGN_REVIEW_PACKET_SESSION321_2026-12-07.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 320 (2026-12-07)
+
+Session 320 published a provisional pure adapter test interface and exact semantic assertion oracle for A01–A30. This is design-only; no adapter implementation or semantic execution exists. The structured fixture draft has 30 cases, 8/8 structural/fidelity checks and zero unintended extended reference defects. Independent review and a separate owner implementation decision remain outstanding. See [Session 320](session-reports/SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md) and [interface contract](../b2g/B2G-7.3_PURE_ADAPTER_INTERFACE_AND_SEMANTIC_ASSERTION_CONTRACT_SESSION320_2026-12-07.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 319 (2026-12-07)
+
+Session 319 found that original A01–A30 `input` values are descriptive strings, so they were not directly executable. A separate structured synthetic input draft now contains 30 object inputs; exact IDs/titles/descriptions/expected outcomes/invariants are preserved. 8/8 structural/fidelity assertions pass, with zero unintended core reference-integrity problems. The new draft remains NOT EXECUTED and is not a production schema. See [Session 319](session-reports/SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md), [structured fixture JSON](../b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json), and [input contract](../b2g/B2G-7.3_STRUCTURED_FIXTURE_INPUT_CONTRACT_SESSION319_2026-12-07.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 318 (2026-12-07)
+
+Session 318 published the H0–H6 offline harness contract and A01–A30 semantic coverage map. The harness is not implemented; H1 alone has a prior 10/10 structural pass. H2 semantic execution, H4 parity and H5 failure-injection remain unrun. No schema/adapter/DB/runtime approval is implied. See [Session 318](session-reports/SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md) and [harness contract](../b2g/B2G-7.3_OFFLINE_HARNESS_AND_ADVERSARIAL_EXECUTION_CONTRACT_SESSION318_2026-12-07.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 317 (2026-12-07)
+
+Session 317 completed a bounded source-content/generated-output compatibility pass at PR #18 HEAD `664c6d040d64cbb2c4bcfd72c70a6534da0f9284`. It confirmed 35 Jobs family rows, zero Jobs cycle/cycle-authority edges, generated-output write boundaries, a Supabase/networking `npm run build` hazard, and a case-sensitive missing import in the existing Phase 1.5 candidate test script. No runtime/build/test/DB operation was executed. B2G-7.3 remains **IN PROGRESS / NOT SEALED**. See [Session 317](session-reports/SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md) and [compatibility addendum](../b2g/B2G-7.3_SOURCE_CONTENT_AND_GENERATED_OUTPUT_COMPATIBILITY_ADDENDUM_SESSION317_2026-12-07.md).
+
+## Current B2G-7.3 checkpoint — Senior Session 316 (2026-12-07)
+
+B2G-7.3 remains **IN PROGRESS / NOT SEALED**. PR #18 is OPEN / DRAFT / UNMERGED at the Session 316 verified head. A01–A30 passed 10/10 structural assertions only; semantic fixture execution, exhaustive compatibility search, offline harness, independent review and separate implementation approval remain outstanding. Continue from [Session 316](session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md). B2-F G-11 remains DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
 ## Current B2G-7.1 checkpoint — Senior Session 295 (2026-12-07)
 
 The consolidated [B2G-7.1 residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md) recommends **TECHNICAL PACKAGE COMPLETE WITH QUALIFICATIONS — READY FOR INDEPENDENT REVIEW AND OWNER DECISION; NOT SEALED**. The 88-row register/custody package, 146-link lineage matrix, candidate/family joins, provenance/custody mapping and two retained asset hashes are verified. Seven candidates have no overlay row; 9 family outcomes remain partial and 5 blocked; source-byte custody and independent review remain qualified. 7.2 is not started. See [Session 295](session-reports/SESSION-2026-12-07-295-senior-B2G7-1-residual-and-acceptance-assessment.md).

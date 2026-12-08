@@ -1,3 +1,86 @@
+## Session 340 — final independent-review handoff
+
+- Review packet: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
+- Handoff report: `session-reports/SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md`.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810`; 74/74 tests, 5/5 CSV parity, 97/97 per-case, 12/12 global, H0–H6 PASS with scope qualification.
+- PR #18 independent review endpoints currently return zero submitted reviews and zero threads; review remains outstanding.
+
+## Session 339 — B2G-7.3 H0–H6 and H4 legacy parity evidence (2026-12-08)
+
+- Preflight: `tests/b2g73/pinned-preflight.test.mjs`; Node v22.23.5 and pinned fixture/oracle blob SHA-1 PASS.
+- Legacy compatibility: `tests/b2g73/legacy-compatibility.test.mjs`; six legacy JSON input blobs and five CSV output blobs pinned; 35 exam families, 268 authorities, 348 posts; exact adapter pass-through.
+- Static CSV: workflow runs `node app/jobs/_gen/static-csv.mjs --check`; authorities/exams/posts/notices/registers 5/5 byte-identical; `git diff --exit-code -- public/data/jobs` PASS.
+- Rollback: `tests/b2g73/disposable-harness.mjs`, `tests/b2g73/harness-safety.test.mjs`; pre/post-commit injected failure and rollback PASS.
+- Disposable root/network isolation: temp root, symlink/traversal rejection, SHA-256 attestation, sentinel cleanup; Docker `--network=none`, read-only root/workspace, tmpfs /tmp; namespace check only loopback and zero routes.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810`, 74/74 tests, final SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md`.
+- Remaining: independent human review of exact final HEAD and owner acceptance; no seal.
+
+## Session 338 — B2G-7.3 12 global invariant execution (2026-12-08)
+
+- Global invariant suite: `tests/b2g73/global-invariants.test.mjs`; all 12 canonical oracle `globalAssertions` execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; typed-reference validation diagnostics and stricter evidence-backed denominator.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 97/97 per-case and 12/12 global assertions recorded PASS with exact test refs/evidence.
+- GitHub Actions run `48020178519`, exact SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`, final job SUCCESS; TAP 61/61.
+- Session 326 is canonical source for 12 global assertion definitions; Session 337 initial lookup discrepancy was corrected in its report.
+- Session report: `session-reports/SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md`.
+- Limit: H4–H6, H0/H1 full hash/attestation qualification, independent human review and owner acceptance remain open.
+
+## Session 337 — B2G-7.3 A25–A30 semantic oracle completion (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a25-a30.test.mjs`; 21/21 A25–A30 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; route, scope, custody-only unlocated claims, original-script/editorial translation separation and no-collapse identity semantics.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; all 97/97 per-case requirements A01–A30 recorded as implemented/executed PASS.
+- GitHub Actions run `48019192596`, exact SHA `8c945f41022da0ad22ea70cdf356841a14386651`, final job SUCCESS.
+- Global invariant discrepancy: matrix globalInvariants array empty; governing contract §8 contains ten validation targets; source for earlier claimed twelve not located. Gate remains unresolved.
+- Session report: `session-reports/SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md`.
+- Limit: H3–H6, independent human review, owner acceptance and B2G-7.3 seal remain open.
+
+## Session 336 — B2G-7.3 A18–A24 semantic oracle execution (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a18-a24.test.mjs`; 21/21 A18–A24 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; source coverage summary, study requirement non-official claim flags, editorial mapping and role capacity projection.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 76/97 per-case requirements (A01–A24) recorded as implemented/executed PASS; 21 remain incomplete.
+- GitHub Actions run `48018764642`, exact SHA `d5e6212d83d7ff3bc28635f4c03469924ff07d06`, final job SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md`.
+- Limit: no claim for 12 global invariants, H3–H6, independent human review or B2G-7.3 acceptance.
+
+## Session 335 — B2G-7.3 A09–A17 semantic oracle execution (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a09-a17.test.mjs`; 31/31 A09–A17 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; namespace projections, explicit lifecycle/legacy preservation, unresolved official-item source and scheme conflict diagnostics.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 55/97 per-case requirements (A01–A17) recorded as implemented/executed PASS; 42 remain incomplete.
+- GitHub Actions run `48018308706`, exact SHA `a7e7656ba9387c14a1fb0e2a630b534f6268c1ae`, final job SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md`.
+- Limit: no claim for 12 global invariants, H3–H6, independent human review or B2G-7.3 acceptance.
+
+## Session 334 — B2G-7.3 A01–A08 semantic oracle execution (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a01-a08.test.mjs`; 24/24 A01–A08 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; explicit route/post/authority output preservation and A07 unresolved-route diagnostic.
+- Workflow: `.github/workflows/b2g73-synthetic-tests.yml`; now runs all `tests/b2g73/*.test.mjs`.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 24/97 per-case requirements recorded as implemented/executed PASS; 73 remain incomplete.
+- GitHub Actions run `48015140692`, exact SHA `433c1209d2455e51afc8fe4bca813fdd95866161`, final job SUCCESS.
+- Session report: `session-reports/SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md`.
+- Limit: no claim for 12 global invariants, H3–H6, independent human review or B2G-7.3 acceptance.
+
+## Session 333 — B2G-7.3 oracle/fixture reconciliation and CI (2026-12-08)
+
+- Expected-output oracle: `docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json`; A05-E01 and A24-E01 wording clarified; original 97 assertion IDs retained.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; matching descriptions synchronized; semantic execution status not upgraded.
+- Test suite: `tests/b2g73/evaluate-b2g73-fixture.test.mjs`; two new A05/A24 fixture/oracle guards.
+- GitHub Actions: run `48014535889`, exact SHA `5335adb169270a68671b4bd24c311e413955c584`, final job SUCCESS; 14 authored test cases.
+- Session report: `session-reports/SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md`.
+- Qualification: this evidence establishes fixture/oracle count consistency and isolated harness success only, not the 97 semantic predicates, 12 global invariants, H3–H6 or milestone acceptance.
+
+## Session 316 — B2G-7.3 fixture structure evidence (2026-12-07)
+
+- Artifact: `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` at PR #18 validation head `23db2f2b839de08eb4fa474f5b0b1a310063264d`; blob SHA `b70add6f14976e66707c86d77db13a26b46dae44`.
+- Validation: 10 structural assertions PASS (schema/status, exactly 30 sequential unique A01–A30 IDs, synthetic flags, required fields, invariant arrays and prohibited-inference list). Connector-side JS parse/assertion; not a local CLI run.
+- Limitation: semantic cases, candidate validator and adapter remain NOT EXECUTED.
+- Report: `session-reports/SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md`.
+
+
 ## Session 295 — B2G-7.1 residual and acceptance package (2026-12-07)
 
 - [Consolidated residual and acceptance review](../b2g/B2G-7.1_RESIDUAL_AND_ACCEPTANCE_REVIEW_2026-12-07.md): 88-row source/custody package, 146-link lineage, 69 candidate IDs, 35 family outcomes, explicit seven no-overlay residuals, custody qualifications and retained PDF hash verification.
@@ -1822,3 +1905,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 
 - Exact 12-group next pass proposal: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md — prepared from existing source/cycle/syllabus gaps; NP-01..12 known official locators, manual/read-only/$0 one-pass scope and stop rules; NO external retrieval performed; OWNER APPROVAL REQUIRED.
 - Session report: docs/project-control/session-reports/SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md. Next owner decision is approve exact NP-01..12 or decline and keep repository-only work.
+## Sessions 313–315 evidence additions (2026-12-07)
+
+- `docs/b2g/B2G-7.3_ADVERSARIAL_HIERARCHY_AND_PHASE15_MODEL_REVIEW_SESSION313_2026-12-07.md` — exact Phase 1.5 registry/validator review, A01–A30 and route/event/provenance recommendations.
+- `docs/b2g/B2G-7.3_OWNER_APPROVED_IDENTITY_AND_PROVENANCE_CONTRACT_SESSION314_2026-12-07.md` — owner-approved working architecture and detailed identity/provenance/normalization contract.
+- `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 vectors; not executed.
+- `docs/b2g/B2G-7.3_CONSUMER_COMPATIBILITY_AND_REVERSIBLE_ADAPTER_MATRIX_SESSION315_2026-12-07.md` — bounded consumer read/write matrix and reversible adapter/rollback design.
+- Session reports 313, 314 and 315 are indexed in `docs/project-control/session-reports/README.md`.

@@ -1,0 +1,316 @@
+{
+  "fixtureSchemaVersion": 1,
+  "documentStatus": "DESIGN_TEST_VECTORS_NOT_EXECUTED",
+  "syntheticOnly": true,
+  "ownerApprovedArchitecture": "Route-specific RecruitmentCycle with optional RecruitmentEvent only when exact common originating advertisement/notification is evidence-established.",
+  "prohibitedInferences": [
+    "shared index/source ID => shared event",
+    "same title/year/URL => same event",
+    "equal identifiers across namespaces => same entity",
+    "official evidence-kind label => verified/publishable",
+    "retained bytes => located evidence span",
+    "complete inspected locator => complete syllabus"
+  ],
+  "fixtures": [
+    {
+      "id": "A01",
+      "title": "shared generic index across seven unrelated routes",
+      "synthetic": true,
+      "input": "synthetic cycles have same source locator but unrelated route/event identities",
+      "expected": "NO_EVENT_GROUP; all cycles distinct",
+      "invariants": [
+        "A01"
+      ]
+    },
+    {
+      "id": "A02",
+      "title": "one originating advertisement covers three post streams",
+      "synthetic": true,
+      "input": "one synthetic verified originating advertisement links three route-specific cycles",
+      "expected": "ONE_EVENT_THREE_CYCLES; retain three routes",
+      "invariants": [
+        "A02"
+      ]
+    },
+    {
+      "id": "A03",
+      "title": "same route/year, two different advertisements",
+      "synthetic": true,
+      "input": "same route and year; distinct issuer-scoped advertisement identifiers",
+      "expected": "TWO_DISTINCT_CYCLES",
+      "invariants": [
+        "A03"
+      ]
+    },
+    {
+      "id": "A04",
+      "title": "same route in different years",
+      "synthetic": true,
+      "input": "same reusable route; distinct evidenced annual event identities",
+      "expected": "TWO_DISTINCT_CYCLES",
+      "invariants": [
+        "A04"
+      ]
+    },
+    {
+      "id": "A05",
+      "title": "one cycle has advertisement, scheme, corrigendum and downstream memo",
+      "synthetic": true,
+      "input": "four source versions with four roles linked to one cycle",
+      "expected": "FOUR_ROLE_LINKS; each claim scope bounded",
+      "invariants": [
+        "A05"
+      ]
+    },
+    {
+      "id": "A06",
+      "title": "one advertisement, different post-specific schemes",
+      "synthetic": true,
+      "input": "one event; route-specific scheme source spans",
+      "expected": "NO_SCHEME_OR_TOPIC_INHERITANCE",
+      "invariants": [
+        "A06"
+      ]
+    },
+    {
+      "id": "A07",
+      "title": "event known, route unknown",
+      "synthetic": true,
+      "input": "verified event source but no supported route identity",
+      "expected": "EVENT_RETAINED; NO_VERIFIED_CYCLE",
+      "invariants": [
+        "A07"
+      ]
+    },
+    {
+      "id": "A08",
+      "title": "two events share one index page",
+      "synthetic": true,
+      "input": "same generic index source; distinct originating ad evidence",
+      "expected": "TWO_EVENTS; index does not merge",
+      "invariants": [
+        "A08"
+      ]
+    },
+    {
+      "id": "A09",
+      "title": "Life Engine eligibility rule has cycle ID but no recruitment evidence",
+      "synthetic": true,
+      "input": "Life Engine namespace only",
+      "expected": "NO_JOBS_OR_PHASE15_CYCLE",
+      "invariants": [
+        "A09"
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "application window has null exam_slug",
+      "synthetic": true,
+      "input": "window record with no exam slug or source-backed exam relation",
+      "expected": "WINDOW_ONLY; NO_EXAM_OR_CYCLE_INFERENCE",
+      "invariants": [
+        "A10"
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "Jobs family free-text stages/subjects and null source_url",
+      "synthetic": true,
+      "input": "legacy family row only",
+      "expected": "PRESERVE_LEGACY; CREATE_NO_OFFICIAL_NODES",
+      "invariants": [
+        "A11"
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "OfficialItem evidence label but unresolved source",
+      "synthetic": true,
+      "input": "OFFICIAL-EXPLICIT legacy label; verification unresolved",
+      "expected": "NOT_VERIFIED_OR_PUBLISHABLE",
+      "invariants": [
+        "A12"
+      ]
+    },
+    {
+      "id": "A13",
+      "title": "official selection-stage fact, no topic detail",
+      "synthetic": true,
+      "input": "source explicitly names selection stage only",
+      "expected": "SELECTION_FACT; ZERO_INVENTED_TOPICS",
+      "invariants": [
+        "A13"
+      ]
+    },
+    {
+      "id": "A14",
+      "title": "same heading under different papers/stages",
+      "synthetic": true,
+      "input": "same label under distinct parent/revision identities",
+      "expected": "DISTINCT_NODES; NO_TITLE_ONLY_DEDUP",
+      "invariants": [
+        "A14"
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "paper contains topic directly, no subject",
+      "synthetic": true,
+      "input": "source parent is paper/component",
+      "expected": "DIRECT_TOPIC_PARENT; NO_SYNTHETIC_SUBJECT",
+      "invariants": [
+        "A15"
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "subject directly under stage, no paper",
+      "synthetic": true,
+      "input": "source parent is stage",
+      "expected": "DIRECT_SUBJECT_PARENT; NO_SYNTHETIC_PAPER",
+      "invariants": [
+        "A16"
+      ]
+    },
+    {
+      "id": "A17",
+      "title": "amended/cancelled scheme conflicts with later source",
+      "synthetic": true,
+      "input": "two versions with unresolved conflict/supersession",
+      "expected": "PRESERVE_BOTH; NO_LATEST_DATE_WINS",
+      "invariants": [
+        "A17"
+      ]
+    },
+    {
+      "id": "A18",
+      "title": "two portal URLs resolve to same PDF",
+      "synthetic": true,
+      "input": "two locators, byte identity explicitly supplied only in synthetic retained-byte case",
+      "expected": "ONE_ARTIFACT_TWO_LOCATORS_ONLY_IF_BYTE_IDENTITY",
+      "invariants": [
+        "A18"
+      ]
+    },
+    {
+      "id": "A19",
+      "title": "index lists ten pages, eight inspected",
+      "synthetic": true,
+      "input": "partial inspection scope",
+      "expected": "COVERAGE_PARTIAL; NO_COMPLETE_SOURCE_CLAIM",
+      "invariants": [
+        "A19"
+      ]
+    },
+    {
+      "id": "A20",
+      "title": "no syllabus vs not found vs inaccessible",
+      "synthetic": true,
+      "input": "three different source-state scenarios",
+      "expected": "DISTINCT_NOT_PUBLISHED_NOT_LOCATED_BLOCKED",
+      "invariants": [
+        "A20"
+      ]
+    },
+    {
+      "id": "A21",
+      "title": "same string across Jobs/Life Engine/Phase15 namespaces",
+      "synthetic": true,
+      "input": "equal literal IDs in separate namespaces",
+      "expected": "NO_AUTOMATIC_CROSSWALK",
+      "invariants": [
+        "A21"
+      ]
+    },
+    {
+      "id": "A22",
+      "title": "StudyRequirementMap priority must and coverage full",
+      "synthetic": true,
+      "input": "editorial mapping only",
+      "expected": "NO_OFFICIAL_COMPULSORY_OR_COVERAGE_CLAIM",
+      "invariants": [
+        "A22"
+      ]
+    },
+    {
+      "id": "A23",
+      "title": "topic-to-lesson mapping without OfficialItem evidence",
+      "synthetic": true,
+      "input": "editorial topic and lesson mapping only",
+      "expected": "EDITORIAL_ONLY; NO_OFFICIAL_NODE",
+      "invariants": [
+        "A23"
+      ]
+    },
+    {
+      "id": "A24",
+      "title": "joint event with multiple institutional roles",
+      "synthetic": true,
+      "input": "separate issuer, employer, conductor, appointing body and publisher",
+      "expected": "ROLE_EDGES_SEPARATE",
+      "invariants": [
+        "A24"
+      ]
+    },
+    {
+      "id": "A25",
+      "title": "same post slug under two employers",
+      "synthetic": true,
+      "input": "reusable post label but distinct employer/route identities",
+      "expected": "NO_EMPLOYER_OR_ROUTE_MERGE",
+      "invariants": [
+        "A25"
+      ]
+    },
+    {
+      "id": "A26",
+      "title": "owner-scope routes and owner-directed candidates",
+      "synthetic": true,
+      "input": "scope-only/candidate rows without evidence gate",
+      "expected": "EXCLUDE_FROM_VERIFIED_DENOMINATOR",
+      "invariants": [
+        "A26"
+      ]
+    },
+    {
+      "id": "A27",
+      "title": "retained source bytes without page/section locator",
+      "synthetic": true,
+      "input": "custody exists but evidence span absent",
+      "expected": "CUSTODY_ONLY; CLAIM_UNLOCATED",
+      "invariants": [
+        "A27"
+      ]
+    },
+    {
+      "id": "A28",
+      "title": "original-script heading and editorial translation",
+      "synthetic": true,
+      "input": "verbatim source and translated label stored separately",
+      "expected": "PRESERVE_LANGUAGE_AND_CLASSIFICATION",
+      "invariants": [
+        "A28"
+      ]
+    },
+    {
+      "id": "A29",
+      "title": "supersession/correction graph contains a cycle",
+      "synthetic": true,
+      "input": "three synthetic source versions form directed cycle",
+      "expected": "REJECT_CYCLIC_LINEAGE",
+      "invariants": [
+        "A29"
+      ]
+    },
+    {
+      "id": "A30",
+      "title": "same route/year notices share generic source and collide old key",
+      "synthetic": true,
+      "input": "same route/year/index source; distinct event evidence unresolved or distinct",
+      "expected": "OLD_KEY_NOT_IDENTITY; NO_COLLAPSE",
+      "invariants": [
+        "A30"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,213 @@
+## Senior Session 340 — final B2G-7.3 acceptance disposition (2026-12-08)
+
+| Gate | Status |
+|---|---|
+| A01–A30 per-case semantic assertions | PASS — 97/97 |
+| GLOBAL-01–GLOBAL-12 | PASS — 12/12 |
+| H0–H6 | PASS — H6 scope-qualified |
+| H4 legacy parity | PASS — pinned JSON/CSV; 5/5 byte-identical |
+| H5 rollback | PASS — injected pre/post-commit failure recovery |
+| H6 isolation/cleanup | PASS — Docker network=none, read-only root/workspace, tmpfs /tmp, sentinel cleanup |
+| Independent human review | OUTSTANDING — reviewer other than implementing senior required |
+| Owner acceptance | OUTSTANDING — required after review |
+| B2G-7.3 overall | NOT SEALED |
+| B2G-8 | GATED |
+
+## Senior Session 339 — B2G-7.3 H0–H6 verification checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| H0 pinned preflight | PASS | Node v22.23.5, exact commit checkout, fixed adapter policy |
+| H1 fixture integrity | PASS | Pinned fixture/oracle Git blob SHA-1 checks; 30 unique cases |
+| H2 pure semantic execution | PASS | 97/97 per-case + 12/12 global assertions |
+| H3 namespace/provenance/hierarchy | PASS — synthetic scope | Test-only reference adapter; not production schema adoption |
+| H4 legacy projection parity | PASS | Pinned JSON baseline; read-only CSV check 5/5 byte-identical; no-diff guard |
+| H5 failure injection/rollback | PASS | Pre/post-commit failures restore prior output; successful staged replacement |
+| H6 disposable-root/hash/cleanup/network isolation | PASS — scope-qualified | Traversal/symlink guards, SHA-256 attestation, sentinel cleanup; Docker network=none, read-only root/workspace, tmpfs /tmp; checkout/image pull before isolation |
+| Independent human review | OUTSTANDING | Natural-person reviewer other than implementing senior must inspect exact final HEAD |
+| Owner acceptance | OUTSTANDING | Required after independent review |
+| B2G-7.3 overall | NOT SEALED | Independent review and owner acceptance are mandatory |
+
+## Senior Session 338 — B2G-7.3 semantic oracle and global invariant checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A30 per-case assertions | PASS — 97/97 | Executed one-to-one against synthetic fixtures |
+| GLOBAL-01–GLOBAL-12 | PASS — 12/12 | Exact canonical oracle globalAssertions list executed |
+| H2 pure semantic execution | PASS | 61/61 Actions tests on c9d7b004427a924a86e64daedf4ace819e6225fb |
+| H3 namespace/provenance/hierarchy | PASS — synthetic scope | Fixture-level semantics only; not production schema/consumer proof |
+| H4 legacy projection parity | NOT VERIFIED | Pinned legacy baseline and exact deterministic parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED / NOT VERIFIED | Staged failure and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| H0/H1 pinned preflight and fixture integrity | QUALIFIED / REVIEW REQUIRED | Exact checkout and fixture structure tested; full hash/attestation review outstanding |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| Owner acceptance | OUTSTANDING | Required after independent review |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | H4–H6 and review gates remain |
+
+## Senior Session 337 — B2G-7.3 per-case oracle completion checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A30 per-case oracle predicates | PASS — 97/97 | All 97 assertion IDs executed against synthetic fixtures |
+| Claimed 12 global invariants | UNRESOLVED / NOT VERIFIED | Matrix globalInvariants array is empty; governing contract §8 lists ten validation targets; canonical source for claimed twelve not located |
+| H3 namespace/provenance/hierarchy | PARTIAL | Cross-case validation and authoritative global requirements must be reconciled |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| Owner acceptance | OUTSTANDING | Required after review |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | Per-case oracle completion is necessary but insufficient |
+
+## Senior Session 336 — B2G-7.3 semantic oracle A18–A24 checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A24 per-case oracle predicates | PASS — 76/76 | Executed one-to-one against synthetic fixture inputs and adapter outputs |
+| A25–A30 per-case oracle predicates | NOT IMPLEMENTED / NOT EXECUTED | 21 assertions remain |
+| 12 global invariants | NOT COMPLETE | Separate executable invariant suite required |
+| Isolated Actions suite | PASS | Run 48018764642; exact SHA d5e6212d83d7ff3bc28635f4c03469924ff07d06 |
+| H3 namespace/provenance/hierarchy | PARTIAL | Additional semantic matrix required |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+## Senior Session 335 — B2G-7.3 semantic oracle A09–A17 checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A17 per-case oracle predicates | PASS — 55/55 | Executed one-to-one against synthetic fixture inputs and adapter outputs |
+| A18–A30 per-case oracle predicates | NOT IMPLEMENTED / NOT EXECUTED | 42 assertions remain |
+| 12 global invariants | NOT COMPLETE | Separate executable invariant suite required |
+| Isolated Actions suite | PASS | Run 48018308706; exact SHA a7e7656ba9387c14a1fb0e2a630b534f6268c1ae |
+| H3 namespace/provenance/hierarchy | PARTIAL | Additional semantic matrix required |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+## Senior Session 334 — B2G-7.3 semantic oracle A01–A08 checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A08 per-case oracle predicates | PASS — 24/24 | Executed one-to-one against synthetic fixture inputs and adapter outputs |
+| A09–A30 per-case oracle predicates | NOT IMPLEMENTED / NOT EXECUTED | 73 assertions remain |
+| 12 global invariants | NOT COMPLETE | Separate executable invariant suite required |
+| Isolated Actions suite | PASS | Run 48015140692; exact SHA 433c1209d2455e51afc8fe4bca813fdd95866161 |
+| H3 namespace/provenance/hierarchy | PARTIAL | Additional semantic matrix required |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+## Senior Session 333 — B2G-7.3 semantic oracle reconciliation checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A05 evidence-link count | PASS — wording reconciled | Four cycle-targeted links; separate fifth event-identity link retained |
+| A24 role-capacity count | PASS — wording reconciled | Event issuer plus four explicit AuthorityRoleLinks; no inferred fifth edge |
+| Oracle/coverage matrix synchronization | PASS | Same assertion IDs retained; requirement descriptions synchronized |
+| Isolated harness | PASS — 14 authored tests | Actions run 48014535889 on exact SHA 5335adb169270a68671b4bd24c311e413955c584 |
+| 97 per-case semantic predicates | NOT IMPLEMENTED / NOT EXECUTED | Structural inventory does not count as semantic execution |
+| 12 global invariants | NOT COMPLETE | Full executable coverage outstanding |
+| H3 namespace/provenance/hierarchy | PARTIAL | More semantic assertions required |
+| H4 legacy parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Disposable failure-path proof outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven by hosted Actions |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+## Senior Session 321 — independent review gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Design-review packet | PREPARED | 23 questions and exact artifact set |
+| Independent reviewer appointed | NOT RECORDED | No reviewer identified in this session |
+| Independent design review | NOT PERFORMED | Implementing senior cannot self-certify |
+| Review corrections/re-check | NOT STARTED | Gated on actual review |
+| Separate owner implementation decision | NOT REQUESTED / NOT GRANTED | Required before code/schema/DB/runtime work |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No closure recommendation |
+
+
+
+## Senior Session 320 — semantic interface gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Structured A01–A30 inputs | PASS — draft QA | 30 cases; exact original descriptions/outcomes/invariants preserved |
+| Extended fixture reference audit | PASS | Zero unintended route/cycle/event/source/role/hierarchy/lesson/lineage reference defects |
+| Pure adapter interface | PROPOSED | Test boundary only; no implementation or production schema freeze |
+| A01–A30 semantic assertions | SPECIFIED | No semantic runner executed |
+| H2 semantic execution | NOT RUN | Independent review and separate implementation decision pending |
+| Legacy output parity / rollback | NOT RUN | H4/H5 still open |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not apply |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
+## Senior Session 319 — structured fixture gate (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Original A01–A30 envelope | PASS — Session 316 10/10 | Does not mean semantic executable inputs |
+| Structured input objects | PASS — 30/30 cases | Separate draft; original vector file unchanged |
+| Original title/description/expected/invariant fidelity | PASS — 30/30 | Exact string preservation |
+| Core route/cycle/event/source reference integrity | PASS — zero unintended defects | Intentional negative fixtures preserved |
+| Structural/fidelity assertions | PASS — 8/8 | Document QA only |
+| Semantic A01–A30 execution | NOT RUN | No reviewed adapter/reference implementation |
+| Production schema / adapter implementation | NOT FROZEN / NOT APPROVED | Separate owner decision required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | Independent review outstanding |
+
+
+
+## Senior Session 318 — B2G-7.3 harness acceptance gates (2026-12-07)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| H0 pinned preflight | SPECIFIED ONLY | No new local run manifest |
+| H1 fixture integrity | PASS in Session 316 | 10/10 structural assertions; not semantic |
+| H2 A01–A30 semantic execution | NOT IMPLEMENTED / NOT RUN | Requires executable reviewed adapter/reference contract |
+| H3 namespace/provenance assertions | SPECIFIED ONLY | No implementation |
+| H4 legacy projection parity | NOT RUN | No local pinned checkout or staged generator run |
+| H5 failure injection/rollback | SPECIFIED ONLY | No derived output created |
+| H6 cleanup/attestation | SPECIFIED ONLY | No temp root created |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not apply |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
+## Senior Session 317 — B2G-7.3 compatibility gate update (2026-12-07)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Bounded source-content/output inspection | COMPLETE WITH QUALIFICATIONS | Exact source blob SHAs and read/write boundaries recorded in Session 317 addendum; no exhaustive content search claim |
+| Jobs/feeds generated-output parity | NOT RUN | Jobs generator recursively removes/rebuilds `public/jobs`; feeds writes CSV/RSS/sitemap |
+| Life Engine generated-output parity | NOT RUN | Module-relative root; disposable repository-shaped staging required |
+| Package build as offline check | BLOCKED / NOT SAFE | `npm run build` invokes Supabase-fetching and file-writing `gen-syllabus-map.mjs` |
+| Phase 1.5 candidate test script | BLOCKED / NOT SAFE AS-IS | `/home/user/` writes and case-sensitive import path absent from pinned tree |
+| No-network temporary-root harness | NOT BUILT | Specification and staging manifest remain next |
+| Independent review | OUTSTANDING | Required; 7.2 exception does not carry forward |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
+
+## Senior Session 316 — B2G-7.3 checkpoint (2026-12-07)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner-approved working architecture | PASS — design direction only | Session 314 owner decision; not implementation approval |
+| A01–A30 fixture document structure | PASS — 10/10 structural assertions | Exact JSON blob SHA `b70add6f14976e66707c86d77db13a26b46dae44`; semantic cases NOT EXECUTED |
+| Semantic fixture/adapter validation | NOT RUN | No adapter implementation or semantic runner |
+| Repository-wide consumer/write inventory | PARTIAL | Session 315 bounded 3,442-path inventory; remaining source-level search open |
+| Isolated offline harness | NOT BUILT / NOT RUN | Existing candidate test script has hard-coded `/home/user/` paths |
+| Independent review | OUTSTANDING | 7.2-only exception does not apply |
+| Schema/adapter implementation approval | NOT REQUESTED / NOT GRANTED | Separate owner decision required |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | No acceptance recommendation |
+
+
 ## Session 311 — B2G-7.2 owner-qualified seal; B2G-7.3 controlled start (2026-12-07)
 
 | Gate | Status | Evidence / qualification |
@@ -1564,3 +1774,57 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | Detailed topics/subtopics/marks/full scheme | NOT ESTABLISHED | PDF heading list only; no inference |
 | 17-group register structural revalidation | PASS WITH QUALIFICATIONS | 17 rows/15 fields; unique groups; valid widths; raw-byte false/SHA blank throughout; ACQ-09 extracted, 16 other rows not extracted/notice-only |
 | B2G-7.2 overall seal | NOT ELIGIBLE YET | One syllabus heading set; other source/cycle gaps, custody and independent review remain open |
+## Sessions 313–315 — B2G-7.3 design/compatibility gates (2026-12-07)
+
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Phase 1.5 adversarial review A01–A30 | DESIGN COMPLETE WITH QUALIFICATIONS | Session 313; not executable tests |
+| Cycle/Event architecture | OWNER-APPROVED WORKING DESIGN | Session 314; not schema freeze |
+| Source role/version/locator/evidence-span model | DESIGN DRAFT PUBLISHED | No source custody or canonical changes |
+| OfficialItem state separation | DESIGN DRAFT PUBLISHED | 231 unresolved candidate items |
+| Variable-depth parentage and namespace crosswalk | DESIGN RULES PUBLISHED | No automatic joins |
+| 30 synthetic test vectors | PUBLISHED — NOT EXECUTED | Safe offline harness not yet built |
+| Consumer compatibility matrix | COMPLETE WITH QUALIFICATIONS | Bounded 3,442-blob tree and principal source inspection; not exhaustive |
+| Generated-output parity / exact consumer coverage | OPEN | No generator/build executed |
+| Reversible additive adapter and rollback | DESIGN PROPOSAL PUBLISHED | No adapter/migration implemented |
+| Independent review | OUTSTANDING | Required before 7.3 seal/freeze |
+| B2G-7.3 seal | NOT ELIGIBLE | Design, executable QA and independent-review gates remain |
+
+No tests/build/generator/network/DB/canonical mutation, deployment, billing or merge occurred in Sessions 313–315.
+
+
+## Senior Session 341 — B2G-7.3 owner-qualified closure (2026-12-08)
+
+| Gate | Final disposition | Evidence / qualification |
+|---|---|---|
+| A01–A30 semantic assertions | PASS | 97/97 on tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 |
+| Global semantic assertions | PASS | 12/12 |
+| H0–H5 | PASS | Session 339 evidence; H5 is test-only staged atomic output helper |
+| H6 isolation/containment | PASS WITH QUALIFICATION | Docker `--network=none`, read-only root/workspace, temp storage, loopback-only/zero routes during isolated execution; checkout and image acquisition occurred before isolation |
+| Automated suite | PASS | Actions run 48022165810; 74/74 tests |
+| Legacy static CSV parity | PASS | 5/5 byte-identical; no-change guard |
+| Independent natural-person review | WAIVED BY OWNER — NOT PERFORMED | Explicit owner exception D-B2G-026; zero PR #18 reviews/threads; no independent review claim |
+| Owner review/acceptance | PASS WITH QUALIFICATIONS | Owner personally reviewed and explicitly accepted the package and review exception |
+| B2G-7.3 seal | SEALED WITH QUALIFICATIONS — OWNER ACCEPTED | Session 341; synthetic/test-only scope and residual qualifications retained |
+| B2G-8 entry | ELIGIBLE FOR CONTROLLED PLANNING | Recover B2G-8 plan and entry criteria first; no implementation approval implied |
+| M5 acceptance | NOT ACCEPTED | Separate full M5 gates remain; no change |
+
+The owner exception applies only to B2G-7.3 and does not satisfy or waive independent review requirements for later work or M5. No production/schema/data/DB/consumer/deployment/merge action is authorized.
+
+
+## B2G-8.0 — Session 342 first-pass inventory
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Existing manifest/service worker/PWA setup located | PASS — SOURCE INVENTORY | Exact paths/blob SHAs in Session 342 |
+| Root registration and push integration located | PASS — SOURCE INVENTORY | `app/layout.tsx`, PwaSetup and PushSetup inspected |
+| Route inventory | PARTIAL | 37 route/page entry files counted; sensitivity/data classification not complete |
+| Cache route allowlist and private/user-data exclusion | OPEN | Broad same-origin GET runtime cache observed; route classification required |
+| Freshness/age/quota/eviction/corruption handling | OPEN | Not visible in inspected service-worker source; runtime behaviour not tested |
+| Update lifecycle and rollback | OPEN | Immediate skipWaiting/old-cache deletion observed; full client/update behaviour not tested |
+| Installability/icons/browser behaviour | PARTIAL | Manifest and icon paths found; PNG dimensions, safe-zone and browser install checks not run |
+| Product-claim verification | OPEN | Offline banner claim requires mapping to actual cached routes/data |
+| B2G-8.0 exit | NOT MET | First-pass source inventory only; no runtime/device/build tests |
+| B2G-8.1 | NOT STARTED | Requires completed 8.0 inventory and contract proposal |
+
+No B2G-8 implementation, build, runtime, Actions, DB, deployment or billing action was performed.

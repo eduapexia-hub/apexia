@@ -1,3 +1,187 @@
+## New report — 2026-12-08 (Session 343)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md](SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md) | Senior — B2G-8.0 route sensitivity sample | Inspects 11 representative routes across login, onboarding, notifications, exam/test/lesson/practice, syllabus, dashboard, admin and desk. Finds mixed static/dynamic and personalized flows; confirms explicit route/data cache eligibility is required. 8.0 remains partial; no runtime or code changes. |
+
+## New report — 2026-12-08 (Session 342)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md](SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md) | Senior — B2G-8.0 first-pass PWA inventory | Read-only inventory of manifest, service worker, PWA setup, push setup, root integration, 37 route files and build boundary. Identifies broad same-origin runtime caching, missing freshness/quota/update UX and route-classification questions. No tests/build/runtime/deployment; 8.0 remains in progress. |
+
+## New report — 2026-12-08 (Session 341)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md](SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md) | Senior — owner-reviewed qualified seal and B2G-8 handoff | Owner explicitly accepts B2G-7.3 on own review and waives second-person review for this milestone only. 97/97 + 12/12 semantic checks, 74/74 tests, 5/5 CSV parity and H0–H6 with H6 qualification retained. B2G-7.3 sealed with qualifications; B2-F G-11 deferred; B2G-8 may enter its own gated planning; M5 not accepted. |
+
+## New report — 2026-12-08 (Session 340)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md](SESSION-2026-12-08-340-senior-B2G7-3-final-human-review-handoff.md) | Senior — final independent-review handoff | Consolidates 97/97 + 12/12 semantic PASS and H0–H6 test gates; 74/74 Actions tests and 5/5 legacy CSV parity. Final independent human review and owner acceptance remain outstanding; B2G-7.3 not sealed. |
+
+## New report — 2026-12-08 (Session 339)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md](SESSION-2026-12-08-339-senior-B2G7-3-h0-h6-and-legacy-parity.md) | Senior — H0–H6 and legacy parity completion | H0–H6 test gates pass with scope qualifications; H4 pinned legacy projection + 5/5 CSV parity pass; H5 rollback and H6 disposable-root/network-isolated tests pass. Actions run 48022165810, 74/74 tests. Exact-HEAD independent human review and owner acceptance remain outstanding; not sealed. |
+
+## New report — 2026-12-08 (Session 338)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md](SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md) | Senior — 12 global invariant execution | Executes all 12 canonical global assertions; 97/97 per-case + 12/12 global PASS, Actions run 48020178519 on c9d7b004... (61/61 tests). H4–H6 and independent review remain open; not sealed. |
+
+## New report — 2026-12-08 (Session 337)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md](SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md) | Senior — A25–A30 semantic oracle completion | All 97/97 per-case predicates A01–A30 now PASS. Actions run 48019192596 succeeds on 8c945f41...; global invariant count discrepancy is documented (matrix list empty; governing contract §8 has ten validation targets), H3–H6 and independent review remain open. |
+
+## New report — 2026-12-08 (Session 336)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md](SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md) | Senior — A18–A24 semantic oracle execution | Adds executable predicates for 21 further assertions; A01–A24 now 76/97 PASS. Actions run 48018764642 succeeds on d5e6212d...; A25–A30, 12 global invariants and H3–H6 remain open. |
+
+## New report — 2026-12-08 (Session 335)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md](SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md) | Senior — A09–A17 semantic oracle execution | Adds executable predicates for 31 further assertions; A01–A17 now 55/97 PASS. Actions run 48018308706 succeeds on a7e7656b...; 42 predicates, 12 global invariants and H3–H6 remain open. |
+
+## New report — 2026-12-08 (Session 334)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md](SESSION-2026-12-08-334-senior-B2G7-3-semantic-oracle-a01-a08.md) | Senior — A01–A08 semantic oracle execution | Adds executable predicates for 24/97 per-case assertions and updates the isolated workflow to run all test files. Actions run 48015140692 succeeds on 433c1209...; 73 predicates, 12 global invariants and H3–H6 remain open. |
+
+## New report — 2026-12-08 (Session 333)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md](SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md) | Senior — oracle/fixture reconciliation and CI guard | Clarifies A05 cycle-scoped link count and A24 issuer-plus-four-role count without weakening requirements; adds two guards; isolated Actions run 48014535889 succeeds on 5335adb. The 97 semantic predicates and H3–H6 remain open. |
+
+## New report — 2026-12-08 (Session 332)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-332-senior-B2G7-3-runtime-corrections-and-green-ci.md](SESSION-2026-12-08-332-senior-B2G7-3-runtime-corrections-and-green-ci.md) | Senior — runtime failure correction and first green CI | Investigates first isolated Actions failures, fixes legacy optional-array handling, actual lineage edge keys and cross-version evidence binding. Exact test run 47998336224 passes 12/12 on c171d432...; 97 semantic oracle predicates and H3–H6 remain incomplete, 7.3 unsealed. |
+
+## New report — 2026-12-08 (Session 331)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-331-senior-B2G7-3-fixture-preservation-and-oracle-integrity-tests.md](SESSION-2026-12-08-331-senior-B2G7-3-fixture-preservation-and-oracle-integrity-tests.md) | Senior — fixture preservation and oracle integrity tests | Expands test suite to preserve identity/provenance/legacy inputs across 30 fixtures and verify 97 unique oracle assertion IDs. Structural checks only; tests not run, semantic coverage remains incomplete. |
+
+
+## New report — 2026-12-08 (Session 330)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-330-senior-B2G7-3-oracle-coverage-gap-inventory.md](SESSION-2026-12-08-330-senior-B2G7-3-oracle-coverage-gap-inventory.md) | Senior — executable oracle coverage gap inventory | Maps all 30 cases / 97 oracle assertions to test status. A18/A27/A29 remain partial targeted checks authored but not run; rest not executable yet. Inventory only, not semantic PASS. |
+
+
+## New report — 2026-12-08 (Session 329)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-329-senior-B2G7-3-test-only-actions-workflow.md](SESSION-2026-12-08-329-senior-B2G7-3-test-only-actions-workflow.md) | Senior — isolated test runtime workflow | Adds read-only Node 22 Actions workflow running only the B2G-7.3 test suite. Source inspection PASS; workflow run absent, tests NOT RUN, hard network isolation and cost allowance NOT VERIFIED. |
+
+
+## New report — 2026-12-08 (Session 328)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-328-senior-B2G7-3-adapter-provenance-hardening-and-regression-tests.md](SESSION-2026-12-08-328-senior-B2G7-3-adapter-provenance-hardening-and-regression-tests.md) | Senior — adapter provenance hardening and A18/A27/A29 regression tests | Adds source identity/reference checks, byte-identity reconciliation candidate while preserving versions/locators, custody-only version isolation and cyclic-lineage tests. Source/test inspection only; tests not run, oracle coverage/H4–H6 incomplete, B2G-7.3 unsealed. |
+
+
+## New report — 2026-12-08 (Session 327)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-327-senior-B2G7-3-initial-adapter-and-harness-implementation.md](SESSION-2026-12-08-327-senior-B2G7-3-initial-adapter-and-harness-implementation.md) | Senior — owner-approved isolated adapter and initial harness | Adds a test-only pure reference adapter and initial Node test suite. Source inspection PASSes limited purity/preservation checks; full semantic execution, 97 assertion predicates, H3–H6, runtime/parity/rollback and OS-level network isolation remain NOT RUN/NOT VERIFIED. B2G-7.3 remains unsealed. |
+
+
+## New report — 2026-12-08 (Session 326)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-326-senior-B2G7-3-oracle-completion-and-human-review-guide.md](SESSION-2026-12-08-326-senior-B2G7-3-oracle-completion-and-human-review-guide.md) | Senior — A01–A30 oracle assertion expansion and human review gate | Adds 97 individually identified per-case assertion requirements plus 12 global invariants. Fetch-back structural QA PASS. Explicitly not executable predicates or semantic test results. Documents human exact-HEAD review scope, compatibility and network-isolation limits, and separate owner implementation decision. |
+
+## New report — 2026-12-08 (Session 325)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md](SESSION-2026-12-08-325-senior-B2G7-3-fixture-oracle-corrections.md) | Senior — B2G-7.3 fixture/oracle corrections | Corrects A18 byte-identity positive/negative representation, A27 version evidence isolation and A29 duplicate version identities. Adds a test-only machine-readable A01–A30 disposition/invariant oracle; fetch-back structural QA 10/10 PASS. Semantic execution, deep oracle completeness, human independent review and adapter approval remain outstanding. |
+
+## New report — 2026-12-08 (Session 324)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md](SESSION-2026-12-08-324-senior-B2G7-3-adversarial-design-review.md) | GPT-6 AI review agent — pinned-HEAD adversarial design review | Completes a fresh technical review at exact SHA 5842202... with CONDITIONAL verdict. Finds A18 positive byte-identity fixture inadequate and machine-readable H2 oracle missing; clarifies A27/A29, bounded H4 and network isolation. Explicitly does not claim human independent-review sign-off. |
+
+## New report — 2026-12-08 (Session 323)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-323-senior-B2G7-3-review-scope-reconciliation-and-phase15-gate.md](SESSION-2026-12-08-323-senior-B2G7-3-review-scope-reconciliation-and-phase15-gate.md) | Sole Senior — review-SHA reconciliation and Phase 1.5 gate | Confirms the reported review SHA 29850e... predates 106 commits through current PR #18 HEAD 5dcf396...; the current design additions need explicit review coverage. Reconciles Phase 1.5 candidate baseline and keeps implementation gated. |
+
+## New report — 2026-12-07 (Session 322)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-322-senior-B2G7-3-live-gate-recovery-and-independent-review-blocker.md](SESSION-2026-12-07-322-senior-B2G7-3-live-gate-recovery-and-independent-review-blocker.md) | Sole Senior — live repository/PR recovery and independent-review gate | Reconfirms PR #18 HEAD and review state; no independent reviewer/review exists, semantic adapter work remains gated, and separate owner implementation decision is required. |
+
+## New report — 2026-12-07 (Session 321)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md](SESSION-2026-12-07-321-senior-B2G7-3-independent-design-review-packet.md) | Sole Senior — independent design review packet | Prepares exact reading set, 23 review questions and reviewer response template. Review is not performed; implementing senior cannot self-certify. |
+
+
+
+## New report — 2026-12-07 (Session 320)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md](SESSION-2026-12-07-320-senior-B2G7-3-pure-adapter-interface-and-semantic-assertions.md) | Sole Senior — pure adapter test interface and semantic oracle | Specifies a provisional pure input/output interface and detailed expected assertions for A01–A30 plus global invariants. No adapter implementation or semantic execution. |
+
+
+
+## New report — 2026-12-07 (Session 319)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md](SESSION-2026-12-07-319-senior-B2G7-3-structured-synthetic-fixture-conversion.md) | Sole Senior — structured A01–A30 synthetic fixture inputs | Detects human-readable original inputs, adds separate 30-case machine-readable synthetic input draft, preserves original expected outcomes/invariants, and records 8/8 structural/fidelity checks with zero unintended core reference defects. No semantic execution. |
+
+
+
+## New report — 2026-12-07 (Session 318)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md](SESSION-2026-12-07-318-senior-B2G7-3-offline-harness-and-adversarial-execution-contract.md) | Sole Senior — offline harness and adversarial execution contract | Specifies H0–H6, A01–A30 semantic coverage, temporary-root isolation, deterministic parity, failure injection and generator-specific staging. Design only; no harness/adapter implemented or executed. |
+
+
+
+## New report — 2026-12-07 (Session 317)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md](SESSION-2026-12-07-317-senior-B2G7-3-source-content-and-generated-output-compatibility.md) | Sole Senior — bounded source-content and generated-output compatibility | Pins the PR #18 source tree, records direct consumers and generated write boundaries, confirms no Jobs cycle rows, flags package-build Supabase/network writes and a stale candidate test absolute-path/import blocker. No runtime action. |
+
+
+
+## New report — 2026-12-07 (Session 316)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md](SESSION-2026-12-07-316-senior-B2G7-3-fixture-structure-and-relay-recovery.md) | Sole Senior — B2G-7.3 fixture-document structure validation and relay recovery | Verifies PR #18/PR #15 live state and records 10/10 structural assertions on A01–A30 JSON. Distinguishes structural validation from semantic fixture execution; preserves harness, exhaustive inventory, independent-review and owner-implementation gates. |
+
+
 ## Session 312 — Phase 1.5 editorial artifact parity gap
 
 See [B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md](../../b2g/B2G-7.3_PHASE15_EDITORIAL_ARTIFACT_PARITY_GAP_SESSION312_2026-12-07.md). Committed prototype/canonical/topic-index files agree at 260/2,306; Wave 3 Part 3 candidate proof reports 260/2,081. The 225-record delta is unresolved; candidate release remains NOT_READY. No artifacts changed.
@@ -1249,3 +1433,20 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md](SESSION-2026-12-07-301-senior-B2G7-2-next-bounded-source-scope-proposal.md) | Sole Senior — prepare next exact source scope from 7.2 residuals | Publishes a 12-group NP-01..12 official-source follow-up proposal using existing known locators; no new source checks/retrieval. Includes one-pass manual/read-only/$0 method, custody/extraction fields and strict stop rules. Pending owner approval; 7.2 remains NOT SEALED. |
+## New report — 2026-12-07 (Session 313)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md](SESSION-2026-12-07-313-senior-B2G7-3-adversarial-hierarchy-review.md) | Sole Senior — Phase 1.5 adversarial hierarchy review | Reconciles exact Phase 1.5 registry/validator and Jobs/Life Engine/StudyMap boundaries; adds A01–A30 and recommends route-specific Cycles with optional evidence-backed RecruitmentEvent. No schema freeze or implementation. |
+
+## New report — 2026-12-07 (Session 314)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md](SESSION-2026-12-07-314-senior-B2G7-3-owner-approved-identity-and-provenance-contract.md) | Sole Senior — owner-approved identity/provenance contract | Records owner approval of route-specific Cycles with optional evidence-backed RecruitmentEvent; source-role links, OfficialItem state axes, variable-depth parentage, namespace crosswalk and rollback design. Adds 30 synthetic vectors, not executed. |
+
+## New report — 2026-12-07 (Session 315)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md](SESSION-2026-12-07-315-senior-B2G7-3-consumer-compatibility-inventory.md) | Sole Senior — bounded consumer compatibility inventory | Enumerates 3,442 blob paths and inspects principal Jobs, Life Engine, StudyRequirementMap, editorial and Phase 1.5 consumers. Documents destructive/network/DB side-effect risks; no tests/generators run. Includes correction that Session 312 report is valid on latest PR #15 base; stale PR #16 fork had CSV content. |

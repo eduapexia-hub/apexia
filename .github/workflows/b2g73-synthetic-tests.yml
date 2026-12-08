@@ -1,0 +1,53 @@
+name: B2G-7.3 isolated synthetic adapter tests
+
+on:
+  pull_request:
+    paths:
+      - "tests/b2g73/**"
+      - "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json"
+      - "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
+      - ".github/workflows/b2g73-synthetic-tests.yml"
+  push:
+    branches:
+      - "senior/b2g73-integrated-design-2026-12-07"
+    paths:
+      - "tests/b2g73/**"
+      - "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json"
+      - "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
+      - ".github/workflows/b2g73-synthetic-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  isolated-synthetic-tests:
+    name: Test-only adapter (no build / no production generators)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Pull pinned Node 22 test image
+        run: docker pull node:22.23.5-bookworm-slim
+      - name: Run full suite in network-disabled read-only container
+        shell: bash
+        run: |
+          docker run --rm --network=none --read-only \
+            --tmpfs /tmp:rw,nosuid,nodev,size=256m \
+            --volume "$GITHUB_WORKSPACE:/workspace:ro" \
+            --workdir /workspace \
+            node:22.23.5-bookworm-slim sh -ec '
+              test "$(node --version)" = "v22.23.5"
+              node -e "const fs=require(\"node:fs\");const names=fs.readdirSync(\"/sys/class/net\");const routes=fs.readFileSync(\"/proc/net/route\",\"utf8\").trim().split(\"\\n\").slice(1).filter(Boolean);if(names.some(x=>x!==\"lo\")||routes.length!==0)process.exit(1);console.log(\"NETWORK_NAMESPACE=none; interfaces=\"+names.join(\",\")+\", routes=\"+routes.length)"
+              node --test tests/b2g73/*.test.mjs
+              node app/jobs/_gen/static-csv.mjs --check
+            '
+      - name: Verify legacy source and generated outputs remain unchanged
+        run: git diff --exit-code -- public/data/jobs

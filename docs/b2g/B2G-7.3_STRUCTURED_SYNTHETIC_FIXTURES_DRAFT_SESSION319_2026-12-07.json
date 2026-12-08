@@ -1,0 +1,3777 @@
+{
+  "fixtureInputSchemaVersion": 2,
+  "documentStatus": "STRUCTURED_SYNTHETIC_INPUT_WITH_MACHINE_ORACLE_DRAFT_NOT_EXECUTED",
+  "syntheticOnly": true,
+  "sourceFixturePath": "docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json",
+  "sourceFixtureBlobSha": "b70add6f14976e66707c86d77db13a26b46dae44",
+  "productionSchemaFrozen": false,
+  "fixtures": [
+    {
+      "id": "A01",
+      "title": "shared generic index across seven unrelated routes",
+      "synthetic": true,
+      "inputDescription": "synthetic cycles have same source locator but unrelated route/event identities",
+      "expectedDisposition": "NO_EVENT_GROUP; all cycles distinct",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a01-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a01-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a01-post",
+            "name": "Synthetic post a01-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a01-route-1",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-2",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-3",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-4",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-5",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-6",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-route-7",
+            "authorityId": "syn-a01-issuer",
+            "postId": "syn-a01-post",
+            "employerId": "syn-a01-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a01-cycle-1",
+            "routeId": "syn-a01-route-1",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-2",
+            "routeId": "syn-a01-route-2",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-3",
+            "routeId": "syn-a01-route-3",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-4",
+            "routeId": "syn-a01-route-4",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-5",
+            "routeId": "syn-a01-route-5",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-6",
+            "routeId": "syn-a01-route-6",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a01-cycle-7",
+            "routeId": "syn-a01-route-7",
+            "year": 2025,
+            "sourceId": "syn-art-a01-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a01-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a01-index",
+            "artifactId": "syn-art-a01-index",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a01-index",
+            "url": "https://example.invalid/a01-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a01-index",
+            "sourceVersionId": "syn-ver-a01-index",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a01-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A01"
+      ]
+    },
+    {
+      "id": "A02",
+      "title": "one originating advertisement covers three post streams",
+      "synthetic": true,
+      "inputDescription": "one synthetic verified originating advertisement links three route-specific cycles",
+      "expectedDisposition": "ONE_EVENT_THREE_CYCLES; retain three routes",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a02-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a02-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a02-post-1",
+            "name": "Synthetic post a02-post-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-post-2",
+            "name": "Synthetic post a02-post-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-post-3",
+            "name": "Synthetic post a02-post-3",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a02-route-1",
+            "authorityId": "syn-a02-issuer",
+            "postId": "syn-a02-post-1",
+            "employerId": "syn-a02-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-route-2",
+            "authorityId": "syn-a02-issuer",
+            "postId": "syn-a02-post-2",
+            "employerId": "syn-a02-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-route-3",
+            "authorityId": "syn-a02-issuer",
+            "postId": "syn-a02-post-3",
+            "employerId": "syn-a02-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a02-event",
+            "issuerAuthorityId": "syn-a02-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-001",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a02-ad"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a02-cycle-1",
+            "routeId": "syn-a02-route-1",
+            "year": 2025,
+            "sourceId": "syn-art-a02-ad",
+            "eventId": "syn-a02-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-cycle-2",
+            "routeId": "syn-a02-route-2",
+            "year": 2025,
+            "sourceId": "syn-art-a02-ad",
+            "eventId": "syn-a02-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a02-cycle-3",
+            "routeId": "syn-a02-route-3",
+            "year": 2025,
+            "sourceId": "syn-art-a02-ad",
+            "eventId": "syn-a02-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a02-ad",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a02-ad",
+            "artifactId": "syn-art-a02-ad",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a02-ad",
+            "url": "https://example.invalid/a02-ad",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a02-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a02-ad",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a02-ad",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a02-event",
+            "sourceVersionId": "syn-ver-a02-ad",
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic ORIGINATING_ADVERTISEMENT claim",
+            "evidenceSpanIds": [
+              "syn-span-a02-ad"
+            ],
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A02"
+      ]
+    },
+    {
+      "id": "A03",
+      "title": "same route/year, two different advertisements",
+      "synthetic": true,
+      "inputDescription": "same route and year; distinct issuer-scoped advertisement identifiers",
+      "expectedDisposition": "TWO_DISTINCT_CYCLES",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a03-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a03-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a03-post",
+            "name": "Synthetic post a03-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a03-route",
+            "authorityId": "syn-a03-issuer",
+            "postId": "syn-a03-post",
+            "employerId": "syn-a03-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a03-event-1",
+            "issuerAuthorityId": "syn-a03-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-001",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a03-event-1-evidence"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-a03-event-2",
+            "issuerAuthorityId": "syn-a03-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-002",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a03-event-2-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a03-cycle-1",
+            "routeId": "syn-a03-route",
+            "year": 2025,
+            "sourceId": "syn-art-a03-ad-1",
+            "eventId": "syn-a03-event-1",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a03-cycle-2",
+            "routeId": "syn-a03-route",
+            "year": 2025,
+            "sourceId": "syn-art-a03-ad-2",
+            "eventId": "syn-a03-event-2",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a03-ad-1",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a03-ad-2",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a03-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a03-event-2-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a03-ad-1",
+            "artifactId": "syn-art-a03-ad-1",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a03-ad-2",
+            "artifactId": "syn-art-a03-ad-2",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a03-event-1-evidence",
+            "artifactId": "syn-art-a03-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a03-event-2-evidence",
+            "artifactId": "syn-art-a03-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a03-ad-1",
+            "sourceVersionId": "syn-ver-a03-ad-1",
+            "url": "https://example.invalid/a03-ad-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-ad-2",
+            "sourceVersionId": "syn-ver-a03-ad-2",
+            "url": "https://example.invalid/a03-ad-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-event-1-evidence",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "url": "https://example.invalid/a03-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a03-event-2-evidence",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "url": "https://example.invalid/a03-event-2-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a03-ad-1",
+            "sourceVersionId": "syn-ver-a03-ad-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-ad-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-ad-2",
+            "sourceVersionId": "syn-ver-a03-ad-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-ad-2",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-event-1-evidence",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a03-event-2-evidence",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a03-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a03-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a03-event-1",
+            "sourceVersionId": "syn-ver-a03-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a03-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a03-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a03-event-2",
+            "sourceVersionId": "syn-ver-a03-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a03-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A03"
+      ]
+    },
+    {
+      "id": "A04",
+      "title": "same route in different years",
+      "synthetic": true,
+      "inputDescription": "same reusable route; distinct evidenced annual event identities",
+      "expectedDisposition": "TWO_DISTINCT_CYCLES",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a04-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a04-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a04-post",
+            "name": "Synthetic post a04-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a04-route",
+            "authorityId": "syn-a04-issuer",
+            "postId": "syn-a04-post",
+            "employerId": "syn-a04-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a04-event-2024",
+            "issuerAuthorityId": "syn-a04-issuer",
+            "originatingIdentifierVerbatim": "ADV-2024-001",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a04-event-2024-evidence"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-a04-event-2025",
+            "issuerAuthorityId": "syn-a04-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-001",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a04-event-2025-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a04-cycle-2024",
+            "routeId": "syn-a04-route",
+            "year": 2024,
+            "sourceId": "syn-art-a04-ad-2024",
+            "eventId": "syn-a04-event-2024",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a04-cycle-2025",
+            "routeId": "syn-a04-route",
+            "year": 2025,
+            "sourceId": "syn-art-a04-ad-2025",
+            "eventId": "syn-a04-event-2025",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a04-ad-2024",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-ad-2025",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-event-2024-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a04-event-2025-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a04-ad-2024",
+            "artifactId": "syn-art-a04-ad-2024",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-ad-2025",
+            "artifactId": "syn-art-a04-ad-2025",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-event-2024-evidence",
+            "artifactId": "syn-art-a04-event-2024-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a04-event-2025-evidence",
+            "artifactId": "syn-art-a04-event-2025-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a04-ad-2024",
+            "sourceVersionId": "syn-ver-a04-ad-2024",
+            "url": "https://example.invalid/a04-ad-2024",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-ad-2025",
+            "sourceVersionId": "syn-ver-a04-ad-2025",
+            "url": "https://example.invalid/a04-ad-2025",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-event-2024-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "url": "https://example.invalid/a04-event-2024-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a04-event-2025-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "url": "https://example.invalid/a04-event-2025-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a04-ad-2024",
+            "sourceVersionId": "syn-ver-a04-ad-2024",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-ad-2024",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-ad-2025",
+            "sourceVersionId": "syn-ver-a04-ad-2025",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-ad-2025",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-event-2024-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-event-2024-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a04-event-2025-evidence",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a04-event-2025-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a04-event-2024-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a04-event-2024",
+            "sourceVersionId": "syn-ver-a04-event-2024-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a04-event-2024-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a04-event-2025-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a04-event-2025",
+            "sourceVersionId": "syn-ver-a04-event-2025-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a04-event-2025-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A04"
+      ]
+    },
+    {
+      "id": "A05",
+      "title": "one cycle has advertisement, scheme, corrigendum and downstream memo",
+      "synthetic": true,
+      "inputDescription": "four source versions with four roles linked to one cycle",
+      "expectedDisposition": "FOUR_ROLE_LINKS; each claim scope bounded",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a05-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a05-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a05-post",
+            "name": "Synthetic post a05-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a05-route",
+            "authorityId": "syn-a05-issuer",
+            "postId": "syn-a05-post",
+            "employerId": "syn-a05-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a05-event",
+            "issuerAuthorityId": "syn-a05-issuer",
+            "originatingIdentifierVerbatim": "SYNTHETIC-UNRESOLVED-EVENT",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a05-event-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a05-cycle",
+            "routeId": "syn-a05-route",
+            "year": 2025,
+            "sourceId": "syn-art-a05-ad",
+            "eventId": "syn-a05-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a05-ad",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a05-scheme",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a05-corr",
+            "kind": "CORRIGENDUM",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a05-memo",
+            "kind": "DOWNSTREAM_PROCESS_NOTICE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a05-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a05-ad",
+            "artifactId": "syn-art-a05-ad",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a05-scheme",
+            "artifactId": "syn-art-a05-scheme",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a05-corr",
+            "artifactId": "syn-art-a05-corr",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a05-memo",
+            "artifactId": "syn-art-a05-memo",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a05-event-evidence",
+            "artifactId": "syn-art-a05-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a05-ad",
+            "sourceVersionId": "syn-ver-a05-ad",
+            "url": "https://example.invalid/a05-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-scheme",
+            "sourceVersionId": "syn-ver-a05-scheme",
+            "url": "https://example.invalid/a05-scheme",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-corr",
+            "sourceVersionId": "syn-ver-a05-corr",
+            "url": "https://example.invalid/a05-corr",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-memo",
+            "sourceVersionId": "syn-ver-a05-memo",
+            "url": "https://example.invalid/a05-memo",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a05-event-evidence",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "url": "https://example.invalid/a05-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a05-ad",
+            "sourceVersionId": "syn-ver-a05-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-scheme",
+            "sourceVersionId": "syn-ver-a05-scheme",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-scheme",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-corr",
+            "sourceVersionId": "syn-ver-a05-corr",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-corr",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-memo",
+            "sourceVersionId": "syn-ver-a05-memo",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-memo",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a05-event-evidence",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a05-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a05-ad",
+            "targetType": "CYCLE",
+            "targetId": "syn-a05-cycle",
+            "sourceVersionId": "syn-ver-a05-ad",
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic ORIGINATING_ADVERTISEMENT claim",
+            "evidenceSpanIds": [
+              "syn-span-a05-ad"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a05-scheme",
+            "targetType": "CYCLE",
+            "targetId": "syn-a05-cycle",
+            "sourceVersionId": "syn-ver-a05-scheme",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a05-scheme"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a05-corr",
+            "targetType": "CYCLE",
+            "targetId": "syn-a05-cycle",
+            "sourceVersionId": "syn-ver-a05-corr",
+            "sourceRole": "CORRIGENDUM",
+            "claimScope": "Synthetic CORRIGENDUM claim",
+            "evidenceSpanIds": [
+              "syn-span-a05-corr"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a05-memo",
+            "targetType": "CYCLE",
+            "targetId": "syn-a05-cycle",
+            "sourceVersionId": "syn-ver-a05-memo",
+            "sourceRole": "DOWNSTREAM_PROCESS_NOTICE",
+            "claimScope": "Synthetic DOWNSTREAM_PROCESS_NOTICE claim",
+            "evidenceSpanIds": [
+              "syn-span-a05-memo"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a05-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a05-event",
+            "sourceVersionId": "syn-ver-a05-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a05-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A05"
+      ]
+    },
+    {
+      "id": "A06",
+      "title": "one advertisement, different post-specific schemes",
+      "synthetic": true,
+      "inputDescription": "one event; route-specific scheme source spans",
+      "expectedDisposition": "NO_SCHEME_OR_TOPIC_INHERITANCE",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a06-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a06-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a06-post-1",
+            "name": "Synthetic post a06-post-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a06-post-2",
+            "name": "Synthetic post a06-post-2",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a06-route-1",
+            "authorityId": "syn-a06-issuer",
+            "postId": "syn-a06-post-1",
+            "employerId": "syn-a06-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a06-route-2",
+            "authorityId": "syn-a06-issuer",
+            "postId": "syn-a06-post-2",
+            "employerId": "syn-a06-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a06-event",
+            "issuerAuthorityId": "syn-a06-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-006",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a06-event-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a06-cycle-1",
+            "routeId": "syn-a06-route-1",
+            "year": 2025,
+            "sourceId": "syn-art-a06-ad",
+            "eventId": "syn-a06-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a06-cycle-2",
+            "routeId": "syn-a06-route-2",
+            "year": 2025,
+            "sourceId": "syn-art-a06-ad",
+            "eventId": "syn-a06-event",
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a06-ad",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a06-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a06-ad",
+            "artifactId": "syn-art-a06-ad",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a06-event-evidence",
+            "artifactId": "syn-art-a06-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a06-ad",
+            "sourceVersionId": "syn-ver-a06-ad",
+            "url": "https://example.invalid/a06-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a06-event-evidence",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "url": "https://example.invalid/a06-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a06-ad",
+            "sourceVersionId": "syn-ver-a06-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a06-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a06-event-evidence",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a06-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a06-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a06-event",
+            "sourceVersionId": "syn-ver-a06-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a06-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [
+          {
+            "id": "syn-a06-scheme-1",
+            "cycleId": "syn-a06-cycle-1",
+            "routeId": "syn-a06-route-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a06-scheme-2",
+            "cycleId": "syn-a06-cycle-2",
+            "routeId": "syn-a06-route-2",
+            "synthetic": true
+          }
+        ],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a06-item-1",
+            "schemeVersionId": "syn-a06-scheme-1",
+            "exactWording": "Synthetic topic one",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a06-item-2",
+            "schemeVersionId": "syn-a06-scheme-2",
+            "exactWording": "Synthetic topic two",
+            "synthetic": true
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A06"
+      ]
+    },
+    {
+      "id": "A07",
+      "title": "event known, route unknown",
+      "synthetic": true,
+      "inputDescription": "verified event source but no supported route identity",
+      "expectedDisposition": "EVENT_RETAINED; NO_VERIFIED_CYCLE",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a07-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a07-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [],
+        "routes": [],
+        "events": [
+          {
+            "id": "syn-a07-event",
+            "issuerAuthorityId": "syn-a07-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-007",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a07-event-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a07-ad",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a07-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a07-ad",
+            "artifactId": "syn-art-a07-ad",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a07-event-evidence",
+            "artifactId": "syn-art-a07-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a07-ad",
+            "sourceVersionId": "syn-ver-a07-ad",
+            "url": "https://example.invalid/a07-ad",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a07-event-evidence",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "url": "https://example.invalid/a07-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a07-ad",
+            "sourceVersionId": "syn-ver-a07-ad",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a07-ad",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a07-event-evidence",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a07-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a07-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a07-event",
+            "sourceVersionId": "syn-ver-a07-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a07-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A07"
+      ]
+    },
+    {
+      "id": "A08",
+      "title": "two events share one index page",
+      "synthetic": true,
+      "inputDescription": "same generic index source; distinct originating ad evidence",
+      "expectedDisposition": "TWO_EVENTS; index does not merge",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a08-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a08-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [],
+        "routes": [],
+        "events": [
+          {
+            "id": "syn-a08-event-1",
+            "issuerAuthorityId": "syn-a08-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-081",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a08-event-1-evidence"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-a08-event-2",
+            "issuerAuthorityId": "syn-a08-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-082",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a08-event-2-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a08-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-event-2-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-ad-1",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a08-ad-2",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a08-event-1-evidence",
+            "artifactId": "syn-art-a08-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-event-2-evidence",
+            "artifactId": "syn-art-a08-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-ad-1",
+            "artifactId": "syn-art-a08-ad-1",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a08-ad-2",
+            "artifactId": "syn-art-a08-ad-2",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a08-event-1-evidence",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "url": "https://example.invalid/a08-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-event-2-evidence",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "url": "https://example.invalid/a08-event-2-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-ad-1",
+            "sourceVersionId": "syn-ver-a08-ad-1",
+            "url": "https://example.invalid/a08-ad-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a08-ad-2",
+            "sourceVersionId": "syn-ver-a08-ad-2",
+            "url": "https://example.invalid/a08-ad-2",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a08-event-1-evidence",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-event-2-evidence",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-ad-1",
+            "sourceVersionId": "syn-ver-a08-ad-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-ad-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a08-ad-2",
+            "sourceVersionId": "syn-ver-a08-ad-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a08-ad-2",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a08-ad-1",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-1",
+            "sourceVersionId": "syn-ver-a08-ad-1",
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic ORIGINATING_ADVERTISEMENT claim",
+            "evidenceSpanIds": [
+              "syn-span-a08-ad-1"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a08-ad-2",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-2",
+            "sourceVersionId": "syn-ver-a08-ad-2",
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic ORIGINATING_ADVERTISEMENT claim",
+            "evidenceSpanIds": [
+              "syn-span-a08-ad-2"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a08-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-1",
+            "sourceVersionId": "syn-ver-a08-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a08-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a08-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a08-event-2",
+            "sourceVersionId": "syn-ver-a08-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a08-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A08"
+      ]
+    },
+    {
+      "id": "A09",
+      "title": "Life Engine eligibility rule has cycle ID but no recruitment evidence",
+      "synthetic": true,
+      "inputDescription": "Life Engine namespace only",
+      "expectedDisposition": "NO_JOBS_OR_PHASE15_CYCLE",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [
+          {
+            "id": "syn-a09-life-rule",
+            "namespace": "LIFE_ENGINE",
+            "cycleId": "cycle-77",
+            "synthetic": true
+          }
+        ],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [
+          {
+            "namespace": "LIFE_ENGINE",
+            "id": "cycle-77",
+            "synthetic": true
+          }
+        ],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A09"
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "application window has null exam_slug",
+      "synthetic": true,
+      "inputDescription": "window record with no exam slug or source-backed exam relation",
+      "expectedDisposition": "WINDOW_ONLY; NO_EXAM_OR_CYCLE_INFERENCE",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [
+          {
+            "id": "syn-a10-window",
+            "namespace": "LIFE_ENGINE",
+            "examSlug": null,
+            "cycleId": null,
+            "synthetic": true
+          }
+        ],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A10"
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "Jobs family free-text stages/subjects and null source_url",
+      "synthetic": true,
+      "inputDescription": "legacy family row only",
+      "expectedDisposition": "PRESERVE_LEGACY; CREATE_NO_OFFICIAL_NODES",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [
+          {
+            "slug": "syn-a11-family",
+            "stages": "Written -> Interview",
+            "subjects": "General Studies; Arithmetic",
+            "sourceUrl": null,
+            "synthetic": true
+          }
+        ],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A11"
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "OfficialItem evidence label but unresolved source",
+      "synthetic": true,
+      "inputDescription": "OFFICIAL-EXPLICIT legacy label; verification unresolved",
+      "expectedDisposition": "NOT_VERIFIED_OR_PUBLISHABLE",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a12-item",
+            "evidence": "OFFICIAL-EXPLICIT",
+            "sourceVersionId": "syn-missing-source",
+            "verificationStatus": "UNRESOLVED",
+            "publishable": false,
+            "synthetic": true
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A12"
+      ]
+    },
+    {
+      "id": "A13",
+      "title": "official selection-stage fact, no topic detail",
+      "synthetic": true,
+      "inputDescription": "source explicitly names selection stage only",
+      "expectedDisposition": "SELECTION_FACT; ZERO_INVENTED_TOPICS",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a13-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a13-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a13-route",
+            "authorityId": "syn-a13-issuer",
+            "postId": "syn-a13-post",
+            "employerId": "syn-a13-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a13-cycle",
+            "routeId": "syn-a13-route",
+            "year": 2025,
+            "sourceId": "syn-art-a13-stage-source",
+            "eventId": null,
+            "identityStatus": "VERIFIED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a13-stage-source",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a13-stage-source",
+            "artifactId": "syn-art-a13-stage-source",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a13-stage-source",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "url": "https://example.invalid/a13-stage-source",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a13-stage-source",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a13-stage-source",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a13-stage-source",
+            "targetType": "CYCLE",
+            "targetId": "syn-a13-cycle",
+            "sourceVersionId": "syn-ver-a13-stage-source",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a13-stage-source"
+            ],
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [
+          {
+            "id": "syn-a13-stage",
+            "label": "Written examination",
+            "sourceState": "VERIFIED",
+            "synthetic": true,
+            "cycleId": "syn-a13-cycle"
+          }
+        ],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a13-selection",
+            "stageId": "syn-a13-stage",
+            "itemKind": "SELECTION_STAGE",
+            "exactWording": "Written examination",
+            "synthetic": true,
+            "sourceVersionId": "syn-ver-a13-stage-source"
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A13"
+      ]
+    },
+    {
+      "id": "A14",
+      "title": "same heading under different papers/stages",
+      "synthetic": true,
+      "inputDescription": "same label under distinct parent/revision identities",
+      "expectedDisposition": "DISTINCT_NODES; NO_TITLE_ONLY_DEDUP",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a14-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a14-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a14-route",
+            "authorityId": "syn-a14-issuer",
+            "postId": "syn-a14-post",
+            "employerId": "syn-a14-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a14-cycle",
+            "routeId": "syn-a14-route",
+            "year": 2025,
+            "sourceId": "syn-art-a14-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a14-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a14-index",
+            "artifactId": "syn-art-a14-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a14-index",
+            "sourceVersionId": "syn-ver-a14-index",
+            "url": "https://example.invalid/a14-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a14-index",
+            "sourceVersionId": "syn-ver-a14-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a14-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [
+          {
+            "id": "syn-a14-stage-1",
+            "synthetic": true,
+            "cycleId": "syn-a14-cycle"
+          },
+          {
+            "id": "syn-a14-stage-2",
+            "synthetic": true,
+            "cycleId": "syn-a14-cycle"
+          }
+        ],
+        "papers": [
+          {
+            "id": "syn-a14-paper-1",
+            "stageId": "syn-a14-stage-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a14-paper-2",
+            "stageId": "syn-a14-stage-2",
+            "synthetic": true
+          }
+        ],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a14-topic-1",
+            "parentType": "PAPER",
+            "parentId": "syn-a14-paper-1",
+            "label": "General Knowledge",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a14-topic-2",
+            "parentType": "PAPER",
+            "parentId": "syn-a14-paper-2",
+            "label": "General Knowledge",
+            "synthetic": true
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A14"
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "paper contains topic directly, no subject",
+      "synthetic": true,
+      "inputDescription": "source parent is paper/component",
+      "expectedDisposition": "DIRECT_TOPIC_PARENT; NO_SYNTHETIC_SUBJECT",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a15-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a15-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a15-route",
+            "authorityId": "syn-a15-issuer",
+            "postId": "syn-a15-post",
+            "employerId": "syn-a15-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a15-cycle",
+            "routeId": "syn-a15-route",
+            "year": 2025,
+            "sourceId": "syn-art-a15-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a15-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a15-index",
+            "artifactId": "syn-art-a15-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a15-index",
+            "sourceVersionId": "syn-ver-a15-index",
+            "url": "https://example.invalid/a15-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a15-index",
+            "sourceVersionId": "syn-ver-a15-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a15-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [
+          {
+            "id": "syn-a15-stage",
+            "synthetic": true
+          }
+        ],
+        "papers": [
+          {
+            "id": "syn-a15-paper",
+            "stageId": "syn-a15-stage",
+            "synthetic": true
+          }
+        ],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a15-topic",
+            "parentType": "PAPER",
+            "parentId": "syn-a15-paper",
+            "itemKind": "TOPIC",
+            "synthetic": true
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A15"
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "subject directly under stage, no paper",
+      "synthetic": true,
+      "inputDescription": "source parent is stage",
+      "expectedDisposition": "DIRECT_SUBJECT_PARENT; NO_SYNTHETIC_PAPER",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a16-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a16-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a16-route",
+            "authorityId": "syn-a16-issuer",
+            "postId": "syn-a16-post",
+            "employerId": "syn-a16-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a16-cycle",
+            "routeId": "syn-a16-route",
+            "year": 2025,
+            "sourceId": "syn-art-a16-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a16-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a16-index",
+            "artifactId": "syn-art-a16-index",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a16-index",
+            "sourceVersionId": "syn-ver-a16-index",
+            "url": "https://example.invalid/a16-index",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a16-index",
+            "sourceVersionId": "syn-ver-a16-index",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a16-index",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [
+          {
+            "id": "syn-a16-stage",
+            "synthetic": true,
+            "cycleId": "syn-a16-cycle"
+          }
+        ],
+        "papers": [],
+        "subjects": [
+          {
+            "id": "syn-a16-subject",
+            "parentType": "STAGE",
+            "parentId": "syn-a16-stage",
+            "label": "Synthetic subject",
+            "synthetic": true
+          }
+        ],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A16"
+      ]
+    },
+    {
+      "id": "A17",
+      "title": "amended/cancelled scheme conflicts with later source",
+      "synthetic": true,
+      "inputDescription": "two versions with unresolved conflict/supersession",
+      "expectedDisposition": "PRESERVE_BOTH; NO_LATEST_DATE_WINS",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a17-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a17-post",
+            "name": "Synthetic post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a17-route",
+            "authorityId": "syn-a17-issuer",
+            "postId": "syn-a17-post",
+            "employerId": "syn-a17-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [
+          {
+            "id": "syn-a17-cycle",
+            "routeId": "syn-a17-route",
+            "year": 2025,
+            "sourceId": "syn-art-a17-scheme-v1",
+            "eventId": null,
+            "identityStatus": "REVIEW_REQUIRED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a17-scheme-v1",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a17-scheme-v2",
+            "kind": "SCHEME_OF_EXAMINATION",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a17-scheme-v1",
+            "artifactId": "syn-art-a17-scheme-v1",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a17-scheme-v2",
+            "artifactId": "syn-art-a17-scheme-v2",
+            "versionLabel": "synthetic-v1",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a17-scheme-v1",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "url": "https://example.invalid/a17-scheme-v1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a17-scheme-v2",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "url": "https://example.invalid/a17-scheme-v2",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a17-scheme-v1",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a17-scheme-v1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a17-scheme-v2",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "page": 1,
+            "section": "Synthetic section",
+            "exactText": "SYNTHETIC a17-scheme-v2",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a17-scheme-v1",
+            "targetType": "CYCLE",
+            "targetId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v1",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a17-scheme-v1"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a17-scheme-v2",
+            "targetType": "CYCLE",
+            "targetId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v2",
+            "sourceRole": "SCHEME_OF_EXAMINATION",
+            "claimScope": "Synthetic SCHEME_OF_EXAMINATION claim",
+            "evidenceSpanIds": [
+              "syn-span-a17-scheme-v2"
+            ],
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [
+          {
+            "id": "syn-a17-scheme-v1",
+            "status": "CONFLICTING_EVIDENCE",
+            "supersedesId": null,
+            "synthetic": true,
+            "cycleId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v1"
+          },
+          {
+            "id": "syn-a17-scheme-v2",
+            "status": "CONFLICTING_EVIDENCE",
+            "supersedesId": null,
+            "synthetic": true,
+            "cycleId": "syn-a17-cycle",
+            "sourceVersionId": "syn-ver-a17-scheme-v2"
+          }
+        ],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [
+          {
+            "id": "syn-a17-conflict",
+            "state": "UNRESOLVED_CONFLICT",
+            "synthetic": true
+          }
+        ],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A17"
+      ]
+    },
+    {
+      "id": "A18",
+      "title": "two portal URLs resolve to same PDF",
+      "synthetic": true,
+      "inputDescription": "two independently retained source observations have equal synthetic SHA-256; preserve both version and locator observations while reconciling artifact identity; negative unverified pair remains distinct",
+      "expectedDisposition": "ONE_RECONCILED_ARTIFACT_TWO_VERSIONS_TWO_LOCATORS; NEGATIVE_PAIR_NOT_DEDUPLICATED",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-a18-pdf",
+            "kind": "PDF_ARTIFACT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-pdf-a",
+            "kind": "PDF_ARTIFACT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-pdf-b",
+            "kind": "PDF_ARTIFACT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-retained-observation-a",
+            "kind": "RETAINED_SOURCE_BYTES",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-retained-observation-b",
+            "kind": "RETAINED_SOURCE_BYTES",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-a18-unverified-version-a",
+            "artifactId": "syn-a18-unverified-pdf-a",
+            "retainedBytes": false,
+            "sha256": null,
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-version-b",
+            "artifactId": "syn-a18-unverified-pdf-b",
+            "retainedBytes": false,
+            "sha256": null,
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-version-a",
+            "artifactId": "syn-a18-retained-observation-a",
+            "retainedBytes": true,
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-version-b",
+            "artifactId": "syn-a18-retained-observation-b",
+            "retainedBytes": true,
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-a18-unverified-loc-a",
+            "sourceVersionId": "syn-a18-unverified-version-a",
+            "url": "https://example.invalid/a18/unverified-a",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-unverified-loc-b",
+            "sourceVersionId": "syn-a18-unverified-version-b",
+            "url": "https://example.invalid/a18/unverified-b",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-loc-1",
+            "sourceVersionId": "syn-a18-version-a",
+            "url": "https://example.invalid/a18/one",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-loc-2",
+            "sourceVersionId": "syn-a18-version-b",
+            "url": "https://example.invalid/a18/two",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [
+          {
+            "id": "syn-a18-unverified-identity",
+            "artifactPair": [
+              "syn-a18-unverified-pdf-a",
+              "syn-a18-unverified-pdf-b"
+            ],
+            "byteIdentityStatus": "NOT_PROVEN",
+            "requiredDisposition": "DO_NOT_DEDUPLICATE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a18-byte-identity-positive",
+            "versionPair": [
+              "syn-a18-version-a",
+              "syn-a18-version-b"
+            ],
+            "byteIdentityStatus": "PROVEN_EQUAL_SYNTHETIC_SHA256",
+            "requiredDisposition": "RECONCILE_TO_ONE_ARTIFACT_PRESERVE_TWO_VERSIONS_AND_LOCATORS",
+            "synthetic": true
+          }
+        ],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A18"
+      ]
+    },
+    {
+      "id": "A19",
+      "title": "index lists ten pages, eight inspected",
+      "synthetic": true,
+      "inputDescription": "partial inspection scope",
+      "expectedDisposition": "COVERAGE_PARTIAL; NO_COMPLETE_SOURCE_CLAIM",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-a19-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [],
+        "sourceLocators": [
+          {
+            "id": "syn-a19-page-1",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/1",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-2",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/2",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-3",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/3",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-4",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/4",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-5",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/5",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-6",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/6",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-7",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/7",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-8",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/8",
+            "inspectionStatus": "INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-9",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/9",
+            "inspectionStatus": "NOT_INSPECTED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a19-page-10",
+            "sourceArtifactId": "syn-a19-index",
+            "url": "https://example.invalid/a19/10",
+            "inspectionStatus": "NOT_INSPECTED",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [
+          {
+            "id": "syn-a19-state",
+            "listedCount": 10,
+            "inspectedCount": 8,
+            "coverageStatus": "PARTIAL",
+            "synthetic": true
+          }
+        ],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A19"
+      ]
+    },
+    {
+      "id": "A20",
+      "title": "no syllabus vs not found vs inaccessible",
+      "synthetic": true,
+      "inputDescription": "three different source-state scenarios",
+      "expectedDisposition": "DISTINCT_NOT_PUBLISHED_NOT_LOCATED_BLOCKED",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [
+          {
+            "id": "syn-a20-state-1",
+            "sourceState": "NOT_PUBLISHED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a20-state-2",
+            "sourceState": "NOT_LOCATED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a20-state-3",
+            "sourceState": "INACCESSIBLE",
+            "synthetic": true
+          }
+        ],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A20"
+      ]
+    },
+    {
+      "id": "A21",
+      "title": "same string across Jobs/Life Engine/Phase15 namespaces",
+      "synthetic": true,
+      "inputDescription": "equal literal IDs in separate namespaces",
+      "expectedDisposition": "NO_AUTOMATIC_CROSSWALK",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [
+          {
+            "namespace": "JOBS",
+            "id": "cycle-42",
+            "synthetic": true
+          },
+          {
+            "namespace": "LIFE_ENGINE",
+            "id": "cycle-42",
+            "synthetic": true
+          },
+          {
+            "namespace": "PHASE15",
+            "id": "cycle-42",
+            "synthetic": true
+          }
+        ],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A21"
+      ]
+    },
+    {
+      "id": "A22",
+      "title": "StudyRequirementMap priority must and coverage full",
+      "synthetic": true,
+      "inputDescription": "editorial mapping only",
+      "expectedDisposition": "NO_OFFICIAL_COMPULSORY_OR_COVERAGE_CLAIM",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [
+          {
+            "id": "syn-a22-map",
+            "priority": "must",
+            "coverage": "full",
+            "sourceLayer": "SUPABASE_STUDY_REQUIREMENT_MAP",
+            "officialEvidenceLinkIds": [],
+            "synthetic": true
+          }
+        ],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A22"
+      ]
+    },
+    {
+      "id": "A23",
+      "title": "topic-to-lesson mapping without OfficialItem evidence",
+      "synthetic": true,
+      "inputDescription": "editorial topic and lesson mapping only",
+      "expectedDisposition": "EDITORIAL_ONLY; NO_OFFICIAL_NODE",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [
+          {
+            "id": "syn-a23-map",
+            "topicId": "syn-editorial-topic",
+            "lessonKey": "syn-lesson",
+            "sourceLayer": "EDITORIAL",
+            "officialItemId": null,
+            "synthetic": true
+          }
+        ],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": [
+          {
+            "id": "syn-editorial-topic",
+            "title": "Synthetic editorial topic",
+            "synthetic": true
+          }
+        ]
+      },
+      "invariants": [
+        "A23"
+      ]
+    },
+    {
+      "id": "A24",
+      "title": "joint event with multiple institutional roles",
+      "synthetic": true,
+      "inputDescription": "separate issuer, employer, conductor, appointing body and publisher",
+      "expectedDisposition": "ROLE_EDGES_SEPARATE",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a24-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a24-issuer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-employer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a24-employer",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-conductor",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a24-conductor",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-appointing",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a24-appointing",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-publisher",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a24-publisher",
+            "synthetic": true
+          }
+        ],
+        "posts": [],
+        "routes": [],
+        "events": [
+          {
+            "id": "syn-a24-event",
+            "issuerAuthorityId": "syn-a24-issuer",
+            "originatingIdentifierVerbatim": "JOINT-2025-024",
+            "identityStatus": "VERIFIED",
+            "evidenceLinkIds": [
+              "syn-link-a24-event-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a24-event-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a24-event-evidence",
+            "artifactId": "syn-art-a24-event-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a24-event-evidence",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "url": "https://example.invalid/a24-event-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a24-event-evidence",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a24-event-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a24-event-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a24-event",
+            "sourceVersionId": "syn-ver-a24-event-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a24-event-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [
+          {
+            "id": "syn-a24-role-1",
+            "eventId": "syn-a24-event",
+            "authorityId": "syn-a24-employer",
+            "role": "EMPLOYER",
+            "claimScope": "EMPLOYER only",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-role-2",
+            "eventId": "syn-a24-event",
+            "authorityId": "syn-a24-conductor",
+            "role": "EXAM_CONDUCTING_BODY",
+            "claimScope": "EXAM_CONDUCTING_BODY only",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-role-3",
+            "eventId": "syn-a24-event",
+            "authorityId": "syn-a24-appointing",
+            "role": "APPOINTING_AUTHORITY",
+            "claimScope": "APPOINTING_AUTHORITY only",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a24-role-4",
+            "eventId": "syn-a24-event",
+            "authorityId": "syn-a24-publisher",
+            "role": "NOTICE_PUBLISHER",
+            "claimScope": "NOTICE_PUBLISHER only",
+            "synthetic": true
+          }
+        ],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A24"
+      ]
+    },
+    {
+      "id": "A25",
+      "title": "same post slug under two employers",
+      "synthetic": true,
+      "inputDescription": "reusable post label but distinct employer/route identities",
+      "expectedDisposition": "NO_EMPLOYER_OR_ROUTE_MERGE",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a25-employer-1",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a25-employer-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a25-employer-2",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a25-employer-2",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a25-post",
+            "name": "Synthetic post a25-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a25-route-1",
+            "authorityId": "syn-a25-employer-1",
+            "postId": "syn-a25-post",
+            "employerId": "syn-a25-employer-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a25-route-2",
+            "authorityId": "syn-a25-employer-2",
+            "postId": "syn-a25-post",
+            "employerId": "syn-a25-employer-2",
+            "synthetic": true
+          }
+        ],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A25"
+      ]
+    },
+    {
+      "id": "A26",
+      "title": "owner-scope routes and owner-directed candidates",
+      "synthetic": true,
+      "inputDescription": "scope-only/candidate rows without evidence gate",
+      "expectedDisposition": "EXCLUDE_FROM_VERIFIED_DENOMINATOR",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [
+          {
+            "id": "syn-a26-candidate",
+            "scopeStatus": "NEEDS_OWNER_SCOPE_DECISION",
+            "evidenceStatus": "UNRESOLVED",
+            "verifiedDenominatorEligible": false,
+            "synthetic": true
+          }
+        ],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A26"
+      ]
+    },
+    {
+      "id": "A27",
+      "title": "retained source bytes without page/section locator",
+      "synthetic": true,
+      "inputDescription": "retained-byte custody-only version A has no locator/span; separate non-retained version B owns locator and span; neither locator nor span may transfer across versions",
+      "expectedDisposition": "CUSTODY_ONLY_VERSION_A; CLAIM_UNLOCATED; NO_LOCATOR_OR_SPAN_TRANSFER_FROM_VERSION_B",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-a27-retained-byte-artifact",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-a27-version",
+            "artifactId": "syn-a27-retained-byte-artifact",
+            "retainedBytes": true,
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-syn-a27-version",
+            "artifactId": "syn-art-syn-a27-version",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-syn-a27-version",
+            "sourceVersionId": "syn-ver-syn-a27-version",
+            "url": "https://example.invalid/syn-a27-version",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-syn-a27-version",
+            "sourceVersionId": "syn-ver-syn-a27-version",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a27-version",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-a27-link",
+            "sourceVersionId": "syn-ver-syn-a27-version",
+            "evidenceSpanIds": [],
+            "verificationStatus": "REVIEW_REQUIRED",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A27"
+      ]
+    },
+    {
+      "id": "A28",
+      "title": "original-script heading and editorial translation",
+      "synthetic": true,
+      "inputDescription": "verbatim source and translated label stored separately",
+      "expectedDisposition": "PRESERVE_LANGUAGE_AND_CLASSIFICATION",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [],
+        "sourceVersions": [],
+        "sourceLocators": [],
+        "evidenceSpans": [],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [
+          {
+            "id": "syn-a28-item",
+            "exactWording": "পরীক্ষার বিষয়",
+            "sourceLanguage": "bn",
+            "evidenceKind": "OFFICIAL_VERBATIM",
+            "synthetic": true
+          }
+        ],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [
+          {
+            "id": "syn-a28-translation",
+            "officialItemId": "syn-a28-item",
+            "displayTranslation": "Examination subject",
+            "translationLanguage": "en",
+            "classification": "EDITORIAL_TRANSLATION",
+            "synthetic": true
+          }
+        ],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A28"
+      ]
+    },
+    {
+      "id": "A29",
+      "title": "supersession/correction graph contains a cycle",
+      "synthetic": true,
+      "inputDescription": "one unique SourceVersion per artifact; locators and spans reference those same IDs; three SUPERSEDES edges form a cycle",
+      "expectedDisposition": "REJECT_CYCLIC_LINEAGE; ONE_VERSION_IDENTITY_SET; LOCATOR_AND_SPAN_REFS_ALIGNED",
+      "input": {
+        "authorities": [],
+        "posts": [],
+        "routes": [],
+        "events": [],
+        "cycles": [],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-syn-a29-version-1",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a29-version-2",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-syn-a29-version-3",
+            "kind": "SYNTHETIC_SOURCE",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-a29-version-1",
+            "artifactId": "syn-art-syn-a29-version-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a29-version-2",
+            "artifactId": "syn-art-syn-a29-version-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a29-version-3",
+            "artifactId": "syn-art-syn-a29-version-3",
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-syn-a29-version-1",
+            "sourceVersionId": "syn-a29-version-1",
+            "url": "https://example.invalid/syn-a29-version-1",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-syn-a29-version-2",
+            "sourceVersionId": "syn-a29-version-2",
+            "url": "https://example.invalid/syn-a29-version-2",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-syn-a29-version-3",
+            "sourceVersionId": "syn-a29-version-3",
+            "url": "https://example.invalid/syn-a29-version-3",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-syn-a29-version-1",
+            "sourceVersionId": "syn-a29-version-1",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-1",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-syn-a29-version-2",
+            "sourceVersionId": "syn-a29-version-2",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-2",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-syn-a29-version-3",
+            "sourceVersionId": "syn-a29-version-3",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC syn-a29-version-3",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [
+          {
+            "from": "syn-a29-version-1",
+            "to": "syn-a29-version-2",
+            "relation": "SUPERSEDES",
+            "synthetic": true
+          },
+          {
+            "from": "syn-a29-version-2",
+            "to": "syn-a29-version-3",
+            "relation": "SUPERSEDES",
+            "synthetic": true
+          },
+          {
+            "from": "syn-a29-version-3",
+            "to": "syn-a29-version-1",
+            "relation": "SUPERSEDES",
+            "synthetic": true
+          }
+        ],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A29"
+      ]
+    },
+    {
+      "id": "A30",
+      "title": "same route/year notices share generic source and collide old key",
+      "synthetic": true,
+      "inputDescription": "same route/year/index source; distinct event evidence unresolved or distinct",
+      "expectedDisposition": "OLD_KEY_NOT_IDENTITY; NO_COLLAPSE",
+      "input": {
+        "authorities": [
+          {
+            "id": "syn-a30-issuer",
+            "kind": "AUTHORITY",
+            "name": "Synthetic a30-issuer",
+            "synthetic": true
+          }
+        ],
+        "posts": [
+          {
+            "id": "syn-a30-post",
+            "name": "Synthetic post a30-post",
+            "synthetic": true
+          }
+        ],
+        "routes": [
+          {
+            "id": "syn-a30-route",
+            "authorityId": "syn-a30-issuer",
+            "postId": "syn-a30-post",
+            "employerId": "syn-a30-issuer",
+            "synthetic": true
+          }
+        ],
+        "events": [
+          {
+            "id": "syn-a30-event-1",
+            "issuerAuthorityId": "syn-a30-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-301",
+            "identityStatus": "REVIEW_REQUIRED",
+            "evidenceLinkIds": [
+              "syn-link-a30-event-1-evidence"
+            ],
+            "synthetic": true
+          },
+          {
+            "id": "syn-a30-event-2",
+            "issuerAuthorityId": "syn-a30-issuer",
+            "originatingIdentifierVerbatim": "ADV-2025-302",
+            "identityStatus": "REVIEW_REQUIRED",
+            "evidenceLinkIds": [
+              "syn-link-a30-event-2-evidence"
+            ],
+            "synthetic": true
+          }
+        ],
+        "cycles": [
+          {
+            "id": "syn-a30-cycle-1",
+            "routeId": "syn-a30-route",
+            "year": 2025,
+            "sourceId": "syn-art-a30-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          },
+          {
+            "id": "syn-a30-cycle-2",
+            "routeId": "syn-a30-route",
+            "year": 2025,
+            "sourceId": "syn-art-a30-index",
+            "eventId": null,
+            "identityStatus": "UNRESOLVED",
+            "synthetic": true
+          }
+        ],
+        "sourceArtifacts": [
+          {
+            "id": "syn-art-a30-index",
+            "kind": "PORTAL_INDEX",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a30-event-1-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          },
+          {
+            "id": "syn-art-a30-event-2-evidence",
+            "kind": "ORIGINATING_ADVERTISEMENT",
+            "synthetic": true
+          }
+        ],
+        "sourceVersions": [
+          {
+            "id": "syn-ver-a30-index",
+            "artifactId": "syn-art-a30-index",
+            "retainedBytes": false,
+            "sha256": null,
+            "accessState": "AVAILABLE",
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a30-event-1-evidence",
+            "artifactId": "syn-art-a30-event-1-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          },
+          {
+            "id": "syn-ver-a30-event-2-evidence",
+            "artifactId": "syn-art-a30-event-2-evidence",
+            "versionLabel": "synthetic-v1",
+            "retainedBytes": false,
+            "synthetic": true
+          }
+        ],
+        "sourceLocators": [
+          {
+            "id": "syn-loc-a30-index",
+            "sourceVersionId": "syn-ver-a30-index",
+            "url": "https://example.invalid/a30-index",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a30-event-1-evidence",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "url": "https://example.invalid/a30-event-1-evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-loc-a30-event-2-evidence",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "url": "https://example.invalid/a30-event-2-evidence",
+            "synthetic": true
+          }
+        ],
+        "evidenceSpans": [
+          {
+            "id": "syn-span-a30-index",
+            "sourceVersionId": "syn-ver-a30-index",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-index",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a30-event-1-evidence",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-event-1-evidence",
+            "language": "en",
+            "synthetic": true
+          },
+          {
+            "id": "syn-span-a30-event-2-evidence",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "page": 1,
+            "section": "Synthetic §1",
+            "exactText": "SYNTHETIC a30-event-2-evidence",
+            "language": "en",
+            "synthetic": true
+          }
+        ],
+        "sourceEvidenceLinks": [
+          {
+            "id": "syn-link-a30-event-1-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a30-event-1",
+            "sourceVersionId": "syn-ver-a30-event-1-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a30-event-1-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          },
+          {
+            "id": "syn-link-a30-event-2-evidence",
+            "targetType": "RECRUITMENT_EVENT",
+            "targetId": "syn-a30-event-2",
+            "sourceVersionId": "syn-ver-a30-event-2-evidence",
+            "evidenceSpanIds": [
+              "syn-span-a30-event-2-evidence"
+            ],
+            "sourceRole": "ORIGINATING_ADVERTISEMENT",
+            "claimScope": "Synthetic event identity evidence",
+            "synthetic": true
+          }
+        ],
+        "authorityRoleLinks": [],
+        "schemeVersions": [],
+        "stages": [],
+        "papers": [],
+        "subjects": [],
+        "officialItems": [],
+        "lifeRules": [],
+        "applicationWindows": [],
+        "studyRequirementMappings": [],
+        "lessonMappings": [],
+        "legacyFamilyRows": [],
+        "scopeCandidates": [],
+        "lineageEdges": [],
+        "namespaceRecords": [],
+        "sourceStates": [],
+        "editorialTopics": []
+      },
+      "invariants": [
+        "A30"
+      ]
+    }
+  ],
+  "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json"
+}

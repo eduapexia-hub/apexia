@@ -1,3 +1,209 @@
+## B2G-7.3 — Session 340 final review gate
+
+- All executable gates PASS: 97/97 per-case, 12/12 global, H0–H6 (H6 scope-qualified), 74/74 tests, 5/5 legacy CSV parity.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810` SUCCESS.
+- Final independent human review request packet prepared: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
+- **ONLY FORMAL BLOCKER:** natural-person independent review of current exact branch tip and owner acceptance after review. PR #18 review API currently reports 0 submitted reviews / 0 threads.
+- Do not self-certify, seal, merge, or advance B2G-8 before formal review/acceptance.
+
+## B2G-7.3 — Session 339 H0–H6 pass; independent review is final blocking gate (2026-12-08)
+
+- **SEMANTIC-ORACLE:** 97/97 per-case + 12/12 global PASS.
+- **H0/H1/H2/H3:** PASS within pinned Node/test-only synthetic adapter scope.
+- **H4:** PASS — pinned legacy Jobs JSON baseline and 5/5 static CSV projections byte-identical; `--check` read-only; no-diff guard passes.
+- **H5:** PASS — pre-commit and post-commit injected failures restore previous output; staged atomic replacement works in disposable root.
+- **H6:** PASS WITH SCOPE QUALIFICATION — path traversal/symlink guard, SHA-256 attestation, sentinel cleanup, read-only container/workspace, writable tmpfs, Docker `--network=none`; namespace check only lo/zero routes. Checkout and image pull precede isolation.
+- Exact tested SHA `5ce88423cd35964f0c323ad9073dbddec7c410d2`; Actions run `48022165810` SUCCESS; 74/74 tests.
+- **FINAL-BLOCKER:** independent human review of exact final HEAD outstanding; PR #18 review endpoints show zero reviews/threads. Owner acceptance follows review. Do not seal or advance B2G-8.
+
+## B2G-7.3 — Session 338 global semantic assertions passed; H4–H6 open (2026-12-08)
+
+- **SEMANTIC-ORACLE:** 97/97 A01–A30 per-case assertions PASS and 12/12 canonical global assertions PASS on exact SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`; Actions run `48020178519` SUCCESS; 61/61 tests passed.
+- **GLOBAL-ASSERTION-SOURCE:** recovered from Session 326 / oracle `globalAssertions`; Session 337's incomplete-lookup discrepancy corrected.
+- **H2:** pure semantic execution PASS within test-only synthetic adapter.
+- **H3:** namespace/provenance/hierarchy PASS within test-only synthetic fixture scope.
+- **H4:** pinned legacy output parity NOT VERIFIED.
+- **H5:** failure injection, staged atomic output and rollback NOT IMPLEMENTED / NOT VERIFIED.
+- **H6:** disposable-root containment, input/output hashes, cleanup attestation and hard network isolation NOT VERIFIED. Hosted Actions is not proof of OS-level network isolation.
+- H0/H1 source hash/attestation checklist needs independent confirmation. Exact-current-HEAD independent human review and owner acceptance outstanding.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 337 per-case semantic oracle complete; invariant source discrepancy (2026-12-08)
+
+- **PER-CASE-ORACLE:** 97/97 assertions A01–A30 implemented and passed on exact SHA `8c945f41022da0ad22ea70cdf356841a14386651`; Actions run `48019192596` SUCCESS.
+- **GLOBAL-INVARIANTS-SOURCE:** prior Session 332 relay said 12 global invariants; canonical coverage matrix `globalInvariants` is empty; governing contract §8 enumerates ten validation targets. Exact source defining twelve invariants not located. Gate is UNRESOLVED / NOT VERIFIED. Do not invent definitions or claim PASS.
+- H3 namespace/provenance/hierarchy cross-case validation partial; H4 legacy parity not verified; H5 failure injection/rollback not implemented; H6 disposable-root/hash/cleanup/network isolation not verified.
+- Exact-current-HEAD independent human review and owner acceptance outstanding.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 336 semantic oracle A18–A24 (2026-12-08)
+
+- **SEMANTIC-PREDICATES:** 76/97 per-case requirements (A01–A24) now have executable predicates and passed on exact SHA `d5e6212d83d7ff3bc28635f4c03469924ff07d06`; Actions run `48018764642` SUCCESS.
+- **REMAINING-ORACLE:** 21/97 per-case predicates remain NOT IMPLEMENTED / NOT EXECUTED (A25–A30); 12 global invariants remain incomplete.
+- A18–A24 covers retained-byte identity boundaries, partial inspection coverage, state distinctions, namespace IDs, non-official study claims, editorial-only mappings and authority role capacities.
+- H3 partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open/not verified.
+- Exact-current-HEAD independent human review outstanding. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 335 semantic oracle A09–A17 (2026-12-08)
+
+- **SEMANTIC-PREDICATES:** 55/97 per-case requirements (A01–A17) now have executable predicates and passed on exact SHA `a7e7656ba9387c14a1fb0e2a630b534f6268c1ae`; Actions run `48018308706` SUCCESS.
+- **REMAINING-ORACLE:** 42/97 per-case predicates remain NOT IMPLEMENTED / NOT EXECUTED; 12 global invariants remain incomplete.
+- A09–A17 covers namespace separation, life application window non-inference, legacy preservation, unresolved item provenance, hierarchy parent semantics and unresolved conflicting versions.
+- H3 partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open/not verified.
+- Exact-current-HEAD independent human review outstanding. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 334 semantic oracle A01–A08 (2026-12-08)
+
+- **SEMANTIC-PREDICATES:** 24/97 per-case requirements (A01–A08) now have executable predicates and passed on exact SHA `433c1209d2455e51afc8fe4bca813fdd95866161`; Actions run `48015140692` SUCCESS.
+- **REMAINING-ORACLE:** 73/97 per-case predicates remain NOT IMPLEMENTED / NOT EXECUTED; 12 global invariants remain incomplete.
+- **WORKFLOW:** now runs all `tests/b2g73/*.test.mjs` files. The run remains test-only and does not establish production build, generator, DB, deployment or OS-level network isolation.
+- H3 semantic coverage partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open/not verified.
+- Exact-current-HEAD independent human review outstanding. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 333 oracle/fixture reconciliation and CI (2026-12-08)
+
+- **A05-E01:** clarified the count as four cycle-targeted links; the fixture has five total links because one separately supports event identity.
+- **A24-E01:** clarified five distinct role capacities as the event issuer plus four explicit AuthorityRoleLinks; no fifth synthetic edge is invented.
+- **GUARD-RUN:** Actions run `48014535889`, exact SHA `5335adb169270a68671b4bd24c311e413955c584`, final job SUCCESS; two new fixture/oracle guard tests added.
+- **LIMIT:** 14 authored harness tests are not the 97 semantic predicates. 97 per-case predicates and 12 global invariants remain incomplete.
+- H3 semantic matrix partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation not complete or not verified.
+- Exact-current-HEAD independent human review remains outstanding; PR #18 review endpoints currently show zero reviews/threads.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 332 runtime correction / first green test-only CI (2026-12-08)
+
+- **RUNTIME:** initial exact run `47996196869` exposed 3 failures / 9 passes. Corrected the optional legacyRelations comparison, A29 `from`/`to` lineage parsing, and cross-Version evidence span/locator validation.
+- **GREEN-RUN:** exact code SHA `c171d43266f1bc982dfba429c73e0e3c71e31ef0`; GitHub Actions push run `47998336224`; Node 22.23.5; 12 tests passed / 0 failed.
+- **SCOPE:** green run proves the current 12 test cases only. It does not prove 97 semantic oracle requirements or 12 global invariants.
+- **SEMANTIC-ORACLE:** full A01–A30 predicate implementation/execution remains OPEN; prior coverage matrix count of fully implemented semantic assertions=0 is not upgraded by structural inventory.
+- **H3/H4/H5/H6:** comprehensive namespace/provenance/hierarchy checks, legacy parity, failure injection/rollback, temp-root/hash/cleanup and OS-level network isolation remain NOT COMPLETE / NOT VERIFIED.
+- **INDEPENDENT-REVIEW:** exact-current-HEAD human independent review remains outstanding; AI review does not satisfy it.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
+## B2G-7.3 — Session 331 fixture/oracle integrity test expansion (2026-12-08)
+
+- **TEST-SUITE:** expanded to 12 authored Node test cases, including preservation of source/version/locator/span/evidence/role/hierarchy/legacy records across all 30 fixture inputs and unique/complete 97 oracle assertion IDs.
+- **SEMANTIC-ORACLE:** these integrity checks do not implement expected transformations; fully implemented semantic oracle assertions remain 0; A18/A27/A29 are partial targeted tests only.
+- **RUNTIME:** no Node/Actions run yet; latest code commit `578d877231a54ea6882961d01bc6ed709845ac65` has no returned push workflow run.
+- H4 parity, H5/H6 failure rollback, temp-root/hash/cleanup and hard network isolation remain NOT VERIFIED. B2G-7.3 IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — Session 330 oracle coverage inventory (2026-12-08)
+
+- **ASSERTION-MATRIX:** added `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json` mapping 30 cases / 97 per-case assertion requirements to current test status.
+- **COVERAGE:** A18/A27/A29 are only partial targeted tests authored, NOT RUN. Remaining requirements are explicitly not implemented as executable semantic assertions. Executed=0; fully implemented semantic assertions=0.
+- **GLOBAL-INVARIANTS:** executable coverage not implemented.
+- Matrix is a gap inventory, not semantic proof. H2 remains NOT RUN; H4–H6 incomplete; B2G-7.3 IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — Session 329 test runtime workflow (2026-12-08)
+
+- **RUNTIME-WORKFLOW:** added read-only GitHub Actions workflow `.github/workflows/b2g73-synthetic-tests.yml` to run only `node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs` on Node 22; no npm install/build/generator/DB/deploy/billing.
+- **WORKFLOW-RUN:** no run returned for PR #18 HEAD `23359e90c1592fa5c2105ce82ba08ac6282389ec`; test execution remains NOT RUN.
+- **NETWORK-ISOLATION:** GitHub-hosted runner is not hard network-isolated; OS-level no-network proof NOT PROVEN.
+- **COST:** no paid service configured, but account-side Actions free allowance/cost state NOT VERIFIED.
+- Semantic oracle coverage, H4 parity and H5/H6 rollback/cleanup remain incomplete. B2G-7.3 IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — Session 328 provenance regression coverage (2026-12-08)
+
+- **PROVENANCE-REFS:** adapter now checks Artifact/Version, Version/Span, EvidenceLink Version/Locator/Span and AuthorityRoleLink evidence references. Cross-version span references produce review diagnostics.
+- **A18:** same valid SHA-256 on independently retained versions produces an artifact identity reconciliation candidate only; both version and locator records remain. NOT_PROVEN pair remains protected from deduplication.
+- **A27:** test verifies custody-only version has no own locator/span; evidence associated with a different version remains attached to that version.
+- **A29:** lineage detector supports fixture's `from`/`to` edge keys; test checks cyclic lineage rejection while preserving aligned three version/locator/span records.
+- **EXECUTION:** regression suite authored but NOT RUN. No GitHub Actions workflow run available for current commit.
+- **ORACLE:** 97 per-case requirements and 12 global invariants not yet fully executable; semantic coverage incomplete.
+- **H4/H5/H6:** legacy parity, failure injection/rollback and disposable-root/hash/cleanup not complete. OS-level network isolation NOT PROVEN.
+- **REVIEW:** exact current implementation HEAD review not recorded. B2G-7.3 IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — Session 327 initial implementation follow-up (2026-12-08)
+
+**Owner approval:** received for isolated adapter/harness, synthetic A01–A30 execution, namespace/provenance/semantic validation, legacy parity, failure injection and rollback only. Explicitly excluded: production schema freeze, canonical mutation, DB/Supabase migration, consumer switch, deployment, billing/paid services.
+
+- **INITIAL-ADAPTER:** test-only pure reference adapter now exists, but only implements a partial contract. No production use.
+- **EXECUTION:** Node suite and semantic fixtures NOT RUN in this session; no runtime attestation.
+- **ORACLE-PREDICATES:** 97 per-case assertions and 12 global invariants not yet fully translated to executable checks.
+- **H3:** namespace/provenance/hierarchy validation PARTIAL / NOT RUN.
+- **H4:** pinned legacy output baseline and parity NOT RUN.
+- **H5:** failure injection/rollback NOT IMPLEMENTED / NOT RUN.
+- **H6:** temp-root containment, hash attestation and cleanup NOT IMPLEMENTED / NOT RUN.
+- **NETWORK-ISOLATION:** OS-level hard isolation NOT PROVEN; code-level purity is not sandbox proof.
+- **IMPLEMENTATION-REVIEW:** exact-HEAD review of adapter/harness not yet recorded.
+
+Session 327 report records PASS (source inspection only), CONDITIONAL, FAIL (none observed; no execution), and NOT VERIFIED separately. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — Session 324 adversarial review corrections (2026-12-08)
+
+**Status: OPEN / BLOCKING H2 and implementation.** AI review verdict CONDITIONAL; formal human independent review remains outstanding.
+
+- **A18 positive dedup fixture:** currently one retained SourceVersion with two Locators; it does not test two independent byte-retained observations with equal hashes reconciled to one Artifact. Correct fixture and retain the no-byte-identity negative pair.
+- **Machine-readable oracle:** A01–A30 expected outputs remain prose plus `expectedDisposition` strings/invariant IDs. Add a complete structured expected-output oracle before H2.
+- **A27 version isolation:** explicitly prove that a locator/EvidenceSpan belonging to a different SourceVersion cannot locate the retained custody-only version.
+- **A29 version alignment:** remove or explain parallel SourceVersion sets; align lineage edges, locators and spans.
+- **H4 parity:** inventory is bounded and no full pinned output baseline/H4 execution exists.
+- **Network isolation:** static dependency checks/fetch sentinel are not OS-level network isolation; use a network-disabled sandbox or state NOT PROVEN.
+- **Human review:** GPT-6 AI review is not a natural person and does not satisfy the Session 321 independent-person requirement. Obtain a named human reviewer on corrected exact HEAD.
+- **Owner implementation decision:** still separate and exact-scope; no adapter/schema/DB/runtime implementation authorized.
+
+See Session 324 report. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
+## B2G-7.3 — independent review scope / SHA not reconciled (Session 323, 2026-12-08)
+
+**Status: OPEN / BLOCKING implementation.** The review SHA supplied in chat (`29850e115ea707c31bf75d2afbf2211c10c7d342`) is 106 commits behind current PR #18 HEAD `5dcf396c6b9899ea2126cb4429535cadbb71f3b4`. The intervening design additions include the final independent-review packet and structured fixtures/harness/adapter contracts. A review of the older SHA is limited historical evidence and cannot be upgraded to a review of current HEAD. Required: completed independent report with reviewer identity/role, independence statement, exact SHA, findings and final verdict; if only older SHA reviewed, obtain delta review through current HEAD. After that, a separate owner implementation decision is required. Do not implement adapter/schema/DB/runtime while blocked. See Session 323 report.
+
+## Senior Session 322 — live independent-review gate recheck (2026-12-07)
+
+- **INDEPENDENT-REVIEW:** PR #18 has no requested reviewer, zero submitted reviews and zero inline review threads. Session 321 packet is present, but review is NOT PERFORMED. Implementing senior cannot self-certify; 7.2 exception remains 7.2-only.
+- **OWNER-IMPLEMENTATION-DECISION:** separate exact-scope owner decision remains required after review and correction; no adapter/schema/DB/runtime implementation is authorized by the existing design-direction approval alone.
+- **SEMANTIC-EXECUTION:** no adapter exists; A01–A30 semantic execution, legacy parity, failure injection and rollback remain NOT RUN.
+- **CI-EVIDENCE:** no combined status entries were returned for PR #18 HEAD; do not claim CI pass.
+
+## Session 321 — independent review gate (2026-12-07)
+
+- **INDEPENDENT-REVIEW:** packet prepared, but no independent reviewer has completed the design review. Implementing senior must not self-certify. The B2G-7.2 exception is 7.2-only.
+- **OWNER-IMPLEMENTATION-DECISION:** after review, separate owner decision must name exact implementation scope before code/schema/DB/runtime work.
+- **SEMANTIC-EXECUTION:** no adapter implementation; A01–A30 remain NOT EXECUTED.
+
+
+## Session 320 — adapter and semantic execution blockers (2026-12-07)
+
+- **PURE-ADAPTER-NOT-IMPLEMENTED:** Interface and A01–A30 assertion oracle are specified, but no executable adapter/reference function exists.
+- **INDEPENDENT-REVIEW:** Structured fixtures and provisional interface require independent review before semantic implementation/testing.
+- **OWNER-IMPLEMENTATION-DECISION:** Architecture approval does not authorize schema freeze, adapter implementation, DB migration, runtime integration or consumer switch; separate exact owner decision remains required.
+- **H2-H5:** semantic execution, legacy parity and failure-injection/rollback remain NOT RUN.
+
+
+## Session 319 — structured fixture / semantic execution blockers (2026-12-07)
+
+- **FIXTURE-INPUT:** Original A01–A30 `input` fields are human-readable descriptions. Session 319 created a separate structured synthetic input draft; original vectors unchanged.
+- **SEMANTIC-ADAPTER:** Structured inputs are not yet semantic test execution. A reviewed pure adapter/reference interface and assertions are still required before H2.
+- **TEST-FORMAT-ONLY:** Structured fixture format is not a production schema; no schema freeze or implementation approval implied.
+- **INDEPENDENT-REVIEW:** remains outstanding; 7.2 exception does not apply.
+
+
+## Session 318 — harness execution blockers (2026-12-07)
+
+- **ADAPTER-NOT-IMPLEMENTED:** H2 semantic fixture execution cannot begin honestly until an executable reviewed adapter/reference contract exists. Do not mark A01–A30 executed from structural checks.
+- **TEMP-ROOT-HARNESS:** H0/H3/H4/H5/H6 are specified only; no staging manifest, temp root, deterministic run or cleanup attestation exists.
+- **LEGACY-PARITY:** Existing snapshots and generated outputs must remain byte-identical; no staged parity run has been performed.
+- **INDEPENDENT-REVIEW:** still outstanding; B2G-7.2 exception is scoped only to 7.2.
+
+
+## Session 317 — newly confirmed B2G-7.3 blockers (2026-12-07)
+
+- **OUTPUT-BOUNDARY:** Jobs generator deletes `ROOT/public/jobs`; feeds writes tracked vacancies CSV/RSS/sitemap and removes the retired Jobs sitemap. Any future parity run must confine these effects to a disposable staged root.
+- **LIFE-ROOT:** Life generator resolves root from its module location and has no root override; it needs a repository-shaped disposable copy.
+- **BUILD-NETWORK:** `npm run build` invokes `scripts/gen-syllabus-map.mjs`, which attempts Supabase REST retrieval and writes JSON/SQL outputs. Do not use as an offline QA command.
+- **CANDIDATE-TEST-PORTABILITY:** `syllabus-engine-phase15/candidate-tests.mjs` writes under `/home/user/` and imports `./APEXIA_PHASE15_VARIABLE_DEPTH_VALIDATOR.mjs`; that exact case-sensitive path is absent from the pinned tree (lower-case validator files exist elsewhere). Do not run as-is.
+- **NO-B2G73-CI:** Six workflow files exist at pinned tree; none is a dedicated B2G-7.3 fixture/adapter workflow.
+- All are design/validation blockers only; no production action authorized or performed.
+
+
+## Session 316 — B2G-7.3 open gates (2026-12-07)
+
+- **Semantic validation:** A01–A30 are structurally valid design vectors, but no executable semantic harness or adapter exists; do not call the 10/10 structural pass a semantic test pass.
+- **Harness safety:** existing `syllabus-engine-phase15/candidate-tests.mjs` uses hard-coded `/home/user/` paths. A reviewed temporary-root, no-network, no-write-outside-root harness contract is required before execution.
+- **Review/authority:** independent review is outstanding; separate owner approval is required before schema freeze, adapter/runtime/DB changes or consumer switching.
+- **Inventory:** Session 315 is explicitly bounded, not exhaustive; remaining source-level consumer/write paths and generated-output ownership require investigation.
+
+
 ## Session 295 — B2G-7.1 closure blockers (2026-12-07)
 
 The technical normalization/custody package is ready for independent review and owner decision, but **B2G-7.1 remains NOT SEALED**. Outstanding:
@@ -1866,3 +2072,45 @@ Remaining open: 16 of 17 acquisition groups still lack page-level syllabus extra
 ## Session 301 — next source follow-up approval gate
 
 A new exact 12-group follow-up proposal has been published from existing residuals: docs/b2g/B2G-7.2_NEXT_BOUNDED_OFFICIAL_SOURCE_FOLLOWUP_PROPOSAL_OWNER_APPROVAL_2026-12-07.md. **PENDING OWNER APPROVAL — NO NEW EXTERNAL SOURCE CHECK OR RETRIEVAL AUTHORIZED.** If approved, execute one manual/read-only/$0 pass on NP-01..12 only and stop on blocked/access/host ambiguity; if declined, continue repository-only residual disposition. The current 7.2-D/7.2-E deliverables are complete with qualifications, but 7.2 overall remains IN PROGRESS / NOT SEALED due 16 unextracted/notices-only groups, original-byte custody gap, cycle/topic denominator not frozen and independent review outstanding.
+## B2G-7.3 Sessions 313–315 consolidated blocker status (2026-12-07)
+
+- **IDENTITY-01:** OWNER-APPROVED WORKING DIRECTION — route-specific Cycle; optional RecruitmentEvent only for exact evidence-backed common originating event. Detailed schema remains draft.
+- **SOURCE-02:** DESIGN DRAFT PUBLISHED — SourceArtifact/Version/Locator/EvidenceSpan and role/scope links; no implementation.
+- **OFFICIALITEM-03:** DESIGN DRAFT PUBLISHED — evidence kind, verification, extraction and disposition separated; 231 unresolved OfficialItems remain.
+- **COMPAT-06:** PARTIALLY ADVANCED — bounded 3,442-blob tree/path inventory and principal consumer matrix; exhaustive source-content search and generated-output parity remain open.
+- **FIXTURE-07 / HARNESS-09:** OPEN — 30 synthetic vectors published; not executed. Existing candidate test script has hard-coded `/home/user/` paths; a safe temporary-root harness is required.
+- **GENERATOR-RISK-10:** CONTROL DOCUMENTED — Jobs build deletes/rebuilds generated pages; syllabus-map generator fetches Supabase and writes files; editor has live DB write/publish; none run.
+- **REVIEW-08:** OPEN / REQUIRED — independent review not obtained; 7.2-only exception does not carry forward.
+- **ARCHIVE-05:** CORRECTED BRANCH QUALIFICATION — Session 312 report is valid on current PR #15 base; stale PR #16 fork snapshot contains CSV content. Preserve valid PR #15 report; do not overwrite.
+
+
+## B2G-7.3 — Session 326 remaining blockers
+
+- **ORACLE-SEMANTIC-COMPLETENESS:** 97 machine-readable assertion requirements now cover A01–A30, but these are not executable predicates or computed expected output snapshots. Human reviewer must assess sufficiency/correctness; implementable executable oracle/test logic still to be built with reviewed adapter.
+- **HUMAN-INDEPENDENT-REVIEW:** Must review exact corrected HEAD and artifacts in Session 326 report. GPT-6 review is not human sign-off. Reviewer natural person other than implementing senior; report exact SHA, independence, reviewed files, PASS/CONDITIONAL/FAIL/NOT VERIFIED and conditions.
+- **CA-05-COMPATIBILITY:** Session 315/317 consumer and output inventory is bounded, not exhaustive; full repository symbol/path search and runtime legacy parity remain open.
+- **CA-06-NETWORK-ISOLATION:** OS-level network-disabled sandbox NOT VERIFIED. Fetch sentinel/static checks are not hard isolation; no semantic harness execution until this is resolved or scope redesigned with explicit limitation.
+- **OWNER-IMPLEMENTATION-DECISION:** Separate explicit owner approval required after human review for exact adapter/harness scope. No schema, canonical data, DB, runtime, consumer switch or production mutation authorized.
+
+Session 326 report provides human-review scope and owner review response template. B2G-7.3 remains IN PROGRESS / NOT SEALED.
+
+
+## Session 341 — B2G-7.3 closure disposition (2026-12-08)
+
+The prior HUMAN-INDEPENDENT-REVIEW blocker is closed **by owner-approved exception only**, not by completion of an independent review. Owner reviewed and accepted the B2G-7.3 package and explicitly approved proceeding without a second reviewer. Record status: WAIVED BY OWNER — NOT PERFORMED. PR #18 still has zero reviews and zero threads. No independent-review claim is made.
+
+The technical evidence and remaining qualifications are retained in Session 341 and D-B2G-026. Bounded compatibility coverage, limited legacy projection parity, synthetic-only scope and H6 pre-isolation checkout/image acquisition remain qualifications. No production adoption/schema/data/DB/consumer/deployment/merge or M5 acceptance follows from this closure.
+
+B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry gates must be recovered before work is selected. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
+
+
+## B2G-8.0 — Session 342 inventory blockers / open questions
+
+- Route/data sensitivity map incomplete: 37 app route/page entry files identified, but public-static, user-local/personalized, authentication/admin, network-dependent and unknown classes are not yet reconciled.
+- Service worker currently applies runtime network-first caching to all same-origin GETs except /api, /admin and /auth; explicit route allowlist and private/user-specific data boundaries are not established.
+- /login, /dashboard and /desk are not excluded by the worker path regex. This is a review requirement, not proof that sensitive server data is cached.
+- Freshness, max age, cache entry cap, eviction/quota recovery, status/content-type/cache-control validation and partial/corrupt cache recovery are not visible in inspected worker.
+- Update lifecycle uses skipWaiting and deletes old caches on activation; safe update/rollback and multi-tab behaviour unverified.
+- Install icons exist but actual PNG dimensions/maskable safe zone and browser/device installability are not verified.
+- Offline banner wording may overstate coverage; registration failure is silent and no explicit update UX is visible.
+- No runtime/browser/device/build tests were run. Keep B2G-8.0 open; do not implement before route classification and 8.1/8.2 contracts.
