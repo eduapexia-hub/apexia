@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 347 (2026-12-08)
+
+B2G-8.3 implementation is **IN PROGRESS — FAIL-CLOSED SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED**. Owner explicitly approved implementation. The prior broad same-origin fetch/cache worker was replaced with a network-only worker that deletes only the exact known legacy cache after activation, retains push notifications and removes the unsupported saved-pages/lessons offline claim. Five focused Node VM tests pass; no browser/Android runtime proof exists.
+
+Trusted manifest authenticity/key custody and measured byte budgets remain OPEN. The 17,144,211-character blueprint JSON is excluded. No offline payload caching, full build, Actions, deployment, DB/Supabase, auth/RLS, secrets or billing action occurred. See the B2G-8.3 implementation record and Session 347 report. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 ineligible.
+
 ## Current B2G-8 checkpoint — Senior Session 342 (2026-12-08)
 
 B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed and explicitly waived the second-person review for B2G-7.3 only; independent human review is honestly recorded as **WAIVED BY OWNER — NOT PERFORMED**. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
