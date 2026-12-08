@@ -13,7 +13,7 @@ const PAGE = 60;
 function SeriesInner() {
   const sp = useSearchParams();
   const subject = sp.get("subject") ?? "";
-  const manifest = useBankManifest();
+  const { manifest, error, retry } = useBankManifest();
   const [shown, setShown] = useState(PAGE);
   const isFull = subject === "__full__";
   const info = manifest?.subjects.find((s) => s.name === subject);
@@ -24,7 +24,11 @@ function SeriesInner() {
       <span className="chip">🏭 Auto Series · Generated from Explained Bank</span>
       <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">{title}</h1>
       <p className="mt-2 max-w-2xl font-medium">{isFull ? `${manifest?.total ?? "…"} questions across all subjects · ${FULL_PER_TEST} per paper` : `${info?.count ?? 0} explained questions in this subject · ${PER_TEST} per paper`} · ⏱ 1 min per question · −0.25 negative · explained solutions after submit.</p>
-      {avail === 0 ? (
+      {error ? (
+        <div className="card-gold mt-6 p-6 text-center" role="alert"><p>The question-bank catalogue could not be reached. This does not confirm that the selected series is empty.</p><button type="button" onClick={retry} className="btn-gold mt-4 !min-h-[44px]">Retry catalogue</button></div>
+      ) : !manifest ? (
+        <p className="card-gold mt-6 p-5 text-center" role="status" aria-live="polite">Loading question-bank catalogue…</p>
+      ) : avail === 0 ? (
         <div className="card-gold mt-6 p-6 text-center"><p className="text-4xl">🌱</p><p className="mt-2 font-medium">This pool is still growing. Try another subject or the seed mocks meanwhile.</p><Link href="/tests" className="btn-gold mt-4">🏆 All Tests</Link></div>
       ) : (
         <>
