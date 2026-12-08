@@ -1996,3 +1996,18 @@ Session 352 recommends keeping Cache Storage reads/writes disabled as the zero-c
 | Remaining feature gates | OPEN / NOT RUN | Session 352 table remains applicable |
 
 Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-08-353-owner-acceptance-B2G8-3-qualified-safety-disposition.md`. No implementation, runtime validation, PR merge or deployment authorized by this acceptance.
+
+
+## Senior Session 354 — B2G-8.3 split disposition and B2G-8.4 handoff (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner acceptance of qualified safety disposition | ACCEPTED — Session 353 | Owner-approved Session 353 report |
+| Safety interlock / containment | CLOSED WITH QUALIFICATIONS | Network-only worker; no fetch interception or Cache Storage reads/writes; exact known legacy namespace only |
+| Offline-cache feature delivery | NOT COMPLETE / NOT SEALED | Zero resources admitted; trust, manifest, validator, budget, staged commit/rollback and runtime gates remain open |
+| Exact-head source review | PASS — SOURCE ONLY | PR #20 source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233; worker/PWA/test source fetched back |
+| Focused Node safety tests | PRIOR EVIDENCE ONLY | 5/5 from Session 347; not rerun in Session 354 |
+| Exact-head Actions/status | NO RUN / NO STATUS | No workflow runs or combined statuses returned; no dispatch |
+| Cloudflare | PREVIEW ONLY | Successful branch preview comment for 79f6ea6; not production or offline runtime proof |
+| B2G-8.4 | NEXT — DESIGN/UX AUDIT ONLY | Offline/poor-network and lifecycle UX state matrix; cache-dependent states remain unavailable |
+| B2G-8 overall | IN PROGRESS / NOT SEALED | 8.4–8.6 remain |
