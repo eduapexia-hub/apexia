@@ -2265,3 +2265,10 @@ A source review found that subject/chapter changes could leave older nested list
 
 **Still open:** LessonsEditor has a shared `loadError` for subject/chapter/lesson reads; a successful sibling read may clear another list's error. Need separate scoped error state and deterministic delayed-response runtime test. Browser/API fault injection, native BN/HI review, durable cleanup recovery and 8.5/8.6 gates remain open. B2G-8.4 NOT SEALED.
 
+
+## Session 365 addendum — nested list error isolation (2026-12-09)
+
+The previously recorded LessonsEditor shared-error coupling is corrected at source: subject/chapter/lesson requests now use separate error state; only a matching successful request clears its error; retry UI aggregates outstanding errors. Candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; run #216 `48141169333` has focused tests (network 28/28, AdminEditors 14/14) and TypeScript PASS; build/repository assertions were still running at update time. Run #213's two failures were stale test assumptions about the old shared error state and were corrected; preserve that failed run in history.
+
+Runtime delayed-response/browser/API validation, native BN/HI review, durable resource cleanup and downstream device/accessibility/performance remain open. B2G-8.4 NOT SEALED.
+
