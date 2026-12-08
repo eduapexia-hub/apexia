@@ -1,3 +1,7 @@
+### B2G-8.4 Session 355 route audit addendum
+
+All 37 route page entry points were enumerated. High-risk issues: /exams/live and /tests/live conflate failure with missing; /daily-quiz turns sampler failure into empty content; /practice contains outdated offline-cache wording; /resources lacks rejection handling; /syllabus-prototype has no retry. Full nested child/form behavior remains open. See B2G-8.4 contract §9; no code implementation yet.
+
 ### B2G-8.4 Session 355 addendum
 
 The focused shared-component audit identified live-vs-static fallback and empty-vs-error ambiguity (LiveBoard, DbPublic, LiveStrips), retry gaps (LearnJourney, BlueprintInspector), local-vs-remote sync distinction (OnboardingWizard), and separate push-network failures (PushSetup). Incorporate these into route-level UX implementation and regression tests. This is not exhaustive route coverage; 8.4 remains design-only/not implemented.
