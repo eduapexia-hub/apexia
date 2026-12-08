@@ -1,3 +1,12 @@
+## Senior Session 364 — B2G-8.4 AdminEditors initial-load empty-state correction (2026-12-09)
+
+- **Verified branch/head:** `senior/b2g84-admineditors-audit-2026-12-08` at `be21011aac728b46a4f9d3748a5a89369564f220`; PR #24 OPEN / DRAFT / UNMERGED, base `senior/b2g84-network-status-live-region-2026-12-08`.
+- Found five AdminEditors empty-state expressions that could announce an empty database before initial reads completed. Added `loaded` gates to all five; all seven editor empty states now require initial load completion. Added a regression assertion enumerating all seven conditions.
+- Exact Actions run #183 (`48137696265`) SUCCESS on the exact head: network UX 28/28, AdminEditors 12/12, TypeScript PASS, production build PASS, 1,300/1,300 static pages, repository assertions PASS. `npm ci` still reports 8 vulnerabilities (1 moderate, 7 high).
+- Full report: `session-reports/SESSION-2026-12-09-364-senior-B2G8-4-empty-state-loading-guard.md`.
+- **Remaining:** rendered browser/API fault injection; AdminEditors nested request-order/error-state runtime review; genuine native Bengali/Hindi review; durable resource-cleanup recovery strategy; B2G-8.5 device/browser/installability/accessibility; B2G-8.6 performance/regression. No production data, schema, RLS/auth, secrets, deployment or merge changes.
+- **Disposition:** B2G-8.4 IN PROGRESS / NOT SEALED; PR #24 remains draft/unmerged. B2-F G-11 DEFERRED; B2G-8 overall and M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 361 — B2G-8.4 request-state and lifecycle hardening (2026-12-08)
 
 **Current disposition: B2G-8.4 IN PROGRESS / NOT SEALED.** Exact tested HEAD `649f168ae98c02821116170ffd955817afe3c5e2` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN / DRAFT / UNMERGED. Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS at this exact SHA: 28/28 B2G-8.4 source-contract tests, TypeScript no-emit, production build, 1,300/1,300 static pages and repository assertions PASS.
