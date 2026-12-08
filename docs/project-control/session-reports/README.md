@@ -1456,3 +1456,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-08-344-senior-B2G8-0-qualified-close-and-B2G8-1-contract-draft.md](SESSION-2026-12-08-344-senior-B2G8-0-qualified-close-and-B2G8-1-contract-draft.md) | Sole Senior — B2G-8.0 inventory closure and B2G-8.1 contract entry | Enumerated/classified all 37 route entry files; traced PWA/cache/local-data/Supabase dependencies; closed 8.0 with source-level qualifications; drafted 8.1 offline/freshness contract. No code/runtime/tests/build/Actions/DB/deployment/billing action. |
+
+## New report — 2026-12-08 (Session 345)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md](SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md) | Sole Senior — B2G-8.1 contract completion and qualified seal | Finalised numeric freshness/stale limits, checkedAt/publishedAt/version semantics, all 37 route entries, privacy exclusions, local/account boundaries, offline/failure states, update/rollback requirements and EN/BN/HI copy proposals. Owner-authorised contract baseline; independent human review not performed; no implementation or runtime validation. |
+
