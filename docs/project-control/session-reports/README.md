@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 326)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-326-senior-B2G7-3-oracle-completion-and-human-review-guide.md](SESSION-2026-12-08-326-senior-B2G7-3-oracle-completion-and-human-review-guide.md) | Senior — A01–A30 oracle assertion expansion and human review gate | Adds 97 individually identified per-case assertion requirements plus 12 global invariants. Fetch-back structural QA PASS. Explicitly not executable predicates or semantic test results. Documents human exact-HEAD review scope, compatibility and network-isolation limits, and separate owner implementation decision. |
+
 ## New report — 2026-12-08 (Session 325)
 
 | Report | Agent / task | Summary |
