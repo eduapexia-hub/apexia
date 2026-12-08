@@ -29,11 +29,11 @@ export function DbLearnLibrary() {
   const [retry, setRetry] = useState(0);
   const lang = useLang();
   useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbLearnTree(true).then((t) => { if (on) setTree(t); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
-  if (!tree.length && !error && !busy) return null;
   return (
     <section className="mt-12">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published lessons could not be reached. This does not mean the lesson library is empty.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry lesson library"}</button></div>}
       {busy && !tree.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published lessons…</p>}
+      {!tree.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No additional lessons have been published yet.</p>}
       {tree.length > 0 && <><div className="flex items-center gap-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-b from-[#FFE066] to-[#F59E0B] text-xl shadow-[inset_0_1px_1px_#fff,inset_0_-2px_0_#B45309,0_6px_14px_rgba(146,64,14,.25)]">🆕</span>
         <div><h2 className="text-xl font-black text-[var(--color-cocoa)]">Fresh Lessons from Admin</h2><p className="text-[.8rem] font-bold text-[var(--color-toffee)]">Published live from the database — tap a lesson to read it here</p></div>
@@ -83,11 +83,11 @@ export function DbPyqList() {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbQuestions(true).then((qs) => { if (on) setRows(qs.filter((q) => q.sourceType === "PYQ")); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
-  if (!rows.length && !error && !busy) return null;
   return (
     <section className="mt-10">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published questions could not be reached. This does not mean there are no verified PYQs.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry verified PYQs"}</button></div>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading verified questions…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No verified PYQs have been published here yet.</p>}
       {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified PYQs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 space-y-3">
         {rows.map((q, i) => (
@@ -109,11 +109,11 @@ export function DbTestsSection() {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); fetchDbTests().then((t) => { if (on) setTests(t); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
-  if (!tests.length && !error && !busy) return null;
   return (
     <section className="mt-10">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Published mock tests could not be reached. This does not mean there are no published tests.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry mock tests"}</button></div>}
       {busy && !tests.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading published mock tests…</p>}
+      {!tests.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No published admin mock tests are available yet.</p>}
       {tests.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">🆕 Admin Mock Tests <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
         {tests.map((t) => (
@@ -140,11 +140,11 @@ export function DbCurrentAffairs() {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); dbPublishedStrict("current_affairs", { order: "ca_date", limit: 60 }).then((r) => { if (on) setRows(r.slice().reverse()); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [retry]);
-  if (!rows.length && !error && !busy) return null;
   return (
     <section className="mt-8">
       {error && <div className="mb-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Current affairs could not be reached. This does not mean there are no published updates.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry current affairs"}</button></div>}
       {busy && !rows.length && <p className="mb-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading current affairs…</p>}
+      {!rows.length && !error && !busy && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">No current-affairs updates have been published here yet.</p>}
       {rows.length > 0 && <><h2 className="text-xl font-black text-[var(--color-cocoa)]">📰 Latest Current Affairs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
       <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
         {rows.map((r) => (
@@ -172,11 +172,11 @@ export function DbExamExtras({ slug }: { slug: string }) {
   const [retry, setRetry] = useState(0);
   useEffect(() => { let on = true; setBusy(true); setError(false); fetchExamHubData(slug, true).then((h) => { if (on) setHub(h); }).catch(() => { if (on) setError(true); }).finally(() => { if (on) setBusy(false); }); return () => { on = false; }; }, [slug, retry]);
   if (!hub && !error && !busy) return null;
-  if (hub && !hub.notices.length && !hub.tests.length && !hub.pyqs.length && !error) return null;
   return (
     <>
       {error && <section className="mt-8 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-4 text-[.85rem] font-medium" role="status" aria-live="polite"><p>Live exam additions could not be reached. This does not mean there are no published updates or questions for this exam.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{busy ? "Retrying…" : "Retry exam updates"}</button></section>}
       {busy && !hub && <p className="mt-3 text-[.85rem] font-medium" role="status" aria-live="polite">Loading exam updates…</p>}
+      {hub && !hub.notices.length && !hub.tests.length && !hub.pyqs.length && !error && <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">No additional notices, mock tests or PYQs have been published for this exam yet.</p>}
       {hub.notices.length > 0 && (
         <section className="mt-8">
           <h2 className="text-xl font-black text-[var(--color-cocoa)]">📢 Official Updates for This Exam <span className="chip ml-1 !text-[.65rem]">VERIFIED · LIVE</span></h2>
