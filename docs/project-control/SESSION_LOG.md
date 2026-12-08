@@ -1,3 +1,10 @@
+### Senior Session 355 addendum — 37-route entry and request failure pass
+
+- Enumerated all 37 Next.js route page entry files and inspected high-risk network-dependent routes.
+- Found /exams/live and /tests/live conflate request rejection with missing/unpublished; /daily-quiz maps fetchSampler failure to empty questions; /practice retry copy overstates offline cache; /resources DbResources lacks a catch; /syllabus-prototype has no retry.
+- Added route matrix and ten deterministic acceptance cases to B2G-8.4 contract §9 and Session 355 report.
+- Nested child/form retry semantics remain OPEN. No app code or tests changed/run.
+
 ### Senior Session 355 addendum — shared component error-state audit
 
 - Inspected LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector, OnboardingWizard and PushSetup.
