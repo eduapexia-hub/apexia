@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 355 (2026-12-08)
+
+B2G-8.3 safety interlock remains CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED; offline-cache delivery remains NOT COMPLETE / NOT SEALED and Cache Storage reads/writes remain disabled. B2G-8.4 now has a **design baseline complete with qualifications — not implemented**: repository UX inventory and state/copy/accessibility/test contract are published at [B2G-8.4 contract](../b2g/B2G-8.4_OFFLINE_POOR_NETWORK_AND_LIFECYCLE_UX_CONTRACT_SESSION355_2026-12-08.md). Current gaps include navigator.onLine being only a connectivity hint, no explicit live-region announcement, and no update-ready/rollback UX. Cache-dependent states remain unavailable. Next: route-level retry/input-preservation inventory and bounded implementation packet. See [Session 355](session-reports/SESSION-2026-12-08-355-senior-B2G8-4-offline-poor-network-lifecycle-ux-inventory.md).
+
+B2G-8.5 and 8.6 remain downstream. B2G-8 overall is NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Current checkpoint — Senior Session 354 (2026-12-08)
 
 B2G-8.3 safety interlock/containment is **CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED** under Session 353. The offline-cache product is **NOT COMPLETE / NOT SEALED**; Cache Storage reads/writes remain disabled. PR #20 is OPEN/DRAFT/UNMERGED. Session 354 verified the current network-only worker and test-source presence, but did not rerun tests, build, Actions or browser/device validation. Cloudflare's successful deployment comment is branch-preview evidence only. Next workstream is B2G-8.4 offline/poor-network states and lifecycle UX, initially repository-only UX/state inventory and test design. See [Session 354](session-reports/SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md).
