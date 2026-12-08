@@ -2586,3 +2586,8 @@ Opened PR #25 `https://github.com/eduapexia-hub/apexia/pull/25` as OPEN/DRAFT/UN
 - Exact candidate run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333): npm ci, B2G-8.5 suite, inherited network UX suite, inherited AdminEditors suite and TypeScript steps PASS; production build/repository assertions IN PROGRESS at checkpoint.
 - Report: `session-reports/SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md`. No junior assigned; no independent second-person review. No merge, deployment, production/DB/auth/secrets/billing action.
 - Next: verify run completion/logs, then execute Session 356 device/browser/accessibility matrix. B2G-8.5 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Session 372 final validation addendum
+
+Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) completed SUCCESS at exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: npm ci; B2G-8.5 7/7; inherited network UX 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 pages; R18/gallery/editable reasoning 88/88/snapshot manifest 10/10 PASS. Current PR head `e9480716c266ac2e28d5cb8820f2293e04702db7` has 11 docs-only commits after tested candidate. Manual device/browser/accessibility/network/storage gates remain NOT RUN. 8.5 IN PROGRESS / NOT SEALED.
