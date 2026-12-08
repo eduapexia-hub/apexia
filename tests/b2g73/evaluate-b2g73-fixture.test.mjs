@@ -30,7 +30,7 @@ test("all cases evaluate without throwing, retain route-specific cycles, and are
     assert.deepEqual(first.events.map(x=>x.id), fixture.input.events.map(x=>x.id), fixture.id+" event identity/order changed");
     assert.deepEqual(first.namespaceCrosswalks, [], fixture.id+" inferred crosswalk");
     assert.deepEqual(first.legacyProjection.familyRows, fixture.input.legacyFamilyRows, fixture.id+" legacy rows changed");
-    assert.deepEqual(first.legacyProjection.legacyRelations, fixture.input.legacyRelations, fixture.id+" legacy relations changed");
+    assert.deepEqual(first.legacyProjection.legacyRelations, fixture.input.legacyRelations ?? [], fixture.id+" legacy relations changed");
     assert.deepEqual(first.sourceArtifacts, fixture.input.sourceArtifacts, fixture.id+" source artifact identities changed");
     assert.deepEqual(first.sourceVersions, fixture.input.sourceVersions, fixture.id+" source version identities changed");
     assert.deepEqual(first.sourceLocators, fixture.input.sourceLocators, fixture.id+" source locator identities changed");
@@ -96,6 +96,7 @@ test("A29 rejects cyclic lineage and preserves three distinct version/locator/sp
   const out=evaluateB2G73Fixture(fixture.input);
   assert.equal(out.outcome,"REJECTED");
   assert.ok(out.diagnostics.some(x=>x.code==="LINEAGE_CYCLE"));
+  assert.deepEqual(out.acceptedLineageEdges, []);
   assert.equal(out.sourceVersions.length,3);
   assert.equal(out.sourceLocators.length,3);
   assert.equal(out.evidenceSpans.length,3);
@@ -114,7 +115,7 @@ test("source evidence link span/version references are checked, not transferred"
     sourceEvidenceLinks:[{id:"link-v1",sourceVersionId:"v1",sourceLocatorId:"loc-v1",evidenceSpanIds:["span-v2"],claimScope:"synthetic-scope",synthetic:true}]
   };
   const out=evaluateB2G73Fixture(input);
-  assert.ok(out.diagnostics.some(x=>x.code==="LINK_SPAN_UNRESOLVED" && x.entityId==="link-v1"));
+  assert.ok(out.diagnostics.some(x=>x.code==="LINK_SPAN_VERSION_MISMATCH" && x.entityId==="link-v1"));
 });
 
 test("oracle assertion IDs are unique and fully inventoried without claiming execution", () => {
