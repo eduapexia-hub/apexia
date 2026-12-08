@@ -1,3 +1,11 @@
+## B2G-7.3 — Session 329 test runtime workflow (2026-12-08)
+
+- **RUNTIME-WORKFLOW:** added read-only GitHub Actions workflow `.github/workflows/b2g73-synthetic-tests.yml` to run only `node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs` on Node 22; no npm install/build/generator/DB/deploy/billing.
+- **WORKFLOW-RUN:** no run returned for PR #18 HEAD `23359e90c1592fa5c2105ce82ba08ac6282389ec`; test execution remains NOT RUN.
+- **NETWORK-ISOLATION:** GitHub-hosted runner is not hard network-isolated; OS-level no-network proof NOT PROVEN.
+- **COST:** no paid service configured, but account-side Actions free allowance/cost state NOT VERIFIED.
+- Semantic oracle coverage, H4 parity and H5/H6 rollback/cleanup remain incomplete. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — Session 328 provenance regression coverage (2026-12-08)
 
 - **PROVENANCE-REFS:** adapter now checks Artifact/Version, Version/Span, EvidenceLink Version/Locator/Span and AuthorityRoleLink evidence references. Cross-version span references produce review diagnostics.
