@@ -2304,3 +2304,12 @@ Owner explicitly requested sealing B2G-8.4 to proceed to 8.5. Recorded D-B2G-028
 **Carry-forward qualifications (NOT PASS):** rendered React/browser delayed-response tests and non-production API fault injection not run; storage cleanup retry is component-local/not durable; native Bengali/Hindi review open; offline/reconnect/service-worker update lifecycle not run; B2G-8.5 device/installability/accessibility/physical-device checks not run; B2G-8.6 performance/integrity/regression not run; npm audit triage open (prior 8: 1 moderate, 7 high); no independent second-person review. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview remained IN PROGRESS at last check; no deployment success claimed.
 
 PR #24 remains OPEN/DRAFT/UNMERGED. Existing PR #21–#24 stack inspected; next 8.5 work should start on a fresh isolated branch based on exact sealed SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, not by modifying a parent branch under the existing stack. B2-F G-11 DEFERRED; B2G-8.4 sealed with qualifications; B2G-8.5 now released to proceed; B2G-8 overall remains IN PROGRESS / NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. Decision D-B2G-028; Session report `docs/project-control/session-reports/SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md`.
+
+
+## Senior Session 370 — B2G-8.5 source reconciliation and manual validation handoff (2026-12-09)
+
+B2G-8.4 is SEALED WITH QUALIFICATIONS under owner decision D-B2G-028 at exact code SHA `0da1fcec95907fe0451d845418fc079e70007aa2`; Actions run `48151872322` SUCCESS. A fresh 8.5 branch `senior/b2g85-device-accessibility-validation-2026-12-09` was created from the current 8.4 source baseline and documentation-only relay updates; existing PR #21–#24 stack remains untouched.
+
+Session 370 reconciled the Session 356 checklist against `components/PwaSetup.tsx`: offline notice now has `role=status`, polite live region and atomic semantics; offline copy is truthful and worker remains network-only; service-worker registration/update failure UX is present at source. Install pill still has nowrap/fixed-position risks requiring rendered checks. Android/browser installability, airplane-mode/reconnect, storage, keyboard/focus, TalkBack/screen reader, contrast, 200% zoom/reflow, reduced motion, push/deep-link and no-JS manual tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED. See Session 370 report and checklist addendum.
+
+B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No production/DB/auth/secrets/deployment/billing/merge action.
