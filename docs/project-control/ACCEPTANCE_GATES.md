@@ -1,3 +1,19 @@
+## Senior Session 346 — B2G-8.2 design disposition (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Explicit request/response cache allowlist | DESIGN COMPLETE | Deny by default; no runtime implementation |
+| Privacy exclusions | DESIGN COMPLETE | Auth/account/admin/personal/notifications/API/Supabase/database/live/mutation responses excluded |
+| Integrity and manifest trust | PARTIAL / OPEN | SHA-256 validation specified; trusted manifest authenticity/key custody unresolved |
+| Snapshot staging/commit/recovery | DESIGN COMPLETE | Application-level visibility only; not native Cache API transaction |
+| Quota/eviction | DESIGN COMPLETE WITH OPEN BUDGETS | Exact byte budgets await measured assets/device evidence |
+| Multi-tab activation/rollback | DESIGN COMPLETE | No runtime or browser validation |
+| Exact-SHA implementation tests | SPECIFIED | Not executed; 8.3 separately gated |
+| B2G-8.2 overall | DESIGN BASELINE COMPLETE WITH QUALIFICATIONS | Not implemented / not runtime-validated |
+| B2G-8.3 implementation | NOT AUTHORIZED | Separate explicit owner approval required |
+| B2F G-11 | DEFERRED / OPEN / NOT SEALED | Unchanged |
+| M5 | NOT ACCEPTED | M6 ineligible |
+
 ## Senior Session 340 — final B2G-7.3 acceptance disposition (2026-12-08)
 
 | Gate | Status |
