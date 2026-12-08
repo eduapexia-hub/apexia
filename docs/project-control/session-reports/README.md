@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md](SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md) | Sole Senior — B2G-8.5 non-text contrast remediation and exact-head revalidation | Independent review found Install/Dismiss gold borders below 3:1; darkened both to #654000, added eighth source assertion. Exact-head run 48158453887 at e7b5b53 is in progress; source and inherited suites pass, TypeScript/build pending. Manual/device/rendered gates remain NOT RUN; 8.5 not sealed. |
+| [SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md](SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md) | Sole Senior — B2G-8.5 non-text contrast remediation and exact-head revalidation | Independent review found Install/Dismiss gold borders below 3:1; darkened both to #654000, added eighth source assertion. Exact-head run 48158453887 at e7b5b53 SUCCESS: eight 8.5 source tests, inherited suites, TypeScript and production build/repository assertions pass. Manual/device/rendered gates remain NOT RUN; 8.5 not sealed. |
 
 ## New report — 2026-12-09 (Session 372)
 
