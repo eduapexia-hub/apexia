@@ -1499,3 +1499,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 
 
 - [Session 356 — B2G-8.5 device/accessibility validation precheck](SESSION-2026-12-08-356-senior-B2G8-5-device-accessibility-validation-precheck.md) — source review + manual checklist; runtime/device validation not run; 8.5 not sealed.
+
+
+## New report — 2026-12-08 (Session 358)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md](SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md) | Sole Senior — B2G-8.4 remaining request-state and recovery audit | Reconciles exact PR #23 head and pending Cloudflare build; audits implemented error/retry states and livepool propagation; identifies remaining silent-failure consumers, test brittleness and midnight/input/accessibility checks. No code/runtime validation; 8.4 remains open. |
