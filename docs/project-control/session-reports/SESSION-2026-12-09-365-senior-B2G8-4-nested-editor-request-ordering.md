@@ -31,7 +31,7 @@ Added a focused regression contract in `tests/b2g84/admin-editors-safety.test.mj
 - `2382b55a9e1629c3cbccd3f0604eff294403b91f` — nested chapter/lesson request lifecycle correction.
 - `9e500f01d12856c5c9b3bfe9dddd1cb6dc5b3119` — initial regression assertion.
 - Actions run `48139687192` failed only the new test's cleanup-count expectation: implementation has four cleanup return paths (normal and early-return branches), while the first assertion expected two. Existing 12 AdminEditors tests and network UX 28/28 passed; type/build steps were skipped after test failure. This failure is retained and disclosed.
-- `e0d99096b1d2f0b861901f234b304a2c5767f117` — corrected assertion to account for all four cleanup paths. Exact-head Actions run `48139885920` completed SUCCESS on `e0d99096b1d2f0b861901f234b304a2c5767f117`: network UX 28/28, AdminEditors safety 13/13, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository assertions PASS. The earlier failed run #192 remains in history as the assertion correction event.
+- `e0d99096b1d2f0b861901f234b304a2c5767f117` — corrected assertion to account for all four cleanup paths. Exact-head Actions run `48139885920` completed SUCCESS on `e0d99096b1d2f0b861901f234b304a2c5767f117`: network UX 28/28, AdminEditors safety 13/13, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository assertions PASS. The later scoped-error-state candidate `0a82ec09719361ab84923d6c28d5f460b580704b` also passed exact-head Actions run `48141169333`: network UX 28/28, AdminEditors safety 14/14, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository assertions PASS. The earlier failed runs #192 and #213 remain in history; #192 exposed an incorrect cleanup-count expectation and #213 exposed two stale test assumptions after the error-state refactor; both were corrected.
 
 ## 4. Remaining acceptance limitations
 
@@ -62,7 +62,7 @@ A follow-up review confirmed the LessonsEditor still used one shared `loadError`
 
 - Source commit: `9beff92c4ae9e3127120aaaedba1fdd881c0af69` (initial scoped-state conversion), corrected in `0e0d181ed688e5fe9dea3c781f0f24f3b096b5d3`.
 - Regression assertions added/updated in `b38ac99a644afa5260689432da3ff27ca548a50e`, `a57dbe941dabfe1287b30694a29cd5a7dbb19771`, and `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f`.
-- Exact-head Actions run `48140954188` on `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f` was queued at this addendum's preparation; verify before claiming CI success.
+- Exact-head Actions run `48140954188` on `192e81b8f0bfa6cb67d98aa5e124e313566b3b7f` failed two pre-existing source-contract expectations because they still assumed one shared loadError. Those assertions were updated to the new per-list error state, and the corrected exact-head candidate passed run `48141169333` as recorded above.
 
 The prior cross-list error coupling is therefore corrected at source, but runtime delayed-response behavior is still unproven. Do not treat static source-contract assertions as browser/component integration evidence.
 
