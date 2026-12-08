@@ -1,3 +1,12 @@
+### Senior Session 335 — B2G-7.3 semantic oracle A09–A17 (2026-12-08)
+
+- Implemented and executed 31/97 additional one-to-one per-case predicates for A09–A17; total 55/97 PASS.
+- Added namespace projections, explicit life/legacy retention, unresolved source diagnostics, direct hierarchy-parent preservation and conflicting-scheme no-latest-date-wins semantics.
+- Corrected the A14 title-only dedup assertion based on the fixture's duplicate-label/distinct-parent semantics; logged initial failing runs and their corrections.
+- Exact tested SHA `a7e7656ba9387c14a1fb0e2a630b534f6268c1ae`; Actions run `48018308706` SUCCESS.
+- 42/97 predicates, 12 global invariants, H3–H6 and exact-HEAD independent review remain open. No 7.3 seal.
+- Report: `session-reports/SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md`.
+
 ### Senior Session 334 — B2G-7.3 semantic oracle A01–A08 (2026-12-08)
 
 - Implemented and executed 24/97 one-to-one per-case predicates for A01–A08; updated the coverage matrix only for these passing IDs.
