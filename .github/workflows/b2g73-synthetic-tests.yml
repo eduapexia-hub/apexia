@@ -35,4 +35,4 @@ jobs:
         with:
           node-version: "22"
       - name: Run isolated B2G-7.3 adapter tests only
-        run: node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs
+        run: node --test tests/b2g73/*.test.mjs
