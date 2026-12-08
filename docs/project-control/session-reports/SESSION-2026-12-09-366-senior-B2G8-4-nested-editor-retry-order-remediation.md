@@ -84,3 +84,7 @@ Next exact actions:
 2. If the production build/repository assertions pass, continue with a deterministic delayed-response runtime harness design and non-production validation preparation; do not call the source suite runtime proof.
 3. Update all control records and archive index with the final Actions result and precise residual blockers.
 4. Keep PR #24 OPEN / DRAFT / UNMERGED until all required gates and owner acceptance are satisfied.
+
+## 7. Runtime-harness feasibility check
+
+A follow-on read-only inspection of `package.json` and `package-lock.json` found no installed React component/browser test harness packages: `@testing-library/react`, `@testing-library/dom`, `react-test-renderer`, Playwright, Puppeteer, jsdom, Vitest, Jest and happy-dom are absent. No dependency was added and no install/lockfile mutation was made. The next senior should first design a bounded, isolated delayed-response test strategy; if a new dependency is necessary, document its size/security/vulnerability impact and zero-cost CI feasibility before changing the lockfile. Do not relabel source-contract tests as runtime proof.
