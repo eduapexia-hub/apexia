@@ -801,3 +801,10 @@ Published a 12-group exact official-source follow-up proposal from existing resi
 ### B2G-7.3 integration branch — PR #18
 
 Sessions 313–315 are consolidated on `senior/b2g73-integrated-design-2026-12-07`, based on current PR #15 head `bd954198ea2f1665bb6d98a23d0b6126f88f6a52`. Draft PR #18 is OPEN / UNMERGED and mergeable against PR #15's immediate base at last check. PR #16/#17 remain open on older stacked branches and are not merged or rewritten. No PR lifecycle action beyond opening #18.
+
+
+## B2G-7.3 / B2G-8 handoff — Session 341 (2026-12-08)
+
+B2G-7.3 is SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026. The owner personally reviewed and accepted the package and explicitly waived the second-person independent review for this sub-milestone only. The record explicitly states that independent review was NOT PERFORMED; PR #18 still has zero reviews and zero threads. Technical evidence: 97/97 per-case, 12/12 global, H0–H6 with H6 scope qualification, 74/74 Actions tests and 5/5 static CSV parity at tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 / run 48022165810.
+
+B2G-8 (PWA/offline experience, planned 8.0–8.6) is eligible for its own controlled planning/bootstrap. First recover its plan, dependencies, entry/exit criteria, current task status and safe boundaries; do not infer implementation authorization from the 7.3 seal. B2-F G-11 remains deferred. M5 remains not accepted.
