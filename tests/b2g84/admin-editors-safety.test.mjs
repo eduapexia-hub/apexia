@@ -140,3 +140,17 @@ test("manual nested-list retries are invalidated by newer selections and request
   assert.ok(retry.includes("selectionRef.current.subjectId !== requestedSubjectId"));
   assert.ok(retry.includes("selectionRef.current.chapterId !== requestedChapterId"));
 });
+
+test("attached-question reads are isolated from list errors and stale test selections", () => {
+  const start = editors.indexOf("function TestsEditor()");
+  const end = editors.indexOf("/* ============ ", start + 1);
+  const tests = editors.slice(start, end < 0 ? undefined : end);
+  assert.ok(tests.includes('const [linkedLoadError, setLinkedLoadError] = useState("")'));
+  assert.ok(tests.includes("const linkedRequestRef = useRef(0)"));
+  assert.ok(tests.includes("const loadLinked = useCallback(async (testId: string) =>"));
+  assert.ok(tests.includes("if (requestId !== linkedRequestRef.current) return"));
+  assert.ok(tests.includes("return () => { linkedRequestRef.current++; };"));
+  assert.ok(tests.includes("setLinkedLoadError(`Could not load attached questions:"));
+  assert.ok(tests.includes("message={[loadError, linkedLoadError].filter(Boolean).join(\" \"}"));
+  assert.ok(tests.includes("if (id) void loadLinked(id)"));
+});
