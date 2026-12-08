@@ -1491,3 +1491,5 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 |---|---|---|
 | [SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md](SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md) | Sole Senior — B2G-8.1 contract completion and qualified seal | Finalised numeric freshness/stale limits, checkedAt/publishedAt/version semantics, all 37 route entries, privacy exclusions, local/account boundaries, offline/failure states, update/rollback requirements and EN/BN/HI copy proposals. Owner-authorised contract baseline; independent human review not performed; no implementation or runtime validation. |
 
+
+- [Session 356 — B2G-8.5 device/accessibility validation precheck](SESSION-2026-12-08-356-senior-B2G8-5-device-accessibility-validation-precheck.md) — source review + manual checklist; runtime/device validation not run; 8.5 not sealed.
