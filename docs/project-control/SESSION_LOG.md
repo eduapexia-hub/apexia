@@ -2534,3 +2534,12 @@ Recovered Session 364 and verified PR #24 open/draft/unmerged. Fixed stale async
 
 
 Session 365 follow-up: isolated LessonsEditor subject/chapter/lesson load errors so sibling success cannot clear another list's failure; updated retry aggregation and lesson empty-state guard. Exact candidate `0a82ec09719361ab84923d6c28d5f460b580704b`; Actions run #216 `48141169333` has network 28/28, AdminEditors 14/14 and TypeScript PASS; build/repository assertions subsequently PASS in run #216: 1,300/1,300 pages and repository assertions. Run #213 stale assertions were corrected. Runtime/native-language/device/performance acceptance remains open; 8.4 NOT SEALED.
+
+
+## 2026-12-09 — Session 368
+
+- Recovered `ApexjobmasterGPT.md`, archive and B2G-8.4 records; verified PR #24 remains OPEN/DRAFT/UNMERGED.
+- Exact candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`, Actions run `48148736606`: npm ci PASS; network UX 28/28 PASS; AdminEditors 15/16 FAIL due test expectation (6 direct retry controls vs 5; TestsEditor combines its list + linked-question errors); TypeScript/build skipped.
+- Corrected only the assertion and committed `01f08e10163d6c091c28f5fbb013c69b410d182b`; fetch-back confirmed blob `ef3ea9fc7ccd38401af6611825d379352529d28a`. Exact corrected-candidate Actions not returned at close; focused tests/typecheck/build/repository assertions remain pending.
+- Published Session 368 report and updated archive index, CURRENT_STATE, BLOCKERS and ACCEPTANCE_GATES. B2G-8.4 remains NOT SEALED; runtime/API/native-language/durable cleanup and 8.5/8.6 gates remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
+- Next: obtain exact Actions run for `01f08e10163d6c091c28f5fbb013c69b410d182b`, inspect all results, then continue safe runtime-harness/acceptance preparation. No production/DB/auth/secrets/deployment/billing/merge actions.
