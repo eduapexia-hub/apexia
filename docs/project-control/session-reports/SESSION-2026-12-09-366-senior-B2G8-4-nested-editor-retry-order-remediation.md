@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09 (Asia/Kolkata)  
 **Workstream:** M5 → B2 → B2G-8.4  
-**Disposition at report creation:** SOURCE REMEDIATION COMMITTED; FOCUSED TESTS AND TYPECHECK PASS; PRODUCTION BUILD IN PROGRESS; RUNTIME/MANUAL ACCEPTANCE OPEN  
+**Disposition:** SOURCE REMEDIATION COMMITTED; EXACT-HEAD AUTOMATED CI PASS; RUNTIME/MANUAL ACCEPTANCE OPEN  
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g84-admineditors-audit-2026-12-08`  
 **Starting PR HEAD:** `f3c236586907355f5c8b176b6c8ca856affd14e9`  
@@ -48,7 +48,7 @@ Validation history retained honestly:
 - Actions runs `48146146273` and `48146152299` failed at the AdminEditors suite because an existing test still expected the old four plain cleanup callbacks. Network UX 28/28 passed; later steps skipped.
 - Run `48146416979` failed the same older test's assumption that stale guards were expressed as `if (!active) return`; the implementation now also checks request generations. Network UX 28/28 passed; later steps skipped.
 - The expectations were updated to assert the actual generation-aware cleanup and stale-response contract. They were not removed or relaxed.
-- Exact candidate run `48146684143` (#236) on `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`: network UX 28/28 PASS; AdminEditors 15/15 PASS; TypeScript PASS. Production build/repository assertions were still IN_PROGRESS when this report was first written. Do not claim full CI until the run is rechecked and its final conclusion recorded.
+- Exact candidate run `48146684143` (#236) on `e3821d1d72e25ecdaa1d4062ff22c58dbc566261` completed SUCCESS. Network UX 28/28 PASS; AdminEditors 15/15 PASS; TypeScript PASS; production build PASS; 1,300/1,300 static pages generated; repository build assertions PASS. Additional logged assertions: B2G-1 snapshot manifest 10/10 artifact hashes; NUMBERS 138 values / 11 identities / 6 files; performance assertion PASS; R18 60 typed counts across 728 Jobs pages; gallery exclusion PASS; editable reasoning export 88/88 URLs with 85 deep lessons verified and 3 legacy/baseline parity checks. `npm ci` reported 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades were made.
 
 ## 4. Remaining acceptance blockers
 
