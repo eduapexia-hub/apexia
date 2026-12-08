@@ -19,7 +19,13 @@ test("install button text meets normal-text contrast against its darkest gradien
   assert.match(pwa, /color: "#654000", border: "2px solid #654000", borderRadius: 999, padding: "8px 16px"/);
 });
 
-test("install and dismiss control boundaries meet non-text contrast requirements", () => {\n  const pwa = read("../../components/PwaSetup.tsx");\n  assert.match(pwa, /border: "2px solid #654000"/);\n  assert.match(pwa, /border: "1px solid #654000"/);\n});\n\ntest("install prompt respects the bottom safe area", () => {
+test("install and dismiss control boundaries meet non-text contrast requirements", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /border: "2px solid #654000"/);
+  assert.match(pwa, /border: "1px solid #654000"/);
+});
+
+test("install prompt respects the bottom safe area", () => {
   const pwa = read("../../components/PwaSetup.tsx");
   assert.match(pwa, /bottom: "calc\(16px \+ env\(safe-area-inset-bottom, 0px\)\)"/);
 });
