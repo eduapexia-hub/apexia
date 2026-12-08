@@ -1,0 +1,80 @@
+# Apexia Jobs — Senior Session 357
+
+**Date:** 2026-12-08  
+**Workstream:** M5 → B2 → B2G-8.4 connection state, request failure and retry UX  
+**Disposition:** BOUNDED FIRST IMPLEMENTATION + SOURCE-CONTRACT TESTS AUTHORED; EXECUTION / BUILD / DEVICE VALIDATION PENDING  
+**Repository:** eduapexia-hub/apexia  
+**Branch:** `senior/b2g84-network-status-live-region-2026-12-08`  
+**Base branch:** `senior/b2g85-device-accessibility-validation-2026-12-08` (Session 356 validation-precheck branch; exact base commit SHA not independently returned in this session's GitHub reads)  
+**Scope:** Accessible/truthful global browser-offline notice, request failure vs empty-state distinction in daily quiz and owner-upload resources, practice retry copy correction, and focused static source-contract tests. No cache behavior or production/runtime change.
+
+## 1. Recovered governing state
+
+- Read Library `ApexjobmasterGPT.md` and its senior operating loop, end-of-session reporting, control-centre/archive and approval rules.
+- Recovered live B2G-8.4 contract and Sessions 355–356 control records/reports from GitHub.
+- B2G-8.3 safety interlock: owner accepted with qualifications; offline cache delivery NOT COMPLETE / NOT SEALED; service worker remains network-only with no Cache Storage reads/writes.
+- B2G-8.4 was design-only before this session; implementation has now begun, not completed.
+- B2G-8.5 remains validation precheck only; actual Android/browser, keyboard/screen-reader, zoom/reflow and related manual checks remain open.
+- B2G-8.6 downstream; B2G-8 overall NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## 2. Source work completed
+
+1. `components/PwaSetup.tsx`
+   - Offline notice now has `role="status"`, `aria-live="polite"`, and `aria-atomic="true"`.
+   - Copy says browser reports offline, live requests may fail, and offline content is not guaranteed.
+   - Banner changes from fully rounded single-line pill to a bounded-width, wrapping status panel (max-width 92vw) to reduce nowrap/overflow risk; actual zoom/reflow remains untested.
+   - The browser `online` event still only clears the offline indicator; it does not claim that any API/feed request succeeded.
+
+2. `app/practice/page.tsx`
+   - Replaced unsupported “availability depends on what your device has cached” statement with an explicit no-guarantee network-required retry message.
+
+3. `app/daily-quiz/page.tsx`
+   - Fetch rejection no longer becomes an empty question array / apparent empty quiz.
+   - Added a distinct request-error state and user-triggered retry using the same current date key; date-seeded selection remains unchanged.
+   - Error/status text clarifies request failure does not mean the daily set is empty or saved offline.
+
+4. `components/DbPublic.tsx` — `DbResources`
+   - Owner-upload resource request now catches failure, distinguishes request-unavailable from successful empty rows, and exposes manual retry.
+   - Existing component lifecycle guard retained; no new persistence.
+
+5. `tests/b2g84/network-ux-source.test.mjs`
+   - Added four Node source-contract checks for offline live-region/copy, practice copy, daily-quiz rejection/retry/date-key preservation, and owner-resource catch/retry.
+   - `package.json` adds `npm run test:b2g84-network-ux`.
+
+## 3. Exact GitHub commits returned for writes
+
+- PwaSetup accessibility/truthful notice: `7405069109c8dbfc89a688c7bcc713955f0f666b`
+- Practice cache-claim correction: `b2e7018e51535aee62d8b6c4b91a794ecf3b2b8f`
+- Daily quiz failure/retry distinction: `165d7cd601c05242976180e35b146e5a9521ceea`
+- DbResources catch/retry: `44378a9cb5124c3e72707525bc49365dd9d57fc5`
+- Source-contract test file: `c937ae3c61466b5068946e409d263e9cbd244371`
+- package script registration: `b1a2b7f12b26bf7959ff95cbb18f1f963fd7896c`
+
+These are sequential GitHub file-content commits on the session branch; no merge or deployment occurred.
+
+## 4. Test and validation status
+
+- Tests authored: 4 source-contract checks; package script registered.
+- **NOT RUN in this session:** Node test command, npm install, lint, typecheck, Next build, GitHub Actions, browser/device, offline/reconnect, screen reader, zoom/reflow, contrast, performance, production deployment.
+- Source-level change review only. No runtime behavior or milestone acceptance claimed.
+- Need run `npm run test:b2g84-network-ux` on exact branch HEAD in an isolated/zero-cost environment; do not invoke the full build without reviewing its known generator side effects.
+- Static source tests are narrow guards, not substitutes for React rendering/component tests or browser acceptance.
+
+## 5. Scope/safety confirmation
+
+No `public/sw.js`, manifest, Cache Storage, local/student persistence, DB/Supabase/schema/RLS/auth, push flow, secrets, billing, Cloudflare controls, production branch or deployment changed. No service-worker cache claim was introduced. Existing student state and request inputs are not migrated or cleared.
+
+## 6. Remaining B2G-8.4 work
+
+- Run source-contract tests on exact candidate SHA and fix failures.
+- Implement retry/state distinctions for live exam/test slug routes; preserve slug and distinguish fetch rejection from genuine missing/unpublished.
+- Add daily-quiz failure/retry tests at runtime level if a safe harness is available.
+- Finish `DbPublic` / `LiveStrips` silent-error handling and remaining route/component/form inventory; preserve query/filter/form values.
+- Add retry to syllabus prototype preserving language/search/filter.
+- Review LearnJourney and BlueprintInspector retries; onboarding local save vs remote sync; LiveBoard sessionStorage vs live fallback label; PushSetup failures remain distinct from page connectivity.
+- Review duplicate mutation guards, busy/focus/status announcement semantics and language copy.
+- Complete full source audit, exact-head CI/preview, then manual 8.5 Android/browser/accessibility/reflow validation. Do not seal 8.4/8.5/8 overall until gates have evidence.
+
+## 7. Exact next step
+
+Fetch this branch's exact commit and full diff, run the narrow `test:b2g84-network-ux` suite without triggering the side-effectful full build, independently inspect test validity and request/input preservation, then continue the remaining bounded route fixes. Keep PR draft/unmerged and do not deploy.
