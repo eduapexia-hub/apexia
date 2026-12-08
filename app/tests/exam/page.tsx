@@ -15,7 +15,7 @@ function ExamInner() {
   const exam = sp.get("exam") ?? "";
   const n = Math.max(1, Number(sp.get("n") ?? 1) || 1);
   const bpSubjects = EXAM_BLUEPRINTS[exam]?.parts.map(([s]) => s) ?? [];
-  const { pool, error, loading, retry } = useShardPool(bpSubjects.length ? bpSubjects : null);
+  const { pool, error, loading, supplementError, retry } = useShardPool(bpSubjects.length ? bpSubjects : null);
   const test = useMemo(() => (!pool ? null : makeExamMock(exam, n, pool)), [exam, n, pool]);
   if (!bpSubjects.length) return <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">This exam does not have a question blueprint yet.<Link href="/tests" className="btn-gold mt-4">Back to tests</Link></main>;
   if (error) return (
@@ -33,7 +33,7 @@ function ExamInner() {
       <Link href="/tests" className="btn-gold mt-5">🏆 See All Mock Tests</Link>
     </main>
   );
-  return <TestPlayer test={test} />;
+  return <>{supplementError && <p className="mx-auto mt-3 max-w-4xl rounded-xl bg-[#FFF7D6] p-3 text-sm font-medium" role="status" aria-live="polite">Live admin-published questions could not be reached. This paper uses the available static question bank only.</p>}<TestPlayer test={test} /></>;
 }
 
 export default function ExamMockPage() {
