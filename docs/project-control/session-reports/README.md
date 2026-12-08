@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 372)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md](SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md) | Sole Senior — B2G-8.5 exact-head CI enablement and install-button contrast correction | Adds branch-scoped exact-head workflow; fixes Install button foreground from 4.36:1 to calculated 5.12:1 against darkest gradient stop; adds seventh source assertion. Latest exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 source tests, inherited B2G-8.4 suites and TypeScript PASS; production build in progress at report checkpoint. Manual/device/browser gates remain NOT RUN; 8.5 not sealed. |
+
 ## New report — 2026-12-09 (Session 370)
 
 | Report | Agent / task | Summary |
