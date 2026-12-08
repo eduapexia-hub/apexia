@@ -1,3 +1,7 @@
+### B2G-8.4 — Session 364 AdminEditors initial-load correction (2026-12-09)
+
+Five premature empty-state conditions in AdminEditors now wait for initial reads to complete; a focused regression assertion enumerates all seven editors. Exact Actions run 48137696265 succeeds at `be21011aac728b46a4f9d3748a5a89369564f220` (network 28/28, AdminEditors 12/12, TypeScript, production build, 1,300 static pages, repository assertions). This is source/CI evidence only. B2G-8.4 remains IN PROGRESS / NOT SEALED pending browser/API fault injection, native Bengali/Hindi review, nested request-order validation and manual lifecycle checks. B2G-8.5 and 8.6 remain sequential downstream gates; do not bypass 8.4 acceptance.
+
 ### B2G-8.4 Session 355 route audit addendum
 
 All 37 route page entry points were enumerated. High-risk issues: /exams/live and /tests/live conflate failure with missing; /daily-quiz turns sampler failure into empty content; /practice contains outdated offline-cache wording; /resources lacks rejection handling; /syllabus-prototype has no retry. Full nested child/form behavior remains open. See B2G-8.4 contract §9; no code implementation yet.
