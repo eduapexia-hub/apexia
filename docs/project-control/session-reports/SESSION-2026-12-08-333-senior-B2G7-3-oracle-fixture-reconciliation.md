@@ -78,3 +78,19 @@ This verifies the existing isolated harness and the two new reconciliation check
 ## 7. Next action
 
 Continue with an executable semantic-predicate implementation mapped one-to-one to A01–A30 and all 97 assertion IDs. Before marking any predicate PASS, confirm the exact fixture field and output semantics; where a requirement is ambiguous or inconsistent, record a correction rather than weakening the check. Then add the 12 global invariants, H3–H6 evidence, exact-HEAD independent human review and owner acceptance. Do not seal or advance to B2G-8 prematurely.
+
+
+## 8. Final publication verification
+
+The report and relay records were committed and fetched back from the canonical branch.
+
+- Initial report commit: `21ceac69c3b789e9d38e7999564bd9d2922dc9ec`.
+- Archive README index commit: `56d9c8cd5befbd7ff9389e0e62190d49f66b2f20`.
+- CURRENT_STATE commit: `05df7ba11aefa88039daac2b75543f0bc630c2d6`.
+- BLOCKERS commit: `786fc9f0b81801c8212215c80c3e7e0b56b88128`.
+- SESSION_LOG commit: `3a440b0dd3f33610ecfbb47c93b69c3659a0c095`.
+- ACCEPTANCE_GATES commit: `155da5fc5eb4e1ce7573572ab2b0c34728e61915`.
+- EVIDENCE_INDEX commit: `d87e09fb877b2b0e55557cb3d1a3d8689d2456b9`.
+- WORK_REGISTER commit and branch head before this final report addendum: `8e5b956f765ddd0d02ca30965279ebca5e02708a`.
+- Fetch-back confirmed the report, archive README index and CURRENT_STATE entries are present. The exact test SHA's Actions run remains completed/successful.
+- This report addendum is the final publication record; its resulting commit becomes the new branch HEAD and is verified separately after commit creation.
