@@ -1,3 +1,12 @@
+## Senior Session 365 — B2G-8.4 nested editor request-order correction (2026-12-09)
+
+- **Candidate:** `e0d99096b1d2f0b861901f234b304a2c5767f117` on `senior/b2g84-admineditors-audit-2026-12-08`; PR #24 OPEN / DRAFT / UNMERGED.
+- Fixed stale nested chapter/lesson read responses in `components/AdminEditors.tsx`: effect cleanup invalidates prior requests; stale success/error continuations cannot overwrite current selections; old lesson rows clear while the new chapter loads.
+- Added regression source-contract test. First run #192 (`48139687192`) exposed an assertion-count error only (12 existing AdminEditors tests + network 28/28 passed); corrected the expected cleanup count. Corrected candidate run #194 (`48139885920`) pending at report creation.
+- Remaining known source residual: LessonsEditor still shares one load-error string across subjects, chapters and lessons; sibling success can clear another list's error. Need scoped errors and runtime delayed-response testing.
+- Native Bengali/Hindi review, durable cleanup recovery, browser/API fault injection, B2G-8.5 device/accessibility, B2G-8.6 performance remain open. B2G-8.4 NOT SEALED; no production/DB/merge changes.
+- Report: `session-reports/SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md`.
+
 ## Senior Session 364 — B2G-8.4 AdminEditors initial-load empty-state correction (2026-12-09)
 
 - **Verified branch/head:** `senior/b2g84-admineditors-audit-2026-12-08` at `be21011aac728b46a4f9d3748a5a89369564f220`; PR #24 OPEN / DRAFT / UNMERGED, base `senior/b2g84-network-status-live-region-2026-12-08`.
