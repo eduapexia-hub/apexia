@@ -146,6 +146,22 @@ export function evaluateB2G73Fixture(input, options = {}) {
     namespaceRecords: clone(input.namespaceRecords ?? []),
     sourceStates: clone(input.sourceStates ?? []),
     editorialTopics: clone(input.editorialTopics ?? []),
+    sourceCoverage: (() => {
+      const state = (input.sourceStates ?? []).find(x => Number.isInteger(x.listedCount) || Number.isInteger(x.inspectedCount));
+      const listed = state?.listedCount ?? (input.sourceLocators ?? []).length;
+      const inspected = state?.inspectedCount ?? (input.sourceLocators ?? []).filter(x => x.inspectionStatus === "INSPECTED").length;
+      const status = state?.coverageStatus ?? (inspected < listed ? "PARTIAL" : "COMPLETE");
+      return { inspected, expected: listed, status, completeSourceClaim: status === "COMPLETE" && inspected === listed };
+    })(),
+    studyRequirementMap: clone(input.studyRequirementMappings ?? []),
+    officialCompulsoryClaim: false,
+    officialCoverageClaim: false,
+    editorialLessonMappings: clone(input.lessonMappings ?? []),
+    officialItemsCreatedFromMapping: [],
+    authorityRoleCapacity: clone([
+      ...(events.flatMap(event => event.issuerAuthorityId ? [{eventId:event.id,authorityId:event.issuerAuthorityId,role:"ISSUER",source:"EVENT_ISSUER_FIELD"}] : [])),
+      ...(input.authorityRoleLinks ?? []).map(link => ({eventId:link.eventId,authorityId:link.authorityId,role:link.role,source:"EXPLICIT_AUTHORITY_ROLE_LINK"}))
+    ]),
     jobsCycles: clone((input.namespaceRecords ?? []).filter(x => x.namespace === "JOBS")),
     phase15Cycles: clone((input.namespaceRecords ?? []).filter(x => x.namespace === "PHASE15")),
     selectionFacts: clone((input.officialItems ?? []).filter(x => x.itemKind === "SELECTION_STAGE")),
