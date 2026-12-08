@@ -5,7 +5,7 @@
   "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json",
   "adapterPath": "tests/b2g73/evaluate-b2g73-fixture.mjs",
   "testPath": "tests/b2g73/evaluate-b2g73-fixture.test.mjs",
-  "explanation": "All 97 of 97 per-case oracle predicates A01-A30 are implemented and passed on exact commit 8c945f41022da0ad22ea70cdf356841a14386651. Twelve global invariants remain separately incomplete; per-case predicate completion alone does not satisfy B2G-7.3 acceptance.",
+  "explanation": "All 97 of 97 per-case oracle predicates A01-A30 are implemented and passed on exact commit 8c945f41022da0ad22ea70cdf356841a14386651. The globalInvariants array in this machine-readable matrix is empty; earlier handover text referred to 12 global invariants but their canonical definitions have not yet been located in the governing contract. Do not invent them. Resolve the source/document discrepancy before claiming invariant completion. H3-H6 and independent review remain open.",
   "perCase": [
     {
       "fixtureId": "A01",
