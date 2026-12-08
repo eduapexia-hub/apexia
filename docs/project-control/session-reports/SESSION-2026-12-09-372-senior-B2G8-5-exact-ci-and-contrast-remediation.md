@@ -93,3 +93,8 @@ Post-test PR #25 head is `1309fcff49bcd72f46238f25a7e59995488a464d`. GitHub comp
 ## Final relay-head verification
 
 After all Session 372 control-centre and archive updates, PR #25 remains OPEN / DRAFT / UNMERGED at current head `1309fcff49bcd72f46238f25a7e59995488a464d`. GitHub compare from tested application candidate `7a57d672c09c653b485a71c394f6ea0590855c56` shows 30 commits ahead and every changed file is a project-control/session-report/checklist document; no application source, test, package or workflow file changed after the successful Actions run. Run 48155821333 therefore remains the exact application candidate validation evidence for current PR #25. No merge or deployment performed.
+
+
+## Final repository-head addendum
+
+After publishing the final control-centre updates, PR #25 was rechecked at head `b7a0b25600d32180be061a7d9bf8b091187b477b`. GitHub compare from exact tested application candidate `7a57d672c09c653b485a71c394f6ea0590855c56` reports 40 commits ahead; the changed-file set is limited to project-control/session-report/checklist documentation. No application source, tests, package manifest/lockfile or workflow changed after the successful run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333). PR #25 remains OPEN / DRAFT / UNMERGED. This report update is the final Session 372 repository write; no merge or deployment was performed.
