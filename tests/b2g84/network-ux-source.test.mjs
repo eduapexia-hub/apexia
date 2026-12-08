@@ -65,3 +65,13 @@ test("blueprint inspector exposes retry for failed static data request", () => {
   assert.match(inspector, /Retry blueprint data/i);
   assert.match(inspector, /request failed; this does not mean the dataset is empty/i);
 });
+
+test("livepool propagates exam/test transport errors so UI can distinguish failure from empty", () => {
+  const livepool = source("../../lib/livepool.ts");
+  assert.match(livepool, /fetchDbExam\(slug: string\)[\s\S]*if \(error\) throw error/);
+  assert.match(livepool, /fetchDbTests\(\)[\s\S]*if \(testError\) throw testError/);
+  assert.match(livepool, /if \(links\.error\) throw links\.error/);
+  assert.match(livepool, /if \(qs\.error\) throw qs\.error/);
+  assert.doesNotMatch(livepool.match(/export async function fetchDbExam[\s\S]*?export type ExamHubData/)?.[0] ?? "", /catch\s*\{\s*return null/);
+  assert.doesNotMatch(livepool.match(/export async function fetchDbTests[\s\S]*?export type DbLesson/)?.[0] ?? "", /catch\s*\{\s*return \[\]/);
+});
