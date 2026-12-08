@@ -95,3 +95,16 @@ Fetch this branch's exact commit and full diff, run the narrow `test:b2g84-netwo
 - Corrected the daily-quiz source-test assertion to accept the JSX apostrophe entity `&apos;` used in rendered copy. This is a test-source correction only; no application code changed in this follow-up.
 - Latest verified write result before this report reconciliation: `95443508f7d34291fc86ba8a97e2252a27bc4828` (test assertion correction).
 - Exact final diff from PR base remains bounded to 11 files / application UX, tests, package script and project-control documentation. The test command is still NOT RUN; PR #23 remains draft/unmerged; no Actions run exists for prior exact-head lookup `27693d4d77ac3162154c05fcfe9256c7515b2479`.
+
+
+## Session continuation — additional route retry/error distinctions
+
+After the initial checkpoint, continued the same Session 357 branch and added:
+
+- `app/exams/live/page.tsx`: fetch rejection now shows a request-failure state distinct from successful lookup returning no exam; manual retry re-fetches the same query slug. Successful missing copy says lookup succeeded and may be unpublished, not a network failure.
+- `app/tests/live/page.tsx`: distinguishes list-fetch rejection from successful list lookup with no matching test; manual retry keeps the query slug in URL and re-fetches.
+- `app/syllabus-prototype/page.tsx`: added retry trigger for static blueprint JSON fetch; existing language, primary/target portfolio, segment and search/filter states remain React state and are not reset by retry. This is a failed-load state; route does not add persistence.
+- `components/BlueprintInspector.tsx`: added a request-failure message and retry for the same static blueprint data; loading status gets polite status semantics.
+- Expanded `tests/b2g84/network-ux-source.test.mjs` with four more source-contract checks for exam/test distinction and retry, syllabus state retention, and inspector retry. Eight source checks now exist in the file.
+
+**Important:** These are source edits and authored static checks only. Tests still NOT RUN; no build/typecheck/browser/device validation. A source assertion is not proof of React runtime behavior. Remaining broader component/form audit and accessibility/busy/focus checks remain open.
