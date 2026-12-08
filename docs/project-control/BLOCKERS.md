@@ -2351,3 +2351,12 @@ B2G-8.5 remains IN PROGRESS / NOT SEALED. Keep all manual items NOT RUN until re
 ## B2G-8.5 — Session 372 automated blocker resolved
 
 **AUTOMATED-BUILD: CLOSED / PASS.** Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` is 30 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+## B2G-8.5 — Session 373 non-text contrast remediation and exact-head validation
+
+The prior Install and Dismiss control borders (#B28700) calculated below 3:1 against their adjacent gold backgrounds. Both borders are now #654000; source-color calculations are approximately 5.12:1 against #FFB300 and 5.75:1 against #FFC400. An eighth source assertion covers both. These are source calculations, not rendered browser evidence.
+
+Exact current candidate: e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Actions run 48158453887: npm ci, B2G-8.5 source suite (8 tests), inherited network UX and AdminEditors suites PASS; TypeScript and production build remain in progress at checkpoint. Do not call the current candidate fully validated until the run completes successfully.
+
+Still OPEN / NOT RUN: physical Android/browser installability and standalone launch; rendered portrait/landscape/200% zoom/safe-area/reflow; keyboard/focus and TalkBack/desktop screen reader; rendered text/non-text contrast; airplane-mode/API failure/reconnect/retry; storage/clear-data/reinstall; service-worker waiting/activation/multi-tab; push/deep-link and no-JS. B2G-8.5 remains IN PROGRESS / NOT SEALED. See Session 373 report.
