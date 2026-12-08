@@ -84,7 +84,14 @@ Fetch this branch's exact commit and full diff, run the narrow `test:b2g84-netwo
 
 - Draft PR #23: https://github.com/eduapexia-hub/apexia/pull/23 — OPEN / DRAFT / UNMERGED, base Session 356 branch.
 - PR base SHA: `91c426a2429e444b7ff44991d7ee32695f289ca5`.
-- Exact current head: `0cb16fce8087179cbfa46ada04f1d3ba18976e35`.
+- Head at PR creation: `0cb16fce8087179cbfa46ada04f1d3ba18976e35`; subsequent relay-report and test-regex correction commits continued on the same branch.
 - GitHub compare reports 11 commits ahead, 0 behind, 11 changed files: four application/source files plus package script, test, B2G-8.4 contract and four project-control/report files. The diff is bounded to the described UX/test/report scope; no service worker, manifest, DB, auth, persistence, deployment or billing file appears.
 - GitHub write results confirm report, contract, CURRENT_STATE, SESSION_LOG and archive README are committed on this branch.
 - Test command remains authored but NOT RUN. No exact-head Actions result or preview deployment was checked/claimed.
+
+
+### Final session branch reconciliation
+
+- Corrected the daily-quiz source-test assertion to accept the JSX apostrophe entity `&apos;` used in rendered copy. This is a test-source correction only; no application code changed in this follow-up.
+- Latest verified write result before this report reconciliation: `95443508f7d34291fc86ba8a97e2252a27bc4828` (test assertion correction).
+- Exact final diff from PR base remains bounded to 11 files / application UX, tests, package script and project-control documentation. The test command is still NOT RUN; PR #23 remains draft/unmerged; no Actions run exists for prior exact-head lookup `27693d4d77ac3162154c05fcfe9256c7515b2479`.
