@@ -59,12 +59,14 @@ export function evaluateB2G73Fixture(input, options = {}) {
   const versionIndex = indexById(input.sourceVersions ?? [],"SourceVersion",diagnostics);
   const locatorIndex = indexById(input.sourceLocators ?? [],"SourceLocator",diagnostics);
   const spanIndex = indexById(input.evidenceSpans ?? [],"EvidenceSpan",diagnostics);
+  const links = clone(input.sourceEvidenceLinks ?? []);
+  const linkIndex = indexById(links,"SourceEvidenceLink",diagnostics);
   const verifiedCycleIds = [], excludedCandidateIds = [];
 
   for (const version of versionIndex.values()) requireReference(artifactIndex,version.artifactId,"ARTIFACT_VERSION_UNRESOLVED","SourceVersion",version.id,diagnostics,"SourceVersion must point to its own retained SourceArtifact.");
   for (const span of spanIndex.values()) requireReference(versionIndex,span.sourceVersionId,"SPAN_VERSION_UNRESOLVED","EvidenceSpan",span.id,diagnostics,"EvidenceSpan cannot be borrowed from another or missing SourceVersion.");
   for (const event of eventIndex.values()) for (const linkId of event.evidenceLinkIds ?? []) {
-    requireReference(indexById(input.sourceEvidenceLinks ?? [],"SourceEvidenceLink",diagnostics),linkId,"EVENT_EVIDENCE_LINK_UNRESOLVED","RecruitmentEvent",event.id,diagnostics,"Event evidence link must resolve explicitly.");
+    requireReference(linkIndex,linkId,"EVENT_EVIDENCE_LINK_UNRESOLVED","RecruitmentEvent",event.id,diagnostics,"Event evidence link must resolve explicitly.");
   }
   for (const cycle of cycles) {
     if (!cycle.id || !cycle.routeId || !routes.has(cycle.routeId)) {
@@ -76,8 +78,6 @@ export function evaluateB2G73Fixture(input, options = {}) {
     else excludedCandidateIds.push(cycle.id);
   }
 
-  const links = clone(input.sourceEvidenceLinks ?? []);
-  const linkIndex = indexById(links,"SourceEvidenceLink",diagnostics);
   for (const link of links) {
     requireReference(versionIndex,link.sourceVersionId,"LINK_VERSION_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link source version must resolve.");
     requireReference(locatorIndex,link.sourceLocatorId,"LINK_LOCATOR_UNRESOLVED","SourceEvidenceLink",link.id,diagnostics,"Evidence link locator must resolve.");
