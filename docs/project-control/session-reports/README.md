@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 335)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md](SESSION-2026-12-08-335-senior-B2G7-3-semantic-oracle-a09-a17.md) | Senior — A09–A17 semantic oracle execution | Adds executable predicates for 31 further assertions; A01–A17 now 55/97 PASS. Actions run 48018308706 succeeds on a7e7656b...; 42 predicates, 12 global invariants and H3–H6 remain open. |
+
 ## New report — 2026-12-08 (Session 334)
 
 | Report | Agent / task | Summary |
