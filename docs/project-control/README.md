@@ -557,3 +557,14 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 - **PR #15:** OPEN / DRAFT / UNMERGED. **M5:** NOT ACCEPTED. **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **Separate M6:** CLOSED / NOT ELIGIBLE until explicit M5 owner acceptance.
 - No Actions/network/runtime/DB/secrets/deployment/billing/paid-resource or merge action occurred.
 - **Report:** [Session 265](session-reports/SESSION-2026-12-06-265-senior-B2G6-3-walled-host-admission-and-url-scope-policy.md).
+
+## Current project checkpoint — Senior Session 345 (2026-12-08)
+
+- **B2G-8.0:** COMPLETE WITH QUALIFICATIONS — source-level inventory; 37/37 route/page entry points classified.
+- **B2G-8.1:** COMPLETE WITH QUALIFICATIONS — owner-authorised offline product contract/freshness baseline. Independent human review NOT PERFORMED; Bengali/Hindi copy requires native-language product review before release.
+- **Next:** B2G-8.2 cache integrity/privacy/security/update design only. B2G-8.3 implementation remains separately gated and requires explicit owner approval.
+- **PR #19:** OPEN / DRAFT / UNMERGED. No merge or deployment.
+- **No:** application/service-worker/manifest/UI/server/DB/auth/RLS/push changes, build/tests/runtime/device/accessibility/Actions/deployment/billing.
+- **M5:** NOT ACCEPTED. **B2-F G-11:** DEFERRED. **M6:** remains gated.
+- **Report:** [Session 345](session-reports/SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md).
+

@@ -1,3 +1,19 @@
+## Senior Session 346 — B2G-8.2 design disposition (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Explicit request/response cache allowlist | DESIGN COMPLETE | Deny by default; no runtime implementation |
+| Privacy exclusions | DESIGN COMPLETE | Auth/account/admin/personal/notifications/API/Supabase/database/live/mutation responses excluded |
+| Integrity and manifest trust | PARTIAL / OPEN | SHA-256 validation specified; trusted manifest authenticity/key custody unresolved |
+| Snapshot staging/commit/recovery | DESIGN COMPLETE | Application-level visibility only; not native Cache API transaction |
+| Quota/eviction | DESIGN COMPLETE WITH OPEN BUDGETS | Exact byte budgets await measured assets/device evidence |
+| Multi-tab activation/rollback | DESIGN COMPLETE | No runtime or browser validation |
+| Exact-SHA implementation tests | SPECIFIED | Not executed; 8.3 separately gated |
+| B2G-8.2 overall | DESIGN BASELINE COMPLETE WITH QUALIFICATIONS | Not implemented / not runtime-validated |
+| B2G-8.3 implementation | NOT AUTHORIZED | Separate explicit owner approval required |
+| B2F G-11 | DEFERRED / OPEN / NOT SEALED | Unchanged |
+| M5 | NOT ACCEPTED | M6 ineligible |
+
 ## Senior Session 340 — final B2G-7.3 acceptance disposition (2026-12-08)
 
 | Gate | Status |
@@ -1828,3 +1844,36 @@ The owner exception applies only to B2G-7.3 and does not satisfy or waive indepe
 | B2G-8.1 | NOT STARTED | Requires completed 8.0 inventory and contract proposal |
 
 No B2G-8 implementation, build, runtime, Actions, DB, deployment or billing action was performed.
+
+
+## Session 344 — B2G-8.0 / B2G-8.1
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| B2G-8.0 route entry inventory | PASS | 37/37 route/page entries classified at exact source SHA `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1` |
+| Existing PWA implementation/claims inventory | PASS WITH QUALIFICATIONS | Worker, manifest, setup, push and major data dependencies inspected; source-level only |
+| Cache privacy risk classification | PASS WITH QUALIFICATIONS | Explicit deny/allow candidate matrix; not proof private response was cached |
+| Runtime/offline/device/accessibility validation | NOT VERIFIED / DEFERRED | No build, browser, device, offline simulation or accessibility checks |
+| B2G-8.0 disposition | COMPLETE WITH QUALIFICATIONS | Inventory scope met; limitations preserved |
+| B2G-8.1 contract | IN PROGRESS / DRAFT | Offline semantics and freshness contract drafted; TTLs and final product review open |
+| B2G-8.1 approval/seal | NOT MET | Requires review and owner acceptance of final contract |
+| B2G-8.2 cache/security/update design | NOT STARTED | Depends on accepted 8.1 contract |
+| B2G-8.3 implementation | NOT AUTHORIZED | Separate implementation gate required |
+
+No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACCEPTED or M6 gate.
+
+## Senior Session 345 — B2G-8.1 disposition (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| Numeric freshness policy | PASS — contract baseline | Max ages and stale ceilings defined per content class |
+| Provenance/time semantics | PASS — contract baseline | checkedAt, publishedAt and contentVersion distinguished |
+| Route/data matrix | PASS — source-level | All 37 entry points mapped; 8.2 must derive exact child request allowlists |
+| Privacy/local-account exclusions | PASS — contract baseline | Auth/account/admin/personal/notifications/Supabase/live responses excluded |
+| Offline/stale/failure states | PASS — contract baseline | No generic home fallback; no empty-success substitution |
+| Update/rollback requirements | PASS — requirements only | Mechanism design remains in 8.2 |
+| English/Bengali/Hindi copy | PASS — proposed | Native-language review before release |
+| Independent human review | NOT PERFORMED | Owner-authorised single-reviewer route; no independent reviewer engaged |
+| Runtime/device/accessibility validation | NOT PERFORMED | Later 8.5/8.6 |
+| B2G-8.1 overall | **COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE** | No implementation authority |
+

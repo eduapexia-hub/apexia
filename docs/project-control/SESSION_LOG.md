@@ -1,3 +1,12 @@
+### Senior Session 346 — B2G-8.2 cache integrity/privacy/security/update design (2026-12-08)
+
+- Recovered ApexJobMasterGPT.md, Session 345, 8.1 contract, B2G-7-to-9 blueprint and live PR #19.
+- Verified PR #19 OPEN/DRAFT/UNMERGED; starting branch `senior/b2g80-close-b2g81-entry-2026-12-08`, SHA `6308b79556b34fb163b328d7fdd9f9142d64bc85`.
+- Added B2G-8.2 design: explicit allowlists, privacy exclusions, trusted-manifest/digest validation, staged snapshot commit, quota/eviction, multi-tab activation/rollback and failure matrix.
+- Design only. No app/worker/manifest/UI/server/auth/DB/Supabase/push/Actions/runtime/device/deployment/billing action. No tests claimed.
+- B2G-8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS; 8.3 implementation requires separate explicit owner approval.
+- Report: `session-reports/SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md`.
+
 ### Senior Session 340 — final B2G-7.3 independent-review handoff (2026-12-08)
 
 - Consolidated all test gate results: 97/97 per-case, 12/12 global, H0–H6 PASS with H6 scope qualification, 74/74 Actions tests and 5/5 legacy CSV parity.
@@ -2308,3 +2317,24 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - Current worker excludes /api, /admin and /auth only; /login, /dashboard, /desk and /onboarding are not explicitly excluded. This is a cache eligibility risk requiring route/data classification, not proof of private response caching.
 - B2G-8.0 remains IN PROGRESS / PARTIAL / NOT SEALED. Next inspect child components/storage/bank client and remaining route files; no implementation until offline/security contracts. No runtime/tests/build/browser/device/network/DB/deployment/billing action.
 - Report: `session-reports/SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md`.
+
+
+### Senior Session 344 — B2G-8.0 close / B2G-8.1 entry (2026-12-08)
+
+- B2G-8.0 COMPLETE WITH QUALIFICATIONS — SOURCE-LEVEL INVENTORY. All 37 Next route/page entry files enumerated and classified at `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1`; major PWA, cache, local-state, Supabase/live-data and learning/test dependencies inspected. See B2G-8.0 inventory report.
+- Key risk preserved: broad same-origin GET cache fallback with only /api, /admin, /auth exclusions. /login, /dashboard, /desk and /onboarding are not explicit exclusions. Cache eligibility concern only; private-response caching not established.
+- B2G-8.1 started: offline product contract/freshness draft published; not approved/sealed. TTLs and route-level final policy remain open. No implementation or runtime validation.
+- No code, build, tests, Actions, DB, deployment, billing or production change. Next: finish freshness proposals and owner-reviewable 8.1 contract.
+
+- Published through draft PR #19 (OPEN / DRAFT / UNMERGED), head at PR creation `77a37196755fd0522a2d6f61c6eeeb492930f428`; targets `senior/b2g73-integrated-design-2026-12-07`. No merge or deployment.
+
+### Senior Session 345 — B2G-8.1 contract completion and qualified seal (2026-12-08)
+
+- Completed the 8.1 contract from the Session 344 draft. Published `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_2026-12-08.md`.
+- Resolved numeric freshness maxima and stale ceilings; exact checkedAt/publishedAt/contentVersion semantics; route-level classification for all 37 entry points; cache privacy exclusions; local-vs-account boundary; offline startup/failure behaviour; cache validation requirements; update/rollback contract; English/Bengali/Hindi copy proposals.
+- Conservative contract: exact public allowlist only; no auth/account/admin/personal/notification/Supabase/database/live-response cache; bank shards only when manifest-bound and integrity-validated; bounded current/previous build/manifest retention.
+- Owner asked to complete and seal 8.1. Recorded owner-authorised contract-baseline acceptance. Independent human review was NOT performed; no independent sign-off claimed. Bengali/Hindi copy still needs native-language product review before release.
+- B2G-8.1 disposition: COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE. B2G-8.2 may start design-only. B2G-8.3 implementation is NOT AUTHORIZED by this seal.
+- No application, worker, manifest, UI, server header, Supabase/RLS, auth, push, DB, production, build/test, browser/offline/device/accessibility, Actions, deployment or billing change. No runtime success claim.
+- PR #19 remains OPEN / DRAFT / UNMERGED; no merge or deployment.
+

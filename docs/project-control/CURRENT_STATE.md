@@ -1,3 +1,11 @@
+## Senior Session 346 — B2G-8.2 design baseline (2026-12-08)
+
+**Current B2G track:** 8.0 COMPLETE WITH QUALIFICATIONS — source-level inventory; 8.1 COMPLETE WITH QUALIFICATIONS — owner-authorised offline contract baseline; 8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — cache integrity/privacy/security/update design, not implemented or runtime-validated. Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`. Session report: `session-reports/SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md`.
+
+PR #19 remains OPEN / DRAFT / UNMERGED; branch `senior/b2g80-close-b2g81-entry-2026-12-08`. Session 346 began at exact SHA `6308b79556b34fb163b328d7fdd9f9142d64bc85`; see PR head for current publication SHA. No merge/deployment.
+
+8.3 implementation is NOT AUTHORIZED. Before proposing it: reconcile exact current worker/manifest source; specify trusted manifest authenticity/key custody; measure asset sizes and define byte budgets; prepare file-scoped implementation/test/rollback plan; obtain explicit owner approval. No code/runtime/DB/auth/production/billing action. B2F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 343 — B2G-8.0 route sensitivity sample (2026-12-08)
 
 Continued the read-only PWA inventory by inspecting 11 representative route sources. Login imports Supabase and profile persistence; dashboard reads local profile/progress/history/follows/mistakes; admin uses OwnerGate plus local/session storage and dynamic editor/live-bridge components; desk redirects to admin; onboarding, notifications, exam, test, lesson, practice and syllabus routes mix static shells with client components or live/data fetches. Exact paths/SHAs and qualifications are in Session 343.
@@ -2072,3 +2080,25 @@ Report: `docs/project-control/session-reports/SESSION-2026-12-08-325-senior-B2G7
 ## Senior Session 326 — expanded oracle and human review gate (2026-12-08)
 
 Machine-readable test-only oracle expanded to 97 unique A01–A30 per-case assertion requirements and 12 global invariants, fetched back and structurally checked. Oracle blob SHA `f5d73570a4a70f1be190671f342fba98735ba62e`. This remains assertion specification, not computed expected output or semantic execution. Session 326 report documents exact human-review scope and owner instructions. Compatibility search remains bounded, legacy parity unrun, and OS-level network-disabled sandbox NOT VERIFIED (CA-06 NOT PROVEN). Human independent review and separate exact-scope owner implementation decision remain open. No adapter/harness/semantic execution or production mutation. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
+
+## Senior Session 344 — B2G-8.0 qualified close / B2G-8.1 entry (2026-12-08)
+
+**B2G-8.0: COMPLETE WITH QUALIFICATIONS — SOURCE-LEVEL INVENTORY.** Enumerated and source-classified all 37 Next route/page entry files at exact source SHA `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1`; traced service worker, manifest, PWA setup, push setup, bank loader, student local store, Supabase/live bridge and major learning/test components. Exact inventory and risks: `docs/b2g/B2G-8.0_EXISTING_PWA_IMPLEMENTATION_AND_CLAIMS_INVENTORY_2026-12-08.md`. Key risk: worker excludes only /api, /admin, /auth then caches other same-origin GETs; /login, /dashboard, /desk and /onboarding need explicit exclusion. This is cache-eligibility risk, not proof private responses were cached. Runtime/device/accessibility/cache inspection remains unverified.
+
+**B2G-8.1: IN PROGRESS — CONTRACT DRAFT / NOT APPROVED / NOT SEALED.** Draft `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_DRAFT_2026-12-08.md` defines truthful offline capability, data privacy exclusions, cache candidate classes and freshness semantics. Numeric TTLs remain open. 8.2 design follows; 8.3 implementation separately gated. No code/runtime/tests/build/Actions/DB/deployment/billing change.
+
+B2G-7.3 remains owner-qualified sealed; B2-F G-11 deferred; M5 not accepted; M6 gated. Report: `session-reports/SESSION-2026-12-08-344-senior-B2G8-0-qualified-close-and-B2G8-1-contract-draft.md`.
+
+
+**Publication:** Draft PR #19 opened: https://github.com/eduapexia-hub/apexia/pull/19 — OPEN / DRAFT / UNMERGED, targeting the Session 343 continuation branch. PR head at creation: `77a37196755fd0522a2d6f61c6eeeb492930f428`. No merge performed.
+
+## Senior Session 345 — B2G-8.1 contract completion and qualified seal (2026-12-08)
+
+**B2G-8.1: COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE.** Final contract: `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_2026-12-08.md`. It resolves numeric freshness maxima, checkedAt/publishedAt/version semantics, stale limits, a route-by-route matrix for all 37 entry points, hard privacy exclusions, local-vs-account state boundaries, offline state rules, update/rollback requirements and English/Bengali/Hindi copy proposals.
+
+Owner instruction in this session: “start off with 8.1 and seal it off completely.” This is recorded as acceptance of the conservative product-contract baseline. Independent human review was not performed; no independent sign-off is claimed. Native-language copy review remains a release qualification. B2G-8.1 authorises no implementation.
+
+**Key policy:** no Cache Storage for auth/account/admin/personal/notifications or Supabase/database/live responses; exact public allowlist only. Legal pages 7-day freshness / 30-day stale ceiling; public lesson/topic 7-day / 30-day; seed test content 24-hour / 7-day; bank manifest 12-hour refresh / 72-hour maximum offline age; immutable bank shards only under current/previous validated manifests; hashed assets retained current + one previous build. Full limits and exceptions are in the contract.
+
+B2G-8.2 may begin as design-only. B2G-8.3 implementation remains separately gated and requires explicit owner approval. No application/service-worker/manifest/UI/server/DB/auth/RLS/push code, build, tests, browser/offline/device/accessibility validation, Actions, deployment or billing action occurred.
