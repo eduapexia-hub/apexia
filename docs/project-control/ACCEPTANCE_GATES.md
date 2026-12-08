@@ -1,3 +1,14 @@
+### Senior Session 355 addendum — shared-component review
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| LiveBoard live-vs-system fallback distinction | OPEN | 60-second sessionStorage is separate from SW cache; live failure falls back to SYSTEM_ITEMS |
+| DbPublic / LiveStrips empty-vs-error distinction | OPEN | Several DB read errors are swallowed; UI renders nothing |
+| LearnJourney / BlueprintInspector retry | OPEN | Error state exists but no user retry control |
+| Onboarding local-vs-remote save disclosure | OPEN | Remote profile sync best-effort; local profile retained |
+| Push-vs-page connectivity distinction | DESIGN SPECIFIED | Push network operations remain separate |
+| Full route-level retry/input preservation | OPEN | Focused shared-component pass only |
+
 ## Senior Session 348 — B2G-8.3 trust-root and inventory checkpoint (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
