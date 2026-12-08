@@ -264,3 +264,12 @@ test("question bank loader makes no service-worker cache or offline guarantee", 
   assert.match(bank, /network-only service worker provides no[\s\S]*Cache Storage or offline-availability guarantee/i);
   assert.doesNotMatch(bank, /runtime-cached by the service worker/i);
 });
+
+test("admin question-bank count reports unavailable and offers a same-operation retry", () => {
+  const admin = source("../../app/admin/page.tsx");
+  assert.match(admin, /\[bankError, setBankError\]/);
+  assert.match(admin, /fetchBankManifest\(\)[\s\S]*\.catch\(\(\) => \{ if \(active\) setBankError\(true\); \}\)/);
+  assert.match(admin, /bankError \? "Unavailable"/);
+  assert.match(admin, /count is unavailable, not zero/i);
+  assert.match(admin, /Retry question-bank count/i);
+});
