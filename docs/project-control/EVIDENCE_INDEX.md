@@ -1,3 +1,13 @@
+## Session 347 — B2G-8.3 fail-closed cache-safety implementation
+
+- Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`.
+- Implementation record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`.
+- Session report: `session-reports/SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md`.
+- Predecessor source blobs: worker `3cb1ad81d0d096dae32c0517cd534795de415e02`; PWA setup `d1407166aa4feeddf8cc57a06402a350d3714dcb`; manifest `9a63db483080c9d694cb0fab09864cd8628d803f`; push setup `dac74674d8a0d0910fe33e5bc0f873223297124e`; layout `77a6e23d120d02ec8321f5b8c2543401775948d6`; blueprint JSON `174ad6bc7339ab73001d64a56fab9315f1d2d39b`.
+- Implementation blobs: worker `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`; PWA setup `e04fa127e780cb94740d0310e5c07cb5284d2ecd`; package `46d733feb88e5d53158d88c97611aca9ea877d91`; test `e8f3b4f8d85dc097f6de023af3779dcf3768aed6`.
+- Test command `node --test tests/b2g83/service-worker-safety.test.mjs`: 5/5 PASS in isolated Node VM workspace; mocks only, not browser/Android runtime.
+- No full build, Actions, browser/device/offline, DB/Supabase, deployment, secrets or billing action.
+
 ## Session 340 — final independent-review handoff
 
 - Review packet: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
