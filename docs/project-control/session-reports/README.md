@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 346)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md](SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md) | Sole Senior — B2G-8.2 cache integrity, privacy/security and update design | Defines explicit cache allowlists, sensitive-response exclusions, trusted-manifest integrity limits, staged snapshot commit, quota/eviction recovery, multi-tab activation/rollback and exact-SHA implementation gates. Design only; 8.3 implementation separately gated. |
+
 ## New report — 2026-12-08 (Session 343)
 
 | Report | Agent / task | Summary |
