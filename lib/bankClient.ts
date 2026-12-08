@@ -17,17 +17,25 @@ let manifestP: Promise<BankManifest> | null = null;
 const shardCache = new Map<string, Promise<ShardQ[]>>();
 
 export function fetchBankManifest(): Promise<BankManifest> {
-  if (!manifestP) manifestP = fetch("/bank/manifest.json").then((r) => { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); });
+  if (!manifestP) {
+    const request = fetch("/bank/manifest.json").then((r) => { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); });
+    manifestP = request;
+    // A rejected promise must not poison the module cache: user retry needs a fresh request.
+    void request.catch(() => { if (manifestP === request) manifestP = null; });
+  }
   return manifestP;
 }
 
 export function fetchSubjectShard(subject: string): Promise<ShardQ[]> {
   if (!shardCache.has(subject)) {
-    shardCache.set(subject, fetchBankManifest().then((m) => {
+    const request = fetchBankManifest().then((m) => {
       const s = m.subjects.find((x) => x.name === subject);
       if (!s) return [] as ShardQ[];
       return fetch("/bank/" + s.file).then((r) => { if (!r.ok) throw new Error("shard " + r.status); return r.json(); });
-    }));
+    });
+    shardCache.set(subject, request);
+    // Evict rejected shards so the retry path can actually request them again.
+    void request.catch(() => { if (shardCache.get(subject) === request) shardCache.delete(subject); });
   }
   return shardCache.get(subject)!;
 }
