@@ -1,3 +1,12 @@
+## Session 360 — B2G-8.4 exact-head implementation and validation
+
+- Exact tested source HEAD: `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
+- GitHub Actions run [48118871169](https://github.com/eduapexia-hub/apexia/actions/runs/48118871169), run 56, event push, head SHA matched exactly: 17/17 `test:b2g84-network-ux`; TypeScript no-emit PASS; `npm run build` PASS; 1,300/1,300 static pages generated; repository assertions PASS.
+- Key commits: `d80ef64dc0980259f7e87988a34b905fa93bcf31` (escaped apostrophe assertion); `ddfb030ec12d261b4ae2d55e0f7a4c717a9751ea` (DbExamExtras null guard); `0c3b04813c4db32a0bb3daabf3b1a1376a8056ab` (daily date pin + onboarding sync outcome); `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa` (date/onboarding assertions and exact-head test run).
+- Snapshot manifest: 10 exact Git blob hashes PASS; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`.
+- Dependency install reports 8 vulnerabilities (1 moderate, 7 high); not remediated in this task.
+- No browser/Android/a11y/offline/reconnect/performance runtime validation. See Session 360 report.
+
 ## Session 348 — B2G-8.3 resource inventory and trust assessment
 
 - Exact head `9595bdc445f60925d534dccf501c02a3e966cb0a`; tree `truncated=false`; 762 public blobs / 22,218,709 Git bytes. `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. Git bytes are not transfer/device measurements.
