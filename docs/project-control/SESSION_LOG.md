@@ -1,3 +1,10 @@
+### Senior Session 329 — test-only Actions runtime workflow (2026-12-08)
+
+- Added read-only Node 22 GitHub Actions workflow that runs only `node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs`; excludes package install/build, generators, Supabase/DB, deployment and billing.
+- Workflow source inspection PASS. No workflow run yet for exact PR #18 HEAD `23359e90c1592fa5c2105ce82ba08ac6282389ec`; tests remain NOT RUN.
+- GitHub-hosted runner is not hard network-isolated; cost/free allowance account state NOT VERIFIED. No production actions.
+- Report: `session-reports/SESSION-2026-12-08-329-senior-B2G7-3-test-only-actions-workflow.md`. Report commit `b497bd9e70ac10860055a9a5a6692b48fc4d5e33`. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ### Senior Session 328 — adapter provenance hardening and regression expansion (2026-12-08)
 
 - Expanded test-only adapter with entity identity/reference diagnostics for source Artifact/Version/Locator/Span, source evidence links and AuthorityRoleLink evidence; no evidence transfer across SourceVersions.
