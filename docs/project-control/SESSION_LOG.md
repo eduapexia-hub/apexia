@@ -2289,3 +2289,13 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - Reconciled evidence: 97/97 A01–A30, 12/12 global, H0–H6 PASS with H6 qualification, Actions run 48022165810 (74/74), 5/5 static CSV parity, tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2. Session 340 checkpoint 644a1e2b85ae4f0365426c9f949164da35e98c24; ten commits from tested SHA to checkpoint were docs/control-only.
 - B2G-8 gate released for its own controlled planning/bootstrap only; recover exact plan/entry criteria/dependencies first. No implementation scope implied. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
 - Report: `session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md`.
+
+
+### Senior Session 342 — B2G-8.0 first-pass existing PWA inventory (2026-12-08)
+
+- Started from branch `senior/b2g73-integrated-design-2026-12-07`, SHA `c37d2006f00bd9226890c5a6a267d79bbbf85f62`; recursive tree contained 4,530 entries, not truncated; 37 Next app route/page entry files.
+- Read-only source inspection: `public/manifest.json` (blob 9a63db4...), `public/sw.js` (3cb1ad8...), `components/PwaSetup.tsx` (d140716...), `components/PushSetup.tsx` (dac7467...), `app/layout.tsx` (77a6e23...), `next.config.ts` (51e0561...) and `package.json` (549ae98...).
+- Existing PWA has manifest/install UI/service worker/cache/push wiring. Candidate issues: broad same-origin GET runtime cache; incomplete path exclusions; no visible cache max-age/entry limit/freshness/quota recovery; network-first fallback to cache or home; immediate skipWaiting and deletion of older caches; silent registration failures; broad offline copy; no visible update UX.
+- These are source-level observations/questions, not runtime exploit findings. Route sensitivity classification and exact cache allowlist remain open. No tests/build/generator/browser/device/offline simulation/Actions/network/DB/deployment/billing or code mutation occurred.
+- B2G-8.0 FIRST-PASS INVENTORY RECORDED / NOT COMPLETE / NOT SEALED. Next: map route/data classes and cache eligibility; prepare 8.1 offline/freshness contract. B2G-7.3 owner-qualified seal retained; B2-F G-11 deferred; M5 not accepted.
+- Report: `session-reports/SESSION-2026-12-08-342-senior-B2G8-0-first-pass-pwa-inventory.md`.
