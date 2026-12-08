@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 341)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md](SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md) | Senior — owner-reviewed qualified seal and B2G-8 handoff | Owner explicitly accepts B2G-7.3 on own review and waives second-person review for this milestone only. 97/97 + 12/12 semantic checks, 74/74 tests, 5/5 CSV parity and H0–H6 with H6 qualification retained. B2G-7.3 sealed with qualifications; B2-F G-11 deferred; B2G-8 may enter its own gated planning; M5 not accepted. |
+
 ## New report — 2026-12-08 (Session 340)
 
 | Report | Agent / task | Summary |
