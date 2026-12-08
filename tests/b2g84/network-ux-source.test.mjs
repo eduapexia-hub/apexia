@@ -20,7 +20,7 @@ test("practice retry copy does not claim browser cache guarantees", () => {
 test("daily quiz distinguishes request failure from empty content and retries", () => {
   const daily = source("../../app/daily-quiz/page.tsx");
   assert.match(daily, /setLoadError\(true\)/);
-  assert.match(daily, /today's set is empty or saved offline/i);
+  assert.match(daily, /today(?:'|&apos;)s set is empty or saved offline/i);
   assert.match(daily, /setRetry\(\(n\) => n \+ 1\)/);
   assert.match(daily, /\[retry\]/);
 });
