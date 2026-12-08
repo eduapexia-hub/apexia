@@ -1951,3 +1951,14 @@ A new exact 12-group follow-up proposal has been published from existing residua
 - **GENERATOR-RISK-10:** CONTROL DOCUMENTED — Jobs build deletes/rebuilds generated pages; syllabus-map generator fetches Supabase and writes files; editor has live DB write/publish; none run.
 - **REVIEW-08:** OPEN / REQUIRED — independent review not obtained; 7.2-only exception does not carry forward.
 - **ARCHIVE-05:** CORRECTED BRANCH QUALIFICATION — Session 312 report is valid on current PR #15 base; stale PR #16 fork snapshot contains CSV content. Preserve valid PR #15 report; do not overwrite.
+
+
+## B2G-7.3 — Session 326 remaining blockers
+
+- **ORACLE-SEMANTIC-COMPLETENESS:** 97 machine-readable assertion requirements now cover A01–A30, but these are not executable predicates or computed expected output snapshots. Human reviewer must assess sufficiency/correctness; implementable executable oracle/test logic still to be built with reviewed adapter.
+- **HUMAN-INDEPENDENT-REVIEW:** Must review exact corrected HEAD and artifacts in Session 326 report. GPT-6 review is not human sign-off. Reviewer natural person other than implementing senior; report exact SHA, independence, reviewed files, PASS/CONDITIONAL/FAIL/NOT VERIFIED and conditions.
+- **CA-05-COMPATIBILITY:** Session 315/317 consumer and output inventory is bounded, not exhaustive; full repository symbol/path search and runtime legacy parity remain open.
+- **CA-06-NETWORK-ISOLATION:** OS-level network-disabled sandbox NOT VERIFIED. Fetch sentinel/static checks are not hard isolation; no semantic harness execution until this is resolved or scope redesigned with explicit limitation.
+- **OWNER-IMPLEMENTATION-DECISION:** Separate explicit owner approval required after human review for exact adapter/harness scope. No schema, canonical data, DB, runtime, consumer switch or production mutation authorized.
+
+Session 326 report provides human-review scope and owner review response template. B2G-7.3 remains IN PROGRESS / NOT SEALED.
