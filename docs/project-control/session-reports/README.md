@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 332)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-332-senior-B2G7-3-runtime-corrections-and-green-ci.md](SESSION-2026-12-08-332-senior-B2G7-3-runtime-corrections-and-green-ci.md) | Senior — runtime failure correction and first green CI | Investigates first isolated Actions failures, fixes legacy optional-array handling, actual lineage edge keys and cross-version evidence binding. Exact test run 47998336224 passes 12/12 on c171d432...; 97 semantic oracle predicates and H3–H6 remain incomplete, 7.3 unsealed. |
+
 ## New report — 2026-12-08 (Session 331)
 
 | Report | Agent / task | Summary |
