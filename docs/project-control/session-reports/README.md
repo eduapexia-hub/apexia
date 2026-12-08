@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 361)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md](SESSION-2026-12-08-361-senior-B2G8-4-push-auth-live-refresh-mock-retry-and-lifecycle-hardening.md) | Sole Senior — B2G-8.4 push/auth/live-refresh/mock-retry and lifecycle hardening | Push/auth failures and duplicate actions; stale live-data disclosure; strict LiveBoard reads; question-bank retry cache eviction; mock route/admin count states; PWA registration/update retry. 28/28 focused tests, TypeScript and production build pass at exact HEAD. B2G-8.4 remains not sealed pending AdminEditors nested mutation audit, native review and manual/runtime gates. |
+
 ## New report — 2026-12-08 (Session 360)
 
 | Report | Agent / task | Summary |
