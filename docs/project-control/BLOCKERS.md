@@ -1,3 +1,11 @@
+## B2G-7.3 — Session 336 semantic oracle A18–A24 (2026-12-08)
+
+- **SEMANTIC-PREDICATES:** 76/97 per-case requirements (A01–A24) now have executable predicates and passed on exact SHA `d5e6212d83d7ff3bc28635f4c03469924ff07d06`; Actions run `48018764642` SUCCESS.
+- **REMAINING-ORACLE:** 21/97 per-case predicates remain NOT IMPLEMENTED / NOT EXECUTED (A25–A30); 12 global invariants remain incomplete.
+- A18–A24 covers retained-byte identity boundaries, partial inspection coverage, state distinctions, namespace IDs, non-official study claims, editorial-only mappings and authority role capacities.
+- H3 partial; H4 legacy parity, H5 failure injection/rollback, H6 disposable-root/hash/cleanup/network isolation remain open/not verified.
+- Exact-current-HEAD independent human review outstanding. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 335 semantic oracle A09–A17 (2026-12-08)
 
 - **SEMANTIC-PREDICATES:** 55/97 per-case requirements (A01–A17) now have executable predicates and passed on exact SHA `a7e7656ba9387c14a1fb0e2a630b534f6268c1ae`; Actions run `48018308706` SUCCESS.
