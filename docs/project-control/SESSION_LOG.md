@@ -2576,3 +2576,13 @@ Opened PR #25 `https://github.com/eduapexia-hub/apexia/pull/25` as OPEN/DRAFT/UN
 - Exact commit Actions lookups for push and pull_request returned no runs. New tests, typecheck/build, rendered browser, Android, screen-reader, contrast and zoom checks are NOT RUN.
 - PR #25 remains OPEN/DRAFT/UNMERGED; PR #24 remains OPEN/DRAFT/UNMERGED. No production/deployment/DB/auth/secrets/billing/merge change; service worker remains network-only.
 - Next: fetch-back and diff review; obtain exact-head CI execution; execute Session 356 manual matrix with named device/browser and evidence. B2G-8.5 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 372 — B2G-8.5 exact-head CI enablement and contrast correction (2026-12-09)
+
+- Recovered Library operating prompt, Session 371 report/archive and current 8.5 branch/control records; verified PR #25 head/base and exact source files.
+- Added branch/PR-scoped read-only workflow `.github/workflows/b2g85-installability.yml`; workflow commit `961c3935bce18cb97aba9708edb6e61b271eb6cb`.
+- Corrected Install button foreground to `#654000` after calculated original contrast 4.36:1 vs new 5.12:1 on darkest gradient stop; added seventh source assertion. Commits `1a521b7575ded3e5158860566d89a7f45d393917` and `7a57d672c09c653b485a71c394f6ea0590855c56`.
+- Exact candidate run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333): npm ci, B2G-8.5 suite, inherited network UX suite, inherited AdminEditors suite and TypeScript steps PASS; production build/repository assertions IN PROGRESS at checkpoint.
+- Report: `session-reports/SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md`. No junior assigned; no independent second-person review. No merge, deployment, production/DB/auth/secrets/billing action.
+- Next: verify run completion/logs, then execute Session 356 device/browser/accessibility matrix. B2G-8.5 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
