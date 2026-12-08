@@ -1,3 +1,13 @@
+## Senior Session 360 — B2G-8.4 request-state recovery and exact-head validation (2026-12-08)
+
+**Current disposition: B2G-8.4 IN PROGRESS / NOT SEALED.** Exact tested branch HEAD `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa` on `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN / DRAFT / UNMERGED, based on `senior/b2g85-device-accessibility-validation-2026-12-08`. GitHub Actions run [48118871169](https://github.com/eduapexia-hub/apexia/actions/runs/48118871169) passed at this exact SHA: 17/17 B2G-8.4 source-contract tests, `npx tsc --noEmit`, and production build with 1,300/1,300 static pages plus repository assertions. Tests cover truthful offline/live states, retry behavior, LiveBoard fallback provenance, shared strict DB reads, daily quiz date pinning across midnight, and onboarding local-save vs account-sync outcome.
+
+Session 360 fixed the LiveBoard escaped-apostrophe test assertion and DbExamExtras nullable hub rendering. The daily quiz now pins its IST day key for the mounted session; onboarding now inspects the Supabase upsert error result and explicitly reports device-local save vs account-sync outcome, with duplicate-submit guard. Report: `session-reports/SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md`.
+
+**Remaining:** complete nested child/form and route-local request-state/input-preservation/mutation guard audit; finish PushSetup operation-specific status review; native Bengali/Hindi copy review; real browser/Android/service-worker lifecycle, keyboard/screen-reader, contrast, 200% zoom/reflow and reduced-motion validation (B2G-8.5); performance/regression gates (B2G-8.6). Static tests/build do not prove runtime behavior. `npm ci` reports 8 dependency vulnerabilities (1 moderate, 7 high), not addressed here. Worker remains network-only with no Cache Storage reads/writes. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 357 — B2G-8.4 first network UX implementation (2026-12-08)
 
 **B2G-8.4: IN PROGRESS / NOT SEALED.** First bounded application changes are published on branch `senior/b2g84-network-status-live-region-2026-12-08`, stacked on Session 356 branch `senior/b2g85-device-accessibility-validation-2026-12-08`. Session 357 report and contract addendum are indexed.
