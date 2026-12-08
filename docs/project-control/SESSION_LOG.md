@@ -1,3 +1,8 @@
+### Senior Session 330 — executable oracle coverage gap inventory (2026-12-08)
+
+- Added a machine-readable gap matrix for all 30 oracle cases and 97 assertion IDs. A18/A27/A29 checks are marked PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN; all other semantic assertions remain NOT IMPLEMENTED. Executed count=0; full coverage=0. This is explicitly an inventory, not a semantic PASS report.
+- Report: `session-reports/SESSION-2026-12-08-330-senior-B2G7-3-oracle-coverage-gap-inventory.md`. Report commit `9ad563bb4101b980ec30f843f54e4230b36c0546`. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ### Senior Session 329 — test-only Actions runtime workflow (2026-12-08)
 
 - Added read-only Node 22 GitHub Actions workflow that runs only `node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs`; excludes package install/build, generators, Supabase/DB, deployment and billing.
