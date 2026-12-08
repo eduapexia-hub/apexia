@@ -64,3 +64,7 @@ No build, test suite, browser, offline simulation, device, accessibility, Action
 ## 9. Next action
 
 Continue B2G-8.1: propose numeric freshness windows per content class, map official/public content checked-at provenance, finalize route-level offline capability matrix and multilingual copy. Obtain review/owner acceptance of the contract before B2G-8.2 is treated as approved. Do not implement until the separate 8.3 gate.
+
+## 10. Publication and PR
+
+Created draft PR #19: https://github.com/eduapexia-hub/apexia/pull/19 — OPEN / DRAFT / UNMERGED, base `senior/b2g73-integrated-design-2026-12-07`, head `senior/b2g80-close-b2g81-entry-2026-12-08`. PR creation head SHA was `77a37196755fd0522a2d6f61c6eeeb492930f428`; this report/control metadata update is subsequently committed on the same PR branch. No merge or deployment.
