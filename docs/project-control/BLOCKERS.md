@@ -1,3 +1,13 @@
+## B2G-7.3 — Session 332 runtime correction / first green test-only CI (2026-12-08)
+
+- **RUNTIME:** initial exact run `47996196869` exposed 3 failures / 9 passes. Corrected the optional legacyRelations comparison, A29 `from`/`to` lineage parsing, and cross-Version evidence span/locator validation.
+- **GREEN-RUN:** exact code SHA `c171d43266f1bc982dfba429c73e0e3c71e31ef0`; GitHub Actions push run `47998336224`; Node 22.23.5; 12 tests passed / 0 failed.
+- **SCOPE:** green run proves the current 12 test cases only. It does not prove 97 semantic oracle requirements or 12 global invariants.
+- **SEMANTIC-ORACLE:** full A01–A30 predicate implementation/execution remains OPEN; prior coverage matrix count of fully implemented semantic assertions=0 is not upgraded by structural inventory.
+- **H3/H4/H5/H6:** comprehensive namespace/provenance/hierarchy checks, legacy parity, failure injection/rollback, temp-root/hash/cleanup and OS-level network isolation remain NOT COMPLETE / NOT VERIFIED.
+- **INDEPENDENT-REVIEW:** exact-current-HEAD human independent review remains outstanding; AI review does not satisfy it.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 331 fixture/oracle integrity test expansion (2026-12-08)
 
 - **TEST-SUITE:** expanded to 12 authored Node test cases, including preservation of source/version/locator/span/evidence/role/hierarchy/legacy records across all 30 fixture inputs and unique/complete 97 oracle assertion IDs.
