@@ -1,3 +1,13 @@
+## Session 337 — B2G-7.3 A25–A30 semantic oracle completion (2026-12-08)
+
+- Semantic predicate suite: `tests/b2g73/semantic-oracle-a25-a30.test.mjs`; 21/21 A25–A30 assertion IDs execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; route, scope, custody-only unlocated claims, original-script/editorial translation separation and no-collapse identity semantics.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; all 97/97 per-case requirements A01–A30 recorded as implemented/executed PASS.
+- GitHub Actions run `48019192596`, exact SHA `8c945f41022da0ad22ea70cdf356841a14386651`, final job SUCCESS.
+- Global invariant discrepancy: matrix globalInvariants array empty; governing contract §8 contains ten validation targets; source for earlier claimed twelve not located. Gate remains unresolved.
+- Session report: `session-reports/SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md`.
+- Limit: H3–H6, independent human review, owner acceptance and B2G-7.3 seal remain open.
+
 ## Session 336 — B2G-7.3 A18–A24 semantic oracle execution (2026-12-08)
 
 - Semantic predicate suite: `tests/b2g73/semantic-oracle-a18-a24.test.mjs`; 21/21 A18–A24 assertion IDs execute and pass.
