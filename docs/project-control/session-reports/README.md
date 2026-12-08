@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 337)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md](SESSION-2026-12-08-337-senior-B2G7-3-semantic-oracle-a25-a30.md) | Senior — A25–A30 semantic oracle completion | All 97/97 per-case predicates A01–A30 now PASS. Actions run 48019192596 succeeds on 8c945f41...; global invariant count discrepancy is documented (matrix list empty; governing contract §8 has ten validation targets), H3–H6 and independent review remain open. |
+
 ## New report — 2026-12-08 (Session 336)
 
 | Report | Agent / task | Summary |
