@@ -57,3 +57,16 @@ Complete route/component-level retry and input-preservation inventory against th
 ## 7. Publication addendum
 
 Created draft PR #21: https://github.com/eduapexia-hub/apexia/pull/21. It targets PR #20's B2G-8.3 branch as its base, preserving the intended stacked sequence. At PR creation, head SHA was 07618a8e433681dc03538ed06fee51d6cb6b9347; PR #21 is OPEN / DRAFT / UNMERGED. GitHub reported mergeable=false at creation, which is not treated as a defect or a merge request because the base PR #20 remains open. The PR contains the B2G-8.4 contract, Session 355 report and project-control synchronization only. No application code changed.
+
+
+## 8. Focused shared-component failure/retry audit addendum
+
+Inspected LiveBoard, DbPublic, LiveStrips, LearnJourney, BlueprintInspector and OnboardingWizard at the exact branch source. Findings and blob SHAs are recorded in the B2G-8.4 UX contract §8. Important risks:
+- LiveBoard uses a 60-second sessionStorage entry (not SW Cache Storage); when live DB/feed requests fail it sets dbItems=[] and still merges SYSTEM_ITEMS. The UI must distinguish static/system fallback from fresh live feed data.
+- DbPublic and LiveStrips silently swallow several database read errors and render nothing, conflating unavailable with genuinely empty/no published content.
+- LearnJourney surfaces a role=status error and preserves device-local progress, but has no retry button.
+- BlueprintInspector shows loading/error but no retry.
+- OnboardingWizard treats remote profile sync as best-effort while local profile is retained; future UX must distinguish local save from remote sync.
+- PushSetup network failures are separate from page connectivity and must not imply subscription success.
+
+This is a focused shared-component pass, not exhaustive route-level coverage. It improves the 8.4 contract/test matrix; implementation and exact route inventory remain open.
