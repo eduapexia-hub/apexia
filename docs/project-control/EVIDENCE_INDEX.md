@@ -1,3 +1,11 @@
+## Session 372 final exact-head evidence
+
+- [Actions run 48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`.
+- B2G-8.5 7/7; inherited B2G-8.4 network UX 28/28; AdminEditors 16/16; TypeScript PASS.
+- Production build PASS; Next.js compile PASS; static pages 1,300/1,300; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 PASS.
+- Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `e9480716c266ac2e28d5cb8820f2293e04702db7` differs by 11 docs-only commits; compare confirmed no application/test/workflow files changed.
+- Manual/device/browser/installability/accessibility/network/storage/push/no-JS checks remain NOT RUN. See Session 372 report.
+
 ## Session 372 — B2G-8.5 exact-head evidence (2026-12-09)
 
 - Exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`; branch `senior/b2g85-device-accessibility-validation-2026-12-09`; PR #25 OPEN/DRAFT/UNMERGED.
