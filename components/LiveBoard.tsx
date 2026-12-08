@@ -84,10 +84,17 @@ export function LiveCard({ it }: { it: LiveItem }) {
 
 export default function LiveBoard({ limit = 6, heading = true }: { limit?: number; heading?: boolean }) {
   const [dbItems, setDbItems] = useState<LiveItem[] | null>(null);
+  const [liveError, setLiveError] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
+  const [usingSessionSnapshot, setUsingSessionSnapshot] = useState(false);
+  const [retry, setRetry] = useState(0);
   useEffect(() => {
     let on = true;
     const cached = (() => { try { const c = sessionStorage.getItem("apexia-liveboard"); if (!c) return null; const j = JSON.parse(c); return Date.now() - j.t < 60000 ? (j.items as LiveItem[]) : null; } catch { return null; } })();
-    if (cached) { setDbItems(cached); return; }
+    if (cached && retry === 0) { setDbItems(cached); setUsingSessionSnapshot(true); return; }
+    setLiveError(false);
+    setRefreshing(true);
+    setUsingSessionSnapshot(false);
     Promise.all([
       dbPublished("notifications_posts", { order: "published_date", limit: 30 }),
       feedPublished(30),
@@ -111,11 +118,13 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
         })).filter((x) => x.title);
         const items = [...feedItems, ...(rows.map(fromDb).filter(Boolean) as LiveItem[])];
         setDbItems(items);
+        setLiveError(false);
         try { sessionStorage.setItem("apexia-liveboard", JSON.stringify({ t: Date.now(), items })); } catch {}
       })
-      .catch(() => { if (on) setDbItems([]); });
+      .catch(() => { if (on) { setDbItems([]); setLiveError(true); } })
+      .finally(() => { if (on) setRefreshing(false); });
     return () => { on = false; };
-  }, []);
+  }, [retry]);
 
   const items = useMemo(() => {
     const db = dbItems ?? [];
@@ -149,6 +158,9 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
           </div>
         </div>
       )}
+      {usingSessionSnapshot && <p className="mt-3 text-[.8rem] font-medium text-[var(--color-toffee)]" role="status">Showing a short-lived copy held in this tab&apos;s session only. It is not an offline-saved copy.</p>}
+      {liveError && <div className="mt-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFF7D6] p-3 text-[.85rem] font-medium" role="status" aria-live="polite"><p>The live feed could not be refreshed. The list below uses the system fallback and may not include the latest live updates.</p><button type="button" disabled={refreshing} onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-2 !min-h-[40px] !px-4 !text-[.82rem] disabled:opacity-50">{refreshing ? "Retrying…" : "Retry live updates"}</button></div>}
+      {refreshing && dbItems !== null && <p className="mt-2 text-[.8rem] font-medium" role="status" aria-live="polite">Refreshing live updates…</p>}
       {dbItems === null ? (
         <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3" aria-hidden>
           {[0, 1, 2].map((i) => <div key={i} className="h-44 animate-pulse rounded-[1.4rem] border border-[var(--color-champagne)] bg-[#FFF7D6]" />)}
