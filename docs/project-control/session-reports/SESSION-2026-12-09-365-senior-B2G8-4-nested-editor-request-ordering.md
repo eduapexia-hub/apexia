@@ -37,7 +37,7 @@ Added a focused regression contract in `tests/b2g84/admin-editors-safety.test.mj
 
 This is still a source-level lifecycle correction and source-contract test, not a rendered React interaction or real database fault-injection test. The following remain open:
 - Runtime request-order and cross-list error-state testing in a browser/component harness.
-- Separate chapter/lesson error-state isolation: the editor currently shares one load-error message across subject, chapter and lesson reads, so a successful sibling read may clear another list's error. The stale-response race is fixed, but this cross-list coupling remains a known residual.
+- Runtime delayed-response validation remains open. The source-level cross-list error-state coupling was corrected in the Session 365 follow-up: subject, chapter and lesson reads now own separate error states.
 - Durable resource-cleanup recovery beyond component state.
 - Native Bengali/Hindi copy/content review by qualified native-language reviewers.
 - Browser/service-worker offline/reconnect/multi-tab lifecycle validation.
@@ -71,7 +71,7 @@ The prior cross-list error coupling is therefore corrected at source, but runtim
 
 The shared LessonsEditor error-state coupling identified above has now been corrected at source. Subject, chapter and lesson requests each have independent error state; successful reads clear only the matching list's error; the retry banner presents all outstanding list errors; and the lesson empty-state depends only on the lesson request's error.
 
-The first validation attempt after this change, run #213 (`48140954188`), failed two older source-contract assertions because they still assumed a single shared load-error state. The new isolation assertion itself passed. The assertions were updated to reflect the three independent states. Corrected candidate code/test SHA: `0a82ec09719361ab84923d6c28d5f460b580704b`; Actions run #216 (`48141169333`) has network UX 28/28, AdminEditors 14/14 and TypeScript PASS; production build/repository assertions were still running at this addendum's preparation. Do not call the latest candidate fully validated until the final build step completes successfully.
+The first validation attempt after this change, run #213 (`48140954188`), failed two older source-contract assertions because they still assumed a single shared load-error state. The new isolation assertion itself passed. The assertions were updated to reflect the three independent states. Corrected candidate code/test SHA: `0a82ec09719361ab84923d6c28d5f460b580704b`; Actions run #216 (`48141169333`) completed SUCCESS: network UX 28/28, AdminEditors 14/14, TypeScript PASS, production build PASS, 1,300/1,300 static pages and repository assertions PASS.
 
 Updated exact files: `components/AdminEditors.tsx` and `tests/b2g84/admin-editors-safety.test.mjs`. Latest branch/PR head may be later because documentation commits follow the tested code SHA. PR #24 remains open/draft/unmerged.
 
