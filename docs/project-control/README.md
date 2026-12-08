@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 354 (2026-12-08)
+
+B2G-8.3 safety interlock/containment is **CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED** under Session 353. The offline-cache product is **NOT COMPLETE / NOT SEALED**; Cache Storage reads/writes remain disabled. PR #20 is OPEN/DRAFT/UNMERGED. Session 354 verified the current network-only worker and test-source presence, but did not rerun tests, build, Actions or browser/device validation. Cloudflare's successful deployment comment is branch-preview evidence only. Next workstream is B2G-8.4 offline/poor-network states and lifecycle UX, initially repository-only UX/state inventory and test design. See [Session 354](session-reports/SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md).
+
+B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Current checkpoint — Senior Session 348 (2026-12-08)
 
 B2G-8.3 remains **IN PROGRESS / NOT SEALED**. Session 348 inventoried 762 public files / 22,218,709 Git blob bytes and documented the same-origin trust limitation. No resource path or numeric budget is approved; worker remains network-only. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_AND_TRUST_ROOT_ASSESSMENT_SESSION348_2026-12-08.md` and Session 348 report. PR #20 OPEN/DRAFT/UNMERGED; 0 reviews; exact-head Cloudflare check IN_PROGRESS at retrieval. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
