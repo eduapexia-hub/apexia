@@ -138,14 +138,14 @@
         "syntheticOnly": true,
         "failClosedOnUnresolvedEvidence": true,
         "assertions": [
-          "sourceEvidenceLinks.count=4",
+          "cycle-targeted sourceEvidenceLinks.count=4",
           "each link has sourceRole and claimScope",
           "no downstream memo scheme/syllabus claim"
         ],
         "expectedCountsOrRelations": [
           {
             "assertionId": "A05-E01",
-            "requirement": "sourceEvidenceLinks.count=4"
+            "requirement": "cycle-targeted sourceEvidenceLinks.count=4"
           },
           {
             "assertionId": "A05-E02",
@@ -733,13 +733,13 @@
         "syntheticOnly": true,
         "failClosedOnUnresolvedEvidence": true,
         "assertions": [
-          "authorityRoleLinks.count=5",
+          "event issuer plus authorityRoleLinks.count=5 distinct role capacities",
           "roles distinct issuer/employer/conductor/appointing/publisher"
         ],
         "expectedCountsOrRelations": [
           {
             "assertionId": "A24-E01",
-            "requirement": "authorityRoleLinks.count=5"
+            "requirement": "event issuer plus authorityRoleLinks.count=5 distinct role capacities"
           },
           {
             "assertionId": "A24-E02",
