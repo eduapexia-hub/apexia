@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "ALL_PER_CASE_SEMANTIC_PREDICATES_EXECUTED",
+  "status": "ALL_PER_CASE_AND_GLOBAL_SEMANTIC_ASSERTIONS_EXECUTED",
   "syntheticOnly": true,
   "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json",
   "adapterPath": "tests/b2g73/evaluate-b2g73-fixture.mjs",
   "testPath": "tests/b2g73/evaluate-b2g73-fixture.test.mjs",
-  "explanation": "All 97 of 97 per-case oracle predicates A01-A30 are implemented and passed on exact commit 8c945f41022da0ad22ea70cdf356841a14386651. The globalInvariants array in this machine-readable matrix is empty; earlier handover text referred to 12 global invariants but their canonical definitions have not yet been located in the governing contract. Do not invent them. Resolve the source/document discrepancy before claiming invariant completion. H3-H6 and independent review remain open.",
+  "explanation": "All 97/97 per-case assertions A01-A30 and all 12/12 canonical global assertions are implemented and passed on exact commit c9d7b004427a924a86e64daedf4ace819e6225fb. H3-H6, structural validation/compatibility gates, independent human review and owner acceptance remain separate and outstanding; this is not a 7.3 seal.",
   "perCase": [
     {
       "fixtureId": "A01",
@@ -1419,11 +1419,168 @@
       ]
     }
   ],
-  "globalInvariants": [],
+  "globalInvariants": [
+    {
+      "invariantId": "GLOBAL-01",
+      "requirement": "input deep-equal before and after evaluation",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-02",
+      "requirement": "all references resolve except explicit expected negative diagnostics",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-03",
+      "requirement": "no event merge absent exact common originating-ad evidence",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-04",
+      "requirement": "cycle remains route-specific and has zero/one optional event",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-05",
+      "requirement": "source role/claim scope/span do not leak",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-06",
+      "requirement": "namespace equality never creates crosswalk",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-07",
+      "requirement": "official hierarchy requires explicit source-backed facts; editorial mappings create no official nodes",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-08",
+      "requirement": "variable-depth parentage source-explicit only",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-09",
+      "requirement": "contradictory/unavailable states remain distinct",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-10",
+      "requirement": "verified denominator includes only in-scope adjudicated evidence-backed cycles",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-11",
+      "requirement": "legacy Jobs projection remains unchanged",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    },
+    {
+      "invariantId": "GLOBAL-12",
+      "requirement": "two fixed-option runs yield byte-equivalent canonical JSON",
+      "coverage": "IMPLEMENTED_AND_EXECUTED",
+      "testRefs": [
+        "tests/b2g73/global-invariants.test.mjs"
+      ],
+      "runtimeStatus": "PASS",
+      "runtimeEvidence": {
+        "commit": "c9d7b004427a924a86e64daedf4ace819e6225fb",
+        "workflowRun": 48020178519
+      }
+    }
+  ],
   "totals": {
-    "caseCount": 30,
-    "assertionCount": 97,
-    "runtimeExecuted": 0,
-    "fullyImplemented": 0
+    "perCaseAssertions": 97,
+    "perCasePassed": 97,
+    "globalAssertions": 12,
+    "globalPassed": 12
   }
 }
