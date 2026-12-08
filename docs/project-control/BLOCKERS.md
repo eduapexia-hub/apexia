@@ -2102,3 +2102,15 @@ The prior HUMAN-INDEPENDENT-REVIEW blocker is closed **by owner-approved excepti
 The technical evidence and remaining qualifications are retained in Session 341 and D-B2G-026. Bounded compatibility coverage, limited legacy projection parity, synthetic-only scope and H6 pre-isolation checkout/image acquisition remain qualifications. No production adoption/schema/data/DB/consumer/deployment/merge or M5 acceptance follows from this closure.
 
 B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry gates must be recovered before work is selected. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED.
+
+
+## B2G-8.0 — Session 342 inventory blockers / open questions
+
+- Route/data sensitivity map incomplete: 37 app route/page entry files identified, but public-static, user-local/personalized, authentication/admin, network-dependent and unknown classes are not yet reconciled.
+- Service worker currently applies runtime network-first caching to all same-origin GETs except /api, /admin and /auth; explicit route allowlist and private/user-specific data boundaries are not established.
+- /login, /dashboard and /desk are not excluded by the worker path regex. This is a review requirement, not proof that sensitive server data is cached.
+- Freshness, max age, cache entry cap, eviction/quota recovery, status/content-type/cache-control validation and partial/corrupt cache recovery are not visible in inspected worker.
+- Update lifecycle uses skipWaiting and deletes old caches on activation; safe update/rollback and multi-tab behaviour unverified.
+- Install icons exist but actual PNG dimensions/maskable safe zone and browser/device installability are not verified.
+- Offline banner wording may overstate coverage; registration failure is silent and no explicit update UX is visible.
+- No runtime/browser/device/build tests were run. Keep B2G-8.0 open; do not implement before route classification and 8.1/8.2 contracts.
