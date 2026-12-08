@@ -1,3 +1,11 @@
+## B2G-7.3 — Session 337 per-case semantic oracle complete; invariant source discrepancy (2026-12-08)
+
+- **PER-CASE-ORACLE:** 97/97 assertions A01–A30 implemented and passed on exact SHA `8c945f41022da0ad22ea70cdf356841a14386651`; Actions run `48019192596` SUCCESS.
+- **GLOBAL-INVARIANTS-SOURCE:** prior Session 332 relay said 12 global invariants; canonical coverage matrix `globalInvariants` is empty; governing contract §8 enumerates ten validation targets. Exact source defining twelve invariants not located. Gate is UNRESOLVED / NOT VERIFIED. Do not invent definitions or claim PASS.
+- H3 namespace/provenance/hierarchy cross-case validation partial; H4 legacy parity not verified; H5 failure injection/rollback not implemented; H6 disposable-root/hash/cleanup/network isolation not verified.
+- Exact-current-HEAD independent human review and owner acceptance outstanding.
+- B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 deferred; B2G-8 gated.
+
 ## B2G-7.3 — Session 336 semantic oracle A18–A24 (2026-12-08)
 
 - **SEMANTIC-PREDICATES:** 76/97 per-case requirements (A01–A24) now have executable predicates and passed on exact SHA `d5e6212d83d7ff3bc28635f4c03469924ff07d06`; Actions run `48018764642` SUCCESS.
