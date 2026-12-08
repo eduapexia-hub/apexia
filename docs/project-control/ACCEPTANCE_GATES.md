@@ -2295,3 +2295,8 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED.
 | Android/browser installability, screen reader, keyboard, zoom/reflow, network/storage/push/no-JS | NOT RUN | Session 356 manual matrix still required |
 
 **B2G-8.5 remains IN PROGRESS / NOT SEALED.** See Session 372 report.
+
+
+### Session 372 final automated result
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Eleven subsequent PR-head commits are documentation-only. Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. Manual Android/browser/installability, rendered a11y/contrast/zoom, network/storage and lifecycle checks remain NOT RUN. Automated gate PASS; B2G-8.5 overall remains IN PROGRESS / NOT SEALED.
