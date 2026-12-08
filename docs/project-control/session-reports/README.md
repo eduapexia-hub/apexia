@@ -1,3 +1,10 @@
+## New report — 2026-12-08 (Session 327)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-327-senior-B2G7-3-initial-adapter-and-harness-implementation.md](SESSION-2026-12-08-327-senior-B2G7-3-initial-adapter-and-harness-implementation.md) | Senior — owner-approved isolated adapter and initial harness | Adds a test-only pure reference adapter and initial Node test suite. Source inspection PASSes limited purity/preservation checks; full semantic execution, 97 assertion predicates, H3–H6, runtime/parity/rollback and OS-level network isolation remain NOT RUN/NOT VERIFIED. B2G-7.3 remains unsealed. |
+
+
 ## New report — 2026-12-08 (Session 326)
 
 | Report | Agent / task | Summary |
