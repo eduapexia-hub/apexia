@@ -2145,3 +2145,16 @@ Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-0
 | Native Bengali/Hindi review | OPEN | Content/terminology review still required |
 
 Overall B2G-8.4 remains IN PROGRESS / NOT SEALED. Source-contract passes do not replace runtime/manual acceptance.
+
+## Session 365 — nested editor request ordering (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Subject change invalidates prior chapter-list request | PASS — SOURCE IMPLEMENTATION / TEST PENDING | Both nested effects now use cleanup-scoped active guards; source-contract regression added; candidate `e0d99096b1d2f0b861901f234b304a2c5767f117`; run #194 `48139885920` pending at report creation |
+| Chapter change invalidates prior lesson-list request | PASS — SOURCE IMPLEMENTATION / TEST PENDING | Same cleanup guard; old lesson rows cleared while new chapter loads |
+| Cross-list error isolation | OPEN | Shared LessonsEditor loadError can still be cleared by a successful sibling read |
+| Delayed-response component/browser test | NOT RUN | Source regex checks are not rendered interaction or real API fault injection |
+| Native Bengali/Hindi review | OPEN | Qualified native-language reviewers/evidence not yet available |
+
+B2G-8.4 remains IN PROGRESS / NOT SEALED; do not treat source guards as runtime acceptance.
+
