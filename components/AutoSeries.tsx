@@ -34,7 +34,7 @@ export function useShardPool(subjects: string[] | "__full__" | null) {
   const [retry, setRetry] = useState(0);
   const key = subjects === "__full__" ? "__full__" : subjects ? subjects.join("|") : "";
   useEffect(() => {
-    if (!subjects) { setPool(null); setError(false); setLoading(false); return; }
+    if (!subjects) { setPool(null); setError(false); setLoading(false); setSupplementError(false); return; }
     let active = true;
     setPool(null);
     setError(false);
