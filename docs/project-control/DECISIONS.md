@@ -1,3 +1,13 @@
+## D-B2G-027 — Owner acceptance of B2G-8.3 qualified safety disposition (2026-12-08)
+
+- **Authority:** Explicit owner acceptance in Session 353 of the Session 352 recommendation.
+- **Decision:** B2G-8.3 safety interlock/containment is **CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED**. B2G-8.3 offline-cache product delivery remains **NOT COMPLETE** and the overall offline-cache feature milestone remains **NOT SEALED / NOT ACCEPTED**.
+- **Boundary:** Keep Cache Storage reads/writes disabled. No resource is admitted; no offline availability claim is allowed. This is acceptance of safe containment, not acceptance of delivered offline caching.
+- **Carry-forward:** Trusted manifest authenticity/key custody, release-wide manifest/snapshot binding, semantic resource allowlist and validators, measured transfer/device budgets, staged commit/active pointer/quota recovery/rollback, browser/Android offline/update/multi-tab validation, full build/regression/CI, accessibility/performance and independent review remain open/not performed as documented.
+- **Next:** B2G-8.4 offline/poor-network states and lifecycle UX, beginning with repository-only UX inventory, state/copy/accessibility contract and test design. Cache-enabling work requires separate scope/security approval.
+- **Unchanged:** PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; $0/no-billing boundary preserved.
+- **Evidence:** Session 352 assessment and Session 353 owner-acceptance report.
+
 ## D-B2G-026 — Owner acceptance of B2G-7.2 qualified seal and B2G-7.3 start (2026-12-07)
 
 - **Authority:** Explicit owner approval in this conversation: seal B2G-7.2 with the six stated qualifications, accept the independent-review exception for this sub-milestone only, and proceed to B2G-7.3.
