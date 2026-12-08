@@ -344,10 +344,29 @@ function QuestionsEditor() {
 /* ============ TESTS ============ */
 function TestsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]); const [qs, setQs] = useState<DbRow[]>([]); const [linked, setLinked] = useState<Set<string>>(new Set());
-  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [linkedLoadError, setLinkedLoadError] = useState(""); const [loaded, setLoaded] = useState(false);
+  const linkedRequestRef = useRef(0);
   const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("tests", { order: "created_at" }), dbList("exams", { order: "name_en" }), dbList("questions", { eq: ["status", "published"], limit: 500 })]); const errors = [a, b, c].filter((r) => !r.ok).map((r) => r.error ?? "database request failed"); setLoadError(errors.length ? `Could not load test editor lists: ${errors.join("; ")}` : ""); if (a.ok) setRows(a.data ?? []); if (b.ok) setExamsDb(b.data ?? []); if (c.ok) setQs(c.data ?? []); setLoaded(true); }, []);
+  const loadLinked = useCallback(async (testId: string) => {
+    const requestId = ++linkedRequestRef.current;
+    const sb = getSupabase();
+    if (!sb) { setLinkedLoadError("Could not load attached questions: database unavailable."); return; }
+    try {
+      const { data, error } = await sb.from("test_questions").select("question_id").eq("test_id", testId);
+      if (requestId !== linkedRequestRef.current) return;
+      if (error) { setLinkedLoadError(`Could not load attached questions: ${error.message}`); return; }
+      setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id))));
+      setLinkedLoadError("");
+    } catch (error) {
+      if (requestId === linkedRequestRef.current) setLinkedLoadError(`Could not load attached questions: ${error instanceof Error ? error.message : "request failed"}`);
+    }
+  }, []);
   useEffect(() => { void load(); }, [load]);
-  useEffect(() => { if (!id) { setLinked(new Set()); return; } const sb = getSupabase(); if (!sb) return; void sb.from("test_questions").select("question_id").eq("test_id", id).then(({ data, error }) => { if (error) { setLoadError(`Could not load attached questions: ${error.message}`); return; } setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id)))); setLoadError(""); }, (error: unknown) => setLoadError(`Could not load attached questions: ${error instanceof Error ? error.message : "request failed"}`)); }, [id]);
+  useEffect(() => {
+    if (!id) { linkedRequestRef.current++; setLinked(new Set()); setLinkedLoadError(""); return; }
+    void loadLinked(id);
+    return () => { linkedRequestRef.current++; };
+  }, [id, loadLinked]);
   const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), exam_id: String(r.exam_id ?? ""), minutes: String(r.minutes ?? 20), negative: String(r.negative ?? 0.25), is_free: r.is_free === false ? "no" : "yes", status: String(r.status ?? "draft") }); };
   const saveAction = useActionLock();
   const save = async () => {
@@ -406,7 +425,7 @@ function TestsEditor() {
   return (
     <div className="card-gold mt-5 p-6">
       <ListHead title="🏆 Mock Tests (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); }} />
-      <LoadRetry message={loadError} onRetry={() => void load()} />
+      <LoadRetry message={[loadError, linkedLoadError].filter(Boolean).join(" ")} onRetry={() => { void load(); if (id) void loadLinked(id); }} />
       <div className="mt-3 space-y-1.5 max-h-[240px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${String(r.minutes)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("tests", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
       <EmptyNotice empty={loaded && rows.length === 0 && !loadError} label="tests" />
       <div className="mt-5 grid gap-3 md:grid-cols-2">
