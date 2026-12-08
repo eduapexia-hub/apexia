@@ -116,7 +116,7 @@
       "assertions": [
         {
           "assertionId": "A05-E01",
-          "requirement": "sourceEvidenceLinks.count=4",
+          "requirement": "cycle-targeted sourceEvidenceLinks.count=4",
           "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
           "testRefs": [],
           "runtimeStatus": "NOT_RUN"
@@ -653,7 +653,7 @@
       "assertions": [
         {
           "assertionId": "A24-E01",
-          "requirement": "authorityRoleLinks.count=5",
+          "requirement": "event issuer plus authorityRoleLinks.count=5 distinct role capacities",
           "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
           "testRefs": [],
           "runtimeStatus": "NOT_RUN"
