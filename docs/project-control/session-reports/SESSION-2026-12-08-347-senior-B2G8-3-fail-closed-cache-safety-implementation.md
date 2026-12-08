@@ -104,3 +104,12 @@ B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 rema
 - Exact-head Actions/CI execution was not initiated. No Actions result is claimed.
 - Source files, test file, B2G-8.3 implementation record and project-control/session archive updates were published through GitHub and are subject to final fetch-back verification.
 - No full build, browser/device/offline, accessibility/performance, database/Supabase, auth/RLS, secret, deployment or billing action occurred.
+
+
+### Runtime environment closeout
+
+- Node runtime: `v22.16.0`.
+- Execution workspace: isolated temporary local workspace containing the exact fetched-back worker and test source blobs listed in §5; no package installation or full repository checkout.
+- Command actually executed: `node --test tests/b2g83/service-worker-safety.test.mjs`.
+- Result: 5/5 PASS, 0 fail, 0 skipped.
+- Final pre-amendment branch head: `7fe9a16d26829658ee1d45e3cabedcb66fd7570c`; this report amendment is the final Session 347 closeout commit.
