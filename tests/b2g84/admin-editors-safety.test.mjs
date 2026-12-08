@@ -1,0 +1,77 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const editors = readFileSync("components/AdminEditors.tsx", "utf8");
+const bridge = readFileSync("lib/bridge.ts", "utf8");
+
+test("editor action lock sets its synchronous ref before awaiting the operation", () => {
+  const start = editors.indexOf("function useActionLock()");
+  const end = editors.indexOf("\nfunction RowItem", start);
+  assert.notEqual(start, -1);
+  const hook = editors.slice(start, end);
+  assert.match(hook, /if \(lock\.current\) return/);
+  assert.match(hook, /lock\.current = true;[\s\S]*?await action\(\)/);
+  assert.match(hook, /finally \{ lock\.current = false; setBusy\(false\); \}/);
+});
+
+test("all seven editor save operations are wired through guarded actions", () => {
+  assert.equal((editors.match(/const saveAction = useActionLock\(\);/g) ?? []).length, 7);
+  assert.equal((editors.match(/onClick=\{\(\) => void saveAction\.run\(save\)\}/g) ?? []).length, 7);
+});
+
+test("row deletion is guarded and disabled while pending", () => {
+  assert.match(editors, /const deleteAction = useActionLock\(\);/);
+  assert.match(editors, /deleteAction\.run\(onDel\)/);
+  assert.match(editors, /onClick=\{handleDelete\} disabled=\{deleteAction\.busy\}/);
+});
+
+test("nested subject and chapter creation have independent guards", () => {
+  assert.match(editors, /const addSubjectAction = useActionLock\(\);/);
+  assert.match(editors, /const addChapterAction = useActionLock\(\);/);
+  assert.match(editors, /addSubjectAction\.run\(addSubject\)/);
+  assert.match(editors, /addChapterAction\.run\(addChapter\)/);
+});
+
+test("partial CSV imports retain only failed rows for safe retry", () => {
+  assert.match(editors, /const failedRows: string\[\]\[\] = \[\]/);
+  assert.match(editors, /failedRows\.push\(c\)/);
+  assert.match(editors, /setCsv\(\[parsed\[0\], \.\.\.failedRows\]/);
+  assert.match(editors, /Successful rows were removed from the retry payload/);
+  assert.match(editors, /else \{\s*setCsv\(""/);
+  assert.match(editors, /importAction\.run\(bulkImport\)/);
+});
+
+test("bulk generation is guarded and compensates a failed question-link write", () => {
+  assert.match(editors, /generateAction\.run\(bulkGenerate\)/);
+  assert.match(editors, /const cleanup = await sb\.from\("tests"\)\.delete\(\)\.eq\("id", testId\)/);
+  assert.match(editors, /Cleanup failed for test IDs/);
+  assert.match(editors, /Published question bank unavailable/);
+});
+
+test("question attach/detach operations are serialised and disabled while pending", () => {
+  assert.match(editors, /const toggleAction = useActionLock\(\)/);
+  assert.match(editors, /await toggleAction\.run\(async \(\) =>/);
+  assert.match(editors, /disabled=\{toggleAction\.busy\}/);
+});
+
+test("storage cleanup failures are returned rather than swallowed", () => {
+  assert.match(bridge, /export async function deleteResourceFile\(path: string\): Promise<BridgeResult<null>>/);
+  assert.match(bridge, /if \(error\) return \{ ok: false, error: error\.message \}/);
+  assert.match(bridge, /return \{ ok: true, data: null \}/);
+});
+
+test("resource upload cleanup has an explicit retry path", () => {
+  assert.match(editors, /const cleanupPath = useState<string \| null>\(null\)/);
+  assert.match(editors, /const cleanup = await deleteResourceFile\(up\.data\.path\)/);
+  assert.match(editors, /Retry file cleanup/);
+  assert.match(editors, /cleanupAction\.run\(async/);
+});
+
+test("resource deletion checks storage cleanup before deleting its database row", () => {
+  const start = editors.indexOf('title={String(r.title)}');
+  const end = editors.indexOf("</RowItem>", start);
+  const row = editors.slice(start, end);
+  assert.ok(row.indexOf("await deleteResourceFile") >= 0);
+  assert.ok(row.indexOf("await dbDelete(\"resources\"") > row.indexOf("await deleteResourceFile"));
+});
