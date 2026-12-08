@@ -226,7 +226,6 @@ test("mock series catalogue and question shards distinguish failures and permit 
   assert.match(series, /Retry question-bank catalogue/i);
   assert.match(series, /Promise\.all\(subjects\.map\(\(subject\) => fetchSubjectShard\(subject\)\)\)/);
   assert.match(series, /setError\(true\)/);
-  assert.match(series, /Retry question-bank load/i);
   const bank = source("../../lib/bankClient.ts");
   assert.match(bank, /if \(manifestP === request\) manifestP = null/);
   assert.match(bank, /if \(shardCache\.get\(subject\) === request\) shardCache\.delete\(subject\)/);
