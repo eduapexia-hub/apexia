@@ -2203,3 +2203,23 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED; do not treat source guards as runtime 
 
 B2G-8.4 remains IN PROGRESS / NOT SEALED.
 
+
+
+## Session 368 — B2G-8.4 exact-candidate validation and residual acceptance (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Session 367 attached-question request-order source fix | PASS — SOURCE IMPLEMENTATION | Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; independent linked-question error; request generation; selection/unmount invalidation |
+| Candidate `40dfb69d` exact Actions | FAIL — TEST ASSERTION | Run `48148736606`: npm ci PASS; network UX 28/28 PASS; AdminEditors 15/16. One count assertion expected six direct single-error LoadRetry controls but TestsEditor combines its two errors in one control. TypeScript/build skipped. |
+| Corrected assertion | SOURCE CORRECTION FETCH-BACK PASS | Commit `01f08e10163d6c091c28f5fbb013c69b410d182b`; direct control count 5; existing combined TestsEditor error assertion retained; blob `ef3ea9fc7ccd38401af6611825d379352529d28a` |
+| Corrected candidate exact Actions | PENDING | No exact-head run returned at Session 368 close. Must verify focused tests, TypeScript, production build and repository assertions at exact correction SHA. |
+| Rendered React delayed-response behavior | NOT RUN | No component/browser harness execution or manual interaction evidence |
+| Non-production API failure/retry injection | NOT RUN | No controlled backend fault injection |
+| Durable storage orphan recovery | OPEN / NOT IMPLEMENTED | Current retry is component-local; durable queue/record would require separate reviewed design and any schema/RLS approval |
+| Native Bengali/Hindi review | OPEN | Qualified native reviewers not evidenced |
+| Offline/reconnect and service-worker lifecycle | NOT RUN | Browser/runtime evidence absent |
+| B2G-8.5 device/installability/accessibility | NOT RUN | Android/browser, keyboard, screen reader, contrast, 200% zoom/reflow and reduced motion remain downstream |
+| B2G-8.6 performance/regression | NOT RUN | Performance and regression evidence absent |
+| Dependency audit | OPEN | Prior npm audit: 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** PR #24 OPEN/DRAFT/UNMERGED. Do not advance the 8.5 acceptance gate or infer 8.4 completion from source-contract checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 368 report.
