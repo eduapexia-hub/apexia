@@ -151,6 +151,6 @@ test("attached-question reads are isolated from list errors and stale test selec
   assert.ok(tests.includes("if (requestId !== linkedRequestRef.current) return"));
   assert.ok(tests.includes("return () => { linkedRequestRef.current++; };"));
   assert.ok(tests.includes("setLinkedLoadError(`Could not load attached questions:"));
-  assert.ok(tests.includes("message={[loadError, linkedLoadError].filter(Boolean).join(\" \"}"));
+  assert.ok(tests.includes("message={[loadError, linkedLoadError].filter(Boolean).join(\" \")}"));
   assert.ok(tests.includes("if (id) void loadLinked(id)"));
 });
