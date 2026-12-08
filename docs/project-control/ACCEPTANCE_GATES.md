@@ -2223,3 +2223,25 @@ B2G-8.4 remains IN PROGRESS / NOT SEALED.
 | Dependency audit | OPEN | Prior npm audit: 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades |
 
 **Overall B2G-8.4: IN PROGRESS / NOT SEALED.** PR #24 OPEN/DRAFT/UNMERGED. Do not advance the 8.5 acceptance gate or infer 8.4 completion from source-contract checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 368 report.
+
+
+## Session 369 — B2G-8.4 qualified seal and 8.5 release (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| B2G-8.4 source UX and AdminEditors remediation | ACCEPTED — QUALIFIED SEAL | Owner instruction to seal 8.4; D-B2G-028; exact SHA `0da1fcec95907fe0451d845418fc079e70007aa2` |
+| Exact-candidate focused suites | PASS | Actions run `48151872322`: network UX 28/28; AdminEditors 16/16 |
+| TypeScript / production build | PASS | Same exact-head run; `npx tsc --noEmit` and `npm run build` succeeded |
+| Static generation / repository assertions | PASS | 1,300/1,300 pages; R18, gallery, editable reasoning export assertions pass |
+| B2G-1 snapshot manifest | PASS WITH QUALIFICATION | 10/10 exact committed Git blob hashes; atomicity remains `NOT_PROVEN_NON_ATOMIC` |
+| Rendered React/browser delayed-response tests | NOT RUN — CARRY FORWARD | No component/browser runtime harness evidence |
+| Non-production API failure/retry/upload/delete injection | NOT RUN — CARRY FORWARD | No controlled backend fault injection |
+| Durable orphan-storage recovery | OPEN — CARRY FORWARD | Retry is component-local, not durable across reload/page abandonment |
+| Native Bengali/Hindi review | OPEN — CARRY FORWARD | Native content/terminology review not evidenced |
+| Offline/reconnect/service-worker update lifecycle | NOT RUN — CARRY FORWARD | Browser lifecycle evidence absent |
+| B2G-8.5 device/installability/accessibility | NEXT WORKSTREAM — NOT RUN | Android/browser install, keyboard, screen reader, contrast, 200% zoom/reflow, reduced-motion and physical-device matrix |
+| B2G-8.6 performance/integrity/regression | NEXT WORKSTREAM — NOT RUN | No performance/regression acceptance evidence |
+| Dependency audit | OPEN — CARRY FORWARD | Prior npm audit: 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrades |
+| Independent second-person review | NOT PERFORMED | No independent human reviewer; owner accepted qualified disposition |
+
+**B2G-8.4: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. B2G-8.5: RELEASED TO PROCEED; NOT SEALED. B2G-8 overall: IN PROGRESS / NOT SEALED.** PR #24 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See D-B2G-028 and Session 369 report.
