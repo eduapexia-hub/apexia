@@ -1,3 +1,12 @@
+## Session 372 — B2G-8.5 exact-head evidence (2026-12-09)
+
+- Exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`; branch `senior/b2g85-device-accessibility-validation-2026-12-09`; PR #25 OPEN/DRAFT/UNMERGED.
+- Workflow `.github/workflows/b2g85-installability.yml` active; run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333).
+- Exact-run steps PASS at checkpoint: locked npm ci; seven B2G-8.5 source assertions; inherited B2G-8.4 network UX and AdminEditors suites; TypeScript. Production build/repository assertions still IN PROGRESS; final conclusion pending.
+- Install button foreground `#654000`; calculated contrast ≈5.12:1 on `#FFB300`; old `#6D4C00` was ≈4.36:1. Browser-rendered contrast NOT RUN.
+- Source blob `components/PwaSetup.tsx`: `4320ba5631537996a847f00533da8191e28a1eba`; test blob `tests/b2g85/installability-accessibility-source.test.mjs`: `0c546baabefb4909efad61824dba730dbdcf7460`.
+- Full manual/device/browser/installability/accessibility/network/storage/push/no-JS matrix remains NOT RUN. See Session 372 report.
+ 
 ## Session 361 — B2G-8.4 exact-head evidence
 
 - Exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
