@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 333)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md](SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md) | Senior — oracle/fixture reconciliation and CI guard | Clarifies A05 cycle-scoped link count and A24 issuer-plus-four-role count without weakening requirements; adds two guards; isolated Actions run 48014535889 succeeds on 5335adb. The 97 semantic predicates and H3–H6 remain open. |
+
 ## New report — 2026-12-08 (Session 332)
 
 | Report | Agent / task | Summary |
