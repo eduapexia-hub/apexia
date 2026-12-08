@@ -2329,3 +2329,13 @@ B2G-8.5 remains IN PROGRESS / NOT SEALED. Execute the exact Session 356 checklis
 - **Install lifecycle NOT RUN:** install UI/standalone launch/icon safe area/update/reinstall, offline/reconnect/API failure, storage pressure, push/deep-link and no-JS matrix remains open.
 - Source remediation committed: wrapping/constrained install panel, safe-area bottom offset, 44px touch targets and labelled dismiss/group. These changes do not close manual acceptance.
 - Owner/device access is the only likely external prerequisite for physical tests; continue source/CI work meanwhile. B2G-8.5 remains IN PROGRESS / NOT SEALED.
+
+
+## B2G-8.5 — Session 372 exact-head CI and remaining manual gates
+
+- **AUTOMATED-BUILD — IN PROGRESS AT CHECKPOINT:** run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333), exact SHA `7a57d672c09c653b485a71c394f6ea0590855c56`. npm ci, seven B2G-8.5 source checks, inherited 8.4 network UX/AdminEditors suites and TypeScript completed successfully; production build/repository assertions still running.
+- **CONTRAST — SOURCE CORRECTION PRESENT:** Install button foreground changed to `#654000`; calculated ratio against `#FFB300` is ≈5.12:1. Browser-rendered computed contrast remains NOT RUN.
+- **DEVICE-AND-RENDERED-A11Y — OPEN / NOT RUN:** physical Android/browser install, standalone launch, icon safe area, portrait/landscape, enlarged text/200% zoom, keyboard/focus, TalkBack/desktop screen reader and rendered contrast.
+- **NETWORK-AND-LIFECYCLE — OPEN / NOT RUN:** airplane mode, origin/API failure while online, reconnect/retry/input preservation, storage pressure/clear-data/reinstall, push/deep-link, no-JS and service-worker update/multi-tab lifecycle.
+
+B2G-8.5 remains IN PROGRESS / NOT SEALED. Keep all manual items NOT RUN until reproducible evidence is recorded.
