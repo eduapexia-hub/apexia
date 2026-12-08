@@ -1,0 +1,61 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { evaluateB2G73Fixture } from "./evaluate-b2g73-fixture.mjs";
+
+const fixturePath = new URL("../../docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json", import.meta.url);
+const oraclePath = new URL("../../docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json", import.meta.url);
+const fixtures = JSON.parse(await readFile(fixturePath, "utf8"));
+const oracle = JSON.parse(await readFile(oraclePath, "utf8"));
+
+test("pinned test inputs are synthetic-only, 30 unique A01-A30 cases and oracle assertions", () => {
+  assert.equal(fixtures.syntheticOnly, true);
+  assert.equal(fixtures.fixtures.length, 30);
+  assert.deepEqual(fixtures.fixtures.map(x => x.id), Array.from({length:30}, (_,i)=>"A"+String(i+1).padStart(2,"0")));
+  assert.equal(oracle.syntheticOnly, true);
+  assert.equal(oracle.cases.length, 30);
+  assert.equal(new Set(oracle.cases.flatMap(x=>x.expected.expectedCountsOrRelations.map(a=>a.assertionId))).size,
+    oracle.cases.reduce((n,x)=>n+x.expected.expectedCountsOrRelations.length,0));
+});
+
+test("all cases evaluate without throwing, retain route-specific cycles, and are deterministic", () => {
+  for (const fixture of fixtures.fixtures) {
+    const before = JSON.stringify(fixture.input);
+    const first = evaluateB2G73Fixture(fixture.input);
+    const second = evaluateB2G73Fixture(fixture.input);
+    assert.equal(JSON.stringify(fixture.input), before, fixture.id+" input mutated");
+    assert.deepEqual(first, second, fixture.id+" nondeterministic");
+    assert.equal(first.contractVersion, "b2g73-test-result/0");
+    assert.deepEqual(first.cycles.map(x=>x.id), fixture.input.cycles.map(x=>x.id), fixture.id+" cycle identity/order changed");
+    assert.deepEqual(first.events.map(x=>x.id), fixture.input.events.map(x=>x.id), fixture.id+" event identity/order changed");
+    assert.deepEqual(first.namespaceCrosswalks, [], fixture.id+" inferred crosswalk");
+    assert.deepEqual(first.legacyProjection.familyRows, fixture.input.legacyFamilyRows, fixture.id+" legacy rows changed");
+    assert.deepEqual(first.legacyProjection.legacyRelations, fixture.input.legacyRelations, fixture.id+" legacy relations changed");
+  }
+});
+
+test("unresolved route/cycle candidates are excluded from verified denominator", () => {
+  const input = { routes: [], cycles: [{id:"cy-1",routeId:"missing-route",identityStatus:"VERIFIED"}], events:[] };
+  const output = evaluateB2G73Fixture(input);
+  assert.deepEqual(output.denominator.verifiedCycleIds, []);
+  assert.deepEqual(output.denominator.excludedCandidateIds, ["cy-1"]);
+  assert.ok(output.diagnostics.some(x=>x.code==="CYCLE_ROUTE_UNRESOLVED"));
+});
+
+test("namespace crosswalks are opt-in and explicitly supplied mappings are preserved", () => {
+  const input = { namespaceRecords:[{namespace:"jobs",id:"same"},{namespace:"life",id:"same"}] };
+  assert.deepEqual(evaluateB2G73Fixture(input).namespaceCrosswalks, []);
+  const mapping = [{sourceNamespace:"jobs",sourceId:"same",targetNamespace:"life",targetId:"same",mappingStatus:"REVIEW_REQUIRED"}];
+  assert.deepEqual(evaluateB2G73Fixture(input,{explicitNamespaceCrosswalks:mapping}).namespaceCrosswalks,mapping);
+});
+
+test("cyclic lineage fails closed", () => {
+  const output = evaluateB2G73Fixture({lineageEdges:[{fromId:"a",toId:"b"},{fromId:"b",toId:"a"}]});
+  assert.equal(output.outcome,"REJECTED");
+  assert.ok(output.diagnostics.some(x=>x.code==="LINEAGE_CYCLE" && x.severity==="ERROR"));
+});
+
+test("invalid input and unsupported policy reject deterministically", () => {
+  assert.equal(evaluateB2G73Fixture(null).outcome,"REJECTED");
+  assert.equal(evaluateB2G73Fixture({}, {policyVersion:"future/unsupported"}).outcome,"REJECTED");
+});
