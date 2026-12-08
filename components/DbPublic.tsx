@@ -233,15 +233,18 @@ export function DbExamExtras({ slug }: { slug: string }) {
 export function DbResources() {
   const [rows, setRows] = useState<ResourceRow[]>([]);
   const [loadError, setLoadError] = useState(false);
+  const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   useEffect(() => {
     let on = true;
     setLoadError(false);
-    fetchPublishedResources().then((items) => { if (on) setRows(items); }).catch(() => { if (on) setLoadError(true); });
+    setBusy(true);
+    fetchPublishedResources().then((items) => { if (on) setRows(items); }).catch(() => { if (on) setLoadError(true); }).finally(() => { if (on) setBusy(false); });
     return () => { on = false; };
   }, [retry]);
-  if (loadError) return <section className="card-gold mt-10 p-5" role="status" aria-live="polite"><h2 className="font-black text-[var(--color-cocoa)]">Owner-uploaded resources could not be reached.</h2><p className="mt-1 font-medium">A request failed. This does not mean there are no published files. Retry to check again.</p><button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry resources</button></section>;
-  if (!rows.length) return null;
+  if (loadError) return <section className="card-gold mt-10 p-5" role="status" aria-live="polite"><h2 className="font-black text-[var(--color-cocoa)]">Owner-uploaded resources could not be reached.</h2><p className="mt-1 font-medium">A request failed. This does not mean there are no published files. Retry to check again.</p><button type="button" disabled={busy} onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px] disabled:opacity-50">{busy ? "Retrying…" : "↻ Retry resources"}</button></section>;
+  if (!rows.length && !loadError && busy) return <p className="mt-10 text-[.85rem] font-medium" role="status" aria-live="polite">Loading owner-uploaded resources…</p>;
+  if (!rows.length && !loadError) return <p className="mt-10 text-[.82rem] font-medium text-[var(--color-toffee)]">No owner-uploaded resources are currently published.</p>;
   return (
     <section className="mt-10">
       <span className="chip">📥 From Your Apexia Desk · Owner Uploads</span>
