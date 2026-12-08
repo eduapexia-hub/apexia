@@ -31,6 +31,15 @@ test("all cases evaluate without throwing, retain route-specific cycles, and are
     assert.deepEqual(first.namespaceCrosswalks, [], fixture.id+" inferred crosswalk");
     assert.deepEqual(first.legacyProjection.familyRows, fixture.input.legacyFamilyRows, fixture.id+" legacy rows changed");
     assert.deepEqual(first.legacyProjection.legacyRelations, fixture.input.legacyRelations, fixture.id+" legacy relations changed");
+    assert.deepEqual(first.sourceArtifacts, fixture.input.sourceArtifacts, fixture.id+" source artifact identities changed");
+    assert.deepEqual(first.sourceVersions, fixture.input.sourceVersions, fixture.id+" source version identities changed");
+    assert.deepEqual(first.sourceLocators, fixture.input.sourceLocators, fixture.id+" source locator identities changed");
+    assert.deepEqual(first.evidenceSpans, fixture.input.evidenceSpans, fixture.id+" evidence span identities changed");
+    assert.deepEqual(first.sourceEvidenceLinks, fixture.input.sourceEvidenceLinks, fixture.id+" source evidence links changed");
+    assert.deepEqual(first.authorityRoleLinks, fixture.input.authorityRoleLinks, fixture.id+" authority-role links changed");
+    for (const key of ["schemeVersions","stages","papers","subjects","officialItems"]) {
+      assert.deepEqual(first.officialHierarchy[key], fixture.input[key], fixture.id+" "+key+" changed");
+    }
   }
 });
 
@@ -106,4 +115,21 @@ test("source evidence link span/version references are checked, not transferred"
   };
   const out=evaluateB2G73Fixture(input);
   assert.ok(out.diagnostics.some(x=>x.code==="LINK_SPAN_UNRESOLVED" && x.entityId==="link-v1"));
+});
+
+test("oracle assertion IDs are unique and fully inventoried without claiming execution", () => {
+  const ids=oracle.cases.flatMap(x=>x.expected.expectedCountsOrRelations.map(a=>a.assertionId));
+  assert.equal(ids.length,97);
+  assert.equal(new Set(ids).size,97);
+  assert.equal(oracle.cases.length,30);
+});
+
+test("all 30 synthetic fixtures retain their declared case identity and disposition", () => {
+  for(const fixture of fixtures.fixtures){
+    assert.equal(fixture.synthetic,true,fixture.id+" fixture not marked synthetic");
+    const oracleCase=oracle.cases.find(x=>x.id===fixture.id);
+    assert.ok(oracleCase,fixture.id+" missing oracle case");
+    assert.equal(oracleCase.expected.disposition,fixture.expectedDisposition,fixture.id+" disposition mismatch");
+    assert.equal(oracleCase.expected.syntheticOnly,true,fixture.id+" oracle not synthetic-only");
+  }
 });
