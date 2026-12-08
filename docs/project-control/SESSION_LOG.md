@@ -2456,3 +2456,8 @@ Published the device/installability/accessibility checklist and source-level pre
 
 - Found and corrected underlying `lib/livepool.ts` swallowed-error contract: `fetchDbExam` now throws request/client failures while returning null for successful no-row; `fetchDbTests` checks test, link and question query errors and propagates them. This makes route-level missing-vs-unavailable states truthful.
 - Added a ninth source-contract assertion for this error-propagation contract. No test execution yet.
+
+
+## Senior Session 358 — B2G-8.4 remaining request-state and recovery audit (2026-12-08)
+
+Read Library ApexJobMasterGPT.md and live PR #23 relay/control records; verified branch and exact head `61901c3f4fbc3c1142cd8a2e7df59560c4bf342f`. PR #23 OPEN/DRAFT/UNMERGED, 28 commits/16 files. Cloudflare comment for exact SHA reported build in progress, not pass; combined status and Actions runs empty. Source-audited PwaSetup, practice, daily quiz, DbPublic, live exam/test, syllabus prototype, BlueprintInspector and livepool. Found remaining silent-failure cases in DbLearnLibrary, DbPyqList, LiveStrips, DbCurrentAffairs and shared livepool helper contracts; flagged static-test brittleness, date-boundary, focus/busy/accessibility and aggregate-consumer gaps. Published Session 358 report. Nine tests remain NOT RUN; no build/typecheck/browser/device/Actions/deployment. No app code changed this session. B2G-8.4 IN PROGRESS/NOT VALIDATED/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: strengthen tests, implement bounded live-section error/retry without losing existing data/input, then exact-head runtime validation.
