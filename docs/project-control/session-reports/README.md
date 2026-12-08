@@ -1,3 +1,10 @@
+## New report — 2026-12-08 (Session 328)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-328-senior-B2G7-3-adapter-provenance-hardening-and-regression-tests.md](SESSION-2026-12-08-328-senior-B2G7-3-adapter-provenance-hardening-and-regression-tests.md) | Senior — adapter provenance hardening and A18/A27/A29 regression tests | Adds source identity/reference checks, byte-identity reconciliation candidate while preserving versions/locators, custody-only version isolation and cyclic-lineage tests. Source/test inspection only; tests not run, oracle coverage/H4–H6 incomplete, B2G-7.3 unsealed. |
+
+
 ## New report — 2026-12-08 (Session 327)
 
 | Report | Agent / task | Summary |
