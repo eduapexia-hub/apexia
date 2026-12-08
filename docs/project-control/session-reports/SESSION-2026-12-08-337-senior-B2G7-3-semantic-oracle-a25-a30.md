@@ -34,11 +34,9 @@
 - The coverage matrix now marks each of the 97 assertion IDs PASS with test file and exact SHA/workflow evidence.
 - This is per-case semantic predicate completion only. It is not a B2G-7.3 seal and does not establish H3–H6 or independent review.
 
-## 5. Global-invariant source discrepancy — must resolve
+## 5. Global-invariant source reconciliation (resolved in Session 338)
 
-Earlier Session 332 handover text stated that 12 global invariants remained to be implemented. On direct inspection of the canonical machine-readable coverage matrix at this branch, its `globalInvariants` array is **empty**. The governing canonical hierarchy/normalization contract lists ten numbered validation requirements in §8, not a separate list of twelve global invariants.
-
-No canonical list of twelve invariant IDs/definitions was found in the inspected oracle, matrix or governing contract during this session. Do not invent twelve requirements or mark them complete. Before sealing, retrieve the exact source/report that defines the claimed 12 invariants, reconcile it against the machine oracle and the ten §8 validation targets, and update the authoritative matrix with traceable definitions. Until then this gate is **UNRESOLVED / NOT VERIFIED**, not PASS.
+Session 337 initially inspected the coverage matrix's empty `globalInvariants` field but did not inspect the machine-readable oracle's separate `globalAssertions` field. Session 338 recovered Session 326, which explicitly defined 12 global assertions from Session 320's semantic contract. The canonical source is `docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json`, property `globalAssertions`; the 12 definitions are now executed in `tests/b2g73/global-invariants.test.mjs` and recorded in the coverage matrix. The earlier discrepancy is resolved; see Session 338 report. The ten §8 validation targets remain a separate design-contract checklist and are not substituted for the 12 global assertions.
 
 ## 6. Remaining acceptance gates
 
