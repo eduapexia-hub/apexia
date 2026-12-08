@@ -1,3 +1,10 @@
+## B2G-7.3 — Session 331 fixture/oracle integrity test expansion (2026-12-08)
+
+- **TEST-SUITE:** expanded to 12 authored Node test cases, including preservation of source/version/locator/span/evidence/role/hierarchy/legacy records across all 30 fixture inputs and unique/complete 97 oracle assertion IDs.
+- **SEMANTIC-ORACLE:** these integrity checks do not implement expected transformations; fully implemented semantic oracle assertions remain 0; A18/A27/A29 are partial targeted tests only.
+- **RUNTIME:** no Node/Actions run yet; latest code commit `578d877231a54ea6882961d01bc6ed709845ac65` has no returned push workflow run.
+- H4 parity, H5/H6 failure rollback, temp-root/hash/cleanup and hard network isolation remain NOT VERIFIED. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — Session 330 oracle coverage inventory (2026-12-08)
 
 - **ASSERTION-MATRIX:** added `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json` mapping 30 cases / 97 per-case assertion requirements to current test status.
