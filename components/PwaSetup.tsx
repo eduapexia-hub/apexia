@@ -1,8 +1,9 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 /* Step 212 PWA: registers the service worker, shows a golden install pill
-   (Android beforeinstallprompt) and a warm offline notice. No black, no blue. */
+   and a warm offline notice. The worker remains network-only; no offline
+   content is promised and update activation remains browser-controlled. */
 export default function PwaSetup() {
   const [deferred, setDeferred] = useState<any>(null);
   const [dismissed, setDismissed] = useState(false);
@@ -10,12 +11,18 @@ export default function PwaSetup() {
   const [updateReady, setUpdateReady] = useState(false);
   const [updateActive, setUpdateActive] = useState(false);
   const [updateFailed, setUpdateFailed] = useState(false);
+  const [registrationError, setRegistrationError] = useState(false);
+  const [registrationRetry, setRegistrationRetry] = useState(0);
+  const [updateBusy, setUpdateBusy] = useState(false);
+  const [installError, setInstallError] = useState(false);
+  const registrationRef = useRef<ServiceWorkerRegistration | null>(null);
+  const updateRef = useRef(false);
 
   useEffect(() => {
     let active = true;
     let registration: ServiceWorkerRegistration | null = null;
     let installing: ServiceWorker | null = null;
-    const onPrompt = (e: any) => { e.preventDefault(); setDeferred(e); };
+    const onPrompt = (e: any) => { e.preventDefault(); setDeferred(e); setInstallError(false); };
     const onOnline = () => setOffline(false);
     const onOffline = () => setOffline(true);
     const onControllerChange = () => { setUpdateReady(false); setUpdateFailed(false); setUpdateActive(true); };
@@ -39,6 +46,8 @@ export default function PwaSetup() {
       navigator.serviceWorker.register("/sw.js").then((reg) => {
         if (!active) return;
         registration = reg;
+        registrationRef.current = reg;
+        setRegistrationError(false);
         if (reg.waiting && navigator.serviceWorker.controller) setUpdateReady(true);
         reg.addEventListener("updatefound", onUpdateFound);
         if (reg.installing) {
@@ -46,7 +55,7 @@ export default function PwaSetup() {
           installing.addEventListener("statechange", onInstallingState);
           onInstallingState();
         }
-      }).catch(() => {});
+      }).catch(() => { if (active) setRegistrationError(true); });
     }
     return () => {
       active = false;
@@ -56,15 +65,40 @@ export default function PwaSetup() {
       if ("serviceWorker" in navigator) navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
       registration?.removeEventListener("updatefound", onUpdateFound);
       installing?.removeEventListener("statechange", onInstallingState);
+      if (registrationRef.current === registration) registrationRef.current = null;
     };
-  }, []);
+  }, [registrationRetry]);
 
   const install = async () => {
     if (!deferred) return;
-    deferred.prompt();
-    try { await deferred.userChoice; } catch {}
-    setDeferred(null);
+    setInstallError(false);
+    try {
+      await deferred.prompt();
+      await deferred.userChoice;
+      setDeferred(null);
+    } catch {
+      setInstallError(true);
+    }
   };
+
+  const retryUpdate = async () => {
+    if (updateRef.current) return;
+    updateRef.current = true;
+    setUpdateBusy(true);
+    try {
+      const reg = registrationRef.current ?? await navigator.serviceWorker.register("/sw.js");
+      registrationRef.current = reg;
+      await reg.update();
+      setRegistrationError(false);
+      setUpdateFailed(false);
+    } catch {
+      setUpdateFailed(true);
+    } finally {
+      updateRef.current = false;
+      setUpdateBusy(false);
+    }
+  };
+
   const reloadForUpdate = () => window.location.reload();
   const dismiss = () => {
     setDismissed(true);
@@ -78,19 +112,31 @@ export default function PwaSetup() {
           📴 Your browser reports that you’re offline. Live requests may fail; no offline content is guaranteed.
         </div>
       )}
+      {registrationError && (
+        <div role="status" aria-live="polite" aria-atomic="true" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>
+          <p>Apexia could not register its update manager. This does not affect whether the page or live services are reachable.</p>
+          <button type="button" onClick={() => setRegistrationRetry((n) => n + 1)} style={{ marginTop: 8, border: "1px solid #B28700", borderRadius: 999, padding: "6px 12px", fontWeight: 900 }}>Retry update check</button>
+        </div>
+      )}
       {updateReady && (
-        <div role="status" aria-live="polite" aria-atomic="true" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 16, padding: "10px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.25)", width: "max-content", maxWidth: "92vw", whiteSpace: "normal", textAlign: "center" }}>
+        <div role="status" aria-live="polite" aria-atomic="true" style={{ position: "fixed", top: offline || registrationError ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 16, padding: "10px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.25)", width: "max-content", maxWidth: "92vw", whiteSpace: "normal", textAlign: "center" }}>
           <p>An Apexia update is waiting. Save unfinished work and close other Apexia tabs, then reload this page so the browser can activate the update. Activation is browser-controlled; this action does not force it.</p>
           <button type="button" onClick={reloadForUpdate} style={{ marginTop: 8, background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, cursor: "pointer" }}>Reload page</button>
         </div>
       )}
-      {updateFailed && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The update could not be installed. This version remains available; you can keep working and check again later.</div>}
-      {updateActive && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The updated version is now active in this tab. Refresh visible content when it is safe to do so.</div>}
+      {updateFailed && !updateReady && (
+        <div role="status" aria-live="polite" aria-atomic="true" style={{ position: "fixed", top: offline || registrationError ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>
+          <p>The browser could not complete the service-worker update. The current page remains open; retry the update check when ready.</p>
+          <button type="button" disabled={updateBusy} onClick={retryUpdate} style={{ marginTop: 8, border: "1px solid #B28700", borderRadius: 999, padding: "6px 12px", fontWeight: 900 }}>{updateBusy ? "Checking…" : "Retry update check"}</button>
+        </div>
+      )}
+      {updateActive && !updateReady && <div role="status" aria-live="polite" style={{ position: "fixed", top: offline || registrationError ? 64 : 8, left: "50%", transform: "translateX(-50%)", zIndex: 9998, background: "#FFFDF5", color: "#6D4C00", border: "1px solid #E8A100", borderRadius: 12, padding: "8px 12px", fontSize: 12, fontWeight: 700, maxWidth: "92vw", textAlign: "center" }}>The updated version is now active in this tab. Refresh visible content when it is safe to do so.</div>}
       {deferred && !dismissed && (
         <div style={{ position: "fixed", bottom: 92, left: "50%", transform: "translateX(-50%)", zIndex: 9998, display: "flex", gap: 8, alignItems: "center", background: "linear-gradient(135deg,#FFE082,#FFC400)", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 999, padding: "8px 10px 8px 16px", boxShadow: "0 8px 24px rgba(180,120,0,.45)", maxWidth: "92vw" }}>
           <span style={{ fontSize: 13, fontWeight: 800, whiteSpace: "nowrap" }}>📲 Install Apexia — 50,000+ questions free</span>
-          <button onClick={install} style={{ background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, fontSize: 13, cursor: "pointer", boxShadow: "0 3px 0 #B28700" }}>Install</button>
-          <button onClick={dismiss} aria-label="Dismiss" style={{ background: "transparent", border: "none", color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
+          {installError && <span role="alert">Install prompt failed. Try again.</span>}
+          <button type="button" onClick={install} style={{ background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, fontSize: 13, cursor: "pointer" }}>Install</button>
+          <button type="button" onClick={dismiss} aria-label="Dismiss" style={{ background: "transparent", border: "none", color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
         </div>
       )}
     </>
