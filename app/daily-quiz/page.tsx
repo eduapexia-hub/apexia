@@ -25,7 +25,9 @@ export default function DailyQuizPage() {
   /* Step 578: daily set is drawn from the light sampler shard, not the
      whole bank bundle. Same date-seed => same 10 for every student. */
   const [sampler, setSampler] = useState<ShardQ[] | null>(null);
-  useEffect(() => { let on = true; fetchSampler().then((rows) => { if (on) setSampler(rows); }).catch(() => { if (on) setSampler([]); }); return () => { on = false; }; }, []);
+  const [loadError, setLoadError] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => { let on = true; setSampler(null); setLoadError(false); fetchSampler().then((rows) => { if (on) setSampler(rows); }).catch(() => { if (on) { setLoadError(true); setSampler(null); } }); return () => { on = false; }; }, [retry]);
   const picks = sampler ? seededPick(dayKey, 10, sampler) : [];
   const qs = picks.map((x) => ({ q: x.q, options: x.options, answer: x.answer, why: `${x.why} · (${x.subject} · ${x.topic})` }));
   const subjects = [...new Set(picks.map((p) => p.subject))];
@@ -44,7 +46,7 @@ export default function DailyQuizPage() {
           <span className="chip">⏱ ~7 min</span>
         </div>
 
-        <div className="mt-6">{sampler === null ? <p className="card-gold p-5 text-center font-medium">⏳ Loading today&apos;s questions…</p> : <Practice questions={qs} lessonKey={`daily-${dayKey}`} />}</div>
+        <div className="mt-6">{loadError ? <div role="status" aria-live="polite" className="card-gold p-5 text-center font-medium"><strong className="font-black text-[var(--color-cocoa)]">Today&apos;s questions could not be loaded.</strong> This request failed; that does not mean today&apos;s set is empty or saved offline. Retry to fetch the same date&apos;s set again.<button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry</button></div> : sampler === null ? <p className="card-gold p-5 text-center font-medium" role="status" aria-live="polite">⏳ Loading today&apos;s questions…</p> : <Practice questions={qs} lessonKey={`daily-${dayKey}`} />}</div>
 
         <div className="card-gold mt-6 p-5 text-center">
           <p className="font-medium">🔥 Finished? Today&apos;s study day is logged when you complete it. Come back tomorrow for a brand-new set — consistency beats intensity.</p>
