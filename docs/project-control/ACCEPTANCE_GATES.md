@@ -1,3 +1,27 @@
+## Senior Session 361 — B2G-8.4 gate update (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Push heartbeat failure separate from page connectivity | PASS — SOURCE/STATIC TEST | Non-2xx throws; visible heartbeat retry; duplicate POST ref guard; no live push-service fault injection |
+| Push subscription failure and retry | PASS — SOURCE/STATIC TEST | Non-2xx throws; existing browser subscription reused; no live subscription test |
+| Login email OTP failure/busy/duplicate guard | PASS — SOURCE/STATIC TEST | Local profile and entered email retained; no live auth request test |
+| OwnerGate auth/profile unavailable vs denied | PASS — SOURCE/STATIC TEST | Retry check and guarded OTP; actual RLS/auth runtime not tested |
+| LiveBoard failed refresh | PASS — SOURCE/STATIC TEST | Strict DB/feed helpers; previous live rows retained and labelled stale; no live endpoint fault injection |
+| DbPublic / LiveStrips stale data and refresh busy status | PASS — SOURCE/STATIC TEST | Previously loaded rows remain visible and are labelled potentially stale after failed refresh |
+| Question-bank manifest/shard retry | PASS — SOURCE/STATIC TEST | Rejected promises evicted; retry makes fresh requests; React runtime not tested |
+| Mock route failed shard vs empty pool | PASS — SOURCE/STATIC TEST | /tests/series, /tests/auto, /tests/exam expose retry and missing-selection states |
+| Optional live admin-question supplement | PASS — SOURCE/STATIC TEST | Static bank remains usable with explicit static-only disclosure on supplement failure |
+| Admin question-bank count | PASS — SOURCE/STATIC TEST | Unavailable distinct from zero; retry provided |
+| Practice result duplicate local write | PASS — SOURCE/STATIC TEST | Synchronous ref guard; failed local write preserves answers and announces error |
+| PWA registration/update retry | PASS — SOURCE/STATIC TEST | Registration/update failures visible; update() success alone does not clear failure; no forced activation |
+| AdminEditors nested write actions | OPEN | Create/update/import/delete handlers need per-operation busy/duplicate/error/retry audit |
+| Native Bengali/Hindi review | OPEN | Native reviewer evidence absent |
+| Live browser/API fault injection and service-worker lifecycle | NOT RUN | No browser offline/reconnect, waiting worker, update failure, multi-tab or no-JS runtime checks |
+| B2G-8.5 Android/browser/accessibility | NOT RUN | Installability, keyboard/screen reader, contrast, 200% zoom/reflow, reduced motion |
+| B2G-8.6 performance/regression | NOT RUN | Downstream |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** Exact-head push and PR Actions jobs at `649f168ae98c02821116170ffd955817afe3c5e2`: 28/28 focused tests, TypeScript and production build PASS. Static source tests do not close runtime/manual gates.
+
 ## Senior Session 360 — B2G-8.4 gate update (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
