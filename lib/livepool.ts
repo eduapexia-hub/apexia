@@ -22,9 +22,24 @@ export function subjectNameMap(): Promise<Map<string, string>> {
 }
 
 /** Published DB questions → BankQ pool entries (merged with seed on pages). */
-export async function fetchDbQuestions(): Promise<BankQ[]> {
+export async function fetchDbQuestions(strict = false): Promise<BankQ[]> {
   try {
-    const [rows, names] = await Promise.all([dbPublished("questions", { limit: 1000 }), subjectNameMap()]);
+    let rows: DbRow[];
+    let names: Map<string, string>;
+    if (strict) {
+      const [questionsResult, subjectsResult] = await Promise.all([
+        dbList("questions", { eq: ["status", "published"], limit: 1000 }),
+        dbList("subjects", { select: "id, name_en" }),
+      ]);
+      if (!questionsResult.ok) throw new Error(questionsResult.error ?? "Published questions unavailable");
+      if (!subjectsResult.ok) throw new Error(subjectsResult.error ?? "Subject lookup unavailable");
+      rows = questionsResult.data ?? [];
+      names = new Map((subjectsResult.data ?? []).map((s) => [str(s.id), str(s.name_en)]));
+    } else {
+      const [questionRows, subjectNames] = await Promise.all([dbPublished("questions", { limit: 1000 }), subjectNameMap()]);
+      rows = questionRows;
+      names = subjectNames;
+    }
     const arr = (v: unknown) => (Array.isArray(v) && (v as unknown[]).length >= 2 ? (v as unknown[]).map((o) => str(o)) : undefined);
     return rows.filter((r) => Array.isArray(r.options_en) && (r.options_en as unknown[]).length >= 2).map((r) => ({
       q: str(r.q_en), options: (r.options_en as unknown[]).map((o) => str(o)), answer: num(r.answer_idx),
@@ -34,7 +49,10 @@ export async function fetchDbQuestions(): Promise<BankQ[]> {
       qBn: str(r.q_bn) || undefined, optionsBn: arr(r.options_bn), whyBn: str(r.why_bn) || undefined,
       qHi: str(r.q_hi) || undefined, optionsHi: arr(r.options_hi), whyHi: str(r.why_hi) || undefined,
     })).filter((q) => q.q && q.why);
-  } catch { return []; }
+  } catch (error) {
+    if (strict) throw error;
+    return [];
+  }
 }
 
 /** Published DB tests with attached questions → playable MockTest shapes. */
@@ -74,12 +92,25 @@ export type DbChapter = { id: string; slug: string; title: string; lessons: DbLe
 export type DbSubject = { id: string; slug: string; name: string; icon: string; tagline: string; chapters: DbChapter[] };
 
 /** Published lessons tree (subjects/chapters are public-read; lessons published-only). */
-export async function fetchDbLearnTree(): Promise<DbSubject[]> {
+export async function fetchDbLearnTree(strict = false): Promise<DbSubject[]> {
   try {
-    const [subs, chas, less] = await Promise.all([
-      dbList("subjects", { order: "sort" }), dbList("chapters", { order: "sort" }), dbPublished("lessons", { limit: 500 }),
+    const [subs, chas] = await Promise.all([
+      dbList("subjects", { order: "sort" }),
+      dbList("chapters", { order: "sort" }),
     ]);
-    if (!subs.ok) return [];
+    if (!subs.ok) {
+      if (strict) throw new Error(subs.error ?? "Published subject list unavailable");
+      return [];
+    }
+    if (!chas.ok && strict) throw new Error(chas.error ?? "Published chapter list unavailable");
+    let less: DbRow[];
+    if (strict) {
+      const lessons = await dbList("lessons", { eq: ["status", "published"], limit: 500 });
+      if (!lessons.ok) throw new Error(lessons.error ?? "Published lesson list unavailable");
+      less = lessons.data ?? [];
+    } else {
+      less = await dbPublished("lessons", { limit: 500 });
+    }
     const lessByChapter = new Map<string, DbLesson[]>();
     for (const l of less) {
       const arr = lessByChapter.get(str(l.chapter_id)) ?? [];
@@ -87,16 +118,19 @@ export async function fetchDbLearnTree(): Promise<DbSubject[]> {
       lessByChapter.set(str(l.chapter_id), arr);
     }
     const chBySubject = new Map<string, DbChapter[]>();
-    for (const c of chas.ok ? chas.data ?? [] : []) {
-      const arr = chBySubject.get(str(c.subject_id)) ?? [];
-      arr.push({ id: str(c.id), slug: str(c.slug), title: str(c.title_en), lessons: lessByChapter.get(str(c.id)) ?? [] });
-      chBySubject.set(str(c.subject_id), arr);
+    for (const chapter of chas.ok ? chas.data ?? [] : []) {
+      const arr = chBySubject.get(str(chapter.subject_id)) ?? [];
+      arr.push({ id: str(chapter.id), slug: str(chapter.slug), title: str(chapter.title_en), lessons: lessByChapter.get(str(chapter.id)) ?? [] });
+      chBySubject.set(str(chapter.subject_id), arr);
     }
     return (subs.data ?? []).map((s) => ({
       id: str(s.id), slug: str(s.slug), name: str(s.name_en), icon: str(s.icon, "📘"), tagline: str(s.tagline_en),
-      chapters: (chBySubject.get(str(s.id)) ?? []).filter((c) => c.lessons.length > 0),
-    })).filter((s) => s.chapters.length > 0);
-  } catch { return []; }
+      chapters: (chBySubject.get(str(s.id)) ?? []).filter((chapter) => chapter.lessons.length > 0),
+    })).filter((subject) => subject.chapters.length > 0);
+  } catch (error) {
+    if (strict) throw error;
+    return [];
+  }
 }
 
 /** One published exam by slug (for the live exam viewer). */
