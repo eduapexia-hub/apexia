@@ -27,19 +27,29 @@ function ExamHubInner() {
   const sp = useSearchParams();
   const slug = sp.get("slug") ?? "";
   const [exam, setExam] = useState<DbRow | null>(null);
-  const [state, setState] = useState<"loading" | "ready" | "missing">("loading");
+  const [state, setState] = useState<"loading" | "ready" | "missing" | "error">("loading");
+  const [retry, setRetry] = useState(0);
   useEffect(() => {
     let on = true;
-    fetchDbExam(slug).then((e) => { if (!on) return; setExam(e); setState(e ? "ready" : "missing"); }).catch(() => { if (on) setState("missing"); });
+    setState("loading");
+    fetchDbExam(slug).then((e) => { if (!on) return; setExam(e); setState(e ? "ready" : "missing"); }).catch(() => { if (on) { setExam(null); setState("error"); } });
     return () => { on = false; };
-  }, [slug]);
+  }, [slug, retry]);
   if (state === "loading") return <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center font-black text-[var(--color-cocoa)]">Opening Exam Hub…</main>;
+  if (state === "error") return (
+    <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center" role="status" aria-live="polite">
+      <h1 className="text-xl font-black text-[var(--color-cocoa)]">Exam details could not be loaded</h1>
+      <p className="mt-2 font-medium">The request failed. This does not confirm the exam is missing or unpublished. Your requested exam slug is retained; retry to fetch it again.</p>
+      <button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-5 !min-h-[44px]">↻ Retry this exam</button>
+    </main>
+  );
   if (state === "missing" || !exam) return (
     <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
       <p className="text-4xl">🔍</p>
       <h1 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">Exam not found</h1>
-      <p className="mt-2 font-medium">It may be unpublished. See the full A–Z list instead:</p>
+      <p className="mt-2 font-medium">The lookup succeeded but no matching exam was returned. It may be unpublished. See the full A–Z list instead:</p>
       <Link href="/exams" className="btn-gold mt-5">🏛️ All Exams A–Z</Link>
+      <button onClick={() => setRetry((n) => n + 1)} className="btn-cream mt-3 !min-h-[44px]">↻ Check again</button>
     </main>
   );
   const type = S(exam.exam_type, "FULL_PREP");
