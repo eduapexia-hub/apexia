@@ -15,6 +15,7 @@ export function useBankManifest() {
   useEffect(() => {
     let active = true;
     setError(false);
+    setManifest(null);
     fetchBankManifest()
       .then((value) => { if (active) setManifest(value); })
       .catch(() => { if (active) setError(true); });
