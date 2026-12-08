@@ -1810,3 +1810,21 @@ No tests/build/generator/network/DB/canonical mutation, deployment, billing or m
 | M5 acceptance | NOT ACCEPTED | Separate full M5 gates remain; no change |
 
 The owner exception applies only to B2G-7.3 and does not satisfy or waive independent review requirements for later work or M5. No production/schema/data/DB/consumer/deployment/merge action is authorized.
+
+
+## B2G-8.0 — Session 342 first-pass inventory
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Existing manifest/service worker/PWA setup located | PASS — SOURCE INVENTORY | Exact paths/blob SHAs in Session 342 |
+| Root registration and push integration located | PASS — SOURCE INVENTORY | `app/layout.tsx`, PwaSetup and PushSetup inspected |
+| Route inventory | PARTIAL | 37 route/page entry files counted; sensitivity/data classification not complete |
+| Cache route allowlist and private/user-data exclusion | OPEN | Broad same-origin GET runtime cache observed; route classification required |
+| Freshness/age/quota/eviction/corruption handling | OPEN | Not visible in inspected service-worker source; runtime behaviour not tested |
+| Update lifecycle and rollback | OPEN | Immediate skipWaiting/old-cache deletion observed; full client/update behaviour not tested |
+| Installability/icons/browser behaviour | PARTIAL | Manifest and icon paths found; PNG dimensions, safe-zone and browser install checks not run |
+| Product-claim verification | OPEN | Offline banner claim requires mapping to actual cached routes/data |
+| B2G-8.0 exit | NOT MET | First-pass source inventory only; no runtime/device/build tests |
+| B2G-8.1 | NOT STARTED | Requires completed 8.0 inventory and contract proposal |
+
+No B2G-8 implementation, build, runtime, Actions, DB, deployment or billing action was performed.
