@@ -1,3 +1,7 @@
+### B2G-8.4 — Session 367 TestsEditor attached-question request ordering (2026-12-09)
+
+TestsEditor attached-question reads now have an independent error state and generation-based stale-response invalidation when the selected test changes or the editor unmounts. Added source-contract regression coverage. Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; exact-candidate Actions run was not discoverable, so tests/TypeScript/build are PENDING. This is not runtime proof. See `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 remain sequential downstream gates.
+
 ### B2G-8.4 — Session 366 nested editor retry-order remediation (2026-12-09)
 
 Manual retry requests for LessonsEditor chapter/lesson lists now share request-generation invalidation with normal selection effects; captured subject/chapter IDs are checked after awaits, and cleanup/unmount invalidates pending retries. Exact candidate `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`, Actions run 48146684143 SUCCESS: network 28/28, AdminEditors 15/15, TypeScript/build, 1,300/1,300 static pages and repository assertions PASS. This is source/CI evidence only. Delayed-response component/browser tests, live non-production API fault injection, durable cleanup recovery, native BN/HI review and manual lifecycle validation remain open. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 stay sequential downstream gates.
