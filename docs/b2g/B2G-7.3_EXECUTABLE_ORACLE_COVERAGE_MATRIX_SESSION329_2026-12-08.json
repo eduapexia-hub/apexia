@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "status": "COVERAGE_INVENTORY_NOT_SEMANTIC_EXECUTION",
+  "syntheticOnly": true,
+  "oraclePath": "docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json",
+  "adapterPath": "tests/b2g73/evaluate-b2g73-fixture.mjs",
+  "testPath": "tests/b2g73/evaluate-b2g73-fixture.test.mjs",
+  "explanation": "Coverage is classified by whether a dedicated test currently checks the stated behavior. A test authored but not run is still not executed coverage. Partial means a targeted regression assertion covers only part of the requirement. No assertion is marked PASS until runtime execution returns.",
+  "perCase": [
+    {
+      "fixtureId": "A01",
+      "assertions": [
+        {
+          "assertionId": "A01-E01",
+          "requirement": "cycles.count=7",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A01-E02",
+          "requirement": "events.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A01-E03",
+          "requirement": "all cycle.routeId distinct",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A02",
+      "assertions": [
+        {
+          "assertionId": "A02-E01",
+          "requirement": "events.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A02-E02",
+          "requirement": "cycles.count=3",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A02-E03",
+          "requirement": "distinct cycle.routeId count=3",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A02-E04",
+          "requirement": "each cycle.eventId references the same event",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A03",
+      "assertions": [
+        {
+          "assertionId": "A03-E01",
+          "requirement": "cycles.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A03-E02",
+          "requirement": "distinct originating advertisement IDs=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A03-E03",
+          "requirement": "no cycle merge",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A04",
+      "assertions": [
+        {
+          "assertionId": "A04-E01",
+          "requirement": "cycles.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A04-E02",
+          "requirement": "years remain distinct",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A05",
+      "assertions": [
+        {
+          "assertionId": "A05-E01",
+          "requirement": "sourceEvidenceLinks.count=4",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A05-E02",
+          "requirement": "each link has sourceRole and claimScope",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A05-E03",
+          "requirement": "no downstream memo scheme/syllabus claim",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A06",
+      "assertions": [
+        {
+          "assertionId": "A06-E01",
+          "requirement": "events.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A06-E02",
+          "requirement": "cycles.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A06-E03",
+          "requirement": "schemeVersion/officialItem records remain cycle scoped",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A06-E04",
+          "requirement": "no inheritance",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A07",
+      "assertions": [
+        {
+          "assertionId": "A07-E01",
+          "requirement": "events.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A07-E02",
+          "requirement": "verifiedCycles.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A07-E03",
+          "requirement": "diagnostic ROUTE_IDENTITY_UNRESOLVED",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A08",
+      "assertions": [
+        {
+          "assertionId": "A08-E01",
+          "requirement": "events.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A08-E02",
+          "requirement": "shared portal index does not merge events",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A09",
+      "assertions": [
+        {
+          "assertionId": "A09-E01",
+          "requirement": "lifeRules preserved",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A09-E02",
+          "requirement": "jobsCycles.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A09-E03",
+          "requirement": "phase15Cycles.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A09-E04",
+          "requirement": "namespaceCrosswalks.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A10",
+      "assertions": [
+        {
+          "assertionId": "A10-E01",
+          "requirement": "applicationWindows.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A10-E02",
+          "requirement": "examSlug=null",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A10-E03",
+          "requirement": "exams.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A10-E04",
+          "requirement": "cycles.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A11",
+      "assertions": [
+        {
+          "assertionId": "A11-E01",
+          "requirement": "legacyFamilyRows deep-equal input",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A11-E02",
+          "requirement": "officialHierarchy nodes.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A12",
+      "assertions": [
+        {
+          "assertionId": "A12-E01",
+          "requirement": "officialItems.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A12-E02",
+          "requirement": "item.verificationStatus not VERIFIED",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A12-E03",
+          "requirement": "item.publishable=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A12-E04",
+          "requirement": "diagnostic unresolved source",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A13",
+      "assertions": [
+        {
+          "assertionId": "A13-E01",
+          "requirement": "selectionFacts.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A13-E02",
+          "requirement": "topics.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A13-E03",
+          "requirement": "subjects.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A13-E04",
+          "requirement": "papers.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A14",
+      "assertions": [
+        {
+          "assertionId": "A14-E01",
+          "requirement": "nodes.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A14-E02",
+          "requirement": "distinct parent IDs=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A14-E03",
+          "requirement": "title-only dedup count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A15",
+      "assertions": [
+        {
+          "assertionId": "A15-E01",
+          "requirement": "topic.parentType=PAPER",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A15-E02",
+          "requirement": "subjects.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A15-E03",
+          "requirement": "no synthesized subject",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A16",
+      "assertions": [
+        {
+          "assertionId": "A16-E01",
+          "requirement": "subject.parentType=STAGE",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A16-E02",
+          "requirement": "papers.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A16-E03",
+          "requirement": "no synthesized paper",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A17",
+      "assertions": [
+        {
+          "assertionId": "A17-E01",
+          "requirement": "sourceVersions.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A17-E02",
+          "requirement": "supersessionEdges.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A17-E03",
+          "requirement": "diagnostic conflict",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A17-E04",
+          "requirement": "latest-date-wins=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A18",
+      "assertions": [
+        {
+          "assertionId": "A18-E01",
+          "requirement": "positivePair.artifactCount=1",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A18 equal retained hashes reconcile artifact identity only, retaining version and locator records"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A18-E02",
+          "requirement": "positivePair.versionCount=2",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A18 equal retained hashes reconcile artifact identity only, retaining version and locator records"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A18-E03",
+          "requirement": "positivePair.locatorCount=2",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A18 equal retained hashes reconcile artifact identity only, retaining version and locator records"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A18-E04",
+          "requirement": "negativePair.artifactCount=2",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A18 equal retained hashes reconcile artifact identity only, retaining version and locator records"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A18-E05",
+          "requirement": "negativePair.dedup=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A19",
+      "assertions": [
+        {
+          "assertionId": "A19-E01",
+          "requirement": "coverage.inspected=8",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A19-E02",
+          "requirement": "coverage.expected=10",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A19-E03",
+          "requirement": "coverage.status=PARTIAL",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A19-E04",
+          "requirement": "completeSourceClaim=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A20",
+      "assertions": [
+        {
+          "assertionId": "A20-E01",
+          "requirement": "states exactly NOT_PUBLISHED, NOT_LOCATED, INACCESSIBLE",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A20-E02",
+          "requirement": "no state collapse",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A21",
+      "assertions": [
+        {
+          "assertionId": "A21-E01",
+          "requirement": "namespaceRecords.count=3",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A21-E02",
+          "requirement": "same literal ID retained in each namespace",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A21-E03",
+          "requirement": "crosswalks.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A22",
+      "assertions": [
+        {
+          "assertionId": "A22-E01",
+          "requirement": "studyRequirementMap.must/full preserved",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A22-E02",
+          "requirement": "officialCompulsoryClaim=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A22-E03",
+          "requirement": "officialCoverageClaim=false",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A23",
+      "assertions": [
+        {
+          "assertionId": "A23-E01",
+          "requirement": "editorialLessonMappings.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A23-E02",
+          "requirement": "officialItemsCreatedFromMapping.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A24",
+      "assertions": [
+        {
+          "assertionId": "A24-E01",
+          "requirement": "authorityRoleLinks.count=5",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A24-E02",
+          "requirement": "roles distinct issuer/employer/conductor/appointing/publisher",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A25",
+      "assertions": [
+        {
+          "assertionId": "A25-E01",
+          "requirement": "posts.count=1",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A25-E02",
+          "requirement": "routes.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A25-E03",
+          "requirement": "employerId distinct",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A25-E04",
+          "requirement": "no route merge",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A26",
+      "assertions": [
+        {
+          "assertionId": "A26-E01",
+          "requirement": "scopeCandidate.status=REVIEW_REQUIRED",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A26-E02",
+          "requirement": "verifiedDenominator.count=0",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A26-E03",
+          "requirement": "excludedCandidateIds contains candidate",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A27",
+      "assertions": [
+        {
+          "assertionId": "A27-E01",
+          "requirement": "versionA.retainedBytes=true",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A27 custody-only version receives no locator or span from another version"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A27-E02",
+          "requirement": "versionA.sha256 present",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A27 custody-only version receives no locator or span from another version"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A27-E03",
+          "requirement": "versionA.locatorCount=0",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A27 custody-only version receives no locator or span from another version"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A27-E04",
+          "requirement": "versionA.evidenceSpanCount=0",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A27 custody-only version receives no locator or span from another version"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A27-E05",
+          "requirement": "claim.status=UNLOCATED",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A28",
+      "assertions": [
+        {
+          "assertionId": "A28-E01",
+          "requirement": "originalScriptVerbatim preserved",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A28-E02",
+          "requirement": "editorialTranslation separate",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A28-E03",
+          "requirement": "translation.classification=EDITORIAL",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A29",
+      "assertions": [
+        {
+          "assertionId": "A29-E01",
+          "requirement": "outcome=REJECTED",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A29 rejects cyclic lineage and preserves three distinct version/locator/span identities"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A29-E02",
+          "requirement": "diagnostic LINEAGE_CYCLE",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A29 rejects cyclic lineage and preserves three distinct version/locator/span identities"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A29-E03",
+          "requirement": "acceptedLineageEdges.count=0",
+          "coverage": "PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN",
+          "testRefs": [
+            "A29 rejects cyclic lineage and preserves three distinct version/locator/span identities"
+          ],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "fixtureId": "A30",
+      "assertions": [
+        {
+          "assertionId": "A30-E01",
+          "requirement": "cycles.count=2",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A30-E02",
+          "requirement": "route/year/source key collision does not merge",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        },
+        {
+          "assertionId": "A30-E03",
+          "requirement": "identityStatus=UNRESOLVED",
+          "coverage": "NOT_IMPLEMENTED_AS_EXECUTABLE_SEMANTIC_ASSERTION",
+          "testRefs": [],
+          "runtimeStatus": "NOT_RUN"
+        }
+      ]
+    }
+  ],
+  "globalInvariants": [],
+  "totals": {
+    "caseCount": 30,
+    "assertionCount": 97,
+    "runtimeExecuted": 0,
+    "fullyImplemented": 0
+  }
+}
