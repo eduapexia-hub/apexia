@@ -1,3 +1,17 @@
+## Senior Session 337 — B2G-7.3 per-case oracle completion checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A30 per-case oracle predicates | PASS — 97/97 | All 97 assertion IDs executed against synthetic fixtures |
+| Claimed 12 global invariants | UNRESOLVED / NOT VERIFIED | Matrix globalInvariants array is empty; governing contract §8 lists ten validation targets; canonical source for claimed twelve not located |
+| H3 namespace/provenance/hierarchy | PARTIAL | Cross-case validation and authoritative global requirements must be reconciled |
+| H4 legacy compatibility/parity | NOT VERIFIED | Pinned baseline and output parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED | Failure-path and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| Owner acceptance | OUTSTANDING | Required after review |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | Per-case oracle completion is necessary but insufficient |
+
 ## Senior Session 336 — B2G-7.3 semantic oracle A18–A24 checkpoint (2026-12-08)
 
 | Gate | Status | Qualification |
