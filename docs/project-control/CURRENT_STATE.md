@@ -2072,3 +2072,12 @@ Report: `docs/project-control/session-reports/SESSION-2026-12-08-325-senior-B2G7
 ## Senior Session 326 — expanded oracle and human review gate (2026-12-08)
 
 Machine-readable test-only oracle expanded to 97 unique A01–A30 per-case assertion requirements and 12 global invariants, fetched back and structurally checked. Oracle blob SHA `f5d73570a4a70f1be190671f342fba98735ba62e`. This remains assertion specification, not computed expected output or semantic execution. Session 326 report documents exact human-review scope and owner instructions. Compatibility search remains bounded, legacy parity unrun, and OS-level network-disabled sandbox NOT VERIFIED (CA-06 NOT PROVEN). Human independent review and separate exact-scope owner implementation decision remain open. No adapter/harness/semantic execution or production mutation. B2G-7.3 IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; B2G-8 gated; M5 NOT ACCEPTED.
+
+
+## Senior Session 344 — B2G-8.0 qualified close / B2G-8.1 entry (2026-12-08)
+
+**B2G-8.0: COMPLETE WITH QUALIFICATIONS — SOURCE-LEVEL INVENTORY.** Enumerated and source-classified all 37 Next route/page entry files at exact source SHA `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1`; traced service worker, manifest, PWA setup, push setup, bank loader, student local store, Supabase/live bridge and major learning/test components. Exact inventory and risks: `docs/b2g/B2G-8.0_EXISTING_PWA_IMPLEMENTATION_AND_CLAIMS_INVENTORY_2026-12-08.md`. Key risk: worker excludes only /api, /admin, /auth then caches other same-origin GETs; /login, /dashboard, /desk and /onboarding need explicit exclusion. This is cache-eligibility risk, not proof private responses were cached. Runtime/device/accessibility/cache inspection remains unverified.
+
+**B2G-8.1: IN PROGRESS — CONTRACT DRAFT / NOT APPROVED / NOT SEALED.** Draft `docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_DRAFT_2026-12-08.md` defines truthful offline capability, data privacy exclusions, cache candidate classes and freshness semantics. Numeric TTLs remain open. 8.2 design follows; 8.3 implementation separately gated. No code/runtime/tests/build/Actions/DB/deployment/billing change.
+
+B2G-7.3 remains owner-qualified sealed; B2-F G-11 deferred; M5 not accepted; M6 gated. Report: `session-reports/SESSION-2026-12-08-344-senior-B2G8-0-qualified-close-and-B2G8-1-contract-draft.md`.

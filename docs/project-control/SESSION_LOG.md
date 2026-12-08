@@ -2308,3 +2308,11 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - Current worker excludes /api, /admin and /auth only; /login, /dashboard, /desk and /onboarding are not explicitly excluded. This is a cache eligibility risk requiring route/data classification, not proof of private response caching.
 - B2G-8.0 remains IN PROGRESS / PARTIAL / NOT SEALED. Next inspect child components/storage/bank client and remaining route files; no implementation until offline/security contracts. No runtime/tests/build/browser/device/network/DB/deployment/billing action.
 - Report: `session-reports/SESSION-2026-12-08-343-senior-B2G8-0-route-sensitivity-sample.md`.
+
+
+### Senior Session 344 — B2G-8.0 close / B2G-8.1 entry (2026-12-08)
+
+- B2G-8.0 COMPLETE WITH QUALIFICATIONS — SOURCE-LEVEL INVENTORY. All 37 Next route/page entry files enumerated and classified at `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1`; major PWA, cache, local-state, Supabase/live-data and learning/test dependencies inspected. See B2G-8.0 inventory report.
+- Key risk preserved: broad same-origin GET cache fallback with only /api, /admin, /auth exclusions. /login, /dashboard, /desk and /onboarding are not explicit exclusions. Cache eligibility concern only; private-response caching not established.
+- B2G-8.1 started: offline product contract/freshness draft published; not approved/sealed. TTLs and route-level final policy remain open. No implementation or runtime validation.
+- No code, build, tests, Actions, DB, deployment, billing or production change. Next: finish freshness proposals and owner-reviewable 8.1 contract.

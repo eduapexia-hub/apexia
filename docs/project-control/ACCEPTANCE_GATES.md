@@ -1828,3 +1828,20 @@ The owner exception applies only to B2G-7.3 and does not satisfy or waive indepe
 | B2G-8.1 | NOT STARTED | Requires completed 8.0 inventory and contract proposal |
 
 No B2G-8 implementation, build, runtime, Actions, DB, deployment or billing action was performed.
+
+
+## Session 344 — B2G-8.0 / B2G-8.1
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| B2G-8.0 route entry inventory | PASS | 37/37 route/page entries classified at exact source SHA `ccdaf5d66e9cf169ae2f5db693a37fd061fd43a1` |
+| Existing PWA implementation/claims inventory | PASS WITH QUALIFICATIONS | Worker, manifest, setup, push and major data dependencies inspected; source-level only |
+| Cache privacy risk classification | PASS WITH QUALIFICATIONS | Explicit deny/allow candidate matrix; not proof private response was cached |
+| Runtime/offline/device/accessibility validation | NOT VERIFIED / DEFERRED | No build, browser, device, offline simulation or accessibility checks |
+| B2G-8.0 disposition | COMPLETE WITH QUALIFICATIONS | Inventory scope met; limitations preserved |
+| B2G-8.1 contract | IN PROGRESS / DRAFT | Offline semantics and freshness contract drafted; TTLs and final product review open |
+| B2G-8.1 approval/seal | NOT MET | Requires review and owner acceptance of final contract |
+| B2G-8.2 cache/security/update design | NOT STARTED | Depends on accepted 8.1 contract |
+| B2G-8.3 implementation | NOT AUTHORIZED | Separate implementation gate required |
+
+No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACCEPTED or M6 gate.

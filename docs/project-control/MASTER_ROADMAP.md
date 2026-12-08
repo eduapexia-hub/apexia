@@ -817,3 +817,12 @@ Read-only source inventory found existing manifest, service worker, PWA setup/in
 Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currently applies network-first caching to all same-origin GETs except /api, /admin and /auth; route-level sensitivity classification is not complete; cache age/entry limits/freshness/eviction/quota handling and response validation are not visible; immediate skipWaiting + old-cache deletion has no visible user-mediated update lifecycle; registration errors are silent; offline banner claim is broader than proven cached coverage. These are source-level observations, not runtime test findings.
 
 **8.0 remains IN PROGRESS / NOT ACCEPTED.** Next: classify all 37 routes and data sources, map cache eligibility/exclusions and user-specific content boundaries, verify install icon metadata and current product claims, then publish complete inventory. Only after that prepare 8.1 offline/freshness contract. No code/runtime change or deployment.
+
+
+## B2G-8 — PWA/offline experience (Session 344 update)
+
+- **8.0 Existing implementation/claims inventory:** COMPLETE WITH QUALIFICATIONS — all 37 Next route/page entry files source-classified; PWA worker/manifest/setup/push and material data/storage components traced. Runtime/device/accessibility validation remains unverified and is not claimed.
+- **8.1 Offline product contract/freshness semantics:** IN PROGRESS — draft published; final numeric freshness windows, route-level policy, user-facing copy and owner acceptance remain open.
+- **8.2 Cache integrity/security/update design:** NOT STARTED; depends on accepted 8.1.
+- **8.3 Reuse-first implementation:** separately gated; NOT AUTHORIZED by this inventory/draft.
+- **8.4 UX, 8.5 device/accessibility, 8.6 performance/regression/qualified closure:** NOT STARTED.
