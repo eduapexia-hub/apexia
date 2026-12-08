@@ -1,3 +1,13 @@
+## Senior Session 366 — B2G-8.4 nested editor retry-order remediation (2026-12-09)
+
+- Recovered `ApexJobMasterGPT.md`, Session 365 report/archive and current PR #24/control records. Starting PR head `f3c236586907355f5c8b176b6c8ca856affd14e9`.
+- Found manual retry path could write late chapter/lesson results after selected subject/chapter changed. Added synchronous selection refs, shared request-generation guards across effects/retries, post-await selection checks and cleanup/unmount invalidation.
+- Added retry invalidation source-contract coverage and updated effect guard assertions. Intermediate CI failures #229/#230/#232 exposed stale test expectations; retained and corrected.
+- Exact tested code/test SHA `e3821d1d72e25ecdaa1d4062ff22c58dbc566261`; Actions run 48146684143 (#236) SUCCESS: network 28/28, AdminEditors 15/15, TypeScript, production build, 1,300 static pages and repository assertions PASS. Snapshot/NUMBERS/performance/R18/gallery/editable-export checks PASS.
+- Current report/control updates are documentation-only on the same task branch. PR #24 remains OPEN/DRAFT/UNMERGED.
+- Remaining runtime/browser/API/native-language/durable-cleanup/8.5/8.6 gates remain open. No production DB/schema/RLS/auth/secrets/billing/deployment/merge change. B2-F G-11 deferred; M5 not accepted.
+- Full report: `session-reports/SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md`.
+
 ## Senior Session 364 — B2G-8.4 AdminEditors initial-load correction (2026-12-09)
 
 - Continued from Session 363 on `senior/b2g84-admineditors-audit-2026-12-08`; starting PR head `02e6b5eba00fa0f0e8e8369861c3284e7e01c4e5`.
