@@ -1,3 +1,10 @@
+## New report — 2026-12-08 (Session 330)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-330-senior-B2G7-3-oracle-coverage-gap-inventory.md](SESSION-2026-12-08-330-senior-B2G7-3-oracle-coverage-gap-inventory.md) | Senior — executable oracle coverage gap inventory | Maps all 30 cases / 97 oracle assertions to test status. A18/A27/A29 remain partial targeted checks authored but not run; rest not executable yet. Inventory only, not semantic PASS. |
+
+
 ## New report — 2026-12-08 (Session 329)
 
 | Report | Agent / task | Summary |
