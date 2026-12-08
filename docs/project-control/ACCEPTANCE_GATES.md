@@ -1,3 +1,19 @@
+## Senior Session 338 — B2G-7.3 semantic oracle and global invariant checkpoint (2026-12-08)
+
+| Gate | Status | Qualification |
+|---|---|---|
+| A01–A30 per-case assertions | PASS — 97/97 | Executed one-to-one against synthetic fixtures |
+| GLOBAL-01–GLOBAL-12 | PASS — 12/12 | Exact canonical oracle globalAssertions list executed |
+| H2 pure semantic execution | PASS | 61/61 Actions tests on c9d7b004427a924a86e64daedf4ace819e6225fb |
+| H3 namespace/provenance/hierarchy | PASS — synthetic scope | Fixture-level semantics only; not production schema/consumer proof |
+| H4 legacy projection parity | NOT VERIFIED | Pinned legacy baseline and exact deterministic parity outstanding |
+| H5 failure injection/rollback | NOT IMPLEMENTED / NOT VERIFIED | Staged failure and rollback evidence outstanding |
+| H6 disposable-root/hash/cleanup/network isolation | NOT VERIFIED | OS-level network isolation not proven |
+| H0/H1 pinned preflight and fixture integrity | QUALIFIED / REVIEW REQUIRED | Exact checkout and fixture structure tested; full hash/attestation review outstanding |
+| Independent human review | OUTSTANDING | Exact-current-HEAD review required |
+| Owner acceptance | OUTSTANDING | Required after independent review |
+| B2G-7.3 overall | IN PROGRESS / NOT SEALED | H4–H6 and review gates remain |
+
 ## Senior Session 337 — B2G-7.3 per-case oracle completion checkpoint (2026-12-08)
 
 | Gate | Status | Qualification |
