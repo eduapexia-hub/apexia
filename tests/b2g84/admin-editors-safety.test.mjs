@@ -105,3 +105,16 @@ test("nested subject and chapter reads ignore responses after selection changes"
   assert.match(lessons, /if \(active\) setLoadError\(`Could not load chapters:/);
   assert.match(lessons, /if \(!active\) return;[\s\S]*?setLoadError\(`Could not load lessons:/);
 });
+
+test("nested subject, chapter and lesson failures clear only their own error state", () => {
+  const start = editors.indexOf("function LessonsEditor()");
+  const end = editors.indexOf("/* ============ ", start + 1);
+  const lessons = editors.slice(start, end < 0 ? undefined : end);
+  for (const key of ["subjectLoadError", "chapterLoadError", "lessonLoadError"]) {
+    assert.ok(lessons.includes(`const [${key}, set${key[0].toUpperCase()}${key.slice(1)}] = useState("")`));
+  }
+  assert.match(lessons, /setChas\(r\.data \?\? \[\]\); setChapterLoadError\(" "\)/);
+  assert.match(lessons, /setLess\(r\.data \?\? \[\]\); setLessonLoadError\(" "\)/);
+  assert.match(lessons, /!lessonLoadError && Boolean\(chaId\)/);
+  assert.match(lessons, /\[subjectLoadError, chapterLoadError, lessonLoadError\]\.filter\(Boolean\)/);
+});
