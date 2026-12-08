@@ -1,3 +1,24 @@
+## Senior Session 360 — B2G-8.4 gate update (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| PWA offline notice truthful copy + live-region source semantics | PASS — SOURCE/STATIC TEST | 17-test suite; browser/screen-reader validation remains downstream |
+| Live exam/test request failure vs successful missing + same-slug retry | PASS — SOURCE/STATIC TEST | Catch paths and retry dependencies asserted; live API fault injection not run |
+| Daily quiz failed request vs empty + retry | PASS — SOURCE/STATIC TEST | Mounted-session IST day key is pinned across midnight; runtime clock-boundary test not run |
+| Practice filters and state preservation | PARTIAL — SOURCE REVIEW | React filter state remains separate from retry dependency; nested component behavior not exhaustively tested |
+| Resources / DbPublic / LiveStrips failure vs empty + retry | PASS — SOURCE/STATIC TEST | Strict read paths and retry UI asserted; stale-result/focus behavior review remains open |
+| LiveBoard live failure vs system fallback/session snapshot | PASS — SOURCE/STATIC TEST | Copy distinguishes fallback and tab sessionStorage; live endpoint runtime test not run |
+| LearnJourney / BlueprintInspector retry | PASS — SOURCE/STATIC TEST | Local progress state retained by source path; runtime interaction not tested |
+| Onboarding device-local save vs account sync | PASS — SOURCE/STATIC TEST | Upsert error inspected; user-facing outcomes and duplicate finish guard added; live Supabase sync not tested |
+| PWA waiting/update/activation lifecycle | PARTIAL — SOURCE/STATIC TEST | No forced activation; actual browser multi-tab/update lifecycle not tested |
+| Push subscription/heartbeat status separate from page connectivity | OPEN — FINAL REVIEW REQUIRED | No false success/connectivity claim; operation-specific feedback/retry review remains |
+| Nested child/form, stale-result, mutation/focus/busy-state inventory | OPEN | Not exhaustive |
+| Native Bengali/Hindi copy review | OPEN | No native reviewer evidence |
+| B2G-8.5 browser/Android/accessibility manual gates | NOT RUN | Installability, offline/reconnect, keyboard/screen reader, contrast, 200% zoom/reflow, reduced motion |
+| B2G-8.6 performance/regression gates | NOT RUN | Downstream |
+
+**Overall B2G-8.4: IN PROGRESS / NOT SEALED.** Exact-head CI run 48118871169 at `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`: 17/17 focused tests, TypeScript and production build PASS. Automated source checks do not close manual/runtime gates.
+
 ### Senior Session 355 addendum — route entry audit
 
 | Gate | Status | Evidence / qualification |
