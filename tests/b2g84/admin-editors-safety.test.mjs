@@ -52,7 +52,7 @@ test("bulk generation is guarded and compensates a failed question-link write", 
 test("question attach/detach operations are serialised and disabled while pending", () => {
   assert.match(editors, /const toggleAction = useActionLock\(\)/);
   assert.match(editors, /await toggleAction\.run\(async \(\) =>/);
-  assert.match(editors, /disabled=\{toggleAction\.busy\}/);
+  assert.match(editors, /disabled=\{toggleAction\.busy(?: \|\| linkedLoading)?\}/);
 });
 
 test("storage cleanup failures are returned rather than swallowed", () => {
