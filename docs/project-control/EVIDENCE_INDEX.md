@@ -1,3 +1,12 @@
+## Session 333 — B2G-7.3 oracle/fixture reconciliation and CI (2026-12-08)
+
+- Expected-output oracle: `docs/b2g/B2G-7.3_MACHINE_READABLE_EXPECTED_OUTPUT_ORACLE_SESSION325_2026-12-08.json`; A05-E01 and A24-E01 wording clarified; original 97 assertion IDs retained.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; matching descriptions synchronized; semantic execution status not upgraded.
+- Test suite: `tests/b2g73/evaluate-b2g73-fixture.test.mjs`; two new A05/A24 fixture/oracle guards.
+- GitHub Actions: run `48014535889`, exact SHA `5335adb169270a68671b4bd24c311e413955c584`, final job SUCCESS; 14 authored test cases.
+- Session report: `session-reports/SESSION-2026-12-08-333-senior-B2G7-3-oracle-fixture-reconciliation.md`.
+- Qualification: this evidence establishes fixture/oracle count consistency and isolated harness success only, not the 97 semantic predicates, 12 global invariants, H3–H6 or milestone acceptance.
+
 ## Session 316 — B2G-7.3 fixture structure evidence (2026-12-07)
 
 - Artifact: `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` at PR #18 validation head `23db2f2b839de08eb4fa474f5b0b1a310063264d`; blob SHA `b70add6f14976e66707c86d77db13a26b46dae44`.
