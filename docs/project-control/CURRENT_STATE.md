@@ -2318,3 +2318,9 @@ B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No production/DB/auth/secret
 ### Session 370 PR handoff addendum
 
 PR #25 is now OPEN / DRAFT / UNMERGED: `https://github.com/eduapexia-hub/apexia/pull/25`. Head branch `senior/b2g85-device-accessibility-validation-2026-12-09`; base is PR #24 branch `senior/b2g84-admineditors-audit-2026-12-08`. PR #24 remains OPEN / DRAFT / UNMERGED. No merge, retarget or production deployment.
+
+## Session 371 — B2G-8.5 install prompt remediation
+
+Current 8.5 branch: `senior/b2g85-device-accessibility-validation-2026-12-09`; application changes are committed: PWA `65d6521bc0437bd34793fcd2c0564d626886912d`, source tests `6b76b27e890908e73f0e4146401cb4ef59a7d0c5`, package script `a6a50273ab1f057da79545e7b948e42cc20e9aa2`. Session report: `session-reports/SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md`.
+
+Install prompt now wraps within a constrained viewport, respects bottom safe-area, provides 44px controls and accessible dismiss/group names. Six source-contract assertions added. Actions lookups at exact package commit returned no push or pull_request run; tests/build not executed. All rendered/device/manual accessibility/installability checks remain NOT RUN. PR #25 stays OPEN/DRAFT/UNMERGED; B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8.4 remains owner-accepted SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
