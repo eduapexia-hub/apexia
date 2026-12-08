@@ -53,3 +53,8 @@ Changed only the B2G-8.5 validation checklist and session report/control records
 B2G-8.5 remains **IN PROGRESS / NOT SEALED**. Source reconciliation is complete; manual validation is not. Prioritise install-pill reflow/focus/contrast and end-to-end 8.4 retry behavior on supported Android/browser combinations. Keep offline-cache claims disabled and preserve all NOT RUN statuses until evidence is captured.
 
 B2G-8.4 remains SEALED WITH QUALIFICATIONS under D-B2G-028. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No independent second-person review is claimed.
+
+
+## Session 370 addendum — PR #25 opened
+
+Created PR #25, **OPEN / DRAFT / UNMERGED**, from `senior/b2g85-device-accessibility-validation-2026-12-09` into the existing PR #24 branch `senior/b2g84-admineditors-audit-2026-12-08`. Current PR #25 head after relay-record update: `7f10e82be8f8bb5c53f3e26cb807e53be1454327`; base SHA `255d09780ff285404044be582b65e4f28a2d97c4` (documentation-only descendants of the exact 8.4 tested source SHA). PR #24 remains open/draft/unmerged. No branch was merged or retargeted.
