@@ -2553,3 +2553,11 @@ Session 365 follow-up: isolated LessonsEditor subject/chapter/lesson load errors
 - B2G-8.4 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. React/browser/API fault injection, durable cleanup, native BN/HI, offline/service-worker lifecycle, 8.5 device/accessibility, 8.6 performance, npm audit and independent review remain open/not run as specified.
 - PR #24 OPEN/DRAFT/UNMERGED; no production/DB/auth/secrets/billing/deploy/merge action. B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
 - Next: bootstrap B2G-8.5 on a fresh branch from exact sealed SHA, preserve the existing PR stack, refresh Session 356 checklist against current source and perform evidence-backed device/browser validation.
+
+
+## 2026-12-09 — Session 370
+
+- Began B2G-8.5 on fresh branch `senior/b2g85-device-accessibility-validation-2026-12-09` from the current 8.4 qualified source baseline; existing PR #21–#24 stack left untouched.
+- Reconciled Session 356 checklist against current `PwaSetup.tsx`: offline live-region semantics and truthful no-cache copy now present; service-worker registration/update feedback source present; fixed/nowrap install-pill rendered risks remain.
+- Updated 8.5 manual checklist and project-control records. No physical-device/browser/manual validation run; all installability/offline/storage/keyboard/screen-reader/contrast/zoom/reduced-motion/push/no-JS items remain NOT RUN.
+- B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8.4 SEALED WITH QUALIFICATIONS under D-B2G-028; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.
