@@ -2288,3 +2288,16 @@ The previously recorded LessonsEditor shared-error coupling is corrected at sour
 
 Runtime delayed-response/browser/API validation, native BN/HI review, durable resource cleanup and downstream device/accessibility/performance remain open. B2G-8.4 NOT SEALED.
 
+
+
+## B2G-8.4 — Session 368 exact-CI result and corrected-candidate gate (2026-12-09)
+
+- **B2G84-EXACT-CANDIDATE-CI — OPEN:** run `48148736606` on `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766` installed locked dependencies and passed network UX 28/28, but AdminEditors passed 15/16. The failing test expected six direct single-error retry controls; TestsEditor correctly combines list and attached-question errors in one control. TypeScript/build were skipped. Correction committed as `01f08e10163d6c091c28f5fbb013c69b410d182b`; exact corrected-candidate run not yet returned. Do not mark CI green until focused suites, TypeScript, production build and repository assertions pass at that exact commit.
+- **B2G84-REACT-RUNTIME — OPEN:** no rendered delayed-response React/component/browser proof for LessonsEditor retry/selection and TestsEditor attached-question switching. Static source-contract checks are not runtime evidence.
+- **B2G84-API-FAULT-INJECTION — OPEN:** non-production list/read, upload/delete and partial database/storage failure injection not performed.
+- **B2G84-DURABLE-ORPHAN-CLEANUP — OPEN:** component-local retry does not survive page abandonment/reload; no durable cleanup queue/record was added because that may require owner-reviewed schema/RLS work.
+- **B2G84-NATIVE-LANGUAGE — OPEN:** genuine Bengali and Hindi review not evidenced.
+- **B2G84-LIFECYCLE-AND-DOWNSTREAM — OPEN:** offline/reconnect/service-worker update lifecycle; B2G-8.5 Android/installability/accessibility/physical-device; B2G-8.6 performance/regression remain unrun.
+- **B2G84-NPM-AUDIT — OPEN:** prior install reported 8 vulnerabilities (1 moderate, 7 high); no uncontrolled upgrade performed.
+
+PR #24 remains OPEN / DRAFT / UNMERGED. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED. See Session 368 report.
