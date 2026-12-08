@@ -78,3 +78,13 @@ No `public/sw.js`, manifest, Cache Storage, local/student persistence, DB/Supaba
 ## 7. Exact next step
 
 Fetch this branch's exact commit and full diff, run the narrow `test:b2g84-network-ux` suite without triggering the side-effectful full build, independently inspect test validity and request/input preservation, then continue the remaining bounded route fixes. Keep PR draft/unmerged and do not deploy.
+
+
+## Publication / exact-head reconciliation addendum
+
+- Draft PR #23: https://github.com/eduapexia-hub/apexia/pull/23 — OPEN / DRAFT / UNMERGED, base Session 356 branch.
+- PR base SHA: `91c426a2429e444b7ff44991d7ee32695f289ca5`.
+- Exact current head: `0cb16fce8087179cbfa46ada04f1d3ba18976e35`.
+- GitHub compare reports 11 commits ahead, 0 behind, 11 changed files: four application/source files plus package script, test, B2G-8.4 contract and four project-control/report files. The diff is bounded to the described UX/test/report scope; no service worker, manifest, DB, auth, persistence, deployment or billing file appears.
+- GitHub write results confirm report, contract, CURRENT_STATE, SESSION_LOG and archive README are committed on this branch.
+- Test command remains authored but NOT RUN. No exact-head Actions result or preview deployment was checked/claimed.
