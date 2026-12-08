@@ -42,7 +42,7 @@ export default function PwaSetup() {
     <>
       {offline && (
         <div style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 9999, background: "linear-gradient(135deg,#FFF3C4,#FFD54F)", color: "#7A4d00", border: "2px solid #E8A100", borderRadius: 999, padding: "6px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.35)" }}>
-          📴 You are offline — saved Apexia pages & lessons still work!
+          📴 You’re offline. Online-only pages and live updates may be unavailable.
         </div>
       )}
       {deferred && !dismissed && (
