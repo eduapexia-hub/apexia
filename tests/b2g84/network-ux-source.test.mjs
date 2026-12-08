@@ -55,7 +55,7 @@ test("syllabus prototype retry re-fetches without resetting selection or filters
   assert.match(syllabus, /\[retry\]/);
   assert.match(syllabus, /Retry blueprint data/i);
   for (const state of ["primary", "target", "segment", "lang", "query", "libraryQuery", "levelFilter"]) {
-    assert.match(syllabus, new RegExp("\\[" + state + ",\\s*set" + state[0].toUpperCase() + state.slice(1) + "\\\\]"));
+    assert.match(syllabus, new RegExp("\\[" + state + ",\\s*set" + state[0].toUpperCase() + state.slice(1) + "\\]"));
   }
   const retryEffect = syllabus.match(/useEffect\(\(\)=>\{([\s\S]*?)\},\[retry\]\);/);
   assert.ok(retryEffect, "retry must re-run the data-fetch effect");
