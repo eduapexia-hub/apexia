@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 366)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md](SESSION-2026-12-09-366-senior-B2G8-4-nested-editor-retry-order-remediation.md) | Sole Senior — B2G-8.4 nested editor manual-retry request-order remediation | Prevents stale manual chapter/lesson retry responses from overwriting the current subject/chapter selection; request generations coordinate normal effects, retries and cleanup/unmount. Exact Actions run 48146684143 SUCCESS: network 28/28, AdminEditors 15/15, TypeScript/build, 1,300 pages and repository assertions PASS. Runtime/browser/API, durable cleanup, native-language, device/accessibility and performance acceptance remain open; B2G-8.4 not sealed. |
+
 ## New report — 2026-12-09 (Session 364)
 
 | Report | Agent / task | Summary |
