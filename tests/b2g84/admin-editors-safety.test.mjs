@@ -85,9 +85,9 @@ test("all seven editors distinguish unavailable lists from genuine empty results
   assert.ok(editors.includes("Could not load chapters:"));
   assert.ok(editors.includes("Could not load lessons:"));
   assert.ok(editors.includes("Could not load attached questions:"));
-  const emptyConditions = [...editors.matchAll(/<EmptyNotice empty=\{([^}]+)\\}/g)].map((match) => match[1]);
+  const emptyConditions = [...editors.matchAll(/<EmptyNotice empty=\{([^}]+)\}/g)].map((match) => match[1]);
   assert.equal(emptyConditions.length, 7);
-  assert.ok(emptyConditions.every((condition) => /loaded/.test(condition)), "every editor empty state must wait for its initial read to complete");
+  assert.ok(emptyConditions.every((condition) => /(?:loaded|Loaded)/.test(condition)), "every editor empty state must wait for its initial read to complete");
 });
 
 test("operation feedback and load failures are announced accessibly", () => {
