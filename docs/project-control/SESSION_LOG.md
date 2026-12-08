@@ -1,3 +1,15 @@
+## Senior Session 360 — B2G-8.4 exact-head implementation and validation (2026-12-08)
+
+- Recovered Library operating instructions, Sessions 357–359, PR #23 and current branch source; resumed on `senior/b2g84-network-status-live-region-2026-12-08`.
+- Fixed the HTML-escaped apostrophe source assertion and the nullable `DbExamExtras` render path.
+- Pinned the daily quiz's IST date key for the mounted session so retry across midnight keeps the original deterministic set.
+- Updated onboarding to distinguish device-local profile save from confirmed Supabase account sync, inspect the upsert's returned error, retain entered state and guard duplicate finish submissions.
+- Added source-contract assertions for date pinning and onboarding sync outcomes.
+- Exact tested HEAD: `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`; Actions run 48118871169 (run 56) SUCCESS; 17/17 focused tests, TypeScript, production build and 1,300 static pages PASS. Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC.
+- `npm ci` reported 8 dependency vulnerabilities (1 moderate, 7 high); separate triage required.
+- B2G-8.4 remains IN PROGRESS / NOT SEALED: nested child/form audit, stale-result labeling, PushSetup operation-specific review, native-language review and B2G-8.5/8.6 manual gates remain open. PR #23 remains draft/unmerged; no deployment or service-worker/cache change.
+- Full report: `session-reports/SESSION-2026-12-08-360-senior-B2G8-4-request-state-recovery-and-exact-head-validation.md`.
+
 ### Senior Session 355 addendum — 37-route entry and request failure pass
 
 - Enumerated all 37 Next.js route page entry files and inspected high-risk network-dependent routes.
