@@ -2217,3 +2217,8 @@ B2G-8.4 remains IN PROGRESS / NOT VALIDATED / NOT SEALED. Session 358 report is 
 - **B2G84-NESTED-FORMS-MANUAL:** nested form/mutation preservation and busy/focus/deduplication audit incomplete. Browser/Android, screen-reader, keyboard, 200% zoom/reflow, reduced-motion, offline/reconnect and performance checks not run.
 
 B2G-8.4 remains IN PROGRESS / NOT SEALED. See Session 359 report. PR #23 remains OPEN/DRAFT/UNMERGED.
+
+
+### Session 359 validation status update
+
+The earlier pending-build blocker is **CLEARED**: workflow run `48114157476` SUCCESS on code SHA `3178e68ad9be74158419083d721540b61eec22b2`; npm ci, 9/9 focused tests, TypeScript and production build all pass. Six subsequent commits through `c19d0a1` are documentation-only. Cloudflare PR preview for latest docs HEAD was still in progress. All other implementation/manual blockers above remain OPEN; this is not a B2G-8.4 seal.
