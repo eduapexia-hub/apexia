@@ -885,3 +885,8 @@ B2G-8.4 does not authorize cache functionality, key/secret creation, production 
 
 B2G-8 overall remains IN PROGRESS / NOT SEALED. No offline feature claim, cache writes, key/secret, production deployment, DB/auth, paid service or billing action is implied.
 
+
+
+## B2G-8.5 — Session 356 validation precheck (2026-12-08)
+
+Published a source-level PWA/device/accessibility validation packet and manual checklist. PwaSetup, manifest, network-only worker and root layout reviewed. Source gap: offline notice has no explicit status live-region semantics; fixed/nowrap install pill needs rendered keyboard, zoom, reflow and contrast validation. Android/browser installability, airplane-mode, reconnect, storage, keyboard, screen-reader, contrast, 200% zoom, reduced-motion and push tests remain NOT RUN. B2G-8.4 is still design-only/not implemented, so proposed retry/recovery UX cannot yet be validated. B2G-8.5 NOT SEALED; proceed by implementing bounded 8.4 fixes/tests, then execute the manual matrix on real supported devices/browsers.
