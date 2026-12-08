@@ -1506,3 +1506,10 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md](SESSION-2026-12-08-358-senior-B2G8-4-remaining-request-state-and-recovery-audit.md) | Sole Senior — B2G-8.4 remaining request-state and recovery audit | Reconciles exact PR #23 head and pending Cloudflare build; audits implemented error/retry states and livepool propagation; identifies remaining silent-failure consumers, test brittleness and midnight/input/accessibility checks. No code/runtime validation; 8.4 remains open. |
+
+
+## New report — 2026-12-08 (Session 359)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md](SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md) | Sole Senior — B2G-8.4 exact-revision validation and closeout gate | Adds a read-only GitHub Actions validation workflow; corrects a brittle syllabus retry assertion; exact-head focused tests 9/9 and TypeScript pass; production build pending; enumerates remaining live-component, lifecycle, form and manual acceptance blockers. 8.4 remains unsealed. |
