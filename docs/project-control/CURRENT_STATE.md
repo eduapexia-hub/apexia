@@ -1,3 +1,13 @@
+## Senior Session 347 — B2G-8.3 initial fail-closed cache-safety implementation (2026-12-08)
+
+**B2G-8.3 is IN PROGRESS — FAIL-CLOSED SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED.** Owner explicitly approved B2G-8.3 implementation in Session 347. The isolated branch replaces the broad same-origin service-worker cache with a network-only worker, removes only the exact known legacy cache after activation, preserves push notification delivery, and corrects the offline banner so it no longer promises saved pages/lessons. Five focused Node VM tests pass (5/5) on fetched-back source copies. This is not browser/Android or deployed runtime evidence.
+
+Implementation record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`. Session report: `session-reports/SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md`. Branch: `senior/b2g83-cache-safety-baseline-2026-12-08`. Exact current branch head is the Session 347 closeout commit recorded in its report and PR #20.
+
+Trusted release-manifest authenticity/key custody and numeric byte budgets remain OPEN. The 17,144,211-character blueprint JSON is excluded from precache. Lesson/topic, seed-test, bank-shard and hashed-build-asset caching are NOT IMPLEMENTED; the worker is network-only. No build, Actions, browser/device/offline, accessibility/performance, deployment, DB/Supabase, auth/RLS, secrets or billing action occurred. PR #19 remains OPEN/DRAFT/UNMERGED; PR #20 is the isolated B2G-8.3 draft stacked on PR #19.
+
+B2G-8.0 remains COMPLETE WITH QUALIFICATIONS — source-level inventory; 8.1 COMPLETE WITH QUALIFICATIONS — owner-authorised contract baseline; 8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains ineligible.
+
 ## Senior Session 346 — B2G-8.2 design baseline (2026-12-08)
 
 **Current B2G track:** 8.0 COMPLETE WITH QUALIFICATIONS — source-level inventory; 8.1 COMPLETE WITH QUALIFICATIONS — owner-authorised offline contract baseline; 8.2 DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — cache integrity/privacy/security/update design, not implemented or runtime-validated. Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`. Session report: `session-reports/SESSION-2026-12-08-346-senior-B2G8-2-cache-security-update-design.md`.
