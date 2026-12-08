@@ -134,8 +134,35 @@ function LessonsEditor() {
   const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState(""); const [loadError, setLoadError] = useState(""); const [loaded, setLoaded] = useState(false); const [lessonsLoaded, setLessonsLoaded] = useState(false);
   const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) { setSubs(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load subjects: ${r.error ?? "database request failed"}`); setLoaded(true); }, []);
   useEffect(() => { void loadSubs(); }, [loadSubs]);
-  useEffect(() => { setChaId(""); setLess([]); if (!subId) { setChas([]); return; } void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => { if (r.ok) { setChas(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); }).catch((error) => setLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`)); }, [subId]);
-  useEffect(() => { if (!chaId) { setLess([]); setLessonsLoaded(false); return; } setLessonsLoaded(false); void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => { if (r.ok) { setLess(r.data ?? []); setLoadError(""); } else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); }).catch((error) => { setLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`); setLessonsLoaded(true); }); }, [chaId]);
+  useEffect(() => {
+    let active = true;
+    setChaId(""); setChas([]); setLess([]); setLessonsLoaded(false);
+    if (!subId) return () => { active = false; };
+    void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => {
+      if (!active) return;
+      if (r.ok) { setChas(r.data ?? []); setLoadError(""); }
+      else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`);
+    }).catch((error) => {
+      if (active) setLoadError(`Could not load chapters: ${error instanceof Error ? error.message : "request failed"}`);
+    });
+    return () => { active = false; };
+  }, [subId]);
+  useEffect(() => {
+    let active = true;
+    if (!chaId) { setLess([]); setLessonsLoaded(false); return () => { active = false; }; }
+    setLess([]); setLessonsLoaded(false);
+    void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => {
+      if (!active) return;
+      if (r.ok) { setLess(r.data ?? []); setLoadError(""); }
+      else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`);
+      setLessonsLoaded(true);
+    }).catch((error) => {
+      if (!active) return;
+      setLoadError(`Could not load lessons: ${error instanceof Error ? error.message : "request failed"}`);
+      setLessonsLoaded(true);
+    });
+    return () => { active = false; };
+  }, [chaId]);
   const retryLoad = async () => { await loadSubs(); if (subId) { const r = await dbList("chapters", { eq: ["subject_id", subId], order: "sort" }); if (r.ok) setChas(r.data ?? []); else setLoadError(`Could not load chapters: ${r.error ?? "database request failed"}`); } if (chaId) { const r = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (r.ok) setLess(r.data ?? []); else setLoadError(`Could not load lessons: ${r.error ?? "database request failed"}`); setLessonsLoaded(true); } };
   const addSubjectAction = useActionLock();
   const addChapterAction = useActionLock();
