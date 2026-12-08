@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 357)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md](SESSION-2026-12-08-357-senior-B2G8-4-first-network-ux-implementation.md) | Sole Senior — B2G-8.4 bounded network UX implementation | Adds accessible truthful browser-offline status, removes practice cache claim, distinguishes daily quiz and owner-resource request failure from empty state, and adds retry/source-contract checks. Tests/build/Actions/browser/device/accessibility not run; 8.4 remains IN PROGRESS / NOT SEALED. |
+
 ## New report — 2026-12-08 (Session 355)
 | Report | Agent / task | Summary |
 |---|---|---|
