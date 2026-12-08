@@ -1,3 +1,18 @@
+## Senior Session 340 — final B2G-7.3 acceptance disposition (2026-12-08)
+
+| Gate | Status |
+|---|---|
+| A01–A30 per-case semantic assertions | PASS — 97/97 |
+| GLOBAL-01–GLOBAL-12 | PASS — 12/12 |
+| H0–H6 | PASS — H6 scope-qualified |
+| H4 legacy parity | PASS — pinned JSON/CSV; 5/5 byte-identical |
+| H5 rollback | PASS — injected pre/post-commit failure recovery |
+| H6 isolation/cleanup | PASS — Docker network=none, read-only root/workspace, tmpfs /tmp, sentinel cleanup |
+| Independent human review | OUTSTANDING — reviewer other than implementing senior required |
+| Owner acceptance | OUTSTANDING — required after review |
+| B2G-7.3 overall | NOT SEALED |
+| B2G-8 | GATED |
+
 ## Senior Session 339 — B2G-7.3 H0–H6 verification checkpoint (2026-12-08)
 
 | Gate | Status | Evidence / qualification |
