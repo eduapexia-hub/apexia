@@ -847,3 +847,8 @@ Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currentl
 - **8.3 Reuse-first implementation:** NOT AUTHORIZED; separate explicit owner approval required.
 - **8.4 UX, 8.5 device/accessibility, 8.6 performance/regression/qualified closure:** NOT STARTED.
 
+
+
+## B2G-8.3 continuation — Sessions 349–351 (2026-12-08)
+
+**Status: IN PROGRESS / NOT SEALED — source mapping and eligibility review only.** Session 349 reconciled the 762 public-resource inventory and grouped 733 generated pages, 13 public Jobs datasets, 9 static assets, 6 control/navigation and 1 excluded blueprint; 761 NOT_ADMITTED, 1 EXCLUDED. Session 350 inspected all 13 Jobs data files; notices/vacancies remain network-only and search index is not admitted due mixed classes. Session 351 mapped nine static assets, generated search payloads, Life catalogue and the Jobs producer; all remain NOT_ADMITTED. Life Engine local profile/attempt/milestone state in localStorage is NEVER CACHE. No trusted release-wide generation manifest, authenticity anchor, measured transfer/device budgets, cache pipeline, rollback/quota recovery or browser/Android proof established. Keep worker network-only. Next: source/build input provenance and deterministic release manifest design, trust boundary and exact test/rollback matrix; only then implementation/runtime acceptance. No seal; B2-F G-11 deferred; M5 not accepted; M6 ineligible.
