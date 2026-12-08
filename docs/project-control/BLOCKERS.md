@@ -1,3 +1,14 @@
+## B2G-8.4 — Session 361 status and remaining blockers
+
+- **Automated source/build gate: PASS at exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`.** Push run 48125440377 and PR run 48125455507 focused-and-build jobs SUCCESS: 28/28 tests, TypeScript, production build, 1,300/1,300 static pages and repository assertions PASS.
+- **Newly hardened:** PushSetup operation-specific heartbeat/subscription failures, retry and duplicate POST guards; login OTP and OwnerGate auth unavailable/denied states; stale live-data disclosure and refresh announcements; LiveBoard strict DB/feed errors and retained stale data; manifest/shard cache eviction and retries for mock series; static-only disclosure when live supplements fail; admin question-bank count retry; Practice result duplicate-write guard; PWA registration/update failure retry.
+- **Still OPEN:** AdminEditors nested create/update/import/delete action inventory, busy/disabled state, duplicate mutation guard, failure retention and retry semantics. OwnerGate/admin count improvements do not close all editor child actions.
+- Native Bengali/Hindi copy review requires genuine native reviewer evidence.
+- No live API fault injection, browser online-with-failed-request, offline/reconnect, service-worker update/waiting/multi-tab, no-JS, component/E2E or device runtime validation.
+- B2G-8.5 Android/browser/installability/accessibility checks and B2G-8.6 performance checks remain downstream and unperformed.
+- `npm ci` reports 8 vulnerabilities (1 moderate, 7 high); separate triage required.
+- PR #23 remains OPEN/DRAFT/UNMERGED. B2G-8.4 NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Worker remains network-only, with no Cache Storage reads/writes.
+
 ## B2G-8.4 — Session 360 status and remaining blockers
 
 - **Automated source/build gate: PASS at exact HEAD `fbf0e5cd33e1db0a7a61884c2f98c155db44e9aa`.** Actions run 48118871169 (run 56): 17/17 focused source-contract tests, TypeScript no-emit, production build and 1,300/1,300 static pages PASS.
