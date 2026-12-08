@@ -1,3 +1,9 @@
+## New report — 2026-12-08 (Session 336)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md](SESSION-2026-12-08-336-senior-B2G7-3-semantic-oracle-a18-a24.md) | Senior — A18–A24 semantic oracle execution | Adds executable predicates for 21 further assertions; A01–A24 now 76/97 PASS. Actions run 48018764642 succeeds on d5e6212d...; A25–A30, 12 global invariants and H3–H6 remain open. |
+
 ## New report — 2026-12-08 (Session 335)
 
 | Report | Agent / task | Summary |
