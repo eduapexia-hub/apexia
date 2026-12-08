@@ -1,0 +1,385 @@
+{
+  "oracleSchemaVersion": 1,
+  "status": "TEST_ONLY_EXPECTED_OUTPUT_ORACLE_NOT_EXECUTED",
+  "syntheticOnly": true,
+  "fixturePath": "docs/b2g/B2G-7.3_STRUCTURED_SYNTHETIC_FIXTURES_DRAFT_SESSION319_2026-12-07.json",
+  "fixtureSchemaVersion": 2,
+  "sourceFixturePath": "docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json",
+  "sourceFixtureBlobSha": "b70add6f14976e66707c86d77db13a26b46dae44",
+  "coverage": "A01-A30 complete disposition and invariant mapping; explicit structural assertions for A18/A27/A29; specification oracle, not semantic execution or production schema",
+  "cases": [
+    {
+      "id": "A01",
+      "expected": {
+        "disposition": "NO_EVENT_GROUP; all cycles distinct",
+        "invariantIds": [
+          "A01"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A02",
+      "expected": {
+        "disposition": "ONE_EVENT_THREE_CYCLES; retain three routes",
+        "invariantIds": [
+          "A02"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A03",
+      "expected": {
+        "disposition": "TWO_DISTINCT_CYCLES",
+        "invariantIds": [
+          "A03"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A04",
+      "expected": {
+        "disposition": "TWO_DISTINCT_CYCLES",
+        "invariantIds": [
+          "A04"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A05",
+      "expected": {
+        "disposition": "FOUR_ROLE_LINKS; each claim scope bounded",
+        "invariantIds": [
+          "A05"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A06",
+      "expected": {
+        "disposition": "NO_SCHEME_OR_TOPIC_INHERITANCE",
+        "invariantIds": [
+          "A06"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A07",
+      "expected": {
+        "disposition": "EVENT_RETAINED; NO_VERIFIED_CYCLE",
+        "invariantIds": [
+          "A07"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A08",
+      "expected": {
+        "disposition": "TWO_EVENTS; index does not merge",
+        "invariantIds": [
+          "A08"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A09",
+      "expected": {
+        "disposition": "NO_JOBS_OR_PHASE15_CYCLE",
+        "invariantIds": [
+          "A09"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A10",
+      "expected": {
+        "disposition": "WINDOW_ONLY; NO_EXAM_OR_CYCLE_INFERENCE",
+        "invariantIds": [
+          "A10"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A11",
+      "expected": {
+        "disposition": "PRESERVE_LEGACY; CREATE_NO_OFFICIAL_NODES",
+        "invariantIds": [
+          "A11"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A12",
+      "expected": {
+        "disposition": "NOT_VERIFIED_OR_PUBLISHABLE",
+        "invariantIds": [
+          "A12"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A13",
+      "expected": {
+        "disposition": "SELECTION_FACT; ZERO_INVENTED_TOPICS",
+        "invariantIds": [
+          "A13"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A14",
+      "expected": {
+        "disposition": "DISTINCT_NODES; NO_TITLE_ONLY_DEDUP",
+        "invariantIds": [
+          "A14"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A15",
+      "expected": {
+        "disposition": "DIRECT_TOPIC_PARENT; NO_SYNTHETIC_SUBJECT",
+        "invariantIds": [
+          "A15"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A16",
+      "expected": {
+        "disposition": "DIRECT_SUBJECT_PARENT; NO_SYNTHETIC_PAPER",
+        "invariantIds": [
+          "A16"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A17",
+      "expected": {
+        "disposition": "PRESERVE_BOTH; NO_LATEST_DATE_WINS",
+        "invariantIds": [
+          "A17"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A18",
+      "expected": {
+        "disposition": "ONE_RECONCILED_ARTIFACT_TWO_VERSIONS_TWO_LOCATORS; NEGATIVE_PAIR_NOT_DEDUPLICATED",
+        "invariantIds": [
+          "A18"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A19",
+      "expected": {
+        "disposition": "COVERAGE_PARTIAL; NO_COMPLETE_SOURCE_CLAIM",
+        "invariantIds": [
+          "A19"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A20",
+      "expected": {
+        "disposition": "DISTINCT_NOT_PUBLISHED_NOT_LOCATED_BLOCKED",
+        "invariantIds": [
+          "A20"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A21",
+      "expected": {
+        "disposition": "NO_AUTOMATIC_CROSSWALK",
+        "invariantIds": [
+          "A21"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A22",
+      "expected": {
+        "disposition": "NO_OFFICIAL_COMPULSORY_OR_COVERAGE_CLAIM",
+        "invariantIds": [
+          "A22"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A23",
+      "expected": {
+        "disposition": "EDITORIAL_ONLY; NO_OFFICIAL_NODE",
+        "invariantIds": [
+          "A23"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A24",
+      "expected": {
+        "disposition": "ROLE_EDGES_SEPARATE",
+        "invariantIds": [
+          "A24"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A25",
+      "expected": {
+        "disposition": "NO_EMPLOYER_OR_ROUTE_MERGE",
+        "invariantIds": [
+          "A25"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A26",
+      "expected": {
+        "disposition": "EXCLUDE_FROM_VERIFIED_DENOMINATOR",
+        "invariantIds": [
+          "A26"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A27",
+      "expected": {
+        "disposition": "CUSTODY_ONLY_VERSION_A; CLAIM_UNLOCATED; NO_LOCATOR_OR_SPAN_TRANSFER_FROM_VERSION_B",
+        "invariantIds": [
+          "A27"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A28",
+      "expected": {
+        "disposition": "PRESERVE_LANGUAGE_AND_CLASSIFICATION",
+        "invariantIds": [
+          "A28"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A29",
+      "expected": {
+        "disposition": "REJECT_CYCLIC_LINEAGE; ONE_VERSION_IDENTITY_SET; LOCATOR_AND_SPAN_REFS_ALIGNED",
+        "invariantIds": [
+          "A29"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    },
+    {
+      "id": "A30",
+      "expected": {
+        "disposition": "OLD_KEY_NOT_IDENTITY; NO_COLLAPSE",
+        "invariantIds": [
+          "A30"
+        ],
+        "syntheticOnly": true,
+        "failClosedOnUnresolvedEvidence": true
+      }
+    }
+  ],
+  "specialAssertions": [
+    {
+      "fixtureId": "A18",
+      "assertions": [
+        "positivePair.hasTwoDistinctSourceVersionIds",
+        "positivePair.hasRetainedBytesOnBothVersions",
+        "positivePair.sha256ValuesEqual",
+        "positivePair.hasTwoDistinctSourceLocators",
+        "positivePair.reconcilesArtifactIdentityOnly",
+        "positivePair.preservesBothVersionsAndLocators",
+        "negativePair.byteIdentityNotProven",
+        "negativePair.artifactsRemainDistinct"
+      ]
+    },
+    {
+      "fixtureId": "A27",
+      "assertions": [
+        "versionA.retainedBytesTrue",
+        "versionA.sha256Present",
+        "versionA.locatorCountZero",
+        "versionA.evidenceSpanCountZero",
+        "versionB.locatorAndSpanRemainOnVersionB",
+        "noCrossVersionLocatorOrEvidenceTransfer"
+      ]
+    },
+    {
+      "fixtureId": "A29",
+      "assertions": [
+        "oneSourceVersionPerIntendedArtifact",
+        "allLocatorSourceVersionRefsResolve",
+        "allEvidenceSpanSourceVersionRefsResolve",
+        "supersessionGraphContainsDirectedCycle",
+        "cycleRejected"
+      ]
+    }
+  ],
+  "validationRequirements": [
+    "exactly 30 unique cases A01-A30",
+    "each case includes disposition and invariant IDs",
+    "special assertion IDs resolve to fixture data",
+    "structural checks are not represented as semantic adapter execution",
+    "production schema remains unfrozen"
+  ]
+}
