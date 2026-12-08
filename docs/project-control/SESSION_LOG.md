@@ -1,3 +1,9 @@
+### Senior Session 331 — fixture preservation and oracle integrity tests (2026-12-08)
+
+- Expanded the 12-case authored Node suite to check preserved source Artifact/Version/Locator/Span, source evidence and role links, official hierarchy, legacy rows/relations, all 30 synthetic fixture IDs/dispositions, and all 97 unique oracle assertion IDs.
+- These are structural/preservation checks, not semantic oracle implementation. No Node or Actions execution occurred; latest test commit `578d877231a54ea6882961d01bc6ed709845ac65` has no returned workflow run.
+- Report: `session-reports/SESSION-2026-12-08-331-senior-B2G7-3-fixture-preservation-and-oracle-integrity-tests.md`. Report commit `36bc802ce1ce0b183fb8e051b8a8373fe742e950`. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ### Senior Session 330 — executable oracle coverage gap inventory (2026-12-08)
 
 - Added a machine-readable gap matrix for all 30 oracle cases and 97 assertion IDs. A18/A27/A29 checks are marked PARTIAL_TARGETED_TEST_AUTHORED_NOT_RUN; all other semantic assertions remain NOT IMPLEMENTED. Executed count=0; full coverage=0. This is explicitly an inventory, not a semantic PASS report.
