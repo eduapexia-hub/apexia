@@ -1,3 +1,7 @@
+### B2G-8.4 Session 355 addendum
+
+The focused shared-component audit identified live-vs-static fallback and empty-vs-error ambiguity (LiveBoard, DbPublic, LiveStrips), retry gaps (LearnJourney, BlueprintInspector), local-vs-remote sync distinction (OnboardingWizard), and separate push-network failures (PushSetup). Incorporate these into route-level UX implementation and regression tests. This is not exhaustive route coverage; 8.4 remains design-only/not implemented.
+
 ## B2G-8.3 — initial fail-closed cache-safety implementation (Session 347, 2026-12-08)
 
 **Status: IN PROGRESS — SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED.** Owner explicitly approved implementation. The broad same-origin fetch cache was removed; the worker no longer intercepts fetches or reads/writes Cache Storage, deletes only the exact legacy namespace after activation, and retains push notification behaviour. Offline copy is now qualified. Focused Node VM suite: 5/5 PASS on fetched-back source copies.
