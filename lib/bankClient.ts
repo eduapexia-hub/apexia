@@ -2,8 +2,9 @@
    The bank is served as build-generated static JSON shards (public/bank/,
    scripts/gen-bank-json.mjs). A page fetches ONLY the slice it needs:
    manifest (tiny) -> one subject shard -> questions. The full bank is never
-   bundled into JS and never downloaded eagerly. Shards are runtime-cached
-   by the service worker (see public/sw.js, /bank/ rule). */
+   bundled into JS and never downloaded eagerly. In-memory promises avoid repeat
+   fetches during this page session; the network-only service worker provides no
+   Cache Storage or offline-availability guarantee. */
 import type { BankQ } from "./questionbank";
 
 export type ShardQ = BankQ & { id: string };
