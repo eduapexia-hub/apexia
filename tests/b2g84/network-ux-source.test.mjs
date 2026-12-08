@@ -236,3 +236,16 @@ test("mock series catalogue and question shards distinguish failures and permit 
   assert.match(index, /\{error \?/);
   assert.match(index, /Retry catalogue/i);
 });
+
+test("owner authentication distinguishes service failure from access denial and guards OTP retry", () => {
+  const gate = source("../../components/OwnerGate.tsx");
+  assert.match(gate, /"denied" \| "unavailable"/);
+  assert.match(gate, /if \(error\) \{ setState\("unavailable"\)/);
+  assert.match(gate, /profile\.error\) \{ setState\("unavailable"\)/);
+  assert.match(gate, /Retry owner check/i);
+  assert.match(gate, /sendingRef\.current\) return/);
+  assert.match(gate, /disabled=\{sending\}/);
+  assert.match(gate, /signInWithOtp/);
+  assert.match(gate, /role="status" aria-live="polite" aria-atomic="true"/);
+  assert.match(gate, /email remains in the field/i);
+});
