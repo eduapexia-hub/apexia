@@ -1,3 +1,10 @@
+## B2G-7.3 — Session 330 oracle coverage inventory (2026-12-08)
+
+- **ASSERTION-MATRIX:** added `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json` mapping 30 cases / 97 per-case assertion requirements to current test status.
+- **COVERAGE:** A18/A27/A29 are only partial targeted tests authored, NOT RUN. Remaining requirements are explicitly not implemented as executable semantic assertions. Executed=0; fully implemented semantic assertions=0.
+- **GLOBAL-INVARIANTS:** executable coverage not implemented.
+- Matrix is a gap inventory, not semantic proof. H2 remains NOT RUN; H4–H6 incomplete; B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ## B2G-7.3 — Session 329 test runtime workflow (2026-12-08)
 
 - **RUNTIME-WORKFLOW:** added read-only GitHub Actions workflow `.github/workflows/b2g73-synthetic-tests.yml` to run only `node --test tests/b2g73/evaluate-b2g73-fixture.test.mjs` on Node 22; no npm install/build/generator/DB/deploy/billing.
