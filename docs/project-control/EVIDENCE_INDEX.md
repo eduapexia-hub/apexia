@@ -1,3 +1,13 @@
+## Session 338 — B2G-7.3 12 global invariant execution (2026-12-08)
+
+- Global invariant suite: `tests/b2g73/global-invariants.test.mjs`; all 12 canonical oracle `globalAssertions` execute and pass.
+- Test-only adapter: `tests/b2g73/evaluate-b2g73-fixture.mjs`; typed-reference validation diagnostics and stricter evidence-backed denominator.
+- Coverage matrix: `docs/b2g/B2G-7.3_EXECUTABLE_ORACLE_COVERAGE_MATRIX_SESSION329_2026-12-08.json`; 97/97 per-case and 12/12 global assertions recorded PASS with exact test refs/evidence.
+- GitHub Actions run `48020178519`, exact SHA `c9d7b004427a924a86e64daedf4ace819e6225fb`, final job SUCCESS; TAP 61/61.
+- Session 326 is canonical source for 12 global assertion definitions; Session 337 initial lookup discrepancy was corrected in its report.
+- Session report: `session-reports/SESSION-2026-12-08-338-senior-B2G7-3-global-invariants-execution.md`.
+- Limit: H4–H6, H0/H1 full hash/attestation qualification, independent human review and owner acceptance remain open.
+
 ## Session 337 — B2G-7.3 A25–A30 semantic oracle completion (2026-12-08)
 
 - Semantic predicate suite: `tests/b2g73/semantic-oracle-a25-a30.test.mjs`; 21/21 A25–A30 assertion IDs execute and pass.
