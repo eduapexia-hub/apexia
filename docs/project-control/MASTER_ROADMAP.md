@@ -808,3 +808,12 @@ Sessions 313–315 are consolidated on `senior/b2g73-integrated-design-2026-12-0
 B2G-7.3 is SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-026. The owner personally reviewed and accepted the package and explicitly waived the second-person independent review for this sub-milestone only. The record explicitly states that independent review was NOT PERFORMED; PR #18 still has zero reviews and zero threads. Technical evidence: 97/97 per-case, 12/12 global, H0–H6 with H6 scope qualification, 74/74 Actions tests and 5/5 static CSV parity at tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 / run 48022165810.
 
 B2G-8 (PWA/offline experience, planned 8.0–8.6) is eligible for its own controlled planning/bootstrap. First recover its plan, dependencies, entry/exit criteria, current task status and safe boundaries; do not infer implementation authorization from the 7.3 seal. B2-F G-11 remains deferred. M5 remains not accepted.
+
+
+## B2G-8.0 first-pass inventory — Session 342 (2026-12-08)
+
+Read-only source inventory found existing manifest, service worker, PWA setup/install/offline UI, push setup and global root integration. Recursive tree: 4,530 entries, 37 Next app route/page entry files. Key source files and SHAs are recorded in Session 342.
+
+Candidate issues to resolve before 8.0 exit / 8.1 design: runtime cache currently applies network-first caching to all same-origin GETs except /api, /admin and /auth; route-level sensitivity classification is not complete; cache age/entry limits/freshness/eviction/quota handling and response validation are not visible; immediate skipWaiting + old-cache deletion has no visible user-mediated update lifecycle; registration errors are silent; offline banner claim is broader than proven cached coverage. These are source-level observations, not runtime test findings.
+
+**8.0 remains IN PROGRESS / NOT ACCEPTED.** Next: classify all 37 routes and data sources, map cache eligibility/exclusions and user-specific content boundaries, verify install icon metadata and current product claims, then publish complete inventory. Only after that prepare 8.1 offline/freshness contract. No code/runtime change or deployment.
