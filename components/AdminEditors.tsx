@@ -356,13 +356,13 @@ function TestsEditor() {
     try {
       const { data, error } = await sb.from("test_questions").select("question_id").eq("test_id", testId);
       if (requestId !== linkedRequestRef.current) return;
-      if (error) { setLinkedLoadError(\`Could not load attached questions: \${error.message}\`); setLinkedLoading(false); return; }
+      if (error) { setLinkedLoadError(`Could not load attached questions: ${error.message}`); setLinkedLoading(false); return; }
       setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id))));
       setLinkedLoadError("");
       setLinkedLoading(false);
     } catch (error) {
       if (requestId === linkedRequestRef.current) {
-        setLinkedLoadError(\`Could not load attached questions: \${error instanceof Error ? error.message : "request failed"}\`);
+        setLinkedLoadError(`Could not load attached questions: ${error instanceof Error ? error.message : "request failed"}`);
         setLinkedLoading(false);
       }
     }
