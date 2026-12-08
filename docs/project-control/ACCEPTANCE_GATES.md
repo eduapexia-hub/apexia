@@ -1791,3 +1791,22 @@ This is an owner-directed milestone scope exit, not a denominator-completeness p
 | B2G-7.3 seal | NOT ELIGIBLE | Design, executable QA and independent-review gates remain |
 
 No tests/build/generator/network/DB/canonical mutation, deployment, billing or merge occurred in Sessions 313–315.
+
+
+## Senior Session 341 — B2G-7.3 owner-qualified closure (2026-12-08)
+
+| Gate | Final disposition | Evidence / qualification |
+|---|---|---|
+| A01–A30 semantic assertions | PASS | 97/97 on tested code/workflow SHA 5ce88423cd35964f0c323ad9073dbddec7c410d2 |
+| Global semantic assertions | PASS | 12/12 |
+| H0–H5 | PASS | Session 339 evidence; H5 is test-only staged atomic output helper |
+| H6 isolation/containment | PASS WITH QUALIFICATION | Docker `--network=none`, read-only root/workspace, temp storage, loopback-only/zero routes during isolated execution; checkout and image acquisition occurred before isolation |
+| Automated suite | PASS | Actions run 48022165810; 74/74 tests |
+| Legacy static CSV parity | PASS | 5/5 byte-identical; no-change guard |
+| Independent natural-person review | WAIVED BY OWNER — NOT PERFORMED | Explicit owner exception D-B2G-026; zero PR #18 reviews/threads; no independent review claim |
+| Owner review/acceptance | PASS WITH QUALIFICATIONS | Owner personally reviewed and explicitly accepted the package and review exception |
+| B2G-7.3 seal | SEALED WITH QUALIFICATIONS — OWNER ACCEPTED | Session 341; synthetic/test-only scope and residual qualifications retained |
+| B2G-8 entry | ELIGIBLE FOR CONTROLLED PLANNING | Recover B2G-8 plan and entry criteria first; no implementation approval implied |
+| M5 acceptance | NOT ACCEPTED | Separate full M5 gates remain; no change |
+
+The owner exception applies only to B2G-7.3 and does not satisfy or waive independent review requirements for later work or M5. No production/schema/data/DB/consumer/deployment/merge action is authorized.
