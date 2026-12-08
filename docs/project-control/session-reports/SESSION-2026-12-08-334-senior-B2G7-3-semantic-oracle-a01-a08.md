@@ -52,3 +52,19 @@
 ## 6. Next action
 
 Implement A09–A17 as the next bounded semantic slice, first validating the expected output semantics against the exact fixture structures. Keep assertion IDs one-to-one, preserve all negative cases, run the full isolated suite on the exact new HEAD, and update the matrix only for predicates that actually execute and pass. Then proceed through A18–A30, the 12 global invariants and H3–H6. Obtain exact-HEAD independent human review and owner acceptance before any 7.3 seal.
+
+
+## 7. Final publication verification
+
+Session report, archive index and project-control updates were committed and fetched back:
+
+- Initial report commit: `3ae60a5ada33e71835c312a672d9cc74acd70bbf`.
+- Archive README index commit: `eb6de5cc4662482c1d709d59bb9de346dd19bb66`.
+- CURRENT_STATE commit: `1c4df26442ae6138c63a8b0a6192b5f395db62be`.
+- BLOCKERS commit: `a78555aaf2c7fe9ebedd427150b6b643d8baa70f`.
+- SESSION_LOG commit: `0dc198abda78df289d562dd3e179e027d153d217`.
+- ACCEPTANCE_GATES commit: `6e18a88d98a4daeb6e49100e444fdf44c9e43d89`.
+- EVIDENCE_INDEX commit: `7310b3ea2015e4674954ad8f2d63db6d47345bd3`.
+- WORK_REGISTER commit and branch HEAD before this final report addendum: `73e179c239c71d6b11b38c72f9dbba2e3d7ac43c`.
+- Fetch-back verified the report, archive index, and coverage matrix. The matrix contains exactly 24/97 per-case assertions with runtimeStatus PASS; the Actions run remains completed/successful.
+- This addendum is the final publication record; the resulting commit is separately checked as the new branch HEAD.
