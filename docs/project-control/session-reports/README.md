@@ -1513,3 +1513,8 @@ Actions run 47576704621 on candidate 71990f4 completed SUCCESS with 75/75 Python
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md](SESSION-2026-12-08-359-senior-B2G8-4-exact-revision-validation-and-closeout-gate.md) | Sole Senior — B2G-8.4 exact-revision validation and closeout gate | Adds a read-only GitHub Actions validation workflow; corrects a brittle syllabus retry assertion; exact-head focused tests 9/9 and TypeScript pass; production build pending; enumerates remaining live-component, lifecycle, form and manual acceptance blockers. 8.4 remains unsealed. |
+
+
+### Session 359 validation outcome update
+
+Session 359's GitHub Actions run `48114157476` subsequently completed SUCCESS: npm ci, 9/9 focused tests, TypeScript and production build passed on code SHA `3178e68ad9be74158419083d721540b61eec22b2`. Six later commits are documentation-only. Remaining 8.4 implementation and manual gates are still open.
