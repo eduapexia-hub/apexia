@@ -1,7 +1,7 @@
 ## Senior Session 365 addendum — scoped nested list errors (2026-12-09)
 
 - Fixed the remaining source-level LessonsEditor cross-list error coupling: subject, chapter and lesson reads now own independent error state; each success clears only its own error; the retry banner aggregates remaining errors; the lesson empty-state uses only lesson-load failure.
-- Exact code/test candidate `0a82ec09719361ab84923d6c28d5f460b580704b`. Actions run #216 (`48141169333`): network UX 28/28, AdminEditors 14/14, TypeScript PASS; production build/repository assertions still IN PROGRESS at update time. Earlier run #213 failed two stale assertions expecting shared loadError; corrected.
+- Exact code/test candidate `0a82ec09719361ab84923d6c28d5f460b580704b`. Actions run #216 (`48141169333`): network UX 28/28, AdminEditors 14/14, TypeScript PASS; production build/repository assertions PASS: exact-head run #216 SUCCESS, 1,300/1,300 pages and repository assertions PASS. Earlier run #213 failed two stale assertions expecting shared loadError; corrected.
 - Latest PR #24 remains OPEN/DRAFT/UNMERGED. Do not rely on earlier run #194 as validation of this newer candidate.
 - Runtime delayed-response browser/component test, live API fault injection, native BN/HI review, durable cleanup recovery and B2G-8.5/8.6 gates remain open. B2G-8.4 NOT SEALED.
 
