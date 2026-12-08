@@ -1550,3 +1550,10 @@ Session 359's GitHub Actions run `48114157476` subsequently completed SUCCESS: n
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md](SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md) | Sole Senior — B2G-8.4 AdminEditors mutation-safety remediation | Implements source-level mutation locks, partial CSV retry safety, test-generation compensation, explicit resource cleanup/retry, all-seven-editor load error/retry/empty states and accessible feedback. Exact Actions run 48135043358 SUCCESS: network 28/28, AdminEditors 12/12, TypeScript and production build PASS, 1,300 pages. Runtime/API/browser/manual acceptance remains open; B2G-8.4 not sealed. |
+
+
+## New report — 2026-12-09 (Session 365)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md](SESSION-2026-12-09-365-senior-B2G8-4-nested-editor-request-ordering.md) | Sole Senior — B2G-8.4 nested editor request-order race correction | Prevents stale subject/chapter database responses from overwriting the current nested editor selection; adds source-contract regression coverage. First CI exposed an incorrect cleanup-count expectation, transparently corrected; exact-head CI on corrected assertion pending. Runtime/browser/API, native-language and downstream device/performance gates remain open; 8.4 not sealed. |
