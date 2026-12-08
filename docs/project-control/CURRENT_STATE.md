@@ -1,3 +1,13 @@
+## Senior Session 357 — B2G-8.4 first network UX implementation (2026-12-08)
+
+**B2G-8.4: IN PROGRESS / NOT SEALED.** First bounded application changes are published on branch `senior/b2g84-network-status-live-region-2026-12-08`, stacked on Session 356 branch `senior/b2g85-device-accessibility-validation-2026-12-08`. Session 357 report and contract addendum are indexed.
+
+Changes: `components/PwaSetup.tsx` offline notice now has polite atomic status semantics and truthful no-offline-guarantee copy with wrapping; `app/practice/page.tsx` removes unsupported cache availability claim; `app/daily-quiz/page.tsx` distinguishes request rejection from empty questions and retries same date; `components/DbPublic.tsx` owner resources catches failure and retries; `tests/b2g84/network-ux-source.test.mjs` has four static checks and package script `test:b2g84-network-ux`.
+
+Tests/build/Actions/browser/device/a11y/zoom/reflow/performance NOT RUN. This is not runtime validation or 8.4 acceptance. Remaining live exam/test request-state distinction, syllabus retry, broader DbPublic/LiveStrips/LearnJourney/Blueprint/onboarding/push state handling, full form/input-preservation and mutation guard review remain open. 8.5 real-device/browser/accessibility remains NOT SEALED; B2G-8 overall NOT SEALED. Worker stays network-only, no Cache Storage read/write. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+Next: exact-head diff/test review, run narrow source-contract test without full build, then continue remaining route/component fixes.
+
 ### Session 355 addendum — 37-route entry audit
 
 Enumerated all 37 Next.js route page entry points and inspected high-risk request paths. Additional defects: /exams/live and /tests/live conflate request failure with missing/unpublished; /daily-quiz converts sampler failure to empty questions; /practice retry copy overstates offline caching; /resources does not catch rejected resource fetches; /syllabus-prototype has no retry. See B2G-8.4 contract §9. Nested child/form behavior remains open; design only, no implementation.
