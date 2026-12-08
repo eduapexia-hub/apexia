@@ -1,3 +1,12 @@
+### Senior Session 328 — adapter provenance hardening and regression expansion (2026-12-08)
+
+- Expanded test-only adapter with entity identity/reference diagnostics for source Artifact/Version/Locator/Span, source evidence links and AuthorityRoleLink evidence; no evidence transfer across SourceVersions.
+- Added A18 retained-byte SHA-256 reconciliation candidate (preserves both versions and locators; no actual artifact merge), A27 custody/version isolation and A29 cyclic lineage/identity alignment test cases.
+- Corrected lineage detector to accept fixture `from`/`to` edge format as well as adapter `fromId`/`toId`.
+- Added cross-version EvidenceSpan negative test. Test suite has been authored/expanded but NOT EXECUTED; no CI workflow run available.
+- No production schema/canonical data/DB/Supabase/consumer/deployment/billing action.
+- Report: `session-reports/SESSION-2026-12-08-328-senior-B2G7-3-adapter-provenance-hardening-and-regression-tests.md`. Commit: `0395e11066bf57bafd85645cbeade5619dd11281`; report commit `c73f57fd4f3a7a94dd7faca5c5b96b71f6712f81`. B2G-7.3 IN PROGRESS / NOT SEALED.
+
 ### Senior Session 327 — initial adapter and harness implementation (2026-12-08)
 
 - Received owner approval for the exact bounded implementation scope in chat; exclusions explicitly preserved (no production schema freeze, canonical data, DB/Supabase migration, consumer switch, deployment, billing or paid services).
