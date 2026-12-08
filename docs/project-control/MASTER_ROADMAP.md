@@ -1,3 +1,9 @@
+## B2G-8.3 — initial fail-closed cache-safety implementation (Session 347, 2026-12-08)
+
+**Status: IN PROGRESS — SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED.** Owner explicitly approved implementation. The broad same-origin fetch cache was removed; the worker no longer intercepts fetches or reads/writes Cache Storage, deletes only the exact legacy namespace after activation, and retains push notification behaviour. Offline copy is now qualified. Focused Node VM suite: 5/5 PASS on fetched-back source copies.
+
+Implementation record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`. Remaining 8.3 work: establish a zero-cost release-manifest trust root; inventory exact candidate resources and measured sizes; implement pinned manifest/digest/schema/identity validation, staging/commit/pointer, quota and rollback recovery; positive/negative per-class tests; supported browser/Android Cache Storage/offline/update validation; independent review and owner acceptance. No offline payload caching is implemented. B2G-8.4–8.6 remain downstream.
+
 ## B2G-8.2 — cache integrity, privacy/security and update design (Session 346, 2026-12-08)
 
 **Disposition: DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — NOT IMPLEMENTED / NOT RUNTIME-VALIDATED.** Design contract: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`. Defines deny-by-default request/response allowlists; Cache Storage exclusions; trusted-manifest integrity limits; per-class asset/lesson/seed-test/bank-shard validation; staged commit marker and active pointer; quota/eviction recovery; concurrent-tab staged activation and rollback; corruption/interruption recovery; no-JS/route boundaries; and exact-SHA implementation gates.
