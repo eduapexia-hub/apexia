@@ -1,3 +1,27 @@
+## B2G-8.3 — Session 354 disposition (2026-12-08)
+
+- **Safety interlock / containment:** CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED in Session 353. The network-only worker prevents new service-worker cache reads/writes; this is containment, not offline delivery.
+- **Offline-cache feature:** NOT COMPLETE / NOT SEALED. No resource is admitted; trust-root authenticity, release manifest/snapshot binding, validators, measured budgets, staged commit/rollback/quota recovery and browser/Android validation remain unresolved or unimplemented.
+- **Current evidence limits:** 5/5 focused mocked Node tests are inherited, not rerun in Session 354. No full build, Actions, browser/device, accessibility/performance or offline runtime proof. Cloudflare branch preview is not production/runtime proof.
+- **Next work:** B2G-8.4 UX state/copy/accessibility inventory. While worker remains network-only, do not display or imply cached/expired/partial snapshots. Any cache-enabling work requires separately reviewed scope/security approval.
+- B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## B2G-8.3 — Session 348 update (2026-12-08)
+
+- **Independent trust anchor — OPEN / SECURITY CRITICAL.** Same-origin manifest+digest and a key embedded only in a replaceable same-origin worker cannot defend against compromised-origin/deployment substitution. No key was created. Keep cache writes disabled pending accepted threat boundary or independently anchored verifier.
+- **Path eligibility — OPEN.** 762 public blobs / 22,218,709 Git bytes; static location does not establish semantic eligibility. No path allowlist.
+- **Transfer/device budgets — OPEN.** Git blob sizes are not HTTP transfer, decoded size or Cache Storage quota.
+- **Cache pipeline/runtime — OPEN.** Worker remains network-only; staging, commit, quota recovery and browser/Android validation not implemented/run.
+- See Session 348 assessment and report.
+
+## B2G-8.3 — Session 347 remaining implementation blockers (2026-12-08)
+
+- **Trusted release-manifest authenticity/key custody — OPEN.** No approved signing-key custody, release-signing workflow or independent trust root exists. A manifest and digest served from the same compromised origin do not independently authenticate one another. No key was generated or stored. Required: define a zero-cost trust root and explicit compromise limitations before enabling resource caching.
+- **Measured resource inventory and numeric byte budgets — OPEN.** The referenced blueprint JSON contains 17,144,211 UTF-8 text characters and is excluded from precache. Complete compressed/decoded sizes for all candidate static, lesson, test and bank resources and supported-device storage measurements are not available. Required: exact resource inventory and measurements before setting budgets.
+- **Full cache implementation/runtime proof — OPEN.** Current worker is intentionally network-only. No lesson/topic, seed-test, bank-shard or hashed-build-asset cache pipeline exists. Browser/Android Cache Storage, offline, multi-tab, quota, update/rollback, accessibility and performance tests remain NOT RUN.
+- **Independent review — OPEN.** Session 347 was performed by the sole senior; no independent human review was available/performed.
+- **Impact:** Offline saved-page/lesson capability is not promised. Existing live features continue to require network; push behaviour is retained at source level. Do not claim B2G-8.3 complete or enable caching until the gates above are evidenced.
+
 ## B2G-7.3 — Session 340 final review gate
 
 - All executable gates PASS: 97/97 per-case, 12/12 global, H0–H6 (H6 scope-qualified), 74/74 tests, 5/5 legacy CSV parity.
@@ -2114,3 +2138,29 @@ B2G-8 is no longer blocked by B2G-7.3, but its own plan, dependencies and entry 
 - Install icons exist but actual PNG dimensions/maskable safe zone and browser/device installability are not verified.
 - Offline banner wording may overstate coverage; registration failure is silent and no explicit update UX is visible.
 - No runtime/browser/device/build tests were run. Keep B2G-8.0 open; do not implement before route classification and 8.1/8.2 contracts.
+
+
+## B2G-8.3 Session 351 — dataset/asset and producer-chain blockers (2026-12-08)
+
+- All 13 public Jobs data files inspected; no dataset admitted. Notices JSON/CSV and vacancies CSV are network-only under 8.1 live/current notice/deadline/status policy. Search index mixes multiple classes and requires versioned generation binding. Other data files need source provenance, schema/identity/freshness, response validation and trusted manifest.
+- Nine static asset candidates (640,803 Git bytes) remain NOT_ADMITTED; current URLs are unversioned and exact build-manifest identity, hashes/lengths, HTTP transfer and device measurements are open.
+- Additional generated payloads `/jobs/search.json`, `/jobs/search-terms.json`, `/jobs/life/data/catalogue.json` require separate manifest/class/freshness validation. Life catalogue schema/build timestamp observed but corpus/rules/build provenance not independently proven.
+- Life Engine candidate profile, attempts and milestones in localStorage key `apexia.life.profile.v1` are NEVER CACHE.
+- Jobs generator source identified; no release-wide deterministic manifest/snapshot binding all data, relations, rule/corpus inputs, generated pages/search/Life catalogue and static assets is proven.
+- Same-origin manifest/digest/key does not anchor against compromised-origin/deployment substitution. No signing key created; trust-root/key custody remains OPEN.
+- Actual transfer/decoded/device budget, schema/identity/timestamp/hash/header validation, staged commit/pointer, rollback, quota recovery, browser/Android Cache Storage/offline/update, accessibility/performance and independent review remain OPEN/NOT RUN.
+- Interim worker remains network-only. No path/resource admitted. B2G-8.3 IN PROGRESS / NOT SEALED.
+
+
+## B2G-8.3 — Session 352 blocker disposition (2026-12-08)
+
+**Resolved by containment, not feature completion:** keeping the worker network-only and Cache Storage reads/writes disabled removes the active cache pipeline's immediate trust, quota, partial-write and stale-response exposure. This avoids introducing an untrusted cache path while no independent trust anchor, resource allowlist or measured budgets exist.
+
+**Still OPEN / NOT CLEARED for offline-cache delivery:** separately anchored trust/authenticity and key custody; deterministic release manifest/snapshot binding; semantic per-resource allowlist and schema/identity/freshness/response validation; measured HTTP transfer/decoded/device storage budgets; staged commit, active pointer, failure injection, quota recovery and previous-known-good rollback; browser/Android offline/update/multi-tab validation; full build/regression/CI, accessibility/performance; independent review.
+
+No cache resource is admitted. No budget or authenticity claim is made. Full B2G-8.3 remains NOT SEALED. Recommended split disposition (safety interlock complete with qualifications; offline-cache product incomplete) requires explicit owner acceptance before any qualified seal is recorded. See Session 352 report. PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## B2G-8.3 — Session 353 owner-approved disposition (2026-12-08)
+
+Owner accepted the qualified split closure. The safety interlock/containment baseline is CLOSED WITH QUALIFICATIONS while the worker remains network-only and Cache Storage reads/writes stay disabled. This is not offline-cache feature delivery: overall B2G-8.3 remains NOT SEALED / NOT ACCEPTED as an offline-cache milestone. All trust, manifest, allowlist, validation, budget, staged commit/quota/rollback, browser/Android, full build/CI, accessibility/performance and independent-review gates listed in Session 352 remain OPEN or NOT RUN. No cache resources admitted. Do not enable cache or claim offline readiness without separate approved implementation and evidence. See Session 353 owner acceptance report.

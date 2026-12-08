@@ -1,3 +1,31 @@
+## Senior Session 354 — B2G-8.3 qualified safety closure and 8.4 handoff (2026-12-08)
+
+- Recovered full Library operating prompt and Sessions 352–353; verified PR #20 OPEN/DRAFT/UNMERGED, source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233, zero PR reviews/threads, empty Actions workflow/status lookups, and preview-only Cloudflare success comment.
+- Fetched current public/sw.js, components/PwaSetup.tsx and focused test source. Confirmed network-only worker/no fetch interception/no Cache Storage reads or writes/exact legacy cache deletion/push retention/truthful offline notice. 5/5 tests are prior evidence, not rerun.
+- Reconciled Session 353 owner decision: safety interlock CLOSED WITH QUALIFICATIONS; offline-cache feature NOT COMPLETE; overall 8.3 NOT SEALED. Updated control centre and report index.
+- Next: B2G-8.4 repository-only UX state inventory, state/copy/accessibility matrix and deterministic test design. Cache-dependent behavior remains unavailable; separate scope/security approval required before enabling cache functionality.
+- No app/runtime/cache/DB/auth/secrets/production/deployment/billing/PR lifecycle change; no tests or Actions run.
+
+### Senior Session 348 — B2G-8.3 trust-root and resource inventory (2026-12-08)
+
+- Read full Library `ApexJobMasterGPT.md`; recovered Session 347 report, archive and control records at PR head.
+- PR #20 OPEN/DRAFT/UNMERGED at `9595bdc445f60925d534dccf501c02a3e966cb0a`; 0 reviews/comments. Exact-head Cloudflare check IN_PROGRESS; earlier successful preview comment refers to `2c003d4692d11b13bd2e963589833ee60984e2a4`.
+- Exact-head public tree: 762 blobs / 22,218,709 Git bytes; `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint excluded. No path allowlist or numeric budget.
+- Same-origin trust limitation documented; no key created; worker remains network-only. No tests/build/Actions/runtime/DB/auth/production/billing action.
+- Report and assessment paths recorded in Session 348 artifacts.
+
+### Senior Session 347 — B2G-8.3 initial fail-closed cache-safety implementation (2026-12-08)
+
+- Owner explicitly approved B2G-8.3 implementation under the B2G-8.2 security constraints and zero-cost/no-production boundary.
+- Recovered ApexJobMasterGPT.md, Session 346, 8.2 design, 8.1 contract, 8.0 inventory, control centre and archive.
+- Source audit found broad same-origin GET caching, unvalidated bank-shard caching, homepage fallback, unawaited cache writes, unconditional skipWaiting/client claim and broad cache deletion in the old worker.
+- Isolated branch replaces fetch/cache behaviour with a fail-closed network-only worker; deletes only the exact known legacy cache after activation; retains push notification/deep-link handlers; corrects offline banner copy.
+- Added five focused Node VM tests and `npm run test:b2g83-sw`; local isolated run: 5/5 PASS. Not browser/Android/Cache Storage runtime proof.
+- Trusted manifest authenticity/key custody and byte budgets remain OPEN; large 17,144,211-character blueprint JSON excluded. Full offline cache implementation remains NOT COMPLETE.
+- Report: `session-reports/SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md`; design record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`.
+- Branch `senior/b2g83-cache-safety-baseline-2026-12-08`; PR #20 OPEN/DRAFT/UNMERGED stacked on PR #19. No merge, deployment, Actions, build, DB/Supabase, auth/RLS, secrets or billing action.
+- Next: establish zero-cost trust root; complete exact asset/resource inventory and measured byte budgets; implement staged verified cache classes and rollback tests; browser/Android validation; keep 8.3 open until all gates pass.
+
 ### Senior Session 346 — B2G-8.2 cache integrity/privacy/security/update design (2026-12-08)
 
 - Recovered ApexJobMasterGPT.md, Session 345, 8.1 contract, B2G-7-to-9 blueprint and live PR #19.
@@ -2338,3 +2366,39 @@ Created `senior/b2g73-integrated-design-2026-12-07` from latest PR #15 head `bd9
 - No application, worker, manifest, UI, server header, Supabase/RLS, auth, push, DB, production, build/test, browser/offline/device/accessibility, Actions, deployment or billing change. No runtime success claim.
 - PR #19 remains OPEN / DRAFT / UNMERGED; no merge or deployment.
 
+
+
+- Session 348 publication: control/report commit `b899cad7d11be8f275e655088c38280a165f4667`; 762-row CSV commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`; final report/control addendum parent `6d625f2a256be1ee2697342fee76946ebe15ebed`. Exact-head check remained IN_PROGRESS; no production action.
+
+## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
+
+Verified private repo `eduapexia-hub/apexia`, PR #20 OPEN/DRAFT/UNMERGED and branch `senior/b2g83-cache-safety-baseline-2026-12-08`, start SHA `886671a499c8520de6c43704eb3c0a14ec92a20c`. Recovered Library ApexJobMasterGPT.md, PR-head relay records, 8.1 contract, 8.2 design and Session 348 inventory. Parsed 762 inventory rows and reconciled 22,218,709 Git bytes, extension counts and categories. Path-class review leaves all 761 non-blueprint resources NOT_ADMITTED; blueprint excluded. No cache allowlist or writes. Published Session 349 report and path-class assessment. No tests/build/Actions/browser/device/DB/auth/production/deployment/billing action. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: dataset-by-dataset and exact build-asset mapping, still no admission until trust and runtime gates pass.
+
+
+## Senior Session 350 — B2G-8.3 dataset cache eligibility review (2026-12-08)
+
+Fetched all 13 public Jobs data files at PR #20 source head `2c7923afc1ab38b908c281ebf262f0b459f76a73`; parsed JSON structures/counts/nulls and inspected CSV projections. Notices/vacancies explicitly network-only; search index not admitted due mixed classes; remaining data not admitted pending generation/provenance/freshness/trust and runtime validation. Published Session 350 assessment/report. No code, data, cache writes, tests/build/Actions/browser/device/DB/auth/production/deployment/billing change. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. Next: producer-chain and exact build-asset mapping.
+
+
+## Senior Session 351 — B2G-8.3 asset and producer-chain mapping (2026-12-08)
+
+Fetched nine static assets, search payloads, Life Engine sources/catalogue and exact generator source at PR #20 tree. All candidate assets/payloads remain NOT_ADMITTED; no trusted release-wide generation manifest or transfer/device budget proven. Identified Life Engine localStorage profile/attempt/milestone state (`apexia.life.profile.v1`) as NEVER CACHE. Generator raw/gzip report is build-only, not device measurement. Published mapping and report. No code/cache/DB/auth/secret/production/deployment/billing changes or tests/build/Actions/runtime run. B2G-8.3 IN PROGRESS/NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Senior Session 352 — B2G-8.3 blocker-clearing and closure assessment (2026-12-08)
+
+- Exact assessed PR #20 head: `f058cadd025d59619d83ecdd63293be39d0552d5`; report: `docs/project-control/session-reports/SESSION-2026-12-08-352-senior-B2G8-3-blocker-clearing-and-closure-assessment.md` (commit `738a2faebbb1d1487ac87d26d3838805e33dd232`).
+- Recommended containment: keep Cache Storage reads/writes disabled. This removes the active cache pipeline's trust/quota/partial-write/stale-response risk but is not offline-cache delivery.
+- Proposed split disposition: safety interlock COMPLETE WITH QUALIFICATIONS; offline-cache product NOT COMPLETE; full B2G-8.3 NOT SEALED absent owner acceptance and feature gates.
+- No cache paths admitted, budget claimed, signing key/secret created, staging/commit/rollback implemented, or browser/device validation performed. No app/runtime/DB/auth/production/deployment/billing change.
+- PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+### Senior Session 353 — Owner acceptance of qualified safety disposition (2026-12-08)
+
+- Owner explicitly accepted Session 352 recommendation and split boundary.
+- Safety interlock/containment baseline CLOSED WITH QUALIFICATIONS; network-only worker and Cache Storage reads/writes disabled remain the posture.
+- Offline-cache product delivery NOT COMPLETE; B2G-8.3 overall feature milestone NOT SEALED / NOT ACCEPTED as offline-cache delivery.
+- No app/runtime/cache/DB/auth/secret/production/deployment/billing change, tests/build/Actions/browser/device validation, or PR merge performed.
+- All Session 352 feature gates remain open; separate scope approval required before cache feature implementation. See Session 353 owner acceptance report.
+- B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.

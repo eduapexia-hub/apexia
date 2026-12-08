@@ -1,3 +1,19 @@
+## Current checkpoint — Senior Session 354 (2026-12-08)
+
+B2G-8.3 safety interlock/containment is **CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED** under Session 353. The offline-cache product is **NOT COMPLETE / NOT SEALED**; Cache Storage reads/writes remain disabled. PR #20 is OPEN/DRAFT/UNMERGED. Session 354 verified the current network-only worker and test-source presence, but did not rerun tests, build, Actions or browser/device validation. Cloudflare's successful deployment comment is branch-preview evidence only. Next workstream is B2G-8.4 offline/poor-network states and lifecycle UX, initially repository-only UX/state inventory and test design. See [Session 354](session-reports/SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md).
+
+B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## Current checkpoint — Senior Session 348 (2026-12-08)
+
+B2G-8.3 remains **IN PROGRESS / NOT SEALED**. Session 348 inventoried 762 public files / 22,218,709 Git blob bytes and documented the same-origin trust limitation. No resource path or numeric budget is approved; worker remains network-only. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_AND_TRUST_ROOT_ASSESSMENT_SESSION348_2026-12-08.md` and Session 348 report. PR #20 OPEN/DRAFT/UNMERGED; 0 reviews; exact-head Cloudflare check IN_PROGRESS at retrieval. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+## Current checkpoint — Senior Session 347 (2026-12-08)
+
+B2G-8.3 implementation is **IN PROGRESS — FAIL-CLOSED SAFETY INTERLOCK IMPLEMENTED; OFFLINE CACHE IMPLEMENTATION NOT COMPLETE / NOT SEALED**. Owner explicitly approved implementation. The prior broad same-origin fetch/cache worker was replaced with a network-only worker that deletes only the exact known legacy cache after activation, retains push notifications and removes the unsupported saved-pages/lessons offline claim. Five focused Node VM tests pass; no browser/Android runtime proof exists.
+
+Trusted manifest authenticity/key custody and measured byte budgets remain OPEN. The 17,144,211-character blueprint JSON is excluded. No offline payload caching, full build, Actions, deployment, DB/Supabase, auth/RLS, secrets or billing action occurred. See the B2G-8.3 implementation record and Session 347 report. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 ineligible.
+
 ## Current B2G-8 checkpoint — Senior Session 342 (2026-12-08)
 
 B2G-7.3 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-026. The owner personally reviewed and explicitly waived the second-person review for B2G-7.3 only; independent human review is honestly recorded as **WAIVED BY OWNER — NOT PERFORMED**. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED.
@@ -568,3 +584,8 @@ B2G-6.2 **COMPLETE WITH QUALIFICATIONS — STATIC REPOSITORY INVENTORY ONLY**. P
 - **M5:** NOT ACCEPTED. **B2-F G-11:** DEFERRED. **M6:** remains gated.
 - **Report:** [Session 345](session-reports/SESSION-2026-12-08-345-senior-B2G8-1-contract-completion-and-qualified-seal.md).
 
+
+
+### Session 348 path-level inventory addendum
+
+Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: all 762 public blobs are listed with path, Git size, blob SHA and provisional disposition. One blueprint excluded; 761 others not admitted. The CSV is an inventory only, not a cache allowlist or device budget. Follow-on documentation commit: `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.

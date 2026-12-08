@@ -1,3 +1,20 @@
+## Session 348 — B2G-8.3 resource inventory and trust assessment
+
+- Exact head `9595bdc445f60925d534dccf501c02a3e966cb0a`; tree `truncated=false`; 762 public blobs / 22,218,709 Git bytes. `public/jobs/` 739 / 3,816,241; `public/data/` 14 / 17,803,753; blueprint 17,365,709 bytes excluded. Git bytes are not transfer/device measurements.
+- Exact source blobs: worker `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`; manifest `9a63db483080c9d694cb0fab09864cd8628d803f`; PWA setup `e04fa127e780cb94740d0310e5c07cb5284d2ecd`; package `46d733feb88e5d53158d88c97611aca9ea877d91`.
+- PR #20 0 reviews / 0 inline comments; exact-head Cloudflare check IN_PROGRESS at query time.
+- Assessment `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_AND_TRUST_ROOT_ASSESSMENT_SESSION348_2026-12-08.md`; report Session 348.
+
+## Session 347 — B2G-8.3 fail-closed cache-safety implementation
+
+- Governing design: `docs/b2g/B2G-8.2_CACHE_INTEGRITY_PRIVACY_SECURITY_AND_UPDATE_DESIGN_2026-12-08.md`.
+- Implementation record: `docs/b2g/B2G-8.3_FAIL_CLOSED_SERVICE_WORKER_CACHE_SAFETY_IMPLEMENTATION_2026-12-08.md`.
+- Session report: `session-reports/SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md`.
+- Predecessor source blobs: worker `3cb1ad81d0d096dae32c0517cd534795de415e02`; PWA setup `d1407166aa4feeddf8cc57a06402a350d3714dcb`; manifest `9a63db483080c9d694cb0fab09864cd8628d803f`; push setup `dac74674d8a0d0910fe33e5bc0f873223297124e`; layout `77a6e23d120d02ec8321f5b8c2543401775948d6`; blueprint JSON `174ad6bc7339ab73001d64a56fab9315f1d2d39b`.
+- Implementation blobs: worker `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`; PWA setup `e04fa127e780cb94740d0310e5c07cb5284d2ecd`; package `46d733feb88e5d53158d88c97611aca9ea877d91`; test `e8f3b4f8d85dc097f6de023af3779dcf3768aed6`.
+- Test command `node --test tests/b2g83/service-worker-safety.test.mjs`: 5/5 PASS in isolated Node VM workspace; mocks only, not browser/Android runtime.
+- No full build, Actions, browser/device/offline, DB/Supabase, deployment, secrets or billing action.
+
 ## Session 340 — final independent-review handoff
 
 - Review packet: `docs/b2g/B2G-7.3_FINAL_INDEPENDENT_HUMAN_REVIEW_REQUEST_SESSION339_2026-12-08.md`.
@@ -1912,3 +1929,22 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - `docs/b2g/B2G-7.3_ADVERSARIAL_FIXTURES_SESSION314_2026-12-07.json` — 30 synthetic A01–A30 vectors; not executed.
 - `docs/b2g/B2G-7.3_CONSUMER_COMPATIBILITY_AND_REVERSIBLE_ADAPTER_MATRIX_SESSION315_2026-12-07.md` — bounded consumer read/write matrix and reversible adapter/rollback design.
 - Session reports 313, 314 and 315 are indexed in `docs/project-control/session-reports/README.md`.
+
+
+## Session 348 — path-level public resource inventory
+
+- `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`: 762 public blobs, exact path + Git blob size + blob SHA + provisional bucket/disposition/reason. One blueprint excluded; 761 resources not admitted pending semantic review. This is not a cache allowlist and Git blob sizes are not transfer/device measurements.
+- Inventory generated from recursive Git tree at Session 348 source head `9595bdc445f60925d534dccf501c02a3e966cb0a`; follow-on documentation commit `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25`.
+
+- Session 348 publication commits: `b899cad7d11be8f275e655088c38280a165f4667` (report/control); `b2ac7214324c511ea488d7bcf5b0f5ff05e67c25` (762-row resource CSV); `6d625f2a256be1ee2697342fee76946ebe15ebed` (report/assessment/evidence/current-state addendum). Exact-head Cloudflare check in progress at last retrieval.
+
+## B2G-8.3 Sessions 349–351 — path, dataset and asset disposition (2026-12-08)
+
+- `docs/b2g/B2G-8.3_SESSION349_PATH_CLASS_DISPOSITION_2026-12-08.md`: 762-row inventory arithmetic and path-class disposition; 761 NOT_ADMITTED, 1 EXCLUDED.
+- `docs/project-control/session-reports/SESSION-2026-12-08-349-senior-B2G8-3-path-class-disposition.md`: Session 349 exact repo/PR reconciliation, inventory QA, trust and next gate.
+- `docs/b2g/B2G-8.3_SESSION350_DATASET_CACHE_ELIGIBILITY_REVIEW_2026-12-08.md`: all 13 public Jobs data files; schema/null/row counts; notices/vacancies network-only; no cache admission.
+- `docs/project-control/session-reports/SESSION-2026-12-08-350-senior-B2G8-3-dataset-cache-eligibility-review.md`: Session 350 dataset source review.
+- `docs/b2g/B2G-8.3_SESSION351_ASSET_AND_PRODUCER_CHAIN_MAPPING_2026-12-08.md`: nine static assets, search payloads, Life catalogue, localStorage boundary and Jobs generator; all candidates NOT_ADMITTED.
+- `docs/project-control/session-reports/SESSION-2026-12-08-351-senior-B2G8-3-asset-and-producer-chain-mapping.md`: Session 351 asset/producer-chain review.
+
+Sessions 349–351 are read-only source/metadata investigations and project-control records. No resource allowlist or cache writes, no trust key/secret, no app/DB/auth/production/deployment/billing change, and no browser/Android/runtime test. B2G-8.3 remains IN PROGRESS / NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED.

@@ -1,3 +1,39 @@
+## Senior Session 348 — B2G-8.3 trust-root and inventory checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-head public-tree inventory | PASS — METADATA ONLY | 762 public blobs / 22,218,709 Git bytes; not transfer/device measurements |
+| Worker/manifest/PWA reconciliation | PASS — SOURCE ONLY | Exact PR-head blobs; worker network-only |
+| Trust-root compromise boundary | PARTIAL / OPEN | Same-origin trust limitations documented; independent verifier unresolved |
+| Path-level cache allowlist | OPEN | No paths admitted |
+| Transfer/decoded sizes and device budgets | OPEN | Not measured |
+| Cache validation/staging/rollback | NOT IMPLEMENTED | No cache writes |
+| Browser/Android offline/update validation | NOT RUN | No runtime tests |
+| Independent human review | NOT PERFORMED | 0 PR reviews / 0 inline comments |
+| B2G-8.3 overall | **IN PROGRESS / NOT SEALED** | Fail-closed interlock only |
+
+No code/runtime/cache writes, build, Actions dispatch, DB/Supabase, auth/RLS, secrets, production deployment, merge or billing action.
+
+## Senior Session 347 — B2G-8.3 implementation checkpoint (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Explicit owner implementation approval | PASS | Current Session 347 conversation; scoped to 8.2 constraints |
+| Old broad same-origin GET cache removed | PASS — SOURCE IMPLEMENTATION | New worker has no fetch event handler |
+| Exact known legacy cache cleanup | PASS — NODE MOCK | Activation awaits deletion of only `apexia-v253-2026-11-06-wave36-editorial` |
+| Unknown cache namespaces preserved | PASS — SOURCE / NODE MOCK | No cache key enumeration or generic deletion |
+| Push display and deep link retained | PASS — NODE MOCK | Two focused tests |
+| Offline banner truthful | PASS — SOURCE ASSERTION | No saved-pages/lessons promise |
+| Focused Node safety tests | PASS | 5/5, 0 failures, 0 skipped; mocked VM only |
+| Trusted release-manifest authenticity/key custody | OPEN | No signing key or trust-root design approved/implemented |
+| Complete eligible-resource allowlist and integrity pipeline | NOT IMPLEMENTED | No lesson/test/bank/build-asset cache writes |
+| Numeric byte budgets | OPEN | Full asset inventory/device measurements not complete; large blueprint JSON excluded |
+| Browser/Android Cache Storage and offline/update/rollback | NOT RUN | No real browser/device runtime |
+| Full build, Actions, accessibility, performance | NOT RUN | No CI/build execution |
+| Independent human review | NOT PERFORMED | Sole-senior implementation; no independent reviewer |
+| B2G-8.3 overall | **IN PROGRESS / NOT SEALED** | Safety interlock only; full offline cache implementation remains open |
+
+No production, DB/Supabase, auth/RLS, secret, paid-service, deployment, billing or merge action.
 ## Senior Session 346 — B2G-8.2 design disposition (2026-12-08)
 
 | Gate | Status | Qualification |
@@ -1877,3 +1913,101 @@ No change to B2G-7.3 owner-qualified seal, B2-F G-11 deferred status, M5 NOT ACC
 | Runtime/device/accessibility validation | NOT PERFORMED | Later 8.5/8.6 |
 | B2G-8.1 overall | **COMPLETE WITH QUALIFICATIONS — OWNER-AUTHORISED CONTRACT BASELINE** | No implementation authority |
 
+
+
+## Senior Session 349 — B2G-8.3 path-class disposition (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Session 348 inventory parse/count/extension arithmetic | PASS — METADATA ONLY | 762 rows, 22,218,709 Git blob bytes; not transfer/device measurements |
+| Path-class policy reconciliation | COMPLETE WITH QUALIFICATIONS | 733 generated pages, 13 datasets, 9 asset candidates, 6 control/navigation, 1 excluded blueprint; no resource admitted |
+| Semantic allowlist | OPEN — 0 ADMITTED | Each resource needs exact identity/class/freshness/provenance and response validation |
+| Trust-root authenticity/key custody | OPEN | Same-origin manifest/digest/key does not anchor compromised-origin verification |
+| Transfer/decoded/device budgets | OPEN | No measured HTTP/device evidence |
+| Validators/staged commit/rollback/quota recovery | NOT IMPLEMENTED | Network-only worker retained |
+| Browser/Android/offline/update/accessibility/performance | NOT RUN | No runtime evidence |
+| Independent human review | NOT PERFORMED | No independent reviewer |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 349 report and path-class disposition document |
+
+PR #20 remains OPEN/DRAFT/UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No app, runtime, DB/Supabase, auth/RLS, secrets, production, deployment or billing changes.
+
+
+## Senior Session 350 — B2G-8.3 dataset cache eligibility (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 13 dataset source/schema inspection | COMPLETE WITH QUALIFICATIONS | JSON row/key/null counts and CSV source structure inspected |
+| Notices and vacancies offline cache | EXCLUDED | Current/live official notice, dates, deadline and status must remain network-only |
+| Search index cache admission | NOT_ADMITTED | Mixed entity classes; generation snapshot binding and freshness not established |
+| Other public dataset admission | NOT_ADMITTED | Provenance, version/freshness, trusted manifest, response validation and budgets open |
+| Generation/snapshot binding | OPEN | Producer chain and cross-file atomicity not proven |
+| Trust-root/authenticity | OPEN | Same-origin verifier limitation remains |
+| Browser/Android/offline/update/accessibility/performance | NOT RUN | No runtime evidence |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 350 report/assessment |
+
+B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; PR #20 OPEN/DRAFT/UNMERGED.
+
+
+## Senior Session 351 — B2G-8.3 asset/producer-chain gates (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Nine static asset path/role inventory | COMPLETE WITH QUALIFICATIONS | 640,803 Git bytes; no URL/hash release pin or transfer/device measurement |
+| Search index/terms and Life catalogue mapping | COMPLETE WITH QUALIFICATIONS | Generated payloads identified; generation/version/freshness trust binding open |
+| Producer chain | PARTIAL / OPEN | Build source identified; release-wide deterministic snapshot/manifest binding not proven |
+| Personal Life Engine localStorage state | NEVER CACHE | Profile/attempt/milestone data excluded from Cache Storage and cache manifest |
+| Trusted manifest/authenticity | OPEN | Same-origin trust-root weakness unresolved |
+| Transfer/device budgets and staged commit/recovery | OPEN / NOT IMPLEMENTED | No runtime evidence |
+| Browser/Android/offline/update/a11y/performance | NOT RUN | |
+| B2G-8.3 overall | IN PROGRESS / NOT SEALED | Session 351 mapping/report |
+
+PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 352 — B2G-8.3 disposition (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Broad worker fetch/cache behavior removed | PASS — SOURCE | Network-only worker; no fetch handler or Cache Storage content reads/writes |
+| Exact legacy cache cleanup | PASS — NODE MOCK / SOURCE | Exact namespace and awaited activation; browser/device cache removal not proven |
+| Push display and deep-link preservation | PASS — NODE MOCK | Prior focused suite 5/5; no native browser test |
+| Resource eligibility / trusted allowlist | OPEN | 0 paths admitted; inventory only |
+| Manifest authenticity / independent trust root | OPEN | Same-origin trust limitation documented; no key or signing service |
+| Numeric transfer / decoded / device budgets | OPEN | Git blob sizes are not these measurements |
+| Cache staged commit / quota / rollback | NOT IMPLEMENTED | No cache writes enabled |
+| Browser / Android offline, update, multi-tab, rollback | NOT RUN | No runtime evidence |
+| Full build / regression / CI | NOT RUN | No Actions dispatch or full build |
+| Accessibility / performance | NOT RUN | No runtime evidence |
+| Independent human review | NOT PERFORMED | No independent reviewer result |
+| Safety interlock | COMPLETE WITH QUALIFICATIONS — PROPOSED | Requires owner acceptance of split disposition |
+| B2G-8.3 offline-cache product | NOT COMPLETE / NOT SEALED | Cannot be sealed as delivered offline feature |
+
+Session 352 recommends keeping Cache Storage reads/writes disabled as the zero-cost, fail-closed containment posture. This clears the immediate risk by not operating a cache, not by implementing the offline feature. Full B2G-8.3 seal remains pending explicit owner acceptance of a qualified safety-baseline closure and resolution/explicit deferral of the feature gates. Report: `docs/project-control/session-reports/SESSION-2026-12-08-352-senior-B2G8-3-blocker-clearing-and-closure-assessment.md`.
+
+
+## Senior Session 353 — Owner acceptance (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner acceptance of split disposition | ACCEPTED | User explicitly approved Session 352 recommendation |
+| Safety interlock / containment baseline | CLOSED WITH QUALIFICATIONS | Network-only worker; Cache Storage reads/writes remain disabled |
+| Offline-cache product functionality | NOT COMPLETE | No resource admitted; no cache pipeline implemented |
+| Full B2G-8.3 feature milestone | NOT SEALED / NOT ACCEPTED | Owner accepted qualified safety closure only, not offline-cache delivery |
+| Remaining feature gates | OPEN / NOT RUN | Session 352 table remains applicable |
+
+Owner acceptance report: `docs/project-control/session-reports/SESSION-2026-12-08-353-owner-acceptance-B2G8-3-qualified-safety-disposition.md`. No implementation, runtime validation, PR merge or deployment authorized by this acceptance.
+
+
+## Senior Session 354 — B2G-8.3 split disposition and B2G-8.4 handoff (2026-12-08)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner acceptance of qualified safety disposition | ACCEPTED — Session 353 | Owner-approved Session 353 report |
+| Safety interlock / containment | CLOSED WITH QUALIFICATIONS | Network-only worker; no fetch interception or Cache Storage reads/writes; exact known legacy namespace only |
+| Offline-cache feature delivery | NOT COMPLETE / NOT SEALED | Zero resources admitted; trust, manifest, validator, budget, staged commit/rollback and runtime gates remain open |
+| Exact-head source review | PASS — SOURCE ONLY | PR #20 source HEAD 79f6ea6bdc68de05b951e3bca814dac5e550a233; worker/PWA/test source fetched back |
+| Focused Node safety tests | PRIOR EVIDENCE ONLY | 5/5 from Session 347; not rerun in Session 354 |
+| Exact-head Actions/status | NO RUN / NO STATUS | No workflow runs or combined statuses returned; no dispatch |
+| Cloudflare | PREVIEW ONLY | Successful branch preview comment for 79f6ea6; not production or offline runtime proof |
+| B2G-8.4 | NEXT — DESIGN/UX AUDIT ONLY | Offline/poor-network and lifecycle UX state matrix; cache-dependent states remain unavailable |
+| B2G-8 overall | IN PROGRESS / NOT SEALED | 8.4–8.6 remain |

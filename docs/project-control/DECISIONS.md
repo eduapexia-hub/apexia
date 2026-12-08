@@ -1,3 +1,13 @@
+## D-B2G-027 — Owner acceptance of B2G-8.3 qualified safety disposition (2026-12-08)
+
+- **Authority:** Explicit owner acceptance in Session 353 of the Session 352 recommendation.
+- **Decision:** B2G-8.3 safety interlock/containment is **CLOSED WITH QUALIFICATIONS — OWNER ACCEPTED**. B2G-8.3 offline-cache product delivery remains **NOT COMPLETE** and the overall offline-cache feature milestone remains **NOT SEALED / NOT ACCEPTED**.
+- **Boundary:** Keep Cache Storage reads/writes disabled. No resource is admitted; no offline availability claim is allowed. This is acceptance of safe containment, not acceptance of delivered offline caching.
+- **Carry-forward:** Trusted manifest authenticity/key custody, release-wide manifest/snapshot binding, semantic resource allowlist and validators, measured transfer/device budgets, staged commit/active pointer/quota recovery/rollback, browser/Android offline/update/multi-tab validation, full build/regression/CI, accessibility/performance and independent review remain open/not performed as documented.
+- **Next:** B2G-8.4 offline/poor-network states and lifecycle UX, beginning with repository-only UX inventory, state/copy/accessibility contract and test design. Cache-enabling work requires separate scope/security approval.
+- **Unchanged:** PR #20 OPEN/DRAFT/UNMERGED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible; $0/no-billing boundary preserved.
+- **Evidence:** Session 352 assessment and Session 353 owner-acceptance report.
+
 ## D-B2G-026 — Owner acceptance of B2G-7.2 qualified seal and B2G-7.3 start (2026-12-07)
 
 - **Authority:** Explicit owner approval in this conversation: seal B2G-7.2 with the six stated qualifications, accept the independent-review exception for this sub-milestone only, and proceed to B2G-7.3.
@@ -718,3 +728,15 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Boundaries:** Test-only synthetic adapter/harness acceptance only. No production schema freeze, canonical data mutation, DB/Supabase action, consumer switch, production runtime, deployment, billing, PR merge or M5 acceptance. No automatic waiver for B2G-8, later sub-milestones or M5.
 - **Next:** B2G-8 may enter its own gated planning/bootstrap after its plan and entry criteria are recovered. B2-F G-11 remains deferred; M5 remains not accepted.
 - **Record:** Session 341 report `docs/project-control/session-reports/SESSION-2026-12-08-341-senior-B2G7-3-owner-qualified-seal-and-B2G8-handoff.md`.
+
+## D-B2G-027 — Owner-authorised B2G-8.3 implementation and fail-closed interim posture (2026-12-08)
+
+- **Authority:** Explicit owner approval in Session 347: “Yes I do approve. Please continue working,” responding to the specific request for B2G-8.3 implementation under B2G-8.2 security constraints, zero-cost policy, isolated changes and no production deployment/database mutation without separate approval.
+- **Decision:** Proceed with isolated B2G-8.3 implementation. Because trusted release-manifest authenticity/key custody and numeric byte budgets remain unresolved, the first implementation slice is a fail-closed safety interlock, not an offline-cache rollout.
+- **Implementation:** Remove the broad fetch handler and Cache Storage read/write path; delete only the exact legacy namespace identified in the predecessor worker after activation; retain push notification display/deep-link handling; correct unsupported offline UI copy.
+- **Rationale:** The prior worker cached arbitrary same-origin GET page responses outside only three narrow exclusions, cached bank shards without validation, used homepage fallback and broad cache deletion. Continuing cache writes before an allowlist/trust/size model is verified would violate B2G-8.2.
+- **Limits:** No signing key, key service, new endpoint, build integration, byte budget or resource-cache pipeline is created. No claim of cryptographic authenticity or offline lesson/test availability. 8.3 remains open.
+- **Alternatives rejected:** Keep broad cache (unsafe); invent a signed-manifest key custody scheme (unapproved); invent device-independent quotas (unsupported); cache the 17,144,211-character blueprint JSON (unbounded/unjustified).
+- **Affected files:** `public/sw.js`, `components/PwaSetup.tsx`, `package.json`, `tests/b2g83/service-worker-safety.test.mjs`, B2G-8.3 implementation record and Session 347 control/report artifacts.
+- **Approver:** Project owner, explicit current-conversation approval. No production adoption, merge or deployment.
+

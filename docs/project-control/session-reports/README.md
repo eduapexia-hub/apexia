@@ -1,3 +1,20 @@
+## New report — 2026-12-08 (Session 354)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md](SESSION-2026-12-08-354-senior-B2G8-3-qualified-safety-close-and-8-4-handoff.md) | Sole Senior — reconcile Session 353 owner acceptance and hand off B2G-8.4 | Verifies exact PR #20 source/head, confirms network-only safety interlock and 5-test source suite presence, records empty exact-head Actions/status lookups and preview-only Cloudflare evidence, synchronizes qualified 8.3 safety disposition and defines 8.4 UX-only next scope. No application/runtime/cache/DB/deployment change. |
+
+## New report — 2026-12-08 (Session 348)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-348-senior-B2G8-3-trust-root-and-resource-inventory.md](SESSION-2026-12-08-348-senior-B2G8-3-trust-root-and-resource-inventory.md) | Sole Senior — B2G-8.3 trust-root and exact-head resource inventory | 762 public files / 22,218,709 Git blob bytes inventoried; same-origin trust limitations documented; cache writes remain disabled; no allowlist or numeric device budget. |
+
+## New report — 2026-12-08 (Session 347)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md](SESSION-2026-12-08-347-senior-B2G8-3-fail-closed-cache-safety-implementation.md) | Sole Senior — B2G-8.3 initial fail-closed cache-safety implementation | Replaces broad same-origin cache interception with a network-only safety worker, removes only the exact legacy cache on activation, preserves push, corrects offline copy and adds 5/5 focused Node VM tests. Full offline cache pipeline, trust model, byte budgets and browser/device validation remain open; 8.3 not sealed. |
+
 ## New report — 2026-12-08 (Session 346)
 
 | Report | Agent / task | Summary |

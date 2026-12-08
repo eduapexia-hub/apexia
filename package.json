@@ -14,7 +14,8 @@
     "test:b2g2-components": "node --test app/jobs/_tests/b2g2/core-components.test.mjs && node app/jobs/_tests/m2b/composites.mjs",
     "test:b2g2-layout": "node --test app/jobs/_tests/b2g2/shared-layout.test.mjs",
     "test:b2g2-domain": "node --test app/jobs/_tests/b2g2/domain-components.test.mjs",
-    "test:b2g2-accessibility": "node --test app/jobs/_tests/b2g2/accessibility-responsive.test.mjs"
+    "test:b2g2-accessibility": "node --test app/jobs/_tests/b2g2/accessibility-responsive.test.mjs",
+    "test:b2g83-sw": "node --test tests/b2g83/service-worker-safety.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",
