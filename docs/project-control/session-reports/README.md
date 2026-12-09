@@ -2093,3 +2093,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md](SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md) | Sole Senior — B2G-9.3 owner contact confirmation and workflow continuation | Records owner-supplied edu.apexia@gmail.com and owner-confirmed primary monitoring. Mailbox test, backup monitor, response targets, data map and export/deletion workflow remain unverified/open; privacy policy unchanged. Rechecks push lifecycle and rate-limit call; no full-repository/deployed proof, no production or data changes. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 450)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md](SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md) | Sole Senior — B2G-9.3 rate-limit retention source trace | Traces `consume_push_rate_limit` to an explicitly VALIDATION PROJECT ONLY migration; its 24-hour cleanup applies to rate-limit rows in that migration, not push subscriptions/logs and is not production evidence. Rechecks push SQL/function/library paths. Owner inbox remains owner-supplied; mailbox/backup/SLA gates open. No deployed or destructive changes. |
