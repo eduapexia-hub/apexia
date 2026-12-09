@@ -164,6 +164,17 @@ assert(candidates.records.filter((x) => x.proposed_action_class === "CONTRADICTI
 assert(candidates.records.filter((x) => x.proposed_action_class === "RELATION_TYPE_REDESIGN_CANDIDATE").length === 10, "eligibility relation redesign denominator must be 10");
 assert(candidates.records.filter((x) => x.proposed_action_class === "LEXICAL_MATCH_ONLY_SOURCE_REVIEW").length === 95, "lexical-only source review denominator must be 95");
 
+const cycleGapCandidates = csv("docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv");
+assert(cycleGapCandidates.records.length === 37 && cycleGapCandidates.headers.length === 12, "F07 exact-cycle gap candidate ledger must be 37 rows / 12 columns");
+const cycleGapKeys = cycleGapCandidates.records.map((x) => x.ledger_edge_no);
+assert(unique(cycleGapKeys), "F07 exact-cycle candidate ledger contains duplicate edge numbers");
+const f07UnboundKeys = f07.records.filter((x) => x.cycle_binding_status === "UNBOUND_TO_EXACT_CYCLE_OR_NOTICE").map((x) => x.ledger_edge_no);
+assert(unique(f07UnboundKeys) && cycleGapKeys.length === f07UnboundKeys.length && cycleGapKeys.every((x) => f07UnboundKeys.includes(x)), "F07 candidate ledger must map one-to-one to all 37 unbound F07 edges");
+for (const r of cycleGapCandidates.records) {
+  assert(r.historical_binding_status === "UNBOUND_TO_EXACT_CYCLE_OR_NOTICE", "F07 cycle candidate must preserve historical unbound status");
+  assert(r.candidate_disposition && r.remaining_gap && r.next_action_and_approval_gate, "F07 cycle candidate must have a disposition, gap and next action");
+}
+assert(lowConfidence.every((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424" || x.session425_source_status !== "NOT_REVIEWED_SESSION425"), "all low-confidence rows must be source-reviewed or explicitly dispositioned");
 const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
 assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
@@ -179,5 +190,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
