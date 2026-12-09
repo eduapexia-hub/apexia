@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 393)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-393-senior-B2G9-1-identity-cycle-route-reconciliation-kickoff.md](SESSION-2026-12-09-393-senior-B2G9-1-identity-cycle-route-reconciliation-kickoff.md) | Sole Senior — B2G-9.1 identity/cycle/route/relation reconciliation kickoff | Started read-only population baseline on isolated PR #28 branch. Verified 268 authority, 35 exam-family and 348 post identities; 380 authority-post, 145 exam-post and 59 exam-authority legacy edges; public exam_cycles/exam_cycle_authority/vacancy_post arrays remain empty. No inferred joins or canonical changes. |
+
 ## New report — 2026-12-09 (Session 392)
 
 | Report | Agent / task | Summary |
