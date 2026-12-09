@@ -2906,3 +2906,13 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - CSV commit `7a62e295d6ca27d554008809167db00310fa1b5c`; report `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`.
 - No canonical/app/DB changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure. Next: continue remaining F07 edges and then 380 authority-post / 145 exam-post reconciliation.
 
+
+
+## Senior Session 404 — B2G-9.1 PSC Clerkship cycle separation (2026-12-09)
+
+- Starting HEAD `f1e4fe1d553ee86da9c1e52d875e34097800fe43`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN/DRAFT/UNMERGED.
+- Official PSC index confirms Clerkship Examination 2024, Advt. 12/2024 (23-12-2024). Separate official detailed advertisement confirms Clerkship Examination 2023, Advt. 13/2023, with PSC holding the exam for LDA/LDC and similar posts across Secretariat, Directorates, District Offices and regional offices. Distinct annual cycles; employing institutions are not one single employer.
+- Appended four Session 404 columns to F07; row #3 annotated, 58/59 not reverified; 59 rows / 56 columns / 0 malformed widths. Broad family remains unbound; no canonical cycle or employer join.
+- CSV commit `1360bf8c4a10c69db40b8dfa32c531e949aec779`; report `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`.
+- 2024 detailed notice/post list remains unresolved. No canonical/app/DB changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
+
