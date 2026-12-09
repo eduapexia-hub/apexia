@@ -1,3 +1,17 @@
+## Senior Session 436 — B2G-8.3 offline-cache implementation
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md`.
+- Implementation dossier: `docs/b2g/B2G-8.3_SIGNED_OFFLINE_CACHE_IMPLEMENTATION_2026-12-09.md`.
+- Owner authorization: D-B2G-033 in `docs/project-control/DECISIONS.md`.
+- Core implementation: `public/sw.js`, `scripts/build-offline-release.mjs`, PWA offline disclosure, question-bank client credential boundary.
+- Tests: `tests/b2g83/offline-cache.test.mjs` (17/17), `tests/b2g83/service-worker-safety.test.mjs` (7/7), `tests/b2g84/network-ux-source.test.mjs` (28/28), `tests/b2g84/admineditors-safety.test.mjs` (16/16), `tests/b2g85/installability-accessibility-source.test.mjs` (10/10).
+- CI: push run 48375001284 and PR run 48375020039 both SUCCESS at code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Offline manifest inventory: 1,327 allowlisted resources / 81,678,878 decoded bytes. Static artifact audit: 2,024 HTML routes / zero missing local assets; sitemap 732 URLs; Jobs route assertion 728 pages.
+- Production build trust is `UNSIGNED_NETWORK_ONLY`; no production key or secret was configured. Ephemeral test keys only.
+- Qualification: per-resource commit markers and current/previous manifest pointers; no release-wide snapshot atomicity proof, bounded quota eviction/retry, cache read-back verification, device storage measurement or physical Android/browser test. B2G-8.3 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Session 435 — B2G-8 exact-candidate and owner-decision evidence
 
 - PR #24 current head 255d09780ff285404044be582b65e4f28a2d97c4; tested code SHA 0da1fcec95907fe0451d845418fc079e70007aa2; Actions 48151872322 SUCCESS; compare = 10 documentation/control-only commits.
