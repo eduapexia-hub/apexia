@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 406)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md](SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md) | Sole Senior — B2G-9.1 Forest Service and SAE identity review | PSC Advt. 14/2018 supports combined WBFS/WBSFS examination while preserving distinct services; PSC JE 09/2022 is not an SAE cycle match. F07 #11/#48 annotated; no cycle IDs. |
+
 ## New report — 2026-12-09 (Session 405)
 
 | Report | Agent / task | Summary |
