@@ -1,3 +1,16 @@
+## Session 405 — Audit & Accounts recruitment / departmental examination distinction
+
+- PSC detailed open recruitment Advertisement 13/2022: https://psc.wb.gov.in/Download?param1=Cur_20221203122429_Advt13-2022.pdf&param2=advertisement — PSC holds the 2022 exam; West Bengal Audit and Accounts Service cadre; Finance Department named; prelim/main/personality test.
+- PSC scheme and syllabus 13/2022: https://psc.wb.gov.in/Download?param1=20221203125847_Scheme.pdf&param2=advertisement.
+- PSC annual calendar: https://www.psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement — distinct 2023 recruitment cycle Advt. 18/2023; preliminary 29-06-2025, main 17–22 Aug 2025.
+- PSC indicative Advertisement 10/2024 (07-12-2024): https://psc.wb.gov.in/Download?param1=An_20241207150313_IndicativeAdvertisementNo.10_2024.pdf&param2=advertisement.
+- PSC departmental-exam index: https://psc.wb.gov.in/departmental_exam.jsp — LDE 10/2022 and LDE for 2024 service-year Advt. 01/2025 are separate promotion examinations for serving Government employees.
+- Detailed LDE Advt. 01/2025: https://www.psc.wb.gov.in/Download?param1=Ad_20250224110457_Advertisement_2024.pdf&param2=advertisement.
+- F07 edge #1 annotated; original detailed 18/2023 and 10/2024 open-recruitment advertisements, LDE 10/2022 detailed rules and post-specific appointing authority evidence remain open.
+- Report: `session-reports/SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md`.
+
+---
+
 ## Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
 
 - Complete route traceability (732 rows): `docs/b2g/B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv` — 688 Jobs generated routes exact-set match; 44 app URLs exact-match allowlist.
