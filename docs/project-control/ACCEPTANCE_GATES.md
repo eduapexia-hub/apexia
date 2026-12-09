@@ -1,3 +1,19 @@
+## Senior Session 381 — B2G-8.6 initial exact-build baseline and regression gates (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA CI workflow | IN PROGRESS | Run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) on candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; locked dependency installation PASS, TypeScript was running at checkpoint. |
+| Deterministic static artifact audit | ADDED — EXECUTION PENDING | `scripts/b2g86-static-artifact-audit.mjs` measures exact export HTML/JS/CSS raw, gzip and Brotli sizes, SHA-256 and missing local JS/CSS references; not browser/Core Web Vitals. |
+| Bundle and route checks | EXISTING — SCHEDULED IN CI | `check:bundle` checks top 8 JS raw chunk bounds and practice HTML; `check:routes` checks 13 required export paths and question-bank shard integrity. |
+| Service-worker/cache transition safety | SOURCE + REGRESSION ADDED — CI PENDING | Worker remains network-only; new test asserts activation rejects if deletion of the exact known legacy cache fails. No Cache Storage content reads/writes. |
+| Fresh browser performance / Core Web Vitals | NOT RUN | Existing PERF_BASELINE and PERF_M2B_LOCAL measurements date from 2026-11-20; current static assertions are not fresh browser measurements. |
+| Offline asset allowlist/cache completeness | NOT IMPLEMENTED / NOT APPLICABLE TO CURRENT WORKER | No offline asset cache is admitted; do not add Cache Storage writes or imply offline content. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser install, rendered accessibility/zoom, keyboard/screen reader, computed contrast, network/storage/worker/push/no-JS checks remain explicitly NOT RUN under D-B2G-029. |
+
+**B2G-8.6: IN PROGRESS / NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED, based on the B2G-8.5 branch. B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 380 — B2G-8.5 owner-approved qualified seal and B2G-8.6 release (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
