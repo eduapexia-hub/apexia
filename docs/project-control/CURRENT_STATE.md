@@ -1,3 +1,13 @@
+## Current checkpoint — Senior Session 423 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 423 reverified the official Government of West Bengal Co-operation Department Rules 104A–106 and 152, strengthening the statutory distinction between co-operative-society recruitment/WEBCSC and the municipal commission. F07 #5 now has append-only first-party statutory evidence; official webcsc.org notice originals and exact bank/post/cycle mapping remain open. F07 is 59 rows / 124 columns with 37 exact-cycle/notice-unbound edges unchanged.
+
+Added a 525-row / 12-column proposal-only remediation register: 53 alias duplicate candidates, 36 contradiction/scope candidates, 10 eligibility relation-type candidates, six unsupported PSC-SAE holds, five conflicting route reviews, 95 lexical-only source reviews and 320 other scoped source reviews. Every row remains PROPOSED_NOT_APPLIED. Added a deterministic Node 22 GitHub Actions validator; exact-head push run 48257054400 and PR run 48257067941 both PASS at `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`. The gate verifies source snapshot and audit-artifact integrity only, not semantic source truth or application runtime.
+
+The seven notice-vacancy metadata rows remain PASS, but PDF body/hash verification is still open. No canonical relation/identity/cycle changes, database writes, deployment, billing or PR merge. PR #28 remains OPEN/DRAFT/UNMERGED. See [Session 423 report](session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md). B2G-9.0's qualified seal and B2-F G-11 deferred status are unchanged.
+
+---
+
 ## Current checkpoint — Senior Session 422 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 422 strengthened F07 #5: official UDMA Order 127(Law) confines WBMSC recruitment remit to ULBs, Development Authorities and UDMA organisations; issuer-authored WEBCSC 2025 advertisement copies identify separate co-operative bank/society recruitment. F07 #23 current HRB official host and six post families were reverified from the Board's archive; historical hrb.wb.gov.in alias remains unproven. F07 #24 wbhrb.in remains unresolved. F07 crosswalk now 59 rows / 120 columns, 3 Session 422 rows annotated, 56 not reverified; 37 exact-cycle/notice-unbound unchanged. Six HRB authority-post rows refined in the 525-edge semantic audit. No canonical changes, cycle IDs, tests/build/Actions, DB changes or deployment.
