@@ -18,4 +18,11 @@ assert.match(testsPage, /history is saved on this device only/);
 assert.doesNotMatch(testsPage, /Real Exam Hall Experience/);
 assert.doesNotMatch(testsPage, /Write in the exam hall/);
 
-console.log("B2G-9.2 truthfulness copy assertions: PASS (12 assertions)");
+const pushSetup = readFileSync("components/PushSetup.tsx", "utf8");
+assert.match(pushSetup, /Register this browser for future exam alerts/);
+assert.match(pushSetup, /exam-alert delivery is currently disabled/i);
+assert.match(pushSetup, /Registering now will not send exam updates/);
+assert.doesNotMatch(pushSetup, /Never miss your exam/);
+assert.doesNotMatch(pushSetup, /Free phone alerts when your followed exam publishes an update/);
+
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (17 assertions)");
