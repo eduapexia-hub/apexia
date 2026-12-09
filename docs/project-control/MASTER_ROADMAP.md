@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 421 (2026-12-09)
+
+- Added a 525-row / 20-column semantic triage inventory: 380 authority-post + 145 exam-post. No canonical changes; all original edges preserved.
+- Confirmed 53 exact legacy-host duplicate pairs (46 PSC legacy host and 7 WBSSC old host); flagged 12 DLSA/WBSLSA Panchayat links, two WBERC utility links, eight non-Group-D WBGDRB links and two WBSSC post-family links as high-confidence contradictions.
+- Identified 10 eligibility-test-to-post edges using the wrong appointment-relation type and six PSC-SAE edges unsupported by the reviewed cycle evidence. 95 exam-post links only match descriptive text and are not source-verified.
+- F07 remains 59 rows / 116 columns with 37 exact-cycle/notice-unbound edges. No cycle IDs or vacancy-post links.
+- Next: source-level review of 37 F07 gaps, resolve remaining medium/low-confidence relation rows, prepare alias/contradiction remediation proposal, and complete exact-SHA integrity checks. B2G-9.1 remains NOT SEALED.
+
+---
+
 ## Current execution checkpoint — Senior Session 420 (2026-12-09)
 
 - All seven existing notice-vacancy links now have row-level lineage checks: notice_key/slug and vacancy_slug resolve; title, source URL, start date and memo match. Two Purulia CMOH records share a slug but distinct notice_key values correctly disambiguate them.
