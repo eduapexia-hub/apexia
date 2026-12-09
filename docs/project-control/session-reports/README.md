@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md](SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md) | Sole Senior — B2G-9.1 low-confidence closure and canonical role proposal | Completes review/disposition coverage for 147/147 LOW-confidence and 95/95 lexical-only rows; adds a 37-row F07 cycle-gap candidate ledger and a 59-row canonical role/authority proposal register. All canonical proposals remain unapplied pending owner approval; 37 cycle gaps, seven PDF hashes and independent review remain open. B2G-9.1 NOT SEALED. |
+| [SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md](SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md) | Sole Senior — B2G-9.1 low-confidence closure and F07 owner decision | Completes review/disposition coverage for 147/147 LOW-confidence and 95/95 lexical-only rows; adds a 37-row cycle-gap ledger and a 59-row canonical role proposal with exact JSON pointers. 35 rows ready for owner decision, 24 held; all proposals unapplied. 37 cycle gaps, seven PDF hashes and independent review remain open. B2G-9.1 NOT SEALED. |
 
 ---
 
