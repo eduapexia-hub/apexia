@@ -4,7 +4,7 @@
 |---|---|---|
 | Notice-vacancy endpoint resolution | PASS — STRUCTURAL | Seven links resolve by notice_key and vacancy_slug. |
 | Notice identity | PASS — METADATA | Seven exact title, source URL, start-date and memo matches. Two CMOH records share a slug but have distinct notice_key values and source records. |
-| Notice/vacancy kind taxonomy | PARTIAL — OPEN | Four recruitment/application-window differences retained; no silent normalisation. |
+| Notice/vacancy kind taxonomy | PASS — EXPECTED MAPPING | Four recruitment notices map to application-window vacancy records by the build contract; panel and cancellation map one-to-one. |
 | PDF body/hash verification | NOT RUN | Official district listing pages located; direct CDN PDF retrieval failed. No SHA-256 values recorded. |
 | Vacancy-post joins | UNCHANGED / EMPTY | No posts inferred or added; public vacancy_post remains empty. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 and 525-edge semantic review still open; PR #28 OPEN/DRAFT/UNMERGED. |
