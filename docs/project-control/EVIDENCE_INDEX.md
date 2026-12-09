@@ -1,3 +1,13 @@
+## Senior Session 422 — cooperative commission and health-board evidence (2026-12-09)
+
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — defines WBMSC remit for ULBs, Industrial Township Authorities, Development Authorities and UDMA organisations.
+- WEBCSC issuer-authored Advt. 02/2025 copy: https://www.westbengalcareers.com/wp-content/uploads/2025/02/WEBCSC-Recruitment-2025-Apply-Online-for-92-Assistant-Field-Supervisor-Posts-Notification.pdf ; Advt. 01/2025 copy: https://thesarkarinaukri.com/wp-content/uploads/2025/02/WBCSC.pdf. Both are third-party hosted; notices name WEBCSC and direct applications to webcsc.org. Official-hosted originals remain outstanding.
+- Current WBHRB site: https://www.wbhealthprotal.org/ ; official advertisement archive: https://www.wbhealthprotal.org/archive. Archive lists Homoeopathic Medical Officer 5/2024, GDMO 43/2022, MO Specialist 44/2022, Pharmacist Grade III 10/2023, Physiotherapist 03/2021 and Staff Nurse Grade-II 45/2022/46/2022.
+- F07 crosswalk append-only Session 422 columns: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv` (59 rows / 120 columns; #5/#23/#24 annotated, 56 not reverified).
+- Six current-HRB post-family support annotations added to `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv`; old host alias unresolved.
+
+---
+
 ## Senior Session 421 — legacy relation semantic reconciliation (2026-12-09)
 
 - Semantic triage: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv` — 525 data rows / 20 columns (380 authority-post, 145 exam-post); source snapshot `relations.json` blob `15126f62c5949d16818bf230d8bd8d9212abd0c1`; authority/post/exam blobs `49b08381ec2af26409c3714860d9a094c4295b2d`, `bd99acaf4fae5c03b448df3c0c6951c5c90119df`, `5bf9c33877578fe0a68d1574d2ffad488296071b`.
