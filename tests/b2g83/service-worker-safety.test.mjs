@@ -67,6 +67,20 @@ test("worker intercepts only signed-manifest exact resources and has no generic 
   assert.match(source, /await caches\.delete\(LEGACY_CACHE\)/);
 });
 
+test("bank cache admission has no unverified network fallback after membership mismatch", async () => {
+  const source = await readFile(workerUrl, "utf8");
+  const start = source.indexOf("async function handleBankResource");
+  const end = source.indexOf("async function handleFetch", start);
+  assert.ok(start >= 0 && end > start);
+  const handler = source.slice(start, end);
+  assert.equal((handler.match(/return fetch\\(request\\)/g) || []).length, 1,
+    "only credentialed requests may intentionally bypass the signed bank cache");
+  assert.match(handler, /request\\.credentials !== "omit"/);
+  assert.match(handler, /bank_resource_membership_mismatch/);
+  assert.match(handler, /bank_sampler_membership_mismatch/);
+  assert.match(source, /samplerEntries\.length !== 1/);
+});
+
 test("activation deletes only the exact known legacy broad-cache namespace", async () => {
   const { listeners, deletedCaches } = await loadWorker();
   const handler = listeners.get("activate");
