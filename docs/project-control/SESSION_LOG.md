@@ -3350,3 +3350,13 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Historical DB values/columns untouched and uninspected; no SQL/schema/auth/RLS/production/deployment changes. Node/TS/build/Actions/browser/device/live DB checks NOT RUN.
 - F9.3-001 source-remediated with historical/deployed qualifications. F9.3-002..004 and manual/runtime gates remain open; B2G-9.3 not sealed. PR #30 remains draft/unmerged.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
+
+
+## Senior Session 447 — Admin PIN, push lifecycle and privacy policy (2026-12-10)
+
+- Admin PIN copy and labels corrected to convenience-only browser-local UI lock; removed unsupported recovery claim. No PIN storage, auth, OwnerGate, RLS or server-side security changes.
+- Added globally visible current-browser push management. Existing unsubscribe Edge Function mode receives endpoint+subscription keys; server registry deletion precedes browser unsubscribe. Re-registration path added. No retention/pruning/account linkage/database/Edge Function changes.
+- Privacy policy corrected to distinguish local study data from limited onboarding profile sync and remove unsupported full-sync/export/delete claims. Missing monitored data-rights channel and complete workflows explicitly disclosed; no such workflow/channel was created.
+- Exact-source meta-check 39/39 PASS (37 source assertions plus two harness/command checks); repository Node script, TypeScript/build, Actions, browser/device/a11y and live DB/RLS/function checks NOT RUN.
+- No DB/schema/auth/RLS/secrets/production/deployment/billing/merge/close action. B2G-9.3 remains IN PROGRESS / NOT SEALED.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
