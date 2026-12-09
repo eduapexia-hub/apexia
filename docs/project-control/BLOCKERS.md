@@ -1,3 +1,21 @@
+## Senior Session 437 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **F07 #37 and #57 — SOURCE-READY / OWNER DECISION REQUIRED:** exact issuer-authored WBMSC Advertisement 12/2025 and 02/2026 PDF text is now captured. #37 is the Changrabandha SAE Civil cycle; #57 has a 02/2026 Computer Assistant cycle under 13 named Development Authorities. No cycle/post/role records were applied. The separate 09/2025 NKDA original remains unverified.
+- **Current 37-row disposition:** 16 cycle-bound; 10 evidence-open; 8 source-ready held within the denominator; 3 contradicted/no-positive-role. #41 remains an additional source-ready held edge outside the denominator. The six earlier Session 429 held rows remain unapplied.
+- **WBMSC PDF custody — QUALIFIED:** portal text for 12/2025 and 02/2026 was retrieved from exact Commission application-portal URLs, but raw PDF bytes were not retained; no SHA-256/Git blob values are claimed.
+- **Authority identity — NO NEW ENTITIES:** all 13 Development Authorities in the 02/2026 ad map to existing authority records (10 exact names; three first-party UDMA spelling variants). No aliases or canonical authority mutations were made.
+- **Post/role modelling — OPEN:** Computer Assistant is absent from the 348-post catalogue. The 12/2025 ad's SAE Civil scope must not be broadened to Electrical/Mechanical. Requiring-body text is not treated as appointing-authority proof; no employer/appointing edges are added.
+- **Bankura PDF byte custody — OPEN:** two original DCPU notices (1342/DCPS/BNK and 1343/DCPS/BNK) and House Father UR/ST panel attachments were visually inspected but not downloaded into the runtime; no hashes are claimed.
+- **Three filename/body mismatches** remain in the 13-PDF owner upload manifest; original filenames remain preserved for custody.
+- **Purulia Memo 3158** remains a documented distinction: PDF body memo date 16-11-2026, application start 17-11-2026, source-page posted/listing date 19-11-2026. Keep all three distinct.
+- **Residual semantic/source review** remains, including post-specific employer/appointing authority and unresolved source/identity rows.
+- **Independent review:** owner-performed second review does not replace the required external independent senior review.
+- **Overall:** B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 remains OPEN / DRAFT / UNMERGED.
+
+Session 437 source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`; disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv`. Validator now checks the new source capture and 16/10/8/3 counts; exact-head CI pending.
+
+---
+
 ## Senior Session 434 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **House Father panel scope — RESOLVED AT SOURCE LEVEL:** Bankura's official Counsellor/House Father panel page lists separate House Father UR and ST PDFs; both were visually inspected. Each shows four candidates, one selected and three empanelled, valid up to 08-02-2028. The original 1343/DCPS/BNK notice confirms House Father has two posts (ST-1, UR-1). The two attachment bytes have not been retrieved or hashed.
