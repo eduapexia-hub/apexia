@@ -1,3 +1,8 @@
+## Session 445 addendum — contact/data-rights route verification
+
+Exact-head `app/contact/page.tsx` says the Help/Contact form is arriving with student account sync and the official email will be published at launch. No working contact/request channel is evidenced; F9.3-004 policy fallback is therefore not operationally supported by the inspected route. Preserve as P1 open; no copy or contact behavior changed.
+
+---
 ## Current checkpoint — Senior Session 445 (2026-12-10)
 
 **B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 445 completed a read-only account-data and push-lifecycle inventory at PR #30 head `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5`. The detailed inventory is `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`; session report is indexed.
