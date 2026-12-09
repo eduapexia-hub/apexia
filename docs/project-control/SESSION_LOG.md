@@ -1,3 +1,13 @@
+## Senior Session 400 — B2G-9.1 WBPRB police cycle reconciliation (2026-12-09)
+
+- Reopened WBPRB Excise Constable 2019 archive and applicant information; exact cycle and Finance Department context verified. Web refs: turn900432view6, turn900432view7.
+- Reopened WBP/KP Constable 2024 sources. WBP Gazette rules distinguish Directorate recruitment authority from Board recommendations and exam stages; KP applicant guide prescribes preliminary screening + PMT/PET + final written + interview. Web refs: turn486788view1, turn846491view0, turn900432view1, turn900432view3.
+- Reopened WBP SI 2024 Gazette rules and KP SI 2023 applicant information. WBPRB is WBP SI recruiting agency; KP 2023 is a separate post/cycle with separate appointing authority. Web refs: turn486788view1, turn900432view2, turn307454view0.
+- Appended four Session 400 columns for edges #6, #44 and #45. No canonical cycle IDs or graph mutations.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-400-senior-B2G9-1-WBPRB-police-cycle-reconciliation.md. No tests/Actions/DB/runtime/deployment/billing/merge. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 399 — B2G-9.1 WBBPE and WBHRB domain and cycle recheck (2026-12-09)
 
 - Reopened WBBPE Notice 1082/WBBPE/2025: old official sites wbbpe.org and wbbprimaryeducation.org were replaced by wbbpe.wb.gov.in; wbbeprimary.org is not named. Web ref: turn448949view0.
