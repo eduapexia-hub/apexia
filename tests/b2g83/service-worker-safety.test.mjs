@@ -53,12 +53,17 @@ async function loadWorker({ deleteFailure = null } = {}) {
   return { source, listeners, deletedCaches, notifications, openedWindows };
 }
 
-test("worker does not intercept requests or access cache contents", async () => {
+test("worker intercepts only signed-manifest exact resources and has no generic cache strategy", async () => {
   const { source, listeners } = await loadWorker();
-  assert.equal(listeners.has("fetch"), false, "no fetch handler means all requests remain network/browser controlled");
-  assert.doesNotMatch(source, /caches\.(?:open|match|keys)\s*\(/);
-  assert.doesNotMatch(source, /\.put\s*\(/);
+  assert.equal(listeners.has("fetch"), true, "B2G-8.3 exact-resource fetch handler is installed");
+  assert.match(source, /PINNED_RELEASE_PUBLIC_KEY/);
+  assert.match(source, /verifySignedManifest/);
+  assert.match(source, /Exact allowlist only/);
+  assert.match(source, /request\.method !== "GET"/);
+  assert.match(source, /url\.search \|\| url\.hash/);
+  assert.doesNotMatch(source, /caches\.addAll\s*\(/);
   assert.doesNotMatch(source, /skipWaiting\s*\(|clients\.claim\s*\(/);
+  assert.match(source, /await caches\.delete\(LEGACY_CACHE\)/);
 });
 
 test("activation deletes only the exact known legacy broad-cache namespace", async () => {
@@ -109,8 +114,10 @@ test("notification click keeps the supplied deep link", async () => {
   assert.deepEqual(openedWindows, ["/daily"]);
 });
 
-test("offline notice no longer promises saved pages or lessons work", async () => {
+test("offline notice limits claims and exposes last-checked saved-content state", async () => {
   const source = await readFile(pwaSetupUrl, "utf8");
-  assert.match(source, /Your browser reports that you’re offline\. Live requests may fail; no offline content is guaranteed\./);
-  assert.doesNotMatch(source, /saved Apexia pages & lessons still work/i);
+  assert.match(source, /Saved public pages, lessons and seed mocks may be available on this device/);
+  assert.match(source, /Stale saved content/);
+  assert.match(source, /Last checked/);
+  assert.doesNotMatch(source, /all pages work offline/i);
 });
