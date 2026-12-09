@@ -1306,3 +1306,12 @@ Session 404 verified the PSC official index's Clerkship Examination 2024 indicat
 
 Session 404 additionally reviewed F07 Food SI edge #9: PSC official result/recommendation for Sub-Inspector, Subordinate Food & Supplies Service Grade-III, 2018, Advt. 26/2018, with annual-report exam date 27-01-2019. Food & Supplies Department is the service/department context, not PSC employer. Original advertisement/rules remain missing. Session 404 annotations now cover #3 (Clerkship) and #9 (Food SI); 57 F07 rows not reverified this session. Broad family remains cycle-unbound and no canonical IDs/joins created.
 
+
+
+## B2G-9.1 qualified seal and next gate — Session 439 (2026-12-10)
+
+- **B2G-9.1: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner approved exception to external independent senior review; this is a waiver, not external review evidence. Exact candidate runs 48378119192 / 48378135847 pass at `e19c0f777930ad6470105f1122e00e99262147f9`.
+- Preserve 27 cycles / 27 role edges / 2 aliases (20 verified, 7 review_required), exact 59/35 legacy parity and vacancy_post=0. F07 37 denominator remains 16 cycle-bound / 9 evidence-open / 9 held source-ready / 3 contradicted; #41 held outside denominator. Seven PDF body/hash gaps and semantic/source qualifications remain.
+- Do not apply PSC #48 rename/cycle, WBMSC #37/#57 or any other held candidate under this seal. D-B2G-032 remains exactly 35 rows.
+- **Next sub-milestone: B2G-9.2 truthfulness audit**, proceed sequentially and avoid looping back to sealed 9.1 absent demonstrable regression or separately approved narrow correction.
+- B2G-8.3 remains separately IN PROGRESS / NOT SEALED; continue only remaining atomicity, cache eviction/retry, read-back, device/browser/storage and production trust gates. Do not reopen sealed 8.4–8.6.
