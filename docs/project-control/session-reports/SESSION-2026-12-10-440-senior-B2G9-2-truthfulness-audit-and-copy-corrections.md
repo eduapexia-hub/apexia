@@ -9,7 +9,7 @@ Scope: audit user-facing claims against implementation; make narrow source-copy 
 
 ## Relay and controls
 
-Reviewed the Session 439 handover, B2G-9.0 surface and state inventory, B2G-9 master blueprint §9.2, current project-control records, and live source in `components/TestPlayer.tsx` and `components/OnboardingWizard.tsx`.
+Reviewed the Session 439 handover, B2G-9.0 surface and state inventory, B2G-9 master blueprint §9.2, current project-control records, and live source in `components/TestPlayer.tsx`, `components/OnboardingWizard.tsx`, `app/tests/page.tsx`, `lib/student.ts` and `app/dashboard/page.tsx`.
 
 B2G-9.1 remains owner-accepted sealed with qualifications; not reopened. B2G-8.3 remains separately in progress/not sealed; 8.4–8.6 not reopened. B2-F G-11 deferred; M5 not accepted; M6 closed. No production, database/schema/auth/RLS, secrets, billing, deployment, merge, or PR close actions.
 
@@ -41,21 +41,21 @@ B2G-9.1 remains owner-accepted sealed with qualifications; not reopened. B2G-8.3
 ## Implementation
 
 - `components/TestPlayer.tsx`: correct persistence disclosure.
-- `components/OnboardingWizard.tsx`: qualify update completeness and email-alert delivery claims.
+- `components/OnboardingWizard.tsx`: qualify update completeness and email-alert delivery claims.\n- `app/tests/page.tsx`: qualify real-exam equivalence and disclose local-only test history.
 - `scripts/assert-b2g92-truthfulness.mjs`: deterministic source assertions for the corrected disclosures and absence of the identified false copy.
 - `package.json`: add `check:b2g92-truthfulness` command.
 
 ## Validation
 
 - Source reviewed via GitHub file fetch at the new B2G-9.2 branch. PR #30 metadata confirms OPEN / DRAFT / UNMERGED, base B2G-9.1 branch, head SHA `b0884090532decaaa2a4bb8569dc934ff13cc13b`.
-- The seven assertions were evaluated against fetched exact-branch source files via V8 and **all 10 PASS**. The repository Node script itself has not been executed in a full checkout/runtime.
+- The ten assertions were evaluated against fetched exact-branch source files via V8 and **all 10 PASS**. The repository Node script itself has not been executed in a full checkout/runtime.
 - TypeScript, full build, generated outputs, browser/device behavior, email service, Supabase runtime, and privacy/security review are **NOT RUN / NOT PROVEN**.
 - No GitHub Actions workflow dispatched; no billing/quota risk incurred.
 - No canonical data, frozen artifacts, generated Jobs/Life outputs or database records changed.
 
 ## Exit disposition
 
-**B2G-9.2: IN PROGRESS / NOT SEALED.** Two narrow truthfulness copy corrections are implemented and a source assertion is added; the privacy escalation remains open, full app-wide claim audit and exact-candidate validation remain pending. Do not promote this bounded increment to complete.
+**B2G-9.2: IN PROGRESS / NOT SEALED.** Five bounded user-facing truthfulness copy corrections are implemented and a source assertion is added; the privacy escalation remains open, full app-wide claim audit and exact-candidate validation remain pending. Do not promote this bounded increment to complete.
 
 ## Next
 
