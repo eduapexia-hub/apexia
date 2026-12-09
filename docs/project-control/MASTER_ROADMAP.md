@@ -1,3 +1,11 @@
+## Current execution checkpoint — Senior Session 391 (2026-12-09)
+
+- **B2G-9.0 inventory/traceability gate technically complete with qualifications; owner disposition pending.** Coverage: 732 sitemap routes (688 Jobs generated targets exact-set match; 44 app allowlist URLs exact match), 38 app source entries, 38 separate Life Engine routes, 40 components, 22 persistence/state surfaces and 16 findings. Test owner assigned to every inventory surface; tests are not claimed as run.
+- **B2G-9.1 remains GATED** until owner accepts the qualified 9.0 exit. Next scope: identity/cycle/route/relation reconciliation; do not infer vacancy-post or authority-role joins. B2G-9.2 truthfulness; 9.3 responsive/accessibility/privacy/security; 9.4 exact-candidate regression; 9.5 independent review; 9.6 product-track disposition remain sequential.
+- Qualifications: per-path Next export artifact not retained; no 9.0 tests or runtime/browser/HTTP/security checks performed; TestPlayer autosave wording, IP lookup, admin PIN boundary and push retention remain follow-up findings.
+
+---
+
 ## Current execution checkpoint — Senior Session 390 (2026-12-09)
 
 - B2G-9.0 state inventory: 12 surfaces mapped in `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`. Local/session/browser-managed/remote boundaries documented; no account sync identified for several progress/history surfaces.
