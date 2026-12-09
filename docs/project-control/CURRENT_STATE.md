@@ -1,3 +1,13 @@
+## Current verified checkpoint — Senior Session 393 (2026-12-09)
+
+- **B2G-9.0: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031)** on PR #27. Session 391 inventory and six evidence artifacts retained; qualifications remain active.
+- **B2G-9.1: IN PROGRESS** on isolated branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, draft PR #28 stacked on PR #27. Session 393 read-only baseline: 268 authorities / 268 unique slugs; 35 exam families / 35 unique slugs; 348 posts / 348 unique slugs; authority_post 380; exam_post 145; exam_authority 59; exam_cycles 0; exam_cycle_authority 0; vacancy_post 0; notice_vacancy 7.
+- Immediate next action: row-level reconciliation of the 59 exam_authority edges against the F07 ledger and primary-source cycle evidence; preserve legacy relations; no unsupported identity merges or inferred vacancy-post/authority-role edges.
+- PR #27 remains OPEN/DRAFT/UNMERGED; PR #28 remains OPEN/DRAFT/UNMERGED. No merge, deployment, Actions run, DB write, schema change or billing action.
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Senior Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
 
 - B2G-9.0 inventory gate: **TECHNICALLY COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE**. No 9.1 start until owner disposition.
