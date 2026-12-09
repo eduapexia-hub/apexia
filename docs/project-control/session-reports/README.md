@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 378)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-378-senior-B2G8-5-bounded-install-prompt-and-ci-polling.md](SESSION-2026-12-09-378-senior-B2G8-5-bounded-install-prompt-and-ci-polling.md) | Sole Senior — B2G-8.5 bounded install prompt and CI polling | Follow-up bounds the install prompt height and internal overflow when displaced under measured notice stack; source assertions added. Existing Actions run 48231321251 still pending/empty jobs; no exact current-head run surfaced. Manual runtime acceptance NOT RUN; 8.5 remains unsealed. |
+
 ## New report — 2026-12-09 (Session 377)
 
 | Report | Agent / task | Summary |
