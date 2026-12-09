@@ -1,3 +1,15 @@
+## Senior Session 423 — remaining B2G-9.1 exit blockers (2026-12-09)
+
+- **37 F07 cycle/notice gaps:** exact issuer notice/cycle binding remains open. Session 423 improved statutory context for #5 but did not reduce the 37/59 denominator.
+- **WEBCSC original notices:** official webcsc.org copies of Advt. 01/2025 and 02/2025 and exact bank/post/cycle scope remain unrecovered. Co-operation Department Rules 104A–106/152 support statutory remit only.
+- **525-edge semantic closure:** all rows have triage and proposal records, but 147 are LOW confidence; 95 exam-post records are lexical-only; 320 proposal rows remain scoped source-review (candidate classes overlap the semantic confidence population). Exact primary-source adjudication remains required.
+- **Canonical relation/identity corrections:** 53 alias duplicates and 36 contradiction/scope candidates are proposal-only. Owner approval is required before any alias, relation, relation-type or identity mutation; no canonical changes performed.
+- **Notice PDFs:** seven notice-vacancy rows pass metadata checks, but PDF body review and SHA-256 capture are outstanding.
+- **Independent review:** no second human review has occurred.
+- **CI scope:** exact snapshot/audit-integrity workflow passes; it does not replace primary-source verification, application build/runtime, accessibility/security or independent review.
+
+---
+
 ## Senior Session 422 — cooperative and health-board evidence (2026-12-09)
 
 - **WBMSC / co-operative family:** Official UDMA Order 127(Law) scopes WBMSC recruitment to ULBs, Development Authorities and UDMA organisations. Issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative-bank/society recruitment. Copies are third-party-hosted; official webcsc.org originals and exact bank/post/cycle mapping remain outstanding. F07 #5 remains contradicted/composite; no canonical replacement.
