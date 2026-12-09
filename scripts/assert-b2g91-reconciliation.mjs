@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // B2G-9.1 deterministic, read-only reconciliation evidence integrity gate.
-// This validates exact source snapshots and audit crosswalk integrity only.
-// It does NOT prove source truth, cycle correctness, semantic acceptance,
-// PDF-body authenticity, runtime behaviour, or authorize canonical mutations.
+// This validates exact source snapshots, legacy compatibility parity and the approved additive cycle manifest.
+// It does NOT prove source truth beyond the cited evidence, PDF-body authenticity,
+// runtime behaviour, or independent semantic acceptance.
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
@@ -49,7 +49,7 @@ const sourceFiles = {
   authorities: ["public/data/jobs/authorities.json", "49b08381ec2af26409c3714860d9a094c4295b2d"],
   posts: ["public/data/jobs/posts.json", "bd99acaf4fae5c03b448df3c0c6951c5c90119df"],
   exams: ["public/data/jobs/exams.json", "5bf9c33877578fe0a68d1574d2ffad488296071b"],
-  relations: ["public/data/jobs/relations.json", "15126f62c5949d16818bf230d8bd8d9212abd0c1"],
+  relations: ["public/data/jobs/relations.json", "fbaaa985da1f02175cbd2fb06549d6d8d1c74d6b"],
   notices: ["public/data/jobs/notices.json", "406ce92b9b746565e20d445059361c0389318651"],
 };
 const observed = {};
@@ -70,7 +70,14 @@ assert(notices.length === 7, "notice population must be 7");
 assert(relations.authority_post.length === 380, "authority_post denominator must be 380");
 assert(relations.exam_post.length === 145, "exam_post denominator must be 145");
 assert(relations.exam_authority.length === 59, "exam_authority denominator must be 59");
-assert(relations.exam_cycles.length === 0 && relations.exam_cycle_authority.length === 0, "no unapproved exam cycle rows may appear");
+const legacyBaseline = json("docs/b2g/B2G-9.1_LEGACY_EXAM_AUTHORITY_PARITY_BASELINE_SESSION425_2026-12-09.json");
+assert(legacyBaseline.baseline_id === "B2G9-1-SESSION425-LEGACY-EXAM-AUTHORITY-PARITY", "legacy parity baseline ID mismatch");
+assert(JSON.stringify(relations.exam_authority) === JSON.stringify(legacyBaseline.exam_authority), "legacy exam_authority rows must remain byte-order/value identical to the approved baseline");
+const currentMembership = exams.map((x) => ({ slug: x.slug, authority_slugs: x.authority_slugs }));
+assert(JSON.stringify(currentMembership) === JSON.stringify(legacyBaseline.exams), "all 35 legacy exams.authority_slugs values must remain unchanged");
+assert(relations.exam_cycles.length === 27, "approved additive exam_cycles denominator must be 27");
+assert(relations.exam_cycle_authority.length === 27, "approved additive exam_cycle_authority denominator must be 27");
+assert(Array.isArray(relations.authority_aliases) && relations.authority_aliases.length === 2, "approved authority alias crosswalk must contain two rows");
 assert(relations.vacancy_post.length === 0, "vacancy_post must remain empty; no inferred joins");
 assert(relations.notice_vacancy.length === 7, "notice_vacancy denominator must be 7");
 
@@ -147,7 +154,30 @@ assert(f07.records.find((x) => x.ledger_edge_no === "58").session425_source_stat
 assert(f07.records.find((x) => x.ledger_edge_no === "16").session424_source_status === "FORMFLIX_CONFIRMED_AS_ADMIT_CARD_PORTAL_NOT_CONDUCTING_AUTHORITY", "Formflix must be evidenced as an application/admit-card portal, not a conducting authority, for the bounded 2024 LDA cycle");
 assert(f07.records.find((x) => x.ledger_edge_no === "7").session424_source_status === "EXACT_PSC_FIRE_OPERATOR_2018_CYCLE_REVERIFIED", "PSC Fire Operator 2018 source evidence missing");
 assert(f07.records.find((x) => x.ledger_edge_no === "11").session424_source_status === "EXACT_PSC_FOREST_SERVICE_2018_CYCLE_REVERIFIED", "PSC Forest Service 2018 source evidence missing");
-assert(relations.exam_cycles.length === 0 && relations.exam_cycle_authority.length === 0, "Session 424 must not mint unapproved canonical cycle rows");
+const cycleManifest = csv("docs/b2g/B2G-9.1_APPROVED_CYCLE_ROLE_MANIFEST_SESSION427_2026-12-09.csv");
+assert(cycleManifest.records.length === 27 && cycleManifest.headers.length === 8, "approved cycle-role manifest must be 27 rows / 8 columns");
+const cycleById = new Map(relations.exam_cycles.map((x) => [x.cycle_id, x]));
+const roleByKey = new Map(relations.exam_cycle_authority.map((x) => [`${x.cycle_id}|${x.authority_slug}|${x.role}`, x]));
+assert(unique(relations.exam_cycles.map((x) => x.cycle_id)), "approved cycle IDs must be unique");
+for (const row of cycleManifest.records) {
+  const cycle = cycleById.get(row.cycle_id);
+  assert(cycle && cycle.exam_slug === row.exam_slug, `cycle manifest mismatch: ${row.cycle_id}`);
+  assert(cycle.evidence_grade === row.evidence_grade && cycle.verification_status === row.verification_status, `cycle evidence disposition mismatch: ${row.cycle_id}`);
+  assert((cycle.source_url ?? "") === row.source_url, `cycle source URL mismatch: ${row.cycle_id}`);
+  const edge = roleByKey.get(`${row.cycle_id}|${row.authority_slug}|${row.role}`);
+  assert(edge, `approved cycle role missing: ${row.cycle_id}/${row.authority_slug}/${row.role}`);
+  assert(edge.evidence_grade === row.evidence_grade && edge.verification_status === row.verification_status, `cycle-role evidence disposition mismatch: ${row.cycle_id}`);
+  assert((edge.source_url ?? "") === row.source_url, `cycle-role source URL mismatch: ${row.cycle_id}`);
+}
+assert(roleByKey.size === cycleManifest.records.length, "no unmanifested cycle-role edges may appear");
+const approvedDisposition = csv("docs/b2g/B2G-9.1_APPROVED_35_ROW_IMPLEMENTATION_DISPOSITION_SESSION427_2026-12-09.csv");
+assert(approvedDisposition.records.length === 35 && approvedDisposition.headers.length === 13, "approved F07 disposition must be 35 rows / 13 columns");
+assert(unique(approvedDisposition.records.map((x) => x.ledger_edge_no)), "approved F07 disposition edge numbers must be unique");
+assert(approvedDisposition.records.every((x) => x.owner_decision === "APPROVED_D-B2G-032" && x.legacy_v1_action === "PRESERVE_EXACTLY"), "approved disposition must be owner-approved and preserve v1 compatibility");
+const aliasBySlug = new Map(relations.authority_aliases.map((x) => [x.alias_slug, x]));
+assert(aliasBySlug.get("wbpsc-gov-in")?.canonical_authority_slug === "psc-wb-gov-in" && aliasBySlug.get("wbpsc-gov-in")?.verification_status === "verified", "PSC legacy domain alias crosswalk missing");
+assert(aliasBySlug.get("old-westbengalssc-com")?.canonical_authority_slug === "westbengalssc-com" && aliasBySlug.get("old-westbengalssc-com")?.verification_status === "review_required", "WBSSC legacy host must remain review_required");
+assert(relations.exam_cycle_authority.every((x) => !aliasBySlug.has(x.authority_slug)), "legacy aliases must not become active cycle-role endpoints");
 
 const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
 assert(candidates.records.length === 525 && candidates.headers.length === 12, "remediation candidate register must be 525 rows / 12 columns");
@@ -218,6 +248,6 @@ console.log(JSON.stringify({
   sourceBlobShas: observed,
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
-  cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
+  cycleRelations: { exam_cycles: 27, exam_cycle_authority: 27, authority_aliases: 2, vacancy_post: 0 },
   audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
