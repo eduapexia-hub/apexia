@@ -1,3 +1,16 @@
+## Current checkpoint — Senior Session 441 (2026-12-10)
+
+**B2G-9.2 remains IN PROGRESS / NOT SEALED.** Session 441 continued the truthfulness audit and repaired gaps in Session 440's source guard/copy correction:
+- Removed remaining mock-test exam-hall equivalence claims in `app/tests/page.tsx` (metadata title and landing-page chip/instruction now say timed practice).
+- Fixed literal backslash-n corruption in `scripts/assert-b2g92-truthfulness.mjs` and `package.json`; package JSON now parses and `check:b2g92-truthfulness` is registered correctly.
+- Added five Tests-page assertions to the guard; it now covers 12 checks and no longer falsely prints a 10-assertion count.
+- Exact branch source re-fetch and 10/10 meta-checks PASS; full repository Node script, TypeScript/build/regressions and runtime/browser/device remain NOT RUN. No Actions dispatch.
+- New report: `docs/project-control/session-reports/SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md`; archive README updated.
+- Commits: `b4331621147dc52a687bf1bdc45556741edec650`, `73fae199f06abc1d5ca3d1f49f1d430bcb888323`, `aee47862d1daaa9b7cce7fbec94779bc4d3864f7`, `2eb12eb21a90a7d64ed44483435238ad2211742f`, followed by report/index commits `23db91c0514773ead904d95cad4fdd9786190881` and `21ea8dec49ea2502d7581bb27ada588edb82eca4`.
+- Existing privacy escalation (IP-derived city/region) remains for 9.3; no privacy clearance or change to geo behavior. Full inventory audit and exact checkout/build validation remain open.
+
+---
+
 ## Current checkpoint — Senior Session 440 (2026-12-10)
 
 **B2G-9.1: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** under Session 439 / D-B2G-034. Do not reopen absent regression or separately approved narrow correction. **B2G-9.2: IN PROGRESS / NOT SEALED**; Session 440 made bounded user-facing truthfulness copy corrections and added a source assertion, but full audit/runtime/privacy gates remain open.
