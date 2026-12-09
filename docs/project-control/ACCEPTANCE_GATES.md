@@ -1,3 +1,16 @@
+## Session 435 — reconciled B2G-8 acceptance matrix
+
+- **B2G-8.0:** COMPLETE WITH QUALIFICATIONS — source inventory (37/37 route/page entries inventoried).
+- **B2G-8.1:** COMPLETE WITH QUALIFICATIONS — owner-authorised offline/freshness contract; not implementation authority.
+- **B2G-8.2:** DESIGN BASELINE COMPLETE WITH QUALIFICATIONS — trust/key custody and numeric byte budgets remain open.
+- **B2G-8.3:** safety interlock CLOSED WITH QUALIFICATIONS under D-B2G-027; offline-cache product delivery NOT COMPLETE / NOT SEALED. No resource admitted; Cache Storage reads/writes disabled.
+- **B2G-8.4:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-028), exact candidate 0da1fcec, run 48151872322 SUCCESS.
+- **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-029), exact candidate fc3ebf9f, run 48232456888 SUCCESS.
+- **B2G-8.6:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-030), exact candidate 7b0470bc, run 48237461428 SUCCESS; 14/14 steps, 62/62 explicit tests.
+- **B2G-8 overall:** NOT SEALED. Required disposition: complete 8.3 offline-cache feature under separately approved security/trust/budget gates, or owner-authorise an explicit network-only scope change and defer offline content caching.
+
+---
+
 ## D-B2G-030 — B2G-8.6 qualified owner seal / B2G-9.0 entry (2026-12-09)
 
 - **B2G-8.6:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Evidence: exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static export 2,024 HTML / 67 JS / 1 CSS / 0 missing local refs.
