@@ -1,3 +1,12 @@
+## Senior Session 435 — B2G-8 relay recovery and closeout gate (2026-12-09)
+
+- Recovered Library operating prompt and exact B2G-8 PR/control records. Verified PR #24–#26 state, exact tested SHAs, Actions run 48237461428 and documentation-only post-test comparisons.
+- Reconciled 8.0–8.6 dispositions; identified B2G-8.3 offline-cache delivery as the sole unresolved feature-level closeout gate. Corrected stale work-register statuses and added 8.6 acceptance and 8.3 continuation records.
+- Created isolated relay branch from f7618aaa23b173eaeb0aae66649598f7d5bea96c. No app/test/workflow/canonical data/runtime/DB/deployment changes. No cache enabling, Actions dispatch or local tests.
+- Next: obtain explicit owner decision on full 8.3 cache implementation vs network-only scope disposition; preserve no-cache safety until then.
+
+---
+
 ## Senior Session 386 — B2G-8.6 owner-qualified seal and B2G-9.0 kickoff (2026-12-09)
 
 - Owner decision D-B2G-030: B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
