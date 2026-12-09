@@ -45,6 +45,7 @@ Reviewed `tests/b2g83/service-worker-safety.test.mjs`: it asserts no fetch inter
 - Static audit only covers exported HTML/Next JS/CSS sizes, hashes and discovered local JS/CSS reference resolution.
 
 ## Changes, decisions and safety
+- Compared exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97` with latest PR #26 head `70b9a269e06e2ed4213a76e5808aed5e3bdd2b58`: 30 commits ahead / 0 behind; all changed paths are project-control/session-report documentation. No application source, test, package or workflow file changed after the exact candidate.
 - No application source, test, package, workflow or runtime behaviour changed.
 - No production deployment, Cache Storage enablement, database/schema/RLS/auth/secrets, billing/paid service, PR merge, branch rewrite or M5/M6 acceptance.
 - B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; its manual device/browser/accessibility/network/storage/worker/push/deep-link/no-JS qualifications remain NOT RUN.
