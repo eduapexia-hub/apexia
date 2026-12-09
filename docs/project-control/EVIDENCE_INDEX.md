@@ -1,3 +1,11 @@
+## Session 384 addendum — exact audit evidence
+
+- Run 48237067468: build, route/bank, bundle, fixture and audit PASS; 2,024 generated HTML files; 67 JS chunks; 1 CSS; 0 missing local JS/CSS refs. Aggregate raw/gzip/Brotli-5: HTML 63,122,800/14,093,953/12,414,415; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218 bytes.
+- Largest admin chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html 1,021,796 gzip referenced estimate.
+- B2G-8.3 suite 5/6; stale offline copy assertion failed, not runtime worker. Updated test at commit `7b0470bccd369ee39c94a87cedd1973391d5e787`; inherited steps 12–14 skipped, awaiting rerun.
+
+---
+
 ## Session 384 — audit correction and replacement CI (2026-12-09)
 
 - Candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; [run 48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468): setup, locked dependencies and TypeScript PASS; build IN_PROGRESS; later gates pending.
