@@ -1,3 +1,16 @@
+## Senior Session 420 — B2G-9.1 notice-vacancy lineage reconciliation (2026-12-09)
+
+- Starting PR HEAD after Session 419: pending confirmation at Session 420 entry; active branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reviewed the seven existing notice-vacancy pairs in `relations.json` against the seven embedded notice records, seven embedded vacancy records and `notices.json` projection.
+- All seven pairs resolve by exact notice_key/notice_slug and vacancy_slug. All seven match title, source URL, start_date/posted_on and memo/notice_ref. Purulia CMOH uses one shared notice_slug for two notices; distinct notice_key values correctly separate CMOH/Samiti/1039 from CMOH/Samiti/990.
+- Four `kind` taxonomy mismatches remain: recruitment vs application-window for Additional Inspector, Purulia BCW & TD, and both CMOH records. No normalisation applied. Cancellation/panel end dates are not treated as application deadlines.
+- Added `docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` and report `session-reports/SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md`.
+- Official Bankura and Purulia district notice pages were located for all seven records. PDF bodies could not be opened by web retrieval and no source-file hashes were produced; claims are limited to listing metadata plus exact committed source URL/title/memo/date matching.
+- No canonical JSON/relations, app, DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. No vacancy-post links created; no junior task assigned.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED. Next: resolve four taxonomy differences against the contract, inspect retained source PDFs/hashes where feasible, continue semantic review of 525 legacy pairs and remaining F07 cycle gaps.
+
+---
+
 ## Senior Session 419 — B2G-9.1 SAE/municipal source and legacy relation structural review (2026-12-09)
 
 - Starting PR HEAD after Session 418: `b2e7237cdcb26846475086857d7d71de9a5f56a3`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
