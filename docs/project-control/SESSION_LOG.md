@@ -7,6 +7,7 @@
 - Created six-row / 17-column source capture register. The two uploaded panel PDFs retain archive SHA-256 and Git blob hashes. The two original notices and House Father UR/ST PDFs were not downloaded into the runtime; their hash fields remain blank.
 - Updated `scripts/assert-b2g91-reconciliation.mjs` to validate the new source capture and the corrected memo identities. Exact push/PR CI pending at report creation.
 - No canonical exam/authority/post/relation/cycle/vacancy mutation, no PR merge, no deployment, no DB/schema/auth/RLS/secrets or billing action. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- After report creation, exact push run 48353732766 and PR run 48353746532 both passed on candidate `7848f824276ec4548c8ef3ae3ead074dbb039588`; B2G-1 validator 24 checks/6 warnings/0 failures; B2G-9.1 source/custody validator PASS; Jobs build 688 pages/732 sitemap URLs. Eight later commits through `ba64f91099f70cd2cf35f2821a0adabb65fc7e5f` are documentation/report-only.
 
 ---
 
