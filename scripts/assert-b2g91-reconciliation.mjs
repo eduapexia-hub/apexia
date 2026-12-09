@@ -176,7 +176,7 @@ for (const r of cycleGapCandidates.records) {
 }
 assert(lowConfidence.every((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424" || x.session425_source_status !== "NOT_REVIEWED_SESSION425"), "all low-confidence rows must be source-reviewed or explicitly dispositioned");
 const roleEdgeProposals = csv("docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv");
-assert(roleEdgeProposals.records.length === 59 && roleEdgeProposals.headers.length === 15, "F07 canonical role proposal must be 59 rows / 15 columns");
+assert(roleEdgeProposals.records.length === 59 && roleEdgeProposals.headers.length === 18, "F07 canonical role proposal must be 59 rows / 18 columns");
 const roleProposalKeys = roleEdgeProposals.records.map((x) => x.ledger_edge_no);
 const allF07Keys = f07.records.map((x) => x.ledger_edge_no);
 assert(unique(roleProposalKeys) && roleProposalKeys.length === allF07Keys.length && roleProposalKeys.every((x) => allF07Keys.includes(x)), "F07 role proposal must map one-to-one to all 59 F07 edges");
@@ -189,6 +189,13 @@ for (const r of roleEdgeProposals.records) {
 assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "16").proposed_role === "application_portal", "Formflix role proposal must be application_portal");
 assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "5").proposed_authority_reference.includes("webcsc-org"), "Co-operative bank authority proposal must distinguish WEBCSC from Municipal Service Commission");
 assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "30").proposed_role === "successor_finalising_authority", "KPS PSC successor role proposal missing");
+for (const r of roleEdgeProposals.records) {
+  assert(r.canonical_json_pointer === `/exam_authority/${Number(r.ledger_edge_no) - 1}`, "F07 proposal JSON pointer does not match zero-based relation array index");
+  assert(r.proposed_authority_reference && r.implementation_readiness && r.readiness_reason, "F07 proposal must include proposed authority and implementation readiness");
+}
+assert(roleEdgeProposals.records.filter((x) => x.implementation_readiness === "OWNER_DECISION_READY").length === 35, "F07 owner-decision-ready proposal count must be 35");
+assert(roleEdgeProposals.records.filter((x) => x.implementation_readiness === "HOLD_SOURCE_OR_IDENTITY_GAP").length === 24, "F07 held proposal count must be 24");
+
 const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
 assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
