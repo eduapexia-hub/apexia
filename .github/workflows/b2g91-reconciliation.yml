@@ -1,0 +1,48 @@
+name: B2G-9.1 reconciliation integrity
+
+on:
+  push:
+    branches:
+      - senior/b2g91-identity-cycle-route-reconciliation-2026-12-09
+    paths:
+      - "public/data/jobs/authorities.json"
+      - "public/data/jobs/posts.json"
+      - "public/data/jobs/exams.json"
+      - "public/data/jobs/relations.json"
+      - "public/data/jobs/notices.json"
+      - "docs/b2g/B2G-9.1_*.csv"
+      - "scripts/assert-b2g91-reconciliation.mjs"
+      - ".github/workflows/b2g91-reconciliation.yml"
+  pull_request:
+    branches:
+      - senior/b2g90-product-surface-inventory-2026-12-09
+    paths:
+      - "public/data/jobs/authorities.json"
+      - "public/data/jobs/posts.json"
+      - "public/data/jobs/exams.json"
+      - "public/data/jobs/relations.json"
+      - "public/data/jobs/notices.json"
+      - "docs/b2g/B2G-9.1_*.csv"
+      - "scripts/assert-b2g91-reconciliation.mjs"
+      - ".github/workflows/b2g91-reconciliation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g91-reconciliation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-snapshot-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact tested revision
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate source snapshot and reconciliation artifacts
+        run: node scripts/assert-b2g91-reconciliation.mjs
