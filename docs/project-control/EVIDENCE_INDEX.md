@@ -2,7 +2,7 @@
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md`.
 - Draft PR #30 OPEN / DRAFT / UNMERGED: https://github.com/eduapexia-hub/apexia/pull/30; branch `senior/b2g92-truthfulness-audit-2026-12-10`, stacked on B2G-9.1.
-- Truthfulness corrections: `components/TestPlayer.tsx` (answers not auto-saved/device-persisted); `components/OnboardingWizard.tsx` (target coverage and email alert delivery limitations).
+- Truthfulness corrections: `components/TestPlayer.tsx` (answers not auto-saved/device-persisted); `app/tests/page.tsx` (timed mock caveat and local-only test history); `components/OnboardingWizard.tsx` (target coverage and email alert delivery limitations).
 - Source assertions: `scripts/assert-b2g92-truthfulness.mjs`; package command `check:b2g92-truthfulness`. 7 assertions checked against fetched exact-branch file contents via V8: PASS. Repository script, TypeScript, build, browser/device and service runtime remain NOT RUN.
 - Privacy escalation: signed-in onboarding IPAPI city/region lookup and Supabase profile storage; review deferred to B2G-9.3. No privacy clearance.
 
