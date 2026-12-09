@@ -65,7 +65,7 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
   const opened = [];
   const messages = [];
   const listeners = {};
-  const network = { offline: false, corruptAsset: false, calls: [] };
+  const network = { offline: false, corruptAsset: false, corruptBankManifest: false, calls: [] };
   const caches = {
     async open(name) {
       opened.push(name);
@@ -95,7 +95,7 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
     if (pathname === "/_next/static/chunks/app-abcdef123456.js") {
       return response(network.corruptAsset ? fixture.js + "tampered" : fixture.js, url, "text/javascript");
     }
-    if (pathname === "/bank/manifest.json") return response(fixture.bankManifest, url, "application/json");
+    if (pathname === "/bank/manifest.json") return response(network.corruptBankManifest ? fixture.bankManifest + "tampered" : fixture.bankManifest, url, "application/json");
     if (pathname === "/bank/s0.json") return response(fixture.shard, url, "application/json");
     if (pathname === "/bank/sampler.json") return response(fixture.sampler, url, "application/json");
     return response("network-only:" + pathname, url, "text/plain");
@@ -144,6 +144,7 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
     pageRequest, fetchRequest,
     setOffline(value) { network.offline = value; },
     setCorruptAsset(value) { network.corruptAsset = value; },
+    setCorruptBankManifest(value) { network.corruptBankManifest = value; },
     setQuota(value, used = 0) { quota = value; usage = used; },
     advance(ms) { now += ms; },
   };
@@ -177,6 +178,17 @@ test("a digest mismatch is rejected and never committed to Cache Storage", async
   assert.equal(result.status, 502);
   const cache = h.store.get("apexia-offline-v1-b2g83-test-build");
   assert.equal(cache?.has(ORIGIN + "/_next/static/chunks/app-abcdef123456.js") || false, false);
+});
+
+test("a bank-manifest digest mismatch fails closed without serving a second unverified response", async () => {
+  const h = harness();
+  await h.activate();
+  h.setCorruptBankManifest(true);
+  const result = await h.dispatch(h.fetchRequest("/bank/manifest.json"));
+  assert.equal(result.status, 503);
+  assert.match(await result.text(), /bank_manifest_unavailable_or_invalid/);
+  assert.equal(h.network.calls.filter((call) => call.pathname === "/bank/manifest.json").length, 1);
+  assert.equal(h.store.get("apexia-offline-v1-b2g83-test-build")?.has(ORIGIN + "/bank/manifest.json") || false, false);
 });
 
 test("unknown API and query-variant requests pass through without resource caching", async () => {
