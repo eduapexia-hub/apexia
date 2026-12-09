@@ -1,3 +1,15 @@
+## Senior Session 380 — B2G-8.5 qualified seal and B2G-8.6 release (2026-12-09)
+
+- Owner explicitly directed closure of 8.5 and progression to 8.6; recorded D-B2G-029 as SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.
+- Verified exact Actions run 48232456888 SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`: 10 B2G-8.5 source assertions, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS.
+- Verified Cloudflare successful branch preview comment for `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`; preview is not production/device proof. Compare from fc3ebf9 to 6ea9fb0 shows 20 documentation/control commits only; no app/test/workflow changes.
+- All physical-device/browser/rendered accessibility/network/storage/worker/push/no-JS matrix items remain NOT RUN and carry forward as explicit qualifications.
+- PR #25 remains OPEN/DRAFT/UNMERGED. No merge, deployment, production, DB/schema/RLS/auth/secrets/billing action. B2G-8.4 qualified seal and B2-F G-11 deferred status unchanged; M5 NOT ACCEPTED; M6 ineligible.
+- Next: begin B2G-8.6 exact-SHA performance/integrity/regression work on a new isolated branch from the B2G-8.5 branch. B2G-8 overall remains NOT SEALED.
+- Report: `session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md`.
+
+---
+
 ## Senior Session 379 — B2G-8.5 safe-area-aware install prompt bounds (2026-12-09)
 
 - Recovered ApexJobMasterGPT.md, Session 378 archive/report, live PR #25 and current branch source/test files.
