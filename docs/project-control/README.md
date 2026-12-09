@@ -1,3 +1,8 @@
+## Current checkpoint — Senior Session 443 (2026-12-10)
+
+**B2G-9.2 owner-approved sealed with qualifications; B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 443 read-only source audit documented P1 privacy/security/truthfulness issues (IPAPI location disclosure/retention, plaintext local Admin PIN, push subscription lifecycle/retention, privacy policy sync/export/delete claims, push UI vs disabled delivery) and P2 responsive/accessibility/deployed-config validation gaps. No app/runtime/live DB changes. See Session 443 report, BLOCKERS, ACCEPTANCE_GATES and CURRENT_STATE. Next: bounded remediation, owner-safe privacy/security proposals, correct confirmed copy, exact-candidate and manual accessibility/responsive validation.
+
+---
 ## Current checkpoint — Senior Session 442 (2026-12-10)
 
 B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-035. B2G-9.3 is NEXT / RELEASED. The seal is bounded to Sessions 440–441 truthfulness corrections and source-guard coverage. Full claim inventory, repo Node script execution, exact checkout TS/build/regressions, browser/device/service runtime and privacy clearance remain qualifications, not passes. IPAPI city/region, admin PIN and push-subscription retention/deletion are 9.3 entry gates. See Session 442 report, D-B2G-035 and CURRENT_STATE.
