@@ -9,6 +9,7 @@
 - Memo-prefix correction: 1342/DCPS/BNK and 1343/DCPS/BNK are printed on the official original notices and corroborated by the official district listings; earlier DPCS transcriptions were corrected in the Session 420 lineage and Session 432 custody manifest.
 - Four additional official PDFs (two originals, two House Father attachments) were visually reviewed but not locally downloaded; their SHA-256/Git blob values remain blank. Do not claim binary custody.
 - Exact validation: push [48353732766](https://github.com/eduapexia-hub/apexia/actions/runs/48353732766) and PR [48353746532](https://github.com/eduapexia-hub/apexia/actions/runs/48353746532) SUCCESS at code candidate `7848f824276ec4548c8ef3ae3ead074dbb039588`; 24 B2G-1 checks/6 warnings/0 failures; B2G-9.1 validator PASS; Jobs build 688 pages/732 sitemap URLs.
+- Latest audit-only lineage annotation `a5b63c59c57843e506c3d69c883a2f7cf0a28b0a`: push [48354724231](https://github.com/eduapexia-hub/apexia/actions/runs/48354724231) SUCCESS; PR recheck 48354739183 pending at Session 434 closeout.
 
 ---
 
