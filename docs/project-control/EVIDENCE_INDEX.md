@@ -1,3 +1,13 @@
+## Session 419 — SAE, municipal and legacy relation structural evidence
+
+- UDMA, Government of West Bengal, *Development Authority (Recruitment and Promotion) Rules, 2019*, Kolkata Gazette 02-09-2019: https://udma.wb.gov.in/public/uploads/act_rules_pdf/recruitment_and_promotional_rules_2019.pdf — rules 2(i), 3(1), 3(5)–(6), 12(9)–(11): defines Municipal Service Commission; Development Authority Group A/B/C direct recruitment through MSC; CEO/Executive Officer appointing authority; specifically lists SAE Civil/Electrical/Mechanical. Applies to Development Authorities, not automatically KMC or every ULB. Web evidence: turn439198view0, lines 24–31, 56–81, 233–295.
+- WBMSC issuer-authored Advertisement 17/2025 reproduction: https://getinfo.in/wp-content/uploads/2025/12/notification-of-WBMSC-MKDA-Recruitment-2025-26.pdf — identifies one SAE Electrical under MKDA, MSC recruitment, UDMA approval references, written test and personality test; third-party host, not an official-host copy. Web evidence: turn118829view0, lines 1–35, 48–78, 546–587.
+- PSC detailed Advertisement 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement — names Junior Engineers (Civil/Mechanical/Electrical), not SAE; negative identity match only. PSC current notice index: https://psc.wb.gov.in/notification_announcement.jsp. No exact first-party PSC SAE notice recovered; absence of a search hit is not proof no such cycle ever existed.
+- New row-level structural artifact: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv` — 525 rows; 380 authority-post + 145 exam-post; zero duplicate pairs and zero unresolved endpoints. This is not semantic/cycle approval.
+- F07 #37/#48 annotated in the 59-row crosswalk; other 57 rows not reverified; 37 exact-cycle/notice-unbound remain. No canonical IDs or relations changed.
+
+---
+
 ## Session 418 — Primary TET cycle and domain identity boundary
 
 - WBBPE official event/about page: https://wbbpe.wb.gov.in/pages/event_details.html — WBBPE is autonomous body under School Education Department; confirms TET-2022 held 11-12-2022 and links Board/Institute login to wbbprimaryeducation.org. Web evidence: turn365742view2, lines 2–3, 14–22.
