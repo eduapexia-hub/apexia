@@ -1,3 +1,13 @@
+## Senior Session 396 — B2G-9.1 PSC alias and Panchayat DLSC framework review (2026-12-09)
+
+- Reopened PSC Important Announcement 122/2024: Commission states official migration to psc.wb.gov.in and that wbpsc.gov.in no longer exists. Web ref: turn189929view0.
+- Reopened official P&RD Order 5198 (28-08-2023): establishes district-level selection committees for Panchayat-body recruitment and separate GTA hill-area structure. Web ref: turn189929view1.
+- Added four append-only columns to the Session 394 59-edge reconciliation CSV. Annotated twelve PSC legacy-domain alias rows and Panchayat contradiction edges #13–14 with bounded scope and explicit remaining gaps.
+- Exact 2024 P&RD Notification I/488949/2024 for the 6,652-post drive was not reverified from an official locator; no cycle or statewide DLSC identity inferred.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-396-senior-B2G9-1-PSC-domain-alias-and-Panchayat-DLSC-framework-review.md. No tests/Actions/DB/runtime/deployment/billing/merge. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 395 — B2G-9.1 court authority and portal scope evidence review (2026-12-09)
 
 - Re-opened official High Court Notification 6785-RG (01-08-2024): 291 LDA posts for Appellate/Original Side establishments; lines 447–452 identify Formflix as the online application portal. Web refs: turn243128view0, turn898637view0.
