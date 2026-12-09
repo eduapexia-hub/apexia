@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 402)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-402-senior-B2G9-1-WBSSC-and-WBCSC-identity-cycle-reconciliation.md](SESSION-2026-12-09-402-senior-B2G9-1-WBSSC-and-WBCSC-identity-cycle-reconciliation.md) | Sole Senior — B2G-9.1 WBSSC and WBCSC identity/cycle reconciliation | Reverified WBSSC current/legacy host and AT/Special Educator/NTS stream boundaries; reverified WBCSC SET and college-post recommendation remit. Six F07 rows annotated; Upper Primary appointment is kept distinct from TET. No canonical mutations. |
+
 ## New report — 2026-12-09 (Session 401)
 
 | Report | Agent / task | Summary |
