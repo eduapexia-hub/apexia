@@ -1,3 +1,32 @@
+## D-B2G-033 — Owner authorization for full B2G-8.3 offline-cache implementation (2026-12-09)
+
+**Approver:** Project owner, explicitly reaffirmed in the current handover; the included prior-agent response records acceptance of the owner's earlier approval.
+
+**Decision:** Authorize the senior developer to implement the full B2G-8.3 offline-cache feature under the existing B2G-8.1 product contract and B2G-8.2 integrity/privacy/security/update design. This lifts the previous implementation hold that kept B2G-8.3 network-only. D-B2G-027 remains the historical, owner-accepted safety-interlock disposition; it is not a seal of offline-cache delivery.
+
+**Boundaries:**
+- Keep the work zero-cost and within existing free-tier tooling; no billing or payment method.
+- Do not create, store, rotate or publish production signing keys; do not change GitHub/Cloudflare secrets; do not deploy or activate production caching without separate explicit owner approval.
+- No database, schema, authentication, RLS, production data or billing changes.
+- Do not reopen B2G-8.4, 8.5 or 8.6. Test-only expectation updates needed to reflect the truthful B2G-8.3 offline disclosure are allowed; their implementation and owner-accepted seals remain unchanged.
+- B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED; M6 must not start.
+- Do not weaken B2G-8.2 acceptance requirements by implication. Any per-resource/lazy-cache interpretation, release-wide atomicity limitation, storage-eviction limitation or other design qualification must be explicitly documented and resolved before sealing B2G-8.3.
+
+**Acceptance status:** Authorization to implement is not acceptance of the feature. B2G-8.3 remains IN PROGRESS / NOT SEALED pending exact automated validation, production trust configuration, supported-device/runtime and storage validation, and resolution of remaining B2G-8.2 lifecycle/atomicity gates.
+
+---
+
+## Owner clarification — repository KPS identity (Session 433, 2026-12-09)
+
+- **Approver/source:** Project owner, explicit clarification in the 2026-12-09 conversation.
+- **Clarification:** the repository's KPS examination is **Krishi Prayukti Sahayak** and is different from the KPS examination under WBPRB.
+- **Effect:** the WBPRB note in the owner-review response does not apply to the repository `kps` row. Retain the existing evidence that the 2016 examination was conducted by erstwhile WBSSC and finalized by WBPSC. Do not attach WBPRB roles, police-cycle details, posts or syllabus to this row. F07 proposal rows #30/#31 remain held because the historical WBSSC authority has no canonical entity and the PSC successor/legacy-host alias changes require a separate explicit owner approval.
+- **Scope limit:** this resolves the acronym/identity mismatch only. It does not authorize a canonical exam/authority/relation/cycle/post mutation and does not close the remaining subject/scheme evidence gap. Any separate WBPRB KPS exam must be treated as a different record with its own primary evidence.
+- **Affected records:** `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`, B2G-9.1 Session 433 report, `CURRENT_STATE.md`, `ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `WORK_REGISTER.csv`.
+- **Status:** clarification recorded; no canonical data changed.
+
+---
+
 ## D-B2G-030 — Owner-approved qualified B2G-8.6 seal and B2G-9.0 release (2026-12-09)
 
 - **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: “completely seal off 8.6 and proceed to the next sub milestone.”
@@ -789,3 +818,35 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Affected records:** CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, DECISIONS, SESSION_LOG, archive README and Session 392 report.
 - **Evidence:** Session 391 report; PR #27 and its six inventory CSVs; B2G-7-to-B2G-9 blueprint.
 - **Approver:** Project owner, explicit current-conversation approval.
+
+## D-B2G-032 — Owner approval of bounded B2G-9.1 F07 canonical role proposal (2026-12-09)
+
+- **Approver:** Project owner, explicit response in ChatGPT on 2026-12-09: “Yes I do approve.” This approves the Session 425 owner packet's single bounded set of **35 OWNER_DECISION_READY F07 rows** (ledger rows 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 25, 26, 27, 28, 29, 32, 33, 38, 39, 40, 42, 43, 44, 45, 47, 49, 51, 52, 55, 56, 58, 59). The 24 HOLD_SOURCE_OR_IDENTITY_GAP rows are excluded.
+- **Decision:** Proceed with implementation preparation and the evidence-supported portion of the approved 35-row set, using the existing additive exam_cycles[] / exam_cycle_authority[] contract. The approval is not a blanket factual certification: each cycle/role must still pass exact source, stable-ID, schema, and consumer checks. Unsupported subscopes must remain review_required or held, not be promoted to verified.
+- **Compatibility boundary:** The owner-approved B2G-1 additive contract requires the 59 legacy exam_authority rows and all 35 exams.authority_slugs memberships to remain unchanged and in exact parity. Legacy role=conducting remains compatibility-only and unverified. Therefore this implementation will not delete legacy rows or rewrite legacy roles/membership. PSC/WBSSC alias deduplication and contradicted DLSA/WBSLSA/WBERC dispositions will be reflected in the additive cycle-role projection and evidence crosswalk; any removal from v1 legacy arrays requires a separately versioned compatibility migration and explicit scope decision.
+- **Evidence-quality corrections required before applying rows:** proposal row #9 mixes Food SI 2022 Advt. 04/2023 with a locator identified as an ICDS Supervisor 2019 notice; no Food SI 2022 cycle may be created from that locator. Row #32 includes Miscellaneous Services 2024 but lists only a 2023 detailed-advertisement locator; 2024 needs its own first-party source. Row #43's WBSEDCL Office Executive 2017 scope must not be conflated with the separate WBSETCL REC/2026/04 notice included as a comparator. Row #11 has partial post/service scope; rows #51/#58 are historical WBSSC family/archive evidence rather than a recovered original notice. These subscopes require narrower records or review_required status.
+- **Not authorised:** Any of the 24 held rows; unrelated 525-edge semantic proposals; unsupported cycle IDs; vacancy-post joins; DB/schema/auth/RLS/secrets changes; PR merge/closure; production deployment; paid services or billing. B2-F G-11 remains DEFERRED.
+- **Implementation gate:** Before canonical write, publish a complete before/after JSON diff and test plan; preserve source locators and rollback SHA; run exact-head focused contract, full data-foundation, CSV parity, static build and B2G-9.1 assertions. Independent owner review remains a separate final acceptance gate; it does not block non-destructive preparation.
+- **Affected records:** Session 427 report; B2G-9.1 F07 proposal and evidence crosswalk; CURRENT_STATE; WORK_REGISTER; MASTER_ROADMAP; ACCEPTANCE_GATES; session-report index.
+
+
+### D-B2G-032 implementation addendum — Session 428 (2026-12-09)
+
+- Applied the approved additive migration in `public/data/jobs/relations.json`: 27 exam cycle records, 27 cycle-authority edges and two authority-alias crosswalks. Twenty cycle-role edges are verified; seven remain review_required.
+- Preserved the 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values exactly against the Session 425 baseline. Legacy parity is asserted by `scripts/assert-b2g91-reconciliation.mjs` and the full B2G-1 data-foundation validator.
+- No legacy v1 edge deletion/rewrite; no unsupported alias role; no positive DLSA/WBSLSA/WBERC role; no vacancy-post join.
+- Exact Actions run 48265571977 SUCCESS at `ee8a510b514bfc9084beb830d233cfcdc6538038`: focused contract PASS; data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages and 732 sitemap URLs PASS.
+- Session 428 current gap disposition records 16/37 historical exact-cycle gaps with cycle records/roles, 18 still open and three contradicted/no-positive-role dispositions. A later assertion for this 37-row current disposition is committed after the run and requires exact-head CI.
+- Seven original vacancy PDF body/hash checks and independent review remain open; B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+## D-B2G-034 — Owner-approved external-review exception and qualified B2G-9.1 seal (2026-12-10)
+
+- **Approver:** Project owner, explicit current-session approval: “I do approve. Now read everything below and proceed with the milestone.”
+- **Decision:** Accept B2G-9.1 as **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**, using an owner-authorized exception to the external independent senior review gate. The exception is not external review and must not be represented as such. Session 432 owner review input remains the actual recorded owner review.
+- **Basis:** Session 438 exit matrix and exact successful push/PR CI 48378119192 / 48378135847 at `e19c0f777930ad6470105f1122e00e99262147f9`; additive cycle contract, full data-foundation validator (24 checks, six documented warnings), reconciliation integrity and 688-page / 732-sitemap build all pass.
+- **Qualifications:** Seven source notice/PDF body/hash custody gaps; nine evidence-open F07 rows; nine source-ready but held rows; three contradicted/no-positive-role rows; #41 held outside denominator; residual semantic/source warnings; seven review_required cycle-role edges. These remain excluded/unresolved, not waived into verified canonical facts.
+- **Scope:** D-B2G-032 remains exactly 35 approved rows. No approval for PSC #48 rename/cycle, WBMSC #37/#57 or other held candidates. Legacy compatibility remains exact; no vacancy-post edge.
+- **Next:** B2G-9.2 truthfulness audit, sequentially. Do not reopen 9.1 absent a demonstrable regression or separately approved narrow correction. PR #28 stays open/draft/unmerged.
+- **Other boundaries:** B2G-8.3 separate and not sealed; B2G-8.4–8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not eligible; no deployment, DB/secrets/billing or merge.
+- **Affected records:** Session 439 report, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, ACCEPTANCE_GATES, SESSION_LOG and archive README.

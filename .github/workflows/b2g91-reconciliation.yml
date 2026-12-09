@@ -1,0 +1,64 @@
+name: B2G-9.1 reconciliation integrity
+
+on:
+  push:
+    branches:
+      - senior/b2g91-identity-cycle-route-reconciliation-2026-12-09
+    paths:
+      - "public/data/jobs/authorities.json"
+      - "public/data/jobs/posts.json"
+      - "public/data/jobs/exams.json"
+      - "public/data/jobs/relations.json"
+      - "public/data/jobs/notices.json"
+      - "docs/b2g/B2G-9.1_*.csv"
+      - "docs/b2g/B2G-9.1_*.md"
+      - "docs/project-control/**"
+      - "scripts/assert-b2g91-reconciliation.mjs"
+      - "app/jobs/_tests/**"
+      - "app/jobs/_gen/**"
+      - "docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md"
+      - ".github/workflows/b2g91-reconciliation.yml"
+  pull_request:
+    branches:
+      - senior/b2g90-product-surface-inventory-2026-12-09
+    paths:
+      - "public/data/jobs/authorities.json"
+      - "public/data/jobs/posts.json"
+      - "public/data/jobs/exams.json"
+      - "public/data/jobs/relations.json"
+      - "public/data/jobs/notices.json"
+      - "docs/b2g/B2G-9.1_*.csv"
+      - "docs/b2g/B2G-9.1_*.md"
+      - "docs/project-control/**"
+      - "scripts/assert-b2g91-reconciliation.mjs"
+      - "app/jobs/_tests/**"
+      - "app/jobs/_gen/**"
+      - "docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md"
+      - ".github/workflows/b2g91-reconciliation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g91-reconciliation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-snapshot-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact tested revision
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run focused exam cycle-authority contract regression
+        run: node app/jobs/_tests/assert-b2g1-exam-cycle-contract.mjs
+      - name: Run full B2G-1 data-foundation validator
+        run: node app/jobs/_tests/assert-b2g1-data-foundation.mjs
+      - name: Validate B2G-9.1 source snapshot, legacy parity and approved cycle manifest
+        run: node scripts/assert-b2g91-reconciliation.mjs
+      - name: Build Jobs static pages and feeds
+        run: node app/jobs/_gen/build.mjs

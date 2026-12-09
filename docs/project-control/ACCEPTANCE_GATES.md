@@ -1,3 +1,252 @@
+## Senior Session 438 — B2G-9.1 exit-gate update (2026-12-10)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| D-B2G-032 approved scope | PASS | Exact 35 approved F07 rows retained; 24 held rows remain excluded. |
+| Cycle/role model | PASS WITH QUALIFICATION | 27 cycles / 27 role edges; 20 verified / 7 review_required. Review-required roles remain unpromoted. |
+| Legacy and alias parity | PASS | 59 legacy exam-authority edges and 35 exam authority-slug values preserved; aliases not used as active cycle-role endpoints. |
+| Structural relation inventory | PASS | 525/525 pairs (380 authority-post, 145 exam-post) unique with resolved endpoints. |
+| Semantic audit | PASS WITH QUALIFICATION | 525/525 rows have nonblank dispositions; 147/147 LOW and 95/95 lexical-only rows have source review/disposition. Remaining semantic uncertainty is held; no unsupported canonical role added. |
+| F07 exact-cycle disposition | PASS WITH QUALIFICATION — AUDIT ONLY | 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted; #41 remains held outside the denominator. |
+| PSC JE #48 | SOURCE-READY / OWNER DECISION REQUIRED | PSC Advt. 09/2022 identity correction and exact rename/cycle proposal recorded; no canonical mutation. |
+| Notice-vacancy and PDF custody | PASS WITH QUALIFICATION | 7/7 metadata mappings; no vacancy-post edge. Filename/body and PDF-byte custody qualifications remain. |
+| Owner second review | PASS WITH QUALIFICATION | Session 432 owner review recorded; external independent senior review remains separate and open. |
+| Exact-head CI | PASS — PUSH AND PR | 48378119192 and 48378135847 both SUCCESS at `e19c0f777930ad6470105f1122e00e99262147f9`. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Qualified exit matrix prepared; external independent review and final owner acceptance/exception remain open. |
+
+Cross-stream B2G-8.3 remains NOT SEALED despite successful exact code-candidate CI. Production trust, device/browser, storage, compressed size, release-wide atomicity, bounded quota eviction/retry and read-back gates remain open. 8.4–8.6 remain sealed.
+
+---
+
+## Senior Session 437 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| WBMSC Advertisement 12/2025 source | PASS WITH QUALIFICATION — ISSUER TEXT RECOVERED | Exact Commission application-portal PDF text identifies three posts under Changrabandha Development Authority; SAE Civil written/personality scheme recovered. Raw bytes/SHA/Git blob not retained. |
+| WBMSC Advertisement 02/2026 source | PASS WITH QUALIFICATION — ISSUER TEXT RECOVERED | Exact Commission application-portal PDF text identifies Computer Assistant under 13 Development Authorities, one vacancy each; method/syllabus deferred. Raw bytes/SHA/Git blob not retained. |
+| Development Authority identity crosswalk | PASS WITH QUALIFICATION | 13/13 names map to existing canonical authority records; 10 exact-name matches and three first-party UDMA spelling variants. No new entities or aliases applied. |
+| F07 exact-cycle disposition | PASS WITH QUALIFICATION — AUDIT ONLY | 16/37 cycle-bound; 10 evidence-open; 8 source-ready held within the denominator; 3 contradicted/no-positive-role; #41 remains held outside. #37/#57 await a separate owner decision; no canonical cycle/role mutation. |
+| WBMSC post/role mapping | OWNER DECISION REQUIRED | Computer Assistant post absent; 12/2025 SAE Civil scope must remain Civil-only. No employer/appointing/portal/conducting-body edges added. |
+| PDF byte custody | PARTIAL / OPEN | Session 437 PDF text retrieved from exact portal URLs; raw bytes/SHA/Git blob absent. Four additional Bankura PDFs also remain without local byte hashes. |
+| Notice body-to-row mapping | PARTIAL / OPEN | Three filename/body mismatches remain. Purulia Memo 3158 memo date, application start and source-page posted date remain distinct. |
+| Exact-head CI / deterministic validation | PASS — PUSH AND PR | Runs 48372783709 and 48372803193 SUCCESS at code candidate `7863a83c7b58534da9ce717670a6834883187c72`; contract PASS; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 URLs. Later descendants are documentation-only through head `current PR #28 head at handoff (retrieve exact SHA from PR metadata; all descendants after tested code candidate are project-control/report-only)`. |
+| External independent review | OPEN | Owner second review is not an external independent senior review. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 evidence/owner decisions, semantic/source gaps, PDF byte custody and external independent review remain open. |
+
+---
+
+## Senior Session 434 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Repository KPS is Krishi Prayukti Sahayak, distinct from WBPRB KPS. F07 #30/#31 remain held pending the historical WBSSC entity/role plan and separate owner approval. |
+| Bankura DCPU original notice evidence | PASS — SOURCE VISUALLY VERIFIED | Official 1342/DCPS/BNK and 1343/DCPS/BNK four-page notices visually reviewed. Original PDFs are not locally byte-custodied or hashed. |
+| House Father panel scope | PASS WITH QUALIFICATION — SOURCE FOUND | Official page lists separate House Father UR and ST one-page attachments. Both visually reviewed; each shows four candidates, one selected/three empanelled, validity through 08-02-2028. Binary bytes/SHA-256/Git blob not retrieved. |
+| DCPU panel memo identity | PASS — TRANSCRIPTION CORRECTED | Original notices, panel PDFs and official Bankura listing confirm 1342/DCPS/BNK and 1343/DCPS/BNK, dated 11-12-2025. Previous DPCS transcription corrected in lineage and custody manifest. |
+| Owner-uploaded PDF custody | PASS WITH QUALIFICATION | 13 uploaded PDFs remain archive/branch hash matched. Two DCPU panel PDFs among them have SHA-256 and Git blob values; four additional official PDFs are source-verified but not byte-custodied. |
+| Notice body-to-row mapping | PARTIAL — OPEN | House Father source-level scope gap resolved; three uploaded filename/body mismatches remain. Purulia Memo 3158 date/application/publication distinctions remain explicit. |
+| Notice-lineage validator | PASS — FINAL EXACT PUSH AND PR | Candidate `dfc85a40b96297f0500fe56e95df760327731285`: push 48355302124 and PR 48355322868 SUCCESS; all seven workflow stages passed; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 source/custody validator PASS; Jobs build 688 pages / 732 URLs. The earlier comment-escaping failure was corrected before this final candidate. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | F07 evidence gaps, residual semantic/source work and external independent review remain open. |
+
+---
+
+## Senior Session 433 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Owner confirms repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS. Existing WBSSC-conducted / WBPSC-finalized evidence remains applicable; WBPRB does not apply. Detailed scheme/subject reconciliation remains open; F07 #30/#31 remain held pending the historical WBSSC entity/role plan and separate owner approval. |
+| Notice-lineage validator | PASS — EXACT PUSH AND PR | Runs 48351230910 and 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; 42-column / 7-row lineage, PDF custody hashes and explicit discrepancy dispositions validated. |
+| B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, six documented warnings, zero failures. |
+| Jobs static build | PASS | 688 pages and 732 sitemap URLs. |
+| Notice body-to-row mapping | PARTIAL — OPEN | Three filename/body mismatches; House Father body evidence absent; Purulia Memo 3158 date/application/publication fields remain distinct and documented. |
+| Historical 37-edge disposition | PARTIAL — OPEN | 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open; #41 is source-ready outside the denominator. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | KPS acronym conflict is resolved, but remaining source/cycle/notice/semantic gaps and external independent review remain open. |
+
+---
+
+## Senior Session 432 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner second review | PASS WITH QUALIFICATION — OWNER-PERFORMED | Six owner review PDFs and six semantic-family responses received. Owner explicitly volunteered to serve as second reviewer. This is not an external independent review. |
+| Seven notice/panel PDF custody | PASS WITH QUALIFICATION | Seven PDFs extracted; SHA-256 captured; Git blob SHA-1 matches owner upload branch. Archive/branch parity verified; upstream CDN bytes not independently fetched. |
+| Notice body-to-row mapping | PARTIAL — OPEN | Three filenames mismatch content; one source title says Counsellor and House Father but PDF body identifies Counsellor only; Purulia Memo 3158 PDF memo date is 16-11-2026 (existing memo metadata says 26-11-2026); PDF application start is 17-11-2026 while 19-11-2026 is source-page publication date. Panel memo fields were blank. |
+| Owner review document custody | PASS | Six review PDFs extracted; text matches the six documents pasted in chat; Git blob SHA-1 matches owner upload branch. |
+| Six PSC semantic families | PARTIAL — OPEN | JE/SAE, MVI, ICDS, KPS, Miscellaneous Services and Forest Service reviewed. KPS response conflicts with repository identity; Misc post/employer/appointing-authority mapping remains held; MVI 2024 notices are indicative only. |
+| Historical 37-edge disposition | PARTIAL — OPEN | 16 cycle-bound, 3 contradicted, 6 source-ready held, 12 evidence-open; #41 source-ready outside denominator. |
+| F07 owner-approved 35-row migration | PASS — PREVIOUSLY APPLIED | 27 cycles/27 role edges applied; 20 verified / 7 review_required; 24 held rows excluded; no Session 432 canonical changes. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle/source adjudication, notice-body discrepancies, KPS clarification, post-specific employer/appointing-authority proof and remaining source gaps remain open. |
+
+---
+
+## Senior Session 429 — Held-row source recovery gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source recovery for held F07 rows | PARTIAL — OWNER DECISION REQUIRED | Seven held edges (#1, #15, #17, #19, #21, #41, #50) now have bounded candidate sources; 16-row source recovery CSV and owner packet created. No canonical changes to held rows. |
+| Historical 37-edge disposition | PASS — CLASSIFIED | 16 cycle records/roles; 3 contradicted with no positive role; 6 source-ready held edges within the denominator; 12 evidence-open. F07 #41 is source-ready outside the 37-edge denominator. |
+| New authority identity candidates | OPEN — OWNER DECISION | Bankura and Murshidabad Judgeship entities are missing; do not substitute High Court or district administration. |
+| Exact source-recovery CI | PASS | Push run 48267265734 and PR run 48267282430 SUCCESS; 24 data-foundation checks, 6 warnings, 0 failures; 688-page build / 732 sitemap URLs. |
+| Seven held-row canonical additions | NOT APPLIED | Require explicit owner approval of exact candidate cycles and any new authority entities. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | 12 evidence-open cycle gaps, seven original vacancy PDF body/hash checks, residual semantic review and independent review remain open. |
+
+---
+
+## Senior Session 428 — B2G-9.1 additive migration and validation gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner approval | PASS | D-B2G-032 approves exactly 35 ready F07 rows; 24 held rows excluded. |
+| Additive cycle model | PASS — APPLIED | 27 distinct cycle records and 27 cycle-role edges; 20 verified, 7 review_required. |
+| Authority alias crosswalk | PASS — APPLIED WITH QUALIFICATION | PSC old host verified; WBSSC old host review_required; aliases never used as cycle-role endpoints. |
+| Legacy v1 compatibility | PASS — EXACT PARITY | All 59 exam_authority edges and 35 exams.authority_slugs values unchanged against Session 425 baseline. |
+| Historical cycle-gap disposition | PARTIAL — OPEN | 16/37 have cycle records/role edges; 18/37 remain open and 3/37 are contradicted with no positive role. Review_required roles do not count as verified. |
+| Focused cycle contract | PASS | Exact Actions run 48265571977. |
+| B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, 6 warnings, 0 failures. Six exam-family semantic reviews remain open. |
+| B2G-9.1 integrity / manifest | PASS | Exact Actions run 48265571977 validates source pins, legacy parity, approved 27-row manifest and 35-row owner disposition. |
+| Jobs static build | PASS | 688 pages, 732 sitemap URLs, no dangling relation slugs. |
+| Latest 37-row current-gap assertion | PASS — EXACT HEAD | Run 48266148423 SUCCESS at 53f0c0e; 16/37 historical gaps now have cycle records/roles; 21 remain open. |
+| Seven vacancy PDF bodies/hashes | OPEN | Metadata reconciled; original bytes/hashes unverified. |
+| Independent review | NOT PERFORMED | Owner review packet still to be prepared. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exact-head CI is green; 21 cycle gaps, PDF custody, residual semantics and independent review remain open. |
+
+---
+
+## Senior Session 427 — B2G-9.1 owner approval and implementation gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner decision on F07 ready set | PASS — APPROVED | D-B2G-032 approves exactly 35 OWNER_DECISION_READY rows; 24 held rows excluded. |
+| Row-level implementation disposition | PASS — DOCUMENTED | 35-row one-to-one disposition CSV in Session 427. |
+| B2G-1 additive schema/consumer contract | PASS — EXISTING CONTRACT REVIEWED | `exam_cycles[]` / `exam_cycle_authority[]` consumed by build; exact-primary HTTPS and scope gates enforced. |
+| Legacy compatibility | MUST PRESERVE | 59 `exam_authority` rows and 35 `exams.authority_slugs` memberships remain unchanged/in exact parity. |
+| Cycle source precision | PARTIAL — CORRECTIONS REQUIRED | Food SI #9 locator mismatch; Misc Services #32 2024 source absent; Power OE #43 cross-employer split; Forest #11 partial post scope; historical WBSSC #51/#58 source custody; Fire Operator #7 custody qualification; MVI #38 Non-Technical 2018 only. |
+| Canonical additive implementation | NOT APPLIED | Exact stable cycle IDs and role edges not yet committed; no canonical JSON changed in Session 427. |
+| Seven vacancy PDF bodies/hashes | OPEN | Metadata links reconcile; original bytes/hashes remain unverified. |
+| Independent review | NOT PERFORMED | Owner has volunteered to review; review is a final acceptance gate, not a blocker to technical preparation. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Approval recorded; exact additive diff, source corrections, tests, PDF custody and independent review remain open. |
+
+---
+
+## Senior Session 425 — B2G-9.1 gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source snapshot / structural integrity | PASS — SNAPSHOT ONLY | Exact source pins and 525/525 structural relations remain intact. |
+| LOW-confidence semantic review | PASS — REVIEW COVERAGE | 147/147 reviewed/dispositioned; partial/unresolved rows remain. |
+| Lexical-only exam-post review | PASS — REVIEW COVERAGE | 95/95 reviewed/dispositioned; not all exact matches. |
+| F07 gap disposition | PASS — REGISTER COVERAGE | 37/37 unbound F07 rows mapped one-to-one; historical 37 remain unbound. |
+| F07 role proposal | PASS — PROPOSAL COVERAGE | 59/59 edges mapped with JSON pointers; 35 ready for owner decision, 24 held; none applied. |
+| F07 cycle/notice binding | PARTIAL — OPEN | 37/59 remain unbound; candidate register is not canonical cycle binding. |
+| Canonical remediation | NOT APPLIED | Owner decision required for 35 ready rows; 24 held. |
+| Notice-vacancy document lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes unverified. |
+| Independent review | NOT PERFORMED | No second human reviewer. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, owner decision, PDF custody and independent review remain open. |
+
+---
+
+## Senior Session 424 — B2G-9.1 gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source snapshot / denominators | PASS — EXACT SNAPSHOT | Pinned source blobs and 268/35/348 populations unchanged. |
+| Structural relation integrity | PASS — STRUCTURAL ONLY | 525/525 endpoints resolve and pairs unique. |
+| Semantic source review | PARTIAL — OPEN | 86/525 Session 424 reviewed; 61 of 147 original LOW-confidence rows untouched; 46 of 95 lexical-only rows untouched. |
+| WBPRB post-family remit | PARTIAL — REVIEWED | 20/24 low-confidence families supported at broad remit level; four unresolved; exact post/cycle/appointment route remains notice-specific. |
+| WBBPE vs WBSSC boundary | PARTIAL — REVIEWED | Six WBBPE primary post rows supported; five scope-mismatch candidates with WBSSC sources; two remain unresolved. No canonical change. |
+| F07 cycle/notice binding | PARTIAL — OPEN | 32/59 received Session 424 source annotation; 37/59 exact-cycle/notice-unbound unchanged. |
+| Formflix role | CORRECTION CANDIDATE | High Court 2024 LDA notice confirms admit-card portal use, not conducting authority. No role mutation. |
+| Notice-vacancy lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes unverified. |
+| Canonical remediation | NOT APPLIED | No alias/role/relation/cycle changes; owner approval still required for exact diffs. |
+| Independent review | NOT PERFORMED | No second human reviewer. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Source gaps and owner-approved canonical remediation remain outstanding. |
+
+Exact-head CI push run 48258423163 PASS; PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`. Gate scope is snapshot/audit-artifact integrity, not full semantic source acceptance or app runtime.
+
+---
+
+## Senior Session 423 — B2G-9.1 integrity and source gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source snapshot / denominators | PASS — EXACT SNAPSHOT | Pinned Git blob SHAs and expected 268/35/348 populations and relation denominators pass. |
+| Legacy relation structural integrity | PASS — STRUCTURAL ONLY | 525/525 edges have resolvable endpoints and unique pairs. Does not prove semantic correctness. |
+| Semantic triage coverage | PASS — INVENTORY ONLY | 525/525 rows mapped; 147 LOW-confidence rows remain, and 95 exam-post matches are lexical only. |
+| Remediation proposal coverage | PASS — PROPOSAL ONLY | 525 proposal rows; 53 alias, 36 contradiction/scope, 10 eligibility-type, six unsupported-cycle, five conflicting-route, 95 lexical-only and 320 scoped-review rows. None applied. |
+| F07 exact-cycle/notice binding | PARTIAL — OPEN | 37/59 remain unbound; #5 statutory evidence improved but exact notice/cycle remains open. |
+| Notice-vacancy lineage | PARTIAL — OPEN | 7/7 metadata fields pass; seven PDF bodies/hashes not verified. |
+| Canonical remediation | NOT AUTHORIZED / NOT PERFORMED | No alias merge, relation deletion/reassignment, relation-type migration or cycle IDs. |
+| Independent review | NOT PERFORMED | No second human reviewer. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exit condition “no unsupported edge or identity merge” is not evidenced yet. |
+
+Exact-head CI: push run 48257054400 PASS; PR run 48257067941 PASS at `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`. This is a deterministic audit integrity check, not full app testing or source-truth validation.
+
+Report: `session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md`.
+
+---
+
+## Senior Session 422 — B2G-9.1 targeted source gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| WBMSC vs co-operative recruitment | PARTIAL — CONTRADICTION STRENGTHENED | Official UDMA Order 127(Law) scopes WBMSC to ULB/Development Authority/UDMA establishments; WEBCSC issuer-authored 2025 notices identify co-operative bank/society recruitment. Notice copies are third-party-hosted; official originals remain outstanding. |
+| HRB current host | PASS — CURRENT HOST DECLARATION | Current Board website declares wbhealthprotal.org its only official website; archive lists six bounded post families. |
+| HRB legacy/alternate hosts | OPEN — UNRESOLVED | hrb.wb.gov.in alias and wbhrb.in ownership/redirect not proven. |
+| F07 exact-cycle/notice | PARTIAL — OPEN | 37/59 remain unbound; Session 422 did not reduce denominator. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | No canonical changes or cycle IDs; remaining 525-edge and F07 source work required. |
+
+Report: `session-reports/SESSION-2026-12-09-422-senior-B2G9-1-cooperative-commission-and-health-board-scope.md`.
+
+---
+
+## Senior Session 421 — B2G-9.1 legacy relation semantic gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 525 legacy relation row inventory | PASS — TRIAGE COVERAGE | 380 authority-post + 145 exam-post rows have 20-column semantic triage records; exact source snapshot SHAs retained. |
+| Structural endpoints / duplicate pairs | PASS — INHERITED SESSION 419 | All endpoints resolve and pairs are unique on exact snapshot; Session 421 did not rerun the structural checker. |
+| Authority/post role semantics | PARTIAL — OPEN | Alias duplicates and high-confidence contradictions flagged; many commission/portal/employer and mixed-family edges still require exact-cycle evidence. |
+| Exam/post semantic scope | PARTIAL — OPEN | 95 lexical matches only; 10 eligibility-test links use the wrong appointment relation type; six SAE edges unsupported by reviewed cycle evidence; remaining label variants need notice checks. |
+| F07 exact cycle/notice | PARTIAL — OPEN | 37/59 remain unbound. |
+| Canonical remediation | NOT AUTHORIZED / NOT PERFORMED | No identity merge, relation deletion/replacement, cycle ID or vacancy-post join. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | More source-level review and exact-SHA integrity checks required; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Artifact: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv`. Report: `session-reports/SESSION-2026-12-09-421-senior-B2G9-1-legacy-relation-semantic-reconciliation.md`.
+
+---
+
+## Senior Session 420 — notice-vacancy lineage (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Notice-vacancy endpoint resolution | PASS — STRUCTURAL | Seven links resolve by notice_key and vacancy_slug. |
+| Notice identity | PASS — METADATA | Seven exact title, source URL, start-date and memo matches. Two CMOH records share a slug but have distinct notice_key values and source records. |
+| Notice/vacancy kind taxonomy | PASS — EXPECTED MAPPING | Four recruitment notices map to application-window vacancy records by the build contract; panel and cancellation map one-to-one. |
+| PDF body/hash verification | NOT RUN | Official district listing pages located; direct CDN PDF retrieval failed. No SHA-256 values recorded. |
+| Vacancy-post joins | UNCHANGED / EMPTY | No posts inferred or added; public vacancy_post remains empty. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 and 525-edge semantic review still open; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Report: `session-reports/SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md`. Do not treat this structural metadata pass as full source-document or semantic acceptance.
+
+---
+
+## Senior Session 419 — B2G-9.1 evidence progress (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| F07 identity/role evidence | PARTIAL — APPEND-ONLY | #37 Development Authority SAE route supported by official UDMA 2019 rules; MKDA Advt. 17/2025 is a third-party-hosted candidate copy. #48 PSC SAE remains unresolved; JE 09/2022 is not SAE. Only #37/#48 reviewed this session. |
+| 380 authority-post legacy edges | STRUCTURAL PASS ONLY | 380 unique pairs; zero duplicate pairs; zero unresolved authority/post endpoints. Semantic/employer/cycle scope not reviewed. |
+| 145 exam-post legacy edges | STRUCTURAL PASS ONLY | 145 unique pairs; zero duplicate pairs; zero unresolved exam/post endpoints. Exam-family/cycle/notice scope not reviewed. |
+| 525-row inventory | PASS — STRUCTURAL | 525 data rows, 13 columns, uniform widths; source blob SHAs recorded. Not semantic acceptance. |
+| Exact-cycle/notice-unbound F07 rows | OPEN | 37 remain unbound; no reduction in Session 419. |
+| Notice-vacancy lineage | OPEN | Seven existing notice-vacancy links still require source-level lineage; vacancy-post remains empty. |
+| Canonical relations / identities / cycle IDs | UNCHANGED | No canonical JSON, graph, identity or cycle mutation. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exit gate not yet met; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Report: `session-reports/SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md`. B2G-9.0 qualified seal D-B2G-031 unchanged. B2-F G-11 remains deferred; M5 not accepted; M6 ineligible.
+
+---
+
 ## Senior Session 391 — B2G-9.0 inventory/traceability technical exit (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
@@ -2529,3 +2778,36 @@ The new source candidate consolidates PWA status notices in a measured responsiv
 ### Session 378 — exact source validation not yet available
 
 Follow-up bounds install prompt content/max height and enables internal vertical overflow when shifted below measured notices; a source assertion was added. PR #25 latest head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. Actions run [48231321251](https://github.com/eduapexia-hub/apexia/actions/runs/48231321251) remains PENDING/empty jobs for earlier SHA `dffc36bab1f71d913bfae869a93b2036da72b440`; no exact latest-head run surfaced. New source/test/build gate NOT VERIFIED. Manual rendered/device/assistive-tech/installability/network/storage/worker/push/no-JS remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 378 report.
+
+
+## Senior Session 430 — B2G-9.1 closeout readiness
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| D-B2G-032 scope | PASS — BOUNDED | Exactly 35 approved rows applied; 24 held rows remain excluded. Seven source-recovered held candidates are not authorized for mutation. |
+| Additive cycle model | PASS — APPLIED | 27 cycles, 27 role edges, 2 aliases; 20 verified / 7 review_required. |
+| Legacy compatibility | PASS — EXACT PARITY | 59/59 legacy exam_authority rows and 35/35 exams.authority_slugs values unchanged; vacancy_post=0. |
+| Exact PR automated validation | PASS | Run 48267282430: cycle contract PASS; B2G-1 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs 688 pages / 732 sitemap URLs PASS. |
+| Post-test source drift | PASS — DOCS ONLY | Current branch HEAD 524d310 is four commits ahead of tested 9af5298; compare shows only CURRENT_STATE and Session 429 report documentation changes. |
+| 525-row structural inventory | PASS — STRUCTURAL ONLY | 525/525 endpoints resolve and pairs are unique. |
+| Semantic review coverage | PASS — COVERAGE ONLY | 147/147 LOW and 95/95 lexical-only rows reviewed/dispositioned; partial/unresolved outcomes remain. Six PSC exam-family warnings remain. |
+| F07 cycle gaps | PARTIAL — OPEN | 16/37 cycle-bound; 12 evidence-open; six source-ready held; three contradicted/no-positive-role. One additional held source candidate (#41) is outside the 37-row denominator. |
+| Notice-vacancy metadata | PASS — METADATA ONLY | Seven rows match notice key/title/source URL/start date/memo and expected taxonomy. |
+| Seven PDF bodies/hashes | OPEN | No PDF bytes or SHA-256 values obtained; official CDN retrieval unavailable in Session 430. |
+| Independent owner review | PENDING | Owner volunteered as second reviewer; updated packet awaits review outcome. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Do not mark sealed until owner review/acceptance and remaining evidence qualifications are explicitly dispositioned. |
+
+
+## Senior Session 439 — B2G-9.1 owner-approved qualified seal (2026-12-10)
+
+| Gate | Status | Disposition |
+|---|---|---|
+| Exact-head automated validation | PASS | Session 438 candidate `e19c0f777930ad6470105f1122e00e99262147f9`; push 48378119192 and PR 48378135847 successful. |
+| Canonical additive cycle model | PASS WITH QUALIFICATION | 27 cycles / 27 roles / 2 aliases; 20 verified / 7 review_required. |
+| Legacy compatibility | PASS | 59 legacy exam_authority rows and 35 exams.authority_slugs values unchanged; vacancy_post=0. |
+| Structural and semantic reconciliation | PASS WITH QUALIFICATION | 525/525 structural pairs; 525 semantic rows classified; LOW and lexical-only review coverage; residual uncertainty explicit. |
+| Fixed F07 gap ledger | PASS WITH QUALIFICATION | 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted; #41 held outside denominator. |
+| Notice/PDF evidence custody | OPEN — QUALIFICATION RETAINED | Seven notice/PDF body/hash gaps and additional byte custody limitations remain. |
+| External independent senior review | OWNER-EXCEPTION APPROVED | Explicit owner waiver recorded Session 439; no external independent review claimed. |
+| Owner acceptance | PASS | Owner accepted qualified closure by explicit approval in Session 439. |
+| Overall B2G-9.1 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS | Proceed to B2G-9.2; preserve open evidence/held rows as excluded. |

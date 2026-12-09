@@ -2,7 +2,7 @@
  "meta": {
   "source": "jobs schema (read-only); columns limited to public-safe fields",
   "exported_on": "2026-11-22",
-  "note": "Relations and classifications only. Counts are checked against docs/NUMBERS.json at build time.",
+  "note": "Legacy relation arrays remain unchanged for v1 compatibility. exam_cycles, exam_cycle_authority and authority_aliases are additive evidence-layer projections under D-B2G-032.",
   "withheld_from_public": [
    "departments",
    "post_department"
@@ -33,15 +33,560 @@
    "notice_vacancy": 7,
    "vacancy_post": 0,
    "authority_contact": 268,
-   "research_added_evidence": 14
+   "research_added_evidence": 14,
+   "exam_cycles": 27,
+   "exam_cycle_authority": 27,
+   "authority_aliases": 2
   },
   "internal_only_posts_excluded": 0,
   "rule": "Every canonical post (348) is published, including posts whose source line is not traced. Provenance fields are not published."
  },
  "departments": [],
  "post_department": [],
- "exam_cycles": [],
- "exam_cycle_authority": [],
+ "exam_cycles": [
+  {
+   "cycle_id": "psc-clerkship-advt-13-2023",
+   "exam_slug": "clerkship",
+   "cycle_label": "Clerkship Examination — Advertisement 13/2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC advertisement 13/2023 identifies the Clerkship recruitment cycle; employer and appointing office vary by post.",
+   "advertisement_no": "13/2023"
+  },
+  {
+   "cycle_id": "wbprb-excise-constable-2019",
+   "exam_slug": "excise-constable",
+   "cycle_label": "Excise Constable Recruitment 2019",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/651f1b18125e52cc",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB is the recruiting authority for this exact cycle; service/employer context remains separate.",
+   "advertisement_no": "2019"
+  },
+  {
+   "cycle_id": "psc-fire-operator-advt-15-2018",
+   "exam_slug": "fire-operator",
+   "cycle_label": "Fire Operator Recruitment — Advertisement 15/2018",
+   "cycle_type": "recruitment",
+   "source_url": "https://pscwbapplication.in/pdf18/SCHEME%26SYL-WRITTEN-EXAM-FIRE-OPERATOR.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC-hosted 2018 scheme supports this cycle. Do not extend to Fire Engine Operator-cum-Driver, Leading Fireman or Station Officer.",
+   "advertisement_no": "15/2018"
+  },
+  {
+   "cycle_id": "psc-food-si-advt-26-2018",
+   "exam_slug": "food-si",
+   "cycle_label": "Food SI Recruitment Examination 2018 — Advertisement 26/2018",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20240429161906_SIFood18NJ.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "review_required",
+   "scope_note": "PSC later-cycle non-joining/recommendation evidence identifies 2018; original detailed advertisement/rules were not recovered. Do not assert detailed scheme from this locator alone.",
+   "advertisement_no": "26/2018"
+  },
+  {
+   "cycle_id": "psc-food-si-advt-04-2023",
+   "exam_slug": "food-si",
+   "cycle_label": "Food SI Recruitment Examination 2022 — Advertisement 04/2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20230822152428_Advt4-2023SIfood.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "Exact PSC detailed advertisement for the 2022 cycle; distinct from Food SI 2018.",
+   "advertisement_no": "04/2023"
+  },
+  {
+   "cycle_id": "psc-forest-service-advt-14-2018",
+   "exam_slug": "forest-service",
+   "cycle_label": "West Bengal Forest Service / Subordinate Forest Service Examination 2018 — Advertisement 14/2018",
+   "cycle_type": "recruitment",
+   "source_url": "https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC-hosted scheme identifies the combined 2018 exam. Keep WBFS/WBSFS optional-subject and personality-test scope distinct.",
+   "advertisement_no": "14/2018"
+  },
+  {
+   "cycle_id": "psc-icds-supervisor-advt-08-2019-direct",
+   "exam_slug": "icds-supervisor",
+   "cycle_label": "ICDS Supervisor (Female Only) Direct Recruitment 2019 — Advertisement 08/2019",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=syl_20190905130058_2707006_2019.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC direct competitive recruitment only; do not merge with the AWW/Case Worker promotion-by-selection route.",
+   "advertisement_no": "08/2019"
+  },
+  {
+   "cycle_id": "wbprb-warder-female-warder-2023",
+   "exam_slug": "jail-warder",
+   "cycle_label": "Warder / Female Warder Recruitment 2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/cc1e1084b87b1143",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB is the recruiting board; Correctional Administration remains service/employer context.",
+   "advertisement_no": "2023"
+  },
+  {
+   "cycle_id": "psc-judicial-service-advt-19-2023",
+   "exam_slug": "judicial-service",
+   "cycle_label": "West Bengal Judicial Service Examination 2023 — Advertisement 19/2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20250813164156_SS_WBJS_2023.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC conducts the 2023 cycle; keep statutory-code syllabus distinct from 2024.",
+   "advertisement_no": "19/2023"
+  },
+  {
+   "cycle_id": "psc-judicial-service-advt-09-2024",
+   "exam_slug": "judicial-service",
+   "cycle_label": "West Bengal Judicial Service Examination 2024 — Advertisement 09/2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20250813164846_SS_WBJS_2024.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC conducts the 2024 cycle; keep BNS/BNSS/BSA-era syllabus distinct from 2023.",
+   "advertisement_no": "09/2024"
+  },
+  {
+   "cycle_id": "psc-misc-services-advt-11-2023",
+   "exam_slug": "misc-services",
+   "cycle_label": "Miscellaneous Services Recruitment Examination 2023 — Advertisement 11/2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20231009112256_DetailedAdvtMisc2023Updated.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC detailed advertisement identifies the 2023 cycle; distinct from 2024.",
+   "advertisement_no": "11/2023"
+  },
+  {
+   "cycle_id": "psc-misc-services-advt-13-2024",
+   "exam_slug": "misc-services",
+   "cycle_label": "Miscellaneous Services Recruitment Examination 2024 — Advertisement 13/2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC detailed advertisement identifies the 2024 cycle; keep its scheme separate from 2023.",
+   "advertisement_no": "13/2024"
+  },
+  {
+   "cycle_id": "psc-mvi-nontechnical-advt-21-2018",
+   "exam_slug": "mvi",
+   "cycle_label": "Motor Vehicles Inspector (Non-Technical) Examination 2018 — Advertisement 21/2018",
+   "cycle_type": "recruitment",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "Session 412 distinguishes Non-Technical 2018 from later cycles. Exact first-party cycle locator is not pinned; do not infer Technical MVI or later cycles.",
+   "advertisement_no": "21/2018"
+  },
+  {
+   "cycle_id": "wbsedcl-office-executive-2017",
+   "exam_slug": "power-oe",
+   "cycle_label": "WBSEDCL Office Executive Recruitment 2017",
+   "cycle_type": "recruitment",
+   "source_url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Office_Executive.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "review_required",
+   "scope_note": "Limited to WBSEDCL Office Executive 2017. WBSETCL REC/2026/04 is a separate employer/cycle comparator, not evidence for this row.",
+   "advertisement_no": "2017"
+  },
+  {
+   "cycle_id": "wbprb-wbp-constables-2024",
+   "exam_slug": "prb-constable",
+   "cycle_label": "West Bengal Police Constable Recruitment 2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/12bf94a84e003c37",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB recruiting authority for WBP Constables 2024; distinct from Kolkata Police Constables 2024.",
+   "advertisement_no": "2024"
+  },
+  {
+   "cycle_id": "wbprb-kolkata-police-constables-2024",
+   "exam_slug": "prb-constable",
+   "cycle_label": "Kolkata Police Constables / Lady Constables Recruitment 2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/6e50c07d61e0194f",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB recruiting authority for Kolkata Police Constables/Lady Constables 2024; distinct from WBP Constables.",
+   "advertisement_no": "2024"
+  },
+  {
+   "cycle_id": "wbprb-wbp-si-2024",
+   "exam_slug": "prb-si",
+   "cycle_label": "West Bengal Police Sub-Inspector Recruitment 2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/9b380303ea68fda3",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB recruiting authority for WBP SI 2024; distinct from Kolkata Police SI 2023.",
+   "advertisement_no": "2024"
+  },
+  {
+   "cycle_id": "wbprb-kolkata-police-si-sergeant-2023",
+   "exam_slug": "prb-si",
+   "cycle_label": "Kolkata Police SI / Sub-Inspectress / Sergeant Recruitment 2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://prb.wb.gov.in/recruitments/1ccd26097f52ee30",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBPRB recruiting authority for Kolkata Police 2023; distinct from WBP SI 2024.",
+   "advertisement_no": "2023"
+  },
+  {
+   "cycle_id": "wbbpe-primary-tet-2022",
+   "exam_slug": "primary-tet",
+   "cycle_label": "Primary Teacher Eligibility Test 2022 — Classes I–V",
+   "cycle_type": "eligibility_test",
+   "source_url": "https://wbbpe.wb.gov.in/pages/notice.aspx",
+   "evidence_grade": "primary_framework",
+   "verification_status": "review_required",
+   "scope_note": "WBBPE notice index identifies TET-2022 for Classes I–V and Board conduct; exact original PDF locator remains to be pinned.",
+   "advertisement_no": "2022"
+  },
+  {
+   "cycle_id": "wbbpe-primary-tet-2023",
+   "exam_slug": "primary-tet",
+   "cycle_label": "Primary Teacher Eligibility Test 2023 — Classes I–V",
+   "cycle_type": "eligibility_test",
+   "source_url": "https://wbbpe.wb.gov.in/file/notification%20for%20conducting%20TET-2023%20-%20website_0001.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "WBBPE notification 1945/WBBPE/2023 explicitly states the Board will conduct Primary TET-2023; distinct from 2022.",
+   "advertisement_no": "2023"
+  },
+  {
+   "cycle_id": "wbssc-1st-slst-at-2016",
+   "exam_slug": "slst",
+   "cycle_label": "WBSSC 1st State Level Selection Test (Assistant Teachers) 2016",
+   "cycle_type": "recruitment",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "Historical 2016 cycle identity is recorded, but original first-party advertisement/source custody is not recovered.",
+   "advertisement_no": "2016"
+  },
+  {
+   "cycle_id": "wbssc-2nd-slst-at-2025",
+   "exam_slug": "slst",
+   "cycle_label": "WBSSC 2nd State Level Selection Test (Assistant Teachers) 2025",
+   "cycle_type": "recruitment",
+   "source_url": "https://www.westbengalssc.com/otr/recruitment/",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "Current official WBSSC recruitment page identifies the 2nd SLST (AT) 2025 cycle; legacy host is not a separate Commission.",
+   "advertisement_no": "2025"
+  },
+  {
+   "cycle_id": "psc-wbcs-advt-01-2023",
+   "exam_slug": "wbcs",
+   "cycle_label": "West Bengal Civil Service (Executive) etc. Examination 2023 — Advertisement 01/2023",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/recommendation.jsp",
+   "evidence_grade": "primary_framework",
+   "verification_status": "review_required",
+   "scope_note": "PSC official index confirms the 2023 examination; exact originating advertisement/scheme locator is not pinned in this row.",
+   "advertisement_no": "01/2023"
+  },
+  {
+   "cycle_id": "psc-wbcs-advt-08-2024",
+   "exam_slug": "wbcs",
+   "cycle_label": "West Bengal Civil Service (Executive) etc. Examination 2024 — Advertisement 08/2024",
+   "cycle_type": "recruitment",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20251114121739_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC scheme identifies WBCS 2024 Advt. 08/2024; distinct from 2023 and the later 2025 scheme.",
+   "advertisement_no": "08/2024"
+  },
+  {
+   "cycle_id": "wbssc-3rd-rlst-nt-2016",
+   "exam_slug": "wssc-group-cd",
+   "cycle_label": "WBSSC 3rd Regional Level Selection Test (Non-Teaching) 2016",
+   "cycle_type": "recruitment",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "Historical 2016 cycle is supported by legacy/archive family evidence; original first-party detailed advertisement is not recovered.",
+   "advertisement_no": "2016"
+  },
+  {
+   "cycle_id": "wbssc-1st-slst-nts-2025",
+   "exam_slug": "wssc-group-cd",
+   "cycle_label": "WBSSC 1st State Level Selection Test (Non-Teaching Staff) 2025",
+   "cycle_type": "recruitment",
+   "source_url": "https://www.westbengalssc.com/otrgrpcd/recruitment/",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "Current official WBSSC Group C/D recruitment page identifies the 1st SLST (NTS) 2025 cycle; distinct from historical 2016 RLST.",
+   "advertisement_no": "2025"
+  },
+  {
+   "cycle_id": "calcuttahighcourt-lda-2024-formflix",
+   "exam_slug": "hc-clerical",
+   "cycle_label": "High Court LDA 2024 — Formflix e-admit-card route",
+   "cycle_type": "recruitment",
+   "source_url": "https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "Formflix is the portal for this exact High Court LDA 2024 e-admit-card route only; not the recruiting/conducting authority.",
+   "advertisement_no": "2024"
+  }
+ ],
+ "exam_cycle_authority": [
+  {
+   "cycle_id": "psc-clerkship-advt-13-2023",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #3: PSC advertisement 13/2023 identifies the Clerkship recruitment cycle; employer and appointing office vary by post."
+  },
+  {
+   "cycle_id": "wbprb-excise-constable-2019",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/651f1b18125e52cc",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #6: WBPRB is the recruiting authority for this exact cycle; service/employer context remains separate."
+  },
+  {
+   "cycle_id": "psc-fire-operator-advt-15-2018",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://pscwbapplication.in/pdf18/SCHEME%26SYL-WRITTEN-EXAM-FIRE-OPERATOR.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #7: PSC-hosted 2018 scheme supports this cycle. Do not extend to Fire Engine Operator-cum-Driver, Leading Fireman or Station Officer."
+  },
+  {
+   "cycle_id": "psc-food-si-advt-26-2018",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20240429161906_SIFood18NJ.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "review_required",
+   "scope_note": "F07 #9: PSC later-cycle non-joining/recommendation evidence identifies 2018; original detailed advertisement/rules were not recovered. Do not assert detailed scheme from this locator alone."
+  },
+  {
+   "cycle_id": "psc-food-si-advt-04-2023",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20230822152428_Advt4-2023SIfood.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #9: Exact PSC detailed advertisement for the 2022 cycle; distinct from Food SI 2018."
+  },
+  {
+   "cycle_id": "psc-forest-service-advt-14-2018",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #11: PSC-hosted scheme identifies the combined 2018 exam. Keep WBFS/WBSFS optional-subject and personality-test scope distinct."
+  },
+  {
+   "cycle_id": "psc-icds-supervisor-advt-08-2019-direct",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=syl_20190905130058_2707006_2019.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #25: PSC direct competitive recruitment only; do not merge with the AWW/Case Worker promotion-by-selection route."
+  },
+  {
+   "cycle_id": "wbprb-warder-female-warder-2023",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/cc1e1084b87b1143",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #27: WBPRB is the recruiting board; Correctional Administration remains service/employer context."
+  },
+  {
+   "cycle_id": "psc-judicial-service-advt-19-2023",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20250813164156_SS_WBJS_2023.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #28: PSC conducts the 2023 cycle; keep statutory-code syllabus distinct from 2024."
+  },
+  {
+   "cycle_id": "psc-judicial-service-advt-09-2024",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20250813164846_SS_WBJS_2024.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #28: PSC conducts the 2024 cycle; keep BNS/BNSS/BSA-era syllabus distinct from 2023."
+  },
+  {
+   "cycle_id": "psc-misc-services-advt-11-2023",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=An_20231009112256_DetailedAdvtMisc2023Updated.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #32: PSC detailed advertisement identifies the 2023 cycle; distinct from 2024."
+  },
+  {
+   "cycle_id": "psc-misc-services-advt-13-2024",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #32: PSC detailed advertisement identifies the 2024 cycle; keep its scheme separate from 2023."
+  },
+  {
+   "cycle_id": "psc-mvi-nontechnical-advt-21-2018",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "F07 #38: Session 412 distinguishes Non-Technical 2018 from later cycles. Exact first-party cycle locator is not pinned; do not infer Technical MVI or later cycles."
+  },
+  {
+   "cycle_id": "wbsedcl-office-executive-2017",
+   "authority_slug": "wbsedcl-in",
+   "role": "recruiting_authority",
+   "source_url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Office_Executive.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "review_required",
+   "scope_note": "F07 #43: Limited to WBSEDCL Office Executive 2017. WBSETCL REC/2026/04 is a separate employer/cycle comparator, not evidence for this row."
+  },
+  {
+   "cycle_id": "wbprb-wbp-constables-2024",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/12bf94a84e003c37",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #44: WBPRB recruiting authority for WBP Constables 2024; distinct from Kolkata Police Constables 2024."
+  },
+  {
+   "cycle_id": "wbprb-kolkata-police-constables-2024",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/6e50c07d61e0194f",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #44: WBPRB recruiting authority for Kolkata Police Constables/Lady Constables 2024; distinct from WBP Constables."
+  },
+  {
+   "cycle_id": "wbprb-wbp-si-2024",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/9b380303ea68fda3",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #45: WBPRB recruiting authority for WBP SI 2024; distinct from Kolkata Police SI 2023."
+  },
+  {
+   "cycle_id": "wbprb-kolkata-police-si-sergeant-2023",
+   "authority_slug": "prb-wb-gov-in",
+   "role": "recruiting_authority",
+   "source_url": "https://prb.wb.gov.in/recruitments/1ccd26097f52ee30",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #45: WBPRB recruiting authority for Kolkata Police 2023; distinct from WBP SI 2024."
+  },
+  {
+   "cycle_id": "wbbpe-primary-tet-2022",
+   "authority_slug": "wbbpe-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://wbbpe.wb.gov.in/pages/notice.aspx",
+   "evidence_grade": "primary_framework",
+   "verification_status": "review_required",
+   "scope_note": "F07 #47: WBBPE notice index identifies TET-2022 for Classes I–V and Board conduct; exact original PDF locator remains to be pinned."
+  },
+  {
+   "cycle_id": "wbbpe-primary-tet-2023",
+   "authority_slug": "wbbpe-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://wbbpe.wb.gov.in/file/notification%20for%20conducting%20TET-2023%20-%20website_0001.pdf",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #47: WBBPE notification 1945/WBBPE/2023 explicitly states the Board will conduct Primary TET-2023; distinct from 2022."
+  },
+  {
+   "cycle_id": "wbssc-1st-slst-at-2016",
+   "authority_slug": "westbengalssc-com",
+   "role": "recruiting_authority",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "F07 #51: Historical 2016 cycle identity is recorded, but original first-party advertisement/source custody is not recovered."
+  },
+  {
+   "cycle_id": "wbssc-2nd-slst-at-2025",
+   "authority_slug": "westbengalssc-com",
+   "role": "recruiting_authority",
+   "source_url": "https://www.westbengalssc.com/otr/recruitment/",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #52: Current official WBSSC recruitment page identifies the 2nd SLST (AT) 2025 cycle; legacy host is not a separate Commission."
+  },
+  {
+   "cycle_id": "psc-wbcs-advt-01-2023",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/recommendation.jsp",
+   "evidence_grade": "primary_framework",
+   "verification_status": "review_required",
+   "scope_note": "F07 #55: PSC official index confirms the 2023 examination; exact originating advertisement/scheme locator is not pinned in this row."
+  },
+  {
+   "cycle_id": "psc-wbcs-advt-08-2024",
+   "authority_slug": "psc-wb-gov-in",
+   "role": "exam_conducting_body",
+   "source_url": "https://psc.wb.gov.in/Download?param1=20251114121739_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #55: PSC scheme identifies WBCS 2024 Advt. 08/2024; distinct from 2023 and the later 2025 scheme."
+  },
+  {
+   "cycle_id": "wbssc-3rd-rlst-nt-2016",
+   "authority_slug": "westbengalssc-com",
+   "role": "recruiting_authority",
+   "source_url": null,
+   "evidence_grade": "unverified",
+   "verification_status": "review_required",
+   "scope_note": "F07 #58: Historical 2016 cycle is supported by legacy/archive family evidence; original first-party detailed advertisement is not recovered."
+  },
+  {
+   "cycle_id": "wbssc-1st-slst-nts-2025",
+   "authority_slug": "westbengalssc-com",
+   "role": "recruiting_authority",
+   "source_url": "https://www.westbengalssc.com/otrgrpcd/recruitment/",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #59: Current official WBSSC Group C/D recruitment page identifies the 1st SLST (NTS) 2025 cycle; distinct from historical 2016 RLST."
+  },
+  {
+   "cycle_id": "calcuttahighcourt-lda-2024-formflix",
+   "authority_slug": "chc-formflix-org",
+   "role": "application_portal",
+   "source_url": "https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "F07 #16: Formflix is the portal for this exact High Court LDA 2024 e-admit-card route only; not the recruiting/conducting authority."
+  }
+ ],
  "authority_post": [
   {
    "authority_slug": "calcuttahighcourt-gov-in",
@@ -4135,6 +4680,26 @@
   {
    "slug": "tarkeshwar-development-authority",
    "evidence_url": "https://udma.wb.gov.in/bengali/history"
+  }
+ ],
+ "authority_aliases": [
+  {
+   "alias_slug": "wbpsc-gov-in",
+   "canonical_authority_slug": "psc-wb-gov-in",
+   "alias_host": "wbpsc.gov.in",
+   "source_url": "https://www.psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement",
+   "evidence_grade": "primary_exact",
+   "verification_status": "verified",
+   "scope_note": "PSC's official 2024 site-migration announcement supports wbpsc.gov.in as the Commission's legacy host; preserve source history but do not count it as a separate authority identity or cycle-role endpoint."
+  },
+  {
+   "alias_slug": "old-westbengalssc-com",
+   "canonical_authority_slug": "westbengalssc-com",
+   "alias_host": "old.westbengalssc.com",
+   "source_url": "https://www.westbengalssc.com/otr/recruitment/",
+   "evidence_grade": "primary_framework",
+   "verification_status": "review_required",
+   "scope_note": "Current official WBSSC recruitment page directs candidates to the old website for some notices; operational legacy-host use is supported, but exact historical 2016 notice/identity continuity remains review_required."
   }
  ]
 }

@@ -1,3 +1,239 @@
+## Session 438 — B2G-9.1 qualified exit-gate review (2026-12-10)
+
+- B2G-9.1 technical closeout matrix prepared. Status remains NOT SEALED pending external independent senior review and explicit final owner acceptance/exception.
+- Session 438 moved F07 #48 (`sae-psc`) to source-ready owner-decision-held after official PSC evidence established Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, Advt. 09/2022. Proposed rename/cycle is unapplied.
+- Fixed 37-row F07 denominator: 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted. #41 remains held outside denominator. No canonical data changes.
+- Exact push and PR validation both PASS at `e19c0f777930ad6470105f1122e00e99262147f9`: 48378119192 / 48378135847.
+- Next: owner review of qualified closeout matrix and external independent senior review or explicit owner-approved waiver; then proceed to next approved B2G sub-milestone. Do not repeat accepted work.
+- Cross-stream B2G-8.3 remains open with implementation CI PASS at code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`; release-wide atomicity, quota eviction/retry, read-back, device/storage and production trust gates remain open. Do not reopen 8.4–8.6.
+
+---
+
+## Session 437 — WBMSC source recovery and current B2G-9.1 position (2026-12-09)
+
+- Recovered issuer-authored WBMSC application-portal PDF text for Advertisement 12/2025 (Changrabandha Development Authority; AE Civil, SAE Civil, Draftsman; SAE Civil 200 written + 40 Personality Test) and Advertisement 02/2026 (Computer Assistant under 13 Development Authorities; method/syllabus deferred).
+- The 13 Development Authority names map to 13 existing canonical authority records: 10 exact-name matches and three first-party UDMA spelling variants. No new authority entities or alias records were added.
+- F07 #37 and #57 moved from evidence-open to SOURCE_READY_OWNER_DECISION_REQUIRED for the exact captured cycles. The historical 37-row denominator remains fixed: **16 cycle-bound; 10 evidence-open; 8 source-ready held; 3 contradicted/no-positive-role**. #41 remains an additional source-ready held row outside the denominator.
+- The separate WBMSC 09/2025 NKDA original remains unverified. Raw bytes/SHA/Git blob were not retained for the 12/2025 and 02/2026 portal PDFs. No canonical cycle/post/role changes were applied.
+- Bounded owner decision packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`. D-B2G-032 remains limited to its exact 35 approved rows; the 24 held rows remain excluded. The Session 437 proposal is a separate owner decision.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. Residual 10 evidence-open gaps, 8 held rows, three contradicted rows, PDF byte custody, semantic/source review and external independent senior review remain.
+- B2G-8.3: D-B2G-033 owner-authorized implementation candidate on PR #29; push/PR CI runs 48375001284 and 48375020039 pass (17 offline integration, 7 worker safety, inherited 8.4/8.5 regression suites); manifest inventory 1,327 resources / 81.7 MB decoded. No production key, physical device, supported-device storage, release-wide snapshot atomicity, bounded quota eviction/retry or read-back proof; remain IN PROGRESS / NOT SEALED. 8.4–8.6 implementation remains sealed.
+- B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; do not start M6.
+
+---
+
+## Session 429 held-row source recovery — 2026-12-09
+
+- Seven previously held F07 edges now have bounded primary-source candidates: #1 Audit & Accounts, #15 High Court LDA, #17 Group-D, #19 LDC, #21 Stenographer, #41 WBSEDCL JE 2025, #50 WBCSC SET 2024/2025. No canonical rows were added for these held edges.
+- Within the historical 37-edge gap ledger: 16 cycle records/roles, 3 contradicted/no positive role, 6 source-ready awaiting owner decision, 12 evidence-open. #41 is an additional source-ready row outside the 37-gap denominator.
+- Bankura and Murshidabad Judgeship need distinct authority identities; do not map to the High Court or district administration. Exact source and authority proposals are in the Session 429 owner packet.
+- Exact CI: push 48267265734 and PR 48267282430 SUCCESS; focused contract, 24-check B2G-1 validator (6 warnings), B2G-9.1 integrity and 688-page / 732-URL build all PASS.
+- Next: obtain bounded owner decision for these seven held rows; continue 12 evidence-open cycle gaps and seven PDF body/hash checks; complete residual semantic and independent review. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Session 428 exact-head closeout — 2026-12-09
+
+- Latest exact head `53f0c0e55ee65dd5e005cedff795602a63a2859e` passed GitHub Actions run **48266148423**: focused B2G-1 contract, full data-foundation (24 checks / 6 warnings / 0 failures), B2G-9.1 integrity including 37-row current gap disposition, and Jobs build (688 pages / 732 sitemap URLs).
+- 16/37 historical cycle gaps now have cycle records/role edges; 18 remain open and three are contradicted with no positive role. 27 cycles / 27 role edges / 2 aliases exist; 20 verified and 7 review_required.
+- Legacy parity remains exact (59 exam_authority, 35 exams.authority_slugs); vacancy_post remains 0.
+- CI is green but B2G-9.1 is not sealed: seven original vacancy PDF bodies/hashes, 21 cycle gaps, residual semantic review and independent owner review remain.
+
+---
+
+## Current execution checkpoint — Senior Session 428 (2026-12-09)
+
+- Owner decision D-B2G-032 approved exactly 35 F07 ready rows; 24 held rows remain excluded.
+- Additive relation migration applied: 27 stable exam cycles, 27 cycle-authority role edges, two alias crosswalks. 20 roles are verified under the exact-primary HTTPS threshold; seven remain review_required.
+- Preserved v1 compatibility: 59 legacy exam_authority rows and all 35 exam.authority_slugs values unchanged/in exact parity; vacancy_post remains empty.
+- Current 37-edge gap disposition: 16 now have cycle records/role edges; 21 remain open. Four other cycle roles are outside the historical 37-gap denominator.
+- Exact CI run 48265571977 SUCCESS at ee8a510: focused cycle contract, B2G-1 data foundation (24 checks, 6 warnings, 0 failures), B2G-9.1 integrity, and 688-page Jobs build / 732 sitemap URLs all PASS. Six exam-family semantic warnings remain explicitly open.
+- The latest follow-up gap-disposition assertion was committed after the run and still requires exact-head CI. Seven PDF bodies/hashes and independent review remain open.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED.
+
+---
+
+## Current execution checkpoint — Senior Session 427 (2026-12-09)
+
+- Owner decision D-B2G-032 approves the 35 F07 OWNER_DECISION_READY rows; 24 held rows remain excluded. Exact row dispositions: `docs/b2g/B2G-9.1_APPROVED_35_ROW_IMPLEMENTATION_DISPOSITION_SESSION427_2026-12-09.csv`.
+- B2G-1 additive cycle model is implemented in the Jobs build/validator contract. Keep 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values unchanged/in exact parity; legacy `conducting` remains compatibility-only.
+- Consumer review: build only counts verified `exam_conducting_body` cycle edges after exact-primary HTTPS source, verified status and scope checks. Use distinct stable cycle IDs; do not bulk-promote or collapse multiple cycles.
+- Corrected source-scope concerns: Food SI #9 (ICDS locator mismatch), Misc Services #32 (2024 source missing), Power OE #43 (WBSEDCL 2017 vs WBSETCL 2026 distinct), Forest #11 partial post scope, WBSSC historical #51/#58 review-required, Fire Operator #7 custody qualification, MVI #38 non-technical 2018 only.
+- Session 427 produced decision and row disposition only; canonical JSON unchanged. Next is exact additive before/after diff, source correction, adversarial tests, then exact-head focused/full tests and independent-review packet.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED; 37 exact-cycle gaps, seven PDF bodies/hashes and independent review remain open.
+
+---
+
+## Current execution checkpoint — Senior Session 425 (2026-12-09)
+
+- Review/disposition coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows; partial/unresolved rows remain, so this is not acceptance.
+- Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows annotated; 37 exact-cycle/notice gaps remain and are mapped in a 37x12 candidate ledger.
+- F07 canonical role proposal: 59x18, one-to-one with legacy edges, exact zero-based JSON pointers; 35 OWNER_DECISION_READY and 24 HOLD_SOURCE_OR_IDENTITY_GAP. All 59 PROPOSED_NOT_APPLIED.
+- Owner approval packet requests a decision only on the 35 ready rows: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`.
+- Read ApexJobMasterGPT.md v2.0 and project-control archive; J-SOURCE-003 remains READY without junior assignee.
+- B2G-7.3 / B2G-1 F07 / B2G-7-to-9 contracts require exact source, reviewed row-level diff and separate owner approval before canonical mutations. No canonical data changed.
+- Latest validator was expanded to check 18 columns, zero-based pointers and 35/24 readiness; exact-head Actions still pending.
+- Next: validate current candidate, receive owner decision, apply only approved rows, then verify PDF hashes and independent review.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Current execution checkpoint — Senior Session 424 (2026-12-09)
+
+- Session 424 adds 86 primary-source source-review annotations to the 525-row semantic ledger (24 columns) and 32/59 F07 exam-authority annotations (128 columns).
+- 37 exact-cycle/notice-unbound F07 rows remain unbound. No canonical cycle IDs/relations were created.
+- WBPRB mandate and exact 2019/2023/2024 cycles were reverified; 20/24 WBPRB mixed-family post rows have broad service-family support, four remain unresolved.
+- WBBPE primary and primary-special-education scope is evidenced; five upper-primary/secondary/higher-secondary/non-teaching rows are WBBPE mismatch candidates with WBSSC evidence; Headmaster/Librarian remain unresolved.
+- PSC Clerkship 2023, Food SI 2018, ICDS 2019, Misc Services 2023, MVI 2018, Fire Operator 2018 and Forest Service 2018 sources were recovered/rechecked. High Court LDA 2024 proves Formflix is an admit-card portal, not conducting authority.
+- Of the original 147 LOW-confidence semantic rows, 86 have Session 424 source review and 61 remain untouched. Of 95 lexical-only exam-post rows, 49 have Session 424 review and 46 remain untouched. Review is not acceptance.
+- Exact-head push run 48258423163 and PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+- Next: review remaining 61 low-confidence rows/46 lexical-only rows, finish all 37 F07 gaps, prepare explicit canonical remediation diffs and obtain approval before applying. PDF body/hash and independent review remain open.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Current execution checkpoint — Senior Session 423 (2026-12-09)
+
+- Official Co-operation Department Rules 104A–106 and 152 now provide first-party statutory support for the WEBCSC vs municipal-commission distinction; F07 #5 remains exact-cycle-unbound pending official advertisement originals and exact employer/post scope.
+- F07: 59 rows / 124 columns; 37 exact-cycle/notice-unbound. No cycle IDs.
+- 525-edge semantic triage now has a separate 525-row proposal-only remediation register: 53 alias duplicate, 36 contradiction/scope, 10 eligibility-type, six unsupported PSC-SAE, five conflicting route, 95 lexical-only and 320 scoped source-review rows. No proposal applied.
+- Deterministic GitHub Actions source/audit integrity gate passes on exact candidate `bb2b562970a8e106c682e71c064c4c54dbe2f5ca` (push run 48257054400; PR run 48257067941). Not a source-truth or application runtime test.
+- Seven notice-vacancy metadata rows pass; PDF body/hash verification remains open. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Next: source-level review of the 37 F07 gaps and 147 LOW-confidence semantic rows; recover original notices/PDF bodies; obtain owner approval before any canonical alias/relation/cycle changes.
+
+---
+
+## Current execution checkpoint — Senior Session 422 (2026-12-09)
+
+- F07 #5: official UDMA Order 127(Law) defines WBMSC remit for ULB/Development Authority/UDMA establishments; issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative bank/society recruitment. MSCWB association is contradicted for the co-operative family; copies remain third-party-hosted, no cycle IDs.
+- F07 #23: current HRB site declares wbhealthprotal.org its only official host; official archive supports six bounded post families. hrb.wb.gov.in historical alias remains unproven.
+- F07 #24: wbhrb.in remains unresolved; no alias/ownership/redirect proof.
+- F07 ledger: 59 rows / 120 columns, three Session 422 annotations; 37 exact-cycle/notice-unbound remain.
+- Six HRB post-family rows refined in the 525-edge semantic audit; no canonical relation/identity/cycle mutation.
+- Next: continue remaining F07 source gaps and medium/low-confidence 525-edge rows; recover first-party WEBCSC notice originals and source PDFs; prepare remediation proposal separately from canonical mutation.
+
+---
+
+## Current execution checkpoint — Senior Session 421 (2026-12-09)
+
+- Added a 525-row / 20-column semantic triage inventory: 380 authority-post + 145 exam-post. No canonical changes; all original edges preserved.
+- Confirmed 53 exact legacy-host duplicate pairs (46 PSC legacy host and 7 WBSSC old host); flagged 12 DLSA/WBSLSA Panchayat links, two WBERC utility links, eight non-Group-D WBGDRB links and two WBSSC post-family links as high-confidence contradictions.
+- Identified 10 eligibility-test-to-post edges using the wrong appointment-relation type and six PSC-SAE edges unsupported by the reviewed cycle evidence. 95 exam-post links only match descriptive text and are not source-verified.
+- F07 remains 59 rows / 116 columns with 37 exact-cycle/notice-unbound edges. No cycle IDs or vacancy-post links.
+- Next: source-level review of 37 F07 gaps, resolve remaining medium/low-confidence relation rows, prepare alias/contradiction remediation proposal, and complete exact-SHA integrity checks. B2G-9.1 remains NOT SEALED.
+
+---
+
+## Current execution checkpoint — Senior Session 420 (2026-12-09)
+
+- All seven existing notice-vacancy links now have row-level lineage checks: notice_key/slug and vacancy_slug resolve; title, source URL, start date and memo match. Two Purulia CMOH records share a slug but distinct notice_key values correctly disambiguate them.
+- Four recruitment notices map to application-window vacancy records by the explicit build contract; panel and cancellation map one-to-one. Taxonomy concern resolved; cancellation/panel end dates are not application deadlines.
+- Official Bankura/Purulia district listing pages located; direct CDN PDF body retrieval failed, so no document SHA-256 or PDF-body verification claimed.
+- No vacancy-post links inferred; canonical relations unchanged. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Next: inspect source PDFs/hashes if accessible, then continue semantic review of 525 legacy authority-post/exam-post edges and remaining F07 gaps.
+
+---
+
+## Current execution checkpoint — Senior Session 419 (2026-12-09)
+
+- B2G-9.1 remains read-only reconciliation. Official UDMA Development Authority Rules 2019 support WBMSC direct recruitment for Development Authority SAE Civil/Electrical/Mechanical roles; MKDA Advt. 17/2025 remains a third-party-hosted candidate copy and must not be promoted as first-party verified.
+- PSC JE Advt. 09/2022 is not SAE; F07 #48 remains unresolved and cycle-unbound.
+- 525 legacy authority-post/exam-post pairs (380 + 145) now have row-level structural dispositions: unique pairs, all endpoints resolve. Semantic/cycle scope is still unreviewed.
+- F07 crosswalk is 59 rows / 116 columns; #37/#48 annotated, 57 not reverified, 37 exact-cycle/notice-unbound unchanged. No canonical IDs or relations.
+- Next: official WBMSC source recovery, remaining F07 exact-cycle gaps, semantic review of 525 legacy pairs, then seven notice-vacancy lineage checks.
+
+---
+
+## Current execution checkpoint — Senior Session 407 (2026-12-09)
+
+- PSC Fire Operator edge #7 now has exact 2018 Advt. 15/2018 evidence. PSC's 2021 recommendation, 2023 court-compliance merit/objection and 2024 non-joining vacancy recommendations are later lifecycle actions against the same advertisement, not independent recruitment cycles.
+- PSC conducts/selects/recommends; the recruited post is Fire Operator in West Bengal Fire Services under Fire & Emergency Services Department. Do not conflate PSC with employer/appointing authority.
+- F07 remains 59 rows / 68 columns; Session 407 annotated #7 only, 58 not reverified; 37 exact-cycle-unbound unchanged. No canonical cycle IDs or graph changes.
+- Next: investigate remaining F07 rows, prioritising PSC ICDS Supervisor/Miscellaneous Services and High Court portal/authority identity, with primary notices/rules.
+
+## Current execution checkpoint — Senior Session 406 (2026-12-09)
+
+- PSC Forest Service edge #11 now has issuer-authored 2018 Advt. 14/2018 evidence, corroborated by current PSC recommendation and personality-test pages. Combined exam but distinct WBFS and WBSFS service identities; no later-cycle extrapolation.
+- PSC engineering edge #48 remains unresolved as SAE. PSC Advt. 09/2022 is specifically Junior Engineers (Civil/Mechanical/Electrical), not Sub-Assistant Engineer; preserve as a negative identity match, not an SAE cycle binding.
+- F07 remains 59 rows / 64 columns; Session 406 annotated #11 and #48, 57 not reverified; 37 exact-cycle-unbound remain. No canonical IDs/relations.
+- Next: continue exact first-party evidence recovery for remaining unbound F07 edges and employer/authority distinctions. Do not force-match acronyms or adjacent engineering roles.
+
+## Current execution checkpoint — Senior Session 405 (2026-12-09)
+
+- Audit & Accounts family review distinguishes three open competitive recruitment cycles: 2022 Advt. 13/2022, 2023 Advt. 18/2023 and 2024 Advt. 10/2024; and distinct limited departmental promotion exams: 2022 Advt. 10/2022 and 2024 service-year Advt. 01/2025. Half-yearly professional exams for serving officers are a further separate population.
+- PSC administers the examinations; the detailed 2022 advertisement names Finance Department as the service department. Do not collapse PSC, Finance Department, employers and appointing authorities.
+- F07 edge #1 has append-only Session 405 evidence but remains family-level and cycle-unbound. 59 rows / 60 columns; one row annotated, 58 not reverified; 37 exact-cycle-unbound unchanged. No canonical IDs or graph changes.
+- Next: recover original detailed 18/2023 and 10/2024 records, then first-party Forest Service and SAE notices; preserve process distinctions and do not create cycle joins from indicative/calendar-only evidence.
+
+## Current execution checkpoint — Senior Session 402 (2026-12-09)
+
+- Reverified WBSSC current portal identity and separate 2nd SLST(AT), 2025; 1st SLST(SPL EDU), 2025; and 1st SLST(NTS), 2025 streams. Current portal explicitly directs candidates to the old host for 2nd SLST(AT), 2025 notices; old-host first-party notices also show NTS Group-D 2025 and 1st SLST(AT) Upper Primary 2016 counselling. Do not equate upper-primary teacher appointment selection with TET.
+- Reverified WBCSC first-party remit: conducts SET and separately selects/recommends Assistant Professors, Librarians and Principals to aided colleges. 27th SET (Advt. 27/SET) is an eligibility-test cycle, not an appointment cycle. The inherited WBP/KP role-note phrase on edge #50 is unrelated and not accepted for WBCSC.
+- Session 402 appended four columns to the 59-edge F07 crosswalk for edges #50–54 and #58; 53 rows explicitly not reverified in this session. No canonical IDs, relations, authority identities or DB changes.
+- Next: continue unresolved education and municipal relationships, especially exact primary evidence for Upper Primary TET vs appointment, and avoid generic WBMSC employer/exam assumptions. B2G-9.1 remains IN PROGRESS.
+
+## Current execution checkpoint — Senior Session 401 (2026-12-09)
+
+- Reverified official UDMA Order 127(Law), 03-03-2025: WBMSC recruitment framework covers ULBs, industrial township authorities, Development Authorities and other UDMA organisations; municipalities/NAAs requisition via DLB, Municipal Corporations/Development Authorities via UDMA. WBMSC is commission, not employer; order says exam where necessary, not every cycle has one uniform exam.
+- Annotated F07 edges #34–37 and #57 with statutory framework and cycle evidence: KMC FSO (Advt 3/2022), Junior Assistant (Advt 1/2022 and 15/2024), Conservancy Mazdoor (11/2020, 4/2022, 04/2025; Paribesh Bandhu separate), KMC SAE (01/02/05 of 2023), NKDA Advt 09/2025, Changrabandha DA Advt 12/2025, 13 DAs Computer Assistant Advt 02/2026.
+- Source provenance remains mixed; first-party UDMA framework is strong, but some ad copies are secondary mirror or Commission portal hosted; main mscwb.org retrieval challenged. No canonical cycle IDs/graph changes.
+
+## Current execution checkpoint — Senior Session 400 (2026-12-09)
+
+- Reverified WBPRB's official Excise Constable 2019 cycle and separate police cycles: WBP Constable 2024 vs KP Constable/Lady Constable 2024; WBP SI 2024 vs KP SI 2023. Their post scopes, exam stages and appointing authorities differ.
+- WBP Constable 2024 Gazette rules: appropriate Directorate authority recruits on WBPRB recommendations; Board administers examination/selection. WBP SI 2024 rules expressly designate WBPRB recruiting agency. KP 2024/2023 applicant guides identify Board-conducted stages and separate police appointing authorities.
+- Session 400 appended evidence columns to edges #6, #44, #45. No canonical cycle IDs or relation changes. Next: WBMSC municipal cycle scopes and education SET/SLST boundaries.
+
+## Current execution checkpoint — Senior Session 399 (2026-12-09)
+
+- Reverified WBBPE Notice 1082/WBBPE/2025: wbbpe.org and wbbprimaryeducation.org were official legacy hosts replaced by wbbpe.wb.gov.in; wbbeprimary.org is not named and remains unverified. WBBPE notice index supports separate TET-2022 and TET-2023 primary eligibility-test cycles; do not conflate with teacher appointment recruitment.
+- WBHRB current first-party site identifies wbhealthprotal.org as 'Only Official Website' and states its selection/recommendation mandate. hrb.wb.gov.in and wbhrb.in have no first-party redirect/migration proof; retain as unresolved legacy candidates, not second authorities. Board employer/appointing authority remains separate.
+- Session 399 row-level annotations added for F07 edges #23, #24, #46, #47. Report records search-index retrieval caveat for WBHRB pages. Next: WBP/KP cycle split, WBMSC municipal scopes, SET/SLST and upper-primary eligibility distinctions.
+
+## Current execution checkpoint — Senior Session 398 (2026-12-09)
+
+- Reverified official WBERC section 86 functions and WBSETCL REC/2026/04 / WBSEDCL MPP/2025/04 notices. WBERC is a regulator, not the employer/recruiter for the cited utility cycles. WBSETCL's 2026 notice includes Office Executive; WBSEDCL's 2025 notice does not. Keep power-je/power-oe split by employer/cycle; no canonical changes.
+- Reverified official Co-operative Societies Rules 2011, Rules 104A–106 and Appendix. Cooperative recruitment route depends on society/employer, CCE status, Commission-reportability, committee and post group; MSCWB contradicted but WEBCSC is not universal.
+- Session 398 row-level annotations added for F07 edges #5, #40, #42 and #43. See report. Next: Primary TET/WBBPE and WBHRB domain evidence.
+
+## Current execution checkpoint — Senior Session 397 (2026-12-09)
+
+- PSC cycle evidence triage reviewed eight unbound edges using first-party notices and official PSC scheme/result pages: #1, #3, #7, #25, #28, #32, #38 and #55.
+- Identified candidate cycles: AAS 12/2021; Clerkship 12/2024; Fire Operator 15/2018; ICDS 08/2019; Judicial Service 9/2024; Miscellaneous Services 13/2024; MVI 17/2024 Non-Technical and 18/2024 Technical; WBCS 08/2024.
+- Multi-cycle families remain unbound at canonical cycle level; no cycle IDs, public relation or database changes. See Session 397 report and the append-only Session 397 columns in the 59-edge reconciliation CSV.
+- Next prioritise non-PSC contradictions/unresolved edges: MSCWB cooperative bank/municipal recruitment, WBERC power roles, WBHRB and Primary TET alternate host identities, and WBBPE test/appointment distinction.
+
+## Current execution checkpoint — Senior Session 396 (2026-12-09)
+
+- Reverified PSC Important Announcement 122/2024: official migration to psc.wb.gov.in and retirement of wbpsc.gov.in. Twelve legacy alias rows (#2, #4, #8, #10, #12, #26, #29, #31, #33, #39, #49, #56) now carry first-party alias evidence; no per-cycle role is inferred.
+- Reverified official P&RD Order 5198 (28-08-2023): district-level selection committees are the recruitment framework for Panchayat bodies, with separate GTA hill-area committee composition. Edges #13–14 remain contradiction-only pending official 2024 6,652-post notification and district/cycle evidence.
+- Session 396 report and append-only CSV annotations added. B2G-9.1 remains IN PROGRESS; no canonical mutation.
+
+## Current execution checkpoint — Senior Session 395 (2026-12-09)
+
+- B2G-9.1 court-family evidence triage reverified official High Court Notification 6785-RG (01-08-2024) and Bankura Employment Notification 01-2024 (22-05-2024).
+- High Court notice supports only the Appellate/Original Side LDA cycle and Formflix as that cycle's application portal; Bankura notice supports a separate Bankura Judgeship DRC role. Do not generalize these to all district/court families.
+- Session 395 appended limited-scope evidence and remaining-gap columns for F07 edges #15–22. No cycle IDs, event IDs, canonical relation changes, or DB writes. Continue the other 37 unbound edges with exact primary-source evidence.
+
+## Current execution checkpoint — Senior Session 394 (2026-12-09)
+
+- B2G-9.1 structural crosswalk of 59 public exam_authority edges to F07 ledger: 59/59 exact composite-key matches and 59/59 role-value matches. This is not primary-source re-verification.
+- 37/59 remain unbound to exact cycle/notice; 12 PSC legacy-domain aliases preserved; contradictions, composite-family, role-misclassification, successor and host-only dispositions remain unchanged.
+- Next: primary-source evidence triage for unbound and role-misclassified edges; distinguish issuer, authority identity, host alias, recruiting authority, exam conductor and employer. No canonical mutations or inferred cycle IDs.
+
+---
+
+## Current execution checkpoint — Senior Session 393 (2026-12-09)
+
+- B2G-9.0 is owner-accepted SEALED WITH QUALIFICATIONS under D-B2G-031; PR #27 remains draft/unmerged as a stacked evidence branch.
+- B2G-9.1 is IN PROGRESS on PR #28. Initial public baseline confirms 268 unique authority slugs, 35 unique exam-family slugs, 348 unique post slugs; legacy relations authority_post=380, exam_post=145, exam_authority=59; public exam_cycles=0, exam_cycle_authority=0, vacancy_post=0, notice_vacancy=7.
+- Immediate priority: reconcile 59 exam-authority edges to F07 dispositions and primary-source evidence; distinguish authority identity, portal host, legal issuer, conducting body and employer. Preserve legacy compatibility relations. No inferred vacancy-post joins or authority roles.
+- No canonical changes, DB writes, schema/ID changes, external production tests, deployment, billing or Actions dispatch. B2G-9.0 qualifications remain active.
+
+---
+
 ## Current execution checkpoint — Senior Session 392 (2026-12-09)
 
 - **B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Accepted Session 391 inventory and its qualifications; see Session 392 and PR #27.
@@ -1055,3 +1291,27 @@ The dedicated workflow passed at exact candidate `7a57d672c09c653b485a71c394f6ea
 ### Session 372 final CI result
 
 Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` is 11 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+## B2G-9.1 continuation — Session 403 (2026-12-09)
+
+Session 403 strengthens F07 evidence for Panchayat and Upper Primary rows without changing canonical relationships. P&RD Notification I/488949/2024 confirms a 6,652-post aggregate direct-recruitment framework executed by district DLSCs (plus separate GTA hill-area DLSC) across Gram Panchayat, Panchayat Samiti, Zilla Parishad and Siliguri Mahakuma Parishad establishments. DLSA/WBSLSA edges #13–14 remain contradicted; district/post/employer mapping is open. An issuer-authored 2016 WBSSC notice copy states TET 2011/2015 by Central School Service Commission were accepted as eligibility weightage in a separate Upper Primary SLST appointment process; original TET notices and first-party archive locator remain unavailable. WBBPE's TET-2022/2023 notices are Primary Classes I-V. F07 rows #13, #14, #53, #54 annotated; 37 exact-cycle-unbound edges remain. Next: remaining F07 triage, then reconcile 380 authority-post and 145 exam-post edges. B2G-9.1 remains IN PROGRESS; no canonical joins or acceptance.
+
+
+
+## B2G-9.1 continuation — Session 404 (2026-12-09)
+
+Session 404 verified the PSC official index's Clerkship Examination 2024 indicative announcement (Advt. 12/2024) and a separate 2023 detailed advertisement (Advt. 13/2023). The 2023 notice identifies PSC as the examination body for recruitment to LDA/LDC and similar posts across government Secretariat, Directorates, District Offices and regional offices. These annual cycles must remain distinct; PSC is not the single employer. F07 edge #3 has append-only evidence, but the broad family remains unbound and the 2024 detailed notice/post list remains outstanding. No canonical cycle IDs or joins. Next: continue other unreviewed F07 rows, then reconcile 380 authority-post and 145 exam-post relations. B2G-9.1 remains IN PROGRESS.
+
+
+
+Session 404 additionally reviewed F07 Food SI edge #9: PSC official result/recommendation for Sub-Inspector, Subordinate Food & Supplies Service Grade-III, 2018, Advt. 26/2018, with annual-report exam date 27-01-2019. Food & Supplies Department is the service/department context, not PSC employer. Original advertisement/rules remain missing. Session 404 annotations now cover #3 (Clerkship) and #9 (Food SI); 57 F07 rows not reverified this session. Broad family remains cycle-unbound and no canonical IDs/joins created.
+
+
+
+## B2G-9.1 qualified seal and next gate — Session 439 (2026-12-10)
+
+- **B2G-9.1: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner approved exception to external independent senior review; this is a waiver, not external review evidence. Exact candidate runs 48378119192 / 48378135847 pass at `e19c0f777930ad6470105f1122e00e99262147f9`.
+- Preserve 27 cycles / 27 role edges / 2 aliases (20 verified, 7 review_required), exact 59/35 legacy parity and vacancy_post=0. F07 37 denominator remains 16 cycle-bound / 9 evidence-open / 9 held source-ready / 3 contradicted; #41 held outside denominator. Seven PDF body/hash gaps and semantic/source qualifications remain.
+- Do not apply PSC #48 rename/cycle, WBMSC #37/#57 or any other held candidate under this seal. D-B2G-032 remains exactly 35 rows.
+- **Next sub-milestone: B2G-9.2 truthfulness audit**, proceed sequentially and avoid looping back to sealed 9.1 absent demonstrable regression or separately approved narrow correction.
+- B2G-8.3 remains separately IN PROGRESS / NOT SEALED; continue only remaining atomicity, cache eviction/retry, read-back, device/browser/storage and production trust gates. Do not reopen sealed 8.4–8.6.

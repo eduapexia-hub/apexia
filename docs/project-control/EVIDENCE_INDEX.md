@@ -1,3 +1,278 @@
+## Session 438 evidence index — 2026-12-10
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-438-senior-B2G9-1-closeout-review-and-B2G83-cache-recovery.md`.
+- B2G-9.1 exit matrix: `docs/b2g/B2G-9.1_SESSION438_EXIT_GATE_MATRIX.md`.
+- Updated 37-row disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION438_2026-12-10.csv` (16/9/9/3).
+- PSC JE identity proposal: `docs/b2g/B2G-9.1_SAE_PSC_IDENTITY_RECONCILIATION_SESSION438_2026-12-10.csv`; owner packet `docs/b2g/B2G-9.1_SESSION438_SAE_PSC_OWNER_DECISION_PACKET.md`.
+- PSC official notification index: https://psc.wb.gov.in/notification_announcement.jsp
+- PSC official JE Electrical recommendation: https://psc.wb.gov.in/Download?param1=20241004125722_JEELEC.pdf&param2=advertisement
+- PSC official JE Civil recommendation: https://psc.wb.gov.in/Download?param1=20250625170445_Jr_Engineer%28civil%29-2022.pdf&param2=advertisement
+- WBBPE official site-change notice 1082/WBBPE/2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf; this confirms `wbbpe.org` and `wbbprimaryeducation.org`, not the distinct `wbbeprimary.org`.
+- PR #28 exact push run 48378119192 PASS: https://github.com/eduapexia-hub/apexia/actions/runs/48378119192
+- PR #28 exact PR run 48378135847 PASS: https://github.com/eduapexia-hub/apexia/actions/runs/48378135847
+- PR #29 B2G-8.3 successful code-candidate runs 48375001284 and 48375020039; exact tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Secondary WBMSC mirrors for FSO/Junior Assistant/Paribesh Bandhu and WBHRB host leads are discovery-only; they were not used to assert canonical identity/role.
+
+---
+
+## Cross-stream B2G-8.3 evidence — Session 436 (separate PR #29 branch)
+
+- Branch: `senior/b2g8-relay-recovery-2026-12-09`; PR #29 OPEN / DRAFT / UNMERGED.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md`.
+- Implementation dossier: `docs/b2g/B2G-8.3_SIGNED_OFFLINE_CACHE_IMPLEMENTATION_2026-12-09.md`.
+- Owner authorization D-B2G-033; push run 48375001284 and PR run 48375020039 SUCCESS at code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Offline integration 17/17; worker safety 7/7; inherited 8.4 network UX 28/28, AdminEditors 16/16 and 8.5 source regression 10/10. TypeScript/build/route-bank/bundle/artifact PASS.
+- 1,327 eligible resources / 81,678,878 decoded bytes; production build remains unsigned/network-only. B2G-8.3 is not sealed; production key, device/storage, release-wide atomicity, quota eviction/retry and read-back gates remain open. 8.4–8.6 implementation remains sealed.
+
+---
+
+## Senior Session 437 — WBMSC source recovery and F07 disposition
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-437-senior-B2G9-1-WBMSC-primary-source-recovery-and-disposition.md`.
+- Source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv` (16 rows / 27 columns).
+- Owner decision packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`.
+- New current disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv` (37 rows; 16 cycle-bound, 10 evidence-open, 8 source-ready held, 3 contradicted).
+- WBMSC Advertisement 12/2025 exact application-portal PDF: https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf. Issuer text identifies AE Civil, SAE Civil and Draftsman under Changrabandha Development Authority; application 03-12-2025 to 24-12-2025; SAE Civil written MCQ 200 + Personality Test 40.
+- WBMSC Advertisement 02/2026 exact application-portal PDF: https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf. Issuer text identifies Computer Assistant under 13 Development Authorities, one vacancy each; application 16-03-2026 to 17-04-2026; method/syllabus to be notified later.
+- UDMA first-party Development Authority Information page: https://udma.wb.gov.in/Main/development_authorites ; UDMA EODB LUDCP authority list: https://udma.wb.gov.in/page/eodbcms/eodb_ludcp . These list the canonical Development Authorities and confirm the alternate first-party spellings for Changra Bandha/Changrabandha, Tarkeshwar/Tarakeswar and Gazoldoba/Gazaldoba.
+- All 13 named requiring bodies map to existing authority records (10 exact, 3 spelling-variant candidates). No new authority entities or alias records were added.
+- Custody qualification: PDF text was retrieved through exact portal URLs, but raw bytes were not retained locally; SHA-256 and Git blob fields remain blank. No binary-custody claim.
+- Exact push run 48372783709 and PR run 48372803193 PASS at tested code candidate `7863a83c7b58534da9ce717670a6834883187c72`; focused contract PASS, B2G-1 24 checks / 6 warnings / 0 failures, B2G-9.1 validator PASS, Jobs build 688 pages / 732 sitemap URLs. Later descendants are documentation-only through head `current PR #28 head at handoff (retrieve exact SHA from PR metadata; all descendants after tested code candidate are project-control/report-only)`. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Senior Session 434 — Bankura DCPU original notices and panel attachments
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md`.
+- Source register: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (six rows: two original recruitment notices and four panel PDFs).
+- Official original DCPU notice 1342/DCPS/BNK: https://bankura.gov.in/notice/district-child-protection-unit-bankura/ ; PDF https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2025/12/17654547834851.pdf
+- Official original Sumangalam Home notice 1343/DCPS/BNK: https://bankura.gov.in/past-notices/recruitment/page/3/ ; PDF https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2025/12/17654545567515.pdf
+- Official Protection Officer panel page and PDF: https://bankura.gov.in/notice/panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-care-at-district-child-protection-unit-bankura/ ; https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714091447656.pdf
+- Official Counsellor/House Father panel page lists three separate attachments: https://bankura.gov.in/notice/pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangalam-home-for-boys-bishnupur-bankura/ . PDFs: Counsellor https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714090726774.pdf ; House Father UR https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714090912243.pdf ; House Father ST https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714091096772.pdf
+- Memo-prefix correction: 1342/DCPS/BNK and 1343/DCPS/BNK are printed on the official original notices and corroborated by the official district listings; earlier DPCS transcriptions were corrected in the Session 420 lineage and Session 432 custody manifest.
+- Four additional official PDFs (two originals, two House Father attachments) were visually reviewed but not locally downloaded; their SHA-256/Git blob values remain blank. Do not claim binary custody.
+- Exact validation: push [48353732766](https://github.com/eduapexia-hub/apexia/actions/runs/48353732766) and PR [48353746532](https://github.com/eduapexia-hub/apexia/actions/runs/48353746532) SUCCESS at code candidate `7848f824276ec4548c8ef3ae3ead074dbb039588`; 24 B2G-1 checks/6 warnings/0 failures; B2G-9.1 validator PASS; Jobs build 688 pages/732 sitemap URLs.
+- Latest audit-only lineage annotation `a5b63c59c57843e506c3d69c883a2f7cf0a28b0a`: push [48354724231](https://github.com/eduapexia-hub/apexia/actions/runs/48354724231) SUCCESS; PR recheck 48354739183 pending at Session 434 closeout.
+
+---
+
+## Senior Session 433 — KPS owner clarification and exact CI evidence
+
+- Owner clarification: repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS; WBPRB evidence does not apply to this row. The existing first-party evidence is indexed in `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`: West Bengal Act XXIII of 2017 (WBSSC repeal/succession), WBAT O.A. 536/2018 judgment, and PSC final result A-131-P.S.C.(A) for KPS Recruitment Examination 2016.
+- Validator source: `scripts/assert-b2g91-reconciliation.mjs` now checks the Session 432 42-column / seven-row PDF-body lineage and its custody hashes/discrepancy dispositions.
+- Exact push run [48351230910](https://github.com/eduapexia-hub/apexia/actions/runs/48351230910) and PR run [48351249358](https://github.com/eduapexia-hub/apexia/actions/runs/48351249358) SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`.
+- F07 held KPS rows #30/#31 are documented in `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` and `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`; owner clarification resolves acronym identity but does not authorize the historical WBSSC entity/role or PSC alias mutation.
+- B2G-1 validator: 24 checks / 6 warnings / 0 failures. Jobs build: 688 pages / 732 sitemap URLs.
+- Session 433 report: `docs/project-control/session-reports/SESSION-2026-12-09-433-senior-B2G9-1-KPS-clarification-and-lineage-validator-repair.md`.
+
+---
+
+## Senior Session 432 — owner review and notice PDF evidence
+
+- Owner upload branch: owner-review-b2g91-documents-2026-12-09 at 3b48ab7b83bb35c24d3a276860658ea7b8a1bb0d; branch contains all 13 PDFs. The branch is not a separate PR; active PR #28 remains open/draft/unmerged.
+- Library archive: apexiaReview.zip, 6,426,586 bytes, SHA-256 2dc8e28c73dfd1938370720d98548ac3ee2751a71431685a6e68081e17520e93.
+- 13-PDF custody manifest: docs/b2g/B2G-9.1_OWNER_REVIEW_PACKET_CUSTODY_SESSION432_2026-12-09.csv; all 13 Git blob SHA-1 values match the upload branch tree.
+- Original seven-row notice lineage: docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv now has Session 432 PDF-body annotations appended. It preserves original source-listing memo values while capturing PDF body memos 3158/1342/1343, application windows, page-publication dates, filename mismatch and House Father scope gap.
+- Seven notice source URLs are the district-government PDF URLs in docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv. The custody manifest records source-body memo, application dates, source-page publication dates, page counts, SHA-256 and file-name/body mismatch. See docs/b2g/B2G-9.1_NOTICE_PDF_BODY_CORRECTION_SESSION432_2026-12-09.md for the correction separating PDF application start from page publication date.
+- Official Calcutta High Court LDA 2024 Notification 6785-RG: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994 — the signed notification names https://chc.formflix.org/ for online application (page 9); Notification 8310-R(R&M), 13-09-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338 confirms the same host for e-admit-card download.
+- WBBPE Notice 1082/WBBPE/2025, 23-05-2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf — explicitly names wbbpe.org and wbbprimaryeducation.org as old Board sites, discontinued 26-05-2025 and replaced by wbbpe.wb.gov.in.
+- ICDS direct recruitment 08/2019 scheme/syllabus: https://pscwbapplication.in/pdf19/2707006_2019.pdf and PSC official syllabus listing: https://psc.wb.gov.in/notification_announcement.jsp. Separate AWW/Case Worker promotion scheme: https://pscwbapplication.in/pdf20/SCHEME_06mar.pdf.
+- KPS official PSC recommendation PDF: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf — states 2016 exam was conducted by erstwhile WBSSC and finalized by WBPSC, under Department of Agriculture.
+- Miscellaneous Services detailed Advt. 13/2024: https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement — lists 19 post titles and states vacancies will be announced later.
+- WBFS/WBSFS combined PSC advertisement 14/2018: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement. Distinct service/post mapping still needs final rule-by-rule source capture.
+- WBHRB .org site currently self-asserts “Only Official Website”: https://www.wbhealthprotal.org/ and https://www.wbhealthprotal.org/about-us. This self-assertion is not a government cross-link; classify as unverified pending issuer/government linkage. hrb.wb.gov.in issuer-owned historical host evidence is owner-supplied and exact PDF URL still needs capture.
+- WBMSC 2025 direct URLs supplied by owner: https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf and https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf. Web binary fetch was unavailable; 12/2025 issuer-authored text is corroborated by a third-party-hosted copy. Do not claim upstream hashes.
+- MVI official notice index: https://psc.wb.gov.in/notification_announcement.jsp — 17/2024 Non-Technical and 18/2024 Technical are distinct indicative announcements; 2025 calendar dates remain tentative.
+
+---
+
+## Senior Session 425 — final evidence and approval registers (2026-12-09)
+
+- F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12).
+- F07 canonical role proposal: `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` (59x18, zero-based JSON pointers; 35 owner-decision-ready, 24 held; all PROPOSED_NOT_APPLIED).
+- Owner approval packet: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`.
+- Semantic 525x28; 147/147 LOW-confidence and 95/95 lexical-only rows reviewed/dispositioned; F07 41/59 unique rows annotated; 37 exact-cycle gaps remain.
+- Read ApexJobMasterGPT.md v2.0, archive README, current controls and D-B2G-031; J-SOURCE-003 READY without junior assignee.
+- Latest validator update adds 18-column, zero-based pointer and 35/24 readiness assertions; exact-head run pending.
+- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+
+---
+
+## Senior Session 424 — primary-source evidence (2026-12-09)
+
+- WBPRB mandate: https://prb.wb.gov.in/about-us — Board's published remit includes WBP/KP constable/SI/sergeant and uniformed staff in Excise, Correctional Administration, Forest, Disaster Management and Civil Defence.
+- WBPRB exact cycles: Excise Constable 2019 https://prb.wb.gov.in/recruitments/651f1b18125e52cc; Warders 2023 https://prb.wb.gov.in/recruitments/cc1e1084b87b1143; WBP Constable 2024 https://prb.wb.gov.in/recruitments/12bf94a84e003c37; KP Constable 2024 https://prb.wb.gov.in/recruitments/6e50c07d61e0194f; WBP SI 2024 https://prb.wb.gov.in/recruitments/9b380303ea68fda3; KP SI/Sergeant 2023 https://prb.wb.gov.in/recruitments/1ccd26097f52ee30.
+- WBBPE primary recruitment: https://wbbpe.wb.gov.in/pages/notice.aspx and https://wbbpe.wb.gov.in/file/d5d7c9af-8475-4ec2-9448-1ca3b99dace6.pdf. WBSSC secondary/NTS/upper-primary scope: https://www.westbengalssc.com/otr/recruitment/ and https://old.westbengalssc.com/sscorg/wbssc/download/notice/WAITING_PANEL_SLST1_UPLEVEL_EMARKSHEET__26_September_2024.pdf.
+- PSC Clerkship 2023: https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement; Food SI 2018: https://psc.wb.gov.in/Download?param1=20240429161906_SIFood18NJ.pdf&param2=advertisement; ICDS 2019: https://psc.wb.gov.in/Download?param1=An_20240821144114_ICDS_19.pdf&param2=advertisement; Misc Services 2023: https://psc.wb.gov.in/Download?param1=An_20231009112256_DetailedAdvtMisc2023Updated.pdf&param2=advertisement; MVI 2018: https://psc.wb.gov.in/Download?param1=20240823203924_MVI.pdf&param2=advertisement; Fire Operator 2018: https://psc.wb.gov.in/Download?param1=20240304170706_NonJoinFire.pdf&param2=advertisement; Forest Service 2018: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement.
+- WBCSC SET: https://www.wbcsc.org.in/wbcsc/Default.aspx. HRB current official site/archive: https://wbhealthprotal.org/ and https://wbhealthprotal.org/archive.
+- High Court LDA 2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994; Formflix e-admit-card link: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338; PA/Stenographer: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771; City Civil Court Employment Notification 01-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11587.
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf. WBSEDCL Office Executive MPP/2017/04: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Office_Executive.pdf. WBSETCL REC/2026/04: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf.
+- Updated audit artifacts: semantic 525x24, F07 59x128; report `session-reports/SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md`.
+- Exact-head CI push run 48258423163 and PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+
+---
+
+## Senior Session 423 — co-operative statutory rules and audit integrity (2026-12-09)
+
+- Official Government of West Bengal Co-operation Department *West Bengal Co-operative Societies Rules, 2011*: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf — Rules 104A–106 (PDF pp. 39–41) distinguish society post creation/direct recruitment and vacancies reported to the Co-operative Service Commission; Rule 152 (pp. 65–67) records Commission recruitment-guideline and appointment-related functions. Supports distinct statutory remit; does not bind a specific co-operative bank/post/cycle.
+- F07 append-only Session 423 evidence: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv` — 59 rows / 124 columns; #5 updated, 37 exact-cycle/notice-unbound unchanged.
+- Proposal-only 525-edge register: `docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv` — one proposal per semantic row; all PROPOSED_NOT_APPLIED.
+- Validator: `scripts/assert-b2g91-reconciliation.mjs`; workflow: `.github/workflows/b2g91-reconciliation.yml`. Exact head `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`; push run 48257054400 and PR run 48257067941 PASS. Scope is source snapshot/audit artifact integrity only.
+- Report: `session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md`.
+
+---
+
+- Acronym boundary: https://www.wbmsc.gov.in/recruitment-notice.php identifies West Bengal Medical Services Corporation Ltd.; it is not the West Bengal Municipal Service Commission. Preserve the Session 414 identity distinction and do not alias this domain to the municipal commission.
+## Senior Session 422 — cooperative commission and health-board evidence (2026-12-09)
+
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — defines WBMSC remit for ULBs, Industrial Township Authorities, Development Authorities and UDMA organisations.
+- WEBCSC issuer-authored Advt. 02/2025 copy: https://www.westbengalcareers.com/wp-content/uploads/2025/02/WEBCSC-Recruitment-2025-Apply-Online-for-92-Assistant-Field-Supervisor-Posts-Notification.pdf ; Advt. 01/2025 copy: https://thesarkarinaukri.com/wp-content/uploads/2025/02/WBCSC.pdf. Both are third-party hosted; notices name WEBCSC and direct applications to webcsc.org. Official-hosted originals remain outstanding.
+- Current WBHRB site: https://www.wbhealthprotal.org/ ; official advertisement archive: https://www.wbhealthprotal.org/archive. Archive lists Homoeopathic Medical Officer 5/2024, GDMO 43/2022, MO Specialist 44/2022, Pharmacist Grade III 10/2023, Physiotherapist 03/2021 and Staff Nurse Grade-II 45/2022/46/2022.
+- F07 crosswalk append-only Session 422 columns: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv` (59 rows / 120 columns; #5/#23/#24 annotated, 56 not reverified).
+- Six current-HRB post-family support annotations added to `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv`; old host alias unresolved.
+
+---
+
+## Senior Session 421 — legacy relation semantic reconciliation (2026-12-09)
+
+- Semantic triage: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv` — 525 data rows / 20 columns (380 authority-post, 145 exam-post); source snapshot `relations.json` blob `15126f62c5949d16818bf230d8bd8d9212abd0c1`; authority/post/exam blobs `49b08381ec2af26409c3714860d9a094c4295b2d`, `bd99acaf4fae5c03b448df3c0c6951c5c90119df`, `5bf9c33877578fe0a68d1574d2ffad488296071b`.
+- Structural inventory predecessor: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv`.
+- Official Panchayat DLSC framework: P&RD Order 5198 (28-08-2023), https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf ; Notification I/488949/2024 (27-02-2024), https://pnrdblob.blob.core.windows.net/public/PNRD_HRMS_PROD/BULLETINBOARD_IMG/f71af53b-09f1-4906-b5c8-357c96565feb-Order%20Copy.pdf.
+- Official Bankura Judgeship recruitment: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11482 ; https://bankura.dcourts.gov.in/.
+- Official PSC migration notice 122/2024: https://psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement.
+- WBHRB official host declaration: https://wbhealthprotal.org/ ; WBSSC current portal/old-host pointer: https://www.westbengalssc.com/otrgrpcd/recruitment/ ; WBCSC official role page: https://www.wbcsc.org.in/wbcsc/Default.aspx.
+- WBERC/WBSETCL/WBSEDCL exact role/cycle evidence: Session 417 report. Formflix bounded portal scope and district judiciary boundary: Session 395 report. WBSSC/WBCSC role boundaries: Session 402 report. Panchayat DLSC/portal boundary: Session 403 report.
+
+---
+
+## Session 420 — notice-vacancy lineage
+
+- Follow-up contract evidence: `app/jobs/_gen/build.mjs` blob `f7640db43626c4dceeb2bd8e3501889b3d02832e` defines vacancy-kind counts, `KIND_LABEL`, `sectionFor(kind)` and application-window status using `vacancy.kind`; `REL.notices.kind` is a distinct notice-document category. The four recruitment-to-application-window mappings are intentional; no taxonomy blocker remains. `app/jobs/_gen/feeds.mjs` blob `164fd24d22645c6a3c65b11075786570d59eaa8d` exports vacancy.kind and description_kind for the vacancy feed.
+
+
+- Bankura official recruitment category listing (two panel notices): https://bankura.gov.in/notice_category/recruitment/; individual notice pages: https://bankura.gov.in/notice/pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangalam-home-for-boys-bishnupur-bankura/ and https://bankura.gov.in/notice/panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-care-at-district-child-protection-unit-bankura/.
+- Bankura AYUSH cancellation: https://bankura.gov.in/notice/notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-no-5863-dated-03-12-2025/; Bankura Additional Inspector: https://bankura.gov.in/notice/advertisement-for-recruitment-of-additional-inspectorpurely-on-contractual-basis-bcw-td-bankura-district-2026/.
+- Purulia BCW & TD notice: https://purulia.gov.in/notice/notice-inviting-application-for-various-posts-under-backward-classes-welfare-tribal-development-section-office-of-the-district-magistrate-purulia/.
+- Purulia CMOH/Samiti/1039: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia-2/; CMOH/Samiti/990: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/.
+- Exact source snapshot: `public/data/jobs/relations.json` `15126f62c5949d16818bf230d8bd8d9212abd0c1`; `public/data/jobs/notices.json` `406ce92b9b746565e20d445059361c0389318651`.
+- Added `docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` (7 rows / 24 columns). All seven notice keys/slugs, vacancy IDs, titles, source URLs, start dates and memo references match exactly. Two Purulia CMOH rows reuse one notice slug but distinct notice_key values correctly disambiguate their source URLs and vacancy IDs.
+- Four classification differences remain: `notices.kind=recruitment` vs `vacancy.kind=application-window` for Additional Inspector, Purulia BCW & TD and both CMOH notices. Keep taxonomy axes distinct pending contract review. Cancellation/panel end dates are not application deadlines.
+- PDF bodies were not independently opened or hashed; official district listing pages were located and the committed CDN URLs/metadata match. No canonical relation mutation; `vacancy_post` remains empty.
+
+---
+
+## Session 419 — SAE, municipal and legacy relation structural evidence
+
+- UDMA, Government of West Bengal, *Development Authority (Recruitment and Promotion) Rules, 2019*, Kolkata Gazette 02-09-2019: https://udma.wb.gov.in/public/uploads/act_rules_pdf/recruitment_and_promotional_rules_2019.pdf — rules 2(i), 3(1), 3(5)–(6), 12(9)–(11): defines Municipal Service Commission; Development Authority Group A/B/C direct recruitment through MSC; CEO/Executive Officer appointing authority; specifically lists SAE Civil/Electrical/Mechanical. Applies to Development Authorities, not automatically KMC or every ULB. Web evidence: turn439198view0, lines 24–31, 56–81, 233–295.
+- WBMSC issuer-authored Advertisement 17/2025 reproduction: https://getinfo.in/wp-content/uploads/2025/12/notification-of-WBMSC-MKDA-Recruitment-2025-26.pdf — identifies one SAE Electrical under MKDA, MSC recruitment, UDMA approval references, written test and personality test; third-party host, not an official-host copy. Web evidence: turn118829view0, lines 1–35, 48–78, 546–587.
+- PSC detailed Advertisement 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement — names Junior Engineers (Civil/Mechanical/Electrical), not SAE; negative identity match only. PSC current notice index: https://psc.wb.gov.in/notification_announcement.jsp. No exact first-party PSC SAE notice recovered; absence of a search hit is not proof no such cycle ever existed.
+- New row-level structural artifact: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv` — 525 rows; 380 authority-post + 145 exam-post; zero duplicate pairs and zero unresolved endpoints. This is not semantic/cycle approval.
+- F07 #37/#48 annotated in the 59-row crosswalk; other 57 rows not reverified; 37 exact-cycle/notice-unbound remain. No canonical IDs or relations changed.
+
+---
+
+## Session 418 — Primary TET cycle and domain identity boundary
+
+- WBBPE official event/about page: https://wbbpe.wb.gov.in/pages/event_details.html — WBBPE is autonomous body under School Education Department; confirms TET-2022 held 11-12-2022 and links Board/Institute login to wbbprimaryeducation.org. Web evidence: turn365742view2, lines 2–3, 14–22.
+- WBBPE issuer TET-2023 notice 1945/WBBPE/2023, 13-09-2023: https://wbbpe.wb.gov.in/file/notification%20for%20conducting%20TET-2023%20-%20website_0001.pdf — Board conducts TET-2023; TET pass does not confer appointment right; identifies wbbprimaryeducation.org as Board site/application portal. Web evidence: turn365742view0, lines 0–10, 32–38, 50–55.
+- WBBPE issuer TET-2023 rescheduling notice 2259/WBBPE/2023, 04-12-2023: https://wbbpe.wb.gov.in/file/Notification_Re-scheduling_TET-2023.pdf — same cycle rescheduled to 24-12-2023. Web evidence: turn926252search7.
+- WBBPE TET-2022 certificate notice 977/WBBPE/2023, 29-04-2023: https://wbbpe.wb.gov.in/file/Notification-Pertaining_issuance_TET-2022EligibilityCert_29042023.pdf — certificate issuance on Board-named websites including wbbprimaryeducation.org. Web evidence: turn278070search3.
+- WBBPE current notice index: https://wbbpe.wb.gov.in/notice.html — distinct TET-2022, TET-2023 and primary teacher recruitment notices. Web evidence: turn365742view3, lines 14–20 and dated notice entries.
+- Observed separate domain: https://wbbeprimary.org/public/home — presents WBBPE-labelled portal content, but not named in reviewed issuer notices; ownership/equivalence to wbbprimaryeducation.org unproven. Web evidence: turn365742view4, lines 4–31 and 35–58.
+- F07 #47 confirmed for Primary TET conducting role, cycle/test-type bounded; #46 remains alternate-host identity unresolved. No alias merge or cycle IDs.
+- Report: [Session 418](session-reports/SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md).
+
+## Session 417 — Power utility, regulator and employer boundaries
+
+- Department of Power: https://power.wb.gov.in/ — describes WBERC as State Regulatory Commission, WBSETCL as transmission company, WBSEDCL as distribution company and WBPDCL as generation entity. Web evidence: turn586091search3.
+- WBERC careers archive: https://wberc.gov.in/archive-careers — regulator career archive includes consultant, regulatory affairs and project engineer engagements. Web evidence: turn290586view1, lines 20–21 and 90–111.
+- WBSETCL career index: https://www.wbsetcl.in/career.php — company identity and Employment Notification REC/2026/04. Web evidence: turn290586view2, lines 17–20 and 73–80.
+- WBSETCL REC/2026/04: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf — direct recruitment for WBSETCL's offices; JE Electrical Gr-II and Office Executive. Web evidence: turn290586view3, lines 0–34, 55–61, 71–76.
+- WBSEDCL Office Executive MPP/2017/04: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Office_Executive.pdf — issuer circular dated 02-05-2017, advertisement 21-04-2017, 247 posts. Web evidence: turn290586view5, lines 0–10 and 21–26.
+- WBSEDCL career index: https://portal.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html — includes MPP/2018/05(ii) and MPP/2017/04 OE lifecycle. Web evidence: turn586091search5 and turn212619search7.
+- WBSEDCL JE Electrical MPP/2025/04: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notice%20-%20Revised%20Distribution%20of%20Vacancy_02_12.pdf — issuer notice 01-12-2026; JE Gr-II under notification 24-11-2025; revised vacancy total 401. Web evidence: turn290586view4, lines 0–10, 26–37.
+- F07 #40/#42 contradicted for reviewed utility recruitment cycles; #43 bounded to WBSEDCL OE cycle(s). No canonical replacement relation or cycle IDs. 59 rows / 108 columns; 37 exact-cycle/notice-unbound remain.
+- Report: [Session 417](session-reports/SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md).
+
+## Session 416 — Municipal FSO, Mazdoor and SAE employer scope
+
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — WBMSC conducts recruitment for ULB/Development Authority establishments; requisition paths differ by employer type. Web evidence: turn453645view3, lines 8–19 and 28–36.
+- WBMSC Advertisement 03/2022, FSO under Kolkata Municipal Corporation (issuer-authored copy, third-party host): https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf — Recruitment Examination 2022; KMC named employer; written test/personality test. Web evidence: turn453645view0, lines 0–8, 25–42, 78–89.
+- WBMSC Advertisement 04/2025, Conservancy Mazdoor under KMC (issuer-authored copy, third-party host): https://www.indiaexamalert.com/wp-content/uploads/2025/08/indiaexamalert-WBMSC-Mazdoor-under-KMC-Notification-2025-1.pdf — Recruitment Examination 2025; KMC named employer; 675 vacancies. Web evidence: turn453645view1, lines 0–14 and 20–40.
+- WBMSC Advertisement 17/2025, SAE Electrical under Midnapore Kharagpur Development Authority (issuer-authored copy, third-party host): https://gyanspot.in/storage/uploads/job_attachments/1766560240_emp_notice_emp_notice_advt_no_17_wbmsc_web_46_direct_dated_20122025.pdf — one SAE Electrical post under MKDA; WBMSC named as recruitment commission. Web evidence: turn453645view2, lines 0–11 and 21–27.
+- F07 #34/#36/#37 annotated as candidate notice evidence; canonical promotion deferred pending official-host copies. #35 not changed. No cycle IDs or graph changes.
+- Report: [Session 416](session-reports/SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md).
+
+## Session 415 — WBPRB Excise and police service cycle separation
+
+- WBPRB About: https://prb.wb.gov.in/about-us — Board states its mandate includes WBP Constable/SI, Kolkata Police Constable/SI/Sergeant, and recruitment for uniformed services including Excise. Web evidence: turn795798view0, lines 19–22.
+- Current recruitment index: https://prb.wb.gov.in/recruitments — separately lists WBP Constable 2024, WBP SI 2024, Kolkata Police Constable/Lady Constable 2024, Kolkata Police SI/Sub-Inspectress/Sergeant 2023, plus other drives. Web evidence: turn795798view1, lines 16–45.
+- WBP Constable 2024 drive: https://prb.wb.gov.in/recruitments/12bf94a84e003c37 — separate drive page and notice/result history. Web evidence: turn795798view3, lines 16–20, 28–51.
+- Excise Constable 2019 drive: https://prb.wb.gov.in/recruitments/651f1b18125e52cc — post is in Subordinate Excise Service under Finance Department; 2019–2022 lifecycle notices. Web evidence: turn795798view5, lines 16–20, 21–59.
+- Issuer-authored Excise Constable 2019 notice: https://prb.wb.gov.in/uploads/recruitment/1655501651-1640166115_5bf563506a7b83ec266d.pdf — explicitly identifies WBPRB selection process and Finance Department service. Web evidence: turn795798view6, lines 5–13, 36–43.
+- F07 #6/#44/#45 annotated; WBP/KP and Excise boundaries preserved; no cycle IDs or canonical relation mutations. 59 rows / 100 columns; 37 exact-cycle/notice-unbound remain.
+- Report: [Session 415](session-reports/SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md).
+
+## Session 414 — WBMSC 2026 advertisement and employer boundary
+
+- WBMSC Advertisement 02/2026: https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf — issuer-named West Bengal Municipal Service Commission; Recruitment Examination 2026 for Computer Assistant under 13 Development Authorities; applications through mscwb.org; one vacancy at each authority; method/scheme to be notified later. Web evidence: turn134270view2, lines 0–12, 21–34, 69–80.
+- UDMA Recruitment & Promotional Rules 2019: https://udma.wb.gov.in/public/uploads/act_rules_pdf/recruitment_and_promotional_rules_2019.pdf — Computer Assistant direct recruitment by Municipal Service Commission. Web evidence: turn546543search7.
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — ULB and Development Authority recruitment routed through WBMSC; requisition paths vary by employer type. Web evidence: turn546543search8.
+- Acronym collision: https://wbmsc.gov.in/recruitment-notice.php identifies West Bengal Medical Services Corporation Ltd., not Municipal Service Commission. Web evidence: turn464243view0, lines 0–3 and 15–22.
+- F07 #57 annotated; 59 rows / 96 columns; 37 exact-cycle/notice-unbound remain. No umbrella cycle binding or employer merge.
+- Report: [Session 414](session-reports/SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md).
+
+## Session 413 — WBHRB current-host and domain-boundary reverification
+
+- Current WBHRB homepage: https://www.wbhealthprotal.org/ — self-identifies as the Board's "Only Official Website"; provides Online Application, interview call-letter and Notices sections; current notices include post-specific advertisements and HRB SEC / Department of H&FW follow-ups. Web evidence: turn134270view0, lines 2–16, 21–30 and 33–52.
+- Department of Health & Family Welfare ApplicantLogin: https://hr.wbhealth.gov.in/ApplicantLogin/ — labels itself Department of H&FW, Government of West Bengal, and lists multiple district/programme application streams. The inspected page does not establish WBHRB ownership or any redirect/alias to hrb.wb.gov.in or wbhrb.in. Web evidence: turn134270view1, lines 4–15, 28–43 and 56–74.
+- F07 #23/#24 annotated with bounded host/role findings; candidate alternate-domain ownership/history remains unresolved. 59 rows / 92 columns; 37 exact-cycle/notice-unbound remain. No canonical identities, aliases, cycle IDs or graph changes.
+- Report: [Session 413](session-reports/SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md).
+
+## Session 408 — ICDS Supervisor and Miscellaneous Services cycles
+
+- PSC detailed Advertisement 8/2019: https://psc.wb.gov.in/Download?param1=Ad_20190904171139_8-2019.pdf&param2=advertisement — direct recruitment to ICDS Supervisor (Female only) under WCD&SW Department; PSC selection stages; 2,954 vacancies.
+- PSC scheme/announcement for ICDS 8/2019: https://psc.wb.gov.in/Download?param1=syl_20190905130058_2707006_2019.pdf&param2=advertisement — same 2019 examination and prelim/mains/viva structure.
+- PSC detailed Miscellaneous Services Examination 2023 Advt. 11/2023: https://www.psc.wb.gov.in/Download?param1=An_20231009112256_DetailedAdvtMisc2023Updated.pdf&param2=advertisement — multi-department post list and three examination stages.
+- PSC detailed Miscellaneous Services Examination 2024 Advt. 13/2024: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement — distinct 2024 cycle, same broad multi-department family.
+- PSC indicative 2024 notice: https://psc.wb.gov.in/Download?param1=An_20241223111338_Indicative_Misc.pdf&param2=advertisement.
+- F07 #25/#32 annotated in Session 408; family-level cycle bindings remain unbound; no canonical graph mutation. Report: `session-reports/SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md`.
+
+## Session 407 — Fire Operator Advertisement 15/2018
+
+- PSC detailed issuer-authored advertisement (legacy application host): https://pscwbapplication.in/pdf18/ADVT-FIRE-OPERATOR.pdf — Fire Operator in West Bengal Fire Services under Fire & Emergency Services Department; direct recruitment and PSC-run written/PMT/endurance/personality stages; 1,452 permanent posts.
+- PSC 2021 recommendation list: https://www.psc.wb.gov.in/Download?param1=20210211182044_FireOperator_15-2018.pdf&param2=advertisement.
+- PSC 2023 provisional merit list: https://www.psc.wb.gov.in/Download?param1=An_20230303182450_FIREUpload.pdf&param2=advertisement — expressly under same Advt. 15/2018 and in compliance with High Court order.
+- PSC 2023 objection announcement: https://www.psc.wb.gov.in/Download?param1=An_20230406174019_Fireobjection.pdf&param2=advertisement.
+- PSC recommendation index: https://psc.wb.gov.in/recommendation.jsp — later 2024 non-joining vacancy recommendations remain under 15/2018.
+- PSC announcement index: https://www.psc.wb.gov.in/notification_announcement.jsp — entries for 167 and 9 non-joining vacancies under 15/2018.
+- F07 #7 annotated; no canonical cycle IDs. Report: `session-reports/SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md`.
+
+## Session 406 — Forest Service and engineering identity distinctions
+
+- PSC detailed Advertisement 14/2018 (legacy PSC application domain, issuer-authored): https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf — combined WBFS/WBSFS 2018 examination; prelim/main/personality test; services remain distinct.
+- PSC indicative Advertisement 14/2018: https://pscwbapplication.in/pdf18/WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf.
+- PSC current recommendation index: https://psc.wb.gov.in/recommendation.jsp — 14/2018 recommendation for WBFS/WBSFS.
+- PSC current-host personality-test schedule: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement.
+- PSC detailed Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, Advt. 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement — this is JE, not SAE; do not bind it to F07 #48.
+- PSC indicative Advt. 09/2022: https://psc.wb.gov.in/Download?param1=An_20221105110212_indicative_9-22_compressed.pdf&param2=advertisement.
+- PSC 18-04-2023 postponement: https://www.psc.wb.gov.in/Download?param1=An_20230419164906_ANJRENG.pdf&param2=advertisement; 13-06-2024 announcement: https://psc.wb.gov.in/Download?param1=An_20240613163038_ANJE.pdf&param2=advertisement.
+- F07 #11/#48 annotated; both remain cycle-unbound. SAE first-party cycle notice, later Forest Service cycle coverage, detailed service rules and appointing-authority chain remain open.
+- Report: `session-reports/SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md`.
+
+## Session 405 — Audit & Accounts recruitment / departmental examination distinction
+
+- PSC detailed open recruitment Advertisement 13/2022: https://psc.wb.gov.in/Download?param1=Cur_20221203122429_Advt13-2022.pdf&param2=advertisement — PSC holds the 2022 exam; West Bengal Audit and Accounts Service cadre; Finance Department named; prelim/main/personality test.
+- PSC scheme and syllabus 13/2022: https://psc.wb.gov.in/Download?param1=20221203125847_Scheme.pdf&param2=advertisement.
+- PSC annual calendar: https://www.psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement — distinct 2023 recruitment cycle Advt. 18/2023; preliminary 29-06-2025, main 17–22 Aug 2025.
+- PSC indicative Advertisement 10/2024 (07-12-2024): https://psc.wb.gov.in/Download?param1=An_20241207150313_IndicativeAdvertisementNo.10_2024.pdf&param2=advertisement.
+- PSC departmental-exam index: https://psc.wb.gov.in/departmental_exam.jsp — LDE 10/2022 and LDE for 2024 service-year Advt. 01/2025 are separate promotion examinations for serving Government employees.
+- Detailed LDE Advt. 01/2025: https://www.psc.wb.gov.in/Download?param1=Ad_20250224110457_Advertisement_2024.pdf&param2=advertisement.
+- F07 edge #1 annotated; original detailed 18/2023 and 10/2024 open-recruitment advertisements, LDE 10/2022 detailed rules and post-specific appointing authority evidence remain open.
+- Report: `session-reports/SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md`.
+
+---
+
 ## Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
 
 - Complete route traceability (732 rows): `docs/b2g/B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv` — 688 Jobs generated routes exact-set match; 44 app URLs exact-match allowlist.
@@ -2188,3 +2463,95 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 
 - App source commit `0a868c984ccf29607fd8c74ee12b82e295d06239`: content-sized/max-height bounded install prompt with internal vertical overflow when shifted beneath measured status stack. Test follow-up/latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
 - Actions run 48231321251 still PENDING with empty job list for earlier SHA dffc36bab1f71d913bfae869a93b2036da72b440; no exact latest-head run surfaced. New source/build gate NOT VERIFIED. Manual browser/device acceptance NOT RUN. See Session 378 report.
+
+
+### Session 402 — WBSSC and WBCSC identity/cycle evidence (2026-12-09)
+
+- WBSSC current portal: https://www.westbengalssc.com/otrgrpcd/recruitment/ — lists 2nd SLST(AT) 2025, 1st SLST(SPL EDU) 2025 and 1st SLST(NTS) 2025; directs AT 2025 notice readers to the old site. NTS brochure: https://www.westbengalssc.com/otr/downloads/nts/How%20to%20apply%20NTS_latest.pdf.
+- Old-host NTS Group-D 2025 notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_GroupD_1stSLSTNTS2025_05_Nov_2026merged.pdf. Old-host Upper Primary 1st SLST(AT) 2016 counselling notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Upper_79_Petitioners_1stSLSTAT2016_05_Nov_2026.pdf.
+- WBCSC mandate: https://www.wbcsc.org.in/wbcsc/Default.aspx. Online SET/recruitment portal: https://www.wbcsconline.in/. 27th SET Advt. 27/SET: https://www.wbcsconline.in/UploadDocument/Notice/728/27%20SET.pdf; extension: https://www.wbcsconline.in/UploadDocument/Notice/734/27TH%20WB%20SET.pdf.
+- Evidence is cycle/role-scoped; SET is eligibility, not appointment. College recruitment recommendations are distinct from employer appointment. Session 402 report contains the detailed claims and limitations.
+
+
+### Session 403 — Panchayat and Upper Primary evidence (2026-12-09)
+
+- P&RD Notification I/488949/2024 dated 27-02-2024, 6,652-post direct recruitment; district DLSCs and separate GTA hill-area DLSC: https://pnrdblob.blob.core.windows.net/public/PNRD_HRMS_PROD/BULLETINBOARD_IMG/f71af53b-09f1-4906-b5c8-357c96565feb-Order%20Copy.pdf
+- P&RD Order 5198-PN/O/III/2E-12/2012 dated 28-08-2023, district DLSC framework: https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf
+- Official P&RD Panchayat Recruitment Management System: https://wbprms.in/
+- WBSSC issuer-authored 1st SLST(AT) Upper Primary 2016 notification copy (third-party host; source-host limitation retained): https://www.wbsschelpdesk.com/info/downloads/TET2015/Notification-UPPER_PRIMARY-2016_web.pdf
+- WBSSC old-host Upper Primary 2016 counselling notice: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Upper_79_Petitioners_1stSLSTAT2016_05_Nov_2026.pdf
+- WBBPE official notice index identifies TET-2022 and TET-2023 as Classes I-V Primary: https://wbbpe.wb.gov.in/pages/notice.aspx
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`. Session 403 CSV annotations: F07 rows #13, #14, #53, #54; no canonical cycle/relationship binding.
+
+
+
+### Session 404 — PSC Clerkship annual cycle separation (2026-12-09)
+
+- PSC official notification/announcement index: https://psc.wb.gov.in/notification_announcement.jsp — Clerkship Examination 2024 indicative announcement, Advt. 12/2024, uploaded 23-12-2024.
+- PSC official detailed advertisement for Clerkship Examination 2023, Advt. 13/2023: https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement
+- PSC official indicative advertisement for Clerkship Examination 2023, Advt. 13/2023: https://psc.wb.gov.in/Download?param1=An_20231013153904_INDICATIVECLERKSHIP.pdf&param2=advertisement
+- Session 404 report: `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`. F07 edge #3 annotated; 2023/2024 are separate cycles; 2024 detailed advertisement/post list not recovered; no canonical cycle join.
+
+
+
+### Session 404 extension — PSC Food SI 2018 cycle
+
+- PSC official result/recommendation, Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018: https://psc.wb.gov.in/Download?param1=20210305114504_MeritList_26-2018.pdf&param2=advertisement
+- PSC official annual report 2020-21, records 27-01-2019 examination date for Advt. 26/2018: https://psc.wb.gov.in/Download?param1=202412091642_AR20-21.pdf&param2=annual_report
+- Scope limitation: original detailed advertisement/rules not recovered; do not generalise beyond that cycle. F07 edge #9 annotated; no canonical cycle ID.
+
+
+
+### Session 409 — court recruitment authority and portal boundaries
+
+- High Court Appellate Side Notification 6785-RG (01-08-2024), 291 LDA posts and Formflix application portal: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994
+- High Court Appellate Side Employment Notice 2026-RG (22-02-2024), 25 P.A./Stenographer Grade-C posts: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771
+- City Civil Court Employment Notification 01-2024, English Stenographer and Group-D, separate Judgeship and application portal: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11587
+- City Civil Court follow-up notice signed by Registrar, City Civil Court: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12343
+- F07 rows #15–22 annotated in `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`; no canonical cycle or relation binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md`.
+
+
+### Session 410 — Warder recruitment cycle reconciliation
+
+- WBPRB official 2023 Warder/Female Warder recruitment page: https://prb.wb.gov.in/recruitments/cc1e1084b87b1143
+- Issuer-authored 2023 Information to Applicants: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf — WBPRB selection stages and merit list; appointing authority deferred to Schedule-I of West Bengal Services (CCA) Rules 1971.
+- WBPRB 2020 interview notice for Warders/Female Warders under Directorate of Correctional Services, 2019: https://prb.wb.gov.in/uploads/recruitment/1655498863--1640249541_ff2c9a998b97e5d30b50.pdf
+- F07 edge #27 annotated; 2019 and 2023 are distinct cycles; no canonical cycle ID. Report: `docs/project-control/session-reports/SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md`.
+
+
+### Session 411 — PSC exam-family cycle separation
+
+- Audit & Accounts: PSC Advt 17/2020 and separate 2019/2023/2024 cycle evidence: https://psc.wb.gov.in/Download?param1=Cur_20201209114222_ADVT172020schemesyllabus.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20200122174110_2735246.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20241207150313_IndicativeAdvertisementNo.10_2024.pdf&param2=advertisement
+- Clerkship 2019 and 2023 separate PSC notices: https://psc.wb.gov.in/Download?param1=20210930183411_5-2019.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20241026141833_Announcement.pdf&param2=advertisement ; https://www.psc.wb.gov.in/Download?param1=An_20251104115312_Clerkship_13_23.pdf&param2=advertisement
+- Judicial Service 2022 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20221230114718_Indicative.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement
+- WBCS 2023 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20230222163540_INDICATIVEADVERTISEMENT_2023.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement
+- F07 edges #1, #3, #28, #55 annotated; no canonical cycle bindings. Report: `docs/project-control/session-reports/SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md`.
+
+
+### Session 412 — MVI technical/non-technical cycle separation
+
+- PSC MVI (Non-Technical) Advt 21/2018 court-compliance recommendation: https://psc.wb.gov.in/Download?param1=20240823203924_MVI.pdf&param2=advertisement ; additional recommendation: https://psc.wb.gov.in/Download?param1=20240718205853_No410.pdf&param2=advertisement
+- PSC MVI (Non-Technical) Advt 32/2019 scheme/syllabus: https://psc.wb.gov.in/Download?param1=20200306164417_MVI-Syllabus.pdf&param2=advertisement
+- PSC MVI (Non-Technical) Advt 17/2024: https://psc.wb.gov.in/Download?param1=An_20241227154903_Ind17-2024.pdf&param2=advertisement
+- PSC MVI (Technical) Advt 18/2024: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement
+- F07 edge #38 annotated; no canonical cycle binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md`.
+
+
+## B2G-9.1 Session 429–430 evidence addendum (2026-12-09)
+
+- Session 429 report: `docs/project-control/session-reports/SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md`; source-recovery matrix: `docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_HELD_ROW_OWNER_DECISION_PACKET_SESSION429_2026-12-09.md`.
+- Session 430 report: `docs/project-control/session-reports/SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md`.
+- Exact PR Actions run: [48267282430](https://github.com/eduapexia-hub/apexia/actions/runs/48267282430), SUCCESS; tested PR source revision `9af5298033739fd747d5eaca9ea9bc96f89e4732`, merge ref `de8174a1dcbcc1efae665313a800e5324c1329ce`.
+- Current branch HEAD `524d310dc349da1c8b9a035061283729aa43393c`; compare confirms only documentation changes after the tested source revision.
+- Seven notice PDF body/hash custody remains unverified; see `B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` and Session 420 report. No PDF bytes or SHA-256 values were obtained in Session 430.
+
+
+### Session 431 — latest branch and owner-decision handover
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
+- Applied 35-row migration review packet: `docs/b2g/B2G-9.1_SESSION428_INDEPENDENT_REVIEW_PACKET.md`.
+- Additional held-row source recovery: `docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv`.
+- Additional held-row owner decision packet: `docs/b2g/B2G-9.1_HELD_ROW_OWNER_DECISION_PACKET_SESSION429_2026-12-09.md`.
+- Current 37-edge gap disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv`.
+- Exact PR workflow run 48267282430 SUCCESS at tested source revision 9af5298033739fd747d5eaca9ea9bc96f89e4732; PR #28 remains open/draft/unmerged. Later branch commits are documentation-only.
+- Additional held-row approval remains pending; no canonical data changes were made for the seven source-recovered held edges.

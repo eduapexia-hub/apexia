@@ -60,11 +60,11 @@ const coverageDisclosure = renderDataCoverageDisclosure({
   postCount: 348,
   postSourceCount: 12,
   legacyAssociationCount: 59,
-  verifiedCycleRoleCount: 0,
+  verifiedCycleRoleCount: 20,
 });
 assert.match(coverageDisclosure, /0 of 35 exam families/);
 assert.match(coverageDisclosure, /12 of 348 posts have an HTTPS source link recorded; 336 do not/);
-assert.match(coverageDisclosure, /0 verified cycle-scoped authority roles are recorded/);
+assert.match(coverageDisclosure, /20 verified cycle-scoped authority roles are recorded/);
 assert.match(coverageDisclosure, /59 legacy exam-authority associations remain for compatibility/);
 assert.match(coverageDisclosure, /do not establish conducting or recruiting roles/);
 assert.throws(() => renderDataCoverageDisclosure({

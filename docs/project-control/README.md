@@ -1,3 +1,74 @@
+## Current checkpoint — Senior Session 425 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Review/disposition coverage is 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. This is not acceptance; partial and unresolved source/title mappings remain.
+
+- Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61).
+- F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated).
+- Historical exact-cycle/notice-unbound denominator: 37/59; 37x12 gap-candidate ledger maps every gap.
+- F07 canonical role proposal: 59 rows / 18 columns, one-to-one with all legacy F07 edges, exact zero-based JSON pointers. 35 OWNER_DECISION_READY; 24 HOLD_SOURCE_OR_IDENTITY_GAP; all 59 PROPOSED_NOT_APPLIED.
+- Owner approval packet: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`. It requests a decision only on the 35 ready rows and excludes the 24 held rows.
+- Read ApexJobMasterGPT.md v2.0, archive README, latest reports, current controls, D-B2G-031, B2G-7.3 and B2G-1 F07 contracts. J-SOURCE-003 remains READY but has no junior assigned; no junior work started.
+- Final tested candidate before the latest proposal/readiness-only updates: `9f334a4487cc1866fb48807c65246ef8b7bee41a`; push #48260610123 and PR #48260617457 PASS. Latest validator now also checks 18 columns, exact pointers and 35/24 readiness and requires a fresh exact-head run.
+- PR #28 remains OPEN / DRAFT / UNMERGED.
+- See [Session 425 report](session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md).
+
+Next: validate the final 18-column role proposal, obtain owner decision on the 35 ready rows, finish remaining cycle/source adjudication, verify seven notice PDF bodies/hashes and arrange independent review. B2G-9.0 qualified seal and B2-F G-11 deferred status remain unchanged; M5 remains unaccepted and M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 424 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 424 added 86 primary-source source-review annotations across the 525-row semantic ledger (now 24 columns) and 32/59 F07 exam-authority annotations (now 128 columns). The 37 exact-cycle/notice-unbound F07 rows remain unbound; no canonical cycle IDs or relations were created.
+
+Evidence strengthened:
+- WBPRB official mandate supports 20 of 24 mixed-family authority-post rows; fire-service and Probation-cum-After Care Officer rows remain unresolved under that mandate.
+- WBBPE official notices support six primary/primary-special-education post rows; five secondary/upper-primary/higher-secondary/Clerk/Group-D rows are WBBPE-scope mismatch candidates with WBSSC evidence; Headmaster and Librarian remain unresolved.
+- PSC issuer-hosted notices support Clerkship 2023, Food SI 2018, ICDS 2019, Miscellaneous Services 2023, MVI 2018, Fire Operator 2018 and Forest Service 2018. Other post/service matches are marked exact, partial or still unresolved without over-normalising.
+- High Court's official 2024 LDA notice explicitly uses Formflix for e-admit cards; Formflix is a portal, not conducting authority. This is a canonical role-correction candidate, not applied.
+- WBMSC statutory remit and utility employer/cycle distinctions are carried forward; official WBMSC original ad recovery remains open.
+
+The original 147 LOW-confidence rows remain the denominator; 86 received Session 424 source review, 61 remain untouched. Of 95 lexical-only exam-post rows, 49 received Session 424 review and 46 remain untouched. These are review counts, not acceptance counts.
+
+Updated deterministic validator requires semantic 525x24 / 86 source-reviewed and F07 59x128 / 32 source-reviewed, preserves 37 exact-cycle gaps and asserts no unapproved cycle rows. Exact-head push run 48258423163 and PR run 48258434055 both PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+
+No canonical relation/role/identity/cycle mutation, DB write, deployment, billing or PR merge. PR #28 remains OPEN/DRAFT/UNMERGED. See [Session 424 report](session-reports/SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md). B2G-9.0's qualified seal and B2-F G-11 deferred status remain unchanged.
+
+---
+
+## Current checkpoint — Senior Session 423 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 423 reverified the official Government of West Bengal Co-operation Department Rules 104A–106 and 152, strengthening the statutory distinction between co-operative-society recruitment/WEBCSC and the municipal commission. F07 #5 now has append-only first-party statutory evidence; official webcsc.org notice originals and exact bank/post/cycle mapping remain open. F07 is 59 rows / 124 columns with 37 exact-cycle/notice-unbound edges unchanged.
+
+Added a 525-row / 12-column proposal-only remediation register: 53 alias duplicate candidates, 36 contradiction/scope candidates, 10 eligibility relation-type candidates, six unsupported PSC-SAE holds, five conflicting route reviews, 95 lexical-only source reviews and 320 other scoped source reviews. Every row remains PROPOSED_NOT_APPLIED. Added a deterministic Node 22 GitHub Actions validator; exact-head push run 48257054400 and PR run 48257067941 both PASS at `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`. The gate verifies source snapshot and audit-artifact integrity only, not semantic source truth or application runtime.
+
+The seven notice-vacancy metadata rows remain PASS, but PDF body/hash verification is still open. No canonical relation/identity/cycle changes, database writes, deployment, billing or PR merge. PR #28 remains OPEN/DRAFT/UNMERGED. See [Session 423 report](session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md). B2G-9.0's qualified seal and B2-F G-11 deferred status are unchanged.
+
+---
+
+## Current checkpoint — Senior Session 422 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 422 strengthened F07 #5: official UDMA Order 127(Law) confines WBMSC recruitment remit to ULBs, Development Authorities and UDMA organisations; issuer-authored WEBCSC 2025 advertisement copies identify separate co-operative bank/society recruitment. F07 #23 current HRB official host and six post families were reverified from the Board's archive; historical hrb.wb.gov.in alias remains unproven. F07 #24 wbhrb.in remains unresolved. F07 crosswalk now 59 rows / 120 columns, 3 Session 422 rows annotated, 56 not reverified; 37 exact-cycle/notice-unbound unchanged. Six HRB authority-post rows refined in the 525-edge semantic audit. No canonical changes, cycle IDs, tests/build/Actions, DB changes or deployment.
+
+---
+
+## Current checkpoint — Senior Session 421 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. Session 421 added a 525-row / 20-column semantic triage inventory for all 380 authority-post and 145 exam-post legacy edges. The inventory distinguishes employer, recruiter/conducting body, portal, legacy host, eligibility-test and post-family semantics; it does not mutate canonical relations. Structural uniqueness/orphan results are inherited from Session 419. High-confidence exceptions include 53 exact alias-duplicate edges (46 PSC legacy host + 7 WBSSC old host), 12 DLSA/WBSLSA-to-Panchayat contradictions, two WBERC utility-employer contradictions, eight non-Group-D WBGDRB edges and two WBSSC post-family contradictions. 37 of 59 F07 edges remain unbound to exact cycle/notice. The 95 exam-post lexical text matches are not source verification. No canonical changes, tests/build/Actions, DB changes or deployment.
+
+---
+
+## Current checkpoint — Senior Session 420 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 420 reconciled all seven existing notice-vacancy links: each resolves by notice_key and vacancy_slug, with exact title, source URL, start date and memo matches. Two Purulia CMOH records share a notice slug but are safely distinguished by separate notice_key values. The four recruitment-to-application-window mappings are expected under the build contract; no taxonomy blocker remains. PDF bodies and hashes were not independently verified; no canonical relation or vacancy-post changes. B2G-9.0 D-B2G-031 remains untouched; B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 419 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 OPEN/DRAFT/UNMERGED. Session 419 added a 525-row structural inventory of the 380 authority-post and 145 exam-post legacy relations: all endpoints resolve and all pairs are unique on the exact reviewed snapshot, but semantic/cycle scope remains unreviewed. F07 #37 has official Development Authority statutory-route support for WBMSC SAE recruitment; the MKDA Advt. 17/2025 copy remains secondary-hosted. F07 #48 remains unresolved; PSC JE Advt. 09/2022 is not SAE. The F07 crosswalk is 59 rows / 116 columns; #37/#48 annotated, 57 not reverified, and 37 exact-cycle/notice-unbound remain. No canonical/app/DB changes or tests/Actions/build/runtime were performed. B2G-9.0 qualified owner seal D-B2G-031 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current checkpoint — Senior Session 391 (2026-12-09)
 
 B2G-9.0 inventory/traceability technical gate is COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE. Evidence: 732 sitemap URLs / zero duplicates; 688 Jobs URLs exactly match generated Jobs HTML targets; 44 app URLs exactly match allowlist; search 662 rows / 659 distinct URLs / zero missing targets; 38 app source entries, 38 separate Life routes, 40 components, 22 state surfaces and 16 findings. Every surface has a Senior B2G-9.4 test owner. No 9.0 tests or runtime checks were run. Per-path Next export artifact not retained; TestPlayer autosave wording, IP lookup, admin PIN boundary and push retention remain follow-ups. B2G-9.1 gated pending owner disposition. B2G-8.6 D-B2G-030 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 deferred; M5 NOT ACCEPTED; M6 ineligible.

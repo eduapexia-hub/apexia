@@ -1,3 +1,168 @@
+## Senior Session 438 — active blockers (2026-12-10)
+
+### B2G-9.1
+- **External independent senior review — OPEN:** Session 432 owner-performed second review is recorded, but the project acceptance gate still requires an external independent senior review. Obtain that review or an explicit owner-approved exception/waiver.
+- **Final owner acceptance — OPEN:** qualified exit matrix is ready; B2G-9.1 remains NOT SEALED.
+- **F07 #48 PSC JE identity — SOURCE-READY / OWNER DECISION REQUIRED:** PSC Advt. 09/2022 is Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, not SAE. Proposed rename/cycle packet exists; no canonical mutation.
+- **F07 #37/#57 WBMSC — SOURCE-READY / OWNER DECISION REQUIRED:** Session 437 exact source capture; no cycle/post/role mutation.
+- **Other source-ready held rows:** #1, #15, #17, #19, #21, #50 and #41 (outside 37-row denominator); no canonical mutation.
+- **Current 37-row disposition:** 16 cycle-bound; 9 evidence-open (#18/#20/#22/#23/#24/#34/#35/#36/#46); 9 source-ready held (#1/#15/#17/#19/#21/#37/#48/#50/#57); 3 contradicted (#5/#40/#42).
+- **Notice/PDF custody:** three filename/body mismatches; Purulia Memo 3158 memo/application/listing dates remain distinct; four additional Bankura official PDFs lack local byte hashes. WBMSC Session 437 portal PDF text was recovered, but raw bytes/SHA/Git blob were not retained; 09/2025 NKDA original remains unverified.
+- D-B2G-032 remains exactly bounded to 35 approved rows; 24 held rows remain excluded.
+
+### B2G-8.3 (cross-stream)
+- Production signing key/pinned key and Cloudflare secret not configured; no production deployment authorized.
+- Physical Android/browser offline lifecycle, multi-tab/update/rollback and real-device quota validation not performed.
+- Allowlist-specific compressed transfer size and supported-device storage budget not measured.
+- Release-wide snapshot atomicity not proven; current cache is lazy per-resource.
+- Bounded owned-cache eviction/retry and post-write body/marker read-back not implemented/proven.
+- B2G-8.4/8.5/8.6 remain sealed and must not be reopened. B2-F G-11 remains deferred.
+
+---
+
+## Senior Session 437 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **F07 #37 and #57 — SOURCE-READY / OWNER DECISION REQUIRED:** exact issuer-authored WBMSC Advertisement 12/2025 and 02/2026 PDF text is now captured. #37 is the Changrabandha SAE Civil cycle; #57 has a 02/2026 Computer Assistant cycle under 13 named Development Authorities. No cycle/post/role records were applied. The separate 09/2025 NKDA original remains unverified.
+- **Current 37-row disposition:** 16 cycle-bound; 10 evidence-open; 8 source-ready held within the denominator; 3 contradicted/no-positive-role. #41 remains an additional source-ready held edge outside the denominator. The six earlier Session 429 held rows remain unapplied.
+- **WBMSC PDF custody — QUALIFIED:** portal text for 12/2025 and 02/2026 was retrieved from exact Commission application-portal URLs, but raw PDF bytes were not retained; no SHA-256/Git blob values are claimed.
+- **Authority identity — NO NEW ENTITIES:** all 13 Development Authorities in the 02/2026 ad map to existing authority records (10 exact names; three first-party UDMA spelling variants). No aliases or canonical authority mutations were made.
+- **Post/role modelling — OPEN:** Computer Assistant is absent from the 348-post catalogue. The 12/2025 ad's SAE Civil scope must not be broadened to Electrical/Mechanical. Requiring-body text is not treated as appointing-authority proof; no employer/appointing edges are added.
+- **Bankura PDF byte custody — OPEN:** two original DCPU notices (1342/DCPS/BNK and 1343/DCPS/BNK) and House Father UR/ST panel attachments were visually inspected but not downloaded into the runtime; no hashes are claimed.
+- **Three filename/body mismatches** remain in the 13-PDF owner upload manifest; original filenames remain preserved for custody.
+- **Purulia Memo 3158** remains a documented distinction: PDF body memo date 16-11-2026, application start 17-11-2026, source-page posted/listing date 19-11-2026. Keep all three distinct.
+- **Residual semantic/source review** remains, including post-specific employer/appointing authority and unresolved source/identity rows.
+- **Independent review:** owner-performed second review does not replace the required external independent senior review.
+- **Overall:** B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 remains OPEN / DRAFT / UNMERGED.
+
+Session 437 source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`; disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv`. Validator now checks the new source capture and 16/10/8/3 counts; exact push 48372783709 and PR 48372803193 PASS at code candidate 7863a83c7b58534da9ce717670a6834883187c72 (contract PASS; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 sitemap URLs). Later descendants are documentation-only through head current PR #28 head at handoff (retrieve exact SHA from PR metadata; all descendants after tested code candidate are project-control/report-only).
+
+---
+
+## Senior Session 434 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **House Father panel scope — RESOLVED AT SOURCE LEVEL:** Bankura's official Counsellor/House Father panel page lists separate House Father UR and ST PDFs; both were visually inspected. Each shows four candidates, one selected and three empanelled, valid up to 08-02-2028. The original 1343/DCPS/BNK notice confirms House Father has two posts (ST-1, UR-1). The two attachment bytes have not been retrieved or hashed.
+- **Additional PDF byte custody — OPEN:** two original four-page notices (1342/DCPS/BNK and 1343/DCPS/BNK) and the two House Father UR/ST one-page attachments were visually inspected from official Bankura pages but not downloaded into the runtime. No SHA-256 or Git blob values are claimed for these four PDFs. The 13 owner-uploaded PDFs remain byte/hash matched.
+- **DCPU memo prefix — CORRECTED:** official Bankura pages and PDF images show 1342/DCPS/BNK and 1343/DCPS/BNK, both dated 11-12-2025. The earlier DPCS transcription is corrected in the lineage and custody manifest.
+- **Three filename/body mismatches** remain in the 13-PDF owner upload manifest; the original names are preserved for custody, and body identity controls evidence mapping.
+- **Purulia Memo 3158** remains a documented listing/body discrepancy: PDF body memo date 16-11-2026, application start 17-11-2026, source-page posted date 19-11-2026. Keep all three distinct.
+- **12 evidence-open F07 cycle gaps** remain; 16/37 cycle-bound, 3 contradicted/no-positive-role, 6 source-ready held within the denominator, 12 evidence-open; #41 is source-ready outside the denominator.
+- **Six source-ready held F07 edges** (#1/#15/#17/#19/#21/#50) remain unapplied; #41 is the additional held row outside the denominator. KPS #30/#31 remain held pending a canonical historical WBSSC entity and separate owner approval.
+- **Independent review:** owner-performed second review is not an external independent senior review.
+- **Residual semantic/source gaps:** MVI detailed 2024 scheme/confirmed occurrence; Miscellaneous Services post-specific employer/appointing authority; WBHRB host provenance; WBMSC original binary advertisements and post-specific appointment mappings.
+
+Session 434 source capture: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (6 rows / 17 columns). Final candidate `dfc85a40b96297f0500fe56e95df760327731285` passed push 48355302124 and PR 48355322868; all workflow stages passed. B2G-1 24 checks/6 warnings/0 failures; B2G-9.1 validator PASS; Jobs build 688 pages/732 sitemap URLs. The intervening comment-escaping failure was corrected; no outstanding CI blocker remains.
+
+---
+
+## Senior Session 433 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **KPS acronym conflict — RESOLVED:** owner confirms repository `kps` means Krishi Prayukti Sahayak and is distinct from the WBPRB KPS examination. Do not apply WBPRB authority, police cycle, post or syllabus data to this row. Existing WBSSC-conducted / WBPSC-finalized evidence remains. The remaining detailed 2016 subject/scheme gap is separate and still open. F07 #30/#31 remain held: #30 requires a canonical historical WBSSC entity and separately approved successor-finalising role; #31's PSC alias/duplicate-edge action is coupled to that change.
+- **12 evidence-open F07 cycle gaps** remain; historical 37-row disposition is 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open. #41 is source-ready outside the denominator.
+- **Six source-ready held F07 edges** (#1/#15/#17/#19/#21/#50) remain unapplied within the 37-row denominator; #41 is the additional held row outside it. No new owner approval for these rows was given in Session 433.
+- **House Father panel evidence remains missing:** the uploaded Counsellor PDF body does not include a House Father panel. Recover the correct issuer document or retain the edge unbound.
+- **Notice body alignment remains partial:** three uploaded filenames do not match PDF bodies; Purulia Memo 3158 body date 16-11-2026, application start 17-11-2026 and source-page publication 19-11-2026 remain distinct.
+- **Independent review:** owner-performed second review is received, but it is not an external independent senior review.
+- **Residual source/semantic gaps:** MVI detailed 2024 scheme/confirmed occurrence; Miscellaneous Services post-specific employer/appointing authority; WBHRB domain cross-link; WBMSC original binary advertisements and post-specific appointment mappings; other 12 F07 evidence-open cycle gaps.
+
+Validator repair: exact push run 48351230910 and PR run 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; 24 B2G-1 checks / 6 warnings / 0 failures; Jobs build 688 pages / 732 sitemap URLs. This is source/audit integrity, not complete semantic acceptance or runtime proof.
+
+---
+
+## Senior Session 432 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **12 evidence-open F07 cycle gaps** remain; historical 37-row disposition is 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open. #41 is source-ready outside the denominator.
+- **Seven held F07 edges** (#1/#15/#17/#19/#21/#41/#50) remain source-ready; no additional held-edge canonical changes are authorized by the owner review notes.
+- **Notice PDF body alignment is partial:** all seven files are retrieved and archive/branch hash parity passes, but three filenames mismatch their bodies; the “Counsellor and House Father” source PDF only identifies Counsellor; Purulia Memo 3158 body date (16-11-2026) contradicts existing memo metadata (26-11-2026). PDF application start is 17-11-2026; existing 19-11-2026 is source-page posted/listing date, not application start. Keep the fields separate.
+- **Panel memo metadata:** Bankura panel bodies disclose Memo 1342/DPCS/BNK and 1343/DPCS/BNK, both dated 11-12-2025; current lineage memo fields are blank. Panel expiry 08-02-2028 is explicit; effective start is not explicit in the PDF.
+- **KPS owner-review conflict:** repository kps is Krishi Prayukti Sahayak; PSC recommendation says WBSSC conducted and WBPSC finalized. Owner note assigns KPS to WBPRB; clarification required before any role change.
+- **MVI:** Technical 18/2024 and Non-Technical 17/2024 must remain separate. Official notices found are indicative; detailed 2024 scheme and confirmed occurrence not located. Use explicit not-published/not-confirmed status rather than guessed data.
+- **ICDS:** direct recruitment 08/2019 scheme recovered; keep separate from AWW/Case Worker promotion selection under Notification 1128-SW/O/3E-16/15.
+- **Miscellaneous Services:** Advt. 13/2024 lists 19 posts and says vacancies will be announced later; no post-specific appointing authority mapping in the ad. Do not emit post/employer/appointment edges until individually sourced.
+- **Forest:** WBFS and WBSFS are separate services; distinct post mappings must be retained (WBFS/Assistant Divisional Forest Officer vs WBSFS/Forest Ranger), not collapsed into a generic post.
+- **HRB host provenance:** hrb.wb.gov.in is an issuer-owned historical host candidate per owner-supplied signed Board document; wbhealthprotal.org currently self-asserts official status but no government cross-link/redirect was found; wbhrb.in remains unverified.
+- **WBMSC 2025 original binary ads:** owner supplied direct URLs for 09/2025 and 12/2025; official binary fetch unavailable in this pass. Continue post-specific employer/appointing-authority mapping.
+- **Independent review distinction:** owner second-review input is received per owner instruction; no external independent senior review is claimed.
+- **CI scope:** existing workflow validates source snapshot/audit integrity only; it does not establish every source fact or application runtime.
+
+No canonical data mutation, alias merge, role change, cycle addition, post/employer/appointing-authority edge change, PR merge or deployment in Session 432. PR #28 remains OPEN/DRAFT/UNMERGED.
+
+---
+
+## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **37 exact-cycle/notice gaps:** mapped one-to-one in a 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.
+- **Owner decision:** 59-row F07 role proposal has exact JSON pointers and readiness classification; 35 rows are ready for owner decision, 24 remain held. No canonical action applied.
+- **Partial source adjudication:** 147 LOW-confidence and 95 lexical-only rows have review coverage, but partial/unresolved evidence remains.
+- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified; official CDN retrieval was attempted but unavailable through current access.
+- **Independent review:** no second human reviewer.
+- **CI scope:** exact snapshot/audit integrity only; not full application runtime or independent source-truth adjudication.
+
+---
+
+## Senior Session 424 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **37 F07 exact-cycle/notice gaps** remain. Session 424 added exact cycle candidates for PSC Fire Operator 2018, Forest Service 2018, WBPRB 2019/2023/2024, PSC 2023/2024 and other families, but no canonical cycle IDs or cycle-authority links are created.
+- **Remaining low-confidence source work:** 61 of the original 147 LOW-confidence semantic rows remain untouched in Session 424; 46 of the 95 lexical-only exam-post rows remain untouched.
+- **WBPRB post boundaries:** Fire Engine Operator-cum-Driver, Leading Fireman and Station Officer (Fire), and Probation-cum-After Care Officer need exact issuer/appointing-authority evidence.
+- **WBBPE/WBSSC boundary:** Headmaster/Headmistress and Librarian replacement issuers remain unresolved; five mismatch candidates need exact row-level canonical proposals.
+- **Formflix role correction:** official High Court 2024 LDA notice establishes Formflix as e-admit-card portal. Canonical `conducting` role needs owner-approved correction to portal role for bounded cycle; no mutation applied.
+- **Municipal and utility cycles:** WBMSC first-party main-domain advertisement originals remain outstanding; power-OE/JE families remain composite across WBSEDCL/WBSETCL and require exact cycle splitting.
+- **Notice PDFs:** seven vacancy notice PDF bodies/hashes not verified.
+- **Independent review:** no second human reviewer.
+- **Canonical remediation:** 53 alias duplicates, 36 contradiction/scope candidates, 10 eligibility relation-type candidates and F07 role errors remain proposal-only pending explicit owner approval.
+- **CI scope:** Actions validates exact snapshot and audit artifacts only; it does not establish every source truth or application runtime.
+
+---
+
+## Senior Session 423 — remaining B2G-9.1 exit blockers (2026-12-09)
+
+- **37 F07 cycle/notice gaps:** exact issuer notice/cycle binding remains open. Session 423 improved statutory context for #5 but did not reduce the 37/59 denominator.
+- **WEBCSC original notices:** official webcsc.org copies of Advt. 01/2025 and 02/2025 and exact bank/post/cycle scope remain unrecovered. Co-operation Department Rules 104A–106/152 support statutory remit only.
+- **525-edge semantic closure:** all rows have triage and proposal records, but 147 are LOW confidence; 95 exam-post records are lexical-only; 320 proposal rows remain scoped source-review (candidate classes overlap the semantic confidence population). Exact primary-source adjudication remains required.
+- **Canonical relation/identity corrections:** 53 alias duplicates and 36 contradiction/scope candidates are proposal-only. Owner approval is required before any alias, relation, relation-type or identity mutation; no canonical changes performed.
+- **Notice PDFs:** seven notice-vacancy rows pass metadata checks, but PDF body review and SHA-256 capture are outstanding.
+- **Independent review:** no second human review has occurred.
+- **CI scope:** exact snapshot/audit-integrity workflow passes; it does not replace primary-source verification, application build/runtime, accessibility/security or independent review.
+
+---
+
+## Senior Session 422 — cooperative and health-board evidence (2026-12-09)
+
+- **WBMSC / co-operative family:** Official UDMA Order 127(Law) scopes WBMSC recruitment to ULBs, Development Authorities and UDMA organisations. Issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative-bank/society recruitment. Copies are third-party-hosted; official webcsc.org originals and exact bank/post/cycle mapping remain outstanding. F07 #5 remains contradicted/composite; no canonical replacement.
+- **HRB historical host:** Current Board site states wbhealthprotal.org is its only official website. Six post families have official archive advertisements, but hrb.wb.gov.in alias/redirect provenance remains unproven. wbhrb.in remains unresolved. No host merge.
+- **F07 cycle gaps:** 37/59 exact-cycle/notice-unbound remain. Session 422 did not reduce the denominator.
+
+---
+
+## Senior Session 421 — semantic reconciliation exceptions (2026-12-09)
+
+- **Legacy relation semantics remain partially unverified:** 525 rows now have triage dispositions, but the 95 exam-post lexical matches and many authority-post associations lack exact per-cycle source evidence. Do not treat the inventory as acceptance.
+- **Alias duplication:** 46 PSC legacy-host pairs and 7 WBSSC old-host pairs duplicate current-host identities. Preserve legacy evidence; no canonical alias/edge mutation approved.
+- **High-confidence relation contradictions:** 12 DLSA/WBSLSA-to-Panchayat edges (P&RD identifies DLSCs), two WBERC-to-utility edges (utility employers are WBSETCL/WBSEDCL), eight non-Group-D WBGDRB edges and two WBSSC post-family edges. Record remediation proposals; do not delete/replace without approved canonical change.
+- **Role/portal ambiguity:** Formflix and WBPRMS are application portals for bounded workflows, not generic employers or exam-conducting bodies. PSC/PRB/WBMSC/WEBCSC/WBCSC/HRB links require exact cycle and role scope.
+- **F07 exact-cycle gap:** 37 of 59 exam-authority edges remain unbound to exact cycle/notice. The 525-edge inventory does not reduce this denominator.
+- **Source-level gap:** PDF body/hash verification remains outstanding for the seven notice-vacancy records.
+
+---
+
+## Session 420 — B2G-9.1 notice-vacancy lineage qualifications
+
+- **PDF-level evidence not complete:** all seven official Bankura/Purulia district notice pages were located and their listed titles/memo/date windows align with committed source URLs. The direct CDN PDF opens failed in this retrieval session; no document-body review or SHA-256 capture was completed. Preserve this qualification.
+- **Notice/vacancy kind taxonomy — RESOLVED:** `notices.kind=recruitment` classifies the notice document, while `vacancy.kind=application-window` classifies the vacancy listing/detail type. `app/jobs/_gen/build.mjs` explicitly uses the latter for application-window sections/status. The four recruitment-to-application-window mappings are expected; no normalisation is needed.
+- **Shared notice slug:** the two Purulia CMOH records share `notice_slug` but have distinct `notice_key`, memo, source URL and vacancy IDs. Existing relation keys disambiguate them; tests/contract should protect this.
+- **No vacancy-post lineage:** all seven vacancy objects have empty `posts`; `vacancy_post` remains empty. Do not synthesize joins without exact post-level evidence.
+
+---
+
+## Session 419 — B2G-9.1 source and semantic-review blockers
+
+- **WBMSC primary notice provenance:** MKDA Advertisement 17/2025 and prior municipal SAE/FSO/Mazdoor/Junior Assistant copies remain third-party-hosted. The official 2019 Development Authority rules support the general WBMSC route for Development Authority SAE roles but do not replace the missing first-party exact-cycle PDF or prove KMC/ULB-specific cycles. Required: official WBMSC archive/PDF or a first-party issuer/UDMA locator with exact advertisement identity.
+- **PSC SAE family:** F07 #48 remains unresolved. PSC Advt. 09/2022 is Junior Engineer, not SAE; no first-party SAE-labelled notice was recovered. Required: exact official PSC SAE notice/result/rules or an evidence-backed disposition; do not infer from acronym.
+- **Legacy edge semantics:** 525 authority-post/exam-post rows now pass structural endpoint/uniqueness checks only. Every pair still needs evidence-backed semantic scope review; no blanket promotion from structural validity.
+- **Notice-vacancy lineage:** seven existing notice-vacancy links require exact source/notice/vacancy lineage review. Vacancy-post remains empty; do not synthesize joins.
+
+---
+
 ## Session 391 — B2G-9.0 technical gate qualifications (2026-12-09)
 
 - 9.0 inventory gate is technically complete and ready for owner acceptance. **No current blocker to inventory completion.** 9.1 remains gated pending owner disposition.
@@ -2524,3 +2689,24 @@ Fixed-position top status messages now use one responsive measured stack, with R
 ### Session 378 — exact current-head CI and manual runtime gate
 
 Install prompt sizing follow-up bounds its content height/max-height and enables internal vertical overflow when shifted below measured notices. Source regression assertion added. Exact Actions run 48231321251 remains PENDING/empty jobs for an earlier candidate; no workflow run surfaced for latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. New source/test/build validation NOT VERIFIED. All actual browser/device/assistive-tech/rendered/network/storage/worker/push/no-JS checks NOT RUN. B2G-8.5 remains not sealed. See Session 378.
+
+
+## B2G-9.1 — Session 430 closeout blockers
+
+- **Owner second review — PENDING:** Session 428/430 review packet is prepared; no reviewer outcome has been recorded. Do not self-certify independent review.
+- **Cycle evidence — PARTIAL / OPEN:** 12/37 historical exact-cycle gaps remain evidence-open; six source-ready rows within the denominator and one outside it remain held under the owner's 24-row exclusion boundary. Three contradicted rows have no positive role.
+- **PDF custody — OPEN:** seven original notice PDF bodies and SHA-256 hashes remain unverified. Session 430 attempted web retrieval and runtime access; CDN access failed and runtime DNS resolution failed. No bytes/hash are claimed.
+- **Semantic qualifications — OPEN:** six PSC-linked exam-family semantic warnings remain; 35/35 exam and 336/348 post public first-party source_url gaps remain visible; legacy v1 edges are compatibility-only, not verified role evidence.
+- **Do not expand scope:** D-B2G-032 authorizes exactly 35 rows. Keep all 24 held rows excluded, including the seven Session 429 source-recovery candidates, unless a new bounded owner decision is recorded.
+- Exact PR run 48267282430 is successful; automated integrity/build is not a substitute for semantic source acceptance, PDF custody or owner review. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+## B2G-9.1 — Session 431 current blockers
+
+- **Owner second review — PENDING:** the applied 35-row migration review packet is prepared; no independent owner review disposition has been recorded.
+- **Additional owner decision — PENDING:** seven held F07 edges have bounded source candidates (#1, #15, #17, #19, #21, #41, #50). They remain excluded from D-B2G-032 and no canonical records were added. Bankura and Murshidabad Judgeship authority identities require explicit approval before creation.
+- **Cycle disposition:** 16/37 historical gaps cycle-bound; 3/37 contradicted/no-positive-role; 6/37 source-ready held within denominator; 12/37 evidence-open; #41 is an additional source-ready row outside the denominator.
+- **PDF custody — OPEN:** seven original vacancy notice PDF bodies and SHA-256 hashes remain unverified. No bytes/hashes claimed.
+- **Semantic/provenance — OPEN:** six exam-family warnings and broader source URL gaps remain; 147/147 LOW and 95/95 lexical-only review coverage does not mean all relationships are accepted.
+- **Automation — GREEN:** push 48267265734 and PR 48267282430 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; 688-page build / 732 sitemap URLs. Automated integrity is not semantic acceptance.
+- **Scope:** D-B2G-032 authorizes exactly 35 rows. Keep remaining held rows excluded unless a new bounded owner decision is recorded. B2G-9.1 remains IN PROGRESS / NOT SEALED.
