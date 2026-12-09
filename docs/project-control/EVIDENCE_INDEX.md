@@ -1,3 +1,13 @@
+## Session 407 — Fire Operator Advertisement 15/2018
+
+- PSC detailed issuer-authored advertisement (legacy application host): https://pscwbapplication.in/pdf18/ADVT-FIRE-OPERATOR.pdf — Fire Operator in West Bengal Fire Services under Fire & Emergency Services Department; direct recruitment and PSC-run written/PMT/endurance/personality stages; 1,452 permanent posts.
+- PSC 2021 recommendation list: https://www.psc.wb.gov.in/Download?param1=20210211182044_FireOperator_15-2018.pdf&param2=advertisement.
+- PSC 2023 provisional merit list: https://www.psc.wb.gov.in/Download?param1=An_20230303182450_FIREUpload.pdf&param2=advertisement — expressly under same Advt. 15/2018 and in compliance with High Court order.
+- PSC 2023 objection announcement: https://www.psc.wb.gov.in/Download?param1=An_20230406174019_Fireobjection.pdf&param2=advertisement.
+- PSC recommendation index: https://psc.wb.gov.in/recommendation.jsp — later 2024 non-joining vacancy recommendations remain under 15/2018.
+- PSC announcement index: https://www.psc.wb.gov.in/notification_announcement.jsp — entries for 167 and 9 non-joining vacancies under 15/2018.
+- F07 #7 annotated; no canonical cycle IDs. Report: `session-reports/SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md`.
+
 ## Session 406 — Forest Service and engineering identity distinctions
 
 - PSC detailed Advertisement 14/2018 (legacy PSC application domain, issuer-authored): https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf — combined WBFS/WBSFS 2018 examination; prelim/main/personality test; services remain distinct.
