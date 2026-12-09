@@ -2796,3 +2796,18 @@ Follow-up bounds install prompt content/max height and enables internal vertical
 | Seven PDF bodies/hashes | OPEN | No PDF bytes or SHA-256 values obtained; official CDN retrieval unavailable in Session 430. |
 | Independent owner review | PENDING | Owner volunteered as second reviewer; updated packet awaits review outcome. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Do not mark sealed until owner review/acceptance and remaining evidence qualifications are explicitly dispositioned. |
+
+
+## Senior Session 439 — B2G-9.1 owner-approved qualified seal (2026-12-10)
+
+| Gate | Status | Disposition |
+|---|---|---|
+| Exact-head automated validation | PASS | Session 438 candidate `e19c0f777930ad6470105f1122e00e99262147f9`; push 48378119192 and PR 48378135847 successful. |
+| Canonical additive cycle model | PASS WITH QUALIFICATION | 27 cycles / 27 roles / 2 aliases; 20 verified / 7 review_required. |
+| Legacy compatibility | PASS | 59 legacy exam_authority rows and 35 exams.authority_slugs values unchanged; vacancy_post=0. |
+| Structural and semantic reconciliation | PASS WITH QUALIFICATION | 525/525 structural pairs; 525 semantic rows classified; LOW and lexical-only review coverage; residual uncertainty explicit. |
+| Fixed F07 gap ledger | PASS WITH QUALIFICATION | 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted; #41 held outside denominator. |
+| Notice/PDF evidence custody | OPEN — QUALIFICATION RETAINED | Seven notice/PDF body/hash gaps and additional byte custody limitations remain. |
+| External independent senior review | OWNER-EXCEPTION APPROVED | Explicit owner waiver recorded Session 439; no external independent review claimed. |
+| Owner acceptance | PASS | Owner accepted qualified closure by explicit approval in Session 439. |
+| Overall B2G-9.1 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS | Proceed to B2G-9.2; preserve open evidence/held rows as excluded. |
