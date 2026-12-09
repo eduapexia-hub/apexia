@@ -1964,3 +1964,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md](SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md) | Sole Senior — B2G-9.1 additive cycle-authority migration and exact CI | Applies 27 stable cycle records, 27 cycle-role edges and two alias crosswalks under D-B2G-032; preserves all 59 legacy edges and 35 exam membership values; 20 verified / 7 review_required; 16/37 historical cycle gaps now have records and 21 remain open. Exact run 48265571977 PASS, followed by exact-head run 48266148423 SUCCESS: contract, 24-check B2G-1 validator (6 warnings), B2G-9.1 integrity including 37-row current-gap assertion and 688-page build / 732 sitemap URLs. 16/37 historical gaps have cycle records; 18 remain open and 3 are contradicted without positive role. Seven PDF hashes and independent review remain open; B2G-9.1 not sealed. |
+
+
+## New report — 2026-12-09 (Session 429)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md](SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md) | Sole Senior — B2G-9.1 held-row source recovery and owner decision | Recovers primary sources for seven held F07 edges (#1, #15, #17, #19, #21, #41, #50), creates 16-row source-recovery CSV and a bounded owner decision packet. Within the historical 37-gap denominator: 16 cycle-bound, 3 contradicted/no positive role, 6 source-ready awaiting owner decision, 12 evidence-open; #41 is outside denominator. Exact push/PR CI runs 48267265734 / 48267282430 PASS. No held-row canonical changes; B2G-9.1 remains IN PROGRESS / NOT SEALED. |
