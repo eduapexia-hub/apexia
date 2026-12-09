@@ -1,3 +1,16 @@
+## Senior Session 429 — Held-row source recovery gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source recovery for held F07 rows | PARTIAL — OWNER DECISION REQUIRED | Seven held edges (#1, #15, #17, #19, #21, #41, #50) now have bounded candidate sources; 16-row source recovery CSV and owner packet created. No canonical changes to held rows. |
+| Historical 37-edge disposition | PASS — CLASSIFIED | 16 cycle records/roles; 3 contradicted with no positive role; 6 source-ready held edges within the denominator; 12 evidence-open. F07 #41 is source-ready outside the 37-edge denominator. |
+| New authority identity candidates | OPEN — OWNER DECISION | Bankura and Murshidabad Judgeship entities are missing; do not substitute High Court or district administration. |
+| Exact source-recovery CI | PASS | Push run 48267265734 and PR run 48267282430 SUCCESS; 24 data-foundation checks, 6 warnings, 0 failures; 688-page build / 732 sitemap URLs. |
+| Seven held-row canonical additions | NOT APPLIED | Require explicit owner approval of exact candidate cycles and any new authority entities. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | 12 evidence-open cycle gaps, seven original vacancy PDF body/hash checks, residual semantic review and independent review remain open. |
+
+---
+
 ## Senior Session 428 — B2G-9.1 additive migration and validation gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
