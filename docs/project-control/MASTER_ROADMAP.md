@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 385 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
+- B2G-8.6 automated technical gates COMPLETE / PASS WITH QUALIFICATIONS on candidate 7b0470b; exact run 48237461428 all steps 1–14 PASS; 62/62 explicit tests pass.
+- Static audit complete: 2,024 generated HTML, 67 JS chunks, 1 CSS, 0 missing local refs. Full metrics and admin bundle warning in Session 385.
+- Remaining no-JS browser, fresh browser CWV/HTTP/network and carried 8.5 manual/device/accessibility/storage/worker/push/deep-link checks NOT RUN.
+- B2G-8.6 READY FOR OWNER ACCEPTANCE, NOT SEALED. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current execution checkpoint — Senior Session 384 (2026-12-09)
 
 - B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
