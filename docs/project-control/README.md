@@ -1,3 +1,11 @@
+## Current checkpoint — Senior Session 440 (2026-12-10)
+
+B2G-9.1 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** (Session 439 / D-B2G-034). B2G-9.2 is **IN PROGRESS / NOT SEALED**. Session 440 corrected false claims in TestPlayer answer persistence and onboarding update/email-alert copy, added a deterministic source assertion and package command, and escalated IP-derived city/region handling to 9.3 privacy/security review. No test script execution, TypeScript/build, browser/device, email/Supabase runtime or privacy review is claimed. See [Session 440 report](session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md) and CURRENT_STATE.
+
+Next: finish inventory-driven claim audit, exact-candidate script/build/regression validation, then prepare a qualified 9.2 exit matrix. Do not reopen sealed 9.1 or 8.4–8.6.
+
+---
+
 ## Current checkpoint — Senior Session 425 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Review/disposition coverage is 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. This is not acceptance; partial and unresolved source/title mappings remain.
