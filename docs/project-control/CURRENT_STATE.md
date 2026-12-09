@@ -1,3 +1,18 @@
+## Current checkpoint — Senior Session 445 (2026-12-10)
+
+**B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 445 completed a read-only account-data and push-lifecycle inventory at PR #30 head `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5`. The detailed inventory is `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`; session report is indexed.
+
+- Confirmed source distinction: local profile/follows/study days/test history/mistakes/lesson progress remain browser-local; onboarding upserts a limited profile subset when signed in. Local study/progress/history sync to Supabase was not evidenced in inspected modules; schema tables alone do not prove app use or deployment.
+- F9.3-001: signed-in onboarding fetches IPAPI city/region and stores profile values; no visible consent/opt-out; provider/retention/deployed behavior unverified. Owner decision required before changing collection.
+- F9.3-002: local PIN is plaintext localStorage and only a client-side UI lock; OwnerGate checks owner role. Safe copy correction proposed; no auth/RLS changes.
+- F9.3-003: push Edge Function has endpoint+key-matched unsubscribe/delete; UI has no removal path; table not keyed to auth user in inspected migration; retention/account-delete cleanup not evidenced.
+- F9.3-004: privacy policy's broad sync/export/delete promises are unsupported by inspected login/dashboard/routes; no Settings route or dashboard export/delete UI in route inventory. Contact-request workflow not verified.
+- F9.3-005: PushSetup copy corrected in Session 444; exact-source meta-check 17/17 PASS, repository Node guard/runtime NOT RUN. 9.2 remains narrowly reopened for this issue only.
+- F9.3-006/007 responsive/a11y/manual and deployed security/runtime checks remain NOT RUN/UNVERIFIED.
+- No app, SQL, DB, auth/RLS, secrets, production, Actions, deployment, billing, merge or close changes. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- PR #30 remains OPEN/DRAFT/UNMERGED; PR #29 (B2G-8) also remains OPEN/DRAFT/UNMERGED. B2G-8.3 remains not sealed; 8.4–8.6 remain owner-sealed with qualifications.
+
+---
 ## Current checkpoint — Senior Session 444 (2026-12-10)
 
 **B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.2: NARROWLY REOPENED FOR F9.3-005 ONLY; D-B2G-035 BOUNDED SEAL OTHERWISE PRESERVED.**
