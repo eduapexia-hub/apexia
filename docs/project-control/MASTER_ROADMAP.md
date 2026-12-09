@@ -1,3 +1,14 @@
+## Session 438 — B2G-9.1 qualified exit-gate review (2026-12-10)
+
+- B2G-9.1 technical closeout matrix prepared. Status remains NOT SEALED pending external independent senior review and explicit final owner acceptance/exception.
+- Session 438 moved F07 #48 (`sae-psc`) to source-ready owner-decision-held after official PSC evidence established Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, Advt. 09/2022. Proposed rename/cycle is unapplied.
+- Fixed 37-row F07 denominator: 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted. #41 remains held outside denominator. No canonical data changes.
+- Exact push and PR validation both PASS at `e19c0f777930ad6470105f1122e00e99262147f9`: 48378119192 / 48378135847.
+- Next: owner review of qualified closeout matrix and external independent senior review or explicit owner-approved waiver; then proceed to next approved B2G sub-milestone. Do not repeat accepted work.
+- Cross-stream B2G-8.3 remains open with implementation CI PASS at code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`; release-wide atomicity, quota eviction/retry, read-back, device/storage and production trust gates remain open. Do not reopen 8.4–8.6.
+
+---
+
 ## Session 437 — WBMSC source recovery and current B2G-9.1 position (2026-12-09)
 
 - Recovered issuer-authored WBMSC application-portal PDF text for Advertisement 12/2025 (Changrabandha Development Authority; AE Civil, SAE Civil, Draftsman; SAE Civil 200 written + 40 Personality Test) and Advertisement 02/2026 (Computer Assistant under 13 Development Authorities; method/syllabus deferred).

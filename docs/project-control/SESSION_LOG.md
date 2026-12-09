@@ -1,3 +1,16 @@
+## Senior Session 438 — B2G-9.1 closeout review and B2G-8.3 relay recovery (2026-12-10)
+
+- Initial PR #28 branch head observed: `5d8de1c8be9dc5afa087b0c96b07cd8ecd389b6d`. Six intervening documentation-only commits were inspected and preserved through `00738ddd9de0ec08342c213eec20a0786c0bb055`.
+- Session 438 audit commit: `e19c0f777930ad6470105f1122e00e99262147f9`; project-control status update commit: `be57bc99b01f0fe16809a8f4e02fa3930718ecda`; PR #28 remains OPEN/DRAFT/UNMERGED.
+- F07 #48 PSC JE 09/2022 identity corrected at audit level only; exact proposed rename/cycle packet created. No canonical data changed.
+- Current 37-row F07 disposition: 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted; #41 remains outside denominator.
+- Exact PR #28 push run 48378119192 and PR run 48378135847 both PASS at the exact audit commit. Focused contract, B2G-1, B2G-9.1 and Jobs static build steps all succeeded.
+- B2G-8.3 recovery verified on PR #29: code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`; push/PR runs 48375001284/48375020039 pass. Remaining device, trust, size, atomicity, quota eviction/retry and read-back gates remain open.
+- No canonical dataset, database, schema, auth/RLS, production secrets, billing, deployment, merge or PR closure changes. B2G-8.4–8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not started.
+- Full session report and exit matrix are indexed in the session archive.
+
+---
+
 ## Senior Session 437 — WBMSC primary-source recovery and F07 disposition update (2026-12-09)
 
 - Starting branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, starting SHA `a8a6935a8abc4ef8926351d054d75dbe749356e4`.

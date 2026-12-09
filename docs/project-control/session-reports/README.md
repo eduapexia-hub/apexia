@@ -1,3 +1,13 @@
+## New report — 2026-12-10 (Session 438)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-438-senior-B2G9-1-closeout-review-and-B2G83-cache-recovery.md](SESSION-2026-12-10-438-senior-B2G9-1-closeout-review-and-B2G83-cache-recovery.md) | Sole Senior — B2G-9.1 qualified exit review and B2G-8.3 relay recovery | Recovered exact B2G-8.3 cache-fix commits and verified successful exact code-candidate CI; reviewed open 8.3 acceptance gates. Reconciled PSC JE 09/2022 identity at audit level, moved F07 #48 to source-ready/owner-decision-held, updated the fixed 37-row disposition to 16/9/9/3, and passed exact PR #28 push/PR validation at `e19c0f7`. Prepared qualified exit matrix; no canonical changes; B2G-9.1 remains NOT SEALED pending external review and final owner acceptance. |
+
+**Session 438 exit matrix:** `docs/b2g/B2G-9.1_SESSION438_EXIT_GATE_MATRIX.md`.
+
+---
+
 ## Cross-stream report — Session 436 (B2G-8.3, PR #29 branch)
 
 | Report | Agent / task | Summary |

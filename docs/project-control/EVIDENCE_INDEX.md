@@ -1,3 +1,20 @@
+## Session 438 evidence index — 2026-12-10
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-438-senior-B2G9-1-closeout-review-and-B2G83-cache-recovery.md`.
+- B2G-9.1 exit matrix: `docs/b2g/B2G-9.1_SESSION438_EXIT_GATE_MATRIX.md`.
+- Updated 37-row disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION438_2026-12-10.csv` (16/9/9/3).
+- PSC JE identity proposal: `docs/b2g/B2G-9.1_SAE_PSC_IDENTITY_RECONCILIATION_SESSION438_2026-12-10.csv`; owner packet `docs/b2g/B2G-9.1_SESSION438_SAE_PSC_OWNER_DECISION_PACKET.md`.
+- PSC official notification index: https://psc.wb.gov.in/notification_announcement.jsp
+- PSC official JE Electrical recommendation: https://psc.wb.gov.in/Download?param1=20241004125722_JEELEC.pdf&param2=advertisement
+- PSC official JE Civil recommendation: https://psc.wb.gov.in/Download?param1=20250625170445_Jr_Engineer%28civil%29-2022.pdf&param2=advertisement
+- WBBPE official site-change notice 1082/WBBPE/2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf; this confirms `wbbpe.org` and `wbbprimaryeducation.org`, not the distinct `wbbeprimary.org`.
+- PR #28 exact push run 48378119192 PASS: https://github.com/eduapexia-hub/apexia/actions/runs/48378119192
+- PR #28 exact PR run 48378135847 PASS: https://github.com/eduapexia-hub/apexia/actions/runs/48378135847
+- PR #29 B2G-8.3 successful code-candidate runs 48375001284 and 48375020039; exact tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Secondary WBMSC mirrors for FSO/Junior Assistant/Paribesh Bandhu and WBHRB host leads are discovery-only; they were not used to assert canonical identity/role.
+
+---
+
 ## Cross-stream B2G-8.3 evidence — Session 436 (separate PR #29 branch)
 
 - Branch: `senior/b2g8-relay-recovery-2026-12-09`; PR #29 OPEN / DRAFT / UNMERGED.
