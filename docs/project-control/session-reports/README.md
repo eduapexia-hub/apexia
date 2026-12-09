@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 424)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md](SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md) | Sole Senior — B2G-9.1 primary-source cycle and authority reconciliation | Added 86 source-review annotations to the 525-row semantic ledger and 32/59 F07 rows; reverified WBPRB, WBBPE/WBSSC, PSC, WBCSC, HRB, High Court/Formflix, WBMSC and power utility sources. 37 F07 exact-cycle gaps remain; canonical changes and independent review are not complete. B2G-9.1 NOT SEALED. |
+
+---
+
 ## New report — 2026-12-09 (Session 423)
 
 | Report | Agent / task | Summary |
