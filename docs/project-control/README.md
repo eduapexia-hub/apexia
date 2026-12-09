@@ -1,3 +1,7 @@
+**B2G-8 overall: IN PROGRESS / NOT SEALED.** 8.0 and 8.1 are complete with qualifications; 8.2 is a qualified design baseline; 8.3 safety containment is accepted but offline-cache delivery is not complete; 8.4, 8.5 and 8.6 are owner-accepted qualified seals. The remaining overall closeout gate is B2G-8.3 offline-cache delivery or an explicit owner-approved network-only scope disposition. Current worker remains network-only with Cache Storage content reads/writes disabled. See Session 435.
+
+---
+
 ## Current checkpoint — Senior Session 386 (2026-12-09)
 
 B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030. Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS (14/14 steps; 62/62 explicit tests). Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. Admin JS chunk warning remains (1,911,989 raw / 773,993 gzip / 692,283 Brotli). No-JS browser, fresh CWV/HTTP, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader, offline/API retry/storage/worker/push/deep-link checks remain NOT RUN. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
