@@ -1,3 +1,18 @@
+## Senior Session 425 — source and cycle-gap evidence (2026-12-09)
+
+- P&RD Samiti Education Officer Gazette rules: https://dppg.wb.gov.in/GovOrder/PNRD/SEO_RECRUITMENT_POLICY.pdf; Accounts Clerk notification index: https://prd.wb.gov.in/notifications?page=336.
+- High Court district judiciary: Murshidabad 2018 https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/1802; Bankura 2024 https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11482.
+- Judicial Service PSC detailed Ads 19/2023 and 9/2024: https://psc.wb.gov.in/Download?param1=An_20250813163939_Advt_WBJS_2023.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement.
+- KPS WBSSC-to-PSC succession: https://wbat.wb.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf.
+- PSC Agricultural Marketing Officer (Training & Canning), Advt. 14/2019: https://psc.wb.gov.in/Download?param1=Ad_20190904172416_142019.pdf&param2=advertisement.
+- WBSSC 3rd RLST NT 2016: https://old.westbengalssc.com/sscorg/wbssc/download/notice/TOAL_TAINTED_LIST_NT_REMARKS_28_January_2026.pdf; current WBSSC 2nd SLST AT/1st SLST NTS portal: https://www.westbengalssc.com/otr/recruitment/.
+- HRB official archive (Staff Nurse Grade-II, MO, Pharmacist, Physiotherapist): https://wbhealthprotal.org/archive.
+- Exact 37-edge F07 candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv`.
+- Semantic ledger 525x28; F07 ledger 59x132; 147/147 LOW and 95/95 lexical-only rows reviewed/dispositioned; 37 F07 exact-cycle gaps remain.
+- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+
+---
+
 ## Senior Session 424 — primary-source evidence (2026-12-09)
 
 - WBPRB mandate: https://prb.wb.gov.in/about-us — Board's published remit includes WBP/KP constable/SI/sergeant and uniformed staff in Excise, Correctional Administration, Forest, Disaster Management and Civil Defence.
