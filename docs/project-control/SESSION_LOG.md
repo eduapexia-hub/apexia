@@ -2607,3 +2607,13 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Physical Android/browser installability, standalone launch, rendered responsive/zoom/safe-area, keyboard/focus, TalkBack/desktop reader, rendered contrast, network/API retry, storage lifecycle, service-worker multi-tab, push/deep-link and no-JS checks remain NOT RUN.
 - B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No merge/deployment/production/DB/auth/secrets/billing action.
 - Report: `session-reports/SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md`. Next: continue Session 356 manual matrix with named devices/browser/OS and evidence, or preserve NOT RUN qualifications and prepare owner-facing qualified acceptance packet if device access blocks testing.
+
+
+## Senior Session 375 — B2G-8.5 source reconciliation and remaining manual acceptance (2026-12-09)
+
+- Reviewed current PwaSetup.tsx, app/globals.css, eight B2G-8.5 source assertions, Session 356 device/accessibility checklist and latest PR #25 head.
+- Reconciled old checklist source gaps: offline notice role=status/live/atomic semantics present; install prompt viewport-wrap/safe-area/44px target/label source present; #654000 foreground and borders assertions present; global focus-visible outline and reduced-motion overrides asserted. These are source contracts only, not rendered acceptance.
+- Identified remaining rendered risks to verify: stacked fixed-position top notices, bottom install prompt interactions, clipping/reflow/200% zoom, focus obscuration, actual computed contrast, assistive-tech status deduplication, platform install/update/deep-link, network/API failure/retry/input preservation, storage lifecycle, service worker multi-tab, push and no-JS.
+- Actions run 48158453887 remains exact app SHA e7b5b53f8c6a7900fc6d0724ec75482529a738e1 SUCCESS (8.5 source 8, network UX 28/28, AdminEditors 16/16, TS/build/assertions PASS); current head only documentation/control commits since tested source.
+- No physical device/browser or screen reader was accessible/executed; manual matrix explicitly NOT RUN. No app changes, merge, deploy, DB/auth/RLS/secrets/cache/billing action.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 375 report.
