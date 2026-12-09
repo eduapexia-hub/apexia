@@ -3246,3 +3246,10 @@ Follow-up source change bounds install prompt content height/max-height and adds
 Session 449 rechecked `push-lifeline` and Step 531 migration: endpoint+key-matched idempotent unsubscribe; no account ownership column in inspected migration; delivery modes disabled; push_log has no retention rule in inspected migration; rate-limit RPC implementation/backing-state lifecycle and full writer/deleter inventory remain unverified. GitHub indexed code search returned no indexed match for `consume_push_rate_limit`; this is not proof of absence. No deployed DB/function/mailbox query, tests, Actions, build, production or data changes.
 
 Session 449 report: `docs/project-control/session-reports/SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md`. Session 448 proposal updated with owner contact confirmation and operational gates. Push Option A remains recommended but not explicitly owner-selected. B2G-8.3 remains separately open; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Current checkpoint — Senior Session 450 (2026-12-10)
+
+Session 450 traced `consume_push_rate_limit` to `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql`. That migration is explicitly **VALIDATION PROJECT ONLY**; its RPC deletes rate-limit buckets with `window_started_at` older than 24 hours when invoked. This is not push-subscription or push-log retention and is not proof of production deployment. The inspected push-lifeline function calls this RPC but does not write/prune push_log; Step 530 contains no push logic; a complete repository/deployed writer/deleter inventory remains open. No live DB queried.
+
+Owner-supplied `edu.apexia@gmail.com` and owner-confirmed primary monitor remain recorded; mailbox test, backup monitor, response targets/escalation and secure fulfilment remain open. Privacy-policy disclosure unchanged; no public operational-channel claim. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 450 report. PR #30 OPEN/DRAFT/UNMERGED; B2G-8.3 separate/open; G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
