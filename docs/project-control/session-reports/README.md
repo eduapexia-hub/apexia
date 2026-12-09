@@ -1836,4 +1836,8 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 
 ## New report — 2026-12-09 (Session 385)
 
-| [SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md](SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md) | Sole Senior — B2G-8.6 exact-CI completion and qualified owner handoff | Final exact run 48237461428 PASS on 7b0470b; 62/62 explicit tests pass; static audit 2,024 HTML / 67 JS / 1 CSS / 0 missing references; documents metrics, admin-bundle warning, offline/privacy boundary and NOT RUN browser/manual qualifications. Ready for owner acceptance; not sealed. |
+| [SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md](SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md) | Sole Senior — B2G-8.6 exact-CI completion and qualified owner handoff | Final exact run 48237461428 PASS on 7b0470b; 62/62 explicit tests pass; static audit 2,024 HTML / 67 JS / 1 CSS / 0 missing references; documents metrics, admin-bundle warning, offline/privacy boundary and NOT RUN browser/manual qualifications. Ready for owner acceptance; not sealed. |## New report — 2026-12-09 (Session 409)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md](SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md) | Sole Senior — B2G-9.1 court recruitment authority and portal boundaries | Reopens official High Court LDA and PA/Stenographer notices plus City Civil Court Stenographer/Group-D notices. Distinguishes High Court establishment recruitment from City Civil Court Judgeship recruitment and Formflix from the City Civil Court application portal. Appends evidence to F07 rows #15–22; no canonical cycle/identity/relation changes. |
