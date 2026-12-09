@@ -62,8 +62,8 @@ function AdminStudio() {
       <div className="card-gold hero-glow p-7">
         <span className="text-5xl">🛠️</span>
         <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Apexia Admin Studio</h1>
-        <p className="mt-1 font-medium">{pinSet ? "Enter your owner PIN to open the control desk." : "First visit: create a convenience PIN for this browser. It is only a local UI lock, not a security boundary; authenticated owner access and server-side authorization protect privileged operations."}</p>
-        <label className="mt-5 block font-black text-[var(--color-cocoa)]">{pinSet ? "Owner PIN" : "Create PIN (4+ numbers)"}</label>
+        <p className="mt-1 font-medium">{pinSet ? "Enter your local convenience PIN to open the control desk." : "First visit: create a convenience PIN for this browser. It is only a local UI lock, not a security boundary; authenticated owner access and server-side authorization protect privileged operations."}</p>
+        <label className="mt-5 block font-black text-[var(--color-cocoa)]">{pinSet ? "Local convenience PIN" : "Create local PIN (4+ numbers)"}</label>
         <input value={pin} onChange={(e) => setPin(e.target.value)} type="password" inputMode="numeric" placeholder="••••" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 text-center text-xl font-black tracking-[.4em] outline-none" />
         {!pinSet && (<><label className="mt-3 block font-black text-[var(--color-cocoa)]">Type PIN again</label>
         <input value={pin2} onChange={(e) => setPin2(e.target.value)} type="password" inputMode="numeric" placeholder="••••" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 text-center text-xl font-black tracking-[.4em] outline-none" /></>)}
