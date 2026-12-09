@@ -1,3 +1,12 @@
+## Current execution checkpoint — Senior Session 388 (2026-12-09)
+
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS under D-B2G-030.
+- B2G-9.0 IN PROGRESS / INVENTORY PARTIAL on PR #27. Exact tree: 37 page entry files + one JSON route handler; committed sitemap 732 URLs / 688 Jobs URLs; search index 662 rows / 659 distinct URL strings / seven notice fragments.
+- Added 38-row source route inventory CSV. Full dynamic URL and sitemap reconciliation, all search target/duplicate review, component/storage consumer map, generated-page orphan map, test-owner assignment and full traceability remain open.
+- B2G-9.0 exit gate not met; B2G-9.1 remains gated. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current execution checkpoint — Senior Session 387 (2026-12-09)
 
 - B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030; exact Actions 48237461428 SUCCESS, 14/14 steps, 62/62 explicit tests. Qualifications and admin bundle warning retained.
