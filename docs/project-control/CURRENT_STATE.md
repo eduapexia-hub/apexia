@@ -1,3 +1,15 @@
+## Senior Session 387 — B2G-9.0 product surface inventory (2026-12-09)
+
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030. B2G-9.0 START AUTHORIZED.
+- B2G-9.0 is IN PROGRESS on `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on B2G-8.6 PR #26 branch. PR #27: https://github.com/eduapexia-hub/apexia/pull/27.
+- Initial read-only source map recorded in Session 387: home/Jobs hub/search/generated detail contracts; exams/tests/learning/practice/resources/syllabus; PWA/offline. Full 37-route/sitemap/consumer mapping, saved-state ownership and orphan inventory remain OPEN.
+- No application/canonical/generated data changes, Actions dispatch, DB/auth/secrets, production, deployment, cache enablement or billing.
+- Next: complete route-to-surface traceability matrix and list orphan/undocumented consumers. 9.1 remains gated until 9.0 exit review.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md.
+
+---
+
 ## Senior Session 386 — B2G-8.6 qualified seal; B2G-9.0 released (2026-12-09)
 
 - Owner decision D-B2G-030: **B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; **B2G-9.0 START AUTHORIZED**.
