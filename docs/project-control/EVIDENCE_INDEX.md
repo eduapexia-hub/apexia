@@ -2447,3 +2447,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PSC MVI (Non-Technical) Advt 17/2024: https://psc.wb.gov.in/Download?param1=An_20241227154903_Ind17-2024.pdf&param2=advertisement
 - PSC MVI (Technical) Advt 18/2024: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement
 - F07 edge #38 annotated; no canonical cycle binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md`.
+
+
+## B2G-9.1 Session 429–430 evidence addendum (2026-12-09)
+
+- Session 429 report: `docs/project-control/session-reports/SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md`; source-recovery matrix: `docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_HELD_ROW_OWNER_DECISION_PACKET_SESSION429_2026-12-09.md`.
+- Session 430 report: `docs/project-control/session-reports/SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md`.
+- Exact PR Actions run: [48267282430](https://github.com/eduapexia-hub/apexia/actions/runs/48267282430), SUCCESS; tested PR source revision `9af5298033739fd747d5eaca9ea9bc96f89e4732`, merge ref `de8174a1dcbcc1efae665313a800e5324c1329ce`.
+- Current branch HEAD `524d310dc349da1c8b9a035061283729aa43393c`; compare confirms only documentation changes after the tested source revision.
+- Seven notice PDF body/hash custody remains unverified; see `B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` and Session 420 report. No PDF bytes or SHA-256 values were obtained in Session 430.
