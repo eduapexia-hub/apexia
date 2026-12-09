@@ -24,8 +24,13 @@ export default function PushSetup() {
   const [status, setStatus] = useState("");
   const [heartbeatIssue, setHeartbeatIssue] = useState(false);
   const [heartbeatBusy, setHeartbeatBusy] = useState(false);
+  const [manageAvailable, setManageAvailable] = useState(false);
+  const [manageOpen, setManageOpen] = useState(false);
+  const [removeBusy, setRemoveBusy] = useState(false);
+  const [manageStatus, setManageStatus] = useState("");
   const heartbeatRef = useRef(false);
   const enableRef = useRef(false);
+  const removeRef = useRef(false);
 
   const retryHeartbeat = async () => {
     if (heartbeatRef.current) return;
@@ -57,6 +62,7 @@ export default function PushSetup() {
             const reg = await navigator.serviceWorker.ready;
             const sub = await reg.pushManager.getSubscription();
             if (!sub) return;
+            if (active) setManageAvailable(true);
             await postPush({ mode: "heartbeat", endpoint: sub.endpoint, subscription: sub.toJSON() });
             if (active) setHeartbeatIssue(false);
           } catch {
@@ -74,6 +80,35 @@ export default function PushSetup() {
     }
     return () => { active = false; if (timer) clearTimeout(timer); };
   }, []);
+
+  const removeSubscription = async () => {
+    if (removeRef.current) return;
+    removeRef.current = true;
+    setRemoveBusy(true);
+    setManageStatus("");
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const sub = await reg.pushManager.getSubscription();
+      if (!sub) {
+        setManageAvailable(false);
+        setManageStatus("No active browser subscription was found.");
+        return;
+      }
+      // Remove the server-side registry record first. If this fails, retain the
+      // browser subscription so the user can safely retry the same operation.
+      await postPush({ mode: "unsubscribe", endpoint: sub.endpoint, subscription: sub.toJSON() });
+      const browserRemoved = await sub.unsubscribe();
+      setManageAvailable(false);
+      setManageStatus(browserRemoved
+        ? "This browser's push subscription has been removed from Apexia and this browser."
+        : "Apexia's registry entry was removed. The browser reports that the subscription was already inactive.");
+    } catch {
+      setManageStatus("Apexia could not confirm removal. The browser subscription was kept where possible; please retry.");
+    } finally {
+      removeRef.current = false;
+      setRemoveBusy(false);
+    }
+  };
 
   const enable = async () => {
     if (enableRef.current) return;
@@ -123,6 +158,22 @@ export default function PushSetup() {
           <div className="mt-3 flex gap-2">
             <button type="button" onClick={retryHeartbeat} disabled={heartbeatBusy} className="btn-gold min-h-[44px] flex-1">{heartbeatBusy ? "Checking…" : "Retry alert check"}</button>
             <button type="button" onClick={() => setHeartbeatIssue(false)} className="btn-cream min-h-[44px]">Dismiss</button>
+          </div>
+        </div>
+      )}
+      {manageAvailable && !manageOpen && (
+        <button type="button" onClick={() => { setManageStatus(""); setManageOpen(true); }} className="fixed bottom-4 left-4 z-[9997] rounded-xl border border-[var(--color-gold)] bg-[#FFFDF5] px-4 py-3 text-sm font-bold text-[var(--color-cocoa)] shadow-lg">
+          Manage browser alerts
+        </button>
+      )}
+      {manageOpen && (
+        <div className="fixed bottom-4 left-4 z-[9998] max-w-[320px] rounded-2xl border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-xl" role="dialog" aria-label="Manage browser exam-alert registration">
+          <p className="font-black text-[var(--color-cocoa)]">Browser alert registration</p>
+          <p className="mt-1 text-sm">This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser's subscription at any time.</p>
+          {manageStatus && <p className="mt-3 text-sm font-semibold" role="status" aria-live="polite">{manageStatus}</p>}
+          <div className="mt-3 flex gap-2">
+            <button type="button" onClick={removeSubscription} disabled={removeBusy || !manageAvailable} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{removeBusy ? "Removing…" : "Remove browser"}</button>
+            <button type="button" onClick={() => setManageOpen(false)} className="btn-cream min-h-[44px] !px-3 !text-sm">Close</button>
           </div>
         </div>
       )}
