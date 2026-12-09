@@ -51,3 +51,7 @@ The current HRB site says `wbhealthprotal.org` is its only official website. No 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. The 9.0 qualified owner seal D-B2G-031 is untouched; B2-F G-11 remains deferred; M5 remains unaccepted; M6 remains ineligible.
 
 Next: continue exact first-party notice/cycle review for remaining F07 gaps and the medium/low-confidence legacy relation rows; recover official-hosted WEBCSC originals if accessible; preserve the HRB host boundary; then prepare an evidence-backed remediation proposal for owner review. No canonical changes without separate approval.
+
+## Acronym/domain boundary preserved
+
+A separate official recruitment page at `https://www.wbmsc.gov.in/recruitment-notice.php` identifies its owner as **West Bengal Medical Services Corporation Ltd.**, not the West Bengal Municipal Service Commission. This is an acronym collision, not evidence of a second municipal commission host. Keep `wbmsc.gov.in` separate from the municipal commission identity; the UDMA Order 127(Law) remains the statutory evidence for the Municipal Service Commission. This preserves the prior Session 414 domain-boundary finding.
