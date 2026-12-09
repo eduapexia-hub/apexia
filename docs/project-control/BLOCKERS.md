@@ -1,3 +1,15 @@
+## Session 445 — B2G-9.3 account-data lifecycle blockers
+
+- **F9.3-001 / P1:** IPAPI city/region collection and profile storage have no visible onboarding disclosure/choice; provider terms, purpose, retention/deletion and deployed behavior remain unverified. Owner disposition required before changing collection.
+- **F9.3-002 / P1:** plaintext localStorage PIN is only a UI convenience lock; server-side OwnerGate/RLS is the security boundary. Correct UI wording; do not change auth/RLS without separate approval.
+- **F9.3-003 / P1:** endpoint/key-matched unsubscribe exists in Edge Function, but PushSetup has no in-app remove action; subscription rows are not user-linked in inspected migration and no retention/account-deletion cleanup is evidenced. Define UX and retention before implementation.
+- **F9.3-004 / P1:** policy claims broad profile/progress sync and Dashboard/Settings export/delete; inspected code supports only limited onboarding profile upsert, and app route inventory has no Settings route/dashboard export/delete UI. Contact-based request workflow remains unverified.
+- **F9.3-005 / P1:** source copy remediated in Session 444; 17 assertions authored and source meta-check 17/17 PASS, but repository Node guard/TS/build/runtime NOT RUN.
+- **F9.3-006 / P2:** responsive, keyboard, screen-reader, contrast, 200% zoom, no-JS and device checks NOT RUN.
+- **F9.3-007 / P2:** deployed RLS, Edge Function configuration/version, live auth/logging and production security state UNVERIFIED.
+- Inventory: `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`; report Session 445. B2G-9.3 remains open.
+
+---
 ## Session 444 — F9.3-005 source-copy remediation
 
 - **F9.3-005:** PushSetup no longer promises “Never miss” or free live exam alerts. It now states that browser subscription registration is available but exam-alert delivery is disabled; success copy reports registration only. Five source assertions added to `scripts/assert-b2g92-truthfulness.mjs`. **Status: SOURCE COPY REMEDIATED / ASSERTIONS AUTHORED / NOT EXECUTED.** Exact-candidate Node/TS/build/browser/live push validation remains open. This is the narrowly qualified B2G-9.2 reopen permitted by Session 443; other D-B2G-035 scope remains preserved.
