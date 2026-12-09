@@ -1,3 +1,14 @@
+## Current execution checkpoint — Senior Session 423 (2026-12-09)
+
+- Official Co-operation Department Rules 104A–106 and 152 now provide first-party statutory support for the WEBCSC vs municipal-commission distinction; F07 #5 remains exact-cycle-unbound pending official advertisement originals and exact employer/post scope.
+- F07: 59 rows / 124 columns; 37 exact-cycle/notice-unbound. No cycle IDs.
+- 525-edge semantic triage now has a separate 525-row proposal-only remediation register: 53 alias duplicate, 36 contradiction/scope, 10 eligibility-type, six unsupported PSC-SAE, five conflicting route, 95 lexical-only and 320 scoped source-review rows. No proposal applied.
+- Deterministic GitHub Actions source/audit integrity gate passes on exact candidate `bb2b562970a8e106c682e71c064c4c54dbe2f5ca` (push run 48257054400; PR run 48257067941). Not a source-truth or application runtime test.
+- Seven notice-vacancy metadata rows pass; PDF body/hash verification remains open. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Next: source-level review of the 37 F07 gaps and 147 LOW-confidence semantic rows; recover original notices/PDF bodies; obtain owner approval before any canonical alias/relation/cycle changes.
+
+---
+
 ## Current execution checkpoint — Senior Session 422 (2026-12-09)
 
 - F07 #5: official UDMA Order 127(Law) defines WBMSC remit for ULB/Development Authority/UDMA establishments; issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative bank/society recruitment. MSCWB association is contradicted for the co-operative family; copies remain third-party-hosted, no cycle IDs.
