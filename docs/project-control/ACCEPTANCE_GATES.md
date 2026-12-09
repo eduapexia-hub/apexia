@@ -1,3 +1,25 @@
+## Senior Session 391 — B2G-9.0 inventory/traceability technical exit (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Jobs sitemap route denominator | PASS — EXACT SOURCE/TREE SET | 688 Jobs sitemap URLs exactly match 688 committed generated Jobs HTML targets; zero missing/orphan targets. |
+| App sitemap route denominator | PASS — ALLOWLIST | 44 non-Jobs sitemap URLs exactly match 44 `app_sitemap_allowlist.json` entries; zero missing/extras. |
+| Sitemap uniqueness | PASS | 732 URLs; zero duplicate strings. |
+| Search-index target existence | PASS — SOURCE/TREE | 662 rows / 659 distinct URLs; zero missing targets. Four register records intentionally share one route; seven notice fragments target notices index. |
+| App route source inventory | PASS — INVENTORY | 37 page files + one JSON route handler; all mapped to route/data/source contract and Senior test owner. Per-path Next export artifact not retained; exact prior CI aggregate 2,024 HTML is not individual path proof. |
+| Life Engine route boundary | PASS — INTENTIONAL EXCLUSION | 38 generated Life pages, excluded from Jobs sitemap by `feeds.mjs`; separate M3 ownership/tests. |
+| Shared component consumers | PASS — SOURCE MAP | 40/40 components assigned direct/nested consumers, contracts and test owners; no confirmed orphan component. Runtime lazy-load behavior not tested. |
+| Client state/persistence | PASS — INVENTORY | 22 surfaces mapped across local/session/browser-managed/remote state, read/write/reset evidence and assigned test owner. Privacy/retention review remains open. |
+| Findings/orphan dispositions | PASS — REGISTERED | 16 findings; deliberate /desk shortcut, LearnJourney endpoint consumer, Life exclusion, search semantics and later QA findings retained. |
+| Test-owner assignment | PASS — OWNER ASSIGNED | Senior B2G-9.4 assigned to all routes/components/state surfaces. Test implementation is downstream; no 9.0 tests were run. |
+| Browser/HTTP/device/accessibility/security runtime | NOT RUN — QUALIFICATION | No live external/runtime test or Actions dispatch in Session 391. |
+
+**B2G-9.0 disposition: TECHNICAL INVENTORY GATE COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE.** This is not an owner seal. B2G-9.1 remains gated pending owner disposition. B2G-8 overall remains NOT SEALED; M5 NOT ACCEPTED; B2-F G-11 DEFERRED; M6 ineligible.
+
+Report: `session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md`.
+
+---
+
 ## D-B2G-030 — B2G-8.6 qualified owner seal / B2G-9.0 entry (2026-12-09)
 
 - **B2G-8.6:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Evidence: exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static export 2,024 HTML / 67 JS / 1 CSS / 0 missing local refs.
