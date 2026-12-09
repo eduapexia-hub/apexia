@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 399)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-399-senior-B2G9-1-WBBPE-and-WBHRB-domain-and-cycle-recheck.md](SESSION-2026-12-09-399-senior-B2G9-1-WBBPE-and-WBHRB-domain-and-cycle-recheck.md) | Sole Senior — B2G-9.1 WBBPE and WBHRB domain and cycle recheck | Reverified WBBPE's official domain migration and Primary TET cycle evidence, plus WBHRB current host/mandate and distinct ad archive. Four domain/authority edges annotated; unresolved historical aliases preserved. |
+
 ## New report — 2026-12-09 (Session 398)
 
 | Report | Agent / task | Summary |
