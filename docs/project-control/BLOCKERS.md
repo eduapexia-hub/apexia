@@ -10,7 +10,7 @@
 - **Independent review:** owner-performed second review is not an external independent senior review.
 - **Residual semantic/source gaps:** MVI detailed 2024 scheme/confirmed occurrence; Miscellaneous Services post-specific employer/appointing authority; WBHRB host provenance; WBMSC original binary advertisements and post-specific appointment mappings.
 
-Session 434 source capture: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (6 rows / 17 columns). Exact-head CI for the new source register is pending; no test pass is claimed yet.
+Session 434 source capture: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (6 rows / 17 columns). Exact-head CI for source-register candidate `7848f824276ec4548c8ef3ae3ead074dbb039588` passed: push 48353732766 and PR 48353746532 SUCCESS; B2G-1 24 checks/6 warnings/0 failures; B2G-9.1 validator PASS; Jobs build 688 pages/732 sitemap URLs. Later commits are documentation-only.
 
 ---
 
