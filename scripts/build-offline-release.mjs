@@ -58,8 +58,8 @@ export function buildOfflineManifest({ outDir, buildId = "local", now = new Date
     if (!file.relative.endsWith(".html")) continue;
     const rel = file.relative;
     const segments = rel.slice("learn/".length).split("/");
-    if (segments.length < 2 || segments.length > 4 || segments.some((part) => part === "index.html" || part.startsWith("_"))) continue;
-    const kind = segments.length === 2 ? "subject-page" : segments.length === 3 ? "topic-page" : "lesson-page";
+    if (segments.length < 1 || segments.length > 3 || segments.some((part) => part === "index.html" || part.startsWith("_"))) continue;
+    const kind = segments.length === 1 ? "subject-page" : segments.length === 2 ? "topic-page" : "lesson-page";
     add(addFile(outDir, rel, kind, { path: "/" + rel.slice(0, -5), freshMs: 7 * DAY, staleMs: 30 * DAY }));
   }
 
