@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 423)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md](SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md) | Sole Senior — B2G-9.1 co-operative rules and reconciliation integrity | Reverified official Co-operation Department Rules 104A–106/152; appended F07 #5 evidence; added a 525-row proposal-only remediation register and exact-snapshot CI validator. Push and PR Actions passed at exact head. 37 F07 gaps, 147 LOW-confidence rows, 95 lexical-only matches, seven PDF-body/hash checks and canonical approval remain open. B2G-9.1 NOT SEALED. |
+
+---
+
 ## New report — 2026-12-09 (Session 422)
 
 | Report | Agent / task | Summary |
