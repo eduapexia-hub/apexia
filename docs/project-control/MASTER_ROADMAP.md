@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 419 (2026-12-09)
+
+- B2G-9.1 remains read-only reconciliation. Official UDMA Development Authority Rules 2019 support WBMSC direct recruitment for Development Authority SAE Civil/Electrical/Mechanical roles; MKDA Advt. 17/2025 remains a third-party-hosted candidate copy and must not be promoted as first-party verified.
+- PSC JE Advt. 09/2022 is not SAE; F07 #48 remains unresolved and cycle-unbound.
+- 525 legacy authority-post/exam-post pairs (380 + 145) now have row-level structural dispositions: unique pairs, all endpoints resolve. Semantic/cycle scope is still unreviewed.
+- F07 crosswalk is 59 rows / 116 columns; #37/#48 annotated, 57 not reverified, 37 exact-cycle/notice-unbound unchanged. No canonical IDs or relations.
+- Next: official WBMSC source recovery, remaining F07 exact-cycle gaps, semantic review of 525 legacy pairs, then seven notice-vacancy lineage checks.
+
+---
+
 ## Current execution checkpoint — Senior Session 407 (2026-12-09)
 
 - PSC Fire Operator edge #7 now has exact 2018 Advt. 15/2018 evidence. PSC's 2021 recommendation, 2023 court-compliance merit/objection and 2024 non-joining vacancy recommendations are later lifecycle actions against the same advertisement, not independent recruitment cycles.
