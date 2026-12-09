@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 394)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-394-senior-B2G9-1-exam-authority-59-edge-reconciliation-baseline.md](SESSION-2026-12-09-394-senior-B2G9-1-exam-authority-59-edge-reconciliation-baseline.md) | Sole Senior — B2G-9.1 exam-authority 59-edge reconciliation baseline | Exact composite-key join between the public exam_authority array and prior F07 ledger: 59/59 keys and 59/59 legacy role values match. Prior dispositions preserved; 37 remain unbound to exact cycle/notice. Structural crosswalk only; no new primary-source verification or canonical changes. |
+
 ## New report — 2026-12-09 (Session 393)
 
 | Report | Agent / task | Summary |
