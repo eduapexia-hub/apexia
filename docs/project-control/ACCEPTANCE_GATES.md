@@ -1,3 +1,18 @@
+## Senior Session 445 — B2G-9.3 acceptance gate update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Local vs account data inventory | PARTIAL / SOURCE-MAPPED | Local profile/follows/study days/test history/mistakes/lesson progress vs limited onboarding profile upsert; sync of local study data not evidenced. |
+| IP-derived location | P1 OPEN / OWNER DECISION REQUIRED | IPAPI city/region fetched and stored on signed-in onboarding; no visible choice/disclosure; provider/retention/deployed state unverified. |
+| Admin PIN boundary | P1 OPEN / COPY REMEDIATION PROPOSED | Plaintext localStorage UI lock only; OwnerGate separately checks owner role. No auth/RLS changes. |
+| Push subscription lifecycle | P1 OPEN | Server unsubscribe exists; UI removal absent; user linkage and retention/account-delete cleanup not evidenced. |
+| Privacy policy sync/export/delete | P1 OPEN / SOURCE MISMATCH | No Settings route or dashboard export/delete UI; limited profile sync only; contact workflow not verified. |
+| Push alert truthfulness | SOURCE COPY REMEDIATED / ASSERTIONS AUTHORED / NOT RUN | Session 444 exact-source meta-check 17/17; repository Node guard/TS/build/runtime NOT RUN. |
+| Responsive/accessibility/device | NOT RUN | 320/360/390px, keyboard, screen-reader, contrast, 200% zoom, no-JS and device checks outstanding. |
+| Deployed security/runtime | UNVERIFIED | No live RLS/function/auth/runtime inspection. |
+| B2G-9.3 overall | IN PROGRESS / NOT ACCEPTED / NOT SEALED | P1 findings need remediation or owner disposition; exact-candidate and manual validation remain. |
+
+---
 ## Session 444 — push-delivery copy correction
 
 | Gate | Status | Evidence / next action |
