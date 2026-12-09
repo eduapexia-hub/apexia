@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 422)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-422-senior-B2G9-1-cooperative-commission-and-health-board-scope.md](SESSION-2026-12-09-422-senior-B2G9-1-cooperative-commission-and-health-board-scope.md) | Sole Senior — B2G-9.1 co-operative commission and health-board scope | Strengthened F07 #5 contradiction: UDMA confirms WBMSC remit is ULB/Development Authority, while issuer-authored WEBCSC notices identify co-operative bank/society recruitment. Reverified current HRB official host and six post families; legacy hrb.wb.gov.in alias and wbhrb.in remain unresolved. F07 remains 37 exact-cycle-unbound. |
+
 ## New report — 2026-12-09 (Session 421)
 
 | Report | Agent / task | Summary |
