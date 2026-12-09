@@ -2032,3 +2032,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md](SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md) | Sole Senior — B2G-9.1 latest branch and owner-decision handover | Reconciles latest branch head against tested source revision; confirms documentation-only descendants, exact successful push/PR CI, 27 cycles/27 roles/2 aliases, exact legacy parity, 16 cycle-bound / 3 contradicted / 6 source-ready held / 12 evidence-open, plus #41 outside denominator. Seven held rows and independent review remain pending; B2G-9.1 not sealed. |
 | [SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md](SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md) | Sole Senior — owner-approved qualified B2G-9.1 seal and B2G-8.3 continuation | Records explicit owner exception to external independent review (not falsely claimed as external review), qualified B2G-9.1 seal, exact successful CI, held/evidence gaps, next B2G-9.2 truthfulness audit and separate 8.3 remaining gates. |
+
+## New report — 2026-12-10 (Session 441)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md](SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md) | Sole Senior — B2G-9.2 truthfulness audit continuation and source guard repair | Found/fixed remaining exam-hall-equivalence copy, malformed literal `\\n` in script/package JSON, and missing tests-page assertions; 12 assertion source guard registered. Exact source checks and package JSON validation pass; full Node/build/CI not run. B2G-9.2 remains IN PROGRESS / NOT SEALED. |
