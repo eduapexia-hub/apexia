@@ -8,7 +8,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md](SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md) | Sole Senior — B2G-9.1 notice-vacancy lineage reconciliation | All seven existing notice-vacancy links resolve by notice_key and vacancy_slug; title, URL, date and memo match. A reused Purulia CMOH slug is disambiguated by two distinct notice keys. Four notice-kind/vacancy-kind taxonomy mismatches remain flagged. |
+| [SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md](SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md) | Sole Senior — B2G-9.1 notice-vacancy lineage reconciliation | All seven existing notice-vacancy links resolve by notice_key and vacancy_slug; title, URL, date and memo match. A reused Purulia CMOH slug is disambiguated by two distinct notice keys. Four recruitment notices map to application-window vacancy records by the build contract; no taxonomy blocker remains. |
 
 ## New report — 2026-12-09 (Session 419)
 
