@@ -1,3 +1,14 @@
+## Session 380 — B2G-8.5 qualified seal evidence (2026-12-09)
+
+- **Exact source/test candidate:** `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
+- **GitHub Actions:** [Run 48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) — terminal SUCCESS; 10/10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS.
+- **Branch preview:** Cloudflare PR comment reports successful preview for commit `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`; preview-only, not production or device/browser validation.
+- **Source-to-preview comparison:** `fc3ebf9` to `6ea9fb0`, 20 commits ahead; changed-file list contains only project-control/report documentation. No application/test/workflow delta after exact tested source/test SHA.
+- **Residual evidence gaps:** physical Android/browser installability/standalone launch; rendered layout/reflow/zoom/safe-area; keyboard/focus and screen readers; computed contrast; offline/API retry; storage; service-worker lifecycle; push/deep links; no-JS routes — all NOT RUN.
+- **Disposition:** D-B2G-029 owner-approved qualified seal; Session 380 report. PR #25 remains open/draft/unmerged.
+
+---
+
 ## Session 372 final exact-head evidence
 
 - [Actions run 48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`.
