@@ -2717,3 +2717,11 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - B2G-9.1 is not yet accepted. Next: row-level reconciliation of 59 exam_authority edges against F07 ledger and primary-source cycle evidence; keep legacy relations distinct; no unsupported identity merges or inferred vacancy-post/authority-role edges.
 - PR #27 remains OPEN/DRAFT/UNMERGED. PR #28 is OPEN/DRAFT/UNMERGED. No merge, deployment, Actions run, DB write, schema change or billing action.
 - B2G-8.6 remains SEALED WITH QUALIFICATIONS; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Current verified checkpoint — Senior Session 409 (2026-12-09)
+
+- **B2G-9.0 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031). B2G-9.1 remains IN PROGRESS / NOT ACCEPTED** on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 OPEN / DRAFT / UNMERGED.
+- Session 409 re-opened first-party Calcutta High Court Appellate Side 2024 LDA and PA/Stenographer notices, and City Civil Court Employment Notification 01-2024 plus its follow-up. It confirms that High Court establishment recruitment is distinct from City Civil Court Judgeship recruitment; a High Court-hosted district notice does not make the High Court the recruiting authority. Formflix is supported only for the exact High Court LDA notice; City Civil Court names its own application portal.
+- F07 ledger now has 59 rows / 76 columns. Session 409 appended four evidence fields and annotated #15–22; 51 rows not reverified in this session. Existing cycle-binding states and IDs were preserved; no canonical IDs/relations were created. Exact-cycle-unbound denominator remains unchanged.
+- Next: continue remaining F07 edge review; then reconcile 380 authority-post and 145 exam-post relations, inspect notice-vacancy lineage, and prepare deterministic integrity assertions and consolidated exit evidence. Do not infer vacancy-post edges or authority roles.
+- No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
