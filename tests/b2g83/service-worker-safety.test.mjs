@@ -115,9 +115,10 @@ test("notification click keeps the supplied deep link", async () => {
   assert.deepEqual(openedWindows, ["/daily"]);
 });
 
-test("offline notice limits claims and exposes last-checked saved-content state", async () => {
+test("offline notice limits claims to previously saved integrity-checked content", async () => {
   const source = await readFile(pwaSetupUrl, "utf8");
-  assert.match(source, /Saved public pages, lessons and seed mocks may be available on this device/);
+  assert.match(source, /Previously saved, integrity-checked public pages, lessons and seed mocks may be available on this device/);
+  assert.match(source, /live services and unsaved content need a connection/);
   assert.match(source, /Stale saved content/);
   assert.match(source, /Last checked/);
   assert.doesNotMatch(source, /all pages work offline/i);
