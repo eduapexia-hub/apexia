@@ -2794,3 +2794,12 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - PR #25 OPEN/DRAFT/UNMERGED latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. App change `0a868c984ccf29607fd8c74ee12b82e295d06239`, test follow-up `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
 - Run 48231321251 for earlier test SHA dffc36bab1f71d913bfae869a93b2036da72b440 remains PENDING/empty jobs. No exact latest-head workflow run surfaced. New app/test source gate NOT VERIFIED.
 - Browser/device/manual installability, reflow/zoom, keyboard/screen-reader, contrast, network, storage, service worker, push/deep-link and no-JS remain NOT RUN. No merge/deploy. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.
+
+## Senior Session 392 — B2G-9.0 owner-qualified seal and B2G-9.1 release (2026-12-09)
+
+- Owner explicitly approved qualified B2G-9.0 sealing and sequential continuation. Decision recorded as D-B2G-031.
+- Verified PR #27 OPEN/DRAFT/UNMERGED at observed head `000f3a016f0599a5679066a8db2981ac8405cf63`; its base is PR #26 branch. PR #26 remains OPEN/DRAFT/UNMERGED. Default branch is `main`; historical `jobs/m5-primary-recovery` branch exists. No merge or production deployment performed.
+- Session 391 report and six evidence CSVs exist. Accepted inventory: 732 sitemap URLs; 688 Jobs generated routes and 44 app allowlist URLs exact-set reconciled; zero sitemap duplicates; 662 search rows / 659 distinct URLs / zero missing targets; 38 app source entries; 38 Life Engine routes; 40 components; 22 state surfaces; 16 findings. Every surface assigned Senior B2G-9.4 test owner.
+- Qualifications retained: no per-path Next export artifact; no 9.0 tests; no browser/HTTP/device/accessibility/privacy/security runtime checks; TestPlayer autosave copy; onboarding IP lookup; admin PIN boundary; push lifecycle; independent review unavailable.
+- B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. B2G-9.1 released as next sequential workstream. No application/data/DB/auth/RLS/secrets/Actions/deployment/billing/merge action.
+- See `session-reports/SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md`.
