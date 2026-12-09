@@ -217,6 +217,8 @@ function bankManifestMatches(value, entry, bank) {
       value.total !== bank.total || !Array.isArray(value.subjects) ||
       value.subjects.length !== bank.subjects.length ||
       value.sampler?.file !== bank.sampler.file || value.sampler?.count !== bank.sampler.count) return false;
+  const countTotal = bank.subjects.reduce((sum, item) => sum + item.count, 0);
+  if (countTotal !== bank.total) return false;
   return bank.subjects.every((expected) => {
     const found = value.subjects.find((item) => item.name === expected.name);
     return found && found.file === expected.file && found.count === expected.count;
@@ -268,7 +270,7 @@ async function storeValidated(request, response, manifest, entry, checkedAt = Da
     return false;
   }
 }
-async function readValidated(request, manifest, entry) {
+async function readValidated(request, manifest, entry, bank = null) {
   const cache = await caches.open(cacheName(manifest.buildId));
   const response = await cache.match(request);
   if (!response) return null;
@@ -279,7 +281,7 @@ async function readValidated(request, manifest, entry) {
     await deleteMeta(resourceMetaKey(manifest.buildId, entry.path));
     return null;
   }
-  const measured = await validateResponse(response, entry, request.url);
+  const measured = await validateResponse(response, bank ? { ...entry, __bank: bank } : entry, request.url);
   if (!measured) {
     await cache.delete(request);
     await deleteMeta(resourceMetaKey(manifest.buildId, entry.path));
@@ -348,7 +350,7 @@ async function getBankManifest(manifest) {
   const entry = manifest.resources.find((item) => item.kind === "bank-manifest");
   if (!entry) return null;
   const request = new Request(absolute(entry.path), { method: "GET", credentials: "omit" });
-  const saved = await readValidated(request, manifest, entry);
+  const saved = await readValidated(request, manifest, entry, manifest.bank);
   const now = Date.now();
   if (saved && now >= saved.marker.checkedAt && now - saved.marker.checkedAt < entry.freshMs) {
     try { return await saved.response.clone().json(); } catch { return null; }
@@ -382,7 +384,7 @@ async function handleBankResource(request, manifest, entry) {
     if (bankManifest.sampler?.file !== entry.path.split("/").pop() ||
         bankManifest.sampler?.count !== entry.count) return fetch(request);
   }
-  const saved = await readValidated(request, manifest, entry);
+  const saved = await readValidated(request, manifest, entry, entry.kind === "bank-manifest" ? manifest.bank : null);
   if (saved) return saved.response;
   try {
     const response = await fetch(request);
@@ -401,7 +403,7 @@ async function handleBankResource(request, manifest, entry) {
 
 async function handleFetch(event) {
   const request = event.request;
-  if (request.method !== "GET") return fetch(request);
+  if (request.method !== "GET" || request.headers.has("authorization")) return fetch(request);
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || url.search || url.hash || url.username || url.password) return fetch(request);
   const manifests = await getReleaseManifests();
