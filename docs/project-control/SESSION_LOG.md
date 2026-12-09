@@ -1,3 +1,14 @@
+## Senior Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
+
+- Start SHA `a6f993265bef58f46ee06342ca149315e5080185`; branch `senior/b2g90-product-surface-inventory-2026-12-09`; PR #27 OPEN/DRAFT/UNMERGED.
+- Read complete ApexJobMasterGPT.md, archive README/latest Sessions 386–390, current project-control records and B2G-7-to-9 blueprint.
+- Added six artifacts: 732-row sitemap route traceability; 38-row app source/test-owner matrix; 38-row Life Engine non-sitemap route inventory; 40-row component consumer matrix; 22-row persistence/state inventory; 16-row findings/orphan disposition register.
+- Verified 688 Jobs sitemap URLs exactly match committed generated Jobs HTML routes; 44 non-Jobs URLs exactly match app allowlist; 732 URLs, zero duplicates; 662 search rows/659 distinct URLs/zero missing targets. All route/component/state surfaces assigned Senior B2G-9.4 test owners.
+- B2G-9.0 technical inventory gate COMPLETE WITH QUALIFICATIONS / READY FOR OWNER ACCEPTANCE; 9.1 gated. No 9.0 tests, runtime, browser, HTTP or Actions run; no code/data/DB/auth/deploy/billing changes. No junior tasks or independent review.
+- Report: session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md.
+
+---
+
 ## Senior Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
 
 - Added 12-row client state/persistence inventory. Profile, follows, study days, lesson progress, mistake notebook and test history are device-local; onboarding may sync profile if signed in; language and push dismissal local; PushManager remote registration; LiveBoard uses short-lived sessionStorage snapshot.
