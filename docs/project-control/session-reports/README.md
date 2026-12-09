@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 436)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md](SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md) | Sole Senior — B2G-8.3 offline-cache implementation | Owner-authorized signed offline-cache implementation; fail-closed bank/sampler integrity hardening; push and PR CI both pass (17 integration, 7 worker safety, 28 8.4 network UX, 16 AdminEditors, 10 8.5 source regressions). Production signing, device, storage and release-wide atomicity gates remain open; 8.3 not sealed. |
+
 ## New report — 2026-12-09 (Session 435)
 
 | Report | Agent / task | Summary |
