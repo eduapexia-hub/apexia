@@ -1,0 +1,146 @@
+#!/usr/bin/env node
+// B2G-9.1 deterministic, read-only reconciliation evidence integrity gate.
+// This validates exact source snapshots and audit crosswalk integrity only.
+// It does NOT prove source truth, cycle correctness, semantic acceptance,
+// PDF-body authenticity, runtime behaviour, or authorize canonical mutations.
+import fs from "node:fs";
+import path from "node:path";
+import { createHash } from "node:crypto";
+
+const root = process.cwd();
+const read = (p) => fs.readFileSync(path.join(root, p));
+const json = (p) => JSON.parse(read(p).toString("utf8"));
+const sha1Blob = (buffer) => createHash("sha1")
+  .update(Buffer.concat([Buffer.from(`blob ${buffer.length}\0`), buffer]))
+  .digest("hex");
+const fail = (message) => { throw new Error(`B2G-9.1 reconciliation FAIL: ${message}`); };
+const assert = (condition, message) => { if (!condition) fail(message); };
+
+function parseCsv(input, name) {
+  const text = input.toString("utf8");
+  const rows = [];
+  let row = [], value = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"' && text[i + 1] === '"') { value += '"'; i++; }
+      else if (ch === '"') quoted = false;
+      else value += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ",") { row.push(value); value = ""; }
+    else if (ch === "\n") { row.push(value); rows.push(row); row = []; value = ""; }
+    else if (ch !== "\r") value += ch;
+  }
+  if (quoted) fail(`${name}: unterminated quoted CSV field`);
+  if (row.length || value) { row.push(value); rows.push(row); }
+  assert(rows.length >= 2, `${name}: header/data rows missing`);
+  const width = rows[0].length;
+  assert(width > 0, `${name}: empty header`);
+  rows.forEach((r, i) => assert(r.length === width, `${name}: row ${i + 1} has ${r.length} columns, expected ${width}`));
+  const headers = rows[0];
+  assert(new Set(headers).size === headers.length, `${name}: duplicate header`);
+  return { headers, records: rows.slice(1).map((r) => Object.fromEntries(headers.map((h, i) => [h, r[i]]))) };
+}
+const csv = (p) => parseCsv(read(p), p);
+const unique = (items) => new Set(items).size === items.length;
+const pair = (a, b) => `${a}| ${b}`.replace("| ", "|");
+
+const sourceFiles = {
+  authorities: ["public/data/jobs/authorities.json", "49b08381ec2af26409e2248296d0fb37b857dda2"],
+  posts: ["public/data/jobs/posts.json", "bd99acaf4fae5c03b448df3c0c6951c5c90119df"],
+  exams: ["public/data/jobs/exams.json", "5bf9c33877578fe0a68d1574d2ffad488296071b"],
+  relations: ["public/data/jobs/relations.json", "15126f62c5949d16818bf230d8bd8d9212abd0c1"],
+  notices: ["public/data/jobs/notices.json", "406ce92b9b746565e20d445059361c0389318651"],
+};
+const observed = {};
+for (const [key, [file, expected]] of Object.entries(sourceFiles)) {
+  const actual = sha1Blob(read(file));
+  assert(actual === expected, `${file}: Git blob SHA mismatch (${actual})`);
+  observed[key] = actual;
+}
+const authorities = json(sourceFiles.authorities[0]);
+const posts = json(sourceFiles.posts[0]);
+const exams = json(sourceFiles.exams[0]);
+const relations = json(sourceFiles.relations[0]);
+const notices = json(sourceFiles.notices[0]);
+assert(authorities.length === 268 && unique(authorities.map((x) => x.slug)), "authority population must be 268 unique slugs");
+assert(posts.length === 348 && unique(posts.map((x) => x.slug)), "post population must be 348 unique slugs");
+assert(exams.length === 35 && unique(exams.map((x) => x.slug)), "exam-family population must be 35 unique slugs");
+assert(notices.length === 7, "notice population must be 7");
+assert(relations.authority_post.length === 380, "authority_post denominator must be 380");
+assert(relations.exam_post.length === 145, "exam_post denominator must be 145");
+assert(relations.exam_authority.length === 59, "exam_authority denominator must be 59");
+assert(relations.exam_cycles.length === 0 && relations.exam_cycle_authority.length === 0, "no unapproved exam cycle rows may appear");
+assert(relations.vacancy_post.length === 0, "vacancy_post must remain empty; no inferred joins");
+assert(relations.notice_vacancy.length === 7, "notice_vacancy denominator must be 7");
+
+const authoritySet = new Set(authorities.map((x) => x.slug));
+const examSet = new Set(exams.map((x) => x.slug));
+const postSet = new Set(posts.map((x) => x.slug));
+for (const [name, rows, sources] of [
+  ["authority_post", relations.authority_post, authoritySet],
+  ["exam_post", relations.exam_post, examSet],
+]) {
+  const sourceKey = name === "authority_post" ? "authority_slug" : "exam_slug";
+  const pairs = rows.map((x) => pair(x[sourceKey], x.post_slug));
+  assert(unique(pairs), `${name}: duplicate source/post pair`);
+  rows.forEach((x, i) => {
+    assert(sources.has(x[sourceKey]), `${name}[${i}]: unresolved source ${x[sourceKey]}`);
+    assert(postSet.has(x.post_slug), `${name}[${i}]: unresolved post ${x.post_slug}`);
+  });
+}
+
+const structural = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv");
+assert(structural.records.length === 525 && structural.headers.length === 13, "structural audit must be 525 rows / 13 columns");
+for (const r of structural.records) {
+  const rows = r.relation_type === "authority_post" ? relations.authority_post : relations.exam_post;
+  const i = Number(r.row_index_zero_based);
+  const sourceKey = r.relation_type === "authority_post" ? "authority_slug" : "exam_slug";
+  assert(Number.isInteger(i) && rows[i], `structural audit row index invalid: ${r.relation_type}/${r.row_index_zero_based}`);
+  assert(rows[i][sourceKey] === r.source_slug && rows[i].post_slug === r.post_slug, `structural audit source mismatch at ${r.relation_type}/${i}`);
+  assert(r.source_endpoint_status === "BOTH_ENDPOINTS_RESOLVE" && r.duplicate_pair_status === "UNIQUE_PAIR", `structural audit non-pass disposition at ${r.relation_type}/${i}`);
+}
+assert(structural.records.filter((x) => x.relation_type === "authority_post").length === 380, "structural authority_post denominator mismatch");
+assert(structural.records.filter((x) => x.relation_type === "exam_post").length === 145, "structural exam_post denominator mismatch");
+
+const semantic = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv");
+assert(semantic.records.length === 525 && semantic.headers.length === 20, "semantic audit must be 525 rows / 20 columns");
+const semanticKeys = semantic.records.map((x) => `${x.relation_type}|${x.row_index_zero_based}`);
+assert(unique(semanticKeys), "semantic audit has duplicate relation/index keys");
+for (const r of semantic.records) {
+  const rows = r.relation_type === "authority_post" ? relations.authority_post : relations.exam_post;
+  const i = Number(r.row_index_zero_based);
+  const sourceKey = r.relation_type === "authority_post" ? "authority_slug" : "exam_slug";
+  assert(rows[i] && rows[i][sourceKey] === r.source_slug && rows[i].post_slug === r.target_slug, `semantic audit source mismatch at ${r.relation_type}/${i}`);
+}
+
+const f07 = csv("docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv");
+assert(f07.records.length === 59 && f07.headers.length === 124, "F07 crosswalk must be 59 rows / 124 columns");
+assert(unique(f07.records.map((x) => x.ledger_edge_no)), "F07 edge numbers must be unique");
+const canonicalEdges = new Map(relations.exam_authority.map((x) => [`${x.exam_slug}|${x.authority_slug}`, x.role]));
+assert(f07.records.length === canonicalEdges.size, "F07/canonical exam_authority cardinality mismatch");
+for (const r of f07.records) {
+  const key = `${r.exam_slug}|${r.authority_slug}`;
+  assert(canonicalEdges.has(key), `F07 edge missing from canonical export: ${key}`);
+  assert(canonicalEdges.get(key) === r.current_public_role, `F07 role mismatch: ${key}`);
+}
+const unbound = f07.records.filter((x) => x.cycle_binding_status === "UNBOUND_TO_EXACT_CYCLE_OR_NOTICE").length;
+assert(unbound === 37, `F07 exact-cycle/notice-unbound denominator changed unexpectedly: ${unbound}`);
+
+const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
+assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
+assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
+for (const r of lineage.records) {
+  for (const field of ["key_slug_vacancy_exists", "title_exact", "source_url_exact", "start_date_exact", "memo_exact"]) {
+    assert(r[field] === "PASS", `notice-vacancy lineage ${r.notice_key}: ${field} is not PASS`);
+  }
+}
+console.log(JSON.stringify({
+  result: "PASS",
+  scope: "read-only repository snapshot and audit-artifact integrity; not semantic source acceptance",
+  sourceBlobShas: observed,
+  populations: { authorities: 268, exams: 35, posts: 348 },
+  legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
+  cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping", f07: "59/59 exact keys and roles; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
+}, null, 2));
