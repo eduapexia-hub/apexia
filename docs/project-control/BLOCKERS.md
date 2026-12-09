@@ -1,3 +1,12 @@
+## Session 384 addendum — B2G-8.3 stale assertion
+
+- Run 48237067468 passed build, route/bank, bundle, audit fixture and full static artifact audit (2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing references).
+- Workflow stopped at B2G-8.3 suite: 5/6 pass; one test still expected old PwaSetup offline notice wording. Runtime copy is truthful and no longer uses that old string. Test updated to current copy in commit 7b0470b.
+- Network UX, AdminEditors and installability suites were skipped, not passed. Await exact rerun.
+- Performance warning: admin JS chunk 1,911,989 raw / 773,993 gzip; admin.html referenced estimate 1,021,796 gzip. Bundle gate passed; no browser CWV measured.
+
+---
+
 ## Senior Session 384 — B2G-8.6 blocker update (2026-12-09)
 
 - Current exact run 48237067468, candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`: build IN_PROGRESS after setup/npm ci/TypeScript PASS; audit and inherited suites pending.
