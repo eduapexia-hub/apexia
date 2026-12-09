@@ -1,41 +1,13 @@
 ## Senior Session 425 — final proposal and exact-head validation (2026-12-09)
 
+- Read ApexJobMasterGPT.md v2.0 from Library, session archive README, latest reports and relevant project-control records; verified D-B2G-031 and B2G-7.3/B2G-1 F07 contract boundaries.
+- JUNIOR_TASKS: J-SOURCE-003 is READY but has no junior assignee. No junior task was started or accepted in this session.
 - Review/disposition coverage: 147/147 LOW-confidence and 95/95 lexical-only exam-post rows. Partial/unresolved source cases remain.
 - Semantic ledger 525x28; Session 424/425 review counts 86/61. F07 59x132; 41 unique rows annotated; 37 exact-cycle/notice gaps remain.
 - Added 37x12 exact-cycle gap candidate ledger and 59x15 canonical role/authority proposal register. All role proposals PROPOSED_NOT_APPLIED; no canonical mutation.
-- Reviewed B2G-7.3, B2G-1 F07 and B2G-7-to-9 blueprint; separate owner approval is required before canonical role/identity/cycle/edge changes.
-- Final exact-head push #48260610123 and PR #48260617457 PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`.
+- Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS. Later commits are project-control/report-only.
 - Session 425 report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
-- B2G-9.1 remains IN PROGRESS / NOT SEALED; B2G-9.2 unreleased.
-
----
-
-## Senior Session 425 — low-confidence closure and canonical role proposal (2026-12-09)
-
-- Completed review/disposition coverage for all 147/147 LOW-confidence semantic rows and all 95/95 lexical-only exam-post rows; partial/unresolved cases remain.
-- Semantic ledger 525x28; Session 424 reviewed 86 rows, Session 425 reviewed 61. F07 ledger 59x132; 41 unique F07 rows annotated across Sessions 424/425; 37 historical exact-cycle/notice gaps remain.
-- Added 37x12 F07 exact-cycle gap candidate disposition ledger, one-to-one with all 37 unbound F07 rows.
-- Added 59x15 F07 canonical role proposal register, one-to-one with all 59 legacy exam-authority edges. All proposals PROPOSED_NOT_APPLIED; proposed authority references and controlled roles are explicit; separate owner approval is required.
-- Important candidates: mscwb-org vs webcsc-org for co-operative recruitment; Formflix is an application portal for High Court LDA 2024, not conducting authority; district judiciary employer splits; DLSA/WBSLSA GP/PS contradictions; WBSSC-to-PSC historic KPS succession; WBERC/utility distinction; unsupported PSC-SAE; legacy PSC aliases.
-- Reviewed B2G-7.3, B2G-1 F07 and B2G-7-to-9 blueprint: no canonical mutation without exact first-party source, reviewed row-level diff and separate owner approval.
-- Final exact-head push run 48260353926 PASS and PR run 48260364291 PASS at `68ddfc9f9c8130dedc585136e2814b19e4407c65`.
-- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
 - No canonical relation/role/identity/cycle, DB, deployment, billing or merge changes. B2G-9.1 remains IN PROGRESS / NOT SEALED.
-
----
-
-## Senior Session 425 — low-confidence closure and F07 cycle-gap disposition (2026-12-09)
-
-- Continued from Session 424 on the existing B2G-9.1 branch.
-- Reviewed remaining 61 LOW-confidence semantic rows; cumulative coverage is 147/147 LOW rows and 95/95 lexical-only exam-post rows reviewed/dispositioned. This is review coverage, not acceptance; some remain partial/unresolved.
-- Semantic ledger now 525 rows / 28 columns; Session 424 annotations 86, Session 425 61.
-- F07 ledger now 59 rows / 132 columns; Session 424 annotations 32, Session 425 10, 41 unique rows annotated. Historical 37 exact-cycle/notice-unbound rows unchanged.
-- Added `B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12), one-to-one with all 37 unbound F07 rows; exact candidate cycles, multi-cycle families, portal role corrections, district employer splits, issuer-copy gaps, aliases and contradictions are explicitly separated.
-- Reverified official P&RD Gazette Samiti Education Officer rules; WBAT KPS 2016 WBSSC-to-PSC succession; official WBSSC 3rd RLST NT 2016 post labels and 2nd SLST AT 2025; High Court/Murshidabad/Bankura notices; PSC Judicial Service 2023/2024; PSC Agricultural Marketing Officer (Training & Canning) 2019; HRB Staff Nurse Grade-II archive; municipal UDMA remit and utility boundaries.
-- Reviewed B2G-7.3 and B2G-1 F07 contract boundaries: canonical mutations need reviewed row-level diff and separate owner approval. No canonical data/role/cycle mutation.
-- Updated validator for 525x28, 147/147 LOW, 95/95 lexical, F07 59x132, 37 unbound and exact 37-row gap-ledger mapping. Final exact-head Actions pending at report creation.
-- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
-- No DB/deploy/billing/merge. B2G-9.1 remains IN PROGRESS / NOT SEALED.
 
 ---
 
