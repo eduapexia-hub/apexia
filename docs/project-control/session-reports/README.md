@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md](SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md) | Sole Senior — Bankura DCPU source recovery | Recovered official 1342/DCPS/BNK and 1343/DCPS/BNK original notices and the separate House Father UR/ST panel attachments. Corrected DPCS to DCPS in lineage/custody metadata. House Father evidence is source-verified; four additional PDFs remain without local byte hashes. Exact-head CI pending at report creation. No canonical changes. |
+| [SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md](SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md) | Sole Senior — Bankura DCPU source recovery | Recovered official 1342/DCPS/BNK and 1343/DCPS/BNK original notices and the separate House Father UR/ST panel attachments. Corrected DPCS to DCPS in lineage/custody metadata. House Father evidence is source-verified; four additional PDFs remain without local byte hashes. Exact push 48353732766 and PR 48353746532 later passed; B2G-1 24 checks/6 warnings/0 failures, B2G-9.1 validator PASS, Jobs build 688 pages/732 URLs. No canonical changes. |
 
 ---
 
