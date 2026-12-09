@@ -4,7 +4,7 @@
 - Four recruitment notices map to application-window vacancy records by the explicit build contract; panel and cancellation map one-to-one. Taxonomy concern resolved; cancellation/panel end dates are not application deadlines.
 - Official Bankura/Purulia district listing pages located; direct CDN PDF body retrieval failed, so no document SHA-256 or PDF-body verification claimed.
 - No vacancy-post links inferred; canonical relations unchanged. B2G-9.1 remains IN PROGRESS / NOT SEALED.
-- Next: resolve taxonomy differences, inspect source PDFs/hashes if accessible, then continue semantic review of 525 legacy authority-post/exam-post edges and remaining F07 gaps.
+- Next: inspect source PDFs/hashes if accessible, then continue semantic review of 525 legacy authority-post/exam-post edges and remaining F07 gaps.
 
 ---
 
