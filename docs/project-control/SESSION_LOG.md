@@ -2,7 +2,7 @@
 
 - Starting from the Session 439 relay: B2G-9.1 owner-accepted sealed with qualifications; no reopening. B2G-8.3 separately in progress/not sealed; 8.4–8.6 remain sealed.
 - New branch `senior/b2g92-truthfulness-audit-2026-12-10` from the B2G-9.1 relay branch. Source edits: TestPlayer answer persistence disclosure; Tests page exam-hall equivalence and local-only history disclosure; onboarding exam-update completeness and email-alert delivery disclosure.
-- Added `scripts/assert-b2g92-truthfulness.mjs` (7 source assertions) and `check:b2g92-truthfulness` package command. Test not executed in this session; no full checkout/build/Actions/runtime claim.
+- Added `scripts/assert-b2g92-truthfulness.mjs` (10 source assertions) and `check:b2g92-truthfulness` package command. Test not executed in this session; no full checkout/build/Actions/runtime claim.
 - IPAPI city/region lookup in signed-in onboarding is flagged for B2G-9.3 privacy/security review; not changed or privacy-cleared.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md`. Fetched-back source check via V8 against exact branch files: all 7 truthfulness assertions PASS. This is a bounded source-content assertion only; the repository Node script, TypeScript, full build and runtime remain NOT RUN.
 - No canonical data/frozen/generated outputs, DB/schema/auth/RLS, secrets, billing, production/deployment, merge/PR closure or Actions dispatch. B2-F G-11 deferred; M5 not accepted; M6 closed.
