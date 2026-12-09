@@ -19,7 +19,6 @@ const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
 const ACTIVE_KEY = "/__apexia_offline_meta__/active-release";
 const PREVIOUS_KEY = "/__apexia_offline_meta__/previous-release";
 const DAY = 24 * 60 * 60 * 1000;
-const MAX_MANIFEST_FALLBACK_MS = 72 * 60 * 60 * 1000;
 const encoder = new TextEncoder();
 let manifestMemo = null;
 let manifestMemoAt = 0;
@@ -27,8 +26,8 @@ let manifestMemoAt = 0;
 function absolute(path) { return new URL(path, self.location.origin).href; }
 function isSafePath(path) {
   return typeof path === "string" && path.startsWith("/") && !path.startsWith("//") &&
-    !path.includes("\\") && !path.includes("?") && !path.includes("#") &&
-    !path.split("/").includes("..") && !/%2f|%5c/i.test(path);
+    !path.includes("\\") && !path.includes("%") && !path.includes("?") && !path.includes("#") &&
+    !path.split("/").includes("..");
 }
 function fromBase64(value) {
   const binary = atob(value);
@@ -62,17 +61,25 @@ async function deleteMeta(path) {
 function validateManifestShape(manifest) {
   if (!manifest || manifest.schemaVersion !== 1 || typeof manifest.buildId !== "string" ||
       !/^[a-zA-Z0-9_-]{1,64}$/.test(manifest.buildId) || !Array.isArray(manifest.resources) ||
-      !manifest.bank || !Array.isArray(manifest.bank.subjects) ||
+      !manifest.bank || typeof manifest.bank.version !== "string" ||
+      !Number.isInteger(manifest.bank.total) || manifest.bank.total < 1 ||
+      !Array.isArray(manifest.bank.subjects) || !manifest.bank.sampler ||
+      manifest.bank.sampler.file !== "sampler.json" || !Number.isInteger(manifest.bank.sampler.count) ||
+      !/^[a-f0-9]{64}$/.test(manifest.bank.sampler.sha256 || "") ||
+      !Number.isInteger(manifest.bank.sampler.bytes) || manifest.bank.sampler.bytes < 0 ||
       !Number.isInteger(manifest.measured?.totalBytes) || manifest.measured.totalBytes < 0) return false;
   const seen = new Set();
   for (const entry of manifest.resources) {
     if (!entry || !isSafePath(entry.path) || seen.has(entry.path) ||
         !/^[a-f0-9]{64}$/.test(entry.sha256 || "") ||
         !Number.isInteger(entry.bytes) || entry.bytes < 0) return false;
+    if (["legal-page", "subject-page", "topic-page", "lesson-page", "lesson-index", "seed-test-page", "bank-manifest", "seed-test-data"].includes(entry.kind) &&
+        (!Number.isFinite(entry.freshMs) || entry.freshMs < 0 || !Number.isFinite(entry.staleMs) || entry.staleMs < entry.freshMs)) return false;
     if (!["immutable-asset", "legal-page", "subject-page", "topic-page", "lesson-page",
       "lesson-index", "seed-test-page", "bank-manifest", "bank-shard", "seed-test-data"].includes(entry.kind)) return false;
     seen.add(entry.path);
   }
+  if (manifest.resources.reduce((sum, entry) => sum + entry.bytes, 0) !== manifest.measured.totalBytes) return false;
   const bankManifest = manifest.resources.find((entry) => entry.kind === "bank-manifest");
   if (!bankManifest || bankManifest.path !== manifest.bank.manifestPath ||
       bankManifest.sha256 !== manifest.bank.manifestSha256) return false;
@@ -214,7 +221,7 @@ function currentBankMetadata(manifestEntry) {
 }
 function bankManifestMatches(value, entry, bank) {
   if (!bank || !value || value.v !== 1 || value.hash !== bank.version ||
-      value.total !== bank.total || !Array.isArray(value.subjects) ||
+      value.total !== bank.total || value.totalRaw !== bank.totalRaw || !Array.isArray(value.subjects) ||
       value.subjects.length !== bank.subjects.length ||
       value.sampler?.file !== bank.sampler.file || value.sampler?.count !== bank.sampler.count) return false;
   const countTotal = bank.subjects.reduce((sum, item) => sum + item.count, 0);
@@ -230,7 +237,8 @@ function validateQuestionRows(rows, entry) {
   for (const row of rows) {
     if (!row || typeof row.id !== "string" || !row.id || ids.has(row.id) ||
         typeof row.q !== "string" || !row.q.trim() || !Array.isArray(row.options) ||
-        row.options.length < 2 || !Number.isInteger(row.answer) || row.answer < 0 ||
+        row.options.length < 2 || !row.options.every((option) => typeof option === "string" && option.trim()) ||
+        !Number.isInteger(row.answer) || row.answer < 0 ||
         row.answer >= row.options.length || typeof row.why !== "string" || !row.why.trim()) return false;
     if (entry.subject && row.subject !== entry.subject) return false;
     ids.add(row.id);
