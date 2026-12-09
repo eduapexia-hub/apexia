@@ -2,7 +2,7 @@
 
 **B2G-9.1: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** under Session 439 / D-B2G-034. Do not reopen absent regression or separately approved narrow correction. **B2G-9.2: IN PROGRESS / NOT SEALED**; Session 440 made bounded user-facing truthfulness copy corrections and added a source assertion, but full audit/runtime/privacy gates remain open.
 
-- Active B2G-9.2 branch: `senior/b2g92-truthfulness-audit-2026-12-10`, based on the B2G-9.1 relay branch. PR #30: OPEN / DRAFT / UNMERGED, stacked on B2G-9.1. Head SHA at PR creation: `b0884090532decaaa2a4bb8569dc934ff13cc13b`; later report/control commits continue on the same branch, so fetch current head before further work.
+- Active B2G-9.2 branch: `senior/b2g92-truthfulness-audit-2026-12-10`, based on the B2G-9.1 relay branch. PR #30: OPEN / DRAFT / UNMERGED, stacked on B2G-9.1. Current PR #30 head SHA: `2b8f02b0fb4c7b622359f839de6075c1b68a7df8`; later report/control commits continue on the same branch, so fetch current head before further work.
 - Corrected TestPlayer false “answers auto-save as you tap” claim: answers are session-only, not device-storage persisted; instructions now direct users to Save & Next / Mark for Review & Next and disclose refresh/leave loss risk.\n- Corrected Tests landing page: removed unsupported real-exam-hall equivalence and false test-history account-sync promise; history is local-only and browser-storage clearing may remove it.
 - Corrected onboarding overclaim “nothing missed”; target selection personalizes supported surfaces but cannot guarantee all updates are detected.
 - Corrected email-alert copy: preferences only; delivery not active; no spam/unsubscribe/frequency guarantees. Existing preferences/profile save logic is not represented as live email delivery.
