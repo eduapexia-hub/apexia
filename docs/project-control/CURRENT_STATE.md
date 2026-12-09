@@ -1,3 +1,16 @@
+## Current verified checkpoint — Senior Session 417 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 417 established power-sector entity boundaries from Department of Power: WBERC is the regulator; WBSETCL is transmission utility; WBSEDCL distribution utility; WBPDCL generation entity.
+- WBSETCL REC/2026/04 directly recruits its own JE (Electrical) Gr-II and Office Executive. WBSEDCL MPP/2025/04 recruits JE (Electrical) Gr-II; WBSEDCL MPP/2017/04 and MPP/2018/05(ii) concern its own Office Executive cycles.
+- F07 #40/#42 WBERC conducting edges are contradicted for the reviewed utility recruitment cycles; #43 is supported only within WBSEDCL's exact OE cycle(s), while the broad power-OE family spans utilities and years. No canonical replacement relations or cycle IDs created.
+- F07 ledger: 59 rows / 108 columns, uniform widths; 37 exact-cycle/notice-unbound rows remain unbound. Session 417 annotated #40/#42/#43 only. Ledger commit: `1f556b3b50b4b9652596f817d7ba866e404821b8`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: continue F07 Primary TET and SAE/municipal provenance gaps, then 380 authority-post and 145 exam-post relation inventories and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 416 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
