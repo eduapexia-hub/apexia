@@ -12,5 +12,10 @@ assert.match(onboarding, /does not guarantee that every update will be detected/
 assert.match(onboarding, /Email alert delivery is not active yet/);
 assert.match(onboarding, /saved alert preferences only/);
 assert.doesNotMatch(onboarding, /No spam, ever\. One-tap unsubscribe in every email/);
+assert.match(testsPage, /Timed Practice/);
+assert.match(testsPage, /inspired by exam conditions/);
+assert.match(testsPage, /history is saved on this device only/);
+assert.doesNotMatch(testsPage, /Real Exam Hall Experience/);
+assert.doesNotMatch(testsPage, /Write in the exam hall/);
 
 console.log("B2G-9.2 truthfulness copy assertions: PASS (12 assertions)");
