@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 406 (2026-12-09)
+
+- PSC Forest Service edge #11 now has issuer-authored 2018 Advt. 14/2018 evidence, corroborated by current PSC recommendation and personality-test pages. Combined exam but distinct WBFS and WBSFS service identities; no later-cycle extrapolation.
+- PSC engineering edge #48 remains unresolved as SAE. PSC Advt. 09/2022 is specifically Junior Engineers (Civil/Mechanical/Electrical), not Sub-Assistant Engineer; preserve as a negative identity match, not an SAE cycle binding.
+- F07 remains 59 rows / 64 columns; Session 406 annotated #11 and #48, 57 not reverified; 37 exact-cycle-unbound remain. No canonical IDs/relations.
+- Next: continue exact first-party evidence recovery for remaining unbound F07 edges and employer/authority distinctions. Do not force-match acronyms or adjacent engineering roles.
+
 ## Current execution checkpoint — Senior Session 405 (2026-12-09)
 
 - Audit & Accounts family review distinguishes three open competitive recruitment cycles: 2022 Advt. 13/2022, 2023 Advt. 18/2023 and 2024 Advt. 10/2024; and distinct limited departmental promotion exams: 2022 Advt. 10/2022 and 2024 service-year Advt. 01/2025. Half-yearly professional exams for serving officers are a further separate population.
