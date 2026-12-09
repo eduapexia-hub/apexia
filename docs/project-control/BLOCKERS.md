@@ -2765,3 +2765,12 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Historical/deployed qualification remains:** Existing Supabase columns/rows were not inspected or deleted; other write paths, deployed version and runtime behavior remain unverified. No SQL/schema/RLS/auth/production change.
 - **Validation:** repository Node guard, TypeScript/build, Actions, browser/device/accessibility and live DB/RLS remain NOT RUN / UNVERIFIED.
 - **Other B2G-9.3 blockers remain:** F9.3-002 Admin PIN security-boundary copy; F9.3-003 push unsubscribe UI and retention; F9.3-004 accurate policy/data-rights process; F9.3-005 runtime check of push truthfulness; F9.3-006/007 responsive/accessibility and deployed security/runtime evidence. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 446 report.
+
+
+## B2G-9.3 — Session 447 disposition
+
+- **F9.3-002 — SOURCE COPY CORRECTED:** Admin PIN is labelled browser-local convenience lock, not an owner credential/security boundary. PIN remains plaintext localStorage; actual auth/server-side enforcement and deployed RLS/API state remain unverified. No security mechanism changed.
+- **F9.3-003 — CURRENT-BROWSER REMOVE UX SOURCE IMPLEMENTED:** Global UI exposes management for an active browser subscription; calls existing endpoint+key-matched unsubscribe before browser unsubscribe; offers re-registration. No Edge Function/SQL/DB changes. Retention schedule/pruning, account linkage, account-wide cleanup, stale-row handling and deployed behavior remain OPEN/UNVERIFIED.
+- **F9.3-004 — POLICY COPY CORRECTED:** Unsupported full-progress sync and self-service export/delete claims removed. Policy discloses missing complete export/deletion controls and missing verified monitored data-rights request channel. Actual request workflow and data-rights fulfilment remain OPEN.
+- **Evidence:** 39/39 exact-source meta-check PASS (37 source guard assertions + two harness/command checks); repository Node guard itself, TypeScript/build, Actions, browser/device/a11y, live DB/RLS/function and production checks NOT RUN.
+- **F9.3-001 source path remains remediated with historical/deployed qualifications; F9.3-005 runtime remains open; F9.3-006/007 manual/deployed gates NOT RUN. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 447 report.
