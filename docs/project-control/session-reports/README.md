@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 419)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md](SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md) | Sole Senior — B2G-9.1 SAE/municipal evidence and legacy relation structural reconciliation | Official Development Authority rules support WBMSC direct recruitment for SAE roles; MKDA Advt. 17/2025 remains secondary-host candidate; PSC JE 09/2022 is not SAE. Added 525-row structural inventory of 380 authority-post and 145 exam-post edges; zero duplicate/orphan endpoints, semantic scope still unreviewed. |
+
 ## New report — 2026-12-09 (Session 418)
 
 | Report | Agent / task | Summary |
