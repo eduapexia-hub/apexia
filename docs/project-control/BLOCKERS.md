@@ -1,3 +1,8 @@
+## Session 445 addendum — F9.3-004 contact channel
+
+Exact-head `app/contact/page.tsx` (blob `194a7e6b457b5ea54538743490db8c2284cbc6ed`) describes the Help/Contact form as future work and says official email will be published at launch. No operational data-rights request channel is evidenced. Do not rely on a contact fallback in the privacy policy until a monitored channel and request process exist.
+
+---
 ## Session 445 — B2G-9.3 account-data lifecycle blockers
 
 - **F9.3-001 / P1:** IPAPI city/region collection and profile storage have no visible onboarding disclosure/choice; provider terms, purpose, retention/deletion and deployed behavior remain unverified. Owner disposition required before changing collection.
