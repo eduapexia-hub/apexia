@@ -1,3 +1,11 @@
+## Session 384 — current rerun status
+
+- Stale B2G-8.3 offline notice expectation corrected in test-only commit 7b0470b. Current exact run 48237461428: setup/npm ci/TypeScript PASS, build IN_PROGRESS, later gates pending.
+- Previous run 48237067468 had full build/route/bundle/audit passes (2,024 HTML, 67 JS, 1 CSS, 0 missing refs) but failed one stale wording assertion (5/6); later suites skipped. Rerun exact candidate before counting inherited suite passes.
+- No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry.
+
+---
+
 ## Session 384 addendum — B2G-8.3 stale assertion
 
 - Run 48237067468 passed build, route/bank, bundle, audit fixture and full static artifact audit (2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing references).
