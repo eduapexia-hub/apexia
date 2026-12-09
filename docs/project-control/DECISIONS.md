@@ -776,3 +776,16 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Boundaries:** PR #24 remains OPEN / DRAFT / UNMERGED. B2-F G-11 remains DEFERRED; M5 remains NOT ACCEPTED; M6 remains ineligible. No production DB writes or service-worker cache behavior change.
 - **Next:** Begin B2G-8.5 from a fresh branch based on exact sealed SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, preserving the existing PR #21–#24 draft stack and avoiding mutation of its parent branches.
 - **Record:** Session 369 report `docs/project-control/session-reports/SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md`.
+
+## D-B2G-031 — Owner-approved qualified B2G-9.0 seal and B2G-9.1 release (2026-12-09)
+
+- **Authority:** The project owner explicitly approved sealing B2G-9.0 with qualifications and authorized continued development in the 2026-12-09 conversation.
+- **Decision:** **B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.** Release B2G-9.1 Identity, Cycle, Route and Relation Reconciliation as the next sequential sub-milestone.
+- **Basis:** Session 391 technical inventory report and six committed CSV artifacts on PR #27. Verified scope: 732 sitemap URLs (688 Jobs route targets exact-set match; 44 app URLs exact allowlist match), zero sitemap duplicates; 662 search rows / 659 distinct URLs / zero missing generated targets; 38 app source entries; 38 separate Life Engine routes; 40 shared components; 22 client state/persistence surfaces; 16 findings/dispositions. Every inventoried route/component/state surface has a Senior B2G-9.4 test owner.
+- **Accepted qualifications (not waived):** per-path Next export artifact not retained; no B2G-9.0 tests executed; no browser/HTTP/device/accessibility/privacy/security runtime checks; TestPlayer autosave copy/persistence mismatch; onboarding IP lookup privacy review; admin local PIN/server authorization review; push subscription retention/unsubscribe/account association review; independent second-person review unavailable and remains for B2G-9.5.
+- **Rationale:** B2G-9.0 is an inventory/traceability gate, not an implementation or runtime-acceptance gate. The accepted inventory meets its stated mapping/ownership/orphan-disposition exit, while each limitation remains explicit for later milestones.
+- **B2G-9.1 scope:** reconcile authority identity, conducting body, employer, post, exam family, recruitment cycle, stage, syllabus and notice relationships against canonical inputs and accepted evidence. Keep legacy compatibility edges distinct from verified cycle-scoped edges; do not infer vacancy-post joins or authority roles; list withheld/ambiguous relations. Exit: no unsupported edge or identity merge; all denominators and exclusions documented.
+- **Boundaries:** No B2G-8 overall closure, M5 acceptance, M6 authorization, PR merge, production deployment, DB/schema/RLS/auth/secrets change, live write, paid service or billing. B2G-8 overall remains NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- **Affected records:** CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, DECISIONS, SESSION_LOG, archive README and Session 392 report.
+- **Evidence:** Session 391 report; PR #27 and its six inventory CSVs; B2G-7-to-B2G-9 blueprint.
+- **Approver:** Project owner, explicit current-conversation approval.
