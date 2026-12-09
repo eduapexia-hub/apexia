@@ -1,3 +1,14 @@
+## Senior Session 383 — B2G-8.6 blocker update (2026-12-09)
+
+- **Exact CI still running:** run 48234137643; steps 1–8 PASS, step 9 audit IN_PROGRESS, steps 10–13 PENDING. Do not claim a terminal pass/fail.
+- **Potential static-audit runtime bottleneck:** per-route loop recompresses/re-hashes shared JS/CSS. This is a hypothesis only; allow the 40-minute job timeout before changing code. If it times out, memoize per-file measurements without reducing coverage.
+- **Generated-route denominator OPEN:** 37 source entries are documented from Sessions 344/355; only 13 named export paths are checked by current script. Full generated HTML reconciliation still required.
+- **No-JS execution NOT RUN:** source/HTML inspection cannot prove no-JavaScript usability.
+- **Fresh browser performance NOT RUN:** no current CWV/HTTP waterfall/third-party request evidence; committed baseline dates 2026-11-20.
+- **Carry-forward NOT RUN:** B2G-8.5 Android/browser, accessibility/zoom/keyboard/screen reader, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks.
+
+---
+
 ## Senior Session 382 — B2G-8.6 blocker status (2026-12-09)
 
 - **Exact CI not terminal:** run 48234137643 still IN_PROGRESS. Steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited regression steps 10–13 PENDING. Do not treat as a failure or a pass until terminal.
