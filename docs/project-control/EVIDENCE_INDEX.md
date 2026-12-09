@@ -1,3 +1,12 @@
+## Session 445 — B2G-9.3 account-data and push-lifecycle inventory
+
+- Exact candidate source head inspected: `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5` on PR #30 branch `senior/b2g92-truthfulness-audit-2026-12-10`.
+- New source inventory: `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`.
+- Source blobs and observed data flows are enumerated in that inventory; status remains source-only. No deployed DB/RLS/provider/runtime claim is made.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md`.
+- F9.3-005 prior exact-source meta-check 17/17 is Session 444 evidence; repository Node guard/TS/build/runtime remain NOT RUN.
+
+---
 ## Session 444 — B2G-9.3 push-delivery truthfulness remediation
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md`.
