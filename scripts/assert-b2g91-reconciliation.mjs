@@ -104,7 +104,7 @@ assert(structural.records.filter((x) => x.relation_type === "authority_post").le
 assert(structural.records.filter((x) => x.relation_type === "exam_post").length === 145, "structural exam_post denominator mismatch");
 
 const semantic = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv");
-assert(semantic.records.length === 525 && semantic.headers.length === 24, "semantic audit must be 525 rows / 24 columns");
+assert(semantic.records.length === 525 && semantic.headers.length === 28, "semantic audit must be 525 rows / 28 columns");
 for (const field of ["session424_source_status", "session424_first_party_locators", "session424_verified_scope", "session424_remaining_gap"]) assert(semantic.headers.includes(field), `semantic audit missing ${field}`);
 const semanticKeys = semantic.records.map((x) => `${x.relation_type}|${x.row_index_zero_based}`);
 assert(unique(semanticKeys), "semantic audit has duplicate relation/index keys");
@@ -116,7 +116,7 @@ for (const r of semantic.records) {
 }
 
 const f07 = csv("docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv");
-assert(f07.records.length === 59 && f07.headers.length === 128, "F07 crosswalk must be 59 rows / 128 columns");
+assert(f07.records.length === 59 && f07.headers.length === 132, "F07 crosswalk must be 59 rows / 132 columns");
 for (const field of ["session424_source_status", "session424_first_party_locators", "session424_verified_scope", "session424_remaining_gap"]) assert(f07.headers.includes(field), `F07 crosswalk missing ${field}`);
 assert(unique(f07.records.map((x) => x.ledger_edge_no)), "F07 edge numbers must be unique");
 const canonicalEdges = new Map(relations.exam_authority.map((x) => [`${x.exam_slug}|${x.authority_slug}`, x.role]));
@@ -130,8 +130,20 @@ const unbound = f07.records.filter((x) => x.cycle_binding_status === "UNBOUND_TO
 assert(unbound === 37, `F07 exact-cycle/notice-unbound denominator changed unexpectedly: ${unbound}`);
 const semanticSession424 = semantic.records.filter((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424").length;
 assert(semanticSession424 === 86, `Session 424 semantic source-review count must be 86: ${semanticSession424}`);
+const semanticSession425 = semantic.records.filter((x) => x.session425_source_status !== "NOT_REVIEWED_SESSION425").length;
+assert(semanticSession425 === 61, `Session 425 semantic source-review count must be 61: ${semanticSession425}`);
+const lowConfidence = semantic.records.filter((x) => x.confidence === "LOW");
+assert(lowConfidence.length === 147, `LOW-confidence semantic denominator must remain 147: ${lowConfidence.length}`);
+assert(lowConfidence.every((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424" || x.session425_source_status !== "NOT_REVIEWED_SESSION425"), "every LOW-confidence row must have Session 424 or 425 source review");
+const lexicalOnly = semantic.records.filter((x) => x.semantic_status === "DECLARED_POST_TEXT_ALIGNMENT_ONLY");
+assert(lexicalOnly.length === 95, `lexical-only semantic denominator must remain 95: ${lexicalOnly.length}`);
+assert(lexicalOnly.every((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424" || x.session425_source_status !== "NOT_REVIEWED_SESSION425"), "all 95 lexical-only rows must have source review/disposition");
 const f07Session424 = f07.records.filter((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424").length;
 assert(f07Session424 === 32, `Session 424 F07 source-review count must be 32: ${f07Session424}`);
+const f07Session425 = f07.records.filter((x) => x.session425_source_status !== "NOT_REVIEWED_SESSION425").length;
+assert(f07Session425 === 10, `Session 425 F07 source-review count must be 10: ${f07Session425}`);
+assert(f07.records.find((x) => x.ledger_edge_no === "30").session425_source_status === "KPS_WBSSC_ORIGINAL_ISSUER_AND_PSC_SUCCESSOR_TAKEOVER_VERIFIED", "KPS historic WBSSC-to-PSC handoff evidence missing");
+assert(f07.records.find((x) => x.ledger_edge_no === "58").session425_source_status === "WBSSC_3RD_RLST_NT_2016_EXACT_POST_FAMILY_AND_LEGACY_HOST_VERIFIED", "3rd RLST NT 2016 exact post-family evidence missing");
 assert(f07.records.find((x) => x.ledger_edge_no === "16").session424_source_status === "FORMFLIX_CONFIRMED_AS_ADMIT_CARD_PORTAL_NOT_CONDUCTING_AUTHORITY", "Formflix must be evidenced as an application/admit-card portal, not a conducting authority, for the bounded 2024 LDA cycle");
 assert(f07.records.find((x) => x.ledger_edge_no === "7").session424_source_status === "EXACT_PSC_FIRE_OPERATOR_2018_CYCLE_REVERIFIED", "PSC Fire Operator 2018 source evidence missing");
 assert(f07.records.find((x) => x.ledger_edge_no === "11").session424_source_status === "EXACT_PSC_FOREST_SERVICE_2018_CYCLE_REVERIFIED", "PSC Forest Service 2018 source evidence missing");
@@ -167,5 +179,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
