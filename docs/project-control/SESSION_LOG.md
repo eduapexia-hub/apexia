@@ -1,3 +1,12 @@
+## Senior Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
+
+- Added 12-row client state/persistence inventory. Profile, follows, study days, lesson progress, mistake notebook and test history are device-local; onboarding may sync profile if signed in; language and push dismissal local; PushManager remote registration; LiveBoard uses short-lived sessionStorage snapshot.
+- Candidate TestPlayer “auto-save as you tap” copy discrepancy logged for B2G-9.2; optional ipapi city/region lookup logged for privacy review. No source fix/runtime/backend access.
+- B2G-9.0 remains partial; full storage caller/deletion, privacy-policy, component, route, source/freshness/learning, orphan and test-owner traceability remain open.
+- Report: session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md.
+
+---
+
 ## Senior Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
 
 - 662 search rows / 659 distinct URL strings; all targets resolve to generated HTML in Git tree. Four register records intentionally share one route; seven notice fragments map to canonical vacancy detail routes. Full 662-row audit CSV committed.
