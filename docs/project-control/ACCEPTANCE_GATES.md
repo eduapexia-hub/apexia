@@ -1,3 +1,19 @@
+## Senior Session 440 — B2G-9.2 truthfulness audit checkpoint (2026-12-10)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| TestPlayer persistence claim | PASS — COPY CORRECTED | Replaced false auto-save claim with session-only state, explicit save/advance controls, no device-storage persistence and refresh/leave loss warning. |
+| Onboarding target completeness claim | PASS — COPY CORRECTED | No longer implies every update is detected; target selection is described as personalization of supported surfaces. |
+| Email-alert delivery claim | PASS — COPY CORRECTED | States preferences only and delivery not active; removed absolute spam/unsubscribe/service promises. |
+| Source assertion | IMPLEMENTED / NOT RUN | `scripts/assert-b2g92-truthfulness.mjs` (7 assertions), package command added; runtime execution not performed. |
+| IP-derived city/region collection | ESCALATED TO 9.3 | Signed-in onboarding optionally queries IPAPI and stores city/region in profile upsert. Privacy disclosure, consent, minimization, third-party, retention and deletion review not performed. |
+| Full app claim inventory | IN PROGRESS | More surfaces and content-state claims remain to audit. |
+| Exact candidate TS/build/regression | NOT RUN | No full checkout/runtime/Actions validation this session. |
+| Browser/device/email/Supabase runtime | NOT RUN | No live service or manual user-facing proof claimed. |
+| Overall B2G-9.2 | IN PROGRESS / NOT SEALED | Bounded copy corrections only; full audit and exact candidate validation remain open. |
+
+---
+
 ## Senior Session 438 — B2G-9.1 exit-gate update (2026-12-10)
 
 | Gate | Status | Evidence / qualification |
