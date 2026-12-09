@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 421 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. Session 421 added a 525-row / 20-column semantic triage inventory for all 380 authority-post and 145 exam-post legacy edges. The inventory distinguishes employer, recruiter/conducting body, portal, legacy host, eligibility-test and post-family semantics; it does not mutate canonical relations. Structural uniqueness/orphan results are inherited from Session 419. High-confidence exceptions include 53 exact alias-duplicate edges (46 PSC legacy host + 7 WBSSC old host), 12 DLSA/WBSLSA-to-Panchayat contradictions, two WBERC utility-employer contradictions, eight non-Group-D WBGDRB edges and two WBSSC post-family contradictions. 37 of 59 F07 edges remain unbound to exact cycle/notice. The 95 exam-post lexical text matches are not source verification. No canonical changes, tests/build/Actions, DB changes or deployment.
+
+---
+
 ## Current checkpoint — Senior Session 420 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 420 reconciled all seven existing notice-vacancy links: each resolves by notice_key and vacancy_slug, with exact title, source URL, start date and memo matches. Two Purulia CMOH records share a notice slug but are safely distinguished by separate notice_key values. The four recruitment-to-application-window mappings are expected under the build contract; no taxonomy blocker remains. PDF bodies and hashes were not independently verified; no canonical relation or vacancy-post changes. B2G-9.0 D-B2G-031 remains untouched; B2-F G-11 deferred; M5 not accepted; M6 ineligible.
