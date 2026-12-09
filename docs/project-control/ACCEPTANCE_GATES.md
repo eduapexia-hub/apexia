@@ -2930,3 +2930,8 @@ Follow-up bounds install prompt content/max height and enables internal vertical
 | Browser/device/accessibility / deployed DB/RLS/function | NOT RUN / UNVERIFIED | No manual or live production validation. |
 | Overall B2G-9.3 | IN PROGRESS / NOT SEALED | F9.3-001..005 source corrections have qualifications; F9.3-006/007 and remaining privacy/security lifecycle gates open. |
 
+
+
+## Senior Session 449 — B2G-9.3 operational contact gate
+
+Owner-supplied `edu.apexia@gmail.com` and owner-confirmed primary monitor are recorded. This does not pass the operational-channel gate: mailbox access/delivery test, backup monitor, acknowledgement/completion targets, escalation, secure case register, identity checks and fulfilment procedure remain open. Privacy-policy disclosure must remain unchanged until operational readiness is demonstrated. Push retention Option A remains a recommendation, not an owner decision. No retention period or deletion implementation authorized.
