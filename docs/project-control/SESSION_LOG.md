@@ -3280,3 +3280,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - F07 37-gap disposition: 16 cycle-bound; 3 contradicted/no-positive-role; 6 source-ready held within denominator; 12 evidence-open; #41 source-ready outside denominator. Seven held candidates remain unapplied pending separate owner decision.
 - Owner second review remains pending; seven original vacancy PDF bodies/hashes and residual semantic warnings remain open. B2G-9.1 not sealed.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
+
+
+## Senior Session 439 — 2026-12-10
+
+- Owner explicitly approved exception to external independent senior review and qualified B2G-9.1 closure. Recorded as owner waiver, not as external review evidence.
+- B2G-9.1 **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**. Exact CI runs 48378119192 / 48378135847 PASS at e19c0f777930ad6470105f1122e00e99262147f9. 27 cycles/27 roles/2 aliases; 20 verified/7 review_required; legacy 59/35 parity preserved; 37 F07 gap ledger 16/9/9/3, #41 outside denominator; seven PDF body/hash gaps and residual semantic qualifications remain.
+- Next: B2G-9.2 truthfulness audit. B2G-8.3 remains separately not sealed with release-wide atomicity/quota/read-back/device/storage/trust gates open. B2-F G-11 deferred; M5 not accepted; M6 ineligible; PRs unmerged.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md`.
