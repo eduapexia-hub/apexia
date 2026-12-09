@@ -1,3 +1,12 @@
+## Session 388 — B2G-9.0 route and Jobs index inventory (2026-12-09)
+
+- Exact Git tree: 37 app page entry files and one route handler; full list in `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv` (38 rows).
+- Committed `public/sitemap.xml`: 732 URLs, 688 Jobs URLs. Committed `public/jobs/search.json`: 662 rows (268 authority, 35 exam, 348 post, 4 register, 7 notice); 659 unique URL strings; seven notice fragments; three repeated URL occurrences.
+- `docs/m4/sitemap_audit/route_classification.json`: historical 133 pre-policy app entries / 44 include / 89 exclude; source-level only, rendered HTML unavailable due build memory limit. `route_decisions_m4.json` D6 maps notice fragments to vacancy routes.
+- Report: `session-reports/SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md`.
+
+---
+
 ## Session 387 — B2G-9.0 product surface inventory kickoff (2026-12-09)
 
 - Branch `senior/b2g90-product-surface-inventory-2026-12-09`; draft PR #27 stacked on PR #26.
