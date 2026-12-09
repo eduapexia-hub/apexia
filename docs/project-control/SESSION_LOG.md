@@ -1,3 +1,12 @@
+## Senior Session 379 — B2G-8.5 safe-area-aware install prompt bounds (2026-12-09)
+
+- Recovered ApexJobMasterGPT.md, Session 378 archive/report, live PR #25 and current branch source/test files.
+- Reconciled PR live HEAD at session start (`a398346b47d50cae5b0b2c47e348e217efb9cade`) against stale Session 378 report head; did not reuse old SHA.
+- Fixed install-prompt max-height to subtract measured status-stack height and top/bottom safe-area insets; no-notice fallback reserves bottom safe area. Added source assertions for both branches and internal overflow.
+- Source/test candidate `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; exact Actions run `48232456888`. At checkpoint source tests, inherited network UX/AdminEditors suites and TypeScript PASS; production build/repository assertions still in progress.
+- Report: `session-reports/SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md`.
+- PR #25 remains OPEN/DRAFT/UNMERGED. Manual Android/browser/accessibility/installability/network/storage/worker/push/no-JS tests remain NOT RUN. No production deployment, DB/schema/RLS/auth/secrets/billing/merge. B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+
 ## Senior Session 367 — B2G-8.4 attached-question request ordering (2026-12-09)
 
 - Recovered Session 366 report and project controls; continued on `senior/b2g84-admineditors-audit-2026-12-08`, PR #24.
