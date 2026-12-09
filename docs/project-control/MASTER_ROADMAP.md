@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 400 (2026-12-09)
+
+- Reverified WBPRB's official Excise Constable 2019 cycle and separate police cycles: WBP Constable 2024 vs KP Constable/Lady Constable 2024; WBP SI 2024 vs KP SI 2023. Their post scopes, exam stages and appointing authorities differ.
+- WBP Constable 2024 Gazette rules: appropriate Directorate authority recruits on WBPRB recommendations; Board administers examination/selection. WBP SI 2024 rules expressly designate WBPRB recruiting agency. KP 2024/2023 applicant guides identify Board-conducted stages and separate police appointing authorities.
+- Session 400 appended evidence columns to edges #6, #44, #45. No canonical cycle IDs or relation changes. Next: WBMSC municipal cycle scopes and education SET/SLST boundaries.
+
 ## Current execution checkpoint — Senior Session 399 (2026-12-09)
 
 - Reverified WBBPE Notice 1082/WBBPE/2025: wbbpe.org and wbbprimaryeducation.org were official legacy hosts replaced by wbbpe.wb.gov.in; wbbeprimary.org is not named and remains unverified. WBBPE notice index supports separate TET-2022 and TET-2023 primary eligibility-test cycles; do not conflate with teacher appointment recruitment.
