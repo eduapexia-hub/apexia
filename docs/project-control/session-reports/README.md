@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 380)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md](SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md) | Sole Senior — owner-approved qualified B2G-8.5 seal and B2G-8.6 release | Records the owner's explicit 8.5 closure decision as SEALED WITH QUALIFICATIONS; exact Actions run 48232456888 PASS; manual Android/browser/accessibility/network/storage/worker/push/no-JS checks remain NOT RUN and carry forward. B2G-8.6 performance/integrity/regression released next; PR #25 stays draft/unmerged. |
+
+---
+
 ## New report — 2026-12-09 (Session 379)
 
 | Report | Agent / task | Summary |
