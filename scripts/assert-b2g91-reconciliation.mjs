@@ -192,10 +192,14 @@ for (const row of currentCycleGapDisposition.records) {
   assert(Number(row.cycle_role_edge_count) === expectedRoles.length, `current cycle-gap role count mismatch at edge ${row.ledger_edge_no}`);
   assert(Number(row.verified_cycle_role_count) === expectedRoles.filter((x) => x.verification_status === "verified").length, `verified role count mismatch at edge ${row.ledger_edge_no}`);
   assert(Number(row.review_required_role_count) === expectedRoles.filter((x) => x.verification_status === "review_required").length, `review-required role count mismatch at edge ${row.ledger_edge_no}`);
-  assert(row.session428_current_status === (expectedRoles.length ? (expectedRoles.some((x) => x.verification_status === "review_required") ? "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED" : "CYCLE_ROLE_ADDED_VERIFIED") : "UNBOUND_REMAINS_OPEN"), `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
+  const contradictedEdges = new Set(["5", "40", "42"]);
+  const expectedStatus = expectedRoles.length ? (expectedRoles.some((x) => x.verification_status === "review_required") ? "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED" : "CYCLE_ROLE_ADDED_VERIFIED") : (contradictedEdges.has(row.ledger_edge_no) ? "CONTRADICTED_NO_POSITIVE_ROLE" : "UNBOUND_REMAINS_OPEN");
+  assert(row.session428_current_status === expectedStatus, `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
 }
 assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status !== "UNBOUND_REMAINS_OPEN").length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 21, "21 historical cycle gaps should remain open");
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 18, "18 historical cycle gaps should remain open");
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "CONTRADICTED_NO_POSITIVE_ROLE").length === 3, "three contradicted cycle-role candidates should remain without positive role edges");
+assert(!cycleManifest.records.some((x) => ["5", "40", "42"].includes(x.f07_edge_no)), "contradicted WBCSC/WBERC legacy edges must not produce positive cycle-role edges");
 
 const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
 assert(candidates.records.length === 525 && candidates.headers.length === 12, "remediation candidate register must be 525 rows / 12 columns");
@@ -266,5 +270,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 27, exam_cycle_authority: 27, authority_aliases: 2, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps now have cycle records; 21 remain open", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps now have cycle records; 18 remain open; 3 contradicted without positive role", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
