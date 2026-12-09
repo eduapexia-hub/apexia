@@ -1,3 +1,10 @@
+## New report — 2026-12-10 (Session 445)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md](SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md) | Sole Senior — B2G-9.3 account-data and push-lifecycle inventory | Maps local student data vs limited onboarding profile sync, IPAPI location collection, Admin PIN boundary, push subscription storage/unsubscribe/retention, and unsupported self-service export/delete policy claims. Adds owner-safe options; no app/DB/auth/RLS/production changes; no tests/runtime run. |
+
+---
 ## New report — 2026-12-10 (Session 444)
 
 | Report | Agent / task | Summary |
