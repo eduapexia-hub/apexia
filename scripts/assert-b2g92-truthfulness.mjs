@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 const testPlayer = readFileSync("components/TestPlayer.tsx", "utf8");
 const onboarding = readFileSync("components/OnboardingWizard.tsx", "utf8");
 const testsPage = readFileSync("app/tests/page.tsx", "utf8");
+const adminPage = readFileSync("app/admin/page.tsx", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -26,5 +27,13 @@ assert.match(pushSetup, /exam-alert delivery is currently disabled/i);
 assert.match(pushSetup, /Registering now will not send exam updates/);
 assert.doesNotMatch(pushSetup, /Never miss your exam/);
 assert.doesNotMatch(pushSetup, /Free phone alerts when your followed exam publishes an update/);
+assert.match(adminPage, /convenience PIN for this browser/);
+assert.match(adminPage, /not a security boundary/);
+assert.match(adminPage, /server-side authorization protect privileged operations/);
+assert.doesNotMatch(adminPage, /it protects this desk on this device/i);
+assert.match(pushSetup, /mode: "unsubscribe"/);
+assert.match(pushSetup, /await sub\.unsubscribe\(\)/);
+assert.match(pushSetup, /Manage browser alerts/);
+assert.match(pushSetup, /You can remove this browser's subscription at any time/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (20 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (28 assertions)");
