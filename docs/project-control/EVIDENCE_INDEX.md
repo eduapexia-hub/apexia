@@ -2217,3 +2217,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PSC official indicative advertisement for Clerkship Examination 2023, Advt. 13/2023: https://psc.wb.gov.in/Download?param1=An_20231013153904_INDICATIVECLERKSHIP.pdf&param2=advertisement
 - Session 404 report: `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`. F07 edge #3 annotated; 2023/2024 are separate cycles; 2024 detailed advertisement/post list not recovered; no canonical cycle join.
 
+
+
+### Session 404 extension — PSC Food SI 2018 cycle
+
+- PSC official result/recommendation, Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018: https://psc.wb.gov.in/Download?param1=20210305114504_MeritList_26-2018.pdf&param2=advertisement
+- PSC official annual report 2020-21, records 27-01-2019 examination date for Advt. 26/2018: https://psc.wb.gov.in/Download?param1=202412091642_AR20-21.pdf&param2=annual_report
+- Scope limitation: original detailed advertisement/rules not recovered; do not generalise beyond that cycle. F07 edge #9 annotated; no canonical cycle ID.
+
