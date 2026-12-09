@@ -1,7 +1,7 @@
 ## Session 428 exact-head closeout — 2026-12-09
 
 - Latest exact head `53f0c0e55ee65dd5e005cedff795602a63a2859e` passed GitHub Actions run **48266148423**: focused B2G-1 contract, full data-foundation (24 checks / 6 warnings / 0 failures), B2G-9.1 integrity including 37-row current gap disposition, and Jobs build (688 pages / 732 sitemap URLs).
-- 16/37 historical cycle gaps now have cycle records/role edges; 21 remain open. 27 cycles / 27 role edges / 2 aliases exist; 20 verified and 7 review_required.
+- 16/37 historical cycle gaps now have cycle records/role edges; 18 remain open and three are contradicted with no positive role. 27 cycles / 27 role edges / 2 aliases exist; 20 verified and 7 review_required.
 - Legacy parity remains exact (59 exam_authority, 35 exams.authority_slugs); vacancy_post remains 0.
 - CI is green but B2G-9.1 is not sealed: seven original vacancy PDF bodies/hashes, 21 cycle gaps, residual semantic review and independent owner review remain.
 
