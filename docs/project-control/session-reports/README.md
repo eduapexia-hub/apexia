@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 396)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-396-senior-B2G9-1-PSC-domain-alias-and-Panchayat-DLSC-framework-review.md](SESSION-2026-12-09-396-senior-B2G9-1-PSC-domain-alias-and-Panchayat-DLSC-framework-review.md) | Sole Senior — B2G-9.1 PSC domain alias and Panchayat DLSC framework review | Reverified the PSC's official migration announcement and P&RD's district-level selection committee framework. Annotated 12 PSC legacy-domain alias rows and Panchayat contradiction edges #13–14; exact 2024 Panchayat notice/cycle scope remains unverified. |
+
 ## New report — 2026-12-09 (Session 395)
 
 | Report | Agent / task | Summary |
