@@ -2883,3 +2883,19 @@ Follow-up bounds install prompt content/max height and enables internal vertical
 | External independent senior review | OWNER-EXCEPTION APPROVED | Explicit owner waiver recorded Session 439; no external independent review claimed. |
 | Owner acceptance | PASS | Owner accepted qualified closure by explicit approval in Session 439. |
 | Overall B2G-9.1 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS | Proceed to B2G-9.2; preserve open evidence/held rows as excluded. |
+
+
+
+## Senior Session 446 — B2G-9.3 location minimization gate
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner scope approval | PASS | Owner approved removal of IP-derived city/region lookup and writes; optional user-selected district retained. |
+| Onboarding source remediation | PASS — SOURCE ONLY | IPAPI request and `signup_city` / `signup_region` writes removed; district write retained. |
+| Source regression assertions | PASS — META-CHECK | Three new assertions; exact fetched branch source evaluated 20/20 PASS. |
+| Repository Node guard | NOT RUN | Registered `npm run check:b2g92-truthfulness` was inspected, not executed. |
+| TypeScript / build / regressions / Actions | NOT RUN | No runner dispatched. |
+| Historical profile values / schema columns | UNVERIFIED / UNCHANGED | No DB inspection or deletion; no migration. |
+| Deployed behavior / RLS / production | UNVERIFIED | No live checks or deployment. |
+| Overall B2G-9.3 | IN PROGRESS / NOT SEALED | F9.3-002..007 and manual/runtime gates remain open. |
+
