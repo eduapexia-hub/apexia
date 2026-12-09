@@ -2955,3 +2955,17 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Source mismatches/qualifications isolated: F07 #9 Food SI 2022 scope is paired with an ICDS 2019 locator; #32 Misc Services 2024 lacks its own locator; #43 WBSEDCL 2017 must remain distinct from WBSETCL 2026; #11 forest post/service scope partial; #51/#58 historical WBSSC 2016 original notices not recovered; #7 Fire Operator original advertisement custody remains qualified; #38 MVI is limited to Non-Technical 2018.
 - No canonical JSON or app code changed in Session 427. Next: complete exact stable cycle-ID / role-edge diff and alias crosswalk; add adversarial regression fixtures; apply only evidence-supported additive records; run focused B2G-1 contract, full data-foundation, CSV parity, build and B2G-9.1 integrity at exact HEAD.
 - PR #28 remains OPEN / DRAFT / UNMERGED. B2G-9.1 remains IN PROGRESS / NOT SEALED. Seven original vacancy PDF bodies/hashes and independent review remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Current verified checkpoint — Senior Session 428 (2026-12-09)
+
+- **Owner decision D-B2G-032 applied:** the bounded 35 F07 OWNER_DECISION_READY rows are approved; the 24 held rows remain excluded.
+- Additive canonical migration in `public/data/jobs/relations.json`: **27 exam_cycles, 27 exam_cycle_authority edges, 2 authority_aliases**. Of the 27 cycle-role edges, **20 are verified** under the exact-primary HTTPS threshold and **7 remain review_required**. No unverified role is counted as public verified.
+- Legacy compatibility preserved exactly against Session 425 baseline: all 59 `exam_authority` rows and all 35 `exams.authority_slugs` values unchanged and in parity. Legacy `conducting` remains unverified compatibility data. `vacancy_post=0`.
+- Current disposition of the 37 historical exact-cycle gaps: **16/37 now have cycle records/role edges; 21/37 remain open**. Four additional role edges outside that historical gap denominator are included in the 27 total.
+- PSC alias `wbpsc.gov.in` → `psc-wb-gov-in` verified; WBSSC old host → current Commission remains review_required. DLSA/WBSLSA and WBERC contradicted associations receive no positive cycle-role edge. Formflix is application_portal only for High Court LDA 2024.
+- Session 428 exact validation run 48265571977 SUCCESS at `ee8a510b514bfc9084beb830d233cfcdc6538038`: focused cycle contract PASS; B2G-1 validator 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS. Warnings retained for six exam-family semantic reviews (`sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, `forest-service`).
+- Follow-up current 37-edge gap disposition CSV and its validator assertion were committed after that successful run; exact-head CI for the latest commit is still required before claiming that new assertion PASS.
+- Seven original vacancy PDF bodies/hashes remain unverified; independent owner review not yet performed; semantic triage remains partially unresolved despite 147/147 LOW and 95/95 lexical-only review coverage.
+- Session 428 report: `docs/project-control/session-reports/SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md`.
+- PR #28 remains OPEN / DRAFT / UNMERGED. B2G-9.1 remains IN PROGRESS / NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
