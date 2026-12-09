@@ -1,3 +1,19 @@
+## Session 443 — B2G-9.3 acceptance status
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Phone-first layout/navigation/forms | NOT RUN | Source inventory only; test at 320/360/390px and 200% zoom, keyboard order/focus/error states. |
+| Keyboard and screen-reader | NOT RUN | No manual keyboard, accessibility tree or assistive technology session. |
+| Contrast and no-JS fallback | NOT RUN | No measured contrast or no-JS route test. |
+| Privacy data inventory/disclosure | PARTIAL / FINDINGS OPEN | IPAPI city/region fetch+profile storage; privacy policy does not expressly disclose provider/approximate location; purpose/consent/retention/delete unverified. |
+| Admin security boundary | PARTIAL / P1 OPEN | OwnerGate requires Supabase owner; local PIN stored plaintext in localStorage and is client-side UI lock only. Deployed RLS/permissions not inspected. |
+| Push subscription lifecycle | PARTIAL / P1 OPEN | Function supports endpoint+key checked unsubscribe/delete; inspected UI no manage/remove path; no retention pruning evident. Delivery disabled. |
+| Policy data sync/export/delete claims | PARTIAL / P1 OPEN | LocalStorage categories vs profile upsert subset; policy promises broader sync/export/delete not confirmed. |
+| Push-alert claim accuracy | FAIL — SOURCE CONTRADICTION | UI advertises phone alerts; inspected Edge Function returns 503 for news/reengage/test delivery. Correct copy and status; assess narrow 9.2 reopen. |
+| Deployed security/runtime | UNVERIFIED | Source-level only; no live RLS/function config, HTTP probe, service test or secret scan runtime. |
+| B2G-9.3 overall | IN PROGRESS / NOT ACCEPTED / NOT SEALED | P1s must be fixed or owner-dispositioned; exact-candidate/manual QA and independent review remain required. |
+
+---
 ## Senior Session 442 — owner-approved B2G-9.2 qualified seal (2026-12-10)
 
 | Gate | Disposition | Evidence / qualification |
