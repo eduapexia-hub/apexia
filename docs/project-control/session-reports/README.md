@@ -1,3 +1,49 @@
+## New report — 2026-12-09 (Session 392)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md](SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md) | Sole Senior — owner-qualified B2G-9.0 seal and B2G-9.1 release | Owner accepted the Session 391 inventory gate with explicit qualifications under D-B2G-031. Records the exact route/component/state inventory and unrun browser/runtime/test/independent-review limitations; releases B2G-9.1 as an isolated sequential workstream. No app/data/DB/deployment/merge changes. |
+
+## New report — 2026-12-09 (Session 391)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md](SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md) | Sole Senior — B2G-9.0 complete product-surface and traceability inventory | Completed route/source/component/state inventory: 732 sitemap URLs (688 Jobs routes exactly match committed generated HTML; 44 app URLs exactly match allowlist), 38 Life Engine non-sitemap routes, 38 app source entries, 40 components, 22 persistence surfaces and 16 findings. All surfaces assigned Senior B2G-9.4 test owners; test execution remains downstream. Per-path Next export artifact not retained; runtime/browser/security checks not run. Recommends qualified technical exit for owner acceptance; 9.1 gated. |
+
+---
+
+## New report — 2026-12-09 (Session 390)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md](SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md) | Sole Senior — B2G-9.0 client state and persistence inventory | Mapped 12 local/session/browser-managed/remote state surfaces. Profile sync is conditional; learning/test history mostly device-local; LiveBoard uses a 60-second session snapshot. Identified a candidate TestPlayer auto-save copy vs component-state persistence discrepancy for B2G-9.2 review. No source changes. |
+
+---
+
+## New report — 2026-12-09 (Session 389)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md](SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md) | Sole Senior — B2G-9.0 search-index and sitemap target audit | 662 search rows / 659 distinct URLs; all targets exist in generated tree. Four register rows intentionally share one route; seven notice fragments map to vacancy detail. 732 sitemap URLs, 688 Jobs URLs, all Jobs targets exist, zero sitemap duplicates. 44 non-Jobs Next routes need build-output reconciliation. |
+
+---
+
+## New report — 2026-12-09 (Session 388)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md](SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md) | Sole Senior — B2G-9.0 route and generated Jobs inventory reconciliation | Exact tree: 37 app page entries + one JSON route handler; committed sitemap 732 URLs / 688 Jobs URLs; Jobs search index 662 rows across five kinds, 659 distinct URLs and seven notice fragments. Added 38-row CSV route register. Full dynamic URL, component, storage, consumer and orphan mapping remains open. |
+
+---
+
+## New report — 2026-12-09 (Session 387)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md](SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md) | Sole Senior — B2G-9.0 product surface inventory kickoff | Starts owner-authorized B2G-9.0 read-only inventory. First-pass source map covers home/Jobs hub/search/detail, exam/tests/learning/practice/resources/syllabus, generated route contracts and PWA. Full 37-route/sitemap/consumer traceability remains open; no implementation or canonical data change. |
+
+---
+
 ## New report — 2026-12-09 (Session 386)
 
 | Report | Agent / task | Summary |

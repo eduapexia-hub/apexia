@@ -1,3 +1,53 @@
+## Current execution checkpoint — Senior Session 392 (2026-12-09)
+
+- **B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Accepted Session 391 inventory and its qualifications; see Session 392 and PR #27.
+- **B2G-9.1 RELEASED / IN PROGRESS.** Reconcile authority identity, conducting body, employer, post, exam family, recruitment cycle, stage, syllabus and notice relations against canonical inputs/accepted evidence. Preserve legacy edges separately from verified cycle-scoped relations. Do not infer vacancy-post joins or authority roles. List withheld/ambiguous relations. Exit: no unsupported edge/identity merge; denominators and exclusions documented.
+- 9.0 qualifications remain active follow-ups: no per-path Next export artifact, no 9.0 tests/runtime checks, TestPlayer autosave wording, onboarding IP lookup, admin PIN boundary, push retention and independent review. Route appropriate work to 9.2/9.3/9.5; do not waive.
+- B2G-8 overall remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Current execution checkpoint — Senior Session 391 (2026-12-09)
+
+- **B2G-9.0 inventory/traceability gate technically complete with qualifications; owner disposition pending.** Coverage: 732 sitemap routes (688 Jobs generated targets exact-set match; 44 app allowlist URLs exact match), 38 app source entries, 38 separate Life Engine routes, 40 components, 22 persistence/state surfaces and 16 findings. Test owner assigned to every inventory surface; tests are not claimed as run.
+- **B2G-9.1 remains GATED** until owner accepts the qualified 9.0 exit. Next scope: identity/cycle/route/relation reconciliation; do not infer vacancy-post or authority-role joins. B2G-9.2 truthfulness; 9.3 responsive/accessibility/privacy/security; 9.4 exact-candidate regression; 9.5 independent review; 9.6 product-track disposition remain sequential.
+- Qualifications: per-path Next export artifact not retained; no 9.0 tests or runtime/browser/HTTP/security checks performed; TestPlayer autosave wording, IP lookup, admin PIN boundary and push retention remain follow-up findings.
+
+---
+
+## Current execution checkpoint — Senior Session 390 (2026-12-09)
+
+- B2G-9.0 state inventory: 12 surfaces mapped in `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`. Local/session/browser-managed/remote boundaries documented; no account sync identified for several progress/history surfaces.
+- Candidate TestPlayer copy/persistence mismatch routed to B2G-9.2 truthfulness audit; optional onboarding IP city/region lookup requires privacy review. No code fix or runtime proof claimed.
+- Full storage API caller/deletion audit, privacy-policy crosswalk, component and route consumer mapping, dynamic build output and orphan/test-owner inventory remain open. B2G-9.0 PARTIAL; B2G-9.1 gated.
+
+---
+
+## Current execution checkpoint — Senior Session 389 (2026-12-09)
+
+- B2G-9.0 source/static-tree subchecks: 662 Jobs search rows / 659 distinct URLs / 0 missing generated targets; 732 sitemap URLs / 688 Jobs URLs / 0 missing Jobs targets / 0 sitemap duplicates. Four register entries intentionally share one route; seven notice fragments map to vacancy detail routes.
+- 44 non-Jobs sitemap URLs require Next build-output reconciliation. Full UI component, data/source/freshness/learning/saved-state/PWA/error consumer and orphan traceability remains open. B2G-9.0 IN PROGRESS / PARTIAL; 9.1 gated.
+
+---
+
+## Current execution checkpoint — Senior Session 388 (2026-12-09)
+
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS under D-B2G-030.
+- B2G-9.0 IN PROGRESS / INVENTORY PARTIAL on PR #27. Exact tree: 37 page entry files + one JSON route handler; committed sitemap 732 URLs / 688 Jobs URLs; search index 662 rows / 659 distinct URL strings / seven notice fragments.
+- Added 38-row source route inventory CSV. Full dynamic URL and sitemap reconciliation, all search target/duplicate review, component/storage consumer map, generated-page orphan map, test-owner assignment and full traceability remain open.
+- B2G-9.0 exit gate not met; B2G-9.1 remains gated. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Current execution checkpoint — Senior Session 387 (2026-12-09)
+
+- B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030; exact Actions 48237461428 SUCCESS, 14/14 steps, 62/62 explicit tests. Qualifications and admin bundle warning retained.
+- **B2G-9.0 IN PROGRESS:** read-only product surface inventory/traceability on PR #27 branch `senior/b2g90-product-surface-inventory-2026-12-09`, stacked on PR #26. Initial source map is recorded in Session 387; complete 37-route/sitemap and consumer traceability remains open.
+- Exit: every visible surface has a contract and test owner; orphan/undocumented consumers listed. B2G-9.1 remains gated.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26/#27 remain open/draft/unmerged; no merge/deploy/DB/auth/secrets/cache/billing changes.
+
+---
+
 ## Current execution checkpoint — Senior Session 386 (2026-12-09)
 
 - B2G-8.6: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030; exact Actions 48237461428 SUCCESS (14/14 steps, 62/62 tests), static export 2,024 HTML / 67 JS / 1 CSS / 0 missing refs. Admin JS warning retained.

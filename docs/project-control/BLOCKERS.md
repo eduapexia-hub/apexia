@@ -1,3 +1,26 @@
+## Session 391 — B2G-9.0 technical gate qualifications (2026-12-09)
+
+- 9.0 inventory gate is technically complete and ready for owner acceptance. **No current blocker to inventory completion.** 9.1 remains gated pending owner disposition.
+- Qualification: exact Next static export per-path inventory is not retained in the repo; only the prior exact-CI aggregate (2,024 HTML) is recorded. The 44 app URLs are mapped to source patterns/expected export paths and exact allowlist; individual rendered/HTTP success is not claimed.
+- No 9.0 tests or runtime/browser/device/HTTP/accessibility/privacy/security checks were run. All surfaces have a Senior B2G-9.4 test owner; actual tests are downstream.
+- Follow-up findings: TestPlayer autosave wording vs component-state answers (9.2); onboarding IP city/region request and privacy disclosure (9.3); admin local PIN vs server owner gate (9.3); push subscription retention/unsubscribe/account mapping (9.3); device-local progress/preferences and delete/reset disclosures (9.3); Jobs no-JS search limitation and static freshness semantics (9.2/9.3).
+- 38 Life Engine routes are intentionally excluded from Jobs sitemap by `feeds.mjs`; `/desk` is intentionally unlinked owner shortcut; LearnJourney JSON endpoint has a mapped consumer. No confirmed orphan component.
+- Report: session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md.
+
+---
+
+## Session 390 — B2G-9.0 inventory carry-forward (2026-12-09)
+
+- **B2G-9.0 exit remains OPEN:** source entry inventory is 37 page files + one JSON route handler; 44 non-Jobs sitemap routes still need exact Next build-output reconciliation; dynamic concrete route params and all visible component consumers remain incomplete.
+- **Search/detail:** search index target existence passes (662 rows, 0 missing) and Jobs sitemap target existence passes (688/688), but search result semantics/aliases and detail-source/freshness provenance are not fully reviewed. Four register records share one route by design; seven notice fragments map to vacancy detail.
+- **State/privacy:** 12 client state surfaces mapped. Complete storage API read/write/reset/delete caller audit and privacy-policy crosswalk remain open. Onboarding optionally requests city/region from ipapi.co during signed-in profile sync; privacy/consent disposition pending.
+- **Truthfulness candidate for B2G-9.2:** TestPlayer copy says answers auto-save as tapped, but inspected source only persists result history after submission; in-progress answers appear to be component state only. Must be independently reconciled and explicitly dispositioned before truthfulness closure; no fix in 9.0 inventory.
+- **PWA boundary:** worker remains network-only; LiveBoard's 60-second sessionStorage snapshot is not offline content; no Cache Storage content reads/writes.
+- B2G-9.0 remains IN PROGRESS / INVENTORY PARTIAL; 9.1 gated. B2G-8.6 qualified seal D-B2G-030 stands; B2G-8 overall and M5 remain unaccepted; B2-F G-11 deferred; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md.
+
+---
+
 ## Session 386 disposition — B2G-8.6 accepted qualifications and B2G-9.0 entry (2026-12-09)
 
 - **Closed for 8.6 acceptance:** exact automated CI and static artifact audit; run 48237461428 passed all 14 steps and 62/62 explicit tests.

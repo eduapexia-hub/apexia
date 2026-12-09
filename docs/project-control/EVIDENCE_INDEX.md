@@ -1,3 +1,53 @@
+## Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
+
+- Complete route traceability (732 rows): `docs/b2g/B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv` — 688 Jobs generated routes exact-set match; 44 app URLs exact-match allowlist.
+- App source/test-owner matrix (38 rows): `docs/b2g/B2G-9.0_APP_ROUTE_SOURCE_AND_TEST_OWNER_MATRIX_SESSION391_2026-12-09.csv`.
+- Life Engine separate non-sitemap route inventory (38 rows): `docs/b2g/B2G-9.0_LIFE_ENGINE_NON_SITEMAP_ROUTE_INVENTORY_SESSION391_2026-12-09.csv`.
+- Shared component consumer/test-owner matrix (40 rows): `docs/b2g/B2G-9.0_SHARED_COMPONENT_CONSUMER_AND_TEST_OWNER_SESSION391_2026-12-09.csv`.
+- Complete client state/persistence inventory (22 rows): `docs/b2g/B2G-9.0_COMPLETE_CLIENT_STATE_PERSISTENCE_INVENTORY_SESSION391_2026-12-09.csv`.
+- Findings/orphan/follow-up register (16 rows): `docs/b2g/B2G-9.0_FINDINGS_ORPHANS_AND_FOLLOWUP_DISPOSITION_SESSION391_2026-12-09.csv`.
+- Report: `session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md`.
+- Checks: 732 sitemap URLs / 0 duplicates; 688 Jobs URLs ↔ 688 committed generated Jobs targets exact-set match; 44 non-Jobs URLs ↔ 44 allowlist entries exact match; 662 search rows / 659 distinct URL strings / 0 missing targets. No 9.0 tests run; source/tree checks only.
+
+---
+
+## Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
+
+- 12-row inventory: `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
+- Evidence includes `lib/student.ts`, `lib/learnProgress.ts`, `lib/lang.ts`, `components/TestPlayer.tsx`, `components/OnboardingWizard.tsx`, `components/PushSetup.tsx`, `components/LiveBoard.tsx`.
+- Candidate TestPlayer “answers auto-save” copy/persistence mismatch referred to B2G-9.2; optional IP city/region lookup in onboarding flagged for privacy review. No code changes or runtime verification.
+- Report: `session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md`.
+
+---
+
+## Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
+
+- `public/jobs/search.json`: 662 rows; kinds authority 268 / exam 35 / post 348 / register 4 / notice 7; 659 distinct URL strings; all targets present in exact generated Git tree. Four register rows share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy details.
+- `public/sitemap.xml`: 732 URLs / 688 Jobs URLs; zero duplicates; all 688 Jobs target files present. 44 non-Jobs Next routes require separate build-output mapping.
+- Full row-level evidence: `docs/b2g/B2G-9.0_SEARCH_INDEX_TARGET_AUDIT_SESSION389_2026-12-09.csv`.
+- Report: `session-reports/SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md`.
+
+---
+
+## Session 388 — B2G-9.0 route and Jobs index inventory (2026-12-09)
+
+- Exact Git tree: 37 app page entry files and one route handler; full list in `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv` (38 rows).
+- Committed `public/sitemap.xml`: 732 URLs, 688 Jobs URLs. Committed `public/jobs/search.json`: 662 rows (268 authority, 35 exam, 348 post, 4 register, 7 notice); 659 unique URL strings; seven notice fragments; three repeated URL occurrences.
+- `docs/m4/sitemap_audit/route_classification.json`: historical 133 pre-policy app entries / 44 include / 89 exclude; source-level only, rendered HTML unavailable due build memory limit. `route_decisions_m4.json` D6 maps notice fragments to vacancy routes.
+- Report: `session-reports/SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md`.
+
+---
+
+## Session 387 — B2G-9.0 product surface inventory kickoff (2026-12-09)
+
+- Branch `senior/b2g90-product-surface-inventory-2026-12-09`; draft PR #27 stacked on PR #26.
+- Read-only first-pass source inspection: `app/page.tsx`; `app/jobs/_gen/build.mjs`; `app/jobs/pages/jobs.js`; `app/jobs/pages/search.js`; detail helpers for authority/exam/state/vacancy-notice; M4 route/search reconciliation tests; exam/test/learning/practice/daily quiz/resources/syllabus routes; `components/PwaSetup.tsx` and worker boundary.
+- Key evidence: Jobs generator recreates `public/jobs/**`; static output must not be hand-edited. Search index is lazy-loaded; generated detail pages use committed data. Notice fragments map to vacancy detail routes. Current service worker is network-only and does not provide offline content caching.
+- Full route/sitemap/consumer matrix and saved-state storage ownership remain NOT COMPLETE. No runtime/browser proof or gate pass claimed.
+- Report: `session-reports/SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md`.
+
+---
+
 ## Session 386 — B2G-8.6 owner acceptance and B2G-9.0 authorization (2026-12-09)
 
 - Owner decision: D-B2G-030 — B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.

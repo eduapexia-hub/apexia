@@ -1,3 +1,59 @@
+## Senior Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
+
+- B2G-9.0 inventory gate: **TECHNICALLY COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE**. No 9.1 start until owner disposition.
+- 732 sitemap URLs / 0 duplicates: 688 Jobs URLs exactly equal 688 committed generated Jobs HTML route targets; 44 app URLs exactly equal 44 app sitemap allowlist entries. Search index 662 rows / 659 distinct URLs / 0 missing generated targets; four register rows share one route; seven notice fragments use the notices index.
+- Inventory coverage: 37 app page sources + one JSON route handler; 38 Life Engine HTML routes separately excluded from sitemap; 40 shared components; 22 client state/persistence surfaces; 16 findings/orphan dispositions. Every route/component/state surface has a named Senior B2G-9.4 test owner and planned test contract.
+- Exact 9.0 artifacts: `B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv`, `B2G-9.0_APP_ROUTE_SOURCE_AND_TEST_OWNER_MATRIX_SESSION391_2026-12-09.csv`, `B2G-9.0_LIFE_ENGINE_NON_SITEMAP_ROUTE_INVENTORY_SESSION391_2026-12-09.csv`, `B2G-9.0_SHARED_COMPONENT_CONSUMER_AND_TEST_OWNER_SESSION391_2026-12-09.csv`, `B2G-9.0_COMPLETE_CLIENT_STATE_PERSISTENCE_INVENTORY_SESSION391_2026-12-09.csv`, `B2G-9.0_FINDINGS_ORPHANS_AND_FOLLOWUP_DISPOSITION_SESSION391_2026-12-09.csv`.
+- Qualifications: Next per-path export audit inventory is not retained (8.6 CI reported aggregate 2,024 HTML); no 9.0 tests were run; browser/HTTP/device/accessibility/privacy/security runtime checks remain NOT RUN; TestPlayer autosave wording, onboarding IP lookup, admin local-PIN boundary and push retention are assigned to later gates. No code changes.
+- PR #27 OPEN/DRAFT/UNMERGED on `senior/b2g90-product-surface-inventory-2026-12-09`; PR #26 remains OPEN/DRAFT/UNMERGED. No merge/deployment/DB/auth/RLS/secrets/Actions/billing action.
+- B2G-9.1 remains gated pending owner acceptance. B2G-8.6 D-B2G-030 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md.
+
+---
+
+## Senior Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
+
+- Added 12-row `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
+- Source-confirmed device/session/browser/remote surfaces: profile/follows/study days/lesson progress/mistakes/test history in localStorage; language and push dismissal in localStorage; LiveBoard 60-second sessionStorage snapshot; PushManager subscription + Supabase push endpoint; onboarding profile upsert only when signed in. No sync identified for several student-progress surfaces.
+- Candidate B2G-9.2 finding: TestPlayer says answers auto-save as tapped, but inspected code keeps in-progress answers in component state and writes result history only after submission. No per-answer persistence found in that component. Logged for later truthfulness disposition; no fix in 9.0 inventory.
+- Optional `ipapi.co/json` city/region lookup in signed-in onboarding sync requires privacy/consent review. Service worker remains network-only; LiveBoard session snapshot is not offline cache.
+- B2G-9.0 remains IN PROGRESS / PARTIAL; full storage API search, read/write/deletion caller mapping, privacy-policy crosswalk, shared components, dynamic route/build-output, orphan/test-owner matrix remain open. 9.1 gated.
+- Report: session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md.
+
+---
+
+## Senior Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
+
+- `public/jobs/search.json`: 662 rows / 659 distinct URLs. All 662 rows resolve to committed generated HTML targets (0 missing). Four register entries intentionally share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy detail routes. Created `docs/b2g/B2G-9.0_SEARCH_INDEX_TARGET_AUDIT_SESSION389_2026-12-09.csv` with all rows and target evidence.
+- `public/sitemap.xml`: 732 URLs, 688 Jobs URLs, zero duplicate URL strings. All 688 Jobs URLs resolve to generated HTML files. The remaining 44 non-Jobs Next routes need build-output reconciliation; this source-tree check does not claim their rendered build/HTTP success.
+- B2G-9.0 remains IN PROGRESS / PARTIAL. Remaining: dynamic concrete URL and Next build output reconciliation; UI consumer semantics; detail/source/freshness/learning/syllabus links; saved/progress/notification/admin storage; shared component and orphan inventory; test owner assignment. 9.1 gated.
+- Report: session-reports/SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md.
+
+---
+
+## Senior Session 388 — B2G-9.0 route and Jobs inventory checkpoint (2026-12-09)
+
+- Exact tree: 37 app page entry files + one `route.ts` endpoint. Committed `public/sitemap.xml`: 732 URLs, including 688 Jobs URLs. `public/jobs/search.json`: 662 rows (268 authority, 35 exam, 348 post, 4 register, 7 notice), 659 distinct URL strings, seven notice fragments; three repeated URL occurrences require adjudication.
+- Added `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv` (38 source-entry rows). It is an initial source register, not complete surface/consumer acceptance.
+- M4 legacy route classification (133 pre-policy app entries; 44 include / 89 exclude) is explicitly source-level with rendered build not obtained; retain as historical evidence, not current runtime proof. D6 maps seven notice fragments to seven vacancy detail routes.
+- Remaining: concrete dynamic URL/sitemap reconciliation; all search-row target/duplicate audit; generated Jobs orphan/discovery mapping; shared component and storage/persistence consumers; source/freshness and syllabus/learning crosswalk; test owners and orphan list.
+- B2G-9.0 remains IN PROGRESS / INVENTORY PARTIAL; B2G-9.1 gated. No app/data/generated/runtime changes.
+- Report: session-reports/SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md.
+
+---
+
+## Senior Session 387 — B2G-9.0 product surface inventory (2026-12-09)
+
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030. B2G-9.0 START AUTHORIZED.
+- B2G-9.0 is IN PROGRESS on `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on B2G-8.6 PR #26 branch. PR #27: https://github.com/eduapexia-hub/apexia/pull/27.
+- Initial read-only source map recorded in Session 387: home/Jobs hub/search/generated detail contracts; exams/tests/learning/practice/resources/syllabus; PWA/offline. Full 37-route/sitemap/consumer mapping, saved-state ownership and orphan inventory remain OPEN.
+- No application/canonical/generated data changes, Actions dispatch, DB/auth/secrets, production, deployment, cache enablement or billing.
+- Next: complete route-to-surface traceability matrix and list orphan/undocumented consumers. 9.1 remains gated until 9.0 exit review.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md.
+
+---
+
 ## Senior Session 386 — B2G-8.6 qualified seal; B2G-9.0 released (2026-12-09)
 
 - Owner decision D-B2G-030: **B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; **B2G-9.0 START AUTHORIZED**.
@@ -2512,3 +2568,12 @@ Latest app source change removes fixed 8/64/120px PWA status-notice offsets and 
 ## Senior Session 378 — B2G-8.5 prompt bound and CI status (2026-12-09)
 
 Follow-up source change bounds install prompt content height/max-height and adds internal overflow when it is shifted below measured status notices; source assertion added. PR #25 latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, OPEN/DRAFT/UNMERGED. Run 48231321251 remains pending with no job results for earlier candidate; no exact latest-head Actions run surfaced. New source/test/build gate NOT VERIFIED. Manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS acceptance NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.
+
+## Current verified checkpoint — Senior Session 392 (2026-12-09)
+
+- **B2G-9.0: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Session 391 inventory accepted: 732 sitemap URLs (688 Jobs exact generated-route match; 44 app exact allowlist match), 0 duplicates; search 662 rows / 659 distinct URLs / 0 missing targets; 38 app source entries; 38 Life Engine routes; 40 components; 22 state/persistence surfaces; 16 findings. All surfaces assigned Senior B2G-9.4 test owners.
+- Qualifications remain NOT RUN / OPEN: per-path Next export artifact not retained; no 9.0 tests; no browser/HTTP/device/accessibility/privacy/security runtime checks; TestPlayer autosave truthfulness; onboarding IP lookup privacy; admin PIN authorization boundary; push retention/unsubscribe/account association; independent review unavailable.
+- **B2G-9.1 RELEASED / IN PROGRESS** as the next sequential milestone. Scope: reconcile authority identity, conducting body, employer, post, exam family, recruitment cycle, stage, syllabus and notice relationships. Keep legacy compatibility edges distinct; do not infer vacancy-post joins or authority roles; document withheld/ambiguous relations and denominators.
+- PR #27 remains OPEN/DRAFT/UNMERGED and is the B2G-9.0 evidence branch; no merge was performed.
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS (D-B2G-030); B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Session 392 did not execute app tests, Actions, deployment, DB operations, external runtime checks or billing actions. No independent reviewer was available.

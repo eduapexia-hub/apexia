@@ -1,3 +1,33 @@
+## Current checkpoint — Senior Session 391 (2026-12-09)
+
+B2G-9.0 inventory/traceability technical gate is COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE. Evidence: 732 sitemap URLs / zero duplicates; 688 Jobs URLs exactly match generated Jobs HTML targets; 44 app URLs exactly match allowlist; search 662 rows / 659 distinct URLs / zero missing targets; 38 app source entries, 38 separate Life routes, 40 components, 22 state surfaces and 16 findings. Every surface has a Senior B2G-9.4 test owner. No 9.0 tests or runtime checks were run. Per-path Next export artifact not retained; TestPlayer autosave wording, IP lookup, admin PIN boundary and push retention remain follow-ups. B2G-9.1 gated pending owner disposition. B2G-8.6 D-B2G-030 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 deferred; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 390 (2026-12-09)
+
+B2G-9.0 remains IN PROGRESS / PARTIAL. A 12-row client state/persistence inventory now documents localStorage profile/follows/progress/history, language and push dismissal; browser PushManager; Supabase profile/push interactions; and LiveBoard sessionStorage snapshot. A candidate TestPlayer “auto-save” copy mismatch and optional IP city/region lookup are logged for later B2G-9.2/privacy review. No code fix. Route/search/sitemap subchecks remain recorded; complete UI consumer, storage caller/deletion, privacy, source/freshness/learning, shared component and orphan/test-owner traceability remains open. B2G-9.1 gated. B2G-8.6 qualified seal D-B2G-030; B2G-8 overall and M5 not accepted; B2-F G-11 deferred; M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 389 (2026-12-09)
+
+B2G-9.0 remains IN PROGRESS / PARTIAL. Search index 662 rows / 659 distinct URLs, all generated targets present; four register rows share one route and seven notice fragments map to vacancy details. Sitemap 732 URLs / 688 Jobs URLs, zero duplicates, all Jobs targets present; 44 non-Jobs Next routes need build-output mapping. Full UI/data/source/freshness/learning/saved-state/component/PWA/error/orphan traceability remains open; 9.1 gated. B2G-8.6 remains SEALED WITH QUALIFICATIONS; B2G-8 overall and M5 NOT ACCEPTED; B2-F G-11 deferred; M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 388 (2026-12-09)
+
+B2G-8.6 is SEALED WITH QUALIFICATIONS under D-B2G-030. B2G-9.0 remains IN PROGRESS / INVENTORY PARTIAL on PR #27. Current exact source tree has 37 app page entries + one JSON route handler; sitemap has 732 URLs / 688 Jobs URLs; Jobs search index has 662 rows / 659 distinct URL strings / seven notice fragments. A 38-row source route inventory CSV is committed. Full dynamic URL, search target/duplicate, shared component, saved-state/storage, PWA/error and orphan-consumer traceability remains open; B2G-9.1 gated. B2G-8 overall and M5 remain unaccepted; B2-F G-11 deferred; M6 ineligible.
+
+---
+
+## Current checkpoint — Senior Session 387 (2026-12-09)
+
+B2G-8.6 is SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030. B2G-9.0 is IN PROGRESS on isolated branch `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on PR #26. Initial read-only source map is in Session 387; complete 37-route/sitemap, search/detail/learning/saved-state/PWA/error consumer traceability and orphan inventory remain open. No application or canonical data changes. B2G-9.1 remains gated; B2G-8 overall and M5 remain unaccepted; B2-F G-11 deferred; M6 ineligible.
+
+---
+
 ## Current checkpoint — Senior Session 386 (2026-12-09)
 
 B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030. Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS (14/14 steps; 62/62 explicit tests). Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. Admin JS chunk warning remains (1,911,989 raw / 773,993 gzip / 692,283 Brotli). No-JS browser, fresh CWV/HTTP, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader, offline/API retry/storage/worker/push/deep-link checks remain NOT RUN. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
