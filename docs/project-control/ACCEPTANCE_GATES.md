@@ -2318,3 +2318,10 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 ### Session 373 final automated gate result
 
 Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1: npm ci; eight B2G-8.5 source assertions; inherited B2G-8.4 network UX and AdminEditors suites; TypeScript; production build and repository assertions all PASS. Six commits after the tested candidate to current PR #25 head 4432875a631a8f1c1e2153e8a55b44de25772029 are project-control/session-report documentation only. Automated source/build gate is closed for this candidate; manual device/rendered accessibility/installability/network/storage/push/no-JS gates remain NOT RUN. B2G-8.5 remains IN PROGRESS / NOT SEALED.
+
+
+### Session 374 final exact-head CI disposition
+
+Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS at exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`: locked dependency install, eight B2G-8.5 source tests, inherited B2G-8.4 network UX/AdminEditors suites, TypeScript, production build and repository assertions all PASS. Current PR #25 head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d` is 12 docs/control-only commits ahead; no app/test/package/workflow source changed after tested candidate. Cloudflare preview success is preview-only.
+
+Manual/device/rendered accessibility/installability/network/storage/service-worker/push/no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; no owner acceptance inferred. See Session 374 report.
