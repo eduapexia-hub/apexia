@@ -50,7 +50,7 @@ export function buildOfflineManifest({ outDir, buildId = "local", now = new Date
   };
 
   for (const route of LEGAL_ROUTES) {
-    add(addFile(outDir, route + ".html", "legal-page", { freshMs: 7 * DAY, staleMs: 30 * DAY }));
+    add(addFile(outDir, route + ".html", "legal-page", { path: "/" + route, freshMs: 7 * DAY, staleMs: 30 * DAY }));
   }
 
   const learnDir = path.join(outDir, "learn");
@@ -60,7 +60,7 @@ export function buildOfflineManifest({ outDir, buildId = "local", now = new Date
     const segments = rel.slice("learn/".length).split("/");
     if (segments.length < 2 || segments.length > 4 || segments.some((part) => part === "index.html" || part.startsWith("_"))) continue;
     const kind = segments.length === 2 ? "subject-page" : segments.length === 3 ? "topic-page" : "lesson-page";
-    add(addFile(outDir, rel, kind, { freshMs: 7 * DAY, staleMs: 30 * DAY }));
+    add(addFile(outDir, rel, kind, { path: "/" + rel.slice(0, -5), freshMs: 7 * DAY, staleMs: 30 * DAY }));
   }
 
   const testsDir = path.join(outDir, "tests");
@@ -68,7 +68,7 @@ export function buildOfflineManifest({ outDir, buildId = "local", now = new Date
     if (!file.relative.endsWith(".html")) continue;
     const slug = path.basename(file.relative, ".html");
     if (file.relative.split("/").length !== 2 || RESERVED_TEST_ROUTES.has(slug) || slug.startsWith("_")) continue;
-    add(addFile(outDir, file.relative, "seed-test-page", { freshMs: DAY, staleMs: 7 * DAY }));
+    add(addFile(outDir, file.relative, "seed-test-page", { path: "/" + file.relative.slice(0, -5), freshMs: DAY, staleMs: 7 * DAY }));
   }
 
   const lessonIndexPath = path.join(outDir, "learn-journey-index.json");
