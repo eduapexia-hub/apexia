@@ -1679,3 +1679,7 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 ## New report — 2026-12-09 (Session 384)
 
 | [SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md](SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md) | Sole Senior — B2G-8.6 static artifact audit correction and exact-CI replacement | Memoizes shared assets, corrects inline-JS accounting, fixes Brotli quality at 5, adds audit fixture tests and complete generated-HTML inventory; records prior cancelled runs and current exact run 48237067468 still in progress. |
+
+## New report — 2026-12-09 (Session 385)
+
+| [SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md](SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md) | Sole Senior — B2G-8.6 exact-CI completion and qualified owner handoff | Final exact run 48237461428 PASS on 7b0470b; 62/62 explicit tests pass; static audit 2,024 HTML / 67 JS / 1 CSS / 0 missing references; documents metrics, admin-bundle warning, offline/privacy boundary and NOT RUN browser/manual qualifications. Ready for owner acceptance; not sealed. |
