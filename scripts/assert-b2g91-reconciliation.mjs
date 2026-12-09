@@ -314,7 +314,10 @@ for (const r of lineage.records) {
 assert(lineage.records.filter((x) => x.memo_exact === "CONTRADICTED_BY_PDF_BODY; BODY_DATE_16_11_2026").length === 1, "exactly one Purulia Memo 3158 body/listing date contradiction must remain explicit");
 assert(lineage.records.filter((x) => x.memo_exact === "CAPTURED_FROM_PDF_BODY; SOURCE_LISTING_FIELD_EMPTY").length === 2, "both Bankura panel memo numbers must be captured from their PDF bodies");
 
-// Session 434: official DCPU memo prefixes are DCPS (not the earlier DPCS transcription).\n// House Father UR/ST are separate source-page attachments; only the two owner-uploaded\n// panel PDFs have local SHA/Git custody. Source-only PDFs must retain blank hashes.\nconst bankuraPanelSources = csv("docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv");
+// Session 434: official DCPU memo prefixes are DCPS (not the earlier DPCS transcription).
+// House Father UR/ST are separate source-page attachments; only the two owner-uploaded
+// panel PDFs have local SHA/Git custody. Source-only PDFs must retain blank hashes.
+const bankuraPanelSources = csv("docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv");
 assert(bankuraPanelSources.headers.length === 17 && bankuraPanelSources.records.length === 6, "Bankura DCPU source capture must contain six rows / 17 columns");
 assert(unique(bankuraPanelSources.records.map((x) => x.attachment_url)), "Bankura DCPU source attachment URLs must be unique");
 assert(bankuraPanelSources.records.every((x) => x.memo_date === "2025-12-11" && ["1342/DCPS/BNK", "1343/DCPS/BNK"].includes(x.memo_number)), "Bankura DCPU source capture must preserve exact DCPS memo identities and date");
