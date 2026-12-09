@@ -1,3 +1,18 @@
+## Senior Session 424 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **37 F07 exact-cycle/notice gaps** remain. Session 424 added exact cycle candidates for PSC Fire Operator 2018, Forest Service 2018, WBPRB 2019/2023/2024, PSC 2023/2024 and other families, but no canonical cycle IDs or cycle-authority links are created.
+- **Remaining low-confidence source work:** 61 of the original 147 LOW-confidence semantic rows remain untouched in Session 424; 46 of the 95 lexical-only exam-post rows remain untouched.
+- **WBPRB post boundaries:** Fire Engine Operator-cum-Driver, Leading Fireman and Station Officer (Fire), and Probation-cum-After Care Officer need exact issuer/appointing-authority evidence.
+- **WBBPE/WBSSC boundary:** Headmaster/Headmistress and Librarian replacement issuers remain unresolved; five mismatch candidates need exact row-level canonical proposals.
+- **Formflix role correction:** official High Court 2024 LDA notice establishes Formflix as e-admit-card portal. Canonical `conducting` role needs owner-approved correction to portal role for bounded cycle; no mutation applied.
+- **Municipal and utility cycles:** WBMSC first-party main-domain advertisement originals remain outstanding; power-OE/JE families remain composite across WBSEDCL/WBSETCL and require exact cycle splitting.
+- **Notice PDFs:** seven vacancy notice PDF bodies/hashes not verified.
+- **Independent review:** no second human reviewer.
+- **Canonical remediation:** 53 alias duplicates, 36 contradiction/scope candidates, 10 eligibility relation-type candidates and F07 role errors remain proposal-only pending explicit owner approval.
+- **CI scope:** Actions validates exact snapshot and audit artifacts only; it does not establish every source truth or application runtime.
+
+---
+
 ## Senior Session 423 — remaining B2G-9.1 exit blockers (2026-12-09)
 
 - **37 F07 cycle/notice gaps:** exact issuer notice/cycle binding remains open. Session 423 improved statutory context for #5 but did not reduce the 37/59 denominator.
