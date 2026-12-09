@@ -8,7 +8,7 @@ Continued B2G-8.5 from Session 378. Read the Library copy of `ApexJobMasterGPT.m
 - Branch: `senior/b2g85-device-accessibility-validation-2026-12-09`.
 - PR #25 remains OPEN / DRAFT / UNMERGED; base is `senior/b2g84-admineditors-audit-2026-12-08`.
 - Session 378's report recorded source/test head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, while the live PR at session start was `a398346b47d50cae5b0b2c47e348e217efb9cade`. The latter was verified live; Session 378 report's older head reference was not reused.
-- Starting live PR head: `a398346b47d50cae5b0b2c47e348e217efb9cade`. Latest source/test candidate for this session: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`. Final task-branch HEAD after relay/control updates: `fad7087c855fbbe34b423be8b418710dee10be3b`.
+- Starting live PR head: `a398346b47d50cae5b0b2c47e348e217efb9cade`. Latest source/test candidate for this session: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`. Subsequent relay/control commits are on the same task branch; see live PR #25 for the final branch HEAD.
 - Relevant implementation commit: `360925046f1bc6fa5778d3be8b5bf5af3cea4c43`; regression-test follow-up: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
 
 ## Investigation and changes
