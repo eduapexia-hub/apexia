@@ -1,3 +1,13 @@
+## Senior Session 387 — B2G-9.0 product surface inventory kickoff (2026-12-09)
+
+- Started owner-authorized B2G-9.0 on isolated branch `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on PR #26 branch.
+- Read-only first-pass inspection of home, static Jobs hub/search, generator/detail contracts, route reconciliation tests, exams/tests/learning/practice/resources/syllabus and PWA source. See Session 387 for paths and initial mapping.
+- Full 37-route/sitemap mapping, every consumer/data contract, saved-state ownership, orphan/undocumented route/component inventory and test-owner matrix remain OPEN. No gate pass claimed; B2G-9.1 remains gated.
+- No code/data/generated output/Actions/DB/deployment/billing changes. B2G-8.6 qualified seal D-B2G-030 preserved; B2G-8 overall and M5 remain unaccepted; B2-F G-11 deferred; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md.
+
+---
+
 ## Senior Session 386 — B2G-8.6 owner-qualified seal and B2G-9.0 kickoff (2026-12-09)
 
 - Owner decision D-B2G-030: B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
