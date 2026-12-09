@@ -1,3 +1,15 @@
+## Current execution checkpoint — Senior Session 428 (2026-12-09)
+
+- Owner decision D-B2G-032 approved exactly 35 F07 ready rows; 24 held rows remain excluded.
+- Additive relation migration applied: 27 stable exam cycles, 27 cycle-authority role edges, two alias crosswalks. 20 roles are verified under the exact-primary HTTPS threshold; seven remain review_required.
+- Preserved v1 compatibility: 59 legacy exam_authority rows and all 35 exam.authority_slugs values unchanged/in exact parity; vacancy_post remains empty.
+- Current 37-edge gap disposition: 16 now have cycle records/role edges; 21 remain open. Four other cycle roles are outside the historical 37-gap denominator.
+- Exact CI run 48265571977 SUCCESS at ee8a510: focused cycle contract, B2G-1 data foundation (24 checks, 6 warnings, 0 failures), B2G-9.1 integrity, and 688-page Jobs build / 732 sitemap URLs all PASS. Six exam-family semantic warnings remain explicitly open.
+- The latest follow-up gap-disposition assertion was committed after the run and still requires exact-head CI. Seven PDF bodies/hashes and independent review remain open.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED.
+
+---
+
 ## Current execution checkpoint — Senior Session 427 (2026-12-09)
 
 - Owner decision D-B2G-032 approves the 35 F07 OWNER_DECISION_READY rows; 24 held rows remain excluded. Exact row dispositions: `docs/b2g/B2G-9.1_APPROVED_35_ROW_IMPLEMENTATION_DISPOSITION_SESSION427_2026-12-09.csv`.
