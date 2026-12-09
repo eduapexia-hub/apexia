@@ -2286,3 +2286,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Issuer-authored 2023 Information to Applicants: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf — WBPRB selection stages and merit list; appointing authority deferred to Schedule-I of West Bengal Services (CCA) Rules 1971.
 - WBPRB 2020 interview notice for Warders/Female Warders under Directorate of Correctional Services, 2019: https://prb.wb.gov.in/uploads/recruitment/1655498863--1640249541_ff2c9a998b97e5d30b50.pdf
 - F07 edge #27 annotated; 2019 and 2023 are distinct cycles; no canonical cycle ID. Report: `docs/project-control/session-reports/SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md`.
+
+
+### Session 411 — PSC exam-family cycle separation
+
+- Audit & Accounts: PSC Advt 17/2020 and separate 2019/2023/2024 cycle evidence: https://psc.wb.gov.in/Download?param1=Cur_20201209114222_ADVT172020schemesyllabus.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20200122174110_2735246.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20241207150313_IndicativeAdvertisementNo.10_2024.pdf&param2=advertisement
+- Clerkship 2019 and 2023 separate PSC notices: https://psc.wb.gov.in/Download?param1=20210930183411_5-2019.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20241026141833_Announcement.pdf&param2=advertisement ; https://www.psc.wb.gov.in/Download?param1=An_20251104115312_Clerkship_13_23.pdf&param2=advertisement
+- Judicial Service 2022 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20221230114718_Indicative.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement
+- WBCS 2023 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20230222163540_INDICATIVEADVERTISEMENT_2023.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement
+- F07 edges #1, #3, #28, #55 annotated; no canonical cycle bindings. Report: `docs/project-control/session-reports/SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md`.
