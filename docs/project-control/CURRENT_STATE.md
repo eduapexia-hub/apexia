@@ -1,3 +1,15 @@
+## Current verified checkpoint — Senior Session 413 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 413 reverified WBHRB's live official-host statement and recruitment-notice scope. The Board labels `wbhealthprotal.org` its "Only Official Website"; its homepage lists post-specific advertisements and HRB SEC / Department of H&FW follow-up notices. The separate `hr.wbhealth.gov.in/ApplicantLogin` page identifies itself as a Department of Health and Family Welfare online application portal; it does not establish ownership/redirect relationships with WBHRB alternate domains.
+- F07 #23 (`hrb.wb.gov.in`) and #24 (`wbhrb.in`) have bounded evidence annotations, but both candidate alternate-domain provenance questions remain unresolved. No alias merge, canonical identity, cycle ID, employer mapping or graph relation created.
+- F07 ledger: 59 data rows / 92 columns, all widths consistent; 37 exact-cycle/notice-unbound rows remain unbound. Session 413 annotated #23/#24 only; 57 rows not reverified in this session. Ledger commit: `c209c3c2576b869eea859b0358e7535d32481284`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: continue remaining F07 authority/exam edge evidence gaps; then reconcile 380 authority-post and 145 exam-post edges and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 408 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED). Session 408 reverified PSC ICDS Supervisor and Miscellaneous Services cycle evidence.
