@@ -1,8 +1,9 @@
-## Current checkpoint — Senior Session 381 (2026-12-09)
+## Current checkpoint — Senior Session 382 (2026-12-09)
 
-B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029. B2G-8.6 is now IN PROGRESS on isolated branch `senior/b2g86-performance-regression-2026-12-09`, draft PR #26 stacked on the 8.5 branch. Initial candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) was in progress at checkpoint. Added deterministic static artifact inventory, post-build route/bundle checks and fail-closed service-worker cleanup regression. Existing performance baselines date from 2026-11-20 and are not fresh browser evidence. Physical device/browser and Core Web Vitals checks remain NOT RUN. PR #25 stays open/draft/unmerged; no cache enablement, merge, deployment, DB/auth or billing action. B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. See Session 381 report.
+B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029. B2G-8.6 remains IN PROGRESS on isolated branch `senior/b2g86-performance-regression-2026-12-09`, draft PR #26 stacked on PR #25's 8.5 branch. Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) has steps 1–8 PASS, static audit step 9 IN_PROGRESS and inherited regression steps 10–13 PENDING. Ten intervening commits are documentation-only. Static audit is HTML/JS/CSS only and not browser performance/HTTP transfer. Historical performance baselines date from 2026-11-20. Physical device/browser and Core Web Vitals checks remain NOT RUN. PR #25/#26 remain open/draft/unmerged; no cache enablement, merge, deployment, DB/auth or billing action. B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. See [Session 382](session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md).
 
 ---
+
 
 ## Current checkpoint — Senior Session 380 (2026-12-09)
 
