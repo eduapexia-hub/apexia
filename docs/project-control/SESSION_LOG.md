@@ -1,3 +1,13 @@
+## Senior Session 386 — B2G-8.6 owner-qualified seal and B2G-9.0 kickoff (2026-12-09)
+
+- Owner decision D-B2G-030: B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
+- Verified exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static audit 2,024 HTML/67 JS/1 CSS/0 missing refs. PR #26 head 2bf9a444eb4cdd311b2b3aa3eb0292b005119ae6; 21 docs/control-only commits beyond tested candidate.
+- Retained NOT RUN browser/device/accessibility/performance/network/storage/worker/push qualifications; admin chunk warning. Worker remains network-only.
+- Next: B2G-9.0 read-only product-surface and route traceability inventory. PR #25/#26 open/draft/unmerged; no merge/deploy/DB/auth/secrets/cache/billing. B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+- Full report: session-reports/SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md.
+
+---
+
 ## Senior Session 385 — B2G-8.6 exact-CI completion and qualified handoff (2026-12-09)
 
 - Exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; run 48237461428 SUCCESS, steps 1–14 all pass.
