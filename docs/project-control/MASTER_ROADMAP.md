@@ -1,3 +1,18 @@
+## Current execution checkpoint — Senior Session 424 (2026-12-09)
+
+- Session 424 adds 86 primary-source source-review annotations to the 525-row semantic ledger (24 columns) and 32/59 F07 exam-authority annotations (128 columns).
+- 37 exact-cycle/notice-unbound F07 rows remain unbound. No canonical cycle IDs/relations were created.
+- WBPRB mandate and exact 2019/2023/2024 cycles were reverified; 20/24 WBPRB mixed-family post rows have broad service-family support, four remain unresolved.
+- WBBPE primary and primary-special-education scope is evidenced; five upper-primary/secondary/higher-secondary/non-teaching rows are WBBPE mismatch candidates with WBSSC evidence; Headmaster/Librarian remain unresolved.
+- PSC Clerkship 2023, Food SI 2018, ICDS 2019, Misc Services 2023, MVI 2018, Fire Operator 2018 and Forest Service 2018 sources were recovered/rechecked. High Court LDA 2024 proves Formflix is an admit-card portal, not conducting authority.
+- Of the original 147 LOW-confidence semantic rows, 86 have Session 424 source review and 61 remain untouched. Of 95 lexical-only exam-post rows, 49 have Session 424 review and 46 remain untouched. Review is not acceptance.
+- Exact-head push run 48258423163 and PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+- Next: review remaining 61 low-confidence rows/46 lexical-only rows, finish all 37 F07 gaps, prepare explicit canonical remediation diffs and obtain approval before applying. PDF body/hash and independent review remain open.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Current execution checkpoint — Senior Session 423 (2026-12-09)
 
 - Official Co-operation Department Rules 104A–106 and 152 now provide first-party statutory support for the WEBCSC vs municipal-commission distinction; F07 #5 remains exact-cycle-unbound pending official advertisement originals and exact employer/post scope.
