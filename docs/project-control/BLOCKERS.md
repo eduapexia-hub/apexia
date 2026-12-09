@@ -12,7 +12,7 @@
 - **Independent review:** owner-performed second review does not replace the required external independent senior review.
 - **Overall:** B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 remains OPEN / DRAFT / UNMERGED.
 
-Session 437 source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`; disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv`. Validator now checks the new source capture and 16/10/8/3 counts; exact push 48372783709 and PR 48372803193 PASS at code candidate 7863a83c7b58534da9ce717670a6834883187c72 (contract PASS; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 sitemap URLs). Later descendants are documentation-only through head a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a.
+Session 437 source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv`; owner packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`; disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv`. Validator now checks the new source capture and 16/10/8/3 counts; exact push 48372783709 and PR 48372803193 PASS at code candidate 7863a83c7b58534da9ce717670a6834883187c72 (contract PASS; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 sitemap URLs). Later descendants are documentation-only through head b02f4f92b680cfa1642e7fe5f7e153cd742131be.
 
 ---
 
