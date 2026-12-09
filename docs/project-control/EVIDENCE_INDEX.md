@@ -1,3 +1,12 @@
+## Session 408 — ICDS Supervisor and Miscellaneous Services cycles
+
+- PSC detailed Advertisement 8/2019: https://psc.wb.gov.in/Download?param1=Ad_20190904171139_8-2019.pdf&param2=advertisement — direct recruitment to ICDS Supervisor (Female only) under WCD&SW Department; PSC selection stages; 2,954 vacancies.
+- PSC scheme/announcement for ICDS 8/2019: https://psc.wb.gov.in/Download?param1=syl_20190905130058_2707006_2019.pdf&param2=advertisement — same 2019 examination and prelim/mains/viva structure.
+- PSC detailed Miscellaneous Services Examination 2023 Advt. 11/2023: https://www.psc.wb.gov.in/Download?param1=An_20231009112256_DetailedAdvtMisc2023Updated.pdf&param2=advertisement — multi-department post list and three examination stages.
+- PSC detailed Miscellaneous Services Examination 2024 Advt. 13/2024: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement — distinct 2024 cycle, same broad multi-department family.
+- PSC indicative 2024 notice: https://psc.wb.gov.in/Download?param1=An_20241223111338_Indicative_Misc.pdf&param2=advertisement.
+- F07 #25/#32 annotated in Session 408; family-level cycle bindings remain unbound; no canonical graph mutation. Report: `session-reports/SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md`.
+
 ## Session 407 — Fire Operator Advertisement 15/2018
 
 - PSC detailed issuer-authored advertisement (legacy application host): https://pscwbapplication.in/pdf18/ADVT-FIRE-OPERATOR.pdf — Fire Operator in West Bengal Fire Services under Fire & Emergency Services Department; direct recruitment and PSC-run written/PMT/endurance/personality stages; 1,452 permanent posts.
