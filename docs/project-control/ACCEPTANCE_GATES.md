@@ -1,3 +1,19 @@
+## Senior Session 384 — B2G-8.6 exact-CI checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Candidate 2acf / run 48236783051 | CANCELLED | Steps 1–9 PASS, including audit fixture test; static audit step 10 cancelled after explicit Brotli quality optimization; inherited steps 11–14 skipped. |
+| Current candidate e6ff / run 48237067468 | IN PROGRESS | Setup, locked install, TypeScript PASS; build IN_PROGRESS; later steps pending. |
+| Static audit fixture regression | PASS — INTERMEDIATE CANDIDATE | Run 48236783051 step 9 passed. Re-run on current exact candidate still pending. |
+| Static artifact audit metrics | PENDING | Current candidate audit not yet run. |
+| Full generated HTML inventory | PENDING — IMPLEMENTED | Audit v2 emits full generated HTML path inventory and count; awaiting exact run. |
+| No-JS browser / fresh CWV / HTTP waterfall | NOT RUN | No browser execution or live network performance evidence. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser/accessibility/zoom/keyboard/screen-reader/offline/storage/worker/push/deep-link/no-JS remain outstanding. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Session 383 static-audit accounting qualification (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
