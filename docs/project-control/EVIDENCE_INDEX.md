@@ -2042,3 +2042,9 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - App commit `e78a8a5480cbf2d26e546c9653ed102e014e8368`: consolidates PWA status notices in responsive measured stack; replaces fixed top offsets; moves install prompt beneath stack. Test commit `dffc36bab1f71d913bfae869a93b2036da72b440` adds ninth source contract; workflow PR base corrected in commit `e8823288a5c6e2ba7fa4a2a913d2dc940251d6a3`.
 - Exact Actions run 48231321251 at test SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at report checkpoint; not PASS. Earlier successful run 48158453887 is old-source evidence only.
 - Manual rendered/device/assistive-tech/network/storage/worker/push/no-JS gates remain NOT RUN. See Session 377 report.
+
+
+### Session 378 — bounded install prompt follow-up
+
+- App source commit `0a868c984ccf29607fd8c74ee12b82e295d06239`: content-sized/max-height bounded install prompt with internal vertical overflow when shifted beneath measured status stack. Test follow-up/latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
+- Actions run 48231321251 still PENDING with empty job list for earlier SHA dffc36bab1f71d913bfae869a93b2036da72b440; no exact latest-head run surfaced. New source/build gate NOT VERIFIED. Manual browser/device acceptance NOT RUN. See Session 378 report.
