@@ -2895,3 +2895,14 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Reverified WBCSC official mandate: SET conducting plus separate selection/recommendation for college posts. 27th SET Advt. 27/SET is a distinct eligibility-test cycle. Flagged unrelated inherited WBP/KP note on edge #50 without deleting historical text.
 - Added four append-only evidence columns to the 59-row CSV; annotated six rows (#50–54, #58), with 53 explicitly not reverified. CSV commit `8477eb8b3711e27191c1819abb7760ff6eb57973`. Session report created and indexed.
 - No tests/Actions/build/runtime/DB/schema/canonical JSON/app code/deployment/billing/merge. No local Git worktree status available through the connector. B2G-9.1 remains IN PROGRESS. Next: exact-source Upper Primary TET/appointment disambiguation and remaining municipal edges.
+
+
+## Senior Session 403 — B2G-9.1 Panchayat and Upper Primary evidence reconciliation (2026-12-09)
+
+- Starting HEAD `987376809ba2398b12a7003f9d688010adef55d9`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN/DRAFT/UNMERGED.
+- Reopened P&RD Order 5198 and exact Notification I/488949/2024 (27-02-2024): 6,652 aggregate direct-recruitment vacancies across four PR-body establishment classes; each district DLSC and separate GTA hill-area DLSC directed to act. Edges #13–14 DLSA/WBSLSA remain contradicted; employer/post-level and district annexure mapping remain open.
+- Inspected issuer-authored 1st SLST(AT) Upper Primary 2016 notification copy: TET 2011/2015 conducted by Central School Service Commission are referenced as eligibility weightage in a separate SLST appointment process. Copy host is third-party; original TET notices/first-party archive not found. WBBPE official TET index labels TET-2022/2023 as Classes I-V Primary.
+- CSV append-only Session 403 columns added; rows #13, #14, #53, #54 annotated; 55/59 not reverified; 59 rows / 52 columns / 0 malformed row widths. Exact cycle bindings unchanged; 37 unbound remain.
+- CSV commit `7a62e295d6ca27d554008809167db00310fa1b5c`; report `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`.
+- No canonical/app/DB changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure. Next: continue remaining F07 edges and then 380 authority-post / 145 exam-post reconciliation.
+
