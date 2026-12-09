@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 387)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md](SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md) | Sole Senior — B2G-9.0 product surface inventory kickoff | Starts owner-authorized B2G-9.0 read-only inventory. First-pass source map covers home/Jobs hub/search/detail, exam/tests/learning/practice/resources/syllabus, generated route contracts and PWA. Full 37-route/sitemap/consumer traceability remains open; no implementation or canonical data change. |
+
+---
+
 ## New report — 2026-12-09 (Session 386)
 
 | Report | Agent / task | Summary |
