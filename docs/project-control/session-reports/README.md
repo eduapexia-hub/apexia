@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 421)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-421-senior-B2G9-1-legacy-relation-semantic-reconciliation.md](SESSION-2026-12-09-421-senior-B2G9-1-legacy-relation-semantic-reconciliation.md) | Sole Senior — B2G-9.1 legacy relation semantic reconciliation | Added a 525-row / 20-column semantic triage for 380 authority-post and 145 exam-post edges. Identified 53 exact alias duplicates, high-confidence contradictions and eligibility-test relation-type errors. 95 text matches remain lexical only; F07 has 37 exact-cycle-unbound edges. No canonical mutations; B2G-9.1 remains open. |
+
 ## New report — 2026-12-09 (Session 420)
 
 | Report | Agent / task | Summary |
