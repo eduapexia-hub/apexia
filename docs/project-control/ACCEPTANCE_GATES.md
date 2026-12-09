@@ -1,3 +1,25 @@
+## Senior Session 380 — B2G-8.5 owner-approved qualified seal and B2G-8.6 release (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Install prompt viewport width/wrapping, measured notice displacement and safe-area height | PASS — SOURCE CONTRACT | Session 379 source assertions cover banner-present and banner-absent height branches, measured status-stack displacement and internal scrolling. |
+| Focused B2G-8.5 source suite | PASS — EXACT SHA | 10/10 assertions in Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888), exact source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`. |
+| Inherited B2G-8.4 network UX and AdminEditors suites | PASS — EXACT SHA | Same exact run; both inherited suites passed. |
+| TypeScript, production build and repository assertions | PASS — EXACT SHA | Same exact run; terminal conclusion SUCCESS. |
+| Branch preview | PASS — PREVIEW ONLY | Cloudflare comment reports successful branch preview for commit `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`; this is not physical-device/browser acceptance or production deployment. |
+| Android/browser installation and standalone launch | NOT RUN — QUALIFICATION | No named device/OS/browser runtime evidence. |
+| Rendered responsive/landscape/large-text/200% zoom/safe-area and concurrent notice/prompt overlap | NOT RUN — QUALIFICATION | Source assertions do not prove rendered geometry or reflow. |
+| Keyboard/focus, TalkBack/desktop screen reader and computed contrast | NOT RUN — QUALIFICATION | No rendered/assistive-technology execution; calculated/source contrast is not computed runtime proof. |
+| Offline/API failure/reconnect/retry/input preservation, storage/clear-data/reinstall, worker lifecycle/multi-tab, push/deep-link and no-JS routes | NOT RUN — QUALIFICATION | Manual matrix remains outstanding; no false offline-content or cache claim. |
+
+**B2G-8.5: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029.** The owner expressly directed closure and progression to 8.6 on 2026-12-09. This is a qualified milestone disposition, not a claim that unrun manual checks passed. The listed NOT RUN items remain open evidence obligations and carry into B2G-8.6/B2G-8 closeout as applicable.
+
+PR #25 remains OPEN / DRAFT / UNMERGED; no merge or production deployment is authorized. B2G-8.6 performance/integrity/regression is the next workstream. B2G-8 overall remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. B2G-8.4 qualified seal under D-B2G-028 is unchanged.
+
+Report: `session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md`.
+
+---
+
 ## Senior Session 379 — B2G-8.5 viewport/safe-area layout and exact CI (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
