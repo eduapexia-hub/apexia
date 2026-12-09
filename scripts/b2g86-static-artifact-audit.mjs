@@ -22,20 +22,32 @@ const walk = (dir) => {
   return found;
 };
 const files = walk(out);
-const measure = (buffer) => ({
+const measureBuffer = (buffer) => ({
   raw: buffer.length,
   gzip: gzipSync(buffer, { level: 9 }).length,
   brotli: brotliCompressSync(buffer).length,
   sha256: createHash("sha256").update(buffer).digest("hex"),
 });
+// Static assets are shared by many routes. Compress/hash each exact file once.
+const fileMeasurements = new Map();
+const measureFile = (file) => {
+  if (!fileMeasurements.has(file)) {
+    fileMeasurements.set(file, measureBuffer(fs.readFileSync(file)));
+  }
+  return fileMeasurements.get(file);
+};
 const sum = (items, key) => items.reduce((n, item) => n + item[key], 0);
 const htmlFiles = files.filter((p) => p.endsWith(".html"));
 const jsFiles = files.filter((p) => p.endsWith(".js") && p.includes(path.sep + "_next" + path.sep + "static" + path.sep));
 const cssFiles = files.filter((p) => p.endsWith(".css") && p.includes(path.sep + "_next" + path.sep + "static" + path.sep));
 if (!htmlFiles.length) throw new Error("No exported HTML routes found under out/.");
 
-const jsMeasurements = jsFiles.map((file) => ({ path: path.relative(out, file).split(path.sep).join("/"), ...measure(fs.readFileSync(file)) }));
-const cssMeasurements = cssFiles.map((file) => ({ path: path.relative(out, file).split(path.sep).join("/"), ...measure(fs.readFileSync(file)) }));
+const toRecord = (file) => ({
+  path: path.relative(out, file).split(path.sep).join("/"),
+  ...measureFile(file),
+});
+const jsMeasurements = jsFiles.map(toRecord);
+const cssMeasurements = cssFiles.map(toRecord);
 const htmlMeasurements = [];
 const missingAssets = [];
 for (const file of htmlFiles) {
@@ -56,15 +68,15 @@ for (const file of htmlFiles) {
     }
     refs.add(asset);
   }
-  const js = [...refs].filter((p) => p.endsWith(".js")).map((p) => measure(fs.readFileSync(p)));
-  const css = [...refs].filter((p) => p.endsWith(".css")).map((p) => measure(fs.readFileSync(p)));
-  const inlineJs = [...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)]
-    .map((m) => Buffer.from(m[1], "utf8")).filter((b) => b.length);
-  const htmlBytes = Buffer.from(html, "utf8");
-  const htmlSize = measure(htmlBytes);
-  const inlineJsSizes = inlineJs.map(measure);
-  const jsRaw = sum(js, "raw") + sum(inlineJsSizes, "raw");
-  const jsGzip = sum(js, "gzip") + sum(inlineJsSizes, "gzip");
+  const js = [...refs].filter((p) => p.endsWith(".js")).map(measureFile);
+  const css = [...refs].filter((p) => p.endsWith(".css")).map(measureFile);
+  // Inline scripts are already part of the HTML resource and must not be added
+  // again to the combined HTML + external JS + CSS estimate.
+  const inlineJsRaw = [...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)]
+    .reduce((total, match) => total + Buffer.byteLength(match[1], "utf8"), 0);
+  const htmlSize = measureBuffer(Buffer.from(html, "utf8"));
+  const jsRaw = sum(js, "raw");
+  const jsGzip = sum(js, "gzip");
   const cssRaw = sum(css, "raw");
   const cssGzip = sum(css, "gzip");
   htmlMeasurements.push({
@@ -73,6 +85,7 @@ for (const file of htmlFiles) {
     localJsFiles: js.length,
     jsRaw,
     jsGzip,
+    inlineJsRaw,
     localCssFiles: css.length,
     cssRaw,
     cssGzip,
@@ -82,11 +95,14 @@ for (const file of htmlFiles) {
 }
 const largest = (items, key) => [...items].sort((a, b) => b[key] - a[key]).slice(0, 15);
 const summary = {
-  schema: "apexia.b2g86.static-artifact-audit.v1",
+  schema: "apexia.b2g86.static-artifact-audit.v2",
   commit: process.env.GITHUB_SHA || null,
   generatedAt: new Date().toISOString(),
-  method: "Node.js gzip level 9 and Brotli over exact static-export files; per-resource compression sums; no network/browser measurements",
+  method: "Node.js gzip level 9 and Brotli over exact static-export files; each static asset compressed/hashed once; per-resource compression sums; no network/browser measurements",
   counts: { htmlRoutes: htmlFiles.length, jsChunks: jsFiles.length, cssFiles: cssFiles.length, missingLocalAssets: missingAssets.length },
+  // Complete observed output denominator; this is the generated HTML inventory,
+  // not a claim that every source route entry must emit one unique HTML file.
+  generatedHtmlRoutes: htmlMeasurements.map((item) => item.route).sort(),
   totals: {
     html: { raw: sum(htmlMeasurements.map((x) => x.html), "raw"), gzip: sum(htmlMeasurements.map((x) => x.html), "gzip"), brotli: sum(htmlMeasurements.map((x) => x.html), "brotli") },
     js: { raw: sum(jsMeasurements, "raw"), gzip: sum(jsMeasurements, "gzip"), brotli: sum(jsMeasurements, "brotli") },
