@@ -2456,3 +2456,14 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Exact PR Actions run: [48267282430](https://github.com/eduapexia-hub/apexia/actions/runs/48267282430), SUCCESS; tested PR source revision `9af5298033739fd747d5eaca9ea9bc96f89e4732`, merge ref `de8174a1dcbcc1efae665313a800e5324c1329ce`.
 - Current branch HEAD `524d310dc349da1c8b9a035061283729aa43393c`; compare confirms only documentation changes after the tested source revision.
 - Seven notice PDF body/hash custody remains unverified; see `B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` and Session 420 report. No PDF bytes or SHA-256 values were obtained in Session 430.
+
+
+### Session 431 — latest branch and owner-decision handover
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
+- Applied 35-row migration review packet: `docs/b2g/B2G-9.1_SESSION428_INDEPENDENT_REVIEW_PACKET.md`.
+- Additional held-row source recovery: `docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv`.
+- Additional held-row owner decision packet: `docs/b2g/B2G-9.1_HELD_ROW_OWNER_DECISION_PACKET_SESSION429_2026-12-09.md`.
+- Current 37-edge gap disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv`.
+- Exact PR workflow run 48267282430 SUCCESS at tested source revision 9af5298033739fd747d5eaca9ea9bc96f89e4732; PR #28 remains open/draft/unmerged. Later branch commits are documentation-only.
+- Additional held-row approval remains pending; no canonical data changes were made for the seven source-recovered held edges.
