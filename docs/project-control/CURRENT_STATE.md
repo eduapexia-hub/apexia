@@ -4,15 +4,15 @@ B2G-9.1 remains IN PROGRESS / NOT SEALED. Review/disposition coverage is 147/147
 
 - Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61).
 - F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated).
-- Historical exact-cycle/notice-unbound denominator: 37/59.
-- F07 gap candidate ledger: 37 rows / 12 columns, one-to-one with all unbound edges.
-- F07 canonical role proposal: 59 rows / 15 columns, one-to-one with all legacy F07 edges; all PROPOSED_NOT_APPLIED and gated by separate owner approval.
-- Reviewed ApexJobMasterGPT.md v2.0, archive README, latest reports, current control centre, D-B2G-031, B2G-7.3 and B2G-1 F07 contracts. J-SOURCE-003 remains READY but has no junior assigned; no junior work was started.
-- Final tested candidate: `9f334a4487cc1866fb48807c65246ef8b7bee41a`; push run 48260610123 and PR run 48260617457 PASS. Later commits are project-control/report updates only.
-- PR #28 remains OPEN / DRAFT / UNMERGED on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Historical exact-cycle/notice-unbound denominator: 37/59; 37x12 gap-candidate ledger maps every gap.
+- F07 canonical role proposal: 59 rows / 18 columns, one-to-one with all legacy F07 edges, exact zero-based JSON pointers. 35 OWNER_DECISION_READY; 24 HOLD_SOURCE_OR_IDENTITY_GAP; all 59 PROPOSED_NOT_APPLIED.
+- Owner approval packet: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`. It requests a decision only on the 35 ready rows and excludes the 24 held rows.
+- Read ApexJobMasterGPT.md v2.0, archive README, latest reports, current controls, D-B2G-031, B2G-7.3 and B2G-1 F07 contracts. J-SOURCE-003 remains READY but has no junior assigned; no junior work started.
+- Final tested candidate before the latest proposal/readiness-only updates: `9f334a4487cc1866fb48807c65246ef8b7bee41a`; push #48260610123 and PR #48260617457 PASS. Latest validator now also checks 18 columns, exact pointers and 35/24 readiness and requires a fresh exact-head run.
+- PR #28 remains OPEN / DRAFT / UNMERGED.
 - See [Session 425 report](session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md).
 
-Next: finish exact cycle/source adjudication, prepare exact canonical JSON diff and consumer-impact packet, obtain owner approval before applying changes, verify seven notice PDF bodies/hashes and arrange independent review. B2G-9.0 remains sealed with qualifications; B2-F G-11 remains deferred; M5 remains unaccepted and M6 ineligible.
+Next: validate the final 18-column role proposal, obtain owner decision on the 35 ready rows, finish remaining cycle/source adjudication, verify seven notice PDF bodies/hashes and arrange independent review. B2G-9.0 qualified seal and B2-F G-11 deferred status remain unchanged; M5 remains unaccepted and M6 ineligible.
 
 ---
 
