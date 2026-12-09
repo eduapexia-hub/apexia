@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 437)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-437-senior-B2G9-1-WBMSC-primary-source-recovery-and-disposition.md](SESSION-2026-12-09-437-senior-B2G9-1-WBMSC-primary-source-recovery-and-disposition.md) | Sole Senior — B2G-9.1 WBMSC primary-source recovery | Recovered exact issuer-authored portal PDF text for WBMSC Ads 12/2025 and 02/2026; mapped 13 Development Authorities to 13 existing canonical records (10 exact, 3 first-party UDMA spelling variants); advanced F07 #37/#57 to source-ready owner decision; updated 37-row disposition to 16 cycle-bound / 10 evidence-open / 8 held / 3 contradicted. No canonical changes; PDF byte hashes remain unavailable. |
+
+---
+
 ## New report — 2026-12-09 (Session 434)
 
 | Report | Agent / task | Summary |
