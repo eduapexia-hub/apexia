@@ -1,3 +1,18 @@
+## Senior Session 434 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Repository KPS is Krishi Prayukti Sahayak, distinct from WBPRB KPS. F07 #30/#31 remain held pending the historical WBSSC entity/role plan and separate owner approval. |
+| Bankura DCPU original notice evidence | PASS — SOURCE VISUALLY VERIFIED | Official 1342/DCPS/BNK and 1343/DCPS/BNK four-page notices visually reviewed. Original PDFs are not locally byte-custodied or hashed. |
+| House Father panel scope | PASS WITH QUALIFICATION — SOURCE FOUND | Official page lists separate House Father UR and ST one-page attachments. Both visually reviewed; each shows four candidates, one selected/three empanelled, validity through 08-02-2028. Binary bytes/SHA-256/Git blob not retrieved. |
+| DCPU panel memo identity | PASS — TRANSCRIPTION CORRECTED | Original notices, panel PDFs and official Bankura listing confirm 1342/DCPS/BNK and 1343/DCPS/BNK, dated 11-12-2025. Previous DPCS transcription corrected in lineage and custody manifest. |
+| Owner-uploaded PDF custody | PASS WITH QUALIFICATION | 13 uploaded PDFs remain archive/branch hash matched. Two DCPU panel PDFs among them have SHA-256 and Git blob values; four additional official PDFs are source-verified but not byte-custodied. |
+| Notice body-to-row mapping | PARTIAL — OPEN | House Father source-level scope gap resolved; three uploaded filename/body mismatches remain. Purulia Memo 3158 date/application/publication distinctions remain explicit. |
+| Notice-lineage validator | PENDING — EXACT HEAD | Session 434 added a six-row / 17-column official source-capture register and corrected memo prefix. Await exact push and PR CI. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | F07 evidence gaps, residual semantic/source work and external independent review remain open. |
+
+---
+
 ## Senior Session 433 — B2G-9.1 acceptance gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
