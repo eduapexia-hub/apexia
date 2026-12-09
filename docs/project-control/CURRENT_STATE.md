@@ -1,3 +1,11 @@
+## Current verified checkpoint — Senior Session 403 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 403 reverified P&RD Notification I/488949/2024 (27-02-2024) for 6,652 direct-recruitment vacancies across Gram Panchayat, Panchayat Samiti, Zilla Parishad and Siliguri Mahakuma Parishad establishments. Each district DLSC and a separate GTA hill-area DLSC is directed to act under extant rules; P&RD is issuer/administrative department, DLSCs are selection actors, PR-body establishments are employers. DLSA/WBSLSA edges #13–14 remain contradicted.
+- Upper Primary evidence: an issuer-authored 2016 Central School Service Commission notification copy states TET 2011 and TET 2015 conducted by the Commission were accepted as 40-mark weightage in the separate 1st SLST(AT) Upper Primary 2016 appointment process. Copy host is a non-Commission helpdesk domain; original TET notices/first-party archive locator remain unresolved. WBBPE's official index labels its TET-2022/2023 as Classes I-V Primary. Rows #53–54 remain cycle-unbound; no TET/SLST cycle ID inferred.
+- Session 403 appended four columns to the 59-row F07 crosswalk (52 columns total), annotating rows #13, #14, #53 and #54; 55 rows marked not reverified this session. Structural check: 59 rows, 52 columns, zero malformed widths. The 37 prior exact-cycle-unbound count is unchanged.
+- Session 403 report: `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`. CSV commit: `7a62e295d6ca27d554008809167db00310fa1b5c`.
+- No canonical IDs/relations/JSON, app code, DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. Next: continue remaining F07 rows, then 380 authority-post and 145 exam-post relationship reconciliation.
+
 ## Current verified checkpoint — Senior Session 402 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 402 reverified WBSSC current/old host and cycle boundaries plus WBCSC SET/recommendation remit.
