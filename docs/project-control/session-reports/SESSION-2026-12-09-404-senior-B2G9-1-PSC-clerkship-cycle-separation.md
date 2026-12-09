@@ -40,3 +40,13 @@ The first-party official index confirms the 2024 indicative announcement and Adv
 
 ## Status and next work
 B2G-9.1 remains IN PROGRESS. PR #28 remains OPEN/DRAFT/UNMERGED. Continue with other unreviewed PSC family rows (audit accounts, Fire Operator, Food SI, Forest Service, SAE, etc.) and the unresolved authority/employer boundaries; then move through the remaining F07 rows before the 380 authority-post and 145 exam-post reconciliations. Preserve the 59-row denominator and do not infer cycle joins from family names or index entries alone.
+
+## Additional Session 404 review — Food Sub-Inspector family (F07 edge #9)
+
+A further first-party PSC source review covered the Food SI row:
+1. PSC's official result/recommendation record is headed "Competitive Examination for Recruitment to the post of Sub-Inspector in the Subordinate Food & Supplies Service, Grade-III, under Food & Supplies Department, Govt. of West Bengal, 2018 (Advertisement No. 26/2018)": `https://psc.wb.gov.in/Download?param1=20210305114504_MeritList_26-2018.pdf&param2=advertisement`.
+2. PSC's official annual report 2020-21 records the examination date as 27-01-2019 for Advt. 26/2018: `https://psc.wb.gov.in/Download?param1=202412091642_AR20-21.pdf&param2=annual_report`.
+3. This supports PSC involvement for that exact 2018 advertisement and identifies the Food & Supplies Department/service context. PSC published the result/recommendation; PSC is not the employer.
+4. The original detailed advertisement and recruitment rules were not recovered in this pass. Result/recommendation evidence does not by itself prove every original stage or appointing authority. Keep the broad Food SI family unbound and do not extrapolate the 2018 cycle to other cycles.
+
+The CSV now annotates edges #3 and #9. It remains 59 rows / 56 columns; two rows annotated and 57 explicitly not reverified this session; zero malformed widths. The latest CSV commit is `00d651fb2b889ccf0d56c3f1064a5fb8f1640e52`. The earlier commit `1360bf8c4a10c69db40b8dfa32c531e949aec779` introduced the four Session 404 columns.
