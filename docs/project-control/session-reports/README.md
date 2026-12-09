@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 407)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md](SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md) | Sole Senior — B2G-9.1 Fire Operator cycle/lifecycle | PSC Advt. 15/2018 exact Fire Operator recruitment; 2023 court-compliance merit actions and 2024 non-joining recommendations remain lifecycle actions under same advertisement, not new cycles. F07 #7 annotated. |
+
 ## New report — 2026-12-09 (Session 406)
 
 | Report | Agent / task | Summary |
