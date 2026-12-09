@@ -1,3 +1,10 @@
+## Session 383 static-audit accounting addendum (2026-12-09)
+
+- Source review found the per-route combined-size estimate double-counts inline JS (already within HTML, then added again to JS). Treat per-route combined totals as provisional; correct with a fixture regression after run 48234137643 reaches terminal status. No code change during active run.
+- Global HTML and external JS/CSS inventory totals are not affected by this specific accounting issue.
+
+---
+
 ## Senior Session 383 — B2G-8.6 route/freshness/offline boundary checkpoint (2026-12-09)
 
 - Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) remains IN_PROGRESS. Steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 PENDING. Logs unavailable while active; no terminal conclusion/metrics.
