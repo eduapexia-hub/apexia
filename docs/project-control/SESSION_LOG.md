@@ -1,3 +1,12 @@
+## Senior Session 443 — B2G-9.3 source audit (2026-12-10)
+
+- Recovered Library ApexjobmasterGPT.md, Session 442 and B2G-9.3 blueprint; confirmed PR #30 open/draft/unmerged, current head at start b259c5e5f6a2ba1d78162504561f534370268219, branch/base.
+- Read-only source review of onboarding IPAPI profile sync, privacy policy, OwnerGate/Admin PIN, PushSetup, push Edge Function/schema/validation, student localStorage, service worker and headers.
+- Recorded P1 findings F9.3-001..005 (geo disclosure/retention; PIN client-side; push subscription management/retention; privacy sync/export/delete claims; push alert copy conflicts with disabled delivery). P2 F9.3-006/007 for missing responsive/accessibility manual/automated validation and unverified deployed RLS/runtime.
+- Created Session 443 report. No app source, DB/schema/auth/RLS, secrets, production, deployment, Actions, live external test or PR merge/close action. B2G-9.3 remains open/not accepted/not sealed.
+- Next: prepare minimal safe remediation, clarify owner decisions for privacy-sensitive collection/auth/data retention, correct verified copy/policy gaps, then exact checkout and accessibility/responsive validation; carry full 9.2 truthfulness and runtime gates.
+
+---
 ## Senior Session 442 — owner-approved qualified B2G-9.2 seal and 9.3 release (2026-12-10)
 
 - Owner explicitly directed sealing 9.2 and proceeding. Recorded D-B2G-035: B2G-9.2 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, bounded to Session 440–441 truthfulness corrections/source guard.
