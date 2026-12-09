@@ -1,5 +1,22 @@
 ## Current checkpoint — Senior Session 425 (2026-12-09)
 
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Review coverage is now 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. These are review/disposition coverage results, not acceptance; partial and unresolved source/title mappings remain.
+
+- Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61).
+- F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated).
+- Historical exact-cycle/notice-unbound denominator: 37/59.
+- F07 37-edge candidate disposition ledger: 37 rows / 12 columns, one-to-one with all 37 unbound edges.
+- F07 canonical role proposal: 59 rows / 15 columns, one-to-one with all 59 legacy F07 edges; all PROPOSED_NOT_APPLIED. It proposes cycle-scoped role edges, PSC alias crosswalks, co-op authority correction (Municipal Service Commission vs Co-operative Service Commission), DLSA/WBSLSA contradiction removal, Formflix portal-role correction, district employer splits, KPS historic WBSSC-to-PSC succession, WBERC/utility separation, PSC-SAE removal candidate and WBSSC/WBBPE eligibility/recruitment distinctions.
+- Reviewed the B2G-7.3 identity/provenance and B2G-1 F07 contracts: canonical mutations require exact primary source and reviewed row-level diff; the B2G-7-to-9 blueprint requires separate owner approval. No canonical data, roles, identities or cycle rows changed.
+- Exact-head CI PASS at `68ddfc9f9c8130dedc585136e2814b19e4407c65`: push run 48260353926 and PR run 48260364291.
+- See [Session 425 report](session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md).
+
+Next: finalise exact cycle rows and proposed canonical diffs, obtain explicit owner approval before applying any change, verify seven notice PDF bodies/hashes and arrange independent review. B2G-9.0's qualified seal and B2-F G-11 deferred status remain unchanged; B2G-9.2 remains unreleased.
+
+---
+
+## Current checkpoint — Senior Session 425 (2026-12-09)
+
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 425 reviewed the remaining 61 LOW-confidence rows; together with Session 424, all 147/147 LOW-confidence rows now have explicit source review/disposition. All 95/95 lexical-only exam-post rows have source review/disposition. These are review-coverage results, not acceptance of every relationship; partial and unresolved cases remain.
 
 Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61). F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated across both sessions). Historical exact-cycle/notice-unbound denominator remains 37/59.
