@@ -2,7 +2,7 @@
 
 | Gate | Status | Evidence / qualification |
 |---|---|---|
-| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Owner confirms repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS. Existing WBSSC-conducted / WBPSC-finalized evidence remains applicable; WBPRB does not apply. Detailed scheme/subject reconciliation remains open. |
+| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Owner confirms repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS. Existing WBSSC-conducted / WBPSC-finalized evidence remains applicable; WBPRB does not apply. Detailed scheme/subject reconciliation remains open; F07 #30/#31 remain held pending the historical WBSSC entity/role plan and separate owner approval. |
 | Notice-lineage validator | PASS — EXACT PUSH AND PR | Runs 48351230910 and 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; 42-column / 7-row lineage, PDF custody hashes and explicit discrepancy dispositions validated. |
 | B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, six documented warnings, zero failures. |
 | Jobs static build | PASS | 688 pages and 732 sitemap URLs. |
