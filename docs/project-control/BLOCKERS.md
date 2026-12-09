@@ -1,3 +1,12 @@
+## Session 419 — B2G-9.1 source and semantic-review blockers
+
+- **WBMSC primary notice provenance:** MKDA Advertisement 17/2025 and prior municipal SAE/FSO/Mazdoor/Junior Assistant copies remain third-party-hosted. The official 2019 Development Authority rules support the general WBMSC route for Development Authority SAE roles but do not replace the missing first-party exact-cycle PDF or prove KMC/ULB-specific cycles. Required: official WBMSC archive/PDF or a first-party issuer/UDMA locator with exact advertisement identity.
+- **PSC SAE family:** F07 #48 remains unresolved. PSC Advt. 09/2022 is Junior Engineer, not SAE; no first-party SAE-labelled notice was recovered. Required: exact official PSC SAE notice/result/rules or an evidence-backed disposition; do not infer from acronym.
+- **Legacy edge semantics:** 525 authority-post/exam-post rows now pass structural endpoint/uniqueness checks only. Every pair still needs evidence-backed semantic scope review; no blanket promotion from structural validity.
+- **Notice-vacancy lineage:** seven existing notice-vacancy links require exact source/notice/vacancy lineage review. Vacancy-post remains empty; do not synthesize joins.
+
+---
+
 ## Session 391 — B2G-9.0 technical gate qualifications (2026-12-09)
 
 - 9.0 inventory gate is technically complete and ready for owner acceptance. **No current blocker to inventory completion.** 9.1 remains gated pending owner disposition.
