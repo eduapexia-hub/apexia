@@ -1,3 +1,21 @@
+## Senior Session 382 — B2G-8.6 exact-run checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA workflow, candidate 517d005 | IN PROGRESS | Run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643); steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 PENDING. |
+| Static artifact metrics | PENDING | No counts, raw/gzip/Brotli totals, missing-reference result or terminal audit output available yet. |
+| Route and question-bank integrity | PASS — EXACT CANDIDATE | Workflow step 7 completed successfully. Does not establish complete generated-route denominator; existing check lists 13 required paths. |
+| Bundle/practice HTML bounds | PASS — EXACT CANDIDATE | Workflow step 8 completed successfully. |
+| Service-worker/cache transition regression | PENDING | Workflow step 10 not yet started; worker remains network-only and no Cache Storage content reads/writes. |
+| Inherited network UX / AdminEditors / installability source suites | PENDING | Workflow steps 11–13 not yet started. |
+| Fresh browser performance / Core Web Vitals / HTTP waterfall | NOT RUN | Historical baselines dated 2026-11-20; assert-perf consumes committed metrics, not fresh browser data. |
+| No-JS route, freshness/privacy and offline asset completeness review | OPEN | Source review partial; no no-JS browser execution or full route-denominator review. No offline cache resources admitted. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser, rendered accessibility/zoom, keyboard/screen reader, contrast, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks remain NOT RUN under D-B2G-029. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** Do not seal on partial CI. PR #26 OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 381 — B2G-8.6 initial exact-build baseline and regression gates (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
