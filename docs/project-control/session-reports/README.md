@@ -1610,3 +1610,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md](SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md) | Sole Senior — B2G-8.5 install prompt responsive/accessibility remediation | Install prompt now wraps within viewport, respects bottom safe-area, uses 44px controls and accessible group/name. Six focused source checks added and registered; exact Actions/runtime/device execution not returned. 8.5 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 374)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md](SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md) | Sole Senior — B2G-8.5 exact-head CI closure and manual-gate continuation | Rechecked run 48158453887 SUCCESS at e7b5b53f; all 8.5 source tests, inherited 8.4 suites, TypeScript/build/assertions PASS. Current PR head b4b39d7 is 12 docs/control commits ahead only. Manual device/browser/accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; 8.5 remains IN PROGRESS / NOT SEALED. |
