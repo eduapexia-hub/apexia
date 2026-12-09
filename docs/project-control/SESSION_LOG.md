@@ -1,3 +1,13 @@
+## Senior Session 382 — B2G-8.6 exact-run follow-up (2026-12-09)
+
+- Verified PR #26 current branch/head and confirmed ten commits after tested candidate 517d005 are project-control/session-report documentation only.
+- Exact Actions run 48234137643: steps 1–8 PASS; static artifact audit IN_PROGRESS; four inherited regression suites PENDING. No terminal result claimed.
+- Reviewed exact static audit, workflow, worker, manifest, PWA setup and push setup. Worker remains network-only; no Cache Storage content reads/writes. Static audit does not prove browser performance or HTTP transfer.
+- Recorded report and archive index: `session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md`.
+- Next: poll run to terminal; inspect metrics and all regression results; then complete route-denominator, no-JS, freshness/privacy and cache-boundary review. Keep unrun device/browser/Core Web Vitals gates explicit.
+
+---
+
 ## Senior Session 381 — B2G-8.6 performance/integrity/regression kickoff (2026-12-09)
 
 - Owner-authorized sequential continuation after B2G-8.5 qualified seal D-B2G-029.
