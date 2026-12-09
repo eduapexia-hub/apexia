@@ -2887,3 +2887,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Added `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`, retaining every prior disposition/evidence pointer and marking each row `CARRY_FORWARD_ONLY_NOT_REVERIFIED_IN_B2G9_1`.
 - 37 rows remain unbound to exact cycle/notice; 12 PSC legacy-domain aliases retained; all contradiction, composite-scope, role, successor and legacy-host limitations preserved.
 - No primary-source URL was newly revalidated. No canonical data/DB changes, tests, Actions, deployment, billing or merge. See Session 394 report.
+
+## Senior Session 402 — B2G-9.1 WBSSC and WBCSC identity/cycle reconciliation (2026-12-09)
+
+- Starting HEAD `3caceac182faa9098be1c94fecf41ee412ae693d`; isolated branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 remains OPEN/DRAFT/UNMERGED.
+- Reverified WBSSC current Commission portal and distinct AT, Special Educator and NTS 2025 streams; official old-host notices for NTS Group-D 2025 and Upper Primary 1st SLST(AT) 2016 counselling. Clarified appointment selection is not TET eligibility testing.
+- Reverified WBCSC official mandate: SET conducting plus separate selection/recommendation for college posts. 27th SET Advt. 27/SET is a distinct eligibility-test cycle. Flagged unrelated inherited WBP/KP note on edge #50 without deleting historical text.
+- Added four append-only evidence columns to the 59-row CSV; annotated six rows (#50–54, #58), with 53 explicitly not reverified. CSV commit `8477eb8b3711e27191c1819abb7760ff6eb57973`. Session report created and indexed.
+- No tests/Actions/build/runtime/DB/schema/canonical JSON/app code/deployment/billing/merge. No local Git worktree status available through the connector. B2G-9.1 remains IN PROGRESS. Next: exact-source Upper Primary TET/appointment disambiguation and remaining municipal edges.
