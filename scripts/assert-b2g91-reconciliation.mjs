@@ -49,7 +49,7 @@ const sourceFiles = {
   authorities: ["public/data/jobs/authorities.json", "49b08381ec2af26409c3714860d9a094c4295b2d"],
   posts: ["public/data/jobs/posts.json", "bd99acaf4fae5c03b448df3c0c6951c5c90119df"],
   exams: ["public/data/jobs/exams.json", "5bf9c33877578fe0a68d1574d2ffad488296071b"],
-  relations: ["public/data/jobs/relations.json", "fbaaa985da1f02175cbd2fb06549d6d8d1c74d6b"],
+  relations: ["public/data/jobs/relations.json", "f02d0763f091fd7c3d6302ebb10b89a0ef5d0b17"],
   notices: ["public/data/jobs/notices.json", "406ce92b9b746565e20d445059361c0389318651"],
 };
 const observed = {};
