@@ -1,3 +1,16 @@
+## Senior Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
+
+- B2G-9.0 inventory gate: **TECHNICALLY COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE**. No 9.1 start until owner disposition.
+- 732 sitemap URLs / 0 duplicates: 688 Jobs URLs exactly equal 688 committed generated Jobs HTML route targets; 44 app URLs exactly equal 44 app sitemap allowlist entries. Search index 662 rows / 659 distinct URLs / 0 missing generated targets; four register rows share one route; seven notice fragments use the notices index.
+- Inventory coverage: 37 app page sources + one JSON route handler; 38 Life Engine HTML routes separately excluded from sitemap; 40 shared components; 22 client state/persistence surfaces; 16 findings/orphan dispositions. Every route/component/state surface has a named Senior B2G-9.4 test owner and planned test contract.
+- Exact 9.0 artifacts: `B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv`, `B2G-9.0_APP_ROUTE_SOURCE_AND_TEST_OWNER_MATRIX_SESSION391_2026-12-09.csv`, `B2G-9.0_LIFE_ENGINE_NON_SITEMAP_ROUTE_INVENTORY_SESSION391_2026-12-09.csv`, `B2G-9.0_SHARED_COMPONENT_CONSUMER_AND_TEST_OWNER_SESSION391_2026-12-09.csv`, `B2G-9.0_COMPLETE_CLIENT_STATE_PERSISTENCE_INVENTORY_SESSION391_2026-12-09.csv`, `B2G-9.0_FINDINGS_ORPHANS_AND_FOLLOWUP_DISPOSITION_SESSION391_2026-12-09.csv`.
+- Qualifications: Next per-path export audit inventory is not retained (8.6 CI reported aggregate 2,024 HTML); no 9.0 tests were run; browser/HTTP/device/accessibility/privacy/security runtime checks remain NOT RUN; TestPlayer autosave wording, onboarding IP lookup, admin local-PIN boundary and push retention are assigned to later gates. No code changes.
+- PR #27 OPEN/DRAFT/UNMERGED on `senior/b2g90-product-surface-inventory-2026-12-09`; PR #26 remains OPEN/DRAFT/UNMERGED. No merge/deployment/DB/auth/RLS/secrets/Actions/billing action.
+- B2G-9.1 remains gated pending owner acceptance. B2G-8.6 D-B2G-030 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md.
+
+---
+
 ## Senior Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
 
 - Added 12-row `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
