@@ -22,8 +22,9 @@
 The Session 428 current gap CSV now distinguishes:
 - 16/37 historical gaps with cycle records/role edges already applied.
 - 3/37 contradicted with no positive role edge (#5, #40, #42).
-- 7/37 source-ready held edges awaiting owner decision (#1, #15, #17, #19, #21, #41, #50).
-- 11/37 remain evidence-open.
+- 6/37 source-ready held edges within the historical 37-row denominator (#1, #15, #17, #19, #21 and #50).
+- 12/37 remain evidence-open.
+- F07 #41 is an additional source-ready held edge outside the historical 37-row denominator.
 
 The 7 source-ready rows are not part of D-B2G-032's approved 35 rows. They are not added to `exam_cycles[]`, `exam_cycle_authority[]` or `authority_aliases[]` in this session. They require a new bounded owner decision. Where new authority identities are needed, those are explicitly called out in the packet.
 
@@ -40,7 +41,7 @@ The 7 source-ready rows are not part of D-B2G-032's approved 35 rows. They are n
 ## Exact validation status
 
 - Session 428 exact-head run 48266804027 SUCCESS at `c8087d0ec50f631b30667fe3dc585c54e0c1f82b`: focused cycle contract PASS; B2G-1 validator 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
-- A new Session 429 validator extension now checks the seven source-ready held-row candidates without adding them to canonical data. Exact-head run is pending; do not claim the new source-recovery assertion PASS until it completes.
+- A new Session 429 validator extension checks the seven source-ready held-row candidates without adding them to canonical data. Exact-head push run 48267265734 and PR run 48267282430 both PASS.
 
 ## Exit decision
 
