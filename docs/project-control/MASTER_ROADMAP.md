@@ -1,3 +1,12 @@
+## Current execution checkpoint — Senior Session 387 (2026-12-09)
+
+- B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030; exact Actions 48237461428 SUCCESS, 14/14 steps, 62/62 explicit tests. Qualifications and admin bundle warning retained.
+- **B2G-9.0 IN PROGRESS:** read-only product surface inventory/traceability on PR #27 branch `senior/b2g90-product-surface-inventory-2026-12-09`, stacked on PR #26. Initial source map is recorded in Session 387; complete 37-route/sitemap and consumer traceability remains open.
+- Exit: every visible surface has a contract and test owner; orphan/undocumented consumers listed. B2G-9.1 remains gated.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26/#27 remain open/draft/unmerged; no merge/deploy/DB/auth/secrets/cache/billing changes.
+
+---
+
 ## Current execution checkpoint — Senior Session 386 (2026-12-09)
 
 - B2G-8.6: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030; exact Actions 48237461428 SUCCESS (14/14 steps, 62/62 tests), static export 2,024 HTML / 67 JS / 1 CSS / 0 missing refs. Admin JS warning retained.
