@@ -1,3 +1,13 @@
+## Session 384 — audit correction and replacement CI (2026-12-09)
+
+- Candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; [run 48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468): setup, locked dependencies and TypeScript PASS; build IN_PROGRESS; later gates pending.
+- Audit v2: per-file memoized asset compression/hash; inline JS not double-counted; Brotli quality 5/gzip level 9; full generated HTML path inventory.
+- Fixture tests added for accounting and missing local JS/CSS references. Intermediate run 48236783051 passed the fixture step, but was cancelled during audit after quality optimization; no full audit or inherited regression pass.
+- Prior run 48234137643 cancelled during audit; steps 1–8 PASS; later steps skipped.
+- Report: `session-reports/SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md`.
+
+---
+
 ## Session 383 — static audit accounting qualification
 
 - Audit source finding: per-route combined totals double-count inline JS because it is already included in HTML and is added again to JS. Combined per-route figures are provisional pending a code correction and fixture regression after current run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific double count.
