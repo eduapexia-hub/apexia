@@ -1,3 +1,11 @@
+## Current verified checkpoint — Senior Session 394 (2026-12-09)
+
+- B2G-9.0 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).
+- B2G-9.1 IN PROGRESS on PR #28. Session 394 exact structural join: 59/59 public exam_authority edges match the prior F07 ledger by exam_slug|authority_slug; 59/59 public roles equal ledger current_role. All rows are carry-forward only, not re-verified.
+- 37/59 edges remain unbound to an exact cycle or notice. Twelve PSC legacy-domain alias rows are preserved as alias dispositions, not extra Commission identities. Other contradiction, composite-scope, role, successor and legacy-host dispositions remain unchanged.
+- New row-level artifact: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`. Next: evidence triage for unbound/role-misclassified rows; no guessed cycle IDs or relation mutations.
+- PR #27 and #28 remain OPEN/DRAFT/UNMERGED. No tests, Actions, DB operations, deployment, billing or merge were performed. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Current verified checkpoint — Senior Session 393 (2026-12-09)
 
 - **B2G-9.0: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031)** on PR #27. Session 391 inventory and six evidence artifacts retained; qualifications remain active.
