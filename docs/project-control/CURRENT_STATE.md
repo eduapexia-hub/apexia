@@ -1,3 +1,15 @@
+## Senior Session 386 — B2G-8.6 qualified seal; B2G-9.0 released (2026-12-09)
+
+- Owner decision D-B2G-030: **B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; **B2G-9.0 START AUTHORIZED**.
+- Exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, all 14 steps and 62/62 explicit tests. PR #26 current head 2bf9a444eb4cdd311b2b3aa3eb0292b005119ae6 is 21 docs/control-only commits ahead of tested candidate.
+- Static audit: 2,024 generated HTML, 67 JS chunks, 1 CSS, zero missing local JS/CSS refs. Admin chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli remains a warning.
+- NOT RUN qualifications: no-JS browser; fresh CWV/HTTP/network/image/font/memory/storage metrics; physical Android/browser install; rendered accessibility/zoom/keyboard/screen-reader/contrast; offline/API retry/storage/SW lifecycle/push/deep-link. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
+- Next: B2G-9.0 Product Surface Inventory and Traceability, per the B2G-7-to-9 blueprint. Inventory hub/search/filters/detail/syllabus/learning/source evidence/saved/navigation/PWA/offline/error surfaces and map each to canonical data, generated artifacts, source contract, route and owning milestone; list orphan consumers. No 9.1 until 9.0 gate reconciled.
+- PR #25/#26 OPEN/DRAFT/UNMERGED. No merge/deploy/DB/auth/secrets/cache/billing changes. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Report: session-reports/SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md.
+
+---
+
 ## Senior Session 385 — B2G-8.6 automated technical completion (2026-12-09)
 
 - **B2G-8.6 automated technical exit gates: COMPLETE / PASS; owner acceptance PENDING.** Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; successful run [48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428), all steps 1–14 pass.
