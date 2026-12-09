@@ -2,7 +2,7 @@
 
 | Gate | Status | Evidence / qualification |
 |---|---|---|
-| TestPlayer persistence claim | PASS — COPY CORRECTED | Replaced false auto-save claim with session-only state, explicit save/advance controls, no device-storage persistence and refresh/leave loss warning. |
+| TestPlayer persistence claim | PASS — COPY CORRECTED | Replaced false auto-save claim with session-only state, explicit save/advance controls, no device-storage persistence and refresh/leave loss warning. Tests page now qualifies mock/exam-hall equivalence and discloses local-only test history without account sync. |
 | Onboarding target completeness claim | PASS — COPY CORRECTED | No longer implies every update is detected; target selection is described as personalization of supported surfaces. |
 | Email-alert delivery claim | PASS — COPY CORRECTED | States preferences only and delivery not active; removed absolute spam/unsubscribe/service promises. |
 | Source assertion | IMPLEMENTED / NOT RUN | `scripts/assert-b2g92-truthfulness.mjs` (7 assertions), package command added; runtime execution not performed. |
