@@ -29,9 +29,9 @@ Added `docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12
 ## Integrity and non-actions
 - Exact metadata match for all seven notice-vacancy links: key/slug, title, source URL, start date and memo.
 - One reused notice slug is safely disambiguated by distinct notice keys.
-- Four taxonomy differences are explicitly flagged; no classification was silently normalised.
+- All seven taxonomy values map to the build contract: four `recruitment` notices to `application-window` vacancies, one cancellation to cancellation, and two panels to panels. No classification was silently normalised.
 - No vacancy-post links were created; the public `vacancy_post` array remains empty.
 - No tests, Actions, build/runtime/browser checks, DB queries/writes, schema/auth/RLS/secrets, canonical JSON edits, deployment, billing, merge or PR closure. No junior task assigned.
 
 ## Current disposition and next action
-B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. Next: obtain PDF-level inspection or retained hashes for the seven source documents where feasible; resolve the four kind-taxonomy differences against the approved contract; then finish semantic review of the 525 authority-post/exam-post edges and remaining F07 exact-cycle gaps. Do not infer vacancy-post joins or seal on structural metadata alone.
+B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. Next: obtain PDF-level inspection or retained hashes for the seven source documents where feasible; then finish semantic review of the 525 authority-post/exam-post edges and remaining F07 exact-cycle gaps. Do not infer vacancy-post joins or seal on structural metadata alone.
