@@ -1,3 +1,13 @@
+## Current checkpoint — Senior Session 444 (2026-12-10)
+
+**B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.2: NARROWLY REOPENED FOR F9.3-005 ONLY; D-B2G-035 BOUNDED SEAL OTHERWISE PRESERVED.**
+- Corrected PushSetup copy: registration is described as browser subscription registration only; exam-alert delivery is explicitly stated as disabled; prior “Never miss” and free live-alert claims removed. Success state no longer implies delivery.
+- Added five source assertions to `scripts/assert-b2g92-truthfulness.mjs`; existing `npm run check:b2g92-truthfulness` invokes it. Assertions authored, NOT EXECUTED.
+- Source commits: `746e4b7c0f9cdfbca0d07262703480bf2e397fee` (PushSetup), `f12a618919a36812abccde9c6d32c74ef5ac4c39` (guard). Session report 444 indexed.
+- No Node/TS/build/browser/device/accessibility/live push/Actions validation. No DB/schema/auth/RLS/Edge Function/secrets/production/deployment/merge/PR-close changes.
+- F9.3-005: SOURCE COPY REMEDIATED; ASSERTIONS AUTHORED; RUNTIME NOT RUN. F9.3-001..004 and F9.3-006..007 remain open/unverified. PR #30 remains draft/unmerged.
+
+---
 ## Current checkpoint — Senior Session 443 (2026-12-10)
 
 **B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-035). B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 443 completed a source-level privacy/security/accessibility QA audit against the B2G-9 blueprint; no app changes or runtime tests.
