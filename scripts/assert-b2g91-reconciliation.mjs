@@ -127,6 +127,21 @@ for (const r of f07.records) {
 const unbound = f07.records.filter((x) => x.cycle_binding_status === "UNBOUND_TO_EXACT_CYCLE_OR_NOTICE").length;
 assert(unbound === 37, `F07 exact-cycle/notice-unbound denominator changed unexpectedly: ${unbound}`);
 
+const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
+assert(candidates.records.length === 525 && candidates.headers.length === 12, "remediation candidate register must be 525 rows / 12 columns");
+const candidateKeys = candidates.records.map((x) => `${x.relation_type}|${x.row_index_zero_based}`);
+assert(unique(candidateKeys), "remediation candidate register has duplicate relation/index keys");
+const semanticByKey = new Map(semantic.records.map((x) => [`${x.relation_type}|${x.row_index_zero_based}`, x]));
+for (const r of candidates.records) {
+  const original = semanticByKey.get(`${r.relation_type}|${r.row_index_zero_based}`);
+  assert(original && original.source_slug === r.source_slug && original.target_slug === r.target_slug && original.semantic_status === r.semantic_status, "remediation candidate does not map to its semantic audit row");
+  assert(r.decision_state === "PROPOSED_NOT_APPLIED", "remediation candidate register must remain proposal-only");
+}
+assert(candidates.records.filter((x) => x.proposed_action_class === "ALIAS_CROSSWALK_AND_DUPLICATE_EDGE_REVIEW").length === 53, "alias duplicate proposal denominator must be 53");
+assert(candidates.records.filter((x) => x.proposed_action_class === "CONTRADICTION_REMOVE_OR_REASSIGN_CANDIDATE").length === 36, "contradiction proposal denominator must be 36");
+assert(candidates.records.filter((x) => x.proposed_action_class === "RELATION_TYPE_REDESIGN_CANDIDATE").length === 10, "eligibility relation redesign denominator must be 10");
+assert(candidates.records.filter((x) => x.proposed_action_class === "LEXICAL_MATCH_ONLY_SOURCE_REVIEW").length === 95, "lexical-only source review denominator must be 95");
+
 const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
 assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
@@ -142,5 +157,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping", f07: "59/59 exact keys and roles; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
