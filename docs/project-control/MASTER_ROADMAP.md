@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 395 (2026-12-09)
+
+- B2G-9.1 court-family evidence triage reverified official High Court Notification 6785-RG (01-08-2024) and Bankura Employment Notification 01-2024 (22-05-2024).
+- High Court notice supports only the Appellate/Original Side LDA cycle and Formflix as that cycle's application portal; Bankura notice supports a separate Bankura Judgeship DRC role. Do not generalize these to all district/court families.
+- Session 395 appended limited-scope evidence and remaining-gap columns for F07 edges #15–22. No cycle IDs, event IDs, canonical relation changes, or DB writes. Continue the other 37 unbound edges with exact primary-source evidence.
+
 ## Current execution checkpoint — Senior Session 394 (2026-12-09)
 
 - B2G-9.1 structural crosswalk of 59 public exam_authority edges to F07 ledger: 59/59 exact composite-key matches and 59/59 role-value matches. This is not primary-source re-verification.
