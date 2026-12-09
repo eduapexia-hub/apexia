@@ -1,3 +1,15 @@
+## Senior Session 435 — B2G-8 relay recovery and closeout gate (2026-12-09)
+
+- Owner request: recover B2G-8 continuity and close the overall PWA/offline workstream; B2-F G-11 remains deferred.
+- Verified B2G-8 sub-milestones: 8.0 source inventory and 8.1 contract complete with qualifications; 8.2 design complete with trust/key custody and numeric byte budgets open; 8.3 safety interlock accepted only, offline-cache product delivery NOT COMPLETE / NOT SEALED; 8.4 D-B2G-028, 8.5 D-B2G-029 and 8.6 D-B2G-030 owner-accepted sealed with qualifications.
+- PR #24/#25/#26 remain OPEN/DRAFT/UNMERGED at heads 255d0978, badd9691 and f7618aaa respectively. Tested candidates 0da1fcec, fc3ebf9f and 7b0470bc were each compared to current PR heads; intervening commits are docs/control-only. Actions 48237461428 is terminal SUCCESS (14/14; 62/62 tests).
+- Decisive open gate: B2G-8.3 offline-cache delivery. Current worker is network-only; no Cache Storage content reads/writes and no resources admitted. Trust root/key custody, deterministic release manifest, exact allowlist, byte budgets, validators, staged commit, quota/rollback and browser/Android evidence remain open.
+- D-B2G-027 accepted only the safety interlock and does not authorize cache reads/writes. No new scope/acceptance decision was made in Session 435. A separate owner decision is required to continue cache-enabling implementation or to accept a network-only scope change with offline content caching deferred.
+- This session did not continue B2G-9.1 or change KPS/canonical data. No application/test/workflow/data/DB/auth/secrets/production/deployment/billing changes; no Actions dispatch or local tests.
+- Starting SHA: f7618aaa23b173eaeb0aae66649598f7d5bea96c. Relay branch: senior/b2g8-relay-recovery-2026-12-09. Full report: session-reports/SESSION-2026-12-09-435-senior-B2G8-relay-recovery-and-closeout-gate.md.
+
+---
+
 ## Senior Session 386 — B2G-8.6 qualified seal; B2G-9.0 released (2026-12-09)
 
 - Owner decision D-B2G-030: **B2G-8.6 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; **B2G-9.0 START AUTHORIZED**.
