@@ -2980,3 +2980,12 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Confirmed 2019 and 2023 are distinct cycles. WBPRB is selection/conducting body; Correctional Administration/Directorate of Correctional Services is the named department/service context. 2023 appointing authority is deferred to Schedule-I of the West Bengal Services (CCA) Rules 1971 and remains unresolved.
 - F07 edge #27 annotated; ledger 59 rows / 80 columns; one row annotated and 58 not reverified in Session 410. No canonical cycle IDs/relations changed. Report: `docs/project-control/session-reports/SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md`. Ledger commit `0bdac7ce6ef869371048aeb09d9acf4249338415`; report commit `e2f519ff34b80a6c357c5f88fb7675c46282d0e0`.
 - No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+
+### Senior Session 411 — B2G-9.1 PSC exam-family cycle separation (2026-12-09)
+
+- Reopened PSC first-party notices for Audit & Accounts (2019/2020/2023/2024), Clerkship (2019 and 2023), Judicial Service (2022 and 2024), and WBCS (2023 and 2024). These are separate recruitment/examination cycles; exam-family identity is not exact-cycle identity.
+- Annotated F07 edges #1, #3, #28 and #55. PSC is the conducting/selection body, not the employer; Audit & Accounts is associated with Finance Department/service, Judicial Service with Judicial Department/service, while Clerkship and WBCS cover multiple cadres/services.
+- F07 ledger remains 59 rows, now 84 columns; four rows annotated in Session 411 and 55 marked not reverified. Existing cycle bindings and IDs preserved. Latest CSV blob `68912f3b5f10d90ced6e9c7775121856f5437c4b`; ledger commit `e4ac45c7761e452a49192afba747af6cae725e2c`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md`. Report commit `693d9d01a0a664aece45cfa1c8f945db9e3d7cd3`.
+- No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
