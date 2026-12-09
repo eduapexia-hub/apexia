@@ -1,3 +1,27 @@
+## Senior Session 380 — B2G-8.5 qualified seal; B2G-8.6 next (2026-12-09)
+
+- Owner expressly directed closure of B2G-8.5 and progression to 8.6. Recorded D-B2G-029: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; this does not convert unrun manual checks into passes.
+- Exact source/test candidate `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) SUCCESS: 10/10 B2G-8.5 source assertions, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS.
+- Compared candidate `fc3ebf9` to last verified preview commit `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`: 20 commits ahead, with only project-control/report documentation files changed; no application/test/workflow delta after tested source candidate. Cloudflare branch preview successful at `6ea9fb0`; preview only, not production or device acceptance.
+- Manual/device/browser installation, standalone launch, rendered zoom/reflow/safe-area, keyboard/screen reader/TalkBack, computed contrast, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks remain NOT RUN and are explicitly carried forward.
+- PR #25 remains OPEN/DRAFT/UNMERGED. No merge, production deploy, DB/schema/RLS/auth/secrets/billing changes. B2G-8.4 qualified seal under D-B2G-028 unchanged; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- **Next:** begin B2G-8.6 performance, integrity and regression work on a new isolated branch based on the B2G-8.5 branch; preserve all 8.5 qualifications in the 8.6 acceptance matrix. B2G-8 overall remains NOT SEALED.
+- Full report: `session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md`.
+
+---
+
+## Senior Session 379 — B2G-8.5 safe-area-aware install prompt bounds (2026-12-09)
+
+- Continued from Session 378; verified live PR #25 and reconciled stale Session 378 report head reference. PR #25 remains OPEN/DRAFT/UNMERGED on `senior/b2g85-device-accessibility-validation-2026-12-09`.
+- Source review found the prior fixed max-height did not subtract the measured notice-stack offset and safe-area insets. Updated install prompt max-height to account for measured stack, top/bottom safe areas and spacing; no-notice fallback now reserves bottom safe area.
+- Added source assertions for dynamic displaced-prompt bounds, internal scrolling and both notice/no-notice height branches.
+- Latest source/test SHA: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; source implementation commit `360925046f1bc6fa5778d3be8b5bf5af3cea4c43`; test commit `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
+- Exact Actions run `48232456888` SUCCESS at source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`: locked install, all 10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. See live PR #25 for the final task-branch HEAD after relay updates.
+- Full report: `session-reports/SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md`.
+- Android/browser installability, rendered layout/200% zoom, keyboard/screen reader/TalkBack, computed contrast, offline/API retry, storage, service-worker lifecycle, push/deep-link and no-JS manual checks remain NOT RUN. Source assertions/CI are not device/browser proof.
+- No deployment, production/DB/schema/RLS/auth/secrets/billing/merge/branch rewrite. No junior assignment or independent human review.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8.4 SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 367 — B2G-8.4 attached-question request-order correction (2026-12-09)
 
 - Found TestsEditor attached-question reads shared the general list error state and lacked request-order/unmount invalidation; delayed results could replace the linked set for a newer selected test.
@@ -2304,3 +2328,87 @@ Owner explicitly requested sealing B2G-8.4 to proceed to 8.5. Recorded D-B2G-028
 **Carry-forward qualifications (NOT PASS):** rendered React/browser delayed-response tests and non-production API fault injection not run; storage cleanup retry is component-local/not durable; native Bengali/Hindi review open; offline/reconnect/service-worker update lifecycle not run; B2G-8.5 device/installability/accessibility/physical-device checks not run; B2G-8.6 performance/integrity/regression not run; npm audit triage open (prior 8: 1 moderate, 7 high); no independent second-person review. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Cloudflare branch preview remained IN PROGRESS at last check; no deployment success claimed.
 
 PR #24 remains OPEN/DRAFT/UNMERGED. Existing PR #21–#24 stack inspected; next 8.5 work should start on a fresh isolated branch based on exact sealed SHA `0da1fcec95907fe0451d845418fc079e70007aa2`, not by modifying a parent branch under the existing stack. B2-F G-11 DEFERRED; B2G-8.4 sealed with qualifications; B2G-8.5 now released to proceed; B2G-8 overall remains IN PROGRESS / NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. Decision D-B2G-028; Session report `docs/project-control/session-reports/SESSION-2026-12-09-369-senior-B2G8-4-qualified-seal-and-B2G8-5-release.md`.
+
+
+## Senior Session 370 — B2G-8.5 source reconciliation and manual validation handoff (2026-12-09)
+
+B2G-8.4 is SEALED WITH QUALIFICATIONS under owner decision D-B2G-028 at exact code SHA `0da1fcec95907fe0451d845418fc079e70007aa2`; Actions run `48151872322` SUCCESS. A fresh 8.5 branch `senior/b2g85-device-accessibility-validation-2026-12-09` was created from the current 8.4 source baseline and documentation-only relay updates; existing PR #21–#24 stack remains untouched.
+
+Session 370 reconciled the Session 356 checklist against `components/PwaSetup.tsx`: offline notice now has `role=status`, polite live region and atomic semantics; offline copy is truthful and worker remains network-only; service-worker registration/update failure UX is present at source. Install pill still has nowrap/fixed-position risks requiring rendered checks. Android/browser installability, airplane-mode/reconnect, storage, keyboard/focus, TalkBack/screen reader, contrast, 200% zoom/reflow, reduced motion, push/deep-link and no-JS manual tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED. See Session 370 report and checklist addendum.
+
+B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No production/DB/auth/secrets/deployment/billing/merge action.
+
+
+### Session 370 PR handoff addendum
+
+PR #25 is now OPEN / DRAFT / UNMERGED: `https://github.com/eduapexia-hub/apexia/pull/25`. Head branch `senior/b2g85-device-accessibility-validation-2026-12-09`; base is PR #24 branch `senior/b2g84-admineditors-audit-2026-12-08`. PR #24 remains OPEN / DRAFT / UNMERGED. No merge, retarget or production deployment.
+
+## Session 371 — B2G-8.5 install prompt remediation
+
+Current 8.5 branch: `senior/b2g85-device-accessibility-validation-2026-12-09`; application changes are committed: PWA `65d6521bc0437bd34793fcd2c0564d626886912d`, source tests `6b76b27e890908e73f0e4146401cb4ef59a7d0c5`, package script `a6a50273ab1f057da79545e7b948e42cc20e9aa2`. Session report: `session-reports/SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md`.
+
+Install prompt now wraps within a constrained viewport, respects bottom safe-area, provides 44px controls and accessible dismiss/group names. Six source-contract assertions added. Actions lookups at exact package commit returned no push or pull_request run; tests/build not executed. All rendered/device/manual accessibility/installability checks remain NOT RUN. PR #25 stays OPEN/DRAFT/UNMERGED; B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8.4 remains owner-accepted SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+
+## Senior Session 372 — B2G-8.5 exact-head CI enablement and contrast correction (2026-12-09)
+
+Branch `senior/b2g85-device-accessibility-validation-2026-12-09`; PR #25 OPEN/DRAFT/UNMERGED; candidate SHA `7a57d672c09c653b485a71c394f6ea0590855c56`. Added `.github/workflows/b2g85-installability.yml` scoped to the 8.5 branch and PR #25's actual base branch, read-only permissions, Node 22/locked npm ci, B2G-8.5 source tests, inherited 8.4 network/AdminEditors suites, TypeScript and production build. Workflow commit `961c3935bce18cb97aba9708edb6e61b271eb6cb`.
+
+Corrected install-button foreground to `#654000`; calculated contrast against darkest gradient stop `#FFB300` is approximately 5.12:1 (previous `#6D4C00`: 4.36:1). Added seventh source assertion. Source commit `1a521b7575ded3e5158860566d89a7f45d393917`; test/candidate commit `7a57d672c09c653b485a71c394f6ea0590855c56`.
+
+Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) at exact candidate: npm ci, B2G-8.5 source tests, inherited B2G-8.4 network UX, inherited AdminEditors safety and TypeScript steps PASS; production build/repository assertions IN PROGRESS at checkpoint. Do not claim overall CI PASS until build completes.
+
+Physical Android/browser installability, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/storage/push/no-JS and service-worker lifecycle remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8.4 qualified seal unchanged; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 372 report.
+
+
+### Session 372 final validation addendum
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact application candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 pages; R18/gallery/editable-reasoning (88/88)/snapshot-manifest (10/10) assertions PASS. Eleven subsequent commits to PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` are documentation/control-record-only by GitHub compare; tested application candidate unchanged. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Manual/device/browser/accessibility/network/storage/push/no-JS matrix remains NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+### Session 372 final validation addendum
+
+Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) **SUCCESS** at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited B2G-8.4 network 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 static pages; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` is 30 documentation/control-record commits ahead; GitHub compare confirms no application/test/workflow changes after the tested candidate. Manual/device/browser accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+## Senior Session 373 — B2G-8.5 non-text contrast remediation (2026-12-09)
+
+- Independently recalculated installability UI contrast from fetched source. Prior Install/Dismiss borders #B28700 were approximately 1.84:1 against #FFB300 and 2.07:1 against #FFC400, below 3:1 non-text contrast where control boundaries are needed.
+- Updated both control borders to #654000; calculated ratios are approximately 5.12:1 against #FFB300 and 5.75:1 against #FFC400. Added an eighth source-contract assertion covering both borders.
+- Current exact PR #25 head: e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Commits: 810a68b (source), eb82528 (test addition), e7b5b53 (test formatting correction after fetch-back review).
+- Actions run 48158453887 at exact head: dependency install, B2G-8.5 source suite (8 tests), inherited network UX and AdminEditors suites PASS; TypeScript/build still in progress at checkpoint. Prior run 48155821333 remains SUCCESS only for prior candidate 7a57d672.
+- Current PR #25 OPEN/DRAFT/UNMERGED. B2G-8.5 remains IN PROGRESS / NOT SEALED. Rendered contrast, Android/browser installability, 200% zoom/reflow, keyboard/focus, TalkBack/desktop screen reader, network/storage/service-worker lifecycle, push/deep-link and no-JS manual checks remain NOT RUN. No merge/deployment/production/DB/auth/secrets/billing changes. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- Full report: session-reports/SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md.
+
+### Session 373 final exact-head validation
+
+Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) completed SUCCESS at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Locked dependency installation, eight B2G-8.5 source tests, inherited B2G-8.4 network UX and AdminEditors suites, TypeScript, production build and repository assertions all passed. The cancelled intermediate run 48158387324 is not evidence. PR #25 current head 4432875a631a8f1c1e2153e8a55b44de25772029 is six commits ahead; GitHub compare confirms only project-control/session-report files changed after the tested candidate. Manual/device/rendered accessibility/installability/network/storage/push/no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; PR #25 OPEN/DRAFT/UNMERGED; no merge/deployment. See Session 373 report.
+
+
+## Senior Session 374 — B2G-8.5 exact-head CI closure (2026-12-09)
+
+**B2G-8.5 automated source/build gate: PASS** at exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS. Locked dependency install, eight 8.5 source assertions, inherited B2G-8.4 network UX and AdminEditors suites, TypeScript, production build and repository assertions all passed. PR #25 current head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d` is 12 commits ahead; compare confirms only project-control/session-report/work-register files changed after tested candidate, so source/test/package/workflow remain exact-tested.
+
+Cloudflare preview bot reports successful branch preview for latest b4b39d7; preview does not establish production deployment or rendered accessibility. All physical-device/browser installability, standalone launch, rendered responsive/200% zoom/safe-area, keyboard/focus, TalkBack/desktop screen reader, rendered contrast, network/API failure/reconnect/retry, storage lifecycle, service-worker multi-tab, push/deep-link and no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 374 report.
+
+
+## Senior Session 375 — B2G-8.5 source/manual gate reconciliation (2026-12-09)
+
+Source review reconciled Session 356's stale findings with current PWA source and eight B2G-8.5 tests: offline status live-region semantics, install prompt wrapping/safe-area/touch targets, foreground/control border color assertions, global visible focus outline and reduced-motion override assertions now exist. All are source-level evidence only. Exact CI run 48158453887 remains SUCCESS at tested app SHA e7b5b53f8c6a7900fc6d0724ec75482529a738e1; PR head changes since that SHA are project-control/report only.
+
+Actual Android/browser installability and standalone lifecycle, rendered narrow/landscape/large text/200% zoom/safe-area, fixed notice stacking/focus visibility, TalkBack/desktop screen reader, computed contrast, network/API failure/reconnect/retry/input preservation, storage pressure/clear/reinstall, worker multi-tab lifecycle, push/deep-link and no-JS route tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 375.
+
+
+## Senior Session 376 — B2G-8.5 lifecycle stacking review (2026-12-09)
+
+PR #25 remains OPEN/DRAFT/UNMERGED at head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`. Exact source/build candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run 48158453887 SUCCESS; compare confirms only docs/control/report/work-register changes since tested candidate. A fresh source review flags potential overlap/obscuration from fixed top offsets for multiple variable-height PWA status banners (8/64/120px); requires real narrow/200% zoom browser execution, not source-only conclusion. All manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 376 report.
+
+
+## Senior Session 377 — B2G-8.5 status-stack source remediation (2026-12-09)
+
+Latest app source change removes fixed 8/64/120px PWA status-notice offsets and consolidates messages in a measured ResizeObserver vertical stack; messages wrap at viewport boundaries and install pill shifts below the measured stack. Ninth source regression added; PR workflow base trigger corrected. Exact Actions run 48231321251 at SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at checkpoint, not PASS. Prior successful run 48158453887 is old-source evidence only. All real device/browser/rendered accessibility/installability/network/storage/worker/push/no-JS tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 377 report.
+
+
+## Senior Session 378 — B2G-8.5 prompt bound and CI status (2026-12-09)
+
+Follow-up source change bounds install prompt content height/max-height and adds internal overflow when it is shifted below measured status notices; source assertion added. PR #25 latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, OPEN/DRAFT/UNMERGED. Run 48231321251 remains pending with no job results for earlier candidate; no exact latest-head Actions run surfaced. New source/test/build gate NOT VERIFIED. Manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS acceptance NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.

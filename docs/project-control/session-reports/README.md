@@ -1,3 +1,53 @@
+## New report — 2026-12-09 (Session 380)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md](SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md) | Sole Senior — owner-approved qualified B2G-8.5 seal and B2G-8.6 release | Records the owner's explicit 8.5 closure decision as SEALED WITH QUALIFICATIONS; exact Actions run 48232456888 PASS; manual Android/browser/accessibility/network/storage/worker/push/no-JS checks remain NOT RUN and carry forward. B2G-8.6 performance/integrity/regression released next; PR #25 stays draft/unmerged. |
+
+---
+
+## New report — 2026-12-09 (Session 379)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md](SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md) | Sole Senior — B2G-8.5 safe-area-aware install prompt bounds | Corrects prompt max-height to account for measured notice stack and both safe-area insets; adds source assertions for both banner-present and banner-absent cases. Exact run 48232456888 SUCCESS at fc3ebf9: 10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Manual device/browser/accessibility gates remain NOT RUN; 8.5 not sealed. |
+
+## New report — 2026-12-09 (Session 378)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-378-senior-B2G8-5-bounded-install-prompt-and-ci-polling.md](SESSION-2026-12-09-378-senior-B2G8-5-bounded-install-prompt-and-ci-polling.md) | Sole Senior — B2G-8.5 bounded install prompt and CI polling | Follow-up bounds the install prompt height and internal overflow when displaced under measured notice stack; source assertions added. Existing Actions run 48231321251 still pending/empty jobs; no exact current-head run surfaced. Manual runtime acceptance NOT RUN; 8.5 remains unsealed. |
+
+## New report — 2026-12-09 (Session 377)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-377-senior-B2G8-5-responsive-status-stack-remediation-and-ci.md](SESSION-2026-12-09-377-senior-B2G8-5-responsive-status-stack-remediation-and-ci.md) | Sole Senior — B2G-8.5 responsive status stack remediation and exact CI | Refactors fixed 8/64/120px status banners into measured ResizeObserver vertical stack, viewport wrapping and install prompt displacement; adds ninth source regression and fixes PR workflow base trigger. Exact Actions run 48231321251 pending at report; manual/device/browser gates remain NOT RUN, 8.5 not sealed. |
+
+## New report — 2026-12-09 (Session 376)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-376-senior-B2G8-5-live-source-lifecycle-stacking-review.md](SESSION-2026-12-09-376-senior-B2G8-5-live-source-lifecycle-stacking-review.md) | Sole Senior — B2G-8.5 live source lifecycle stacking review | Revalidates PR #25/head and exact successful candidate e7b5b53/Actions 48158453887; current code delta is docs/control only. Highlights unverified fixed-position status-banner collision risk at narrow/200% zoom when several states coexist. No manual/browser evidence; 8.5 remains not sealed. |
+
+## New report — 2026-12-09 (Session 373)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md](SESSION-2026-12-09-373-senior-B2G8-5-nontext-contrast-remediation.md) | Sole Senior — B2G-8.5 non-text contrast remediation and exact-head revalidation | Independent review found Install/Dismiss gold borders below 3:1; darkened both to #654000, added eighth source assertion. Exact-head run 48158453887 at e7b5b53 SUCCESS: eight 8.5 source tests, inherited suites, TypeScript and production build/repository assertions pass. Manual/device/rendered gates remain NOT RUN; 8.5 not sealed. |
+
+## New report — 2026-12-09 (Session 372)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md](SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md) | Sole Senior — B2G-8.5 exact-head CI enablement and install-button contrast correction | Adds branch-scoped exact-head workflow; fixes Install button foreground from 4.36:1 to calculated 5.12:1 against darkest gradient stop; adds seventh source assertion. Latest exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 source tests, inherited B2G-8.4 suites and TypeScript PASS; production build in progress at report checkpoint. Manual/device/browser gates remain NOT RUN; 8.5 not sealed. |
+
+## New report — 2026-12-09 (Session 370)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-370-senior-B2G8-5-source-reconciliation-and-manual-validation-handoff.md](SESSION-2026-12-09-370-senior-B2G8-5-source-reconciliation-and-manual-validation-handoff.md) | Sole Senior — B2G-8.5 source reconciliation and manual validation handoff | Reconciles Session 356 checklist against the sealed 8.4 source: offline notice live-region semantics now present, truthful network-only copy/update UX source present; install-pill nowrap/fixed-position risks remain. All Android/browser install, offline/reconnect, storage, keyboard/screen-reader, contrast/200% zoom/reduced-motion and push tests remain NOT RUN; 8.5 not sealed. |
+
 ## New report — 2026-12-09 (Session 369)
 
 | Report | Agent / task | Summary |
@@ -1586,3 +1636,23 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md](SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md) | Sole Senior — B2G-8.4 TestsEditor attached-question request ordering | Separates attached-question errors from editor-list errors and prevents stale test-question reads from overwriting a newly selected test. Adds source-contract coverage; exact-candidate Actions validation pending. Runtime/browser/API, durable cleanup, native-language and 8.5/8.6 gates remain open; 8.4 not sealed. |
+
+## New report — 2026-12-09 (Session 371)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md](SESSION-2026-12-09-371-senior-B2G8-5-install-prompt-responsive-accessibility-remediation.md) | Sole Senior — B2G-8.5 install prompt responsive/accessibility remediation | Install prompt now wraps within viewport, respects bottom safe-area, uses 44px controls and accessible group/name. Six focused source checks added and registered; exact Actions/runtime/device execution not returned. 8.5 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 374)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md](SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md) | Sole Senior — B2G-8.5 exact-head CI closure and manual-gate continuation | Rechecked run 48158453887 SUCCESS at e7b5b53f; all 8.5 source tests, inherited 8.4 suites, TypeScript/build/assertions PASS. Current PR head b4b39d7 is 12 docs/control commits ahead only. Manual device/browser/accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; 8.5 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 375)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md](SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md) | Sole Senior — B2G-8.5 source reconciliation and manual acceptance | Reconciles stale Session 356 checklist findings against current PWA source/tests: offline live-region, wrapping/safe-area/touch targets, contrast borders, focus-visible and reduced-motion source checks now exist. Source CI remains PASS; actual Android/browser/assistive-tech/rendered contrast/network/storage/worker/push/no-JS execution remains NOT RUN. 8.5 not sealed. |

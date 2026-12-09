@@ -1,3 +1,31 @@
+## Session 380 — B2G-8.5 qualified seal evidence (2026-12-09)
+
+- **Exact source/test candidate:** `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
+- **GitHub Actions:** [Run 48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) — terminal SUCCESS; 10/10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS.
+- **Branch preview:** Cloudflare PR comment reports successful preview for commit `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`; preview-only, not production or device/browser validation.
+- **Source-to-preview comparison:** `fc3ebf9` to `6ea9fb0`, 20 commits ahead; changed-file list contains only project-control/report documentation. No application/test/workflow delta after exact tested source/test SHA.
+- **Residual evidence gaps:** physical Android/browser installability/standalone launch; rendered layout/reflow/zoom/safe-area; keyboard/focus and screen readers; computed contrast; offline/API retry; storage; service-worker lifecycle; push/deep links; no-JS routes — all NOT RUN.
+- **Disposition:** D-B2G-029 owner-approved qualified seal; Session 380 report. PR #25 remains open/draft/unmerged.
+
+---
+
+## Session 372 final exact-head evidence
+
+- [Actions run 48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact tested SHA `7a57d672c09c653b485a71c394f6ea0590855c56`.
+- B2G-8.5 7/7; inherited B2G-8.4 network UX 28/28; AdminEditors 16/16; TypeScript PASS.
+- Production build PASS; Next.js compile PASS; static pages 1,300/1,300; R18, gallery, editable reasoning 88/88 and snapshot manifest 10/10 PASS.
+- Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR #25 head `1309fcff49bcd72f46238f25a7e59995488a464d` differs by 11 docs-only commits; compare confirmed no application/test/workflow files changed.
+- Manual/device/browser/installability/accessibility/network/storage/push/no-JS checks remain NOT RUN. See Session 372 report.
+
+## Session 372 — B2G-8.5 exact-head evidence (2026-12-09)
+
+- Exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`; branch `senior/b2g85-device-accessibility-validation-2026-12-09`; PR #25 OPEN/DRAFT/UNMERGED.
+- Workflow `.github/workflows/b2g85-installability.yml` active; run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333).
+- Exact-run steps PASS at checkpoint: locked npm ci; seven B2G-8.5 source assertions; inherited B2G-8.4 network UX and AdminEditors suites; TypeScript. Production build/repository assertions still IN PROGRESS; final conclusion pending.
+- Install button foreground `#654000`; calculated contrast ≈5.12:1 on `#FFB300`; old `#6D4C00` was ≈4.36:1. Browser-rendered contrast NOT RUN.
+- Source blob `components/PwaSetup.tsx`: `4320ba5631537996a847f00533da8191e28a1eba`; test blob `tests/b2g85/installability-accessibility-source.test.mjs`: `0c546baabefb4909efad61824dba730dbdcf7460`.
+- Full manual/device/browser/installability/accessibility/network/storage/push/no-JS matrix remains NOT RUN. See Session 372 report.
+ 
 ## Session 361 — B2G-8.4 exact-head evidence
 
 - Exact HEAD `649f168ae98c02821116170ffd955817afe3c5e2`; branch `senior/b2g84-network-status-live-region-2026-12-08`; PR #23 OPEN/DRAFT/UNMERGED.
@@ -2002,3 +2030,32 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - GitHub Actions run [48135043358](https://github.com/eduapexia-hub/apexia/actions/runs/48135043358) SUCCESS: B2G-8.4 network UX 28/28; AdminEditors safety 12/12; `npx tsc --noEmit` PASS; `npm run build` PASS; 1,300/1,300 static pages; repository build assertions PASS.
 - AdminEditors tests cover guards, failed-row CSV retry, generation compensation, question-link serialization, resource cleanup, all-seven-editor load error/empty states and accessible status semantics. These are source-contract tests, not live API/browser interaction evidence.
 - Dependency install still reports 8 vulnerabilities (1 moderate, 7 high); no upgrades applied. See `session-reports/SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md`.
+
+
+### Session 374 — B2G-8.5 exact-head CI and PR source continuity
+
+- Exact tested application candidate: `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`; Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS.
+- Eight B2G-8.5 source tests; inherited B2G-8.4 network UX/AdminEditors suites; locked dependency install; TypeScript; production build and repository assertions all PASS.
+- PR #25 current head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d`; compare from tested candidate: 12 commits ahead, zero behind, changed paths only project-control docs, session report archive and work register. No app/test/package/workflow changes after exact CI.
+- Cloudflare preview success bot comment for b4b39d7 is preview-only evidence; not production or rendered accessibility proof.
+- Session 356 manual/device matrix remains NOT RUN; see Session 374 report. B2G-8.5 not sealed.
+
+
+### Session 376 — current source delta and layout risk
+
+- PR #25 current head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`; compare from exact tested candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`: 25 commits ahead, 0 behind, changed paths only docs/control/session-report/work-register. Source/test/package/workflow unchanged after Actions run 48158453887 SUCCESS.
+- Run 48158471966 CANCELLED; do not count it as evidence.
+- Session 376 source review identifies a potential fixed top-notice overlap risk at narrow/200% zoom when multiple variable-height status states coexist. Not confirmed without rendered browser/device execution. Manual matrix remains NOT RUN; see Session 376 report.
+
+
+### Session 377 — responsive PWA status stack source change
+
+- App commit `e78a8a5480cbf2d26e546c9653ed102e014e8368`: consolidates PWA status notices in responsive measured stack; replaces fixed top offsets; moves install prompt beneath stack. Test commit `dffc36bab1f71d913bfae869a93b2036da72b440` adds ninth source contract; workflow PR base corrected in commit `e8823288a5c6e2ba7fa4a2a913d2dc940251d6a3`.
+- Exact Actions run 48231321251 at test SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at report checkpoint; not PASS. Earlier successful run 48158453887 is old-source evidence only.
+- Manual rendered/device/assistive-tech/network/storage/worker/push/no-JS gates remain NOT RUN. See Session 377 report.
+
+
+### Session 378 — bounded install prompt follow-up
+
+- App source commit `0a868c984ccf29607fd8c74ee12b82e295d06239`: content-sized/max-height bounded install prompt with internal vertical overflow when shifted beneath measured status stack. Test follow-up/latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
+- Actions run 48231321251 still PENDING with empty job list for earlier SHA dffc36bab1f71d913bfae869a93b2036da72b440; no exact latest-head run surfaced. New source/build gate NOT VERIFIED. Manual browser/device acceptance NOT RUN. See Session 378 report.

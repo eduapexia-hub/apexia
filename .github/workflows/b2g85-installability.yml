@@ -1,0 +1,66 @@
+name: B2G-8.5 installability and accessibility source validation
+
+on:
+  push:
+    branches:
+      - senior/b2g85-device-accessibility-validation-2026-12-09
+    paths:
+      - "components/PwaSetup.tsx"
+      - "app/globals.css"
+      - "tests/b2g85/**"
+      - "tests/b2g84/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g85-installability.yml"
+  pull_request:
+    branches:
+      - senior/b2g85-device-accessibility-validation-2026-12-09
+    paths:
+      - "components/PwaSetup.tsx"
+      - "app/globals.css"
+      - "tests/b2g85/**"
+      - "tests/b2g84/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g85-installability.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g85-installability-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  focused-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out exact tested revision
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run B2G-8.5 installability/accessibility source tests
+        run: npm run test:b2g85-installability
+
+      - name: Run inherited B2G-8.4 network UX tests
+        run: npm run test:b2g84-network-ux
+
+      - name: Run inherited B2G-8.4 AdminEditors safety tests
+        run: npm run test:b2g84-admin-editors
+
+      - name: TypeScript validation
+        run: npx tsc --noEmit
+
+      - name: Production build and repository assertions
+        run: npm run build
