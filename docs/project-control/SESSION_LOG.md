@@ -3208,3 +3208,13 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Attempted retrieval of all seven official vacancy PDF bodies; web retrieval could not access the CDN URLs and runtime DNS resolution failed. No bytes or hashes claimed.
 - Updated owner review packet and control/archive records. B2G-9.1 remains IN PROGRESS / NOT SEALED pending owner second review, 12 evidence-open cycle gaps, seven PDF body/hash gaps and residual semantic warnings.
 
+
+
+## Senior Session 431 — latest branch and owner-decision handover (2026-12-09)
+
+- Reconciled PR #28 current branch against the exact tested source revision 9af5298033739fd747d5eaca9ea9bc96f89e4732; subsequent commits are documentation-only. PR #28 remains OPEN/DRAFT/UNMERGED.
+- Exact push run 48267265734 and PR run 48267282430 PASS: focused cycle contract, B2G-1 data foundation (24 checks / 6 warnings / 0 failures), B2G-9.1 integrity and Jobs build (688 pages / 732 sitemap URLs).
+- D-B2G-032 remains limited to 35 approved rows; additive data 27 cycles / 27 role edges / 2 aliases; 20 verified / 7 review_required; 59 legacy edges and 35 exam memberships unchanged; vacancy_post=0.
+- F07 37-gap disposition: 16 cycle-bound; 3 contradicted/no-positive-role; 6 source-ready held within denominator; 12 evidence-open; #41 source-ready outside denominator. Seven held candidates remain unapplied pending separate owner decision.
+- Owner second review remains pending; seven original vacancy PDF bodies/hashes and residual semantic warnings remain open. B2G-9.1 not sealed.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
