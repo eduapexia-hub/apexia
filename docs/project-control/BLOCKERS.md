@@ -1,3 +1,23 @@
+## Senior Session 432 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **12 evidence-open F07 cycle gaps** remain; historical 37-row disposition is 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open. #41 is source-ready outside the denominator.
+- **Seven held F07 edges** (#1/#15/#17/#19/#21/#41/#50) remain source-ready; no additional held-edge canonical changes are authorized by the owner review notes.
+- **Notice PDF body alignment is partial:** all seven files are retrieved and archive/branch hash parity passes, but three filenames mismatch their bodies; the “Counsellor and House Father” source PDF only identifies Counsellor; Purulia Memo 3158 body date (16-11-2026) and application start (17-11-2026) differ from existing lineage metadata (26-11-2026 / 19-11-2026). Correct audit metadata only after reconciliation.
+- **Panel memo metadata:** Bankura panel bodies disclose Memo 1342/DPCS/BNK and 1343/DPCS/BNK, both dated 11-12-2025; current lineage memo fields are blank. Panel expiry 08-02-2028 is explicit; effective start is not explicit in the PDF.
+- **KPS owner-review conflict:** repository kps is Krishi Prayukti Sahayak; PSC recommendation says WBSSC conducted and WBPSC finalized. Owner note assigns KPS to WBPRB; clarification required before any role change.
+- **MVI:** Technical 18/2024 and Non-Technical 17/2024 must remain separate. Official notices found are indicative; detailed 2024 scheme and confirmed occurrence not located. Use explicit not-published/not-confirmed status rather than guessed data.
+- **ICDS:** direct recruitment 08/2019 scheme recovered; keep separate from AWW/Case Worker promotion selection under Notification 1128-SW/O/3E-16/15.
+- **Miscellaneous Services:** Advt. 13/2024 lists 19 posts and says vacancies will be announced later; no post-specific appointing authority mapping in the ad. Do not emit post/employer/appointment edges until individually sourced.
+- **Forest:** WBFS and WBSFS are separate services; distinct post mappings must be retained (WBFS/Assistant Divisional Forest Officer vs WBSFS/Forest Ranger), not collapsed into a generic post.
+- **HRB host provenance:** hrb.wb.gov.in is an issuer-owned historical host candidate per owner-supplied signed Board document; wbhealthprotal.org currently self-asserts official status but no government cross-link/redirect was found; wbhrb.in remains unverified.
+- **WBMSC 2025 original binary ads:** owner supplied direct URLs for 09/2025 and 12/2025; official binary fetch unavailable in this pass. Continue post-specific employer/appointing-authority mapping.
+- **Independent review distinction:** owner second-review input is received per owner instruction; no external independent senior review is claimed.
+- **CI scope:** existing workflow validates source snapshot/audit integrity only; it does not establish every source fact or application runtime.
+
+No canonical data mutation, alias merge, role change, cycle addition, post/employer/appointing-authority edge change, PR merge or deployment in Session 432. PR #28 remains OPEN/DRAFT/UNMERGED.
+
+---
+
 ## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **37 exact-cycle/notice gaps:** mapped one-to-one in a 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.

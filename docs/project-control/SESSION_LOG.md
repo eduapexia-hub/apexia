@@ -1,3 +1,13 @@
+## Senior Session 432 — 2026-12-09
+- Retrieved apexiaReview.zip from Library and located owner upload branch owner-review-b2g91-documents-2026-12-09 at 3b48ab7b83bb35c24d3a276860658ea7b8a1bb0d.
+- Extracted 13 PDFs (six owner review notes, seven notice/panel documents); all 13 Git blob SHA-1 values match the upload branch tree and all are in the archive.
+- Inspected all seven notice/panel PDF bodies. Three uploaded filenames mismatch content; one source-page title says Counsellor and House Father but the PDF body is Counsellor only. Purulia Memo 3158 body date 16-11-2026 and application start 17-11-2026 conflict with lineage 26-11-2026/19-11-2026.
+- Discovered panel memo numbers 1342/DPCS/BNK and 1343/DPCS/BNK, both dated 11-12-2025; existing lineage memo fields are blank.
+- Reconciled owner review documents and six PSC semantic-family responses; KPS acronym conflict remains owner clarification; no canonical data changes.
+- Owner second review received per explicit owner request; not an external independent review.
+- Report: session-reports/SESSION-2026-12-09-432-senior-B2G9-1-owner-review-and-pdf-custody.md.
+- Artifacts: docs/b2g/B2G-9.1_OWNER_REVIEW_RECONCILIATION_SESSION432_2026-12-09.md; docs/b2g/B2G-9.1_OWNER_REVIEW_PACKET_CUSTODY_SESSION432_2026-12-09.csv.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED.
 ## Senior Session 425 — final F07 owner approval packet (2026-12-09)
 
 - Read ApexJobMasterGPT.md v2.0, archive README, latest reports, project controls, D-B2G-031 and B2G-7.3/B2G-1 F07 contract boundaries.

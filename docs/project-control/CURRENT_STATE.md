@@ -1,3 +1,21 @@
+## Current checkpoint — Senior Session 432 (2026-12-09)
+
+B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 432 retrieved and inspected the seven remaining notice/panel PDFs from the owner archive/upload branch and reconciled the six owner review documents.
+
+- Owner upload branch: owner-review-b2g91-documents-2026-12-09 at 3b48ab7b83bb35c24d3a276860658ea7b8a1bb0d; it is a standalone branch, not a separate PR. PR #28 remains the active B2G-9.1 PR and is OPEN/DRAFT/UNMERGED.
+- Archive apexiaReview.zip: 6,426,586 bytes; SHA-256 2dc8e28c73dfd1938370720d98548ac3ee2751a71431685a6e68081e17520e93.
+- 13 PDFs (six review notes + seven notice/panel documents) extracted. All 13 Git blob SHA-1 values match the upload branch tree. Seven notice PDFs have body inspection and SHA-256 entries in docs/b2g/B2G-9.1_OWNER_REVIEW_PACKET_CUSTODY_SESSION432_2026-12-09.csv.
+- PDF custody: **PASS WITH QUALIFICATION** for archive/branch byte parity; upstream CDN byte identity was not fetched. Body-to-row mapping is **PARTIAL**: three filenames are wrong; the Counsellor PDF does not contain House Father; Purulia Memo 3158 date/application start conflict with existing lineage metadata; panel memo fields were blank but bodies show 1342/1343.
+- Owner second-review input received per explicit owner instruction. This is owner-performed second review, not an external independent review.
+- Owner semantic review: PSC sae-psc is a JE 09/2022 record, while distinct SAE posts belong under WBMSC; MVI Technical/Non-Technical must remain separate; ICDS direct 08/2019 and AWW/CW promotion selection are distinct and full scheme recovered; repository KPS means Krishi Prayukti Sahayak (WBSSC original, WBPSC finalization), so owner note assigning it to WBPRB conflicts; Miscellaneous Services 13/2024 has 19 post titles but no post-wise appointing authorities in the detailed ad; WBFS/WBSFS are separate services in a combined exam.
+- Row-level owner reviews: Calcutta LDA 2024 names Formflix as application portal; WBBPE notice 1082/WBBPE/2025 confirms old domains wbbpe.org and wbbprimaryeducation.org; WBMSC municipal post distinctions preserved; HRB domain wbhealthprotal.org remains unverified pending government cross-link.
+- Historical F07 disposition unchanged from Session 429: 16/37 cycle-bound, 3/37 contradicted, 6/37 source-ready held and 12/37 evidence-open; #41 source-ready outside the 37-row denominator. Seven held edges (#1/#15/#17/#19/#21/#41/#50) remain source-ready pending owner decision.
+- No canonical data mutation, cycle/role/post/employer/appointing-authority change, DB/schema/auth/RLS/secrets change, PR merge, deployment, billing or paid-service action in Session 432.
+
+See [Session 432 report](session-reports/SESSION-2026-12-09-432-senior-B2G9-1-owner-review-and-pdf-custody.md).
+
+---
+
 ## Current checkpoint — Senior Session 425 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Review/disposition coverage is 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. This is not acceptance; partial and unresolved source/title mappings remain.

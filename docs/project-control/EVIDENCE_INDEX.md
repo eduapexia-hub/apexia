@@ -1,3 +1,21 @@
+## Senior Session 432 — owner review and notice PDF evidence
+
+- Owner upload branch: owner-review-b2g91-documents-2026-12-09 at 3b48ab7b83bb35c24d3a276860658ea7b8a1bb0d; branch contains all 13 PDFs. The branch is not a separate PR; active PR #28 remains open/draft/unmerged.
+- Library archive: apexiaReview.zip, 6,426,586 bytes, SHA-256 2dc8e28c73dfd1938370720d98548ac3ee2751a71431685a6e68081e17520e93.
+- 13-PDF custody manifest: docs/b2g/B2G-9.1_OWNER_REVIEW_PACKET_CUSTODY_SESSION432_2026-12-09.csv; all 13 Git blob SHA-1 values match the upload branch tree.
+- Seven notice source URLs are the district-government PDF URLs in docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv. The custody manifest records source-body memo, application dates, page counts, SHA-256 and file-name/body mismatch.
+- Official Calcutta High Court LDA 2024 Notification 6785-RG: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994 — the signed notification names https://chc.formflix.org/ for online application (page 9); Notification 8310-R(R&M), 13-09-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338 confirms the same host for e-admit-card download.
+- WBBPE Notice 1082/WBBPE/2025, 23-05-2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf — explicitly names wbbpe.org and wbbprimaryeducation.org as old Board sites, discontinued 26-05-2025 and replaced by wbbpe.wb.gov.in.
+- ICDS direct recruitment 08/2019 scheme/syllabus: https://pscwbapplication.in/pdf19/2707006_2019.pdf and PSC official syllabus listing: https://psc.wb.gov.in/notification_announcement.jsp. Separate AWW/Case Worker promotion scheme: https://pscwbapplication.in/pdf20/SCHEME_06mar.pdf.
+- KPS official PSC recommendation PDF: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf — states 2016 exam was conducted by erstwhile WBSSC and finalized by WBPSC, under Department of Agriculture.
+- Miscellaneous Services detailed Advt. 13/2024: https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement — lists 19 post titles and states vacancies will be announced later.
+- WBFS/WBSFS combined PSC advertisement 14/2018: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement. Distinct service/post mapping still needs final rule-by-rule source capture.
+- WBHRB .org site currently self-asserts “Only Official Website”: https://www.wbhealthprotal.org/ and https://www.wbhealthprotal.org/about-us. This self-assertion is not a government cross-link; classify as unverified pending issuer/government linkage. hrb.wb.gov.in issuer-owned historical host evidence is owner-supplied and exact PDF URL still needs capture.
+- WBMSC 2025 direct URLs supplied by owner: https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf and https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf. Web binary fetch was unavailable; 12/2025 issuer-authored text is corroborated by a third-party-hosted copy. Do not claim upstream hashes.
+- MVI official notice index: https://psc.wb.gov.in/notification_announcement.jsp — 17/2024 Non-Technical and 18/2024 Technical are distinct indicative announcements; 2025 calendar dates remain tentative.
+
+---
+
 ## Senior Session 425 — final evidence and approval registers (2026-12-09)
 
 - F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12).

@@ -1,6 +1,7 @@
 ## Session 425 — 2026-12-09
 
 | Report | Agent / task | Summary |
+| [SESSION-2026-12-09-432-senior-B2G9-1-owner-review-and-pdf-custody.md](SESSION-2026-12-09-432-senior-B2G9-1-owner-review-and-pdf-custody.md) | Sole Senior — B2G-9.1 owner review and PDF custody | Retrieved seven notice/panel PDFs and six owner review PDFs; all 13 Git blob hashes match the owner upload branch. Three filenames mismatch body; House Father evidence absent; Purulia Memo 3158 date/window conflicts recorded. Owner second review received; no canonical changes. B2G-9.1 NOT SEALED. |
 |---|---|---|
 | [SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md](SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md) | Sole Senior — B2G-9.1 low-confidence closure and F07 owner decision | Completes review/disposition coverage for 147/147 LOW-confidence and 95/95 lexical-only rows; adds a 37-row cycle-gap ledger and a 59-row canonical role proposal with exact JSON pointers. 35 rows ready for owner decision, 24 held; all proposals unapplied. 37 cycle gaps, seven PDF hashes and independent review remain open. B2G-9.1 NOT SEALED. |
 

@@ -1,3 +1,18 @@
+## Senior Session 432 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner second review | PASS WITH QUALIFICATION — OWNER-PERFORMED | Six owner review PDFs and six semantic-family responses received. Owner explicitly volunteered to serve as second reviewer. This is not an external independent review. |
+| Seven notice/panel PDF custody | PASS WITH QUALIFICATION | Seven PDFs extracted; SHA-256 captured; Git blob SHA-1 matches owner upload branch. Archive/branch parity verified; upstream CDN bytes not independently fetched. |
+| Notice body-to-row mapping | PARTIAL — OPEN | Three filenames mismatch content; one source title says Counsellor and House Father but PDF body identifies Counsellor only; Purulia Memo 3158 date and application start conflict with existing lineage metadata; panel memo fields were blank. |
+| Owner review document custody | PASS | Six review PDFs extracted; text matches the six documents pasted in chat; Git blob SHA-1 matches owner upload branch. |
+| Six PSC semantic families | PARTIAL — OPEN | JE/SAE, MVI, ICDS, KPS, Miscellaneous Services and Forest Service reviewed. KPS response conflicts with repository identity; Misc post/employer/appointing-authority mapping remains held; MVI 2024 notices are indicative only. |
+| Historical 37-edge disposition | PARTIAL — OPEN | 16 cycle-bound, 3 contradicted, 6 source-ready held, 12 evidence-open; #41 source-ready outside denominator. |
+| F07 owner-approved 35-row migration | PASS — PREVIOUSLY APPLIED | 27 cycles/27 role edges applied; 20 verified / 7 review_required; 24 held rows excluded; no Session 432 canonical changes. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle/source adjudication, notice-body discrepancies, KPS clarification, post-specific employer/appointing-authority proof and remaining source gaps remain open. |
+
+---
+
 ## Senior Session 429 — Held-row source recovery gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
