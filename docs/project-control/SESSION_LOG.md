@@ -1,3 +1,18 @@
+## Senior Session 425 — low-confidence closure and F07 cycle-gap disposition (2026-12-09)
+
+- Continued from Session 424 on the existing B2G-9.1 branch.
+- Reviewed remaining 61 LOW-confidence semantic rows; cumulative coverage is 147/147 LOW rows and 95/95 lexical-only exam-post rows reviewed/dispositioned. This is review coverage, not acceptance; some remain partial/unresolved.
+- Semantic ledger now 525 rows / 28 columns; Session 424 annotations 86, Session 425 61.
+- F07 ledger now 59 rows / 132 columns; Session 424 annotations 32, Session 425 10, 41 unique rows annotated. Historical 37 exact-cycle/notice-unbound rows unchanged.
+- Added `B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12), one-to-one with all 37 unbound F07 rows; exact candidate cycles, multi-cycle families, portal role corrections, district employer splits, issuer-copy gaps, aliases and contradictions are explicitly separated.
+- Reverified official P&RD Gazette Samiti Education Officer rules; WBAT KPS 2016 WBSSC-to-PSC succession; official WBSSC 3rd RLST NT 2016 post labels and 2nd SLST AT 2025; High Court/Murshidabad/Bankura notices; PSC Judicial Service 2023/2024; PSC Agricultural Marketing Officer (Training & Canning) 2019; HRB Staff Nurse Grade-II archive; municipal UDMA remit and utility boundaries.
+- Reviewed B2G-7.3 and B2G-1 F07 contract boundaries: canonical mutations need reviewed row-level diff and separate owner approval. No canonical data/role/cycle mutation.
+- Updated validator for 525x28, 147/147 LOW, 95/95 lexical, F07 59x132, 37 unbound and exact 37-row gap-ledger mapping. Final exact-head Actions pending at report creation.
+- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+- No DB/deploy/billing/merge. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 424 — primary-source cycle and authority reconciliation (2026-12-09)
 
 - Continued from Session 423 on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
