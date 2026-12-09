@@ -7,7 +7,7 @@
 | Install prompt remaining height with notices | PASS — SOURCE CONTRACT | max-height subtracts measured stack height, top safe area, bottom safe area and reserved spacing; internal vertical overflow retained. |
 | Install prompt height without notices | PASS — SOURCE CONTRACT | Fallback max-height reserves bottom safe-area inset and viewport spacing. |
 | Focused B2G-8.5 / inherited B2G-8.4 source suites | PASS — EXACT SHA | Actions run 48232456888 at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; source suite, network UX and AdminEditors steps PASS. |
-| TypeScript | PASS — EXACT CANDIDATE CHECKPOINT | Same run, TypeScript step PASS. |
+| TypeScript | PASS — EXACT SHA | Same run, TypeScript step PASS. |
 | Production build/repository assertions | PASS — EXACT SHA | Actions run 48232456888 SUCCESS at fc3ebf9; production build and repository assertions completed successfully. |
 | Rendered Android/browser installability/accessibility | NOT RUN | No device/browser runtime evidence; source checks are not rendered or assistive-technology proof. |
 | Offline/API/storage/service-worker/push/no-JS manual matrix | NOT RUN | Must be executed or remain explicitly qualified before seal. |
