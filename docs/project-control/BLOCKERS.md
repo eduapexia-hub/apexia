@@ -2794,3 +2794,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Fulfilment — OPEN:** identity verification, restricted case storage, full server/provider/storage/log/backup/browser data map, and tested export/deletion workflow are not established. An inbox does not imply export/delete capability.
 - **Push retention — OPEN:** no automatic pruning or guessed period; Option A is recommended but not yet explicitly owner-approved. Current-browser unsubscribe remains. Rate-limit RPC backing implementation and complete writer/deleter inventory remain unverified; indexed code search with no result is not proof of absence.
 - No SQL/schema/RLS/Auth/Edge Function/production/data deletion or privacy-policy copy change. B2G-9.3 not sealed. See Session 449 report.
+
+
+## B2G-9.3 — Session 450 rate-limit source trace
+
+- Found `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql`: it defines `push_rate_limits` and `consume_push_rate_limit`; each RPC call deletes rate-limit rows older than 24 hours by `window_started_at`.
+- **Scope warning:** migration explicitly says VALIDATION PROJECT ONLY and prohibits replay/deployment to production. Do not treat this as deployed production behavior or as a retention policy for push_subscriptions / push_log.
+- Inspected push-lifeline calls RPC but has no push_log write/prune; Step 530 contains no push logic; complete writer/deleter inventory and deployed state remain open.
+- No live DB, production or provider queried. No data or code changed. Owner contact operational gates remain open as recorded in Session 449. B2G-9.3 not sealed.
