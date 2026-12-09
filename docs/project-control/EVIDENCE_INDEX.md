@@ -1,3 +1,14 @@
+## Senior Session 448 — B2G-9.3 retention and data-rights proposal
+
+- Live PR #30 exact head: `58b061bf34a73c2030801bb02c755a6bf44b24a9`; branch `senior/b2g92-truthfulness-audit-2026-12-10`; PR OPEN/DRAFT/UNMERGED.
+- New proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
+- Source blobs inspected: `supabase/step531_push.sql` `d662c791112d56485e5d2f3f09debd702c93dd6a`; `supabase/functions/push-lifeline/index.ts` `f993a97c81a1eae2534744da4b26915f03d1dc5d`; `components/PushSetup.tsx` `156f3a7299ea11ab9b41df9c9da49143831f5c21`; `app/contact/page.tsx` `194a7e6b457b5ea54538743490db8c2284cbc6ed`; `app/privacy/page.tsx` `86e9da8d4296a97354b81a1d984de9643e2221cc`.
+- Findings are source-only: no auth-user ownership column in inspected push migration; no retention/pruning in inspected migration/function; contact route describes future channel; push delivery remains disabled. Deployed schema/function and complete write/delete inventory remain unverified.
+- PR #30 exact-head workflow run query returned zero runs; combined status returned zero statuses. No Actions dispatch or runtime claim.
+- No data deletion, SQL/DB/schema/auth/RLS/Edge Function/production/deployment/billing/merge change. Session 448 report records qualifications.
+
+---
+
 ## Session 445 — B2G-9.3 account-data and push-lifecycle inventory
 
 - Exact candidate source head inspected: `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5` on PR #30 branch `senior/b2g92-truthfulness-audit-2026-12-10`.
