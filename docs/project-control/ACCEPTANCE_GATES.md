@@ -1,3 +1,19 @@
+## Senior Session 437 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| WBMSC Advertisement 12/2025 source | PASS WITH QUALIFICATION — ISSUER TEXT RECOVERED | Exact Commission application-portal PDF text identifies three posts under Changrabandha Development Authority; SAE Civil written/personality scheme recovered. Raw bytes/SHA/Git blob not retained. |
+| WBMSC Advertisement 02/2026 source | PASS WITH QUALIFICATION — ISSUER TEXT RECOVERED | Exact Commission application-portal PDF text identifies Computer Assistant under 13 Development Authorities, one vacancy each; method/syllabus deferred. Raw bytes/SHA/Git blob not retained. |
+| Development Authority identity crosswalk | PASS WITH QUALIFICATION | 13/13 names map to existing canonical authority records; 10 exact-name matches and three first-party UDMA spelling variants. No new entities or aliases applied. |
+| F07 exact-cycle disposition | PASS WITH QUALIFICATION — AUDIT ONLY | 16/37 cycle-bound; 10 evidence-open; 8 source-ready held within the denominator; 3 contradicted/no-positive-role; #41 remains held outside. #37/#57 await a separate owner decision; no canonical cycle/role mutation. |
+| WBMSC post/role mapping | OWNER DECISION REQUIRED | Computer Assistant post absent; 12/2025 SAE Civil scope must remain Civil-only. No employer/appointing/portal/conducting-body edges added. |
+| PDF byte custody | PARTIAL / OPEN | Session 437 PDF text retrieved from exact portal URLs; raw bytes/SHA/Git blob absent. Four additional Bankura PDFs also remain without local byte hashes. |
+| Notice body-to-row mapping | PARTIAL / OPEN | Three filename/body mismatches remain. Purulia Memo 3158 memo date, application start and source-page posted date remain distinct. |
+| External independent review | OPEN | Owner second review is not an external independent senior review. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 evidence/owner decisions, semantic/source gaps, PDF byte custody and external independent review remain open. |
+
+---
+
 ## Senior Session 434 — B2G-9.1 acceptance gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
