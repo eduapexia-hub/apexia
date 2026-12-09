@@ -3200,3 +3200,15 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - **B2G-8.3 remains IN PROGRESS / NOT SEALED** on PR #29: code candidate 68f777ae passed runs 48375001284/48375020039 (17/17 cache integration, 7/7 worker safety, inherited 8.4 28/28, AdminEditors 16/16, 8.5 source regression 10/10, TS/build/artifact gates). Remaining release-wide atomicity, quota eviction/retry, post-write read-back, physical device/browser, storage/compressed-size and production trust gates remain open. Keep UNSIGNED_NETWORK_ONLY.
 - B2G-8.4/8.5/8.6 remain sealed and unchanged. B2-F G-11 DEFERRED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. No production, secrets, DB, billing or merge action.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md`.
+
+
+
+## Current checkpoint — Senior Session 446 (2026-12-10)
+
+**B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Owner approved removal of IP-derived city/region collection while retaining optional user-selected district. Session 446 removed the IPAPI request and `signup_city` / `signup_region` onboarding writes; added three guard assertions. Exact-branch source meta-check: **20/20 PASS**; package command registration confirmed. Repository Node guard, TypeScript/build, Actions, browser/device, deployed DB/RLS and production checks remain NOT RUN / UNVERIFIED.
+
+- F9.3-001: SOURCE REMEDIATED; historical profile values, schema columns, other write paths and deployed behavior remain UNVERIFIED. No historical data/columns deleted.
+- F9.3-002..004 remain open: client-side Admin PIN boundary; push unsubscribe UI/retention; privacy policy and data-rights workflow.
+- F9.3-005 source copy correction retained; runtime validation remains open. F9.3-006/007 manual responsive/accessibility and deployed security/runtime gates NOT RUN.
+- PR #30 remains OPEN/DRAFT/UNMERGED. No SQL/schema/auth/RLS/secrets/production/deployment/billing/merge/close action. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
