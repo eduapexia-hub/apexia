@@ -2295,3 +2295,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Judicial Service 2022 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20221230114718_Indicative.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement
 - WBCS 2023 and 2024 separate PSC notices: https://psc.wb.gov.in/Download?param1=An_20230222163540_INDICATIVEADVERTISEMENT_2023.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement
 - F07 edges #1, #3, #28, #55 annotated; no canonical cycle bindings. Report: `docs/project-control/session-reports/SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md`.
+
+
+### Session 412 — MVI technical/non-technical cycle separation
+
+- PSC MVI (Non-Technical) Advt 21/2018 court-compliance recommendation: https://psc.wb.gov.in/Download?param1=20240823203924_MVI.pdf&param2=advertisement ; additional recommendation: https://psc.wb.gov.in/Download?param1=20240718205853_No410.pdf&param2=advertisement
+- PSC MVI (Non-Technical) Advt 32/2019 scheme/syllabus: https://psc.wb.gov.in/Download?param1=20200306164417_MVI-Syllabus.pdf&param2=advertisement
+- PSC MVI (Non-Technical) Advt 17/2024: https://psc.wb.gov.in/Download?param1=An_20241227154903_Ind17-2024.pdf&param2=advertisement
+- PSC MVI (Technical) Advt 18/2024: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement
+- F07 edge #38 annotated; no canonical cycle binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md`.
