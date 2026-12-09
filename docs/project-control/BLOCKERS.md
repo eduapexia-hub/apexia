@@ -1,3 +1,12 @@
+## Session 435 — B2G-8.3 offline-cache delivery remains the overall closeout blocker
+
+- **B2G-8.3 offline-cache product delivery remains OPEN / NOT SEALED.** D-B2G-027 closes only the fail-closed network-only safety interlock. No Cache Storage content reads/writes or resource admission is authorized by that decision.
+- Required before implementation: zero-cost trusted release-manifest/authenticity and key-custody decision; deterministic build/release manifest binding; exact resource allowlist; measured compressed/decoded/device budgets; per-resource identity/schema/freshness/digest validation; staged commit/active pointer; quota/interruption recovery and previous-known-good rollback; positive/negative exact-SHA tests; browser/Android offline/update/multi-tab validation; independent review and owner acceptance.
+- The 8.4/8.5/8.6 source/CI gates are owner-accepted with qualifications under D-B2G-028/029/030. Their manual/device/browser/accessibility/network/storage/push/no-JS qualifications remain NOT RUN; they do not resolve 8.3 offline-cache delivery.
+- No B2G-8 overall seal until the 8.3 feature is completed or the owner explicitly approves a network-only scope disposition. No silent waiver or product claim change.
+
+---
+
 ## Session 386 disposition — B2G-8.6 accepted qualifications and B2G-9.0 entry (2026-12-09)
 
 - **Closed for 8.6 acceptance:** exact automated CI and static artifact audit; run 48237461428 passed all 14 steps and 62/62 explicit tests.
