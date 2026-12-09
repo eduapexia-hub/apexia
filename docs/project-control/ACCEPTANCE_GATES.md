@@ -2910,7 +2910,7 @@ Follow-up bounds install prompt content/max height and enables internal vertical
 | Push retention / account-wide deletion | OPEN / UNVERIFIED | No retention period/pruning, account linkage, historical/stale-row cleanup or live DB inspection. |
 | Privacy-policy truthfulness | PASS — SOURCE ONLY | Full progress sync and self-service export/delete overclaims removed; missing data-rights channel and complete controls disclosed. |
 | Operational data-rights workflow | OPEN | No monitored contact channel, export workflow or account deletion workflow created or verified. |
-| Exact-source meta-check | PASS | 39/39 checks: 37 source guard assertions plus two harness/command checks. |
+| Exact-source meta-check | PASS | 41/41 checks: 37 source guard assertions plus two harness/command checks. |
 | Repository Node guard / TypeScript / build / Actions | NOT RUN | Package command registration checked; test script itself not executed; no Actions run returned or dispatched. |
 | Browser/device/accessibility / deployed DB/RLS/function | NOT RUN / UNVERIFIED | No manual or live production validation. |
 | Overall B2G-9.3 | IN PROGRESS / NOT SEALED | F9.3-001..005 source corrections have qualifications; F9.3-006/007 and remaining privacy/security lifecycle gates open. |
