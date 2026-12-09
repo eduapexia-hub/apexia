@@ -76,3 +76,13 @@ The owner-approved packet authorizes the 35-row set, but it does not make every 
 - B2-F G-11 remains DEFERRED.
 - M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
 - No unsupported identity merges, cycle bindings, authority roles or vacancy-post joins.
+
+
+## Session 427 source-recovery addendum — Food SI and Miscellaneous Services
+
+A targeted recheck corrected two false-positive source-gap findings in the initial implementation review:
+
+- **Food SI 2022 (Advt. 04/2023):** Session 100 already contains the exact PSC detailed advertisement locator `https://psc.wb.gov.in/Download?param1=An_20230822152428_Advt4-2023SIfood.pdf&param2=advertisement`. The Session 425 role proposal's second locator was an ICDS Supervisor 2019 PDF and is wrong, but the exact Food SI 2022 source is available in the prior evidence record. The Session 427 disposition CSV now substitutes the correct Food SI URL. Keep Food SI 2018 and 2022 as distinct cycle IDs.
+- **Miscellaneous Services 2024 (Advt. 13/2024):** targeted official PSC search recovered the detailed advertisement `https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement` and scheme `https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement`. The detailed notice identifies the 2024 examination and three-stage process. The Session 427 disposition CSV now includes both 2023 and 2024 first-party locators; keep them as distinct cycles.
+
+These corrections remove the earlier locator blockers for those two rows. They do not justify an umbrella cycle or merging stage/syllabus data across years. Row #43 employer split and rows #11/#51/#58 evidence qualifications remain.
