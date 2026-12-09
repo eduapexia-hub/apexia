@@ -2972,3 +2972,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - F07 remains 59 rows / 76 columns; eight Session 409 rows annotated; 51 not reverified. No cycle IDs or canonical relationship values changed; 37 exact-cycle/notice-unbound dispositions are not reduced by this pass.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md`. Ledger update commit `00df4ec72286900eb0a48c22acdf43ce08161aac`; report commit `fffd1b9033d01b97153786ea2aec1388c09347c1`.
 - No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+
+### Senior Session 410 — B2G-9.1 Warder recruitment cycle reconciliation (2026-12-09)
+
+- Reopened WBPRB official 2023 Warder/Female Warder recruitment page and issuer-authored information-to-applicants notice, plus WBPRB's 2020 interview notice explicitly for the 2019 Warder/Female Warder recruitment under the Directorate of Correctional Services.
+- Confirmed 2019 and 2023 are distinct cycles. WBPRB is selection/conducting body; Correctional Administration/Directorate of Correctional Services is the named department/service context. 2023 appointing authority is deferred to Schedule-I of the West Bengal Services (CCA) Rules 1971 and remains unresolved.
+- F07 edge #27 annotated; ledger 59 rows / 80 columns; one row annotated and 58 not reverified in Session 410. No canonical cycle IDs/relations changed. Report: `docs/project-control/session-reports/SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md`. Ledger commit `0bdac7ce6ef869371048aeb09d9acf4249338415`; report commit `e2f519ff34b80a6c357c5f88fb7675c46282d0e0`.
+- No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
