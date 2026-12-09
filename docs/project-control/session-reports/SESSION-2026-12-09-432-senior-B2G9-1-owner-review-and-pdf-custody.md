@@ -22,7 +22,7 @@ Receive and reconcile the six owner review documents, retrieve the seven remaini
 
 ## Source/body findings requiring careful treatment
 
-- Purulia BCW Memo 3158 PDF is dated 16-11-2026 (not 26-11-2026 in the current lineage row); the body says application window 17-11-2026 to 07-12-2026 (existing listing/start date is 19-11-2026).
+- Purulia BCW Memo 3158 PDF is dated 16-11-2026 (not 26-11-2026 in the current lineage row); the body says applications run 17-11-2026 to 07-12-2026, while 19-11-2026 is the source-page posted/listing date. The Additional Inspector PDF is restricted to retired BCW&TD / extension / clerical personnel; its memo number comes from listing metadata, not the PDF body.
 - Bankura panel PDFs disclose Memo 1342/DPCS/BNK and 1343/DPCS/BNK, both dated 11-12-2025; existing lineage memo fields are blank. The Counsellor body does not identify House Father.
 - The source PDF custody and body mapping is recorded in docs/b2g/B2G-9.1_OWNER_REVIEW_PACKET_CUSTODY_SESSION432_2026-12-09.csv.
 

@@ -1,7 +1,7 @@
 ## Senior Session 432 — 2026-12-09
 - Retrieved apexiaReview.zip from Library and located owner upload branch owner-review-b2g91-documents-2026-12-09 at 3b48ab7b83bb35c24d3a276860658ea7b8a1bb0d.
 - Extracted 13 PDFs (six owner review notes, seven notice/panel documents); all 13 Git blob SHA-1 values match the upload branch tree and all are in the archive.
-- Inspected all seven notice/panel PDF bodies. Three uploaded filenames mismatch content; one source-page title says Counsellor and House Father but the PDF body is Counsellor only. Purulia Memo 3158 body date 16-11-2026 and application start 17-11-2026 conflict with lineage 26-11-2026/19-11-2026.
+- Inspected all seven notice/panel PDF bodies. Three uploaded filenames mismatch content; one source-page title says Counsellor and House Father but the PDF body is Counsellor only. Purulia Memo 3158 PDF memo date 16-11-2026 contradicts lineage memo date 26-11-2026; PDF application start is 17-11-2026 and 19-11-2026 is the source-page posted/listing date. Additional Inspector PDF is restricted to retired government/BCW&TD personnel.
 - Discovered panel memo numbers 1342/DPCS/BNK and 1343/DPCS/BNK, both dated 11-12-2025; existing lineage memo fields are blank.
 - Reconciled owner review documents and six PSC semantic-family responses; KPS acronym conflict remains owner clarification; no canonical data changes.
 - Owner second review received per explicit owner request; not an external independent review.
