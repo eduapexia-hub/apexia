@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 386)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md](SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md) | Sole Senior — owner-approved B2G-8.6 qualified seal and B2G-9.0 kickoff | Records D-B2G-030: 8.6 SEALED WITH QUALIFICATIONS; 9.0 product-surface inventory START AUTHORIZED. Exact run 48237461428 passed 14/14 steps and 62/62 tests. Manual/device/browser qualifications and admin bundle warning retained. No merge/deployment/cache/DB/billing action. |
+
+---
+
 ## New report — 2026-12-09 (Session 381)
 
 | Report | Agent / task | Summary |
