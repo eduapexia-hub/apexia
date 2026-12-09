@@ -1,3 +1,11 @@
+## New report — 2026-12-10 (Session 448)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-448-senior-B2G9-3-retention-and-data-rights-proposal.md](SESSION-2026-12-10-448-senior-B2G9-3-retention-and-data-rights-proposal.md) | Sole Senior — B2G-9.3 push retention and data-rights workflow proposal | Reconciles PR #30 exact head and inspects push registry/function plus Contact route. Creates an owner-decision proposal for no automatic pruning pending approved retention and a real monitored data-rights channel. Records data-map and operational prerequisites. Documentation-only; no retention period/contact/SLA invented; no app/DB/production changes; exact-head Actions queries empty and no runtime validation. B2G-9.3 remains open. |
+
+---
+
 ## New report — 2026-12-10 (Session 445)
 
 | Report | Agent / task | Summary |
