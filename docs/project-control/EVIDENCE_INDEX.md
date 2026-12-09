@@ -2208,3 +2208,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - WBBPE official notice index identifies TET-2022 and TET-2023 as Classes I-V Primary: https://wbbpe.wb.gov.in/pages/notice.aspx
 - Report: `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`. Session 403 CSV annotations: F07 rows #13, #14, #53, #54; no canonical cycle/relationship binding.
 
+
+
+### Session 404 — PSC Clerkship annual cycle separation (2026-12-09)
+
+- PSC official notification/announcement index: https://psc.wb.gov.in/notification_announcement.jsp — Clerkship Examination 2024 indicative announcement, Advt. 12/2024, uploaded 23-12-2024.
+- PSC official detailed advertisement for Clerkship Examination 2023, Advt. 13/2023: https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement
+- PSC official indicative advertisement for Clerkship Examination 2023, Advt. 13/2023: https://psc.wb.gov.in/Download?param1=An_20231013153904_INDICATIVECLERKSHIP.pdf&param2=advertisement
+- Session 404 report: `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`. F07 edge #3 annotated; 2023/2024 are separate cycles; 2024 detailed advertisement/post list not recovered; no canonical cycle join.
+
