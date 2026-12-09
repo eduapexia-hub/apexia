@@ -29,7 +29,7 @@
 Fetched the exact branch sources after all changes and evaluated **39 source-meta checks: 37 repository guard assertions plus two guard/harness checks**. All 39 PASS. The guard contains 37 assert.match / assert.doesNotMatch statements and reports PASS (37 assertions); package.json still registers npm run check:b2g92-truthfulness.
 
 Key source blobs:
-- components/PushSetup.tsx: 688720a9aeb4969edb521ad3a8ddbdd319fc4258
+- components/PushSetup.tsx: e0ccc2af33972e77f0258846ec345496efb2d3cf
 - app/admin/page.tsx: e4d1e8fd4cb350e9de317f978e8dcda428fc9f63
 - app/privacy/page.tsx: 86e9da8d4296a97354b81a1d984de9643e2221cc
 - scripts/assert-b2g92-truthfulness.mjs: 56efbf9724b1b26bb81bf8b48ec4bdd4e43a4364
