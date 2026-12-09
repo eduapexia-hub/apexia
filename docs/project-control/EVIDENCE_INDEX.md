@@ -1,3 +1,15 @@
+## Senior Session 421 — legacy relation semantic reconciliation (2026-12-09)
+
+- Semantic triage: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv` — 525 data rows / 20 columns (380 authority-post, 145 exam-post); source snapshot `relations.json` blob `15126f62c5949d16818bf230d8bd8d9212abd0c1`; authority/post/exam blobs `49b08381ec2af26409c3714860d9a094c4295b2d`, `bd99acaf4fae5c03b448df3c0c6951c5c90119df`, `5bf9c33877578fe0a68d1574d2ffad488296071b`.
+- Structural inventory predecessor: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv`.
+- Official Panchayat DLSC framework: P&RD Order 5198 (28-08-2023), https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf ; Notification I/488949/2024 (27-02-2024), https://pnrdblob.blob.core.windows.net/public/PNRD_HRMS_PROD/BULLETINBOARD_IMG/f71af53b-09f1-4906-b5c8-357c96565feb-Order%20Copy.pdf.
+- Official Bankura Judgeship recruitment: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11482 ; https://bankura.dcourts.gov.in/.
+- Official PSC migration notice 122/2024: https://psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement.
+- WBHRB official host declaration: https://wbhealthprotal.org/ ; WBSSC current portal/old-host pointer: https://www.westbengalssc.com/otrgrpcd/recruitment/ ; WBCSC official role page: https://www.wbcsc.org.in/wbcsc/Default.aspx.
+- WBERC/WBSETCL/WBSEDCL exact role/cycle evidence: Session 417 report. Formflix bounded portal scope and district judiciary boundary: Session 395 report. WBSSC/WBCSC role boundaries: Session 402 report. Panchayat DLSC/portal boundary: Session 403 report.
+
+---
+
 ## Session 420 — notice-vacancy lineage
 
 - Follow-up contract evidence: `app/jobs/_gen/build.mjs` blob `f7640db43626c4dceeb2bd8e3501889b3d02832e` defines vacancy-kind counts, `KIND_LABEL`, `sectionFor(kind)` and application-window status using `vacancy.kind`; `REL.notices.kind` is a distinct notice-document category. The four recruitment-to-application-window mappings are intentional; no taxonomy blocker remains. `app/jobs/_gen/feeds.mjs` blob `164fd24d22645c6a3c65b11075786570d59eaa8d` exports vacancy.kind and description_kind for the vacancy feed.
