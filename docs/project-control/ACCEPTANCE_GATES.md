@@ -1,3 +1,18 @@
+## Senior Session 448 — B2G-9.3 retention and data-rights gates
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Push registry source model | PARTIAL / SOURCE-VERIFIED | Inspected migration has endpoint, subscription JSON, targets and timestamps; no user ownership column. Does not prove deployed schema or all writers. |
+| Current-browser unsubscribe | SOURCE IMPLEMENTED — RUNTIME OPEN | Session 447 UI calls endpoint+key-matched unsubscribe then browser unsubscribe; browser/device behavior not tested. |
+| Automatic push retention/pruning | OPEN / OWNER DECISION REQUIRED | No period chosen; no pruning path in inspected Edge Function/migration. Inventory push_log and rate-limit backing state; no deletion until approved. |
+| Data-rights request destination | BLOCKED / OWNER INPUT REQUIRED | Contact page says form/email are future work. Owner must confirm real monitored destination, operator/backup and handling targets. |
+| Export/deletion completeness | BLOCKED / DATA MAP INCOMPLETE | Include Auth, profiles, application tables, push registry/log/rate limits, storage/providers/backups and browser-local data; account deletion cannot clear other devices. |
+| Interim privacy wording | SOURCE PASS / OPERATIONAL PROCESS OPEN | Keep Session 447 disclosure; do not add address, SLA, retention or fulfilment promise before operations exist. |
+| Proposal | COMPLETE — DESIGN ONLY | Session 448 proposal created; no retention period selected, no channel invented, no data or production change. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | P1 lifecycle and request-channel gates remain open; exact-SHA runtime and manual/deployed validation outstanding. |
+
+---
+
 ## Senior Session 445 — B2G-9.3 acceptance gate update
 
 | Gate | Status | Evidence / next action |
