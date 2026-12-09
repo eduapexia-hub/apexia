@@ -1,3 +1,13 @@
+## Senior Session 448 — retention and data-rights decision blockers (2026-12-10)
+
+- **F9.3-003 / P1 — retention policy OPEN:** inspected `push_subscriptions` stores endpoint and subscription keys, targets and timestamps; no auth-user ownership field appears in the inspected migration. The inspected Edge Function implements endpoint+key-matched unsubscribe but no age-pruning path. `push_log` is also defined without a retention rule in the inspected migration; rate-limit RPC backing-state lifecycle is not yet fully inventoried. Do not infer deployed state or delete rows. Proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
+- **F9.3-004 / P1 — operational request channel OPEN:** exact Contact page says the in-app Help/Contact form is future work and official email will be published at launch. No monitored destination, named operator/backup, identity verification, restricted case register, response target or secure fulfilment process is evidenced. Do not publish a fictional contact address or response SLA.
+- **Account export/deletion — BLOCKED on complete data map:** local browser stores cannot be remotely cleared by server-side account deletion; push registry rows currently lack account linkage in inspected migration. No account-wide deletion or export promise until server/provider/local-device scope and identity linkage are verified.
+- **Validation carry-forward:** repository Node guard, TypeScript/build/regression, browser/device/a11y, live DB/RLS/function/config and deployed retention behavior remain NOT RUN / UNVERIFIED. PR #30 exact-head run/status queries returned zero records; no workflow was dispatched.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
 ## Session 445 addendum — F9.3-004 contact channel
 
 Exact-head `app/contact/page.tsx` (blob `194a7e6b457b5ea54538743490db8c2284cbc6ed`) describes the Help/Contact form as future work and says official email will be published at launch. No operational data-rights request channel is evidenced. Do not rely on a contact fallback in the privacy policy until a monitored channel and request process exist.
