@@ -1,6 +1,6 @@
 ## Current checkpoint — Senior Session 420 (2026-12-09)
 
-B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. All seven existing notice-vacancy links resolve by notice_key and vacancy_slug; titles, source URLs, start dates and memo references match exactly. The reused Purulia CMOH notice slug is disambiguated by distinct notice_key values. Four notice.kind/vacancy.kind differences remain flagged as taxonomy questions, not silently normalised. PDF bodies/hashes were not independently inspected. No canonical changes or vacancy-post joins.
+B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. All seven existing notice-vacancy links resolve by notice_key and vacancy_slug; titles, source URLs, start dates and memo references match exactly. The reused Purulia CMOH notice slug is disambiguated by distinct notice_key values. The four recruitment-to-application-window mappings are confirmed as distinct notice-document and vacancy-listing taxonomies by the build contract; no taxonomy blocker remains. PDF bodies/hashes were not independently inspected. No canonical changes or vacancy-post joins.
 
 ---
 
