@@ -1,3 +1,13 @@
+## Senior Session 425 — final candidate registers and CI (2026-12-09)
+
+- F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12).
+- F07 canonical role proposal: `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` (59x15; all PROPOSED_NOT_APPLIED).
+- Semantic 525x28; 147/147 LOW-confidence and 95/95 lexical-only rows reviewed/dispositioned; F07 41/59 unique rows annotated; 37 exact-cycle gaps remain.
+- Final exact-head push #48260610123 and PR #48260617457 PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`.
+- Session 425 report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+
+---
+
 ## Senior Session 425 — role and cycle proposal evidence (2026-12-09)
 
 - F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12, maps all unbound F07 rows).
