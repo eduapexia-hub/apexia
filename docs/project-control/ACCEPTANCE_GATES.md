@@ -1,3 +1,12 @@
+## D-B2G-030 — B2G-8.6 qualified owner seal / B2G-9.0 entry (2026-12-09)
+
+- **B2G-8.6:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Evidence: exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static export 2,024 HTML / 67 JS / 1 CSS / 0 missing local refs.
+- **Retained qualifications:** no-JS, fresh CWV/HTTP, physical device/install, rendered accessibility/zoom/keyboard/screen reader/contrast, offline/API retry/storage/SW/push/deep-link NOT RUN; admin JS bundle warning. These are not passes.
+- **B2G-9.0:** START AUTHORIZED. Entry task is read-only product surface/route inventory and traceability matrix. Exit: every visible surface has a contract and test owner; orphan/undocumented consumers listed.
+- B2G-8 overall remains separately NOT SEALED; M5 remains NOT ACCEPTED; M6 ineligible; B2-F G-11 DEFERRED. No merge/deployment/production/cache/DB/auth/billing action.
+
+---
+
 ## Senior Session 385 — B2G-8.6 exact-CI acceptance disposition (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
