@@ -2963,3 +2963,12 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - PSC official result/recommendation identifies Sub-Inspector, Subordinate Food & Supplies Service Grade-III, 2018, Advt. 26/2018; PSC annual report records examination date 27-01-2019. Food & Supplies Department is named department/service context; PSC is the selection/recommendation body, not employer. Original detailed advertisement/rules and appointing authority remain unresolved.
 - CSV rows #3 and #9 annotated; 57/59 not reverified; 59 rows / 56 columns / 0 malformed. Latest CSV commit `00d651fb2b889ccf0d56c3f1064a5fb8f1640e52`. Report `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`.
 
+
+
+### Senior Session 409 — B2G-9.1 court recruitment authority and portal boundaries (2026-12-09)
+
+- Reopened official High Court Appellate Side Notification 6785-RG (2024 LDA, 291 posts; Formflix portal), High Court Employment Notice 2026-RG (2024 PA/Stenographer Grade-C), and City Civil Court Employment Notification 01-2024 (English Stenographer + Group-D; City Civil Court portal and District Recruitment Committee), plus City Civil Court follow-up notice signed by its Registrar.
+- Annotated F07 rows #15–22 with bounded evidence. High Court and City Civil Court are distinct establishments; hosting on the High Court website is not a High Court recruiting-authority claim. Formflix is only supported for the specific High Court LDA notice; City Civil Court notice names mvapplonline.in.net/ccc/.
+- F07 remains 59 rows / 76 columns; eight Session 409 rows annotated; 51 not reverified. No cycle IDs or canonical relationship values changed; 37 exact-cycle/notice-unbound dispositions are not reduced by this pass.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md`. Ledger update commit `00df4ec72286900eb0a48c22acdf43ce08161aac`; report commit `fffd1b9033d01b97153786ea2aec1388c09347c1`.
+- No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
