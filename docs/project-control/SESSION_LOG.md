@@ -1,3 +1,16 @@
+## Senior Session 437 — WBMSC primary-source recovery and F07 disposition update (2026-12-09)
+
+- Starting branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, starting SHA `a8a6935a8abc4ef8926351d054d75dbe749356e4`.
+- Retrieved exact issuer-authored WBMSC application-portal PDF text for Advertisement 12/2025 and 02/2026. The 12/2025 ad identifies AE Civil, SAE Civil and Draftsman under Changrabandha Development Authority; SAE Civil has 200 written + 40 Personality Test. The 02/2026 ad identifies Computer Assistant under 13 Development Authorities, one vacancy each; method/syllabus deferred.
+- Cross-checked the 13 Development Authority names against UDMA first-party pages and the 268-record canonical authority catalogue: 10 exact-name matches and three first-party spelling variants. No authority or alias records were changed.
+- Created 16-row / 27-column WBMSC source capture, new 37-row Session 437 F07 disposition, and bounded owner decision packet for #37/#57.
+- F07 status updated audit-only: 16 cycle-bound; 10 evidence-open; 8 source-ready owner-decision-held within the 37-row denominator; 3 contradicted/no-positive-role; #41 remains outside. #37/#57 are not applied to canonical cycle/role/post data.
+- Updated `scripts/assert-b2g91-reconciliation.mjs` to validate the new source capture, 13/13 authority crosswalk, unretained PDF byte status and 16/10/8/3 counts. Exact push/PR CI pending.
+- No canonical data, database/schema/auth/RLS/secrets, deployment, billing, PR merge or PR closure changes. PR #28 remains OPEN/DRAFT/UNMERGED; B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Next: obtain owner decision on the bounded #37/#57 cycle/post proposal; continue 10 evidence-open and 8 held rows; retain the 09/2025 NKDA, four Bankura PDF byte-custody, filename/body, Purulia and external independent-review qualifications.
+
+---
+
 ## Senior Session 434 — Bankura DCPU original notice and House Father source recovery (2026-12-09)
 
 - Retrieved official Bankura District source pages for 1342/DCPS/BNK and 1343/DCPS/BNK; visually inspected the two original four-page notices and four one-page panel PDFs.
