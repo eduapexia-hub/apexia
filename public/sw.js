@@ -328,8 +328,9 @@ async function handlePage(event, request, manifests, manifest, entry) {
     const measured = await validateResponse(response, entry, request.url);
     if (!measured) throw new Error("page response integrity rejected");
     const checkedAt = Date.now();
-    await storeValidated(request, response, manifest, entry, checkedAt);
-    await postOfflineStatus(event, entry, checkedAt, "saved");
+    const stored = await storeValidated(request, response, manifest, entry, checkedAt);
+    // Never tell the UI content is saved when quota/storage prevented the commit.
+    if (stored) await postOfflineStatus(event, entry, checkedAt, "saved");
     return response;
   } catch {
     const fallback = await cachedPageFallback(event, request, manifests, entry.path);
