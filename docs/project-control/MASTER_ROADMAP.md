@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 383 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; manual/device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN.
+- B2G-8.6 remains IN PROGRESS on PR #26. Exact candidate run 48234137643 steps 1–8 PASS; static audit step 9 still running; regressions 10–13 pending.
+- Route denominator: 37 source entries inventoried in Sessions 344/355; current export checker validates 13 named paths; full generated export reconciliation remains OPEN.
+- 8.1 freshness/privacy contract re-read; current worker network-only; no Cache Storage content reads/writes. Offline asset-cache completeness is N/A, not a passed implementation.
+- Fresh browser performance and no-JS execution remain NOT RUN. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current execution checkpoint — Senior Session 382 (2026-12-09)
 
 - **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Manual device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN and carry forward.
