@@ -1,3 +1,12 @@
+## Senior Session 442 — owner-approved qualified B2G-9.2 seal and 9.3 release (2026-12-10)
+
+- Owner explicitly directed sealing 9.2 and proceeding. Recorded D-B2G-035: B2G-9.2 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, bounded to Session 440–441 truthfulness corrections/source guard.
+- Reconciled live PR #30: OPEN/DRAFT/UNMERGED; head c4cd52a53b4273546fd211cc2a8089cf4ed453af; exact-head PR workflow query empty; no Actions dispatch.
+- 12 source assertions authored and npm command registered; exact-branch source meta-check 10/10 and package parse/registration PASS. Repository Node script, exact checkout TS/build/regressions and browser/device/service runtime NOT RUN.
+- Full claim inventory remains incomplete. IPAPI city/region, admin PIN and push-subscription retention/deletion privacy/security review are 9.3 entry gates; no privacy clearance. Exact-SHA validation carries to 9.4.
+- Session report 442 indexed/committed; documentation/control-only. 9.3 released. No source/data/DB/production/deployment/merge/PR-close mutation.
+
+---
 ## Senior Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
 
 - Starting from the Session 439 relay: B2G-9.1 owner-accepted sealed with qualifications; no reopening. B2G-8.3 separately in progress/not sealed; 8.4–8.6 remain sealed.
