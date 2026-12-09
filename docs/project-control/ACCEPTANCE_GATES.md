@@ -1,3 +1,19 @@
+## Senior Session 427 — B2G-9.1 owner approval and implementation gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner decision on F07 ready set | PASS — APPROVED | D-B2G-032 approves exactly 35 OWNER_DECISION_READY rows; 24 held rows excluded. |
+| Row-level implementation disposition | PASS — DOCUMENTED | 35-row one-to-one disposition CSV in Session 427. |
+| B2G-1 additive schema/consumer contract | PASS — EXISTING CONTRACT REVIEWED | `exam_cycles[]` / `exam_cycle_authority[]` consumed by build; exact-primary HTTPS and scope gates enforced. |
+| Legacy compatibility | MUST PRESERVE | 59 `exam_authority` rows and 35 `exams.authority_slugs` memberships remain unchanged/in exact parity. |
+| Cycle source precision | PARTIAL — CORRECTIONS REQUIRED | Food SI #9 locator mismatch; Misc Services #32 2024 source absent; Power OE #43 cross-employer split; Forest #11 partial post scope; historical WBSSC #51/#58 source custody; Fire Operator #7 custody qualification; MVI #38 Non-Technical 2018 only. |
+| Canonical additive implementation | NOT APPLIED | Exact stable cycle IDs and role edges not yet committed; no canonical JSON changed in Session 427. |
+| Seven vacancy PDF bodies/hashes | OPEN | Metadata links reconcile; original bytes/hashes remain unverified. |
+| Independent review | NOT PERFORMED | Owner has volunteered to review; review is a final acceptance gate, not a blocker to technical preparation. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Approval recorded; exact additive diff, source corrections, tests, PDF custody and independent review remain open. |
+
+---
+
 ## Senior Session 425 — B2G-9.1 gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
