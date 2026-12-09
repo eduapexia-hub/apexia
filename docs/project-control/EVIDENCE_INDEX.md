@@ -1,3 +1,16 @@
+## Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
+
+- Complete route traceability (732 rows): `docs/b2g/B2G-9.0_COMPLETE_SITEMAP_ROUTE_TRACEABILITY_SESSION391_2026-12-09.csv` — 688 Jobs generated routes exact-set match; 44 app URLs exact-match allowlist.
+- App source/test-owner matrix (38 rows): `docs/b2g/B2G-9.0_APP_ROUTE_SOURCE_AND_TEST_OWNER_MATRIX_SESSION391_2026-12-09.csv`.
+- Life Engine separate non-sitemap route inventory (38 rows): `docs/b2g/B2G-9.0_LIFE_ENGINE_NON_SITEMAP_ROUTE_INVENTORY_SESSION391_2026-12-09.csv`.
+- Shared component consumer/test-owner matrix (40 rows): `docs/b2g/B2G-9.0_SHARED_COMPONENT_CONSUMER_AND_TEST_OWNER_SESSION391_2026-12-09.csv`.
+- Complete client state/persistence inventory (22 rows): `docs/b2g/B2G-9.0_COMPLETE_CLIENT_STATE_PERSISTENCE_INVENTORY_SESSION391_2026-12-09.csv`.
+- Findings/orphan/follow-up register (16 rows): `docs/b2g/B2G-9.0_FINDINGS_ORPHANS_AND_FOLLOWUP_DISPOSITION_SESSION391_2026-12-09.csv`.
+- Report: `session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md`.
+- Checks: 732 sitemap URLs / 0 duplicates; 688 Jobs URLs ↔ 688 committed generated Jobs targets exact-set match; 44 non-Jobs URLs ↔ 44 allowlist entries exact match; 662 search rows / 659 distinct URL strings / 0 missing targets. No 9.0 tests run; source/tree checks only.
+
+---
+
 ## Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
 
 - 12-row inventory: `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
