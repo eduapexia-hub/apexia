@@ -267,7 +267,23 @@ assert(roleEdgeProposals.records.filter((x) => x.implementation_readiness === "O
 assert(roleEdgeProposals.records.filter((x) => x.implementation_readiness === "HOLD_SOURCE_OR_IDENTITY_GAP").length === 24, "F07 held proposal count must be 24");
 
 const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
-assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
+assert(lineage.records.length === 7 && lineage.headers.length === 42, "notice-vacancy lineage audit must be 7 rows / 42 columns after Session 432 PDF-body annotations");
+const pdfBodyFields = [
+  "session432_pdf_uploaded_filename", "session432_pdf_body_identity",
+  "session432_pdf_body_memo_number", "session432_pdf_memo_number_source",
+  "session432_pdf_body_memo_date", "session432_pdf_application_start",
+  "session432_pdf_application_end", "session432_source_page_posted_on",
+  "session432_pdf_validity_start", "session432_pdf_validity_end",
+  "session432_pdf_filename_matches_body", "session432_pdf_body_status",
+  "session432_pdf_sha256", "session432_upload_branch_git_blob_sha",
+  "session432_notes", "session432_source_listing_notice_memo",
+  "session432_notice_memo_review_status", "session432_pdf_title_scope_status",
+];
+for (const field of pdfBodyFields) assert(lineage.headers.includes(field), `notice-vacancy lineage missing Session 432 PDF field: ${field}`);
+assert(unique(lineage.records.map((x) => x.session432_pdf_uploaded_filename)), "Session 432 uploaded PDF filenames must be unique");
+assert(lineage.records.every((x) => /^[a-f0-9]{64}$/i.test(x.session432_pdf_sha256)), "all seven notice PDFs must have SHA-256 custody hashes");
+assert(lineage.records.every((x) => /^[a-f0-9]{40}$/i.test(x.session432_upload_branch_git_blob_sha)), "all seven notice PDFs must have upload-branch Git blob hashes");
+assert(lineage.records.filter((x) => x.session432_pdf_filename_matches_body === "false").length === 3, "exactly three uploaded filenames must remain explicitly marked as body mismatches");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
 for (const r of lineage.records) {
   for (const field of ["key_slug_vacancy_exists", "title_exact", "source_url_exact", "start_date_exact", "memo_exact"]) {
