@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 399 (2026-12-09)
+
+- Reverified WBBPE Notice 1082/WBBPE/2025: wbbpe.org and wbbprimaryeducation.org were official legacy hosts replaced by wbbpe.wb.gov.in; wbbeprimary.org is not named and remains unverified. WBBPE notice index supports separate TET-2022 and TET-2023 primary eligibility-test cycles; do not conflate with teacher appointment recruitment.
+- WBHRB current first-party site identifies wbhealthprotal.org as 'Only Official Website' and states its selection/recommendation mandate. hrb.wb.gov.in and wbhrb.in have no first-party redirect/migration proof; retain as unresolved legacy candidates, not second authorities. Board employer/appointing authority remains separate.
+- Session 399 row-level annotations added for F07 edges #23, #24, #46, #47. Report records search-index retrieval caveat for WBHRB pages. Next: WBP/KP cycle split, WBMSC municipal scopes, SET/SLST and upper-primary eligibility distinctions.
+
 ## Current execution checkpoint — Senior Session 398 (2026-12-09)
 
 - Reverified official WBERC section 86 functions and WBSETCL REC/2026/04 / WBSEDCL MPP/2025/04 notices. WBERC is a regulator, not the employer/recruiter for the cited utility cycles. WBSETCL's 2026 notice includes Office Executive; WBSEDCL's 2025 notice does not. Keep power-je/power-oe split by employer/cycle; no canonical changes.
