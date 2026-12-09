@@ -3,7 +3,7 @@
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md`.
 - PushSetup copy updated in commit `746e4b7c0f9cdfbca0d07262703480bf2e397fee`; five assertions added to `scripts/assert-b2g92-truthfulness.mjs` in `f12a618919a36812abccde9c6d32c74ef5ac4c39`.
 - Correctly distinguishes subscription registration from actual alert delivery; Edge Function remains unchanged/disabled for news delivery.
-- Assertions authored only; Node/TS/build/browser/device/live push NOT RUN. No Actions dispatch or production/DB/security configuration change.
+- Exact-source content meta-check 17/17 PASS across TestPlayer, OnboardingWizard, Tests page and PushSetup. Repository Node script, TS/build/browser/device/live push NOT RUN. No Actions dispatch or production/DB/security configuration change.
 - F9.3-005 source copy remediated, runtime open. Other P1/P2 findings remain. B2G-9.3 NOT SEALED.
 
 ---
