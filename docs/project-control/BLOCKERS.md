@@ -1,3 +1,15 @@
+## Senior Session 385 — remaining B2G-8.6 qualifications (2026-12-09)
+
+Automated technical blockers are cleared on exact candidate 7b0470b (run 48237461428 SUCCESS, all steps 1–14 pass). Remaining items are qualifications / owner disposition, not hidden CI failures:
+
+- No-JavaScript browser execution/rendered fallback remains NOT RUN.
+- Fresh browser CWV/LCP/CLS, HTTP waterfall, third-party requests, image/font transfer, decoded-memory and device-storage evidence remains NOT RUN; historical baseline dated 2026-11-20.
+- Physical Android/browser installability/standalone launch, rendered zoom/accessibility, keyboard/screen reader/computed contrast, offline/API retry, storage, worker lifecycle/multi-tab, push/deep-link remain NOT RUN (carry from 8.5 D-B2G-029).
+- Admin JS bundle warning: 1,911,989 raw / 773,993 gzip / 692,283 Brotli; existing bundle gate passes with WARN(admin) 1,867 KB. Keep visible for follow-up performance work.
+- B2G-8.6 awaits explicit owner acceptance. No PR merge or B2G-8 overall seal authorized by this technical completion.
+
+---
+
 ## Session 384 — current rerun status
 
 - Stale B2G-8.3 offline notice expectation corrected in test-only commit 7b0470b. Current exact run 48237461428: setup/npm ci/TypeScript PASS, build IN_PROGRESS, later gates pending.
