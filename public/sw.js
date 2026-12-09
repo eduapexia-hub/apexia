@@ -91,6 +91,14 @@ function validateManifestShape(manifest) {
         entry.sha256 !== subject.sha256 || entry.bytes !== subject.bytes ||
         entry.bankVersion !== manifest.bank.version) return false;
   }
+  const samplerEntries = manifest.resources.filter((entry) => entry.kind === "seed-test-data");
+  if (samplerEntries.length !== 1) return false;
+  const samplerEntry = samplerEntries[0];
+  if (samplerEntry.path !== "/bank/" + manifest.bank.sampler.file ||
+      samplerEntry.count !== manifest.bank.sampler.count ||
+      samplerEntry.sha256 !== manifest.bank.sampler.sha256 ||
+      samplerEntry.bytes !== manifest.bank.sampler.bytes ||
+      samplerEntry.bankVersion !== manifest.bank.version) return false;
   return true;
 }
 
@@ -393,10 +401,18 @@ async function handleBankResource(request, manifest, entry) {
     const subject = manifest.bank.subjects.find((item) => item.name === entry.subject);
     const member = bankManifest.subjects.find((item) => item.name === entry.subject);
     if (!subject || !member || member.file !== entry.path.split("/").pop() ||
-        member.count !== entry.count || subject.sha256 !== entry.sha256) return fetch(request);
+        member.count !== entry.count || subject.sha256 !== entry.sha256) {
+      return new Response(JSON.stringify({ error: "bank_resource_membership_mismatch" }), {
+        status: 502, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+      });
+    }
   } else if (entry.kind === "seed-test-data") {
     if (bankManifest.sampler?.file !== entry.path.split("/").pop() ||
-        bankManifest.sampler?.count !== entry.count) return fetch(request);
+        bankManifest.sampler?.count !== entry.count) {
+      return new Response(JSON.stringify({ error: "bank_sampler_membership_mismatch" }), {
+        status: 502, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+      });
+    }
   }
   const saved = await readValidated(request, manifest, entry, entry.kind === "bank-manifest" ? manifest.bank : null);
   if (saved) return saved.response;
