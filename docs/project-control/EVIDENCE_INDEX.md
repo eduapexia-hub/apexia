@@ -3,6 +3,7 @@
 - Owner clarification: repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS; WBPRB evidence does not apply to this row. The existing first-party evidence is indexed in `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`: West Bengal Act XXIII of 2017 (WBSSC repeal/succession), WBAT O.A. 536/2018 judgment, and PSC final result A-131-P.S.C.(A) for KPS Recruitment Examination 2016.
 - Validator source: `scripts/assert-b2g91-reconciliation.mjs` now checks the Session 432 42-column / seven-row PDF-body lineage and its custody hashes/discrepancy dispositions.
 - Exact push run [48351230910](https://github.com/eduapexia-hub/apexia/actions/runs/48351230910) and PR run [48351249358](https://github.com/eduapexia-hub/apexia/actions/runs/48351249358) SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`.
+- F07 held KPS rows #30/#31 are documented in `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` and `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`; owner clarification resolves acronym identity but does not authorize the historical WBSSC entity/role or PSC alias mutation.
 - B2G-1 validator: 24 checks / 6 warnings / 0 failures. Jobs build: 688 pages / 732 sitemap URLs.
 - Session 433 report: `docs/project-control/session-reports/SESSION-2026-12-09-433-senior-B2G9-1-KPS-clarification-and-lineage-validator-repair.md`.
 
