@@ -1,10 +1,11 @@
-## Senior Session 425 — final evidence and proposal registers (2026-12-09)
+## Senior Session 425 — final evidence and approval registers (2026-12-09)
 
 - F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12).
-- F07 canonical role proposal: `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` (59x15; all PROPOSED_NOT_APPLIED).
+- F07 canonical role proposal: `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` (59x18, zero-based JSON pointers; 35 owner-decision-ready, 24 held; all PROPOSED_NOT_APPLIED).
+- Owner approval packet: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`.
 - Semantic 525x28; 147/147 LOW-confidence and 95/95 lexical-only rows reviewed/dispositioned; F07 41/59 unique rows annotated; 37 exact-cycle gaps remain.
-- ApexJobMasterGPT.md v2.0, archive README, current control records and D-B2G-031 were read/reconciled. J-SOURCE-003 remains READY without a junior assignee.
-- Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS; subsequent commits are project-control/report-only.
+- Read ApexJobMasterGPT.md v2.0, archive README, current controls and D-B2G-031; J-SOURCE-003 READY without junior assignee.
+- Latest validator update adds 18-column, zero-based pointer and 35/24 readiness assertions; exact-head run pending.
 - Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
 
 ---
