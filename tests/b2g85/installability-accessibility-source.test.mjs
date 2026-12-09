@@ -11,6 +11,7 @@ test("install prompt is constrained to the viewport and wraps its content", () =
   assert.match(pwa, /flexWrap: "wrap"/);
   assert.match(pwa, /whiteSpace: "normal"/);
   assert.match(pwa, /overflowWrap: "anywhere"/);
+  assert.match(pwa, /height: "max-content", maxHeight: "calc\\(100vh - 24px\\)", overflowY: "auto"/);
   assert.doesNotMatch(pwa, /fontSize: 13, fontWeight: 800, whiteSpace: "nowrap"/);
 });
 
@@ -57,6 +58,14 @@ test("PWA offline state remains truthful and does not claim cached content", () 
   assert.doesNotMatch(pwa, /caches\.open|caches\.match|cache\.put/);
 });
 
+
+test("install prompt moves below the measured notice stack and remains internally scrollable", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /top: hasStatusNotice \\? `calc\\(max\\(8px, env\\(safe-area-inset-top, 0px\\)\\) \\+ \\${statusStackHeight}px \\+ 12px\\)` : undefined/);
+  assert.match(pwa, /maxHeight: "calc\\(100vh - 24px\\)"/);
+  assert.match(pwa, /overflowY: "auto"/);
+  assert.match(pwa, /setStatusStackHeight\\(node\\.getBoundingClientRect\\(\\)\\.height\\)/);
+});
 
 test("PWA status notices share a measured responsive stack instead of fixed offsets", () => {
   const pwa = read("../../components/PwaSetup.tsx");
