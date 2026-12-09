@@ -1,3 +1,14 @@
+## Session 418 — Primary TET cycle and domain identity boundary
+
+- WBBPE official event/about page: https://wbbpe.wb.gov.in/pages/event_details.html — WBBPE is autonomous body under School Education Department; confirms TET-2022 held 11-12-2022 and links Board/Institute login to wbbprimaryeducation.org. Web evidence: turn365742view2, lines 2–3, 14–22.
+- WBBPE issuer TET-2023 notice 1945/WBBPE/2023, 13-09-2023: https://wbbpe.wb.gov.in/file/notification%20for%20conducting%20TET-2023%20-%20website_0001.pdf — Board conducts TET-2023; TET pass does not confer appointment right; identifies wbbprimaryeducation.org as Board site/application portal. Web evidence: turn365742view0, lines 0–10, 32–38, 50–55.
+- WBBPE issuer TET-2023 rescheduling notice 2259/WBBPE/2023, 04-12-2023: https://wbbpe.wb.gov.in/file/Notification_Re-scheduling_TET-2023.pdf — same cycle rescheduled to 24-12-2023. Web evidence: turn926252search7.
+- WBBPE TET-2022 certificate notice 977/WBBPE/2023, 29-04-2023: https://wbbpe.wb.gov.in/file/Notification-Pertaining_issuance_TET-2022EligibilityCert_29042023.pdf — certificate issuance on Board-named websites including wbbprimaryeducation.org. Web evidence: turn278070search3.
+- WBBPE current notice index: https://wbbpe.wb.gov.in/notice.html — distinct TET-2022, TET-2023 and primary teacher recruitment notices. Web evidence: turn365742view3, lines 14–20 and dated notice entries.
+- Observed separate domain: https://wbbeprimary.org/public/home — presents WBBPE-labelled portal content, but not named in reviewed issuer notices; ownership/equivalence to wbbprimaryeducation.org unproven. Web evidence: turn365742view4, lines 4–31 and 35–58.
+- F07 #47 confirmed for Primary TET conducting role, cycle/test-type bounded; #46 remains alternate-host identity unresolved. No alias merge or cycle IDs.
+- Report: [Session 418](session-reports/SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md).
+
 ## Session 417 — Power utility, regulator and employer boundaries
 
 - Department of Power: https://power.wb.gov.in/ — describes WBERC as State Regulatory Commission, WBSETCL as transmission company, WBSEDCL as distribution company and WBPDCL as generation entity. Web evidence: turn586091search3.
