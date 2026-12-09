@@ -13,6 +13,7 @@ on:
       - "tests/b2g83/**"
       - "tests/b2g84/**"
       - "tests/b2g85/**"
+      - "tests/b2g86/**"
       - "docs/PERF_BASELINE.json"
       - "docs/PERF_WAIVERS.json"
       - "docs/m2b/PERF_M2B_LOCAL.json"
@@ -75,6 +76,9 @@ jobs:
 
       - name: Check client bundle and practice HTML bounds
         run: npm run check:bundle
+
+      - name: Test static artifact audit accounting and missing-reference handling
+        run: npm run test:b2g86-audit
 
       - name: Measure exact static-export artifacts
         run: npm run audit:b2g86-static
