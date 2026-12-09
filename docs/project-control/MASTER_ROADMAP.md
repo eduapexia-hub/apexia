@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 389 (2026-12-09)
+
+- B2G-9.0 source/static-tree subchecks: 662 Jobs search rows / 659 distinct URLs / 0 missing generated targets; 732 sitemap URLs / 688 Jobs URLs / 0 missing Jobs targets / 0 sitemap duplicates. Four register entries intentionally share one route; seven notice fragments map to vacancy detail routes.
+- 44 non-Jobs sitemap URLs require Next build-output reconciliation. Full UI component, data/source/freshness/learning/saved-state/PWA/error consumer and orphan traceability remains open. B2G-9.0 IN PROGRESS / PARTIAL; 9.1 gated.
+
+---
+
 ## Current execution checkpoint — Senior Session 388 (2026-12-09)
 
 - B2G-8.6 remains SEALED WITH QUALIFICATIONS under D-B2G-030.
