@@ -1,3 +1,21 @@
+## D-B2G-033 — Owner authorization for full B2G-8.3 offline-cache implementation (2026-12-09)
+
+**Approver:** Project owner, explicitly reaffirmed in the current handover; the included prior-agent response records acceptance of the owner's earlier approval.
+
+**Decision:** Authorize the senior developer to implement the full B2G-8.3 offline-cache feature under the existing B2G-8.1 product contract and B2G-8.2 integrity/privacy/security/update design. This lifts the previous implementation hold that kept B2G-8.3 network-only. D-B2G-027 remains the historical, owner-accepted safety-interlock disposition; it is not a seal of offline-cache delivery.
+
+**Boundaries:**
+- Keep the work zero-cost and within existing free-tier tooling; no billing or payment method.
+- Do not create, store, rotate or publish production signing keys; do not change GitHub/Cloudflare secrets; do not deploy or activate production caching without separate explicit owner approval.
+- No database, schema, authentication, RLS, production data or billing changes.
+- Do not reopen B2G-8.4, 8.5 or 8.6. Test-only expectation updates needed to reflect the truthful B2G-8.3 offline disclosure are allowed; their implementation and owner-accepted seals remain unchanged.
+- B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED; M6 must not start.
+- Do not weaken B2G-8.2 acceptance requirements by implication. Any per-resource/lazy-cache interpretation, release-wide atomicity limitation, storage-eviction limitation or other design qualification must be explicitly documented and resolved before sealing B2G-8.3.
+
+**Acceptance status:** Authorization to implement is not acceptance of the feature. B2G-8.3 remains IN PROGRESS / NOT SEALED pending exact automated validation, production trust configuration, supported-device/runtime and storage validation, and resolution of remaining B2G-8.2 lifecycle/atomicity gates.
+
+---
+
 ## D-B2G-030 — Owner-approved qualified B2G-8.6 seal and B2G-9.0 release (2026-12-09)
 
 - **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: “completely seal off 8.6 and proceed to the next sub milestone.”
