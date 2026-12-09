@@ -1,3 +1,10 @@
+## Session 443 — B2G-9.3 source audit checkpoint (2026-12-10)
+
+**B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Read-only source audit recorded in Session 443 report. P1 findings to resolve/disposition: IPAPI city/region collection disclosure/choice/purpose/retention; plaintext client-side Admin PIN and misleading lock language; push subscription endpoint/key/target lifecycle/deletion and retention; privacy policy sync/export/delete promises vs implemented local/account sync; push-alert marketing copy vs Edge Function's disabled delivery modes. P2 exact-candidate responsive/accessibility/no-JS/manual checks not run; deployed RLS/function config not verified.
+
+Next: bounded remediation plan and owner-safe proposal for privacy-sensitive data collection and auth/UI boundary; update confirmed push-alert copy/policy if scoped safely; inventory account data sync/delete/export and push removal route; then exact checkout automated plus keyboard/screen-reader/contrast/zoom/viewport/no-JS/device checks. Preserve all finding IDs and status. No live DB/production/Actions/PR merge/deploy.
+
+---
 ## Session 442 — B2G-9.2 qualified closure; B2G-9.3 released (2026-12-10)
 
 - B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-035. Scope is documented Sessions 440–441 truthfulness corrections and source-guard coverage. Full claim inventory, repo script runtime, exact-candidate TS/build/regression, browser/device/service runtime and privacy are not declared passed.
