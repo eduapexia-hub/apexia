@@ -9,7 +9,7 @@
 - UDMA first-party Development Authority Information page: https://udma.wb.gov.in/Main/development_authorites ; UDMA EODB LUDCP authority list: https://udma.wb.gov.in/page/eodbcms/eodb_ludcp . These list the canonical Development Authorities and confirm the alternate first-party spellings for Changra Bandha/Changrabandha, Tarkeshwar/Tarakeswar and Gazoldoba/Gazaldoba.
 - All 13 named requiring bodies map to existing authority records (10 exact, 3 spelling-variant candidates). No new authority entities or alias records were added.
 - Custody qualification: PDF text was retrieved through exact portal URLs, but raw bytes were not retained locally; SHA-256 and Git blob fields remain blank. No binary-custody claim.
-- Exact-head validator/CI is pending after the Session 437 validator update. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Exact push run 48372783709 and PR run 48372803193 PASS at tested code candidate `7863a83c7b58534da9ce717670a6834883187c72`; focused contract PASS, B2G-1 24 checks / 6 warnings / 0 failures, B2G-9.1 validator PASS, Jobs build 688 pages / 732 sitemap URLs. Later descendants are documentation-only through head `a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a`. B2G-9.1 remains IN PROGRESS / NOT SEALED.
 
 ---
 
