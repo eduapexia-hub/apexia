@@ -2335,3 +2335,8 @@ Exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions 
 ### Session 377 — status-stack remediation exact source gate pending
 
 The new source candidate consolidates PWA status notices in a measured responsive stack and shifts install prompt below it; ninth source assertion added and workflow base-branch trigger corrected. Exact Actions run [48231321251](https://github.com/eduapexia-hub/apexia/actions/runs/48231321251) at `dffc36bab1f71d913bfae869a93b2036da72b440` was PENDING at checkpoint. Do not reuse prior run 48158453887 as validation for the changed source. Await exact run completion. Manual device/browser/rendered accessibility/installability/network/storage/worker/push/no-JS remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 377 report.
+
+
+### Session 378 — exact source validation not yet available
+
+Follow-up bounds install prompt content/max height and enables internal vertical overflow when shifted below measured notices; a source assertion was added. PR #25 latest head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. Actions run [48231321251](https://github.com/eduapexia-hub/apexia/actions/runs/48231321251) remains PENDING/empty jobs for earlier SHA `dffc36bab1f71d913bfae869a93b2036da72b440`; no exact latest-head run surfaced. New source/test/build gate NOT VERIFIED. Manual rendered/device/assistive-tech/installability/network/storage/worker/push/no-JS remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 378 report.
