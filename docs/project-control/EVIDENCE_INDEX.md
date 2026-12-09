@@ -2269,3 +2269,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PSC official annual report 2020-21, records 27-01-2019 examination date for Advt. 26/2018: https://psc.wb.gov.in/Download?param1=202412091642_AR20-21.pdf&param2=annual_report
 - Scope limitation: original detailed advertisement/rules not recovered; do not generalise beyond that cycle. F07 edge #9 annotated; no canonical cycle ID.
 
+
+
+### Session 409 — court recruitment authority and portal boundaries
+
+- High Court Appellate Side Notification 6785-RG (01-08-2024), 291 LDA posts and Formflix application portal: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994
+- High Court Appellate Side Employment Notice 2026-RG (22-02-2024), 25 P.A./Stenographer Grade-C posts: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771
+- City Civil Court Employment Notification 01-2024, English Stenographer and Group-D, separate Judgeship and application portal: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11587
+- City Civil Court follow-up notice signed by Registrar, City Civil Court: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12343
+- F07 rows #15–22 annotated in `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`; no canonical cycle or relation binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md`.
