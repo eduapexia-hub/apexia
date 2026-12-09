@@ -1,3 +1,26 @@
+## Senior Session 436 — B2G-8.3 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner authorization | PASS — D-B2G-033 | Owner authorized full B2G-8.3 implementation. Production keys, secrets, deployment and merge remain separately gated. |
+| Signed manifest / allowlist | PASS IN TEST HARNESS; PRODUCTION UNSIGNED | Ed25519 verification and exact resource allowlist covered by ephemeral-key tests. CI production build correctly reports `UNSIGNED_NETWORK_ONLY`. |
+| Offline-cache integration | PASS | 17/17 integration tests, including bank-manifest and sampler membership failures. |
+| Service-worker safety | PASS | 7/7 tests; unverified bank membership fallbacks fail closed. |
+| TypeScript / build / route / bank / bundle / artifact | PASS | TypeScript and production build pass; 2,024 HTML routes, zero missing local assets; sitemap 732 URLs; Jobs route assertion 728 pages. |
+| Inherited 8.4 / 8.5 regressions | PASS — TESTS ONLY | 8.4 network UX 28/28; AdminEditors 16/16; 8.5 installability/accessibility source 10/10. No sealed implementation code reopened. |
+| Resource inventory | PASS WITH QUALIFICATION | 1,327 eligible resources / 81,678,878 decoded bytes. Allowlist-specific compressed transfer and supported-device storage budgets remain unmeasured. |
+| Per-resource integrity/commit | PASS | Body and commit marker are written per resource; current/previous release manifest pointers are retained. |
+| Release-wide snapshot atomicity | OPEN / NOT PROVEN | No complete release-wide snapshot marker/atomic switch; do not claim whole-site offline availability. |
+| Quota lifecycle | PARTIAL / OPEN | Storage-estimate admission and online fallback exist; bounded owned-cache eviction/retry not implemented/proven. |
+| Cache read-back | OPEN | Read-back verification after body/marker commit not implemented/proven. |
+| Production key / Cloudflare runtime | NOT RUN | No production key, pinned key, secret or deployment. |
+| Android/browser/device validation | NOT RUN | Physical install, offline lifecycle, rollback, multi-tab, storage and manual accessibility tests not performed. |
+| Overall B2G-8.3 | IN PROGRESS / NOT SEALED | Automated CI passes, but B2G-8.2 lifecycle, production trust, device and storage gates remain. |
+
+Exact push run **48375001284** and PR run **48375020039** SUCCESS at tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+
+---
+
 ## Session 435 — reconciled B2G-8 acceptance matrix
 
 - **B2G-8.0:** COMPLETE WITH QUALIFICATIONS — source inventory (37/37 route/page entries inventoried).
