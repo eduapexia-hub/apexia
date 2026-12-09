@@ -807,5 +807,5 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - Preserved the 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values exactly against the Session 425 baseline. Legacy parity is asserted by `scripts/assert-b2g91-reconciliation.mjs` and the full B2G-1 data-foundation validator.
 - No legacy v1 edge deletion/rewrite; no unsupported alias role; no positive DLSA/WBSLSA/WBERC role; no vacancy-post join.
 - Exact Actions run 48265571977 SUCCESS at `ee8a510b514bfc9084beb830d233cfcdc6538038`: focused contract PASS; data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages and 732 sitemap URLs PASS.
-- Session 428 current gap disposition records 16/37 historical exact-cycle gaps with cycle records/roles and 21 still open. A later assertion for this 37-row current disposition is committed after the run and requires exact-head CI.
+- Session 428 current gap disposition records 16/37 historical exact-cycle gaps with cycle records/roles, 18 still open and three contradicted/no-positive-role dispositions. A later assertion for this 37-row current disposition is committed after the run and requires exact-head CI.
 - Seven original vacancy PDF body/hash checks and independent review remain open; B2G-9.1 remains IN PROGRESS / NOT SEALED.
