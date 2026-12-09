@@ -1,3 +1,11 @@
+## Current execution checkpoint — Senior Session 380 (2026-12-09)
+
+- **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Exact Actions run 48232456888 SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; 10 source assertions, inherited suites, TypeScript, production build and repository assertions PASS. Device/browser/assistive-tech/network/storage/worker/push/no-JS manual gates remain NOT RUN and carry forward; no runtime pass is implied.
+- **B2G-8.6:** NEXT / RELEASED — performance, integrity and regression. Scope per blueprint: exact-SHA route coverage, offline asset completeness, cache-version transitions, integrity, no-JS fallback, bundle/asset budgets, performance, regressions, freshness disclosure and privacy exclusions. Exit requires tested behaviour matches claims, no unresolved critical defect, manual limitations explicit, and a separate B2G-8 disposition.
+- PR #25 OPEN/DRAFT/UNMERGED; no merge/deploy. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See D-B2G-029 and Session 380 report.
+
+---
+
 ### B2G-8.4 — Session 367 TestsEditor attached-question request ordering (2026-12-09)
 
 TestsEditor attached-question reads now have an independent error state and generation-based stale-response invalidation when the selected test changes or the editor unmounts. Added source-contract regression coverage. Candidate `40dfb69d6c9352c09bea7ee8a8fe8167fd23d766`; exact-candidate Actions run was not discoverable, so tests/TypeScript/build are PENDING. This is not runtime proof. See `session-reports/SESSION-2026-12-09-367-senior-B2G8-4-attached-question-request-ordering.md`. B2G-8.4 remains IN PROGRESS / NOT SEALED; 8.5 and 8.6 remain sequential downstream gates.
