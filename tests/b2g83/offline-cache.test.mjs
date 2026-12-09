@@ -18,13 +18,13 @@ function response(body, url, type) {
 function row(id) {
   return { id, q: "Question " + id, options: ["A", "B", "C", "D"], answer: 1, why: "Explanation " + id, subject: "Mathematics", topic: "Arithmetic" };
 }
-function makeFixture() {
+function makeFixture({ mismatchBankSampler = false, mismatchSamplerResource = false } = {}) {
   const shard = JSON.stringify([row("q000001"), row("q000002")]);
   const sampler = JSON.stringify([row("q000001")]);
   const bankManifest = JSON.stringify({
     v: 1, total: 2, totalRaw: 2, hash: "bank-v1",
     subjects: [{ name: "Mathematics", file: "s0.json", count: 2 }],
-    sampler: { file: "sampler.json", count: 1 },
+    sampler: { file: "sampler.json", count: mismatchBankSampler ? 99 : 1 },
   });
   const about = "<!doctype html><html><head></head><body>About Apexia</body></html>";
   const js = "globalThis.apexiaOfflineTest = true;";
@@ -39,6 +39,7 @@ function makeFixture() {
   const bankManifestEntry = resources.find((entry) => entry.kind === "bank-manifest");
   const shardEntry = resources.find((entry) => entry.kind === "bank-shard");
   const samplerEntry = resources.find((entry) => entry.kind === "seed-test-data");
+  if (mismatchSamplerResource) samplerEntry.count = 99;
   const unsigned = {
     schemaVersion: 1, buildId: "b2g83-test-build", generatedAt: "2026-12-09T00:00:00.000Z",
     resources, measured: { totalBytes: resources.reduce((sum, entry) => sum + entry.bytes, 0) },
@@ -189,6 +190,21 @@ test("a bank-manifest digest mismatch fails closed without serving a second unve
   assert.match(await result.text(), /bank_manifest_unavailable_or_invalid/);
   assert.equal(h.network.calls.filter((call) => call.pathname === "/bank/manifest.json").length, 1);
   assert.equal(h.store.get("apexia-offline-v1-b2g83-test-build")?.has(ORIGIN + "/bank/manifest.json") || false, false);
+});
+
+test("a bank-manifest membership mismatch fails closed without an unverified fallback", async () => {
+  const h = harness({ fixture: makeFixture({ mismatchBankSampler: true }) });
+  await h.activate();
+  const result = await h.dispatch(h.fetchRequest("/bank/manifest.json"));
+  assert.equal(result.status, 503);
+  assert.match(await result.text(), /bank_manifest_unavailable_or_invalid/);
+  assert.equal(h.network.calls.filter((call) => call.pathname === "/bank/manifest.json").length, 1);
+});
+
+test("a signed release manifest with mismatched sampler metadata is rejected before activation", async () => {
+  const h = harness({ fixture: makeFixture({ mismatchSamplerResource: true }) });
+  await assert.rejects(h.activate(), /release manifest signature or schema rejected/);
+  assert.equal(h.store.has("apexia-offline-v1-b2g83-test-build"), false);
 });
 
 test("unknown API and query-variant requests pass through without resource caching", async () => {
