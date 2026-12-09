@@ -1,3 +1,13 @@
+## Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
+
+- B2G-9.1 remains owner-accepted sealed with qualifications under Session 439 / D-B2G-034; no reopening.
+- B2G-9.2 started on `senior/b2g92-truthfulness-audit-2026-12-10`. Corrected TestPlayer answer auto-save misstatement and onboarding target-update completeness/email-alert delivery overclaims. Added source assertions and npm check command.
+- Onboarding IPAPI city/region lookup and profile sync privacy are escalated to B2G-9.3; no privacy clearance or behavior change.
+- No runtime/build/Actions/browser/device proof. B2G-9.2 IN PROGRESS / NOT SEALED.
+- Next: complete remaining inventory-driven claims audit and exact candidate validation; then prepare 9.2 exit matrix. Proceed sequentially to 9.3 only after 9.2 exit review. Do not reopen 9.1 or 8.4–8.6.
+
+---
+
 ## Session 438 — B2G-9.1 qualified exit-gate review (2026-12-10)
 
 - B2G-9.1 technical closeout matrix prepared. Status remains NOT SEALED pending external independent senior review and explicit final owner acceptance/exception.
