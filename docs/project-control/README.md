@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 380 (2026-12-09)
+
+B2G-8.5 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-029, on the owner's explicit instruction to close 8.5 and proceed. Exact Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) SUCCESS at source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`: 10/10 focused source assertions, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Android/browser/rendered accessibility/network/storage/worker/push/no-JS checks remain NOT RUN; they are not waived or represented as passed. B2G-8.6 performance/integrity/regression is next. PR #25 remains OPEN/DRAFT/UNMERGED; no merge/deployment. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See [Session 380](session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md).
+
+---
+
 ## Current checkpoint — Senior Session 372 (2026-12-09)
 
 B2G-8.5 exact candidate `7a57d672c09c653b485a71c394f6ea0590855c56`; PR #25 OPEN/DRAFT/UNMERGED. Dedicated workflow active; run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333): focused B2G-8.5 and inherited B2G-8.4 suites plus TypeScript PASS; production build in progress at checkpoint. Install-button contrast source correction added. Physical-device/rendered accessibility and installability checks remain NOT RUN; 8.5 not sealed. B2G-8.4 remains SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See [Session 372 report](session-reports/SESSION-2026-12-09-372-senior-B2G8-5-exact-ci-and-contrast-remediation.md).
