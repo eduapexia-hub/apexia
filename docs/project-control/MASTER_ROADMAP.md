@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 401 (2026-12-09)
+
+- Reverified official UDMA Order 127(Law), 03-03-2025: WBMSC recruitment framework covers ULBs, industrial township authorities, Development Authorities and other UDMA organisations; municipalities/NAAs requisition via DLB, Municipal Corporations/Development Authorities via UDMA. WBMSC is commission, not employer; order says exam where necessary, not every cycle has one uniform exam.
+- Annotated F07 edges #34–37 and #57 with statutory framework and cycle evidence: KMC FSO (Advt 3/2022), Junior Assistant (Advt 1/2022 and 15/2024), Conservancy Mazdoor (11/2020, 4/2022, 04/2025; Paribesh Bandhu separate), KMC SAE (01/02/05 of 2023), NKDA Advt 09/2025, Changrabandha DA Advt 12/2025, 13 DAs Computer Assistant Advt 02/2026.
+- Source provenance remains mixed; first-party UDMA framework is strong, but some ad copies are secondary mirror or Commission portal hosted; main mscwb.org retrieval challenged. No canonical cycle IDs/graph changes.
+
 ## Current execution checkpoint — Senior Session 400 (2026-12-09)
 
 - Reverified WBPRB's official Excise Constable 2019 cycle and separate police cycles: WBP Constable 2024 vs KP Constable/Lady Constable 2024; WBP SI 2024 vs KP SI 2023. Their post scopes, exam stages and appointing authorities differ.
