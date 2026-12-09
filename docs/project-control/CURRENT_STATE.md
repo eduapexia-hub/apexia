@@ -1,3 +1,14 @@
+## Current checkpoint — Senior Session 443 (2026-12-10)
+
+**B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-035). B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 443 completed a source-level privacy/security/accessibility QA audit against the B2G-9 blueprint; no app changes or runtime tests.
+
+- Live PR #30 rechecked OPEN/DRAFT/UNMERGED, branch `senior/b2g92-truthfulness-audit-2026-12-10`, base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, head at session start `b259c5e5f6a2ba1d78162504561f534370268219`.
+- P1 source findings: IPAPI city/region collection with no visible onboarding disclosure/opt-out and policy gap; client-side plaintext localStorage Admin PIN is convenience lock, not security boundary; push endpoint/key/target retention with no in-app unsubscribe in inspected UI/no age pruning visible; policy data-sync/export/delete guarantees unverified; PushSetup advertises alerts while Edge Function delivery modes are disabled.
+- P2: responsive/keyboard/screen-reader/contrast/200% zoom/no-JS/device checks not run; deployed RLS/function configuration, live auth, logs and runtime remain unverified.
+- Exact source audit report Session 443 added; B2G-9.3 stays open until P1 defects fixed or owner-dispositioned and exact-candidate/manual validation evidence is reconciled. B2G-9.2 may be narrowly reopened for confirmed Push alert copy contradiction under its existing qualification.
+- No application source, SQL, DB/schema/auth/RLS, secrets, production, deployment, Actions, PR merge/close or live external testing changed/run. PR #30 remains draft/unmerged.
+
+---
 ## Current checkpoint — Senior Session 442 (2026-12-10)
 
 **B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2G-9.3: NEXT / RELEASED.** Owner explicitly directed sealing 9.2 and proceeding. Closure is limited to the evidenced Sessions 440–441 truthfulness corrections/source guard; it does not imply whole-app audit, runtime/build/regression or privacy clearance.
