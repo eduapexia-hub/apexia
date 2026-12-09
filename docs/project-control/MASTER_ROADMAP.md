@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 384 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
+- B2G-8.6 remains IN PROGRESS on PR #26. Candidate e6ff51bbeee51e9c06da8d260a5c58a5664c2e19; run 48237067468 setup/npm ci/TypeScript PASS, build IN_PROGRESS.
+- Static audit corrected for memoized assets, inline JS accounting, Brotli quality 5 and complete generated HTML route inventory; fixture test passed on intermediate candidate, pending rerun on current candidate.
+- No-JS browser and fresh CWV/HTTP evidence remain NOT RUN; 8.5 manual qualifications carry forward.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current execution checkpoint — Senior Session 383 (2026-12-09)
 
 - B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; manual/device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN.
