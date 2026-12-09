@@ -1,3 +1,8 @@
+## Session 404 extension — Food SI evidence
+
+- Session 404 also reverified PSC's official result/recommendation for Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018, and PSC's 2020-21 annual report entry recording exam date 27-01-2019. Food & Supplies Department is the named department/service context; PSC result/recommendation is evidence of its selection involvement, not employer identity. Original detailed advertisement/rules and appointing authority remain unresolved.
+- Session 404 crosswalk now has two annotated rows (#3 Clerkship, #9 Food SI), 57 not reverified; still 59 rows / 56 columns / zero malformed widths. Latest CSV commit: `00d651fb2b889ccf0d56c3f1064a5fb8f1640e52`.
+
 ## Current verified checkpoint — Senior Session 404 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 404 verified the official PSC index's 23-12-2024 listing for Clerkship Examination 2024, Advt. 12/2024, and the separate detailed 2023 advertisement, Advt. 13/2023. The 2023 detailed notice explicitly states PSC conducts the exam and recruitment is to LDA/LDC and similar posts across Secretariat, Directorates, District Offices and regional offices. These are separate cycles; PSC is the examination/selection body, not a single employer.
