@@ -2631,3 +2631,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Privacy policy corrected for local-only study activity, limited onboarding profile sync, disabled push delivery and absent complete export/delete/data-rights workflows.
 - Exact-source meta-check 41/41 PASS (39 guard assertions + two harness/command checks); repository Node/TS/build/Actions/browser/device/live DB/RLS/function validation NOT RUN.
 - Key source blobs: PushSetup `156f3a7299ea11ab9b41df9c9da49143831f5c21`; Admin `e4d1e8fd4cb350e9de317f978e8dcda428fc9f63`; privacy policy `86e9da8d4296a97354b81a1d984de9643e2221cc`; guard `ecee1592eca9062c6e7700595f16aba6191ee3e2`.
+
+
+## Session 449 — owner-supplied data-rights contact and push lifecycle recheck
+
+- Owner-provided destination: `edu.apexia@gmail.com`; owner explicitly confirmed they will monitor it. Status: owner-supplied / owner-confirmed, not independently mailbox-tested.
+- Operational gaps: mailbox delivery/access test, backup monitor, response targets/escalation, identity-verification and restricted case-record procedure, complete data map and tested export/deletion fulfilment.
+- Push source recheck: `supabase/step531_push.sql` and `supabase/functions/push-lifeline/index.ts`; endpoint+key-matched unsubscribe; no account owner field in inspected migration; delivery disabled; push_log retention absent from inspected migration; rate-limit RPC/backing state not inspected. Indexed code search no-result is not a full-repository absence proof.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md`. No live DB/mailbox/production/test/Actions validation.
