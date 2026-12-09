@@ -3,7 +3,7 @@
 Date: 2026-12-10  
 Workstream: B2G-9.2 — User-facing truthfulness and content-state audit  
 Branch: `senior/b2g92-truthfulness-audit-2026-12-10`  
-PR: new B2G-9.2 branch; no PR created yet  
+PR #30: OPEN / DRAFT / UNMERGED; stacked on B2G-9.1 relay branch  
 Base: B2G-9.1 relay branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 Scope: audit user-facing claims against implementation; make narrow source-copy corrections and add a deterministic source assertion. No production/runtime claims.
 
@@ -47,8 +47,8 @@ B2G-9.1 remains owner-accepted sealed with qualifications; not reopened. B2G-8.3
 
 ## Validation
 
-- Source reviewed via GitHub file fetch at the B2G-9.1 relay branch.
-- The test script was added but **has not been executed in a full checkout/runtime in this session**.
+- Source reviewed via GitHub file fetch at the new B2G-9.2 branch. PR #30 metadata confirms OPEN / DRAFT / UNMERGED, base B2G-9.1 branch, head SHA `b0884090532decaaa2a4bb8569dc934ff13cc13b`.
+- The seven assertions were evaluated against fetched exact-branch source files via V8 and **all 7 PASS**. The repository Node script itself has not been executed in a full checkout/runtime.
 - TypeScript, full build, generated outputs, browser/device behavior, email service, Supabase runtime, and privacy/security review are **NOT RUN / NOT PROVEN**.
 - No GitHub Actions workflow dispatched; no billing/quota risk incurred.
 - No canonical data, frozen artifacts, generated Jobs/Life outputs or database records changed.
