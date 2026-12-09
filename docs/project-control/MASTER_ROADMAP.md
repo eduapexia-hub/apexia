@@ -1,5 +1,19 @@
 ## Current execution checkpoint — Senior Session 425 (2026-12-09)
 
+- Review/disposition coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. Partial/unresolved source/title mappings remain; this is not acceptance.
+- Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows annotated across Sessions 424/425.
+- 37/59 exact-cycle/notice gaps remain. The 37x12 gap candidate ledger maps every unbound F07 row one-to-one.
+- The 59x15 canonical role proposal maps every legacy exam-authority edge one-to-one; all PROPOSED_NOT_APPLIED with explicit authority, role, scope and approval gate.
+- B2G-7.3 / B2G-1 F07 / B2G-7-to-9 contracts require exact source, reviewed row-level diff and separate owner approval before canonical mutation. No canonical changes.
+- Final exact-head push #48260610123 and PR #48260617457 PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`.
+- Next: complete exact cycle rows and canonical diff packet; request owner approval; then apply only approved changes. Seven PDF hashes and independent review remain open.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Current execution checkpoint — Senior Session 425 (2026-12-09)
+
 - Review coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows have explicit source review/disposition. Partial/unresolved rows remain; this is not acceptance.
 - Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows have Session 424/425 annotations.
 - 37/59 exact-cycle/notice gaps remain. A 37x12 gap-candidate ledger maps every unbound F07 row one-to-one.
