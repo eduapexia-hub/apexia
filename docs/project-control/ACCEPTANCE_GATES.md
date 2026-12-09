@@ -1,3 +1,23 @@
+## Senior Session 428 — B2G-9.1 additive migration and validation gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Owner approval | PASS | D-B2G-032 approves exactly 35 ready F07 rows; 24 held rows excluded. |
+| Additive cycle model | PASS — APPLIED | 27 distinct cycle records and 27 cycle-role edges; 20 verified, 7 review_required. |
+| Authority alias crosswalk | PASS — APPLIED WITH QUALIFICATION | PSC old host verified; WBSSC old host review_required; aliases never used as cycle-role endpoints. |
+| Legacy v1 compatibility | PASS — EXACT PARITY | All 59 exam_authority edges and 35 exams.authority_slugs values unchanged against Session 425 baseline. |
+| Historical cycle-gap disposition | PARTIAL — OPEN | 16/37 have cycle records/role edges; 21/37 remain open. Review_required roles do not count as verified. |
+| Focused cycle contract | PASS | Exact Actions run 48265571977. |
+| B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, 6 warnings, 0 failures. Six exam-family semantic reviews remain open. |
+| B2G-9.1 integrity / manifest | PASS | Exact Actions run 48265571977 validates source pins, legacy parity, approved 27-row manifest and 35-row owner disposition. |
+| Jobs static build | PASS | 688 pages, 732 sitemap URLs, no dangling relation slugs. |
+| Latest 37-row current-gap assertion | PENDING EXACT-HEAD CI | Added after run 48265571977; latest branch head must complete workflow before this assertion is accepted. |
+| Seven vacancy PDF bodies/hashes | OPEN | Metadata reconciled; original bytes/hashes unverified. |
+| Independent review | NOT PERFORMED | Owner review packet still to be prepared. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exact latest-head validation, 21 cycle gaps, PDF custody, residual semantics and independent review remain open. |
+
+---
+
 ## Senior Session 427 — B2G-9.1 owner approval and implementation gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
