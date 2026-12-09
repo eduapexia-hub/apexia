@@ -1,3 +1,9 @@
+## New report — 2026-12-10 (Session 442)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md](SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md) | Sole Senior — owner-approved qualified B2G-9.2 seal and B2G-9.3 release | Records owner direction to seal 9.2 with qualifications and release 9.3. Corrected copy/guard scope is accepted; full claim inventory, exact checkout Node/TS/build/regressions, browser/device/service runtime and privacy clearance remain NOT RUN/UNVERIFIED carry-forwards. D-B2G-035. PR #30 remains open/draft/unmerged. |
+
 ## Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
 
 - [Session 440 report](SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md): corrected false TestPlayer answer auto-save disclosure and onboarding completeness/email-alert delivery overclaims; added 7 source assertions and package command. IP-derived city/region collection escalated to 9.3 privacy/security. Script/build/runtime not executed; B2G-9.2 IN PROGRESS / NOT SEALED.
