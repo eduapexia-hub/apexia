@@ -1,3 +1,14 @@
+## Session 382 — B2G-8.6 exact-run evidence update (2026-12-09)
+
+- **PRs:** #26 OPEN/DRAFT/UNMERGED; #25 OPEN/DRAFT/UNMERGED. B2G-8.6 branch `senior/b2g86-performance-regression-2026-12-09`; tested candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`.
+- **Actions:** [Run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643), exact candidate; steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 inherited regressions PENDING. No terminal result/metrics.
+- **Independent diff:** 10 commits from candidate to PR head are documentation-only; no application/test/package/workflow source changed after candidate.
+- **Source:** current `public/sw.js` remains network-only; no fetch handler or Cache Storage content reads/writes; activation deletes only the exact legacy namespace. No cache resource allowlist or offline content cache admitted.
+- **Limitations:** static audit covers HTML/JS/CSS sizes and local JS/CSS references, not HTTP transfer/browser metrics/images/fonts/device memory. Both performance baselines dated 2026-11-20; no fresh Core Web Vitals or network waterfall.
+- **Report:** `session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md`.
+
+---
+
 ## Session 381 — B2G-8.6 initial exact-build evidence (2026-12-09)
 
 - **Base:** 8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; isolated branch `senior/b2g86-performance-regression-2026-12-09`; draft PR #26.
