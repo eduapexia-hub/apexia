@@ -11,7 +11,7 @@ test("install prompt is constrained to the viewport and wraps its content", () =
   assert.match(pwa, /flexWrap: "wrap"/);
   assert.match(pwa, /whiteSpace: "normal"/);
   assert.match(pwa, /overflowWrap: "anywhere"/);
-  assert.ok(pwa.includes('height: "max-content", maxHeight: "calc(100vh - 24px)", overflowY: "auto"'));
+  assert.ok(pwa.includes('height: "max-content", maxHeight: hasStatusNotice ? `max(0px, calc(100vh - ${statusStackHeight}px - max(8px, env(safe-area-inset-top, 0px)) - env(safe-area-inset-bottom, 0px) - 28px))` : "calc(100vh - 24px)", overflowY: "auto"'));
   assert.doesNotMatch(pwa, /fontSize: 13, fontWeight: 800, whiteSpace: "nowrap"/);
 });
 
@@ -62,7 +62,7 @@ test("PWA offline state remains truthful and does not claim cached content", () 
 test("install prompt moves below the measured notice stack and remains internally scrollable", () => {
   const pwa = read("../../components/PwaSetup.tsx");
   assert.ok(pwa.includes('top: hasStatusNotice ? `calc(max(8px, env(safe-area-inset-top, 0px)) + ${statusStackHeight}px + 12px)` : undefined'));
-  assert.ok(pwa.includes('maxHeight: "calc(100vh - 24px)"'));
+  assert.ok(pwa.includes('maxHeight: hasStatusNotice ? `max(0px, calc(100vh - ${statusStackHeight}px - max(8px, env(safe-area-inset-top, 0px)) - env(safe-area-inset-bottom, 0px) - 28px))` : "calc(100vh - 24px)"'));
   assert.match(pwa, /overflowY: "auto"/);
   assert.ok(pwa.includes("setStatusStackHeight(node.getBoundingClientRect().height)"));
 });
