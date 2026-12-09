@@ -1,3 +1,12 @@
+## Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
+
+- 12-row inventory: `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
+- Evidence includes `lib/student.ts`, `lib/learnProgress.ts`, `lib/lang.ts`, `components/TestPlayer.tsx`, `components/OnboardingWizard.tsx`, `components/PushSetup.tsx`, `components/LiveBoard.tsx`.
+- Candidate TestPlayer “answers auto-save” copy/persistence mismatch referred to B2G-9.2; optional IP city/region lookup in onboarding flagged for privacy review. No code changes or runtime verification.
+- Report: `session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md`.
+
+---
+
 ## Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
 
 - `public/jobs/search.json`: 662 rows; kinds authority 268 / exam 35 / post 348 / register 4 / notice 7; 659 distinct URL strings; all targets present in exact generated Git tree. Four register rows share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy details.
