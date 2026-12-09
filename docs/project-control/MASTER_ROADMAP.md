@@ -1,3 +1,14 @@
+## Current execution checkpoint — Senior Session 422 (2026-12-09)
+
+- F07 #5: official UDMA Order 127(Law) defines WBMSC remit for ULB/Development Authority/UDMA establishments; issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative bank/society recruitment. MSCWB association is contradicted for the co-operative family; copies remain third-party-hosted, no cycle IDs.
+- F07 #23: current HRB site declares wbhealthprotal.org its only official host; official archive supports six bounded post families. hrb.wb.gov.in historical alias remains unproven.
+- F07 #24: wbhrb.in remains unresolved; no alias/ownership/redirect proof.
+- F07 ledger: 59 rows / 120 columns, three Session 422 annotations; 37 exact-cycle/notice-unbound remain.
+- Six HRB post-family rows refined in the 525-edge semantic audit; no canonical relation/identity/cycle mutation.
+- Next: continue remaining F07 source gaps and medium/low-confidence 525-edge rows; recover first-party WEBCSC notice originals and source PDFs; prepare remediation proposal separately from canonical mutation.
+
+---
+
 ## Current execution checkpoint — Senior Session 421 (2026-12-09)
 
 - Added a 525-row / 20-column semantic triage inventory: 380 authority-post + 145 exam-post. No canonical changes; all original edges preserved.
