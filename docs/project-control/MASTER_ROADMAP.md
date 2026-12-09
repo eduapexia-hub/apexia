@@ -1,3 +1,12 @@
+## Session 442 — B2G-9.2 qualified closure; B2G-9.3 released (2026-12-10)
+
+- B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-035. Scope is documented Sessions 440–441 truthfulness corrections and source-guard coverage. Full claim inventory, repo script runtime, exact-candidate TS/build/regression, browser/device/service runtime and privacy are not declared passed.
+- B2G-9.3 NEXT: privacy/security/responsive/accessibility review. Start with IPAPI city/region profile storage, admin PIN boundary, push subscription lifecycle/retention/deletion, disclosure/consent, purpose/minimization, third-party, retention and deletion.
+- B2G-9.4: exact-SHA regression/validation; include execution of npm run check:b2g92-truthfulness in safe full checkout and relevant TS/build/regressions. Carry full inventory scan; narrowly reopen 9.2 if a concrete defect appears.
+- B2G-9.5: independent review. B2G-9.6: final disposition/overall B2G-9 closeout. Do not skip gates.
+- Existing state preserved: B2G-9.1 owner-sealed qualified; B2G-8.3 separate/open; 8.4–8.6 sealed; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
 
 - B2G-9.1 remains owner-accepted sealed with qualifications under Session 439 / D-B2G-034; no reopening.
