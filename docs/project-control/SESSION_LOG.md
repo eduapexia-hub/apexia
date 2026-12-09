@@ -2636,3 +2636,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Exact new Actions run 48231321251 at app/test SHA dffc36bab1f71d913bfae869a93b2036da72b440 observed PENDING; no jobs/result available at checkpoint. Do not claim PASS until run completes. Previous run 48158453887 applies only to old source SHA.
 - No device/browser runtime available. Manual installability/accessibility/rendered/network/storage/worker/push/no-JS gates NOT RUN. No merge/deploy or protected system changes.
 - B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 377 report.
+
+
+## Senior Session 378 — B2G-8.5 follow-through and CI polling (2026-12-09)
+
+- Re-reviewed status stack/install prompt source. Added bounded content height and internal vertical overflow to install prompt when it shifts beneath measured status stack; added source test assertion. This prevents top+bottom fixed constraints from unintentionally stretching the prompt box, but remains source-level only.
+- PR #25 OPEN/DRAFT/UNMERGED latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. App change `0a868c984ccf29607fd8c74ee12b82e295d06239`, test follow-up `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
+- Run 48231321251 for earlier test SHA dffc36bab1f71d913bfae869a93b2036da72b440 remains PENDING/empty jobs. No exact latest-head workflow run surfaced. New app/test source gate NOT VERIFIED.
+- Browser/device/manual installability, reflow/zoom, keyboard/screen-reader, contrast, network, storage, service worker, push/deep-link and no-JS remain NOT RUN. No merge/deploy. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.
