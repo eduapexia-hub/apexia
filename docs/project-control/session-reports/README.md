@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 401)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-401-senior-B2G9-1-WBMSC-statutory-and-municipal-cycle-recheck.md](SESSION-2026-12-09-401-senior-B2G9-1-WBMSC-statutory-and-municipal-cycle-recheck.md) | Sole Senior — B2G-9.1 WBMSC statutory and municipal cycle recheck | Reverified UDMA's statutory WBMSC recruitment framework and recorded advertisement-specific municipal cycles/employers for FSO, Junior Assistant, Conservancy Mazdoor, SAE and WBMSC umbrella. Source-host gaps retained; no canonical changes. |
+
 ## New report — 2026-12-09 (Session 400)
 
 | Report | Agent / task | Summary |
