@@ -1,3 +1,19 @@
+## Senior Session 434 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **House Father panel scope — RESOLVED AT SOURCE LEVEL:** Bankura's official Counsellor/House Father panel page lists separate House Father UR and ST PDFs; both were visually inspected. Each shows four candidates, one selected and three empanelled, valid up to 08-02-2028. The original 1343/DCPS/BNK notice confirms House Father has two posts (ST-1, UR-1). The two attachment bytes have not been retrieved or hashed.
+- **Additional PDF byte custody — OPEN:** two original four-page notices (1342/DCPS/BNK and 1343/DCPS/BNK) and the two House Father UR/ST one-page attachments were visually inspected from official Bankura pages but not downloaded into the runtime. No SHA-256 or Git blob values are claimed for these four PDFs. The 13 owner-uploaded PDFs remain byte/hash matched.
+- **DCPU memo prefix — CORRECTED:** official Bankura pages and PDF images show 1342/DCPS/BNK and 1343/DCPS/BNK, both dated 11-12-2025. The earlier DPCS transcription is corrected in the lineage and custody manifest.
+- **Three filename/body mismatches** remain in the 13-PDF owner upload manifest; the original names are preserved for custody, and body identity controls evidence mapping.
+- **Purulia Memo 3158** remains a documented listing/body discrepancy: PDF body memo date 16-11-2026, application start 17-11-2026, source-page posted date 19-11-2026. Keep all three distinct.
+- **12 evidence-open F07 cycle gaps** remain; 16/37 cycle-bound, 3 contradicted/no-positive-role, 6 source-ready held within the denominator, 12 evidence-open; #41 is source-ready outside the denominator.
+- **Six source-ready held F07 edges** (#1/#15/#17/#19/#21/#50) remain unapplied; #41 is the additional held row outside the denominator. KPS #30/#31 remain held pending a canonical historical WBSSC entity and separate owner approval.
+- **Independent review:** owner-performed second review is not an external independent senior review.
+- **Residual semantic/source gaps:** MVI detailed 2024 scheme/confirmed occurrence; Miscellaneous Services post-specific employer/appointing authority; WBHRB host provenance; WBMSC original binary advertisements and post-specific appointment mappings.
+
+Session 434 source capture: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (6 rows / 17 columns). Exact-head CI for the new source register is pending; no test pass is claimed yet.
+
+---
+
 ## Senior Session 433 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **KPS acronym conflict — RESOLVED:** owner confirms repository `kps` means Krishi Prayukti Sahayak and is distinct from the WBPRB KPS examination. Do not apply WBPRB authority, police cycle, post or syllabus data to this row. Existing WBSSC-conducted / WBPSC-finalized evidence remains. The remaining detailed 2016 subject/scheme gap is separate and still open. F07 #30/#31 remain held: #30 requires a canonical historical WBSSC entity and separately approved successor-finalising role; #31's PSC alias/duplicate-edge action is coupled to that change.
