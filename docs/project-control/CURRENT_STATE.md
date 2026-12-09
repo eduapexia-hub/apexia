@@ -2933,3 +2933,14 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F07 ledger: 59 rows / 88 columns; Session 412 annotated #38 only. Sessions 409, 410, 411 annotated #15–22, #27, #1/#3/#28/#55 respectively. Existing cycle-unbound states remain unchanged.
 - Continue F07 board/municipal/police/Primary TET/power-sector/SAE and other unresolved rows; then 380 authority-post and 145 exam-post relation inventories, notice-vacancy lineage and deterministic exit checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
+
+
+## Current verified checkpoint — Senior Session 426 (2026-12-09)
+
+- **B2G-9.1 remains IN PROGRESS / NOT SEALED.** PR #28 remains OPEN / DRAFT / UNMERGED on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; base is the B2G-9.0 evidence branch. Session-start exact head: `49a4040ef8fa548edf14d7ef820f2c9b670d15da`.
+- Exact-head GitHub Actions workflow `B2G-9.1 reconciliation integrity`, run **48262509904**, completed SUCCESS at that SHA. This proves read-only source snapshot and audit-artifact integrity only; it does not prove full semantic acceptance or PDF custody.
+- Session 425 evidence rechecked: semantic ledger 525x28; LOW review/disposition 147/147; lexical-only review/disposition 95/95; F07 59x132; 41/59 uniquely annotated; 37 exact-cycle gaps mapped in 37x12 candidate ledger; role proposal 59x18 with 35 OWNER_DECISION_READY / 24 HOLD_SOURCE_OR_IDENTITY_GAP, all PROPOSED_NOT_APPLIED.
+- Canonical relations remain unchanged: exam_cycles=0, exam_cycle_authority=0, vacancy_post=0. Seven notice-vacancy metadata rows pass; original PDF bodies/hashes remain unverified. Partial/unresolved semantic rows remain open.
+- Session 426 report: `docs/project-control/session-reports/SESSION-2026-12-09-426-senior-B2G9-1-exact-head-integrity-and-closure-plan.md`.
+- Next: build exact before/after canonical diff and consumer-impact map for 35 ready rows; preserve 24 held rows; seek explicit owner approval before any canonical mutation; recover original notice/PDF evidence; prepare independent-review packet. User's volunteered second review is not a blocker to non-destructive technical preparation.
+- No canonical JSON/identity/role/alias/cycle mutation, DB/schema/auth/RLS/secrets change, merge, deployment, paid service or billing. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
