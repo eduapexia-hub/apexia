@@ -1,3 +1,18 @@
+## Session 443 — B2G-9.3 privacy/security/accessibility findings (2026-12-10)
+
+| ID | Severity | Finding | Status / action |
+|---|---|---|---|
+| F9.3-001 | P1 Privacy | Onboarding fetches IPAPI city/region and stores signup_city/signup_region on signed-in profile; no visible consent/opt-out in inspected flow; privacy policy/provider/retention disclosure incomplete. | OPEN / UNVERIFIED; remove unless justified or add prior disclosure/choice, minimization, provider and retention/deletion plan; no live data action. |
+| F9.3-002 | P1 Security | Admin PIN is plaintext localStorage + client comparison/sessionStorage unlock; bypassable; OwnerGate Supabase owner role is actual security boundary. UI copy implies PIN protects desk. | OPEN; label as convenience lock or remove; verify deployed owner auth/RLS separately. |
+| F9.3-003 | P1 Privacy/Security | Push subscriptions retain endpoint, subscription keys, target slugs and timestamps; Edge function supports unsubscribe/delete but inspected UI lacks management action; no retention pruning/deletion-on-account-removal evident. | OPEN / UNVERIFIED; add accessible manage/remove path and reviewed retention/deletion lifecycle; no DB/schema change without approval. |
+| F9.3-004 | P1 Privacy/Truthfulness | Privacy policy claims email connection syncs “this data” and data can be exported/deleted at any time via Dashboard/Settings/contact; onboarding upsert is a subset, student data remains local in inspected module; self-service controls not confirmed. | OPEN / PARTIAL; inventory sync and management routes, align policy, verify/implement controls. |
+| F9.3-005 | P1 Truthfulness | PushSetup promises free alerts/“Never miss”; Edge function rejects news/reengage/test delivery with 503 push_delivery_disabled, only subscribe/heartbeat/unsubscribe supported. | OPEN / CONFIRMED SOURCE CONFLICT; correct copy/status; consider narrow B2G-9.2 reopen for concrete overclaim. |
+| F9.3-006 | P2 Accessibility/Responsive | No 320/360/390px, keyboard, screen reader, contrast, 200% zoom, no-JS, physical Android checks. | NOT RUN; exact-candidate automated/manual QA required. |
+| F9.3-007 | P2 Security/QA | Source hardening visible (OwnerGate, push body cap, endpoint host allowlist, Origin check, rate limit) but deployed RLS/function/config/logging/secret exposure not verified. | UNVERIFIED; inspect source and approved test environment only; no live probing. |
+
+Session 443 report is evidence. B2G-9.3 remains OPEN / NOT ACCEPTED / NOT SEALED. P1s must be fixed or owner-dispositioned; unknowns cannot be marked PASS.
+
+---
 ## Senior Session 442 — B2G-9.2 carry-forward qualifications / 9.3 entry gates (2026-12-10)
 
 - Full inventory-driven truthfulness scan across all UI/data/content-state/freshness/source/officialness/exhaustiveness/offline/sync/saved-state claims remains incomplete. Qualified 9.2 seal does not represent exhaustive audit; narrowly reopen on concrete defect.
