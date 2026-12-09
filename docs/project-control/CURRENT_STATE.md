@@ -1,3 +1,14 @@
+## Senior Session 382 — B2G-8.6 exact-run follow-up (2026-12-09)
+
+- Live PR #26 remains OPEN/DRAFT/UNMERGED on `senior/b2g86-performance-regression-2026-12-09`; PR #25 remains OPEN/DRAFT/UNMERGED. At the review checkpoint, PR #26 head was `73d5358f8e72b736dbbc3f53b726f6a756bb7208`; Session 382 report and archive index are committed and visible.
+- Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) remains IN_PROGRESS. Steps 1–8 PASS; static artifact audit step 9 IN_PROGRESS; service-worker, network UX, AdminEditors and 8.5 source regressions steps 10–13 PENDING. No terminal result or artifact metrics yet.
+- Independent diff confirms the 10 commits after the tested candidate are documentation-only. Source review reconfirms the worker remains network-only with no Cache Storage content reads/writes; only the exact legacy namespace is deleted at activation.
+- Static audit scope is HTML/JS/CSS raw/gzip/Brotli + SHA-256 + discovered local JS/CSS reference resolution. It is not browser/Core Web Vitals, HTTP waterfall, image/font transfer, decoded memory or device storage evidence. Existing route check covers 13 named paths, not the complete generated-route denominator.
+- Both committed performance baselines are dated 2026-11-20; existing assert-perf is not a fresh browser/network measurement. No fresh LCP/CLS or third-party request evidence.
+- B2G-8.5 manual device/browser/accessibility/network/storage/worker/push/no-JS qualifications remain NOT RUN. B2G-8.6 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 381 — B2G-8.6 performance/integrity/regression kickoff (2026-12-09)
 
 - Started B2G-8.6 on isolated branch `senior/b2g86-performance-regression-2026-12-09`, based on B2G-8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; draft PR #26 targets the 8.5 branch. PR #25 remains open/draft/unmerged.
