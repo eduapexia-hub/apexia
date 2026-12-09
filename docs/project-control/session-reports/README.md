@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md](SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md) | Sole Senior — B2G-8.5 safe-area-aware install prompt bounds | Corrects prompt max-height to account for measured notice stack and both safe-area insets; adds source assertions for both banner-present and banner-absent cases. Exact run 48232456888 SUCCESS at fc3ebf9: 10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Manual device/browser/accessibility gates remain NOT RUN; 8.5 not sealed. Manual device/browser/accessibility gates remain NOT RUN; 8.5 not sealed. |
+| [SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md](SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md) | Sole Senior — B2G-8.5 safe-area-aware install prompt bounds | Corrects prompt max-height to account for measured notice stack and both safe-area insets; adds source assertions for both banner-present and banner-absent cases. Exact run 48232456888 SUCCESS at fc3ebf9: 10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Manual device/browser/accessibility gates remain NOT RUN; 8.5 not sealed. |
 
 ## New report — 2026-12-09 (Session 378)
 
