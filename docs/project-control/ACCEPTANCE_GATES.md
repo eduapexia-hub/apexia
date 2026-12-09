@@ -1,3 +1,17 @@
+## Senior Session 422 — B2G-9.1 targeted source gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| WBMSC vs co-operative recruitment | PARTIAL — CONTRADICTION STRENGTHENED | Official UDMA Order 127(Law) scopes WBMSC to ULB/Development Authority/UDMA establishments; WEBCSC issuer-authored 2025 notices identify co-operative bank/society recruitment. Notice copies are third-party-hosted; official originals remain outstanding. |
+| HRB current host | PASS — CURRENT HOST DECLARATION | Current Board website declares wbhealthprotal.org its only official website; archive lists six bounded post families. |
+| HRB legacy/alternate hosts | OPEN — UNRESOLVED | hrb.wb.gov.in alias and wbhrb.in ownership/redirect not proven. |
+| F07 exact-cycle/notice | PARTIAL — OPEN | 37/59 remain unbound; Session 422 did not reduce denominator. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | No canonical changes or cycle IDs; remaining 525-edge and F07 source work required. |
+
+Report: `session-reports/SESSION-2026-12-09-422-senior-B2G9-1-cooperative-commission-and-health-board-scope.md`.
+
+---
+
 ## Senior Session 421 — B2G-9.1 legacy relation semantic gate (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
