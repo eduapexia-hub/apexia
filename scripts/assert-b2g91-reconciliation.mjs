@@ -178,6 +178,7 @@ const aliasBySlug = new Map(relations.authority_aliases.map((x) => [x.alias_slug
 assert(aliasBySlug.get("wbpsc-gov-in")?.canonical_authority_slug === "psc-wb-gov-in" && aliasBySlug.get("wbpsc-gov-in")?.verification_status === "verified", "PSC legacy domain alias crosswalk missing");
 assert(aliasBySlug.get("old-westbengalssc-com")?.canonical_authority_slug === "westbengalssc-com" && aliasBySlug.get("old-westbengalssc-com")?.verification_status === "review_required", "WBSSC legacy host must remain review_required");
 assert(relations.exam_cycle_authority.every((x) => !aliasBySlug.has(x.authority_slug)), "legacy aliases must not become active cycle-role endpoints");
+const cycleGapCandidates = csv("docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv");
 const currentCycleGapDisposition = csv("docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv");
 assert(currentCycleGapDisposition.records.length === 37 && currentCycleGapDisposition.headers.length === 12, "current cycle-gap disposition must be 37 rows / 12 columns");
 assert(unique(currentCycleGapDisposition.records.map((x) => x.ledger_edge_no)), "current cycle-gap disposition edge numbers must be unique");
@@ -211,7 +212,6 @@ assert(candidates.records.filter((x) => x.proposed_action_class === "CONTRADICTI
 assert(candidates.records.filter((x) => x.proposed_action_class === "RELATION_TYPE_REDESIGN_CANDIDATE").length === 10, "eligibility relation redesign denominator must be 10");
 assert(candidates.records.filter((x) => x.proposed_action_class === "LEXICAL_MATCH_ONLY_SOURCE_REVIEW").length === 95, "lexical-only source review denominator must be 95");
 
-const cycleGapCandidates = csv("docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv");
 assert(cycleGapCandidates.records.length === 37 && cycleGapCandidates.headers.length === 12, "F07 exact-cycle gap candidate ledger must be 37 rows / 12 columns");
 const cycleGapKeys = cycleGapCandidates.records.map((x) => x.ledger_edge_no);
 assert(unique(cycleGapKeys), "F07 exact-cycle candidate ledger contains duplicate edge numbers");
