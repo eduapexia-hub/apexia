@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 397 (2026-12-09)
+
+- PSC cycle evidence triage reviewed eight unbound edges using first-party notices and official PSC scheme/result pages: #1, #3, #7, #25, #28, #32, #38 and #55.
+- Identified candidate cycles: AAS 12/2021; Clerkship 12/2024; Fire Operator 15/2018; ICDS 08/2019; Judicial Service 9/2024; Miscellaneous Services 13/2024; MVI 17/2024 Non-Technical and 18/2024 Technical; WBCS 08/2024.
+- Multi-cycle families remain unbound at canonical cycle level; no cycle IDs, public relation or database changes. See Session 397 report and the append-only Session 397 columns in the 59-edge reconciliation CSV.
+- Next prioritise non-PSC contradictions/unresolved edges: MSCWB cooperative bank/municipal recruitment, WBERC power roles, WBHRB and Primary TET alternate host identities, and WBBPE test/appointment distinction.
+
 ## Current execution checkpoint — Senior Session 396 (2026-12-09)
 
 - Reverified PSC Important Announcement 122/2024: official migration to psc.wb.gov.in and retirement of wbpsc.gov.in. Twelve legacy alias rows (#2, #4, #8, #10, #12, #26, #29, #31, #33, #39, #49, #56) now carry first-party alias evidence; no per-cycle role is inferred.
