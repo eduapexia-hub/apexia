@@ -1127,3 +1127,9 @@ Run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/481558213
 
 Session 403 strengthens F07 evidence for Panchayat and Upper Primary rows without changing canonical relationships. P&RD Notification I/488949/2024 confirms a 6,652-post aggregate direct-recruitment framework executed by district DLSCs (plus separate GTA hill-area DLSC) across Gram Panchayat, Panchayat Samiti, Zilla Parishad and Siliguri Mahakuma Parishad establishments. DLSA/WBSLSA edges #13–14 remain contradicted; district/post/employer mapping is open. An issuer-authored 2016 WBSSC notice copy states TET 2011/2015 by Central School Service Commission were accepted as eligibility weightage in a separate Upper Primary SLST appointment process; original TET notices and first-party archive locator remain unavailable. WBBPE's TET-2022/2023 notices are Primary Classes I-V. F07 rows #13, #14, #53, #54 annotated; 37 exact-cycle-unbound edges remain. Next: remaining F07 triage, then reconcile 380 authority-post and 145 exam-post edges. B2G-9.1 remains IN PROGRESS; no canonical joins or acceptance.
 
+
+
+## B2G-9.1 continuation — Session 404 (2026-12-09)
+
+Session 404 verified the PSC official index's Clerkship Examination 2024 indicative announcement (Advt. 12/2024) and a separate 2023 detailed advertisement (Advt. 13/2023). The 2023 notice identifies PSC as the examination body for recruitment to LDA/LDC and similar posts across government Secretariat, Directorates, District Offices and regional offices. These annual cycles must remain distinct; PSC is not the single employer. F07 edge #3 has append-only evidence, but the broad family remains unbound and the 2024 detailed notice/post list remains outstanding. No canonical cycle IDs or joins. Next: continue other unreviewed F07 rows, then reconcile 380 authority-post and 145 exam-post relations. B2G-9.1 remains IN PROGRESS.
+
