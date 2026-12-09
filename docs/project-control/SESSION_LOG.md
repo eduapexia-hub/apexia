@@ -2811,3 +2811,10 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Verified public exports: authorities 268/268 unique slugs; exams 35/35; posts 348/348. relations.json arrays: authority_post 380; exam_post 145; exam_authority 59; register_member 70; vacancy 7; notices 7; notice_vacancy 7; authority_contact 268; research_added_evidence 14; exam_cycles 0; exam_cycle_authority 0; vacancy_post 0.
 - Added `docs/b2g/B2G-9.1_RELATION_POPULATION_BASELINE_SESSION393_2026-12-09.csv` and Session 393 kickoff report.
 - No canonical mutation, test/Actions execution, database operation, external runtime check, deployment, billing or merge. Next: row-level 59-edge exam-authority reconciliation using F07 ledger and primary-source cycle evidence; no inferred joins or identity merges.
+
+## Senior Session 394 — B2G-9.1 exam-authority 59-edge reconciliation baseline (2026-12-09)
+
+- Joined complete public `exam_authority` array (59 rows) to the F07 CSV ledger (59 rows) by `exam_slug|authority_slug`: 59/59 exact matches; 59/59 public role values equal ledger `current_role`; no unmatched keys or duplicate join collisions.
+- Added `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`, retaining every prior disposition/evidence pointer and marking each row `CARRY_FORWARD_ONLY_NOT_REVERIFIED_IN_B2G9_1`.
+- 37 rows remain unbound to exact cycle/notice; 12 PSC legacy-domain aliases retained; all contradiction, composite-scope, role, successor and legacy-host limitations preserved.
+- No primary-source URL was newly revalidated. No canonical data/DB changes, tests, Actions, deployment, billing or merge. See Session 394 report.
