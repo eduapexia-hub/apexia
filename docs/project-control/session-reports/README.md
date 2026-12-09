@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 417)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md](SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md) | Sole Senior — B2G-9.1 Power utility, regulator and employer boundaries | Distinguished WBERC regulator from WBSETCL transmission and WBSEDCL distribution utilities. Verified WBSETCL JE/OE REC/2026/04, WBSEDCL JE MPP/2025/04 and OE MPP/2017/04/2018/05(ii). F07 #40/#42 contradicted for those cycles; #43 bounded to WBSEDCL cycle(s). |
+
 ## New report — 2026-12-09 (Session 416)
 
 | Report | Agent / task | Summary |
