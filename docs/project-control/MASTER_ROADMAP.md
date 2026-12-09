@@ -1,5 +1,19 @@
 ## Current execution checkpoint — Senior Session 425 (2026-12-09)
 
+- Review coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows have explicit source review/disposition. Partial/unresolved rows remain; this is not acceptance.
+- Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows have Session 424/425 annotations.
+- 37/59 exact-cycle/notice gaps remain. A 37x12 gap-candidate ledger maps every unbound F07 row one-to-one.
+- A 59x15 F07 canonical role proposal maps every legacy exam-authority edge one-to-one. All 59 proposals remain PROPOSED_NOT_APPLIED and include proposed authority, controlled role, evidence grade, scope, gap and separate owner-approval gate.
+- Reviewed B2G-7.3 and B2G-1 F07 contracts: no canonical mutation without exact first-party evidence, reviewed row-level diff and separate owner approval. No canonical data changed.
+- Exact-head push run 48260353926 and PR run 48260364291 PASS at `68ddfc9f9c8130dedc585136e2814b19e4407c65`.
+- Next: convert exact source candidates to proposed cycle records, complete row-level JSON diff and consumer impact, request owner approval, then apply only approved changes. Seven PDF hashes and independent review remain open.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Current execution checkpoint — Senior Session 425 (2026-12-09)
+
 - Semantic triage review coverage is now 147/147 LOW-confidence rows and 95/95 lexical-only exam-post rows. Some rows remain partial/unresolved; this is not acceptance.
 - Semantic ledger 525x28: Session 424 reviewed 86, Session 425 reviewed 61. F07 59x132: Session 424 annotated 32, Session 425 annotated 10, 41 unique rows annotated.
 - 37/59 F07 exact-cycle/notice gaps remain. New 37x12 candidate disposition ledger maps one-to-one to all 37 gaps, separating exact cycle candidates from issuer-copy gaps, portal/role corrections, aliases, district employer splits and contradictions.
