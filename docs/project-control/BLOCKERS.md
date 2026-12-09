@@ -2380,3 +2380,8 @@ Still OPEN / NOT RUN: physical Android/browser installability and standalone lau
 Session 356 checklist has stale source findings: current source now includes offline status live-region semantics, responsive/wrapping install prompt with safe-area and 44px controls, contrast assertions, visible focus indicator and reduced-motion override assertions. Do not continue calling these absent in source. However, these tests do not prove rendered/browser/assistive-tech behavior.
 
 Still OPEN / NOT RUN: Android/browser install and standalone/update/deep-link; narrow/landscape/large text/200% zoom/safe-area/reflow and fixed-notice stacking; keyboard/focus; TalkBack/desktop screen reader; actual computed contrast; airplane/offline/origin/API failure/reconnect/retry/input preservation; storage pressure/clear/reinstall; worker waiting/activation/multi-tab; push and no-JS route. B2G-8.5 IN PROGRESS / NOT SEALED. Session 375 details.
+
+
+### Session 376 — fixed-position PWA status stack risk (UNVERIFIED / MANUAL)
+
+Current `components/PwaSetup.tsx` positions offline, registration-error, update-ready/failure and update-active banners using hard-coded top offsets (8/64/120px) while text/control height varies with viewport and zoom. Simultaneous states may overlap or obscure page content/focus at narrow widths or 200% zoom. This is a source-derived risk hypothesis, not a confirmed rendered defect. Required: reproduce with named browser/device, trigger concurrent states, capture screenshot and keyboard-focus observations; if confirmed, refactor to responsive stack and retest exact SHA. All actual device/browser manual gates remain NOT RUN; B2G-8.5 not sealed. See Session 376 report.
