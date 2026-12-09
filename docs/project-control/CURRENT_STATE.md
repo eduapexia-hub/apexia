@@ -1,3 +1,12 @@
+## Current verified checkpoint — Senior Session 406 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 406 reviewed PSC Forest Service and engineering-family evidence.
+- F07 #11: issuer-authored PSC Advertisement 14/2018 identifies a combined West Bengal Forest Service and West Bengal Sub-ordinate Forest Service Examination 2018, with prelim/main/personality test. PSC current recommendation index and current-host personality-test schedule corroborate the 2018 cycle. WBFS and WBSFS remain distinct services; PSC is exam/recommendation body, Forests Department is service context. Detailed service rules and appointing chain remain open.
+- F07 #48: PSC Advt. 09/2022 is explicitly a Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination for West Bengal Sub-ordinate Service of Engineers. It is not proof of a Sub-Assistant Engineer cycle; no exact SAE first-party notice recovered. Do not bind or relabel SAE as JE.
+- Session 406 added four append-only columns. F07 CSV: 59 rows / 64 columns; #11 and #48 annotated, 57 not reverified; zero malformed widths; 37 exact-cycle-unbound unchanged. No canonical IDs/relations created.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md`; CSV commit `814cb4a8fddcb97462f3d26aefc5eb114ab809fc`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Next: continue remaining F07 rows with exact first-party evidence, then 380 authority-post and 145 exam-post relation reviews.
+
 ## Current verified checkpoint — Senior Session 405 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 405 reverified official PSC Audit & Accounts evidence: open recruitment 2022 Advt. 13/2022 (detailed advertisement and scheme); 2023 Advt. 18/2023 (official 2025 annual calendar); and 2024 Advt. 10/2024 (indicative advertisement dated 07-12-2024).
