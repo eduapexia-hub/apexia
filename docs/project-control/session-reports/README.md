@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 408)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md](SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md) | Sole Senior — B2G-9.1 ICDS and Miscellaneous Services cycle reconciliation | PSC detailed Advt. 8/2019 verifies ICDS Supervisor (Female only) under WCD&SW; Miscellaneous Services Advt. 11/2023 and 13/2024 confirmed as distinct cycles. F07 #25/#32 annotated; no canonical joins. |
+
 ## New report — 2026-12-09 (Session 407)
 
 | Report | Agent / task | Summary |
