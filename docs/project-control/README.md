@@ -1,5 +1,22 @@
 ## Current checkpoint — Senior Session 425 (2026-12-09)
 
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Review/disposition coverage is now 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. This is not acceptance; partial and unresolved source/title mappings remain.
+
+- Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61).
+- F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated).
+- Historical exact-cycle/notice-unbound denominator: 37/59.
+- F07 37-edge gap candidate ledger: 37 rows / 12 columns, one-to-one with all 37 unbound edges.
+- F07 canonical role proposal: 59 rows / 15 columns, one-to-one with all 59 legacy F07 edges; all PROPOSED_NOT_APPLIED. Proposals cover cycle-scoped roles, PSC aliases, co-operative authority correction, DLSA/WBSLSA contradictions, Formflix portal role, district employer splits, KPS succession, WBERC/utility separation, PSC-SAE and WBSSC/WBBPE distinctions.
+- Reviewed B2G-7.3, B2G-1 F07 and B2G-7-to-9 contract boundaries: canonical mutations require exact source, reviewed row-level diff and separate owner approval. No canonical data, roles, identities or cycle rows changed.
+- Final exact-head CI PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push run 48260610123 and PR run 48260617457.
+- See [Session 425 report](session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md).
+
+Next: complete exact cycle/source adjudication and canonical diff packet, obtain explicit owner approval before applying any change, verify seven notice PDF bodies/hashes and arrange independent review. B2G-9.0 qualified seal and B2-F G-11 deferred status remain unchanged; B2G-9.2 unreleased.
+
+---
+
+## Current checkpoint — Senior Session 425 (2026-12-09)
+
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Review coverage is now 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows. These are review/disposition coverage results, not acceptance; partial and unresolved source/title mappings remain.
 
 - Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61).
