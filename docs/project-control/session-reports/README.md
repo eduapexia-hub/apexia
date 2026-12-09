@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 390)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md](SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md) | Sole Senior — B2G-9.0 client state and persistence inventory | Mapped 12 local/session/browser-managed/remote state surfaces. Profile sync is conditional; learning/test history mostly device-local; LiveBoard uses a 60-second session snapshot. Identified a candidate TestPlayer auto-save copy vs component-state persistence discrepancy for B2G-9.2 review. No source changes. |
+
+---
+
 ## New report — 2026-12-09 (Session 389)
 
 | Report | Agent / task | Summary |
