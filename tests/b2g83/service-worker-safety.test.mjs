@@ -73,9 +73,9 @@ test("bank cache admission has no unverified network fallback after membership m
   const end = source.indexOf("async function handleFetch", start);
   assert.ok(start >= 0 && end > start);
   const handler = source.slice(start, end);
-  assert.equal((handler.match(/return fetch\\(request\\)/g) || []).length, 1,
+  assert.equal((handler.match(/return fetch\(request\)/g) || []).length, 1,
     "only credentialed requests may intentionally bypass the signed bank cache");
-  assert.match(handler, /request\\.credentials !== "omit"/);
+  assert.match(handler, /request\.credentials !== "omit"/);
   assert.match(handler, /bank_resource_membership_mismatch/);
   assert.match(handler, /bank_sampler_membership_mismatch/);
   assert.match(source, /samplerEntries\.length !== 1/);
