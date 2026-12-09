@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 420 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. All seven existing notice-vacancy links resolve by notice_key and vacancy_slug; titles, source URLs, start dates and memo references match exactly. The reused Purulia CMOH notice slug is disambiguated by distinct notice_key values. Four notice.kind/vacancy.kind differences remain flagged as taxonomy questions, not silently normalised. PDF bodies/hashes were not independently inspected. No canonical changes or vacancy-post joins.
+
+---
+
 # Current State — Apexia Jobs
 
 **As of:** 2026-12-09, Senior Session 419  
