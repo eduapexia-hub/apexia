@@ -1,3 +1,14 @@
+## Session 391 — B2G-9.0 technical gate qualifications (2026-12-09)
+
+- 9.0 inventory gate is technically complete and ready for owner acceptance. **No current blocker to inventory completion.** 9.1 remains gated pending owner disposition.
+- Qualification: exact Next static export per-path inventory is not retained in the repo; only the prior exact-CI aggregate (2,024 HTML) is recorded. The 44 app URLs are mapped to source patterns/expected export paths and exact allowlist; individual rendered/HTTP success is not claimed.
+- No 9.0 tests or runtime/browser/device/HTTP/accessibility/privacy/security checks were run. All surfaces have a Senior B2G-9.4 test owner; actual tests are downstream.
+- Follow-up findings: TestPlayer autosave wording vs component-state answers (9.2); onboarding IP city/region request and privacy disclosure (9.3); admin local PIN vs server owner gate (9.3); push subscription retention/unsubscribe/account mapping (9.3); device-local progress/preferences and delete/reset disclosures (9.3); Jobs no-JS search limitation and static freshness semantics (9.2/9.3).
+- 38 Life Engine routes are intentionally excluded from Jobs sitemap by `feeds.mjs`; `/desk` is intentionally unlinked owner shortcut; LearnJourney JSON endpoint has a mapped consumer. No confirmed orphan component.
+- Report: session-reports/SESSION-2026-12-09-391-senior-B2G9-0-complete-product-surface-traceability-inventory.md.
+
+---
+
 ## Session 390 — B2G-9.0 inventory carry-forward (2026-12-09)
 
 - **B2G-9.0 exit remains OPEN:** source entry inventory is 37 page files + one JSON route handler; 44 non-Jobs sitemap routes still need exact Next build-output reconciliation; dynamic concrete route params and all visible component consumers remain incomplete.
