@@ -2378,3 +2378,8 @@ Actual Android/browser installability and standalone lifecycle, rendered narrow/
 ## Senior Session 376 — B2G-8.5 lifecycle stacking review (2026-12-09)
 
 PR #25 remains OPEN/DRAFT/UNMERGED at head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`. Exact source/build candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run 48158453887 SUCCESS; compare confirms only docs/control/report/work-register changes since tested candidate. A fresh source review flags potential overlap/obscuration from fixed top offsets for multiple variable-height PWA status banners (8/64/120px); requires real narrow/200% zoom browser execution, not source-only conclusion. All manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 376 report.
+
+
+## Senior Session 377 — B2G-8.5 status-stack source remediation (2026-12-09)
+
+Latest app source change removes fixed 8/64/120px PWA status-notice offsets and consolidates messages in a measured ResizeObserver vertical stack; messages wrap at viewport boundaries and install pill shifts below the measured stack. Ninth source regression added; PR workflow base trigger corrected. Exact Actions run 48231321251 at SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at checkpoint, not PASS. Prior successful run 48158453887 is old-source evidence only. All real device/browser/rendered accessibility/installability/network/storage/worker/push/no-JS tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 377 report.
