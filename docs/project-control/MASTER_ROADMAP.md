@@ -1,3 +1,12 @@
+## Current execution checkpoint — Senior Session 393 (2026-12-09)
+
+- B2G-9.0 is owner-accepted SEALED WITH QUALIFICATIONS under D-B2G-031; PR #27 remains draft/unmerged as a stacked evidence branch.
+- B2G-9.1 is IN PROGRESS on PR #28. Initial public baseline confirms 268 unique authority slugs, 35 unique exam-family slugs, 348 unique post slugs; legacy relations authority_post=380, exam_post=145, exam_authority=59; public exam_cycles=0, exam_cycle_authority=0, vacancy_post=0, notice_vacancy=7.
+- Immediate priority: reconcile 59 exam-authority edges to F07 dispositions and primary-source evidence; distinguish authority identity, portal host, legal issuer, conducting body and employer. Preserve legacy compatibility relations. No inferred vacancy-post joins or authority roles.
+- No canonical changes, DB writes, schema/ID changes, external production tests, deployment, billing or Actions dispatch. B2G-9.0 qualifications remain active.
+
+---
+
 ## Current execution checkpoint — Senior Session 392 (2026-12-09)
 
 - **B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Accepted Session 391 inventory and its qualifications; see Session 392 and PR #27.
