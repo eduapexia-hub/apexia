@@ -45,3 +45,12 @@ The 7 source-ready rows are not part of D-B2G-032's approved 35 rows. They are n
 ## Exit decision
 
 **B2G-9.1 remains IN PROGRESS / NOT SEALED.** The approved 35-row additive migration is applied and validated. Seven further held rows now have source-backed candidate cycles but require a separate owner decision; 11 other cycle gaps remain evidence-open, three are contradicted without positive role, seven original vacancy PDF bodies/hashes remain unverified, residual semantic review remains, and independent review is not yet completed.
+
+
+## Exact-head CI result — Session 429 closeout
+
+- GitHub Actions push run **48267265734** and PR run **48267282430** both completed **SUCCESS** for the source-recovery/current-gap validator revision `9af5298033739fd747d5eaca9ea9bc96f89e4732` (PR merge-test commit `de8174a`).
+- Focused cycle contract PASS; B2G-1 data foundation **24 checks PASS / 6 warnings / 0 failures**; B2G-9.1 integrity PASS; Jobs build **688 pages / 732 sitemap URLs PASS**.
+- Current 37-edge denominator validated: 16 cycle-record/role edges; 3 contradicted with no positive role; 6 source-ready held edges within the 37-row set; 12 remain evidence-open. F07 #41 is an additional source-ready held edge outside the historical 37-row denominator.
+- Current branch head `a3a8bca67a2f98ef70d2424a0990273f115d6602` is two documentation-only commits beyond the tested source revision; no application/data/test changes occurred after the green run.
+- The seven held-row candidate set remains unapplied. It requires explicit owner approval, including any new Bankura and Murshidabad Judgeship authority entities.
