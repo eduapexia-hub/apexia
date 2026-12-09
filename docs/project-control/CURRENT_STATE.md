@@ -1,3 +1,11 @@
+## Current verified checkpoint — Senior Session 395 (2026-12-09)
+
+- B2G-9.0 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031); PR #27 remains open/draft/unmerged.
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 395 re-opened two first-party notices for court-family role scope: High Court Notification 6785-RG verifies a bounded Appellate/Original Side LDA recruitment and Formflix application portal; Bankura Employment Notification 01-2024 verifies a separate judgeship recruitment led by its named District Recruitment Committee.
+- F07 court edges #15–22 are now annotated with exact limited claims and remaining gaps in the Session 394 row-level CSV. The generic High Court conducting role is overbroad for composite court families; Formflix is an application portal only for the exact High Court LDA workflow, not a generic conducting authority.
+- No cycle/event IDs or public relation changes. Remaining 37 edges still need exact-cycle/notice evidence; no inference from family labels or portal similarity. See docs/project-control/session-reports/SESSION-2026-12-09-395-senior-B2G9-1-court-authority-and-portal-scope-evidence-review.md.
+- No tests, Actions, DB operations, deployment, billing, merge or PR closure. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Current verified checkpoint — Senior Session 394 (2026-12-09)
 
 - B2G-9.0 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).
