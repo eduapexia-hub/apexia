@@ -1,3 +1,7 @@
+## Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
+
+- [Session 440 report](SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md): corrected false TestPlayer answer auto-save disclosure and onboarding completeness/email-alert delivery overclaims; added 7 source assertions and package command. IP-derived city/region collection escalated to 9.3 privacy/security. Script/build/runtime not executed; B2G-9.2 IN PROGRESS / NOT SEALED.
+
 ## New report — 2026-12-10 (Session 438)
 
 | Report | Agent / task | Summary |
