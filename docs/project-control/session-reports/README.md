@@ -1,3 +1,9 @@
+## Cross-stream report — Session 436 (B2G-8.3, PR #29 branch)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md` | Sole Senior — B2G-8.3 offline-cache implementation | Located on branch `senior/b2g8-relay-recovery-2026-12-09` (PR #29 OPEN/DRAFT). D-B2G-033 owner authorization; automated push/PR CI pass; 17 offline integration and 7 worker safety tests; 8.4/8.5 inherited regression suites pass. Production/device/storage/lifecycle gates remain open; not sealed. |
+
 ## New report — 2026-12-09 (Session 437)
 
 | Report | Agent / task | Summary |
