@@ -1,3 +1,18 @@
+## Senior Session 437 — WBMSC source recovery and F07 disposition
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-437-senior-B2G9-1-WBMSC-primary-source-recovery-and-disposition.md`.
+- Source capture: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv` (16 rows / 27 columns).
+- Owner decision packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`.
+- New current disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv` (37 rows; 16 cycle-bound, 10 evidence-open, 8 source-ready held, 3 contradicted).
+- WBMSC Advertisement 12/2025 exact application-portal PDF: https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf. Issuer text identifies AE Civil, SAE Civil and Draftsman under Changrabandha Development Authority; application 03-12-2025 to 24-12-2025; SAE Civil written MCQ 200 + Personality Test 40.
+- WBMSC Advertisement 02/2026 exact application-portal PDF: https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf. Issuer text identifies Computer Assistant under 13 Development Authorities, one vacancy each; application 16-03-2026 to 17-04-2026; method/syllabus to be notified later.
+- UDMA first-party Development Authority Information page: https://udma.wb.gov.in/Main/development_authorites ; UDMA EODB LUDCP authority list: https://udma.wb.gov.in/page/eodbcms/eodb_ludcp . These list the canonical Development Authorities and confirm the alternate first-party spellings for Changra Bandha/Changrabandha, Tarkeshwar/Tarakeswar and Gazoldoba/Gazaldoba.
+- All 13 named requiring bodies map to existing authority records (10 exact, 3 spelling-variant candidates). No new authority entities or alias records were added.
+- Custody qualification: PDF text was retrieved through exact portal URLs, but raw bytes were not retained locally; SHA-256 and Git blob fields remain blank. No binary-custody claim.
+- Exact-head validator/CI is pending after the Session 437 validator update. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 434 — Bankura DCPU original notices and panel attachments
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md`.
