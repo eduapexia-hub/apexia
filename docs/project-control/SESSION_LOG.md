@@ -1,3 +1,13 @@
+## Senior Session 444 — B2G-9.3 push-delivery truthfulness remediation (2026-12-10)
+
+- Continued from Session 443. Reconfirmed concrete F9.3-005 mismatch between PushSetup alert promises and disabled Edge Function delivery; narrow B2G-9.2 reopen is within Session 443's recorded qualification.
+- Updated `components/PushSetup.tsx`: truthful subscription-registration-only copy, explicit disabled delivery disclosure, neutral register action and accurate success state.
+- Added five assertions to `scripts/assert-b2g92-truthfulness.mjs`; existing package command already runs it. Assertions authored, not executed.
+- Commits: `746e4b7c0f9cdfbca0d07262703480bf2e397fee`, `f12a618919a36812abccde9c6d32c74ef5ac4c39`; report 444 and archive index committed.
+- No Node/TS/build/browser/device/accessibility/live push/Actions. No DB/schema/auth/RLS/Edge Function/secrets/production/deployment/merge/PR close.
+- Next: inventory profile/local data, export/delete and push subscription lifecycle; prepare owner-safe choices for IP location and Admin PIN; exact-candidate tests and manual accessibility/responsive validation. 9.3 remains open.
+
+---
 ## Senior Session 443 — B2G-9.3 source audit (2026-12-10)
 
 - Recovered Library ApexjobmasterGPT.md, Session 442 and B2G-9.3 blueprint; confirmed PR #30 open/draft/unmerged, current head at start b259c5e5f6a2ba1d78162504561f534370268219, branch/base.
