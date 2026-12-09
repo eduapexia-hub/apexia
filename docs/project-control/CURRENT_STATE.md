@@ -1,3 +1,18 @@
+## Senior Session 381 — B2G-8.6 performance/integrity/regression kickoff (2026-12-09)
+
+- Started B2G-8.6 on isolated branch `senior/b2g86-performance-regression-2026-12-09`, based on B2G-8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; draft PR #26 targets the 8.5 branch. PR #25 remains open/draft/unmerged.
+- Initial candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; exact push Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) was IN PROGRESS at checkpoint (locked install PASS; TypeScript running).
+- Added `scripts/b2g86-static-artifact-audit.mjs` and `npm run audit:b2g86-static`: exact static-export HTML/JS/CSS raw/gzip/Brotli, per-route local JS/CSS references, SHA-256 and missing-reference detection. It expressly does not claim browser performance or Core Web Vitals.
+- Added `b2g86-performance.yml` exact-SHA workflow: locked install, TypeScript, full build/repository assertions, post-build route/bank integrity, bundle bound, static artifact audit, and B2G-8.3/8.4/8.5 regression suites.
+- Added service-worker regression proving activation fails closed if deletion of the exact legacy cache rejects. Current `public/sw.js` remains network-only with no fetch handler or Cache Storage content reads/writes.
+- Performance evidence issue: `docs/PERF_BASELINE.json` and `docs/m2b/PERF_M2B_LOCAL.json` are measured 2026-11-20. `assert-perf.mjs` consumes committed measurements, not the current build; its current candidate mapping assigns an empty third-party list rather than measuring network requests. It is not fresh browser-performance evidence. `check:bundle` and `check:routes` existed but were not part of the package build sequence; new workflow runs them after build.
+- 8.3 historical inventory: 762 public files / 22,218,709 Git blob bytes; not HTTP transfer, decoded-memory or device-quota measurements. No path allowlist is admitted; large blueprint remains excluded. Current worker and manifest blob identities match the previously inventoried values.
+- B2G-8.5 manual/device/browser/assistive-tech/network/storage/worker/push/no-JS qualifications remain NOT RUN and carry forward. No Cache Storage enablement, production/deployment/DB/schema/RLS/auth/secrets/billing action.
+- **Next:** poll run 48234137643 to terminal result, inspect every step and static-audit output; correct defects without weakening gates. Then refresh performance measurements only with reproducible zero-cost browser tooling if available; otherwise retain Core Web Vitals as NOT RUN and report exact static metrics only.
+- Report: `session-reports/SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md`.
+
+---
+
 ## Senior Session 380 — B2G-8.5 qualified seal; B2G-8.6 next (2026-12-09)
 
 - Owner expressly directed closure of B2G-8.5 and progression to 8.6. Recorded D-B2G-029: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; this does not convert unrun manual checks into passes.
