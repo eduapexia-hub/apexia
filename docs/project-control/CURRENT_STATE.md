@@ -1,3 +1,12 @@
+## Current verified checkpoint — Senior Session 408 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED). Session 408 reverified PSC ICDS Supervisor and Miscellaneous Services cycle evidence.
+- F07 #25: PSC detailed Advertisement 8/2019 confirms direct recruitment to ICDS Supervisor (Female only) under Women & Child Development and Social Welfare Department; PSC conducts preliminary, written and viva-voce stages. 2,954 vacancies stated. Earlier official final-result/residual-panel evidence is retained. Family-level edge remains unbound to a canonical cycle.
+- F07 #32: PSC detailed Miscellaneous Services Recruitment Examination 2023 Advt. 11/2023 and 2024 Advt. 13/2024 establish distinct annual cycles, both spanning multiple post families/departments. PSC is conducting body, not universal employer. Keep cycle and post/employer distinctions.
+- Session 408 appended four evidence columns to the 59-row F07 ledger; #25/#32 annotated, other 57 explicitly not reverified; exact-cycle-unbound count remains 37; no canonical IDs/relations created.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md`.
+- No application/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Next: continue remaining F07 evidence gaps (including High Court identity/portal distinctions), then 380 authority-post and 145 exam-post relation reviews.
+
 ## Current verified checkpoint — Senior Session 407 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 407 reverified PSC Fire Operator Advertisement 15/2018.
