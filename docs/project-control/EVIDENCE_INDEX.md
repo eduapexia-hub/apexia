@@ -1,3 +1,9 @@
+## Session 383 — static audit accounting qualification
+
+- Audit source finding: per-route combined totals double-count inline JS because it is already included in HTML and is added again to JS. Combined per-route figures are provisional pending a code correction and fixture regression after current run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific double count.
+
+---
+
 ## Session 383 — B2G-8.6 route and policy review (2026-12-09)
 
 - **Exact candidate/CI:** `517d005d00f5dacc8e47de481e8becddf1b9fe97`; [run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) still IN_PROGRESS. Steps 1–8 PASS; static audit IN_PROGRESS; steps 10–13 PENDING. No terminal output or metrics.
