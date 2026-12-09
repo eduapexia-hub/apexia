@@ -74,7 +74,7 @@ export default function TestPlayer({ test }: { test: MockTest }) {
           <li>Timer starts now when you tap Start. Test submits itself at 0:00.</li>
           <li>Use the palette to jump to any question. Mark-for-Review if unsure.</li>
           <li>Every correct answer: <strong>+{test.marksPerQ}</strong>. Every wrong answer: <strong>−{test.negative}</strong>. Skipped: 0.</li>
-          <li>Your answers auto-save as you tap. Do not refresh during the test.</li>
+          <li>Answers are held in this test session only. Use “Save & Next” or “Mark for Review & Next” before moving on to record your current choice. They are not saved to device storage; refreshing or leaving the test can lose unfinished answers.</li>
         </ul>
       </div>
       <button onClick={() => { setStarted(true); startRef.current = Date.now(); }} className="btn-gold mt-6 w-full !text-lg">▶ Start Test Now</button>
