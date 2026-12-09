@@ -1957,3 +1957,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-427-senior-B2G9-1-owner-approved-35-row-disposition-and-compatibility-review.md](SESSION-2026-12-09-427-senior-B2G9-1-owner-approved-35-row-disposition-and-compatibility-review.md) | Sole Senior — B2G-9.1 owner-approved 35-row disposition and compatibility review | Records D-B2G-032 approval for exactly 35 ready F07 rows; creates a 35-row implementation disposition; rechecks additive cycle contract and consumers; preserves legacy relation parity; isolates source mismatches for Food SI, Misc Services, Power OE, Forest, historical WBSSC, Fire Operator and MVI. No canonical JSON changed; B2G-9.1 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 428)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md](SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md) | Sole Senior — B2G-9.1 additive cycle-authority migration and exact CI | Applies 27 stable cycle records, 27 cycle-role edges and two alias crosswalks under D-B2G-032; preserves all 59 legacy edges and 35 exam membership values; 20 verified / 7 review_required; 16/37 historical cycle gaps now have records and 21 remain open. Exact run 48265571977 PASS: contract, 24-check B2G-1 validator (6 warnings), B2G-9.1 integrity and 688-page build / 732 sitemap URLs. Latest follow-up gap assertion awaits exact-head CI; B2G-9.1 not sealed. |
