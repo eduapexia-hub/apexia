@@ -4,7 +4,7 @@
 **Workstream:** M5 → B2 → B2G-9 → B2G-9.1  
 **Branch:** `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 **Starting SHA:** `a8a6935a8abc4ef8926351d054d75dbe749356e4`  
-**Ending SHA:** `b02f4f92b680cfa1642e7fe5f7e153cd742131be` (PR #28 current head; later descendants after tested code candidate are project-control/report-only).  
+**Ending SHA:** this final Session 437 report commit; the exact hash is the current PR #28 head in GitHub metadata. All descendants after tested code candidate `7863a83c7b58534da9ce717670a6834883187c72` are project-control/report-only.  
 **PR:** #28 — OPEN / DRAFT / UNMERGED.
 
 ## Objective
