@@ -1,3 +1,14 @@
+## Senior Session 421 — semantic reconciliation exceptions (2026-12-09)
+
+- **Legacy relation semantics remain partially unverified:** 525 rows now have triage dispositions, but the 95 exam-post lexical matches and many authority-post associations lack exact per-cycle source evidence. Do not treat the inventory as acceptance.
+- **Alias duplication:** 46 PSC legacy-host pairs and 7 WBSSC old-host pairs duplicate current-host identities. Preserve legacy evidence; no canonical alias/edge mutation approved.
+- **High-confidence relation contradictions:** 12 DLSA/WBSLSA-to-Panchayat edges (P&RD identifies DLSCs), two WBERC-to-utility edges (utility employers are WBSETCL/WBSEDCL), eight non-Group-D WBGDRB edges and two WBSSC post-family edges. Record remediation proposals; do not delete/replace without approved canonical change.
+- **Role/portal ambiguity:** Formflix and WBPRMS are application portals for bounded workflows, not generic employers or exam-conducting bodies. PSC/PRB/WBMSC/WEBCSC/WBCSC/HRB links require exact cycle and role scope.
+- **F07 exact-cycle gap:** 37 of 59 exam-authority edges remain unbound to exact cycle/notice. The 525-edge inventory does not reduce this denominator.
+- **Source-level gap:** PDF body/hash verification remains outstanding for the seven notice-vacancy records.
+
+---
+
 ## Session 420 — B2G-9.1 notice-vacancy lineage qualifications
 
 - **PDF-level evidence not complete:** all seven official Bankura/Purulia district notice pages were located and their listed titles/memo/date windows align with committed source URLs. The direct CDN PDF opens failed in this retrieval session; no document-body review or SHA-256 capture was completed. Preserve this qualification.
