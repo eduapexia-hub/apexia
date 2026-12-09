@@ -788,3 +788,11 @@ B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/action
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Owner-approved IP-derived city/region collection removal is source-complete; optional user-selected district retained. Exact-source meta-check 20/20 PASS; repository Node/TS/build/Actions/runtime/manual checks NOT RUN.
 - No historical profile values/schema columns deleted or inspected; no DB/schema/auth/RLS/production/deployment/billing/merge action. F9.3-002..007 remain open or unverified. PR #30 OPEN/DRAFT/UNMERGED.
 - Report: `session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
+
+
+## Current project checkpoint — Senior Session 447 (2026-12-10)
+
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Admin PIN copy corrected to local convenience lock; current-browser push unsubscribe/re-register UX source implemented; privacy policy corrected to match inspected data flows and disclose absent data-rights/export/delete workflows.
+- Exact-source meta-check 39/39 PASS (37 guard assertions + two harness/command checks); repository Node/TS/build/Actions/browser/device/live checks NOT RUN. No DB/schema/auth/RLS/Edge Function/retention/production/deployment/billing/merge change.
+- F9.3-003 retention/account-wide cleanup and F9.3-004 operational data-rights process remain open; manual/deployed gates remain unverified. PR #30 OPEN/DRAFT/UNMERGED.
+- Report: `session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
