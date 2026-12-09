@@ -1,3 +1,25 @@
+## Senior Session 385 — B2G-8.6 exact-CI acceptance disposition (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact build and TypeScript | PASS | Run 48237461428, exact candidate 7b0470b. |
+| Route/question-bank integrity | PASS | Exact build export; existing 13 named smoke paths plus bank manifest/shard checks. |
+| Bundle/practice HTML | PASS WITH WARNING | Admin chunk WARN at 1,867 KB; practice HTML 22,776 bytes. |
+| Audit accounting/missing-reference fixtures | PASS | 2/2; inline JS not double-counted, missing refs fail. |
+| Static artifact audit | PASS | 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs; full generated HTML inventory emitted. |
+| B2G-8.3 SW/cache safety | PASS | 6/6. |
+| B2G-8.4 network UX | PASS | 28/28. |
+| B2G-8.4 AdminEditors safety | PASS | 16/16. |
+| B2G-8.5 installability/accessibility source | PASS | 10/10. |
+| Fresh browser CWV/LCP/CLS/HTTP/third-party | NOT RUN | Historical baseline 2026-11-20; static export metrics are not browser/network measurements. |
+| No-JS browser execution | NOT RUN | Full generated HTML inventory does not prove no-JS runtime usability. |
+| B2G-8.5 manual/device/assistive-tech/network/storage/worker/push checks | NOT RUN — CARRIED | Remain outstanding under D-B2G-029. |
+| Offline content cache completeness | NOT APPLICABLE | Current service worker is network-only; no Cache Storage content reads/writes. |
+
+**Disposition: B2G-8.6 automated technical gates COMPLETE / PASS WITH QUALIFICATIONS; READY FOR OWNER ACCEPTANCE; NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Session 384 — exact rerun after stale test fix
 
 | Gate | Status | Evidence / qualification |
