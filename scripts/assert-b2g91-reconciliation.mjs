@@ -178,6 +178,23 @@ const aliasBySlug = new Map(relations.authority_aliases.map((x) => [x.alias_slug
 assert(aliasBySlug.get("wbpsc-gov-in")?.canonical_authority_slug === "psc-wb-gov-in" && aliasBySlug.get("wbpsc-gov-in")?.verification_status === "verified", "PSC legacy domain alias crosswalk missing");
 assert(aliasBySlug.get("old-westbengalssc-com")?.canonical_authority_slug === "westbengalssc-com" && aliasBySlug.get("old-westbengalssc-com")?.verification_status === "review_required", "WBSSC legacy host must remain review_required");
 assert(relations.exam_cycle_authority.every((x) => !aliasBySlug.has(x.authority_slug)), "legacy aliases must not become active cycle-role endpoints");
+const currentCycleGapDisposition = csv("docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv");
+assert(currentCycleGapDisposition.records.length === 37 && currentCycleGapDisposition.headers.length === 12, "current cycle-gap disposition must be 37 rows / 12 columns");
+assert(unique(currentCycleGapDisposition.records.map((x) => x.ledger_edge_no)), "current cycle-gap disposition edge numbers must be unique");
+const historicalGapByEdge = new Map(cycleGapCandidates.records.map((x) => [x.ledger_edge_no, x]));
+for (const row of currentCycleGapDisposition.records) {
+  const historical = historicalGapByEdge.get(row.ledger_edge_no);
+  assert(historical && row.historical_binding_status === historical.historical_binding_status, `current cycle-gap row is not grounded in historical edge ${row.ledger_edge_no}`);
+  const expectedRoles = cycleManifest.records.filter((x) => x.f07_edge_no === row.ledger_edge_no);
+  const ids = row.cycle_ids ? row.cycle_ids.split(" ; ") : [];
+  assert(ids.length === expectedRoles.length && ids.every((id) => expectedRoles.some((x) => x.cycle_id === id)), `current cycle-gap cycle IDs mismatch at edge ${row.ledger_edge_no}`);
+  assert(Number(row.cycle_role_edge_count) === expectedRoles.length, `current cycle-gap role count mismatch at edge ${row.ledger_edge_no}`);
+  assert(Number(row.verified_cycle_role_count) === expectedRoles.filter((x) => x.verification_status === "verified").length, `verified role count mismatch at edge ${row.ledger_edge_no}`);
+  assert(Number(row.review_required_role_count) === expectedRoles.filter((x) => x.verification_status === "review_required").length, `review-required role count mismatch at edge ${row.ledger_edge_no}`);
+  assert(row.session428_current_status === (expectedRoles.length ? (expectedRoles.some((x) => x.verification_status === "review_required") ? "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED" : "CYCLE_ROLE_ADDED_VERIFIED") : "UNBOUND_REMAINS_OPEN"), `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
+}
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status !== "UNBOUND_REMAINS_OPEN").length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 21, "21 historical cycle gaps should remain open");
 
 const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
 assert(candidates.records.length === 525 && candidates.headers.length === 12, "remediation candidate register must be 525 rows / 12 columns");
@@ -249,5 +266,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 27, exam_cycle_authority: 27, authority_aliases: 2, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps now have cycle records; 21 remain open", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
