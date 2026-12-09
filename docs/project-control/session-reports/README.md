@@ -1841,3 +1841,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md](SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md) | Sole Senior — B2G-9.1 court recruitment authority and portal boundaries | Reopens official High Court LDA and PA/Stenographer notices plus City Civil Court Stenographer/Group-D notices. Distinguishes High Court establishment recruitment from City Civil Court Judgeship recruitment and Formflix from the City Civil Court application portal. Appends evidence to F07 rows #15–22; no canonical cycle/identity/relation changes. |
+
+## New report — 2026-12-09 (Session 410)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md](SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md) | Sole Senior — B2G-9.1 Warder recruitment cycle reconciliation | Reopens WBPRB's 2019 and 2023 Warder/Female Warder evidence; distinguishes cycles and WBPRB selection role from Correctional Administration employer context. Annotates F07 edge #27; appointing authority remains unresolved; no canonical cycle ID created. |
