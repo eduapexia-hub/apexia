@@ -3338,3 +3338,15 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - B2G-9.1 **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**. Exact CI runs 48378119192 / 48378135847 PASS at e19c0f777930ad6470105f1122e00e99262147f9. 27 cycles/27 roles/2 aliases; 20 verified/7 review_required; legacy 59/35 parity preserved; 37 F07 gap ledger 16/9/9/3, #41 outside denominator; seven PDF body/hash gaps and residual semantic qualifications remain.
 - Next: B2G-9.2 truthfulness audit. B2G-8.3 remains separately not sealed with release-wide atomicity/quota/read-back/device/storage/trust gates open. B2-F G-11 deferred; M5 not accepted; M6 ineligible; PRs unmerged.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md`.
+
+
+
+## Senior Session 446 — owner-approved IP-derived location removal (2026-12-10)
+
+- Owner approved removing IPAPI city/region lookup and the `signup_city` / `signup_region` onboarding writes while retaining optional user-selected district.
+- Removed IPAPI fetch/timeout and both profile fields from `components/OnboardingWizard.tsx`; preserved `district: district || null`.
+- Added three source assertions to `scripts/assert-b2g92-truthfulness.mjs`; console count updated to 20; package command remains registered.
+- Exact-branch fetched-source meta-check: 20/20 PASS; package command registration confirmed. This did not execute the repository Node script.
+- Historical DB values/columns untouched and uninspected; no SQL/schema/auth/RLS/production/deployment changes. Node/TS/build/Actions/browser/device/live DB checks NOT RUN.
+- F9.3-001 source-remediated with historical/deployed qualifications. F9.3-002..004 and manual/runtime gates remain open; B2G-9.3 not sealed. PR #30 remains draft/unmerged.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
