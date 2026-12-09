@@ -1,3 +1,12 @@
+## Senior Session 397 — B2G-9.1 PSC exam-family cycle evidence review (2026-12-09)
+
+- Reopened official PSC primary notices for eight edges. Candidate cycles: AAS 12/2021; Clerkship 12/2024; Fire Operator 15/2018; ICDS Supervisor 08/2019; Judicial Service 9/2024; Miscellaneous Services 13/2024; MVI Non-Technical 17/2024 and Technical 18/2024; WBCS 08/2024.
+- Confirmed PSC's role is cycle-specific; employer/department and appointment functions remain distinct. Fire Operator and ICDS notices establish PSC administration/recommendation involvement but do not alone prove a universal exam-conductor role.
+- Appended four Session 397 evidence columns to the 59-edge CSV for rows #1, #3, #7, #25, #28, #32, #38 and #55. No canonical cycle IDs or public relation changes.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-397-senior-B2G9-1-PSC-exam-family-cycle-evidence-review.md. No tests/Actions/DB/runtime/deployment/billing/merge; B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 396 — B2G-9.1 PSC alias and Panchayat DLSC framework review (2026-12-09)
 
 - Reopened PSC Important Announcement 122/2024: Commission states official migration to psc.wb.gov.in and that wbpsc.gov.in no longer exists. Web ref: turn189929view0.
