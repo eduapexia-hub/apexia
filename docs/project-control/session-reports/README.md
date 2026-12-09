@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 404)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md](SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md) | Sole Senior — B2G-9.1 PSC Clerkship cycle separation | Verified distinct PSC Clerkship Examination 2024 Advt. 12/2024 index entry and Clerkship 2023 Advt. 13/2023 detailed advertisement. Edge #3 annotated; broad family remains unbound; no canonical joins. |
+
 ## New report — 2026-12-09 (Session 403)
 
 | Report | Agent / task | Summary |
