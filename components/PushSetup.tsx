@@ -28,6 +28,7 @@ export default function PushSetup() {
   const [manageOpen, setManageOpen] = useState(false);
   const [removeBusy, setRemoveBusy] = useState(false);
   const [manageStatus, setManageStatus] = useState("");
+  const [subscriptionRemoved, setSubscriptionRemoved] = useState(false);
   const heartbeatRef = useRef(false);
   const enableRef = useRef(false);
   const removeRef = useRef(false);
@@ -99,6 +100,7 @@ export default function PushSetup() {
       await postPush({ mode: "unsubscribe", endpoint: sub.endpoint, subscription: sub.toJSON() });
       const browserRemoved = await sub.unsubscribe();
       setManageAvailable(false);
+      setSubscriptionRemoved(true);
       setManageStatus(browserRemoved
         ? "This browser's push subscription has been removed from Apexia and this browser."
         : "Apexia's registry entry was removed. The browser reports that the subscription was already inactive.");
@@ -115,6 +117,7 @@ export default function PushSetup() {
     enableRef.current = true;
     setBusy(true);
     setStatus("");
+    setManageStatus("");
     try {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
         setStatus("Push alerts are not supported by this browser.");
@@ -139,6 +142,7 @@ export default function PushSetup() {
       const journeys = targets.length ? targets : getFollows();
       await postPush({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys });
       setManageAvailable(true);
+      setSubscriptionRemoved(false);
       setDone(true);
       setStatus("");
       setTimeout(() => setShow(false), 4000);
@@ -173,7 +177,11 @@ export default function PushSetup() {
           <p className="mt-1 text-sm">This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser's subscription at any time.</p>
           {manageStatus && <p className="mt-3 text-sm font-semibold" role="status" aria-live="polite">{manageStatus}</p>}
           <div className="mt-3 flex gap-2">
-            <button type="button" onClick={removeSubscription} disabled={removeBusy || !manageAvailable} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{removeBusy ? "Removing…" : "Remove browser"}</button>
+            {manageAvailable ? (
+              <button type="button" onClick={removeSubscription} disabled={removeBusy} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{removeBusy ? "Removing…" : "Remove browser"}</button>
+            ) : subscriptionRemoved ? (
+              <button type="button" onClick={enable} disabled={busy} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{busy ? "Registering…" : "Register again"}</button>
+            ) : null}
             <button type="button" onClick={() => setManageOpen(false)} className="btn-cream min-h-[44px] !px-3 !text-sm">Close</button>
           </div>
         </div>
