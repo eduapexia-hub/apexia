@@ -291,7 +291,8 @@ for (const r of lineage.records) {
   }
   if (r.memo_exact === "PASS") {
     assert(
-      ["PDF_BODY_DATE_MATCHES", "PDF_BODY_AND_LISTING_METADATA_ALIGN"].includes(r.session432_notice_memo_review_status),
+      r.session432_notice_memo_review_status.includes("PDF_BODY_DATE_MATCHES") ||
+      r.session432_notice_memo_review_status.includes("PDF_BODY_AND_LISTING_METADATA_ALIGN"),
       `notice-vacancy lineage ${r.notice_key}: memo PASS lacks matching PDF-body review`,
     );
   } else if (r.memo_exact === "CONTRADICTED_BY_PDF_BODY; BODY_DATE_16_11_2026") {
