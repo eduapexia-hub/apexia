@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 398 (2026-12-09)
+
+- Reverified official WBERC section 86 functions and WBSETCL REC/2026/04 / WBSEDCL MPP/2025/04 notices. WBERC is a regulator, not the employer/recruiter for the cited utility cycles. WBSETCL's 2026 notice includes Office Executive; WBSEDCL's 2025 notice does not. Keep power-je/power-oe split by employer/cycle; no canonical changes.
+- Reverified official Co-operative Societies Rules 2011, Rules 104A–106 and Appendix. Cooperative recruitment route depends on society/employer, CCE status, Commission-reportability, committee and post group; MSCWB contradicted but WEBCSC is not universal.
+- Session 398 row-level annotations added for F07 edges #5, #40, #42 and #43. See report. Next: Primary TET/WBBPE and WBHRB domain evidence.
+
 ## Current execution checkpoint — Senior Session 397 (2026-12-09)
 
 - PSC cycle evidence triage reviewed eight unbound edges using first-party notices and official PSC scheme/result pages: #1, #3, #7, #25, #28, #32, #38 and #55.
