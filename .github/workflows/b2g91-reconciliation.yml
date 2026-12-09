@@ -13,6 +13,9 @@ on:
       - "docs/b2g/B2G-9.1_*.csv"
       - "docs/project-control/**"
       - "scripts/assert-b2g91-reconciliation.mjs"
+      - "app/jobs/_tests/**"
+      - "app/jobs/_gen/**"
+      - "docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md"
       - ".github/workflows/b2g91-reconciliation.yml"
   pull_request:
     branches:
@@ -46,5 +49,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Validate source snapshot and reconciliation artifacts
+      - name: Run focused exam cycle-authority contract regression
+        run: node app/jobs/_tests/assert-b2g1-exam-cycle-contract.mjs
+      - name: Run full B2G-1 data-foundation validator
+        run: node app/jobs/_tests/assert-b2g1-data-foundation.mjs
+      - name: Validate B2G-9.1 source snapshot, legacy parity and approved cycle manifest
         run: node scripts/assert-b2g91-reconciliation.mjs
+      - name: Build Jobs static pages and feeds
+        run: node app/jobs/_gen/build.mjs
