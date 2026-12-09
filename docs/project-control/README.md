@@ -1,3 +1,12 @@
+## Current project checkpoint — Senior Session 445 (2026-12-10)
+
+- **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 445 mapped account/local data, IPAPI location, Admin PIN, push subscription lifecycle and policy export/delete claims. See `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md` and [Session 445 report](session-reports/SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md).
+- **B2G-9.2:** narrowly reopened for F9.3-005 only; D-B2G-035 qualified seal otherwise preserved. Session 444 copy correction/source assertions remain unexecuted by repository Node runtime.
+- **B2G-8:** PR #29 remains OPEN/DRAFT/UNMERGED. B2G-8.3 remains IN PROGRESS / NOT SEALED; 8.4–8.6 owner-sealed with qualifications.
+- **B2-F G-11:** DEFERRED. **M5:** NOT ACCEPTED. **M6:** CLOSED / NOT ELIGIBLE.
+- No source/DB/auth/RLS/production/Actions/deployment/billing/merge changes in Session 445.
+
+---
 ## Current checkpoint — Senior Session 443 (2026-12-10)
 
 **B2G-9.2 owner-approved sealed with qualifications; B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 443 read-only source audit documented P1 privacy/security/truthfulness issues (IPAPI location disclosure/retention, plaintext local Admin PIN, push subscription lifecycle/retention, privacy policy sync/export/delete claims, push UI vs disabled delivery) and P2 responsive/accessibility/deployed-config validation gaps. No app/runtime/live DB changes. See Session 443 report, BLOCKERS, ACCEPTANCE_GATES and CURRENT_STATE. Next: bounded remediation, owner-safe privacy/security proposals, correct confirmed copy, exact-candidate and manual accessibility/responsive validation.
