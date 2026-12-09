@@ -11,7 +11,7 @@ test("install prompt is constrained to the viewport and wraps its content", () =
   assert.match(pwa, /flexWrap: "wrap"/);
   assert.match(pwa, /whiteSpace: "normal"/);
   assert.match(pwa, /overflowWrap: "anywhere"/);
-  assert.ok(pwa.includes('height: "max-content", maxHeight: hasStatusNotice ? `max(0px, calc(100vh - ${statusStackHeight}px - max(8px, env(safe-area-inset-top, 0px)) - env(safe-area-inset-bottom, 0px) - 28px))` : "calc(100vh - 24px)", overflowY: "auto"'));
+  assert.ok(pwa.includes('height: "max-content", maxHeight: hasStatusNotice ? `max(0px, calc(100vh - ${statusStackHeight}px - max(8px, env(safe-area-inset-top, 0px)) - env(safe-area-inset-bottom, 0px) - 28px))` : `calc(100vh - env(safe-area-inset-bottom, 0px) - 24px)`, overflowY: "auto"'));
   assert.doesNotMatch(pwa, /fontSize: 13, fontWeight: 800, whiteSpace: "nowrap"/);
 });
 
