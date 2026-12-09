@@ -1381,3 +1381,8 @@ B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 447 corrected A
 ## Session 449 — B2G-9.3 data-rights operational readiness
 
 Owner supplied a proposed privacy/data-rights inbox and confirmed primary monitoring: `edu.apexia@gmail.com`. This is not yet an operational public channel. Required gates: mailbox access/delivery test; backup-monitor decision; owner-approved response targets/escalation; secure intake/case process; identity verification; complete data map; export/deletion fulfilment and failure tests. Keep privacy-policy disclosure unchanged until gates pass. Push retention Option A remains recommended but not explicitly approved; no automatic pruning or guessed period.
+
+
+## Session 450 — B2G-9.3 retention evidence refinement
+
+The 24-hour cleanup found in the R-018 `consume_push_rate_limit` migration applies only to rate-limit bucket rows and the migration is explicitly VALIDATION PROJECT ONLY. It must not be generalized to push-subscription/push-log retention or treated as production deployment. Keep retention policy undecided; no auto-pruning. Finish full repository and separately authorized deployed-state writer/deleter inventory before proposing implementation. Owner contact operational-readiness gates remain open.
