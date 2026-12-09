@@ -1,3 +1,16 @@
+## Senior Session 415 — B2G-9.1 WBPRB Excise and police service cycle separation (2026-12-09)
+
+- Starting PR HEAD after Session 414: 84fea55dd61ea4250f90c9cd604f873945e9bd4c; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reverified WBPRB's official mandate: Constable/SI recruitment in WBP, Constable/Lady Constable, SI/Sub-Inspectress and Sergeant recruitment in Kolkata Police, and recruitment for uniformed services including Excise.
+- Verified exact Excise Constable (including Lady Excise Constable) 2019 drive under Subordinate Excise Service / Finance Department; WBPRB is recruitment/selection board, not the service employer.
+- Separated current official drives: WBP Constables 2024; WBP SI (UB/AB) 2024; Kolkata Police Constables/Lady Constables 2024; Kolkata Police SI/Sub-Inspectress/Sergeant 2023.
+- F07 #6/#44/#45 annotated. The latter two remain umbrella family rows spanning distinct service/year drives; no canonical cycle IDs or relation changes.
+- Ledger: 59 rows / 100 columns; Session 415 appended four columns; only #6/#44/#45 reverified; 56 not reverified in this session. Ledger commit 8affd5983f5fe5261955008869b7ed87994581f4.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md`; report commit 962f01d28b5fff849b323468aeb5052b1dfc8666.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 414 — B2G-9.1 WBMSC 2026 advertisement and employer boundary (2026-12-09)
 
 - Starting PR HEAD after Session 413: d31fe8725a5af9030fbab6ccc30a6cbb4c1ac8f7; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
