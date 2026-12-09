@@ -1,3 +1,10 @@
+## Current verified checkpoint — Senior Session 398 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 398 reverified official power-utility and cooperative statutory sources for F07 edges #5, #40, #42 and #43.
+- WBERC's section 86 role is regulatory, not utility-company recruitment; WBSETCL REC/2026/04 directly recruits Office Executives and JE Electrical, while WBSEDCL MPP/2025/04 covers Assistant Managers and JE Electrical but not Office Executive. Existing power family rows must split by company and exact cycle.
+- Co-operative Societies Rules 2011 confirm multiple recruitment routes; MSCWB remains unsupported, but WEBCSC is not a universal replacement. Exact employer/post/CCE/reportability remain unknown.
+- Session 398 CSV annotations and report: docs/project-control/session-reports/SESSION-2026-12-09-398-senior-B2G9-1-power-utility-and-cooperative-authority-recheck.md. No canonical edge/cycle/authority mutation; no tests, Actions, DB operations, deployment, billing, merge or PR closure.
+
 ## Current verified checkpoint — Senior Session 397 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 397 reopened first-party PSC notices for eight F07 edges: Audit & Accounts (#1), Clerkship (#3), Fire Operator (#7), ICDS Supervisor (#25), Judicial Service (#28), Miscellaneous Services (#32), MVI (#38), and WBCS (#55).
