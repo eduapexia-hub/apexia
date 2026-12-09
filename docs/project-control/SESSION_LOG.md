@@ -1,3 +1,16 @@
+## Senior Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
+
+- Bootstrap: read ApexJobMasterGPT.md v2.0, current project-control records, latest Session 447 report and B2G-9.3 account-data inventory; verified canonical private repo and PR #30.
+- Starting branch `senior/b2g92-truthfulness-audit-2026-12-10`; starting HEAD `58b061bf34a73c2030801bb02c755a6bf44b24a9`; PR #30 OPEN/DRAFT/UNMERGED; base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Re-fetched push migration, push-lifeline Edge Function, PushSetup, Contact route and privacy policy. Confirmed source-level model: endpoint/key/target/timestamp registry without user ownership in inspected migration; endpoint+key-matched unsubscribe; no age-pruning path in inspected function/migration; push delivery disabled; Contact request channel is future work.
+- Prepared `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`. It recommends no automatic pruning pending owner decision, defines options and prerequisites, and specifies a monitored request lifecycle/data-scope inventory. No period/contact/SLA invented.
+- Exact-head PR workflow query: zero runs; combined status: zero statuses. No Actions dispatch. No repository Node/TS/build/browser/device/live DB/RLS/runtime test run.
+- No application, SQL, DB, schema, auth/RLS, Edge Function, secrets, production, deployment, billing, merge or destructive action. B2G-9.3 remains open; B2-F G-11 deferred; M5 not accepted; M6 closed.
+- Next: owner decision on interim retention posture and actual monitored request destination/operator; then complete push-log/rate-limit lifecycle and data-map inventory before any workflow implementation.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-448-senior-B2G9-3-retention-and-data-rights-proposal.md`.
+
+---
+
 ## Senior Session 445 — B2G-9.3 account-data and push-lifecycle inventory (2026-12-10)
 
 - Starting branch `senior/b2g92-truthfulness-audit-2026-12-10`, exact head `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5`; PR #30 OPEN/DRAFT/UNMERGED.
