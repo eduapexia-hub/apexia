@@ -1,3 +1,15 @@
+## Senior Session 382 — B2G-8.6 blocker status (2026-12-09)
+
+- **Exact CI not terminal:** run 48234137643 still IN_PROGRESS. Steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited regression steps 10–13 PENDING. Do not treat as a failure or a pass until terminal.
+- **Fresh browser performance baseline OPEN:** both committed metrics are dated 2026-11-20; assert-perf does not measure the current build or actual third-party requests.
+- **Static audit metrics PENDING:** code reviewed; it measures HTML/JS/CSS compression and discovered local JS/CSS references, not browser/network/device performance or images/fonts. Await exact run output.
+- **Route denominator OPEN:** existing check validates 13 named routes; complete generated HTML route count and coverage still need reconciliation.
+- **No-JS/freshness/privacy review OPEN:** source review started; no browser execution.
+- **Carry-forward from 8.5 — NOT RUN:** Android/browser install/standalone, rendered zoom/reflow/safe-area, keyboard/focus, TalkBack/desktop reader, computed contrast, offline/API retry/input preservation, storage, worker lifecycle/multi-tab, push/deep-link and no-JS checks.
+- PR #26 OPEN/DRAFT/UNMERGED; PR #25 OPEN/DRAFT/UNMERGED. B2G-8.6 IN PROGRESS/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 381 — B2G-8.6 initial blockers and evidence gaps (2026-12-09)
 
 - **Fresh browser performance baseline OPEN:** `PERF_BASELINE.json` and `PERF_M2B_LOCAL.json` measurements are dated 2026-11-20. Existing `assert-perf.mjs` reads committed measurements and supplies an empty third-party list; it is not a current network/browser measurement. Do not claim current LCP/CLS/third-party request results from it.
