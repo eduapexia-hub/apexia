@@ -1,3 +1,14 @@
+## Session 384 addendum — audit pass and B2G-8.3 regression status
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact static artifact audit | PASS | Run 48237067468: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs; aggregate metrics in Session 384. |
+| Audit fixture regression | PASS | Inline JS accounting and missing asset fixture tests passed on candidate e6ff51b. |
+| B2G-8.3 service-worker regression | FAIL — STALE TEST EXPECTATION | 5/6 passed; only outdated offline notice wording assertion failed. Updated expected wording at commit 7b0470b; exact rerun pending. |
+| B2G-8.4 network UX / AdminEditors / B2G-8.5 installability suites | NOT RUN — SKIPPED | Workflow steps 12–14 skipped after step 11 failed. |
+
+---
+
 ## Senior Session 384 — B2G-8.6 exact-CI checkpoint (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
