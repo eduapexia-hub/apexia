@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 381)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md](SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md) | Sole Senior — B2G-8.6 performance, integrity and regression kickoff | Starts isolated B2G-8.6 PR #26; adds exact-build static artifact inventory, post-build route/bundle workflow and fail-closed cache cleanup regression. Existing perf metrics dated 2026-11-20 are not fresh browser evidence; first exact Actions run 48234137643 pending at report checkpoint. No cache writes or production changes. |
+
+---
+
 ## New report — 2026-12-09 (Session 380)
 
 | Report | Agent / task | Summary |
