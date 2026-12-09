@@ -91,5 +91,5 @@ Obtain owner disposition of the qualified B2G-9.0 technical exit. If accepted, r
 ## Session identifiers
 - Branch: `senior/b2g90-product-surface-inventory-2026-12-09`.
 - Starting SHA: `a6f993265bef58f46ee06342ca149315e5080185`.
-- Final branch SHA and PR head: verify in the indexed Session 391 commit / PR #27 at handoff; report and index are committed as the final session documentation sequence.
+- End-of-work SHA after all inventory artifacts and project-control updates: `9d8bd1976a1774d90daaa25abae10462a9b1c1a3` (PR #27 head at that checkpoint). The report publication itself is a documentation-only commit; final PR #27 head is verified in the handoff message.
 - PR: https://github.com/eduapexia-hub/apexia/pull/27.
