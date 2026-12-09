@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 400)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-400-senior-B2G9-1-WBPRB-police-cycle-reconciliation.md](SESSION-2026-12-09-400-senior-B2G9-1-WBPRB-police-cycle-reconciliation.md) | Sole Senior — B2G-9.1 WBPRB police cycle reconciliation | Reverified Excise Constable 2019 and split WBP/KP Constable and SI cycles by year and recruitment authority. Added row-level candidate-cycle evidence for edges #6, #44 and #45; no canonical graph changes. |
+
 ## New report — 2026-12-09 (Session 399)
 
 | Report | Agent / task | Summary |
