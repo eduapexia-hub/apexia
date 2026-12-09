@@ -1,3 +1,13 @@
+## Senior Session 395 — B2G-9.1 court authority and portal scope evidence review (2026-12-09)
+
+- Re-opened official High Court Notification 6785-RG (01-08-2024): 291 LDA posts for Appellate/Original Side establishments; lines 447–452 identify Formflix as the online application portal. Web refs: turn243128view0, turn898637view0.
+- Re-opened Bankura Employment Notification 01-2024 (22-05-2024): Office of District Judge, Bankura; District Recruitment Committee fixes qualifying marks and District Judge-cum-Chairman signs. Web refs: turn243128view2, turn898637view1.
+- Added four append-only Session 395 columns to the Session 394 59-edge reconciliation CSV. Annotated court-family edges #15–22 with limited scope and remaining gaps; other 51 rows explicitly not reverified this session.
+- Generic High Court conducting roles remain overbroad across composite families; Formflix is portal-only for the exact High Court LDA workflow. No cycle/event IDs or public relation mutation.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-395-senior-B2G9-1-court-authority-and-portal-scope-evidence-review.md. No tests/Actions/DB/runtime/deployment/billing/merge; B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 391 — B2G-9.0 complete product-surface traceability inventory (2026-12-09)
 
 - Start SHA `a6f993265bef58f46ee06342ca149315e5080185`; branch `senior/b2g90-product-surface-inventory-2026-12-09`; PR #27 OPEN/DRAFT/UNMERGED.
