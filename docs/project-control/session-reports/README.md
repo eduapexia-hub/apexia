@@ -1853,3 +1853,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md](SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md) | Sole Senior — B2G-9.1 PSC exam-family cycle separation | Reconciles PSC F07 edges #1 Audit & Accounts, #3 Clerkship, #28 Judicial Service and #55 WBCS. Distinguishes multiple advertised cycles and PSC selection role from cadre/employer. No canonical cycle bindings. |
+
+## New report — 2026-12-09 (Session 412)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md](SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md) | Sole Senior — B2G-9.1 MVI technical/non-technical cycle separation | Distinguishes MVI Non-Technical Advts 21/2018, 32/2019, 17/2024 and MVI Technical Advt 18/2024. Court-compliance recommendations remain lifecycle actions under 21/2018. Annotates F07 #38; no canonical cycle binding. |
