@@ -1,3 +1,12 @@
+## Current execution checkpoint — Senior Session 392 (2026-12-09)
+
+- **B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Accepted Session 391 inventory and its qualifications; see Session 392 and PR #27.
+- **B2G-9.1 RELEASED / IN PROGRESS.** Reconcile authority identity, conducting body, employer, post, exam family, recruitment cycle, stage, syllabus and notice relations against canonical inputs/accepted evidence. Preserve legacy edges separately from verified cycle-scoped relations. Do not infer vacancy-post joins or authority roles. List withheld/ambiguous relations. Exit: no unsupported edge/identity merge; denominators and exclusions documented.
+- 9.0 qualifications remain active follow-ups: no per-path Next export artifact, no 9.0 tests/runtime checks, TestPlayer autosave wording, onboarding IP lookup, admin PIN boundary, push retention and independent review. Route appropriate work to 9.2/9.3/9.5; do not waive.
+- B2G-8 overall remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Current execution checkpoint — Senior Session 391 (2026-12-09)
 
 - **B2G-9.0 inventory/traceability gate technically complete with qualifications; owner disposition pending.** Coverage: 732 sitemap routes (688 Jobs generated targets exact-set match; 44 app allowlist URLs exact match), 38 app source entries, 38 separate Life Engine routes, 40 components, 22 persistence/state surfaces and 16 findings. Test owner assigned to every inventory surface; tests are not claimed as run.
