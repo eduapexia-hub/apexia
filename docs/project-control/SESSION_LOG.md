@@ -1,3 +1,16 @@
+## Senior Session 422 — B2G-9.1 co-operative and health-board scope (2026-12-09)
+
+- Starting branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; prior verified Session 421 checkpoint was `cd51e5ae3dbbc3a827da3a5a78546677ce5af700`.
+- Reopened official UDMA Order 127(Law), 03-03-2025. It scopes WBMSC to ULBs, Industrial Township Authorities, Development Authorities and UDMA organisations.
+- Recovered issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies (third-party hosted; notices name WEBCSC and direct applications to webcsc.org). Strengthens F07 #5 contradiction: MSCWB is not the co-operative-bank/society recruitment commission for the reviewed notices. Official-hosted originals remain outstanding.
+- Reopened current WBHRB site and official archive. The Board declares wbhealthprotal.org its only official website. Six post families have bounded advertisements: Homoeopathic Medical Officer, GDMO, MO Specialist, Pharmacist Grade III, Physiotherapist and Staff Nurse Grade-II. The historical hrb.wb.gov.in alias is not established; wbhrb.in remains unresolved.
+- Appended four Session 422 columns to F07 crosswalk: 59 rows / 120 columns, all uniform; #5/#23/#24 annotated, 56 not reverified. 37 exact-cycle/notice-unbound unchanged.
+- Refined six HRB rows in the 525-edge semantic audit (525 rows / 20 columns, uniform). No canonical changes or cycle IDs.
+- No tests/build/Actions/runtime, database/schema/auth/RLS/secrets, live writes, deployment, billing, merge or PR closure. No junior task assigned.
+- Report: `session-reports/SESSION-2026-12-09-422-senior-B2G9-1-cooperative-commission-and-health-board-scope.md`. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 421 — B2G-9.1 semantic reconciliation (2026-12-09)
 
 - Start: branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, verified PR #28 HEAD `5221ebb1b9649be13f827a97a5b838b93cb8504e`.
