@@ -2979,3 +2979,13 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Canonical additive migration remains 27 cycles / 27 role edges / 2 aliases; 20 verified / 7 review_required. All 59 legacy exam_authority edges and 35 exams.authority_slugs values remain exact against baseline; vacancy_post=0.
 - Earlier run 48265923699 failed on a validator declaration-order ReferenceError; fixed without changing expected data/counts. Exact-head run 48266148423 confirms the corrected validator passes.
 - B2G-9.1 remains IN PROGRESS / NOT SEALED: 18 cycle gaps, three contradicted/no-positive-role dispositions, seven original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open.
+
+
+## Current verified checkpoint — Senior Session 429 (2026-12-09)
+
+- Session 429 recovered first-party sources for seven held F07 edges (#1, #15, #17, #19, #21, #41, #50) and prepared `docs/b2g/B2G-9.1_HELD_ROW_OWNER_DECISION_PACKET_SESSION429_2026-12-09.md` plus a 16-row source-recovery CSV. These held rows were NOT added to canonical JSON.
+- Within the historical 37-edge cycle-gap denominator: 16 have cycle records/role edges; 3 are contradicted with no positive role (#5, #40, #42); 6 are source-ready held edges awaiting owner decision (#1, #15, #17, #19, #21, #50); 12 remain evidence-open. F07 #41 is an additional source-ready held edge outside the 37-row denominator.
+- GitHub Actions push run 48267265734 and PR run **48267282430** SUCCESS on source/test revision `9af5298033739fd747d5eaca9ea9bc96f89e4732`: focused cycle contract PASS; B2G-1 data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
+- Current PR branch head `a3a8bca67a2f98ef70d2424a0990273f115d6602` is two documentation-only commits beyond the tested source revision; application/data/test state unchanged.
+- The seven additional held edges require a separate explicit owner decision. Bankura and Murshidabad Judgeship authority entities are missing and must not be substituted with the High Court or district administration.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED: 12 evidence-open cycle gaps, 7 original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
