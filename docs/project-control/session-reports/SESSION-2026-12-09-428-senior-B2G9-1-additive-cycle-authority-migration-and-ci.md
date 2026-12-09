@@ -35,7 +35,8 @@ Evidence disposition:
 
 The Session 425 historical F07 exact-cycle gap ledger remains immutable as the baseline. Session 428 adds a current 37-row disposition:
 - **16/37** historically unbound edges now have cycle records/role edges.
-- **21/37** remain without a cycle record and stay open.
+- **18/37** remain without a cycle record and stay open.
+- **3/37** are now explicitly dispositioned as contradicted, with no positive role edge.
 - Some of the 16 have review_required role evidence; a cycle row is not automatically a verified public role.
 - Four additional role edges (WBSSC 2016/2025) are outside the historical 37-row gap denominator because they were not marked unbound in the Session 425 baseline.
 
@@ -105,6 +106,6 @@ A follow-up Session 428 current-gap CSV and validator assertion were committed a
 
 - Follow-up GitHub Actions workflow **48266148423** completed **SUCCESS** on the then-current PR #28 head `53f0c0e55ee65dd5e005cedff795602a63a2859e`.
 - All four workflow gates passed on this exact SHA: focused cycle-authority contract; full B2G-1 data foundation (24 checks, 6 warnings, 0 failures); B2G-9.1 source/legacy-parity/manifest/current-gap integrity; and Jobs static build (688 pages / 732 sitemap URLs).
-- The new current-gap assertion passes: **16/37** historical exact-cycle gaps have cycle records/role edges; **21/37** remain open. No cycle IDs, row counts or expected values were relaxed to obtain the pass.
+- The new current-gap assertion passes: **16/37** historical exact-cycle gaps have cycle records/role edges; **18/37** remain open and **3/37** are contradicted with no positive role. No cycle IDs, row counts or expected values were relaxed to obtain the pass.
 - The earlier ReferenceError in run 48265923699 was a validator declaration-order defect; the correction is covered by the successful exact-head rerun. This is recorded transparently and the failed run is not represented as a pass.
 - The latest source/implementation state is therefore CI-green, but B2G-9.1 remains IN PROGRESS / NOT SEALED pending the 21 open cycle gaps, seven original vacancy PDF bodies/hashes, residual semantic dispositions and independent review.
