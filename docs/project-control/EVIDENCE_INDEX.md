@@ -1,3 +1,16 @@
+## Senior Session 434 — Bankura DCPU original notices and panel attachments
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-434-senior-B2G9-1-bankura-original-notice-and-house-father-source-recovery.md`.
+- Source register: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (six rows: two original recruitment notices and four panel PDFs).
+- Official original DCPU notice 1342/DCPS/BNK: https://bankura.gov.in/notice/district-child-protection-unit-bankura/ ; PDF https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2025/12/17654547834851.pdf
+- Official original Sumangalam Home notice 1343/DCPS/BNK: https://bankura.gov.in/past-notices/recruitment/page/3/ ; PDF https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2025/12/17654545567515.pdf
+- Official Protection Officer panel page and PDF: https://bankura.gov.in/notice/panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-care-at-district-child-protection-unit-bankura/ ; https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714091447656.pdf
+- Official Counsellor/House Father panel page lists three separate attachments: https://bankura.gov.in/notice/pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangalam-home-for-boys-bishnupur-bankura/ . PDFs: Counsellor https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714090726774.pdf ; House Father UR https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714090912243.pdf ; House Father ST https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/02/17714091096772.pdf
+- Memo-prefix correction: 1342/DCPS/BNK and 1343/DCPS/BNK are printed on the official original notices and corroborated by the official district listings; earlier DPCS transcriptions were corrected in the Session 420 lineage and Session 432 custody manifest.
+- Four additional official PDFs (two originals, two House Father attachments) were visually reviewed but not locally downloaded; their SHA-256/Git blob values remain blank. Do not claim binary custody.
+
+---
+
 ## Senior Session 433 — KPS owner clarification and exact CI evidence
 
 - Owner clarification: repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS; WBPRB evidence does not apply to this row. The existing first-party evidence is indexed in `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`: West Bengal Act XXIII of 2017 (WBSSC repeal/succession), WBAT O.A. 536/2018 judgment, and PSC final result A-131-P.S.C.(A) for KPS Recruitment Examination 2016.
