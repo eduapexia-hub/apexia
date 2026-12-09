@@ -1,3 +1,11 @@
+## Current verified checkpoint — Senior Session 404 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 404 verified the official PSC index's 23-12-2024 listing for Clerkship Examination 2024, Advt. 12/2024, and the separate detailed 2023 advertisement, Advt. 13/2023. The 2023 detailed notice explicitly states PSC conducts the exam and recruitment is to LDA/LDC and similar posts across Secretariat, Directorates, District Offices and regional offices. These are separate cycles; PSC is the examination/selection body, not a single employer.
+- F07 edge #3 received append-only Session 404 evidence. The 2024 detailed notice/post list and later cycle documents remain un-recovered; 2023 notice is not substituted for 2024. Edge remains broad-family/cycle-unbound.
+- Session 404 crosswalk: 59 rows, 56 columns; one row annotated (#3), 58 not reverified this session; zero malformed row widths. No cycle ID or canonical relationship created.
+- Session 404 report: `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`. CSV commit: `1360bf8c4a10c69db40b8dfa32c531e949aec779`.
+- No canonical/app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure. Next: continue other unreviewed F07 evidence, then 380 authority-post and 145 exam-post reconciliation.
+
 ## Current verified checkpoint — Senior Session 403 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 403 reverified P&RD Notification I/488949/2024 (27-02-2024) for 6,652 direct-recruitment vacancies across Gram Panchayat, Panchayat Samiti, Zilla Parishad and Siliguri Mahakuma Parishad establishments. Each district DLSC and a separate GTA hill-area DLSC is directed to act under extant rules; P&RD is issuer/administrative department, DLSCs are selection actors, PR-body establishments are employers. DLSA/WBSLSA edges #13–14 remain contradicted.
