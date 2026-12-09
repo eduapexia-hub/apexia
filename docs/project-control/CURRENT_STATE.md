@@ -1,3 +1,15 @@
+## Senior Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
+
+**B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Reconciled live PR #30 at exact head `58b061bf34a73c2030801bb02c755a6bf44b24a9` (OPEN/DRAFT/UNMERGED). Prepared a documentation-only proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
+
+Source findings: the inspected push migration stores endpoint, subscription keys, targets and timestamps without an auth-user ownership column; the inspected Edge Function supports subscribe/heartbeat/unsubscribe and has no visible age-pruning path; push delivery modes remain disabled. The Contact page says the Help/Contact form and official email are future work, so no monitored data-rights channel is currently evidenced.
+
+Recommended interim posture: keep current-browser removal, introduce no automatic pruning or invented retention period, and keep the current truthful privacy disclosure until an owner-confirmed monitored destination and operating process exist. The proposal records the missing full writer/deleter and deployed-state inventory, owner decisions and acceptance evidence. No application/SQL/DB/auth/RLS/Edge Function/production/Actions/deployment/billing/merge changes; no data deletion.
+
+PR #30 exact-head pull-request workflow runs: 0 returned; combined status checks: 0 returned. These are absent results, not passes. Next: obtain owner decision on the proposed interim posture and a real monitored request destination/owner; continue source-only inventory of push-log/rate-limit lifecycle and data map. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
 ## Session 445 addendum — contact/data-rights route verification
 
 Exact-head `app/contact/page.tsx` says the Help/Contact form is arriving with student account sync and the official email will be published at launch. No working contact/request channel is evidenced; F9.3-004 policy fallback is therefore not operationally supported by the inspected route. Preserve as P1 open; no copy or contact behavior changed.
