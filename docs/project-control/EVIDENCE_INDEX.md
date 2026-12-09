@@ -1,3 +1,14 @@
+## Senior Session 425 — role and cycle proposal evidence (2026-12-09)
+
+- F07 exact-cycle gap candidate disposition: `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv` (37x12, maps all unbound F07 rows).
+- F07 canonical role proposal: `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` (59x15, one-to-one with legacy F07 edges; all PROPOSED_NOT_APPLIED).
+- Semantic review coverage 147/147 LOW and 95/95 lexical-only; F07 41/59 unique rows annotated; 37 exact-cycle gaps remain.
+- Reviewed B2G-7.3 identity/provenance contract, B2G-1 Session150 F07 cycle-authority contract and B2G-7-to-9 blueprint; canonical mutation requires exact source, row-level diff and separate owner approval.
+- Final exact-head push #48260353926 and PR #48260364291 PASS at `68ddfc9f9c8130dedc585136e2814b19e4407c65`.
+- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+
+---
+
 ## Senior Session 425 — source and cycle-gap evidence (2026-12-09)
 
 - P&RD Samiti Education Officer Gazette rules: https://dppg.wb.gov.in/GovOrder/PNRD/SEO_RECRUITMENT_POLICY.pdf; Accounts Clerk notification index: https://prd.wb.gov.in/notifications?page=336.
