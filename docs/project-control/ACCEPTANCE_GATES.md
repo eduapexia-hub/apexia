@@ -1,3 +1,11 @@
+## Session 383 static-audit accounting qualification (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Per-route combined HTML/JS/CSS estimate accounting | OPEN — SOURCE DEFECT IDENTIFIED | Inline JS is included in HTML bytes and counted again in JS before the combined total. Correct and add a focused fixture regression after current exact run terminates; do not use per-route combined totals for acceptance until then. |
+
+---
+
 ## Senior Session 383 — B2G-8.6 route/policy checkpoint (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
