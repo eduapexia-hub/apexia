@@ -1,3 +1,8 @@
+## Session 444 — F9.3-005 source-copy remediation
+
+- **F9.3-005:** PushSetup no longer promises “Never miss” or free live exam alerts. It now states that browser subscription registration is available but exam-alert delivery is disabled; success copy reports registration only. Five source assertions added to `scripts/assert-b2g92-truthfulness.mjs`. **Status: SOURCE COPY REMEDIATED / ASSERTIONS AUTHORED / NOT EXECUTED.** Exact-candidate Node/TS/build/browser/live push validation remains open. This is the narrowly qualified B2G-9.2 reopen permitted by Session 443; other D-B2G-035 scope remains preserved.
+
+---
 ## Session 443 — B2G-9.3 privacy/security/accessibility findings (2026-12-10)
 
 | ID | Severity | Finding | Status / action |
