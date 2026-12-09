@@ -1,3 +1,18 @@
+## Senior Session 420 — notice-vacancy lineage (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Notice-vacancy endpoint resolution | PASS — STRUCTURAL | Seven links resolve by notice_key and vacancy_slug. |
+| Notice identity | PASS — METADATA | Seven exact title, source URL, start-date and memo matches. Two CMOH records share a slug but have distinct notice_key values and source records. |
+| Notice/vacancy kind taxonomy | PARTIAL — OPEN | Four recruitment/application-window differences retained; no silent normalisation. |
+| PDF body/hash verification | NOT RUN | Official district listing pages located; direct CDN PDF retrieval failed. No SHA-256 values recorded. |
+| Vacancy-post joins | UNCHANGED / EMPTY | No posts inferred or added; public vacancy_post remains empty. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 and 525-edge semantic review still open; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Report: `session-reports/SESSION-2026-12-09-420-senior-B2G9-1-notice-vacancy-lineage-reconciliation.md`. Do not treat this structural metadata pass as full source-document or semantic acceptance.
+
+---
+
 ## Senior Session 419 — B2G-9.1 evidence progress (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
