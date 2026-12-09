@@ -1,3 +1,12 @@
+## Session 435 — B2G-8 exact-candidate and owner-decision evidence
+
+- PR #24 current head 255d09780ff285404044be582b65e4f28a2d97c4; tested code SHA 0da1fcec95907fe0451d845418fc079e70007aa2; Actions 48151872322 SUCCESS; compare = 10 documentation/control-only commits.
+- PR #25 current head badd9691833b36ccfe4c27ba1604201e906150b7; tested source SHA fc3ebf9f5d02fb1183b09a132d37853ae0ecf319; Actions 48232456888 SUCCESS; compare = 31 documentation/control-only commits.
+- PR #26 current head f7618aaa23b173eaeb0aae66649598f7d5bea96c; tested source SHA 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS; compare = 32 documentation/control-only commits.
+- D-B2G-027/028/029/030 and Sessions 345, 352, 353, 369, 380, 386 establish the contract, safety-only boundary and qualified sub-milestone seals. Session 435 report records the reconciliation and remaining gate.
+
+---
+
 ## Session 386 — B2G-8.6 owner acceptance and B2G-9.0 authorization (2026-12-09)
 
 - Owner decision: D-B2G-030 — B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
