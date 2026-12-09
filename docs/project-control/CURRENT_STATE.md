@@ -2568,3 +2568,12 @@ Latest app source change removes fixed 8/64/120px PWA status-notice offsets and 
 ## Senior Session 378 — B2G-8.5 prompt bound and CI status (2026-12-09)
 
 Follow-up source change bounds install prompt content height/max-height and adds internal overflow when it is shifted below measured status notices; source assertion added. PR #25 latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, OPEN/DRAFT/UNMERGED. Run 48231321251 remains pending with no job results for earlier candidate; no exact latest-head Actions run surfaced. New source/test/build gate NOT VERIFIED. Manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS acceptance NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.
+
+## Current verified checkpoint — Senior Session 392 (2026-12-09)
+
+- **B2G-9.0: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031).** Session 391 inventory accepted: 732 sitemap URLs (688 Jobs exact generated-route match; 44 app exact allowlist match), 0 duplicates; search 662 rows / 659 distinct URLs / 0 missing targets; 38 app source entries; 38 Life Engine routes; 40 components; 22 state/persistence surfaces; 16 findings. All surfaces assigned Senior B2G-9.4 test owners.
+- Qualifications remain NOT RUN / OPEN: per-path Next export artifact not retained; no 9.0 tests; no browser/HTTP/device/accessibility/privacy/security runtime checks; TestPlayer autosave truthfulness; onboarding IP lookup privacy; admin PIN authorization boundary; push retention/unsubscribe/account association; independent review unavailable.
+- **B2G-9.1 RELEASED / IN PROGRESS** as the next sequential milestone. Scope: reconcile authority identity, conducting body, employer, post, exam family, recruitment cycle, stage, syllabus and notice relationships. Keep legacy compatibility edges distinct; do not infer vacancy-post joins or authority roles; document withheld/ambiguous relations and denominators.
+- PR #27 remains OPEN/DRAFT/UNMERGED and is the B2G-9.0 evidence branch; no merge was performed.
+- B2G-8.6 remains SEALED WITH QUALIFICATIONS (D-B2G-030); B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Session 392 did not execute app tests, Actions, deployment, DB operations, external runtime checks or billing actions. No independent reviewer was available.
