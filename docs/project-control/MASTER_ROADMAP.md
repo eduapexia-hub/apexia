@@ -1,3 +1,11 @@
+## Current execution checkpoint — Senior Session 390 (2026-12-09)
+
+- B2G-9.0 state inventory: 12 surfaces mapped in `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`. Local/session/browser-managed/remote boundaries documented; no account sync identified for several progress/history surfaces.
+- Candidate TestPlayer copy/persistence mismatch routed to B2G-9.2 truthfulness audit; optional onboarding IP city/region lookup requires privacy review. No code fix or runtime proof claimed.
+- Full storage API caller/deletion audit, privacy-policy crosswalk, component and route consumer mapping, dynamic build output and orphan/test-owner inventory remain open. B2G-9.0 PARTIAL; B2G-9.1 gated.
+
+---
+
 ## Current execution checkpoint — Senior Session 389 (2026-12-09)
 
 - B2G-9.0 source/static-tree subchecks: 662 Jobs search rows / 659 distinct URLs / 0 missing generated targets; 732 sitemap URLs / 688 Jobs URLs / 0 missing Jobs targets / 0 sitemap duplicates. Four register entries intentionally share one route; seven notice fragments map to vacancy detail routes.
