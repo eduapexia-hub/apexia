@@ -1,3 +1,20 @@
+## Current checkpoint — Senior Session 433 (2026-12-09)
+
+B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 433 resolved the KPS acronym mismatch through owner clarification and repaired the deterministic notice-lineage integrity validator to match the Session 432 evidence extension.
+
+- Active branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; starting HEAD `7006b3a68e0a116a63344a2907b0dbd59a77873f`; validator code HEAD `ab880bb35e514f372343d69b55ac7d10dc21032e`; PR #28 remains OPEN/DRAFT/UNMERGED.
+- Owner clarification: repository `kps` is **Krishi Prayukti Sahayak**, distinct from the KPS examination under WBPRB. The WBPRB note does not apply to this row. Existing evidence remains WBSSC-conducted / WBPSC-finalized; no WBPRB relation is to be attached. This resolves acronym identity only; the detailed 2016 advertisement/subject reconciliation remains open.
+- CI repair: Session 432 expanded notice-vacancy lineage from 24 to 42 columns. Validator now checks the 18 appended PDF-body fields, seven SHA-256 values, seven upload-branch Git blob hashes, three filename/body mismatches, one explicit Purulia Memo 3158 contradiction and two panel memo captures from PDF bodies.
+- Exact push run [48351230910](https://github.com/eduapexia-hub/apexia/actions/runs/48351230910) and PR run [48351249358](https://github.com/eduapexia-hub/apexia/actions/runs/48351249358) **SUCCESS** at `ab880bb35e514f372343d69b55ac7d10dc21032e`; all workflow steps passed. B2G-1 validator: 24 checks / 6 warnings / 0 failures. Jobs build: 688 pages / 732 sitemap URLs.
+- Earlier failing runs were preserved in history: 48346362251 (stale 24-column contract), 48350495235 / 48350518090 (memo disposition overly strict), and 48350966771 / 48350988780 (combined listing/PDF memo status not accepted). The final validator now explicitly handles the recorded evidence states rather than suppressing discrepancies.
+- No canonical exam/authority/post/relation/cycle/vacancy mutation, no PR merge, no deployment, no DB/schema/auth/RLS/secrets/billing or paid-service action.
+- Remaining blockers: 12 evidence-open F07 cycle gaps; six source-ready held edges within the historical 37-row denominator and #41 outside it; three contradicted/no-positive-role rows; House Father panel evidence absent; three filename/body mismatches; Purulia date/application/publication distinctions; remaining semantic/source gaps; no external independent senior review. Owner-performed second review is not an external independent review.
+- B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED; M6 remains ineligible.
+
+Next: continue source recovery for the missing House Father panel and the remaining F07 evidence-open gaps; reconcile the Purulia notice metadata as audit-only evidence; complete remaining semantic/source reviews without unsupported canonical edges. B2G-9.1 remains open until its full exit gate and owner acceptance are met.
+
+---
+
 ## Current checkpoint — Senior Session 432 (2026-12-09)
 
 B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 432 retrieved and inspected the seven remaining notice/panel PDFs from the owner archive/upload branch and reconciled the six owner review documents.
