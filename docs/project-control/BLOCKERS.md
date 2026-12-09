@@ -1,7 +1,7 @@
 ## Senior Session 379 — B2G-8.5 current blockers (2026-12-09)
 
 - **Layout source remediation:** install prompt max-height now accounts for measured notice-stack height and top/bottom safe-area insets; no-notice fallback accounts for bottom safe area. Source regression assertions added.
-- **Exact CI:** run `48232456888` at source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; focused suites and TypeScript PASS at checkpoint; production build/repository assertions still in progress. Do not record full CI PASS until terminal SUCCESS.
+- **Exact CI blocker CLOSED for source candidate:** run `48232456888` SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; 10 B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Manual device/browser gates remain open.
 - **Still NOT RUN:** actual Android/browser install UI and standalone launch; narrow/landscape/large text/200% zoom/safe-area rendered layout; concurrent banner/install prompt overlap; keyboard/focus; TalkBack/desktop screen reader; computed contrast; offline/API failure/reconnect/retry/input preservation; storage/clear/reinstall; service-worker lifecycle/multi-tab; push/deep-link; no-JS routes.
 - **Disposition:** PR #25 OPEN/DRAFT/UNMERGED; B2G-8.5 IN PROGRESS/NOT SEALED. B2G-8.4 qualified seal preserved; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
 
