@@ -3001,3 +3001,15 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Seven original notice PDF bodies/hashes remain unverified; retrieval attempts failed at web CDN access and runtime DNS. Six B2G-1 warnings remain, including six PSC exam-family semantic reviews, 35/35 exam source_url gaps, 336/348 post source_url gaps and compatibility-only legacy role edges.
 - Owner second review packet updated; no owner review outcome recorded. B2G-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased. See Session 430 report.
 
+
+
+## Current verified checkpoint — Senior Session 431 (2026-12-09)
+
+- PR #28 remains OPEN / DRAFT / UNMERGED on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`. Current branch HEAD at handover: `f60b7c9965e20800c312d8461c915b3e204b949e`.
+- Latest tested source revision `9af5298033739fd747d5eaca9ea9bc96f89e4732`; compare confirms later commits are documentation-only, with no application/data/test/workflow changes.
+- Exact push run 48267265734 and PR run 48267282430 SUCCESS. Gates: focused cycle contract PASS; B2G-1 data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
+- D-B2G-032 remains exactly 35 approved F07 rows. Canonical additive model: 27 cycles / 27 cycle-role edges / 2 aliases; 20 verified / 7 review_required. Legacy 59 exam_authority edges and 35 exams.authority_slugs values remain exact; vacancy_post=0.
+- Historical 37-edge gap disposition: 16 cycle-bound; 3 contradicted/no-positive-role; 6 source-ready held awaiting owner decision (#1,#15,#17,#19,#21,#50); 12 evidence-open. #41 is one additional source-ready held edge outside the 37-row denominator. Seven held candidates remain unapplied; Bankura and Murshidabad Judgeship entities require explicit approval.
+- Seven original vacancy PDF bodies/hashes remain unverified. Six exam-family semantic warnings and broader source provenance gaps remain. Owner independent second review has not yet been recorded.
+- Session 431 report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
+- **B2G-9.1 remains IN PROGRESS / NOT SEALED.** B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
