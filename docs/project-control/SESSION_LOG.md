@@ -1,3 +1,15 @@
+## Senior Session 385 — B2G-8.6 exact-CI completion and qualified handoff (2026-12-09)
+
+- Exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; run 48237461428 SUCCESS, steps 1–14 all pass.
+- Tests: audit fixture 2/2; service-worker/cache safety 6/6; network UX 28/28; AdminEditors 16/16; installability/accessibility source 10/10; total 62/62.
+- Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. HTML raw/gzip/Brotli5 63,122,800/14,094,242/12,415,470; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218.
+- Bundle gate passed but reports WARN(admin) 1,867 KB; admin chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli. admin.html referenced gzip sum 1,021,798. Retain performance warning.
+- Current PR head is 11 docs-only commits ahead of tested candidate; no application/test/package/workflow source changes after candidate.
+- Remaining no-JS browser, fresh browser performance/network and B2G-8.5 physical/manual device/accessibility/storage/worker/push qualifications remain NOT RUN.
+- Session 385 report added/indexed. B2G-8.6 automated technical gates complete with qualifications; owner acceptance pending; not sealed. No merge/deployment/cache/db/auth/billing/M5/M6 changes.
+
+---
+
 ## Session 384 addendum — audit metrics and stale B2G-8.3 assertion
 
 - Exact run 48237067468: build, route/bank, bundle, fixture and static audit PASS; 2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing local refs.
