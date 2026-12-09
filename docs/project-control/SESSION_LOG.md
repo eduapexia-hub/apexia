@@ -1,3 +1,12 @@
+## Senior Session 407 — B2G-9.1 Fire Operator 2018 cycle and recommendation lifecycle (2026-12-09)
+
+- Starting HEAD: `caae95b1b46eb7fcaf75ca41438eb921d4f8a7fa`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Recovered issuer-authored detailed PSC Fire Operator Advt. 15/2018, PSC 2021 recommendation list, 2023 provisional merit/objection notices, and 2024 non-joining-vacancy recommendation index entries. Later actions remain same 2018 cycle.
+- Annotated F07 #7 only; 59 rows / 68 columns, 58 not reverified; 37 exact-cycle-unbound unchanged. Crosswalk commit `794d7cb151b663c9f3c8e8ed10b5a0dbc9a2bafb`; report `SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md`.
+- No canonical IDs/relations, app/DB/schema, tests/Actions, deployment, billing or merge. Next: ICDS Supervisor/Miscellaneous Services and High Court identity evidence.
+
+---
+
 ## Senior Session 406 — B2G-9.1 Forest Service and SAE identity review (2026-12-09)
 
 - Starting HEAD: `8dfe544feb74ad66c10d56d8b24078cfaaee2df0`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
