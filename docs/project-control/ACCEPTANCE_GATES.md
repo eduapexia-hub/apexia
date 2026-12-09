@@ -2697,3 +2697,21 @@ The new source candidate consolidates PWA status notices in a measured responsiv
 ### Session 378 — exact source validation not yet available
 
 Follow-up bounds install prompt content/max height and enables internal vertical overflow when shifted below measured notices; a source assertion was added. PR #25 latest head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. Actions run [48231321251](https://github.com/eduapexia-hub/apexia/actions/runs/48231321251) remains PENDING/empty jobs for earlier SHA `dffc36bab1f71d913bfae869a93b2036da72b440`; no exact latest-head run surfaced. New source/test/build gate NOT VERIFIED. Manual rendered/device/assistive-tech/installability/network/storage/worker/push/no-JS remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 378 report.
+
+
+## Senior Session 430 — B2G-9.1 closeout readiness
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| D-B2G-032 scope | PASS — BOUNDED | Exactly 35 approved rows applied; 24 held rows remain excluded. Seven source-recovered held candidates are not authorized for mutation. |
+| Additive cycle model | PASS — APPLIED | 27 cycles, 27 role edges, 2 aliases; 20 verified / 7 review_required. |
+| Legacy compatibility | PASS — EXACT PARITY | 59/59 legacy exam_authority rows and 35/35 exams.authority_slugs values unchanged; vacancy_post=0. |
+| Exact PR automated validation | PASS | Run 48267282430: cycle contract PASS; B2G-1 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs 688 pages / 732 sitemap URLs PASS. |
+| Post-test source drift | PASS — DOCS ONLY | Current branch HEAD 524d310 is four commits ahead of tested 9af5298; compare shows only CURRENT_STATE and Session 429 report documentation changes. |
+| 525-row structural inventory | PASS — STRUCTURAL ONLY | 525/525 endpoints resolve and pairs are unique. |
+| Semantic review coverage | PASS — COVERAGE ONLY | 147/147 LOW and 95/95 lexical-only rows reviewed/dispositioned; partial/unresolved outcomes remain. Six PSC exam-family warnings remain. |
+| F07 cycle gaps | PARTIAL — OPEN | 16/37 cycle-bound; 12 evidence-open; six source-ready held; three contradicted/no-positive-role. One additional held source candidate (#41) is outside the 37-row denominator. |
+| Notice-vacancy metadata | PASS — METADATA ONLY | Seven rows match notice key/title/source URL/start date/memo and expected taxonomy. |
+| Seven PDF bodies/hashes | OPEN | No PDF bytes or SHA-256 values obtained; official CDN retrieval unavailable in Session 430. |
+| Independent owner review | PENDING | Owner volunteered as second reviewer; updated packet awaits review outcome. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Do not mark sealed until owner review/acceptance and remaining evidence qualifications are explicitly dispositioned. |
