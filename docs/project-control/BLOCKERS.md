@@ -1,3 +1,12 @@
+## Session 420 — B2G-9.1 notice-vacancy lineage qualifications
+
+- **PDF-level evidence not complete:** all seven official Bankura/Purulia district notice pages were located and their listed titles/memo/date windows align with committed source URLs. The direct CDN PDF opens failed in this retrieval session; no document-body review or SHA-256 capture was completed. Preserve this qualification.
+- **Notice/vacancy kind taxonomy:** four rows differ between `notices.kind=recruitment` and `vacancy.kind=application-window` (Additional Inspector, Purulia BCW & TD, CMOH/Samiti/1039, CMOH/Samiti/990). Determine whether these are intentionally different lifecycle/type axes under the approved contract; do not normalise automatically.
+- **Shared notice slug:** the two Purulia CMOH records share `notice_slug` but have distinct `notice_key`, memo, source URL and vacancy IDs. Existing relation keys disambiguate them; tests/contract should protect this.
+- **No vacancy-post lineage:** all seven vacancy objects have empty `posts`; `vacancy_post` remains empty. Do not synthesize joins without exact post-level evidence.
+
+---
+
 ## Session 419 — B2G-9.1 source and semantic-review blockers
 
 - **WBMSC primary notice provenance:** MKDA Advertisement 17/2025 and prior municipal SAE/FSO/Mazdoor/Junior Assistant copies remain third-party-hosted. The official 2019 Development Authority rules support the general WBMSC route for Development Authority SAE roles but do not replace the missing first-party exact-cycle PDF or prove KMC/ULB-specific cycles. Required: official WBMSC archive/PDF or a first-party issuer/UDMA locator with exact advertisement identity.
