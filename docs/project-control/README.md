@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 387 (2026-12-09)
+
+B2G-8.6 is SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030. B2G-9.0 is IN PROGRESS on isolated branch `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on PR #26. Initial read-only source map is in Session 387; complete 37-route/sitemap, search/detail/learning/saved-state/PWA/error consumer traceability and orphan inventory remain open. No application or canonical data changes. B2G-9.1 remains gated; B2G-8 overall and M5 remain unaccepted; B2-F G-11 deferred; M6 ineligible.
+
+---
+
 ## Current checkpoint — Senior Session 386 (2026-12-09)
 
 B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030. Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS (14/14 steps; 62/62 explicit tests). Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. Admin JS chunk warning remains (1,911,989 raw / 773,993 gzip / 692,283 Brotli). No-JS browser, fresh CWV/HTTP, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader, offline/API retry/storage/worker/push/deep-link checks remain NOT RUN. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
