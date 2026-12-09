@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 416)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md](SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md) | Sole Senior — B2G-9.1 Municipal FSO, Mazdoor and SAE employer scope | Bounded candidate notices for KMC FSO 2022, KMC Conservancy Mazdoor 2025 and MKDA SAE Electrical 2025. WBMSC recruiting role distinguished from employers; copies are third-party hosted, so canonical promotion deferred. F07 #34/#36/#37 annotated. |
+
 ## New report — 2026-12-09 (Session 415)
 
 | Report | Agent / task | Summary |
