@@ -1,3 +1,20 @@
+## Current checkpoint — Senior Session 440 (2026-12-10)
+
+**B2G-9.1: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** under Session 439 / D-B2G-034. Do not reopen absent regression or separately approved narrow correction. **B2G-9.2: IN PROGRESS / NOT SEALED**; Session 440 made bounded user-facing truthfulness copy corrections and added a source assertion, but full audit/runtime/privacy gates remain open.
+
+- Active B2G-9.2 branch: `senior/b2g92-truthfulness-audit-2026-12-10`, based on the B2G-9.1 relay branch. Latest known commit at this checkpoint: `733da653a21106530fd175365bb0ddf031b79167` (Session 440 report); fetch exact branch head before further commits.
+- Corrected TestPlayer false “answers auto-save as you tap” claim: answers are session-only, not device-storage persisted; instructions now direct users to Save & Next / Mark for Review & Next and disclose refresh/leave loss risk.
+- Corrected onboarding overclaim “nothing missed”; target selection personalizes supported surfaces but cannot guarantee all updates are detected.
+- Corrected email-alert copy: preferences only; delivery not active; no spam/unsubscribe/frequency guarantees. Existing preferences/profile save logic is not represented as live email delivery.
+- Added `scripts/assert-b2g92-truthfulness.mjs` and package command `check:b2g92-truthfulness`. Script added but not executed this session. TypeScript/build, exact-candidate CI, browser/device, email/Supabase runtime and privacy review NOT RUN.
+- Privacy escalation: onboarding optionally calls IPAPI for city/region only in signed-in path, then stores these in Supabase profile upsert. Not privacy-cleared; carry to B2G-9.3 for disclosure/consent, minimization, third-party, retention, purpose and deletion review. No code removal/change to geo behavior.
+- No canonical/frozen/generated data, database/schema/auth/RLS, secrets, billing, production/deployment, PR merge/close or Actions dispatch. B2G-8.3 remains separately IN PROGRESS / NOT SEALED; 8.4–8.6 sealed. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md`.
+
+Next: inventory-driven remaining truthfulness audit; execute new assertion plus exact-candidate TypeScript/build/regressions in permitted no-cost validation; prepare 9.2 exit matrix. Continue sequentially; 9.3 privacy/security/responsive/accessibility, 9.4 exact-SHA regression, 9.5 independent review and 9.6 disposition follow later.
+
+---
+
 ## Current checkpoint — Senior Session 438 (2026-12-10)
 
 B2G-9.1 remains **IN PROGRESS / NOT SEALED**, with a technical exit-gate review prepared for qualified owner acceptance. Session 438 moved only PSC JE identity row #48 from evidence-open to source-ready/owner-decision-held. No canonical data changed.
