@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 391 (2026-12-09)
+
+B2G-9.0 inventory/traceability technical gate is COMPLETE WITH QUALIFICATIONS — READY FOR OWNER ACCEPTANCE. Evidence: 732 sitemap URLs / zero duplicates; 688 Jobs URLs exactly match generated Jobs HTML targets; 44 app URLs exactly match allowlist; search 662 rows / 659 distinct URLs / zero missing targets; 38 app source entries, 38 separate Life routes, 40 components, 22 state surfaces and 16 findings. Every surface has a Senior B2G-9.4 test owner. No 9.0 tests or runtime checks were run. Per-path Next export artifact not retained; TestPlayer autosave wording, IP lookup, admin PIN boundary and push retention remain follow-ups. B2G-9.1 gated pending owner disposition. B2G-8.6 D-B2G-030 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 deferred; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current checkpoint — Senior Session 390 (2026-12-09)
 
 B2G-9.0 remains IN PROGRESS / PARTIAL. A 12-row client state/persistence inventory now documents localStorage profile/follows/progress/history, language and push dismissal; browser PushManager; Supabase profile/push interactions; and LiveBoard sessionStorage snapshot. A candidate TestPlayer “auto-save” copy mismatch and optional IP city/region lookup are logged for later B2G-9.2/privacy review. No code fix. Route/search/sitemap subchecks remain recorded; complete UI consumer, storage caller/deletion, privacy, source/freshness/learning, shared component and orphan/test-owner traceability remains open. B2G-9.1 gated. B2G-8.6 qualified seal D-B2G-030; B2G-8 overall and M5 not accepted; B2-F G-11 deferred; M6 ineligible.
