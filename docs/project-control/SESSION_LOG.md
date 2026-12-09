@@ -5,7 +5,7 @@
 - Cross-checked the 13 Development Authority names against UDMA first-party pages and the 268-record canonical authority catalogue: 10 exact-name matches and three first-party spelling variants. No authority or alias records were changed.
 - Created 16-row / 27-column WBMSC source capture, new 37-row Session 437 F07 disposition, and bounded owner decision packet for #37/#57.
 - F07 status updated audit-only: 16 cycle-bound; 10 evidence-open; 8 source-ready owner-decision-held within the 37-row denominator; 3 contradicted/no-positive-role; #41 remains outside. #37/#57 are not applied to canonical cycle/role/post data.
-- Updated `scripts/assert-b2g91-reconciliation.mjs` to validate the new source capture, 13/13 authority crosswalk, unretained PDF byte status and 16/10/8/3 counts. Exact push/PR CI pending.
+- Updated `scripts/assert-b2g91-reconciliation.mjs` to validate the new source capture, 13/13 authority crosswalk, unretained PDF byte status and 16/10/8/3 counts. Exact push run 48372783709 and PR run 48372803193 both PASS at tested code candidate `7863a83c7b58534da9ce717670a6834883187c72`; focused contract PASS, B2G-1 24 checks / 6 warnings / 0 failures, B2G-9.1 validator PASS, Jobs build 688 pages / 732 sitemap URLs. Later descendants are docs-only through branch head `a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a`.
 - No canonical data, database/schema/auth/RLS/secrets, deployment, billing, PR merge or PR closure changes. PR #28 remains OPEN/DRAFT/UNMERGED; B2G-9.1 remains IN PROGRESS / NOT SEALED.
 - Next: obtain owner decision on the bounded #37/#57 cycle/post proposal; continue 10 evidence-open and 8 held rows; retain the 09/2025 NKDA, four Bankura PDF byte-custody, filename/body, Purulia and external independent-review qualifications.
 
