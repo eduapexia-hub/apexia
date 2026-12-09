@@ -2063,3 +2063,11 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md](SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md) | Sole Senior — B2G-9.2 truthfulness audit continuation and source guard repair | Found/fixed remaining exam-hall-equivalence copy, malformed literal `\\n` in script/package JSON, and missing tests-page assertions; 12 assertion source guard registered. Exact source checks and package JSON validation pass; full Node/build/CI not run. B2G-9.2 remains IN PROGRESS / NOT SEALED. |
+
+
+
+## New report — 2026-12-10 (Session 446)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md](SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md) | Sole Senior — B2G-9.3 owner-approved IP-derived location removal | Removes IPAPI city/region lookup and profile writes while preserving optional user-selected district; adds three assertions; exact fetched-source meta-check 20/20 PASS. Historical data/schema untouched; repository Node/TS/build/Actions/runtime/manual validation NOT RUN. B2G-9.3 remains open. |
