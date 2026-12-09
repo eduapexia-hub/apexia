@@ -129,9 +129,12 @@ for (const r of f07.records) {
 const unbound = f07.records.filter((x) => x.cycle_binding_status === "UNBOUND_TO_EXACT_CYCLE_OR_NOTICE").length;
 assert(unbound === 37, `F07 exact-cycle/notice-unbound denominator changed unexpectedly: ${unbound}`);
 const semanticSession424 = semantic.records.filter((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424").length;
-assert(semanticSession424 === 84, `Session 424 semantic source-review count must be 84: ${semanticSession424}`);
+assert(semanticSession424 === 86, `Session 424 semantic source-review count must be 86: ${semanticSession424}`);
 const f07Session424 = f07.records.filter((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424").length;
-assert(f07Session424 === 21, `Session 424 F07 source-review count must be 21: ${f07Session424}`);
+assert(f07Session424 === 32, `Session 424 F07 source-review count must be 32: ${f07Session424}`);
+assert(f07.records.find((x) => x.ledger_edge_no === "16").session424_source_status === "FORMFLIX_CONFIRMED_AS_ADMIT_CARD_PORTAL_NOT_CONDUCTING_AUTHORITY", "Formflix must be evidenced as an application/admit-card portal, not a conducting authority, for the bounded 2024 LDA cycle");
+assert(f07.records.find((x) => x.ledger_edge_no === "7").session424_source_status === "EXACT_PSC_FIRE_OPERATOR_2018_CYCLE_REVERIFIED", "PSC Fire Operator 2018 source evidence missing");
+assert(f07.records.find((x) => x.ledger_edge_no === "11").session424_source_status === "EXACT_PSC_FOREST_SERVICE_2018_CYCLE_REVERIFIED", "PSC Forest Service 2018 source evidence missing");
 assert(relations.exam_cycles.length === 0 && relations.exam_cycle_authority.length === 0, "Session 424 must not mint unapproved canonical cycle rows");
 
 const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
@@ -164,5 +167,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 0, exam_cycle_authority: 0, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 84/525", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 21/59; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; 37 exact-cycle/notice-unbound", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
