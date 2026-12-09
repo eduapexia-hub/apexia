@@ -2071,3 +2071,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md](SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md) | Sole Senior — B2G-9.3 owner-approved IP-derived location removal | Removes IPAPI city/region lookup and profile writes while preserving optional user-selected district; adds three assertions; exact fetched-source meta-check 20/20 PASS. Historical data/schema untouched; repository Node/TS/build/Actions/runtime/manual validation NOT RUN. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 447)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md](SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md) | Sole Senior — B2G-9.3 Admin PIN, push lifecycle and privacy-policy corrections | Corrects PIN copy; adds current-browser push unsubscribe/re-register UI using existing endpoint+key verification; corrects policy sync/export/delete claims. 39/39 exact-source meta-check PASS; runtime/Actions/manual/live checks NOT RUN. Retention/account-wide cleanup and operational data-rights workflow remain open. |
