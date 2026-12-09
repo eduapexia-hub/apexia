@@ -1,3 +1,15 @@
+## Senior Session 414 — B2G-9.1 WBMSC 2026 advertisement and employer boundary (2026-12-09)
+
+- Starting PR HEAD after Session 413: d31fe8725a5af9030fbab6ccc30a6cbb4c1ac8f7; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reverified WBMSC issuer-authored Advertisement 02/2026 for Computer Assistant under 13 Development Authorities, one vacancy each. UDMA 2019 rules identify Municipal Service Commission direct-recruitment responsibility; UDMA Order 127(Law) reiterates the WBMSC route and differentiates requisition paths.
+- Distinguished the similarly named wbmsc.gov.in site, which identifies West Bengal Medical Services Corporation Ltd., from the West Bengal Municipal Service Commission at mscwb.org.
+- F07 #57 annotated with exact candidate notice and employer boundary; broad wbmsc-services family remains cycle-unbound. No cycle IDs, alias merges or canonical relations.
+- Ledger: 59 rows / 96 columns, Session 414 added four columns; only #57 reverified; prior annotations retained. Exact-cycle-unbound denominator remains 37. Ledger commit d9ed6955aa37375d411cf0287ff08b127020d734.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md`; report commit 170da0ed237f30115124a1a33e523063c8d09c39.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 413 — B2G-9.1 WBHRB current-host and domain-boundary reverification (2026-12-09)
 
 - Starting verified PR HEAD: 687036b3bd593445f4b4322a88c29ca643a6fa32; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
