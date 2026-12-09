@@ -2028,3 +2028,10 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PR #25 current head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d`; compare from tested candidate: 12 commits ahead, zero behind, changed paths only project-control docs, session report archive and work register. No app/test/package/workflow changes after exact CI.
 - Cloudflare preview success bot comment for b4b39d7 is preview-only evidence; not production or rendered accessibility proof.
 - Session 356 manual/device matrix remains NOT RUN; see Session 374 report. B2G-8.5 not sealed.
+
+
+### Session 376 — current source delta and layout risk
+
+- PR #25 current head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`; compare from exact tested candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`: 25 commits ahead, 0 behind, changed paths only docs/control/session-report/work-register. Source/test/package/workflow unchanged after Actions run 48158453887 SUCCESS.
+- Run 48158471966 CANCELLED; do not count it as evidence.
+- Session 376 source review identifies a potential fixed top-notice overlap risk at narrow/200% zoom when multiple variable-height status states coexist. Not confirmed without rendered browser/device execution. Manual matrix remains NOT RUN; see Session 376 report.
