@@ -1,3 +1,10 @@
+## Current verified checkpoint — Senior Session 397 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 397 reopened first-party PSC notices for eight F07 edges: Audit & Accounts (#1), Clerkship (#3), Fire Operator (#7), ICDS Supervisor (#25), Judicial Service (#28), Miscellaneous Services (#32), MVI (#38), and WBCS (#55).
+- Candidate advertisement evidence now distinguishes exact cycles and subtypes: AAS 12/2021; Clerkship 12/2024; Fire Operator 15/2018; ICDS 08/2019; Judicial Service 9/2024; Miscellaneous Services 13/2024; MVI Technical 18/2024 and Non-Technical 17/2024; WBCS 08/2024.
+- These remain candidate-cycle evidence only. No canonical cycle IDs or public relation rows were populated because several exam records are multi-cycle families and role/employer/appointment boundaries remain. See docs/project-control/session-reports/SESSION-2026-12-09-397-senior-B2G9-1-PSC-exam-family-cycle-evidence-review.md.
+- The reconciliation CSV retains 59 rows and all prior Session 394–396 fields; Session 397 adds four evidence columns for eight rows. No tests, Actions, DB operations, canonical mutations, deployment, billing, merge or PR closure. B2G-9.0 remains owner-accepted sealed with qualifications.
+
 ## Current verified checkpoint — Senior Session 396 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 396 reverified the PSC's official 01-02-2024 domain-migration announcement: `wbpsc.gov.in` was retired in favour of `psc.wb.gov.in`. Twelve F07 PSC legacy-domain rows now carry bounded source provenance; they remain aliases, not extra Commission identities.
