@@ -1,3 +1,17 @@
+## Senior Session 423 — B2G-9.1 co-operative rules and reconciliation integrity (2026-12-09)
+
+- Start branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; handover SHA verified at entry: `07a2c583277a9bc34c0b648ed26c382cde2449f8`.
+- Reopened official Government of West Bengal Co-operation Department *West Bengal Co-operative Societies Rules, 2011*: Rules 104A–106 and 152 (official PDF pp. 39–41 and 65–67). This supports the distinct WEBCSC/co-operative recruitment remit; it does not prove each co-operative post/cycle. Official webcsc.org notice originals remain outstanding.
+- Appended four columns to F07: 59 rows / 124 columns; edge #5 annotated with first-party statutory rules; 37 exact-cycle/notice-unbound remain.
+- Added 525-row / 12-column proposal-only remediation register mapping one-to-one to the semantic audit. 53 alias duplicate candidates; 36 contradiction/scope candidates; 10 eligibility relation-type candidates; six unsupported PSC-SAE holds; five conflicting route reviews; 95 lexical-only source reviews; 320 other scoped source reviews. Every row is PROPOSED_NOT_APPLIED.
+- Added `scripts/assert-b2g91-reconciliation.mjs` and `.github/workflows/b2g91-reconciliation.yml`. Initial run exposed a wrong expected authority blob SHA; corrected exact pin and reran. Latest exact-head push run 48257054400 PASS and PR run 48257067941 PASS at `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`.
+- Deterministic gate checks pinned source blob SHAs, denominators, endpoints, uniqueness, 525-row structural/semantic mapping, F07 59/59 keys+roles and 37 unbound, seven notice metadata rows and proposal-only candidate register. It is not a source-truth adjudication, PDF body/hash test, app build/runtime test or independent review.
+- Seven notice-vacancy metadata rows PASS; source PDF bodies and SHA-256 values remain unverified. `vacancy_post`, `exam_cycles`, `exam_cycle_authority` remain empty.
+- No canonical JSON/relations, authority identities, cycle IDs, DB/schema/auth/RLS/secrets, live data, deployment, billing or merge changed. PR #28 remains OPEN/DRAFT/UNMERGED; no junior assignment.
+- Report: `session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md`. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 422 — B2G-9.1 co-operative and health-board scope (2026-12-09)
 
 - Starting branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; prior verified Session 421 checkpoint was `cd51e5ae3dbbc3a827da3a5a78546677ce5af700`.
