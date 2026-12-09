@@ -2978,4 +2978,4 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Current F07 gap assertion passes: 16/37 historical exact-cycle gaps have cycle records/role edges; 21/37 remain open. No denominator relaxation.
 - Canonical additive migration remains 27 cycles / 27 role edges / 2 aliases; 20 verified / 7 review_required. All 59 legacy exam_authority edges and 35 exams.authority_slugs values remain exact against baseline; vacancy_post=0.
 - Earlier run 48265923699 failed on a validator declaration-order ReferenceError; fixed without changing expected data/counts. Exact-head run 48266148423 confirms the corrected validator passes.
-- B2G-9.1 remains IN PROGRESS / NOT SEALED: 21 cycle gaps, seven original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED: 18 cycle gaps, three contradicted/no-positive-role dispositions, seven original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open.
