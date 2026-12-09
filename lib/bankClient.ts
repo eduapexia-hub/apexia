@@ -19,7 +19,7 @@ const shardCache = new Map<string, Promise<ShardQ[]>>();
 
 export function fetchBankManifest(): Promise<BankManifest> {
   if (!manifestP) {
-    const request = fetch("/bank/manifest.json").then((r) => { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); });
+    const request = fetch("/bank/manifest.json", { credentials: "omit", cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); });
     manifestP = request;
     // A rejected promise must not poison the module cache: user retry needs a fresh request.
     void request.catch(() => { if (manifestP === request) manifestP = null; });
@@ -32,7 +32,7 @@ export function fetchSubjectShard(subject: string): Promise<ShardQ[]> {
     const request = fetchBankManifest().then((m) => {
       const s = m.subjects.find((x) => x.name === subject);
       if (!s) return [] as ShardQ[];
-      return fetch("/bank/" + s.file).then((r) => { if (!r.ok) throw new Error("shard " + r.status); return r.json(); });
+      return fetch("/bank/" + s.file, { credentials: "omit", cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("shard " + r.status); return r.json(); });
     });
     shardCache.set(subject, request);
     // Evict rejected shards so the retry path can actually request them again.
@@ -43,7 +43,7 @@ export function fetchSubjectShard(subject: string): Promise<ShardQ[]> {
 
 /* Daily Quiz pool: one small stratified sampler file, not the whole bank. */
 export function fetchSampler(): Promise<ShardQ[]> {
-  return fetch("/bank/sampler.json").then((r) => { if (!r.ok) throw new Error("sampler " + r.status); return r.json(); });
+  return fetch("/bank/sampler.json", { credentials: "omit", cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("sampler " + r.status); return r.json(); });
 }
 
 /* Full-bank load — ONLY for full mocks, and only when a paper is started.
