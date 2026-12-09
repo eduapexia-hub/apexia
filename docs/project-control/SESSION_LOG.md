@@ -2596,3 +2596,14 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 ### Session 372 final exact-head result
 
 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS at exact application candidate `7a57d672c09c653b485a71c394f6ea0590855c56`: B2G-8.5 7/7; inherited network UX 28/28; AdminEditors 16/16; TypeScript; production build; 1,300/1,300 pages; R18/gallery/editable reasoning 88/88/snapshot manifest 10/10 assertions PASS. Snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. Current PR head `1309fcff49bcd72f46238f25a7e59995488a464d` has 11 documentation-only commits after tested candidate. Manual device/browser/installability/accessibility/network/storage/push/no-JS checks remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+## Senior Session 374 — B2G-8.5 exact-head CI closure and manual-gate continuation (2026-12-09)
+
+- Recovered Library ApexJobMasterGPT.md, Sessions 370–373, Session 356 checklist, current PR #25 and control centre.
+- Re-fetched Actions run 48158453887: SUCCESS at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1. Locked install, 8 source checks, inherited network UX/AdminEditors suites, TypeScript, production build and assertions all completed successfully.
+- Current PR #25 head b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d is 12 commits ahead of tested candidate; compare confirms changes only in project-control documents, work register and Session 373 report. App/test/package/workflow source unchanged; successful run remains applicable to current source.
+- Cloudflare preview bot reports successful preview for b4b39d7; preview-only, not production or accessibility evidence.
+- Physical Android/browser installability, standalone launch, rendered responsive/zoom/safe-area, keyboard/focus, TalkBack/desktop reader, rendered contrast, network/API retry, storage lifecycle, service-worker multi-tab, push/deep-link and no-JS checks remain NOT RUN.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. No merge/deployment/production/DB/auth/secrets/billing action.
+- Report: `session-reports/SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md`. Next: continue Session 356 manual matrix with named devices/browser/OS and evidence, or preserve NOT RUN qualifications and prepare owner-facing qualified acceptance packet if device access blocks testing.
