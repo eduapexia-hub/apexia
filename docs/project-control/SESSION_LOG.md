@@ -1,3 +1,16 @@
+## Senior Session 381 — B2G-8.6 performance/integrity/regression kickoff (2026-12-09)
+
+- Owner-authorized sequential continuation after B2G-8.5 qualified seal D-B2G-029.
+- Created isolated branch `senior/b2g86-performance-regression-2026-12-09` from 8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; draft PR #26 targets 8.5 branch. PR #25 remains OPEN/DRAFT/UNMERGED.
+- Initial code/test candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run 48234137643 in progress at checkpoint; locked dependency installation passed, TypeScript underway.
+- Added static artifact audit script + package command, exact-build workflow, and fail-closed service-worker activation cleanup rejection test. No runtime worker/cache changes.
+- Audited existing performance artifacts: both baselines dated 2026-11-20; assert-perf consumes static committed metrics and synthesizes an empty third-party list. Not fresh browser/network evidence. Bundle and route checks existed outside the build chain; workflow now runs them post-build.
+- No Cache Storage writes, no offline asset allowlist, no production/deployment/DB/auth/secrets/billing action. B2G-8.5 manual qualifications remain NOT RUN and carry forward.
+- Next: inspect exact run terminal logs; measure current export, then obtain fresh browser metrics only with reproducible free tooling. If unavailable, retain LCP/CLS/HTTP/device metrics as NOT RUN.
+- Report: `session-reports/SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md`.
+
+---
+
 ## Senior Session 380 — B2G-8.5 qualified seal and B2G-8.6 release (2026-12-09)
 
 - Owner explicitly directed closure of 8.5 and progression to 8.6; recorded D-B2G-029 as SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.
