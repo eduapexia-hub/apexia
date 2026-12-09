@@ -1,3 +1,8 @@
+
+
+## Addendum — contact/data-rights channel (exact-head source read)
+
+Inspected `app/contact/page.tsx` at blob `194a7e6b457b5ea54538743490db8c2284cbc6ed`. The page says its in-app Help/Contact form is “arriving with the student account sync” and that an official email will be published at launch. Thus no operational contact/request channel is evidenced by this page. F9.3-004 is stronger than merely “not verified”: the inspected page itself describes the form/email as future work. The policy must not rely on a contact fallback until a monitored channel and handling process are implemented.
 # Senior Session 445 — B2G-9.3 account-data and push-lifecycle inventory (2026-12-10)
 
 **Disposition:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED  
