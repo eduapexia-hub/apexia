@@ -1,3 +1,10 @@
+## Session 413 — WBHRB current-host and domain-boundary reverification
+
+- Current WBHRB homepage: https://www.wbhealthprotal.org/ — self-identifies as the Board's "Only Official Website"; provides Online Application, interview call-letter and Notices sections; current notices include post-specific advertisements and HRB SEC / Department of H&FW follow-ups. Web evidence: turn134270view0, lines 2–16, 21–30 and 33–52.
+- Department of Health & Family Welfare ApplicantLogin: https://hr.wbhealth.gov.in/ApplicantLogin/ — labels itself Department of H&FW, Government of West Bengal, and lists multiple district/programme application streams. The inspected page does not establish WBHRB ownership or any redirect/alias to hrb.wb.gov.in or wbhrb.in. Web evidence: turn134270view1, lines 4–15, 28–43 and 56–74.
+- F07 #23/#24 annotated with bounded host/role findings; candidate alternate-domain ownership/history remains unresolved. 59 rows / 92 columns; 37 exact-cycle/notice-unbound remain. No canonical identities, aliases, cycle IDs or graph changes.
+- Report: [Session 413](session-reports/SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md).
+
 ## Session 408 — ICDS Supervisor and Miscellaneous Services cycles
 
 - PSC detailed Advertisement 8/2019: https://psc.wb.gov.in/Download?param1=Ad_20190904171139_8-2019.pdf&param2=advertisement — direct recruitment to ICDS Supervisor (Female only) under WCD&SW Department; PSC selection stages; 2,954 vacancies.
