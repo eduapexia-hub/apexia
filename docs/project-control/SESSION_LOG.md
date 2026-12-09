@@ -1,3 +1,10 @@
+## Session 383 — static audit accounting addendum (2026-12-09)
+
+- Source review identified per-route combined-size double counting: inline JS is included in HTML and added again to JS before combined totals. Per-route combined estimates remain provisional; fix and add a focused fixture regression after run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific issue.
+- No source change while exact-SHA run is active.
+
+---
+
 ## Senior Session 383 — B2G-8.6 route, freshness and offline-boundary review (2026-12-09)
 
 - Re-polled exact candidate run 48234137643: steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited suites 10–13 PENDING. Job-log retrieval still returns storage 404 while active; not a test failure.
