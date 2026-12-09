@@ -2626,3 +2626,13 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Fresh source review found a potential fixed-position notice stack overlap/obscuration risk: offline, registration-error, update-ready/failure/active states use hard-coded top offsets 8/64/120px despite variable text/control heights. This is an unverified rendered risk, not a confirmed defect; prioritize simultaneous statuses at narrow viewport and 200% zoom.
 - No browser/device/screen-reader execution available. Manual matrix remains NOT RUN; no app changes, merge, deployment, DB/auth/RLS/secrets/cache/billing action.
 - B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 376 report.
+
+
+## Senior Session 377 — B2G-8.5 responsive status stack remediation and CI (2026-12-09)
+
+- Continued Session 376 risk remediation. `components/PwaSetup.tsx` now places offline/registration/update notices in a single responsive vertical stack; fixed 8/64/120px offsets removed. Stack measures content with ResizeObserver and remeasures on state/resize; messages wrap; pointer events are restricted to actual notices; bottom install pill moves below measured stack.
+- Added ninth B2G-8.5 source assertion to guard measured stack/ResizeObserver/wrapping/interaction boundaries and reject legacy offsets.
+- Fixed workflow PR base branch from stale B2G-8.4 branch to current B2G-8.5 branch. Workflow remains read-only and branch-scoped.
+- Exact new Actions run 48231321251 at app/test SHA dffc36bab1f71d913bfae869a93b2036da72b440 observed PENDING; no jobs/result available at checkpoint. Do not claim PASS until run completes. Previous run 48158453887 applies only to old source SHA.
+- No device/browser runtime available. Manual installability/accessibility/rendered/network/storage/worker/push/no-JS gates NOT RUN. No merge/deploy or protected system changes.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 377 report.
