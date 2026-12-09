@@ -3173,3 +3173,38 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - PSC is selection/conducting body; Transport Department is named department. Technical and Non-Technical MVI posts/cycles remain distinct. Annotated F07 edge #38 only; other 58 rows not reverified in Session 412. Ledger 59 rows / 88 columns; latest CSV blob `e009c746d8b771c61777bfe056a6952dd02e22bc`; ledger commit `acd613351a110826df9545a462a2f3fcde0cd96d`.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md`; report commit `a0be01682a52cf636c689beb2f0889fdfb16d30b`.
 - No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+
+## Senior Session 426 — exact-head integrity and closure plan (2026-12-09)
+
+- Revalidated exact PR workflow run 48262509904 at 49a4040; source snapshot and audit-artifact integrity PASS only.
+- Reconfirmed 147/147 LOW and 95/95 lexical-only review/disposition coverage, 37 F07 exact-cycle gaps, 35 ready / 24 held, and seven PDF body/hash gaps.
+- No canonical mutation; B2G-9.1 remained IN PROGRESS.
+
+## Senior Session 427 — owner-approved 35-row disposition and compatibility review (2026-12-09)
+
+- Recorded D-B2G-032 for exactly 35 ready F07 rows; 24 held rows excluded.
+- Completed row-level implementation disposition, consumer review and additive contract check. Preserved all 59 legacy edges and 35 exam memberships.
+- Identified source scope corrections/qualifications including Food SI #9, Misc Services #32, Power OE #43, Forest #11, WBSSC #51/#58, Fire Operator #7 and MVI #38. No canonical JSON changed in this session.
+
+## Senior Session 428 — additive cycle-authority migration and exact CI (2026-12-09)
+
+- Applied 27 cycle records, 27 cycle-role edges and two alias crosswalks under D-B2G-032; 20 verified / 7 review_required.
+- Preserved 59/59 legacy exam_authority rows and 35/35 exams.authority_slugs values; vacancy_post remains 0.
+- Exact run 48266148423 SUCCESS at 53f0c0e: cycle contract, B2G-1 validator (24 checks / 6 warnings / 0 failures), B2G-9.1 integrity and Jobs build (688 pages / 732 sitemap URLs) PASS.
+- 16/37 historical gaps have cycles; 12 remain evidence-open, six source-ready held and three contradicted/no-positive-role. Seven PDF body/hash and independent review gates remained open.
+
+## Senior Session 429 — held-row source recovery and owner decision packet (2026-12-09)
+
+- Recovered first-party source candidates for held F07 edges #1, #15, #17, #19, #21, #41 and #50; 16 candidate rows documented. No canonical data change.
+- Historical 37-gap denominator: 16 cycle-bound, 12 evidence-open, six source-ready held, three contradicted/no-positive-role; #41 is an additional held candidate outside the denominator.
+- Exact PR run 48267282430 SUCCESS at tested source revision 9af5298: focused cycle contract, 24-check B2G-1 validator (six warnings), B2G-9.1 integrity and 688-page/732-sitemap Jobs build PASS.
+- Seven additional source candidates remain outside D-B2G-032 and require a separate owner decision. The 24 held rows remain excluded.
+
+## Senior Session 430 — exact-head closeout readiness and owner review (2026-12-09)
+
+- Reconciled current branch HEAD 524d310 against tested source revision 9af5298: four commits ahead, zero behind; only CURRENT_STATE and Session 429 report changed, documentation-only. No app/data/test/workflow changes after successful PR run 48267282430.
+- Reviewed complete job logs: cycle contract PASS; B2G-1 validator 24 PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
+- Attempted retrieval of all seven official vacancy PDF bodies; web retrieval could not access the CDN URLs and runtime DNS resolution failed. No bytes or hashes claimed.
+- Updated owner review packet and control/archive records. B2G-9.1 remains IN PROGRESS / NOT SEALED pending owner second review, 12 evidence-open cycle gaps, seven PDF body/hash gaps and residual semantic warnings.
+
