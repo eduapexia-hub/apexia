@@ -26,3 +26,8 @@ No interactive browser or device runtime available; actual Android installabilit
 
 ## Disposition / next
 After exact Actions run completes, inspect failed logs and correct only reproducible issues, then exact-head rerun. If CI PASS, automated source/build gate can be marked PASS for this candidate only. B2G-8.5 remains IN PROGRESS / NOT SEALED until manual evidence or explicit owner-qualified acceptance. See Session 356 checklist. No self-seal.
+
+
+## Session 377 final checkpoint addendum
+
+At final recheck, PR #25 head is `d6dc409c0f3dbc34cc74754b75119077b7a291bf`, OPEN/DRAFT/UNMERGED. Compare from the successful old application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1` reports 42 commits ahead/0 behind. Files include the intended app change in `components/PwaSetup.tsx`, ninth test change and workflow trigger correction, plus the session 356 checklist/control/session reports/work register; do not describe all 42 commits as documentation-only. Exact Actions run `48231321251` for test candidate `dffc36bab1f71d913bfae869a93b2036da72b440` is still PENDING and job list returned empty at final check. Source/build gate for new app change remains NOT VERIFIED pending completion. Prior 48158453887 is old app candidate only. Manual device/browser gates NOT RUN. No merge/deploy.
