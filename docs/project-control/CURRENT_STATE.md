@@ -3237,3 +3237,12 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F9.3-001 prospective source path remediated; historical values/columns and deployed/alternate paths unverified. F9.3-005 copy correction retained; runtime open. F9.3-006/007 manual and deployed acceptance NOT RUN.
 - PR #30 remains OPEN/DRAFT/UNMERGED. B2-F G-11 deferred; M5 not accepted; M6 closed.
 - Report: `session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
+
+
+## Current checkpoint — Senior Session 449 (2026-12-10)
+
+**B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Owner supplied `edu.apexia@gmail.com` as the proposed privacy/data-rights inbox and confirmed they will monitor it. Destination and primary-monitor responsibility are owner-confirmed, not independently verified. Mailbox access/delivery test, backup monitor, response targets/escalation, identity-verification procedure, restricted case register, complete data map and export/deletion fulfilment remain open. Keep the privacy-policy disclosure unchanged; do not publish the address as an operational channel yet.
+
+Session 449 rechecked `push-lifeline` and Step 531 migration: endpoint+key-matched idempotent unsubscribe; no account ownership column in inspected migration; delivery modes disabled; push_log has no retention rule in inspected migration; rate-limit RPC implementation/backing-state lifecycle and full writer/deleter inventory remain unverified. GitHub indexed code search returned no indexed match for `consume_push_rate_limit`; this is not proof of absence. No deployed DB/function/mailbox query, tests, Actions, build, production or data changes.
+
+Session 449 report: `docs/project-control/session-reports/SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md`. Session 448 proposal updated with owner contact confirmation and operational gates. Push Option A remains recommended but not explicitly owner-selected. B2G-8.3 remains separately open; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
