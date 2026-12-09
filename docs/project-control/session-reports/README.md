@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 405)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md](SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md) | Sole Senior — B2G-9.1 Audit & Accounts cycle separation | Distinguished open recruitment cycles 2022 (13/2022), 2023 (18/2023), 2024 (10/2024), limited departmental promotion exams (10/2022 and 01/2025), and officer professional exams. F07 edge #1 annotated; no canonical cycle joins. |
+
 ## Session 404 extension — additional PSC Food SI evidence
 
 Session 404 also reverified the official PSC result/recommendation for Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018, and the PSC annual report's 27-01-2019 exam date. F07 edge #9 annotated; original detailed advertisement/rules remain unrecovered. Two Session 404 rows (#3 and #9) now annotated; 57 not reverified. See [Session 404 report](SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md).
