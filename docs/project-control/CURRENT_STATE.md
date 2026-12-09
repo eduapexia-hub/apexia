@@ -1,3 +1,44 @@
+# Current State — Apexia Jobs
+
+**As of:** 2026-12-09, Senior Session 419  
+**Repository:** `eduapexia-hub/apexia`  
+**Active branch:** `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
+**Pull request:** [#28 — B2G-9.1](https://github.com/eduapexia-hub/apexia/pull/28), OPEN / DRAFT / UNMERGED
+
+## Milestone status
+- B2G-9.0: SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-031.
+- B2G-9.1: IN PROGRESS / NOT SEALED. Identity, cycle, route and relation reconciliation remains read-only.
+- B2G-8 overall: NOT SEALED.
+- B2-F G-11: DEFERRED / OPEN / NOT SEALED.
+- M5: NOT ACCEPTED. M6 must not begin before owner acceptance of M5.
+
+## Verified Session 419 results
+- F07 #37: official UDMA 2019 Development Authority rules support Municipal Service Commission direct recruitment for SAE Civil/Electrical/Mechanical in Development Authority establishments. MKDA Advertisement 17/2025 is available only as a third-party-hosted issuer-authored copy; official WBMSC-hosted original remains outstanding.
+- F07 #48: PSC Advt. 09/2022 is Junior Engineer, not SAE. No exact first-party PSC SAE cycle notice recovered; #48 remains unresolved and unbound.
+- F07 crosswalk: 59 rows, 116 columns; Session 419 annotated #37/#48 only; 57 not reverified; 37 exact-cycle/notice-unbound remain.
+- Legacy relation structural inventory: 380 authority-post + 145 exam-post rows = 525. Zero duplicate pairs and zero unresolved endpoint references on exact source snapshot. Semantic and cycle/notice meaning remains unreviewed; no canonical graph changes.
+- Source populations: 268 authorities, 35 exam families, 348 posts. Public `exam_cycles`, `exam_cycle_authority` and `vacancy_post` arrays remain empty in the reviewed export; do not infer joins.
+
+## Important artifacts
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md`
+- 525-edge inventory: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv`
+- F07 crosswalk: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`
+- Population baseline: `docs/b2g/B2G-9.1_RELATION_POPULATION_BASELINE_SESSION393_2026-12-09.csv`
+
+## Next actions
+1. Recover first-party WBMSC-hosted SAE/municipal notices and exact archive locators.
+2. Continue evidence review of remaining F07 edges; preserve unresolved and contradicted states.
+3. Semantically review 380 authority-post and 145 exam-post legacy pairs; structural validity is not semantic acceptance.
+4. Trace all seven notice-vacancy links to exact source notices and vacancy entities; do not invent vacancy-post links.
+5. Complete B2G-9.1 exit review and request owner acceptance only when evidence and exclusions are fully documented.
+
+## Safety boundary
+No canonical JSON, app code, database/schema/auth/RLS/secrets, live writes, Actions dispatch, deployment, billing, merge, or destructive Git action. PR #28 remains draft/unmerged. The qualified B2G-9.0 seal is untouched.
+
+---
+
+## Prior checkpoint — Senior Session 418 (2026-12-09)
+
 ## Current verified checkpoint — Senior Session 418 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
