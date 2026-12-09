@@ -1,3 +1,12 @@
+## Session 444 — push-delivery copy correction
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| F9.3-005 push-alert claim accuracy | SOURCE COPY REMEDIATED / ASSERTIONS AUTHORED / NOT RUN | PushSetup now distinguishes browser subscription registration from disabled exam-alert delivery; five assertions added to existing guard. Run exact-candidate Node guard and relevant UI/runtime checks. |
+| B2G-9.2 narrow reopen | OPEN FOR F9.3-005 ONLY | D-B2G-035 qualified seal otherwise preserved; no broad reopening or claim that 9.2 runtime gates passed. |
+| B2G-9.3 overall | IN PROGRESS / NOT ACCEPTED / NOT SEALED | F9.3-001..004, F9.3-006..007 remain unresolved/unverified; manual responsive/accessibility and exact-candidate gates remain. |
+
+---
 ## Session 443 — B2G-9.3 acceptance status
 
 | Gate | Status | Evidence / next action |
