@@ -56,3 +56,21 @@ Continued B2G-8.6 from Session 383. Corrected the static artifact audit's route 
 - Current candidate: https://github.com/eduapexia-hub/apexia/commit/e6ff51bbeee51e9c06da8d260a5c58a5664c2e19
 - Static audit: `scripts/b2g86-static-artifact-audit.mjs`
 - Fixture test: `tests/b2g86/static-artifact-audit.test.mjs`
+
+## Replacement run 48237067468 — completed audit and regression finding
+
+Run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468) on exact candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19` reached terminal FAILURE at B2G-8.3 service-worker regression step 11. This was not a build or audit failure:
+- PASS: dependency install, TypeScript, production build, route/question-bank integrity, bundle/practice HTML bounds, audit fixture regression, full static artifact audit.
+- Static audit PASS: 2,024 generated HTML files, 67 JS chunks, 1 CSS file, 0 missing local JS/CSS references.
+- Aggregate export measurements (raw / gzip / Brotli quality 5): HTML 63,122,800 / 14,093,953 / 12,414,415 bytes; JS 3,485,886 / 1,257,027 / 1,147,221 bytes; CSS 53,946 / 9,949 / 9,218 bytes.
+- Largest JS chunk is admin page bundle: 1,911,989 raw / 773,993 gzip / 692,283 Brotli bytes. Largest per-route referenced gzip total is admin.html at 1,021,796 bytes (HTML 4,206; referenced JS 1,007,641; CSS 9,949). Existing bundle gate passed; retain the admin bundle as a performance warning and not as a fresh browser metric.
+- Audit emits all 2,024 generated HTML paths in its JSON report; this is the exact export denominator. It is distinct from 37 source entry points and the 13 named smoke paths.
+
+### Regression failure diagnosis and fix
+- B2G-8.3 service-worker suite: 5/6 passed. Only the offline notice wording assertion failed because the test expected stale text `Online-only pages and live updates may be unavailable`, while current `PwaSetup.tsx` correctly says `Your browser reports that you’re offline. Live requests may fail; no offline content is guaranteed.`
+- This is a stale test expectation, not evidence of a runtime service-worker failure. Updated `tests/b2g83/service-worker-safety.test.mjs` to assert the actual current truthful copy and retain the negative assertion against the former false saved-pages claim.
+- Workflow steps 12–14 were skipped after step 11 failed. Do not count those suites as passed.
+
+### Current exact-candidate rerun
+- Fix commit: `7b0470bccd369ee39c94a87cedd1973391d5e787`.
+- A fresh push run is expected for that exact head; retrieve its run ID and wait for terminal status. Only the stale assertion was changed after the audited candidate; the static audit/build source remains unchanged.
