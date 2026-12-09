@@ -2989,3 +2989,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - F07 ledger remains 59 rows, now 84 columns; four rows annotated in Session 411 and 55 marked not reverified. Existing cycle bindings and IDs preserved. Latest CSV blob `68912f3b5f10d90ced6e9c7775121856f5437c4b`; ledger commit `e4ac45c7761e452a49192afba747af6cae725e2c`.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md`. Report commit `693d9d01a0a664aece45cfa1c8f945db9e3d7cd3`.
 - No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+
+### Senior Session 412 — B2G-9.1 Motor Vehicles Inspector cycle separation (2026-12-09)
+
+- Reopened PSC first-party notices for MVI (Non-Technical) Advt 21/2018 and 32/2019, MVI (Non-Technical) Advt 17/2024, and MVI (Technical) Advt 18/2024. Distinguished the 2023/2024 court-compliance recommendation events for Advt 21/2018 from new cycles.
+- PSC is selection/conducting body; Transport Department is named department. Technical and Non-Technical MVI posts/cycles remain distinct. Annotated F07 edge #38 only; other 58 rows not reverified in Session 412. Ledger 59 rows / 88 columns; latest CSV blob `e009c746d8b771c61777bfe056a6952dd02e22bc`; ledger commit `acd613351a110826df9545a462a2f3fcde0cd96d`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-412-senior-B2G9-1-MVI-technical-nontechnical-cycle-separation.md`; report commit `a0be01682a52cf636c689beb2f0889fdfb16d30b`.
+- No app/DB/schema, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
