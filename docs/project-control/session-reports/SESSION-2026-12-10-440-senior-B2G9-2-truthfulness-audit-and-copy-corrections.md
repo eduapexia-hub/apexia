@@ -3,7 +3,7 @@
 Date: 2026-12-10  
 Workstream: B2G-9.2 — User-facing truthfulness and content-state audit  
 Branch: `senior/b2g92-truthfulness-audit-2026-12-10`  
-PR #30: OPEN / DRAFT / UNMERGED; stacked on B2G-9.1 relay branch  
+PR #30: OPEN / DRAFT / UNMERGED; stacked on B2G-9.1 relay branch. Latest reconciled pre-report branch SHA `98d9a7468ca12917575cedc61c594c82dcaaa9fe`; compare to PR base `47bab1fa22110675b8a7b606d8c0b65943d19d17`: 33 commits ahead / 0 behind, 14 changed files (3 app copy files, assertion script, package command, and project-control/report docs only). No canonical/generated/data/DB/production changes.  
 Base: B2G-9.1 relay branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 Scope: audit user-facing claims against implementation; make narrow source-copy corrections and add a deterministic source assertion. No production/runtime claims.
 
@@ -47,8 +47,8 @@ B2G-9.1 remains owner-accepted sealed with qualifications; not reopened. B2G-8.3
 
 ## Validation
 
-- Source reviewed via GitHub file fetch at the new B2G-9.2 branch. PR #30 metadata confirms OPEN / DRAFT / UNMERGED, base B2G-9.1 branch, head SHA `2b8f02b0fb4c7b622359f839de6075c1b68a7df8`.
-- The ten assertions were evaluated against fetched exact-branch source files via V8 and **all 10 PASS**. The repository Node script itself has not been executed in a full checkout/runtime.
+- Source reviewed via GitHub file fetch at the new B2G-9.2 branch. PR #30 metadata confirms OPEN / DRAFT / UNMERGED, base B2G-9.1 branch, head SHA `98d9a7468ca12917575cedc61c594c82dcaaa9fe`.
+- The ten assertions were evaluated against fetched exact-branch source files via V8 and **all 10 PASS**. GitHub compare confirms only the intended three UI-copy files, test assertion, package script and project-control/session documentation changed. The repository Node script itself has not been executed in a full checkout/runtime.
 - TypeScript, full build, generated outputs, browser/device behavior, email service, Supabase runtime, and privacy/security review are **NOT RUN / NOT PROVEN**.
 - No GitHub Actions workflow dispatched; no billing/quota risk incurred.
 - No canonical data, frozen artifacts, generated Jobs/Life outputs or database records changed.
