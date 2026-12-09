@@ -1,3 +1,13 @@
+## Senior Session 383 — B2G-8.6 route/freshness/offline boundary checkpoint (2026-12-09)
+
+- Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) remains IN_PROGRESS. Steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 PENDING. Logs unavailable while active; no terminal conclusion/metrics.
+- Route denominators: prior Session 344/355 source inventory = 37/37 route entry files; current `check:routes` = 13 named output paths plus question-bank integrity. Full generated-export route count/reconciliation remains OPEN. Do not infer current 1,300 page count from prior builds.
+- Re-read approved 8.1 contract: network-required default; personal/account/admin/owner/mutation and Supabase-published content excluded from SW cache; `checkedAt` and `publishedAt` remain distinct. Current worker is network-only, no Cache Storage content reads/writes; offline asset-cache completeness is NOT APPLICABLE, not a pass.
+- No-JS browser execution, fresh Core Web Vitals/HTTP waterfall and all 8.5 manual device/browser/accessibility/storage/worker/push qualifications remain NOT RUN.
+- Session 383 report added and indexed. No app/test/package/workflow change. B2G-8.6 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 382 — B2G-8.6 exact-run follow-up (2026-12-09)
 
 - Live PR #26 remains OPEN/DRAFT/UNMERGED on `senior/b2g86-performance-regression-2026-12-09`; PR #25 remains OPEN/DRAFT/UNMERGED. At the review checkpoint, PR #26 head was `73d5358f8e72b736dbbc3f53b726f6a756bb7208`; Session 382 report and archive index are committed and visible.
