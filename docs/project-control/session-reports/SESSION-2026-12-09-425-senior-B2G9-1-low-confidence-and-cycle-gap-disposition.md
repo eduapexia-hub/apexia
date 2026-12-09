@@ -98,7 +98,19 @@ Created:
 - PSC-SAE remains unsupported by the reviewed PSC JE evidence; Junior Engineer is not Sub-Assistant Engineer.
 - WBCSC SET is an eligibility-test family, not appointment recruitment; WBBPE TET is an eligibility test, separate from primary teacher appointment recruitment.
 
-## 3. Ledger and validation state
+## 3. F07 canonical role proposal and owner approval packet
+
+Created `docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv` and `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`.
+
+- The 59-row proposal register now has 18 columns, one-to-one with all legacy F07 `exam_authority` edges.
+- Every row includes its exact zero-based JSON pointer (`/exam_authority/0` through `/exam_authority/58`), current legacy role, proposed action, cycle scope, proposed controlled role, proposed authority reference, evidence grade, source locators, authority/employer boundary, remaining gap and owner-approval gate.
+- **35 OWNER_DECISION_READY** rows: 11 PSC legacy-host duplicate edges; four contradicted DLSA/WBSLSA/WBERC edges; Formflix's LDA 2024 portal-role correction; 17 cycle-scoped exam/recruitment role candidates; and two WBSSC legacy-host crosswalk rows.
+- **24 HOLD_SOURCE_OR_IDENTITY_GAP** rows: original notice gaps, uncertain aliases, district employer identity splits, historical KPS authority creation, incomplete municipal/WEBCSC sources, unresolved Upper Primary TET issuer and unsupported PSC-SAE evidence.
+- All 59 remain `PROPOSED_NOT_APPLIED`. The approval packet requests a decision only on the 35 ready rows; it excludes all 24 held rows and does not approve PR merge, deployment, DB/schema/auth/RLS changes or billing.
+
+The packet is a reviewed row-level proposal, not permission to mutate canonical JSON. The 35/24 readiness split and all zero-based pointers are enforced by the deterministic validator.
+
+## 4. Ledger and validation state
 
 - Semantic ledger: 525 rows / 28 columns.
 - Session 424 semantic source review: 86 rows.
@@ -111,7 +123,7 @@ Created:
 - Cycle candidate register: 37 rows / 12 columns, one-to-one with all 37 unbound F07 edges.
 - Canonical `exam_cycles[]` and `exam_cycle_authority[]` remain empty. The 59 legacy exam-authority edges and roles remain unchanged.
 
-## 4. CI validator update
+## 5. CI validator update
 
 Updated `scripts/assert-b2g91-reconciliation.mjs` to enforce:
 - semantic ledger 525 rows / 28 columns;
@@ -124,7 +136,7 @@ Updated `scripts/assert-b2g91-reconciliation.mjs` to enforce:
 
 The previous exact-head Actions checks at Session 424 passed at `5616dabacd77c39109880eaf758ac352ae8ecffd`. Session 425's latest validator candidate is `8e99e4db67817a91fdba02ea04f18815e47c10bc`; its exact-head Actions run is pending at report creation and must be checked before this report is treated as CI-verified.
 
-## 5. Exit-gate assessment — NOT READY TO SEAL
+## 6. Exit-gate assessment — NOT READY TO SEAL
 
 | Gate | Status | Reason |
 |---|---|---|
@@ -138,7 +150,7 @@ The previous exact-head Actions checks at Session 424 passed at `5616dabacd77c39
 | Independent review | NOT PERFORMED | No second human reviewer. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, canonical remediation, PDF custody and independent review remain open. |
 
-## 6. Next work
+## 7. Next work
 
 1. Turn the 37-edge candidate ledger into an exact row-level proposed canonical diff: candidate cycle records, authority roles, employer routes, portal roles and alias/contradiction actions, with no inferred IDs.
 2. Present the exact proposed JSON diff and consumer-impact analysis for explicit owner approval before canonical changes.
