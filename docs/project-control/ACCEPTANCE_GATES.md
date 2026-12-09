@@ -8,7 +8,7 @@
 | DCPU panel memo identity | PASS — TRANSCRIPTION CORRECTED | Original notices, panel PDFs and official Bankura listing confirm 1342/DCPS/BNK and 1343/DCPS/BNK, dated 11-12-2025. Previous DPCS transcription corrected in lineage and custody manifest. |
 | Owner-uploaded PDF custody | PASS WITH QUALIFICATION | 13 uploaded PDFs remain archive/branch hash matched. Two DCPU panel PDFs among them have SHA-256 and Git blob values; four additional official PDFs are source-verified but not byte-custodied. |
 | Notice body-to-row mapping | PARTIAL — OPEN | House Father source-level scope gap resolved; three uploaded filename/body mismatches remain. Purulia Memo 3158 date/application/publication distinctions remain explicit. |
-| Notice-lineage validator | PASS — EXACT PUSH AND PR | Candidate `7848f824276ec4548c8ef3ae3ead074dbb039588`: push 48353732766 and PR 48353746532 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; B2G-9.1 source/custody validator PASS; Jobs build 688 pages / 732 sitemap URLs. Eight subsequent commits through `ba64f91099f70cd2cf35f2821a0adabb65fc7e5f` are documentation-only. |
+| Notice-lineage validator | PASS WITH QUALIFICATION — LATEST PUSH PASS / PR RECHECK PENDING | Candidate `7848f824276ec4548c8ef3ae3ead074dbb039588`: push 48353732766 and PR 48353746532 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 URLs. Later audit-only lineage note `a5b63c59c57843e506c3d69c883a2f7cf0a28b0a`: push 48354724231 SUCCESS; PR recheck 48354739183 PENDING. No code/canonical-data changes. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | F07 evidence gaps, residual semantic/source work and external independent review remain open. |
 
 ---
