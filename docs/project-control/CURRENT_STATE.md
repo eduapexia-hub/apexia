@@ -1,3 +1,15 @@
+## Current verified checkpoint — Senior Session 415 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 415 reverified WBPRB's recruitment mandate and exact Excise Constable 2019 drive. WBPRB is the recruiting/selection board for that Subordinate Excise Service / Finance Department recruitment, not the appointing employer.
+- The Board's official index confirms distinct drives: WBP Constables 2024; WBP SI (UB/AB) 2024; Kolkata Police Constables/Lady Constables 2024; Kolkata Police SI/Sub-Inspectress (UB), SI (AB) and Sergeant 2023. The umbrella F07 constable/SI family rows must not collapse these distinct services and years.
+- F07 #6/#44/#45 annotated; no cycle IDs, aliases, employer identities or canonical graph relations created. Ledger: 59 rows / 100 columns; 37 exact-cycle/notice-unbound rows remain unbound. Session 415 annotated three rows only. Ledger commit: `8affd5983f5fe5261955008869b7ed87994581f4`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: continue F07 municipal, power-sector, Primary TET and SAE gaps, then 380 authority-post and 145 exam-post relation inventories and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 414 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
