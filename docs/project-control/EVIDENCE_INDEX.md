@@ -1,3 +1,4 @@
+- Acronym boundary: https://www.wbmsc.gov.in/recruitment-notice.php identifies West Bengal Medical Services Corporation Ltd.; it is not the West Bengal Municipal Service Commission. Preserve the Session 414 identity distinction and do not alias this domain to the municipal commission.
 ## Senior Session 422 — cooperative commission and health-board evidence (2026-12-09)
 
 - UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — defines WBMSC remit for ULBs, Industrial Township Authorities, Development Authorities and UDMA organisations.
