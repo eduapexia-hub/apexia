@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 376)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-376-senior-B2G8-5-live-source-lifecycle-stacking-review.md](SESSION-2026-12-09-376-senior-B2G8-5-live-source-lifecycle-stacking-review.md) | Sole Senior — B2G-8.5 live source lifecycle stacking review | Revalidates PR #25/head and exact successful candidate e7b5b53/Actions 48158453887; current code delta is docs/control only. Highlights unverified fixed-position status-banner collision risk at narrow/200% zoom when several states coexist. No manual/browser evidence; 8.5 remains not sealed. |
+
 ## New report — 2026-12-09 (Session 373)
 
 | Report | Agent / task | Summary |
