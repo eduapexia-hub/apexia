@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 405 (2026-12-09)
+
+- Audit & Accounts family review distinguishes three open competitive recruitment cycles: 2022 Advt. 13/2022, 2023 Advt. 18/2023 and 2024 Advt. 10/2024; and distinct limited departmental promotion exams: 2022 Advt. 10/2022 and 2024 service-year Advt. 01/2025. Half-yearly professional exams for serving officers are a further separate population.
+- PSC administers the examinations; the detailed 2022 advertisement names Finance Department as the service department. Do not collapse PSC, Finance Department, employers and appointing authorities.
+- F07 edge #1 has append-only Session 405 evidence but remains family-level and cycle-unbound. 59 rows / 60 columns; one row annotated, 58 not reverified; 37 exact-cycle-unbound unchanged. No canonical IDs or graph changes.
+- Next: recover original detailed 18/2023 and 10/2024 records, then first-party Forest Service and SAE notices; preserve process distinctions and do not create cycle joins from indicative/calendar-only evidence.
+
 ## Current execution checkpoint — Senior Session 402 (2026-12-09)
 
 - Reverified WBSSC current portal identity and separate 2nd SLST(AT), 2025; 1st SLST(SPL EDU), 2025; and 1st SLST(NTS), 2025 streams. Current portal explicitly directs candidates to the old host for 2nd SLST(AT), 2025 notices; old-host first-party notices also show NTS Group-D 2025 and 1st SLST(AT) Upper Primary 2016 counselling. Do not equate upper-primary teacher appointment selection with TET.
