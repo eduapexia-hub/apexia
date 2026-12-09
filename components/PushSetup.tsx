@@ -62,7 +62,7 @@ export default function PushSetup() {
           try {
             const reg = await navigator.serviceWorker.ready;
             const sub = await reg.pushManager.getSubscription();
-            if (!sub) return;
+            if (!sub) { if (active) setShow(true); return; }
             if (active) setManageAvailable(true);
             await postPush({ mode: "heartbeat", endpoint: sub.endpoint, subscription: sub.toJSON() });
             if (active) setHeartbeatIssue(false);
@@ -166,15 +166,15 @@ export default function PushSetup() {
           </div>
         </div>
       )}
-      {manageAvailable && !manageOpen && (
+      {(manageAvailable || subscriptionRemoved) && !manageOpen && (
         <button type="button" onClick={() => { setManageStatus(""); setManageOpen(true); }} className="fixed bottom-4 left-4 z-[9997] rounded-xl border border-[var(--color-gold)] bg-[#FFFDF5] px-4 py-3 text-sm font-bold text-[var(--color-cocoa)] shadow-lg">
-          Manage browser alerts
+          {manageAvailable ? "Manage browser alerts" : "Register browser alerts"}
         </button>
       )}
       {manageOpen && (
         <div className="fixed bottom-4 left-4 z-[9998] max-w-[320px] rounded-2xl border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-xl" role="dialog" aria-label="Manage browser exam-alert registration">
           <p className="font-black text-[var(--color-cocoa)]">Browser alert registration</p>
-          <p className="mt-1 text-sm">This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser's subscription at any time.</p>
+          <p className="mt-1 text-sm">{manageAvailable ? "This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser’s subscription at any time." : "This browser’s previous push subscription was removed. Exam-alert delivery is currently disabled; you can register this browser again if you wish."}</p>
           {manageStatus && <p className="mt-3 text-sm font-semibold" role="status" aria-live="polite">{manageStatus}</p>}
           <div className="mt-3 flex gap-2">
             {manageAvailable ? (
