@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 385 (2026-12-09)
+
+B2G-8.6 automated technical gates are COMPLETE / PASS WITH QUALIFICATIONS on exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) succeeded across all 14 steps and 62/62 explicit tests. Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing refs. Admin JS chunk warning remains (1,867 KB). No-JS browser, fresh CWV/HTTP and carried 8.5 manual device/accessibility/network/storage/worker/push checks remain NOT RUN. B2G-8.6 is ready for owner acceptance but NOT SEALED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26 remain open/draft/unmerged. See Session 385.
+
+---
+
 ## Current checkpoint — Senior Session 384 (2026-12-09)
 
 B2G-8.6 remains IN PROGRESS / NOT SEALED. Current candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; Actions run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468) has setup, locked dependency install and TypeScript PASS; build IN_PROGRESS; later checks pending. Audit v2 memoizes static asset measurements, avoids inline-JS double counting, uses Brotli quality 5 and emits complete generated HTML route inventory. Fixture regression passed on intermediate candidate and awaits current rerun. No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry. PR #25/#26 remain open/draft/unmerged; no production/cache/DB/auth/billing changes. See Session 384.
