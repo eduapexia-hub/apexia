@@ -2944,3 +2944,14 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Session 426 report: `docs/project-control/session-reports/SESSION-2026-12-09-426-senior-B2G9-1-exact-head-integrity-and-closure-plan.md`.
 - Next: build exact before/after canonical diff and consumer-impact map for 35 ready rows; preserve 24 held rows; seek explicit owner approval before any canonical mutation; recover original notice/PDF evidence; prepare independent-review packet. User's volunteered second review is not a blocker to non-destructive technical preparation.
 - No canonical JSON/identity/role/alias/cycle mutation, DB/schema/auth/RLS/secrets change, merge, deployment, paid service or billing. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
+
+
+## Current verified checkpoint — Senior Session 427 (2026-12-09)
+
+- **Owner approval D-B2G-032 recorded:** the project owner approved the bounded 35-row F07 OWNER_DECISION_READY set from the Session 425 packet. The 24 HOLD_SOURCE_OR_IDENTITY_GAP rows remain excluded.
+- Session 427 created `docs/b2g/B2G-9.1_APPROVED_35_ROW_IMPLEMENTATION_DISPOSITION_SESSION427_2026-12-09.csv` (35 one-to-one row dispositions) and the Session 427 report.
+- Consumer/contract review confirms the additive `exam_cycles[]` / `exam_cycle_authority[]` model is supported by `exam-contract.mjs`, `build.mjs`, and B2G-1 validators. Verified public roles require exact first-party HTTPS evidence, primary_exact grade, verified cycle, and scope note.
+- **Compatibility invariant:** keep all 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values unchanged/in exact parity. Legacy `conducting` remains unverified compatibility data. No v1 deletion or rewrite in this additive migration.
+- Source mismatches/qualifications isolated: F07 #9 Food SI 2022 scope is paired with an ICDS 2019 locator; #32 Misc Services 2024 lacks its own locator; #43 WBSEDCL 2017 must remain distinct from WBSETCL 2026; #11 forest post/service scope partial; #51/#58 historical WBSSC 2016 original notices not recovered; #7 Fire Operator original advertisement custody remains qualified; #38 MVI is limited to Non-Technical 2018.
+- No canonical JSON or app code changed in Session 427. Next: complete exact stable cycle-ID / role-edge diff and alias crosswalk; add adversarial regression fixtures; apply only evidence-supported additive records; run focused B2G-1 contract, full data-foundation, CSV parity, build and B2G-9.1 integrity at exact HEAD.
+- PR #28 remains OPEN / DRAFT / UNMERGED. B2G-9.1 remains IN PROGRESS / NOT SEALED. Seven original vacancy PDF bodies/hashes and independent review remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
