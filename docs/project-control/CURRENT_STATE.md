@@ -3212,3 +3212,16 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F9.3-005 source copy correction retained; runtime validation remains open. F9.3-006/007 manual responsive/accessibility and deployed security/runtime gates NOT RUN.
 - PR #30 remains OPEN/DRAFT/UNMERGED. No SQL/schema/auth/RLS/secrets/production/deployment/billing/merge/close action. B2-F G-11 deferred; M5 not accepted; M6 closed.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
+
+
+## Current checkpoint — Senior Session 447 (2026-12-10)
+
+**B2G-9.3: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 447 continued F9.3-002..004 with source-only corrections:
+- F9.3-002: Admin PIN setup/unlock copy now identifies it as a browser-local convenience PIN, not a security boundary. Plaintext localStorage remains; OwnerGate/auth and server-side authorization were not changed or live-verified.
+- F9.3-003: Global PushSetup now offers browser subscription management/removal. It calls existing endpoint+key-verified Edge Function unsubscribe first, then browser unsubscribe; offers re-registration. Current-browser UI source only; retention policy, pruning, account linkage, historical/stale rows and deployed behavior remain unverified.
+- F9.3-004: Privacy policy no longer claims all local progress syncs to the account or that complete export/deletion is available through Dashboard/Settings. It accurately discloses the missing monitored data-rights channel and missing complete export/delete workflow. No channel or workflow was created.
+- Exact fetched-source meta-check: **39/39 PASS** (37 repository guard assertions + two harness/command checks); guard console count is 37 and package command registration is present. This was not execution of the Node guard. TypeScript/build/Actions/browser/device/accessibility/live DB/RLS/function/production checks NOT RUN.
+- No database/schema/auth/RLS/Edge Function/secrets/production/deployment/billing/merge/PR-close action. No retention period or historical deletion applied.
+- F9.3-001 prospective source path remediated; historical values/columns and deployed/alternate paths unverified. F9.3-005 copy correction retained; runtime open. F9.3-006/007 manual and deployed acceptance NOT RUN.
+- PR #30 remains OPEN/DRAFT/UNMERGED. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- Report: `session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
