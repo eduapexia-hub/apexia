@@ -303,7 +303,7 @@ for (const r of lineage.records) {
     );
   } else if (r.memo_exact === "CAPTURED_FROM_PDF_BODY; SOURCE_LISTING_FIELD_EMPTY") {
     assert(
-      ["1342/DPCS/BNK", "1343/DPCS/BNK"].includes(r.session432_pdf_body_memo_number) &&
+      ["1342/DCPS/BNK", "1343/DCPS/BNK"].includes(r.session432_pdf_body_memo_number) &&
       r.session432_notice_memo_review_status === "PDF_BODY_MEMO_CAPTURED_LISTING_EMPTY",
       `notice-vacancy lineage ${r.notice_key}: panel memo capture is not fully documented`,
     );
@@ -313,6 +313,20 @@ for (const r of lineage.records) {
 }
 assert(lineage.records.filter((x) => x.memo_exact === "CONTRADICTED_BY_PDF_BODY; BODY_DATE_16_11_2026").length === 1, "exactly one Purulia Memo 3158 body/listing date contradiction must remain explicit");
 assert(lineage.records.filter((x) => x.memo_exact === "CAPTURED_FROM_PDF_BODY; SOURCE_LISTING_FIELD_EMPTY").length === 2, "both Bankura panel memo numbers must be captured from their PDF bodies");
+
+const bankuraPanelSources = csv("docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv");
+assert(bankuraPanelSources.headers.length === 17 && bankuraPanelSources.records.length === 6, "Bankura DCPU source capture must contain six rows / 17 columns");
+assert(unique(bankuraPanelSources.records.map((x) => x.attachment_url)), "Bankura DCPU source attachment URLs must be unique");
+assert(bankuraPanelSources.records.every((x) => x.memo_date === "2025-12-11" && ["1342/DCPS/BNK", "1343/DCPS/BNK"].includes(x.memo_number)), "Bankura DCPU source capture must preserve exact DCPS memo identities and date");
+const originalDcpuNotices = bankuraPanelSources.records.filter((x) => x.record_type === "original_notice");
+const bankuraPanelRows = bankuraPanelSources.records.filter((x) => ["panel", "panel_attachment"].includes(x.record_type));
+assert(originalDcpuNotices.length === 2 && originalDcpuNotices.every((x) => x.pdf_pages === "4" && x.bytes_retrieved === "NO" && !x.sha256 && !x.upload_branch_git_blob_sha), "both four-page original notices must be source-verified without claiming binary custody");
+assert(bankuraPanelRows.length === 4 && bankuraPanelRows.every((x) => x.pdf_pages === "1" && x.body_validity_end === "2028-02-08"), "four one-page panel attachments must retain their two-year validity end");
+const hashedBankuraPanels = bankuraPanelRows.filter((x) => x.bytes_retrieved === "YES");
+const uncollectedBankuraPanels = bankuraPanelRows.filter((x) => x.bytes_retrieved === "NO");
+assert(hashedBankuraPanels.length === 2 && hashedBankuraPanels.every((x) => /^[a-f0-9]{64}$/i.test(x.sha256) && /^[a-f0-9]{40}$/i.test(x.upload_branch_git_blob_sha) && x.uploaded_filename), "two owner-uploaded panel PDFs must retain valid byte hashes and original uploaded filenames");
+assert(uncollectedBankuraPanels.length === 2 && uncollectedBankuraPanels.every((x) => !x.sha256 && !x.upload_branch_git_blob_sha), "House Father UR/ST attachments must remain explicitly un-hashed until bytes are retrieved");
+assert(uncollectedBankuraPanels.some((x) => x.attachment_label === "House Father (UR) (138 KB)") && uncollectedBankuraPanels.some((x) => x.attachment_label === "House Father (ST) (142 KB)"), "both House Father UR/ST attachments must be represented separately");
 console.log(JSON.stringify({
   result: "PASS",
   scope: "read-only repository snapshot and audit-artifact integrity; not semantic source acceptance",
