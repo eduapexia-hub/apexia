@@ -1,3 +1,16 @@
+## Senior Session 385 — B2G-8.6 automated technical completion (2026-12-09)
+
+- **B2G-8.6 automated technical exit gates: COMPLETE / PASS; owner acceptance PENDING.** Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; successful run [48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428), all steps 1–14 pass.
+- Build/TypeScript/route-bank/bundle/audit-fixture/static-audit and inherited suites all PASS. Explicit test totals: audit fixture 2/2; B2G-8.3 6/6; B2G-8.4 network UX 28/28; AdminEditors 16/16; B2G-8.5 installability/accessibility source 10/10 (62/62 total).
+- Static export: 2,024 generated HTML files, 67 JS chunks, 1 CSS, 0 missing discovered local references. Raw/gzip/Brotli-5 bytes: HTML 63,122,800 / 14,094,242 / 12,415,470; JS 3,485,886 / 1,257,027 / 1,147,221; CSS 53,946 / 9,949 / 9,218.
+- Largest admin JS chunk: 1,911,989 raw / 773,993 gzip / 692,283 Brotli; bundle gate passed with explicit WARN(admin) 1,867 KB. admin.html referenced gzip sum 1,021,798 bytes. Retain warning; not a browser metric.
+- Tested candidate compared to current PR #26 head: 11 commits ahead / 0 behind; intervening changes are project-control/session report docs only. No app/test/package/workflow changes after tested candidate.
+- Remaining NOT RUN qualifications: no-JS browser execution; fresh CWV/LCP/CLS/HTTP waterfall/third-party/image/font/device-storage evidence; physical Android/browser install/standalone, rendered zoom/accessibility, keyboard/screen-reader/contrast, offline/API retry, storage, worker lifecycle, push/deep-link runtime. Historical baselines dated 2026-11-20.
+- Current worker remains network-only; no Cache Storage content reads/writes; offline cache completeness N/A. 37 source routes, 13 named smoke paths and 2,024 generated HTML outputs are distinct denominators.
+- Session 385 report indexed. PR #25/#26 OPEN/DRAFT/UNMERGED. B2G-8.6 ready for qualified owner acceptance but NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Session 384 — current rerun after stale test correction
 
 - Test-only correction commit `7b0470bccd369ee39c94a87cedd1973391d5e787` aligns B2G-8.3 offline notice assertion with current truthful PwaSetup copy.
