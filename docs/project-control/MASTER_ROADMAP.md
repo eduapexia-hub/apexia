@@ -1,12 +1,13 @@
 ## Current execution checkpoint — Senior Session 425 (2026-12-09)
 
 - Review/disposition coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows; partial/unresolved rows remain, so this is not acceptance.
-- Semantic ledger 525x28; Session 424/425 review counts 86/61. F07 ledger 59x132; 41 unique rows annotated; 37 exact-cycle/notice gaps remain.
-- Added 37x12 F07 gap candidate ledger and 59x15 F07 canonical role proposal. Both map one-to-one to their denominators; all role proposals remain PROPOSED_NOT_APPLIED.
-- Read ApexJobMasterGPT.md v2.0, archive README and current controls. J-SOURCE-003 is READY but no junior assigned; no junior work started.
-- B2G-7.3 / B2G-1 F07 / B2G-7-to-9 contracts require exact evidence, reviewed row-level diff and separate owner approval before canonical mutations. No canonical data changed.
-- Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS; later commits are project-control/report updates only.
-- Next: exact cycle candidate records and canonical JSON diff, owner approval, apply only approved changes, verify seven notice PDF bodies/hashes and independent review.
+- Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows annotated; 37 exact-cycle/notice gaps remain and are mapped in a 37x12 candidate ledger.
+- F07 canonical role proposal: 59x18, one-to-one with legacy edges, exact zero-based JSON pointers; 35 OWNER_DECISION_READY and 24 HOLD_SOURCE_OR_IDENTITY_GAP. All 59 PROPOSED_NOT_APPLIED.
+- Owner approval packet requests a decision only on the 35 ready rows: `docs/b2g/B2G-9.1_F07_OWNER_APPROVAL_PACKET_SESSION425_2026-12-09.md`.
+- Read ApexJobMasterGPT.md v2.0 and project-control archive; J-SOURCE-003 remains READY without junior assignee.
+- B2G-7.3 / B2G-1 F07 / B2G-7-to-9 contracts require exact source, reviewed row-level diff and separate owner approval before canonical mutations. No canonical data changed.
+- Latest validator was expanded to check 18 columns, zero-based pointers and 35/24 readiness; exact-head Actions still pending.
+- Next: validate current candidate, receive owner decision, apply only approved rows, then verify PDF hashes and independent review.
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED.
 
