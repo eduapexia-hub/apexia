@@ -1,3 +1,12 @@
+## Session 443 — B2G-9.3 source-level privacy/security/accessibility audit
+
+- Report: docs/project-control/session-reports/SESSION-2026-12-10-443-senior-B2G9-3-privacy-security-accessibility-source-audit.md.
+- Live PR #30 at session start: OPEN/DRAFT/UNMERGED; branch senior/b2g92-truthfulness-audit-2026-12-10; base senior/b2g91-identity-cycle-route-reconciliation-2026-12-09; head b259c5e5f6a2ba1d78162504561f534370268219.
+- Source blobs inspected: OnboardingWizard d1274210; privacy page bdef3d31; OwnerGate d98e2430; Admin page 171c4174; PushSetup 56776b9a; push Edge Function f993a97c; validation 9ee242ba; push SQL d662c791; student storage dcd464b6; sw f3884875; headers 7cdd926d; bridge policy SQL 2c50ba5d. See report for exact SHA-1 blob IDs and finding details.
+- P1 F9.3-001..005: geolocation disclosure/retention; local plaintext Admin PIN; push subscription deletion/retention; privacy policy sync/export/delete promises; alert copy vs disabled Edge delivery. P2 F9.3-006/007: accessibility/responsive tests and deployed security config not verified.
+- Evidence is source review only. No runtime, accessibility, live DB/RLS, external or device testing. B2G-9.3 NOT SEALED.
+
+---
 ## Session 442 — B2G-9.2 qualified seal and B2G-9.3 release
 
 - Session report: docs/project-control/session-reports/SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md.
