@@ -1,3 +1,15 @@
+## D-B2G-030 — Owner-approved qualified B2G-8.6 seal and B2G-9.0 release (2026-12-09)
+
+- **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: “completely seal off 8.6 and proceed to the next sub milestone.”
+- **Decision:** B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**. B2G-9.0 Product Surface Inventory and Traceability is **START AUTHORIZED** as the next sequential B2G product-track sub-milestone.
+- **Evidence:** Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; GitHub Actions run [48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all 14 workflow steps; 62/62 explicit tests; static audit 2,024 HTML / 67 JS / 1 CSS / 0 missing local JS/CSS refs. PR #26 head `2bf9a444eb4cdd311b2b3aa3eb0292b005119ae6` is 21 commits ahead / 0 behind the tested SHA, all intervening changes documentation/control only.
+- **Qualifications retained, NOT PASS:** no-JS browser execution; fresh browser CWV/LCP/CLS/HTTP/network/third-party/image/font/memory/device-storage measurements; physical Android/browser install and standalone launch; rendered accessibility/reflow/200% zoom/keyboard/screen-reader/contrast; offline/API retry/input preservation/storage/service-worker lifecycle/multi-tab/push/deep-link runtime. Admin JS chunk warning 1,911,989 raw / 773,993 gzip / 692,283 Brotli bytes remains visible. Current worker remains network-only; offline cache completeness is NOT APPLICABLE and no Cache Storage content reads/writes are enabled.
+- **Alternatives:** keep 8.6 open pending all manual/browser evidence, or accept the exact automated technical exit with the remaining limitations explicitly retained. Owner selected qualified closure and sequential progression.
+- **B2G-9.0 scope:** inventory Jobs hub/search/filters/detail surfaces/syllabus and learning links/source evidence/saved states/navigation/PWA/offline/error surfaces; map each to canonical data, generated artifacts, source contract, route and owning milestone; enumerate orphan/undocumented consumers. Gate: every visible surface has a contract and test owner; orphan/undocumented consumers listed.
+- **Boundaries:** D-B2G-030 closes only B2G-8.6 with qualifications and releases B2G-9.0 inventory. It does not seal B2G-8 overall or M5, authorize M6, merge PR #25/#26, deploy production, enable Cache Storage content reads/writes, change DB/schema/RLS/auth/secrets, incur paid services/billing, or authorize live external/production testing. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- **Affected records:** CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, ACCEPTANCE_GATES, BLOCKERS, EVIDENCE_INDEX, SESSION_LOG, archive README and Session 386 report.
+- **Evidence:** Session 385 final exact-CI report; Actions run 48237461428; B2G-7-to-9 sub-milestone blueprint.
+
 ## D-B2G-029 — Owner-approved qualified B2G-8.5 seal and B2G-8.6 release (2026-12-09)
 
 - **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: proceed to closure of 8.5 to move forward to 8.6.
