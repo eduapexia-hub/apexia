@@ -1,3 +1,13 @@
+## Senior Session 399 — B2G-9.1 WBBPE and WBHRB domain and cycle recheck (2026-12-09)
+
+- Reopened WBBPE Notice 1082/WBBPE/2025: old official sites wbbpe.org and wbbprimaryeducation.org were replaced by wbbpe.wb.gov.in; wbbeprimary.org is not named. Web ref: turn448949view0.
+- Reopened WBBPE notice index: TET-2022 notification for Classes I–V and separate TET-2023 primary notices. Eligibility testing is not teacher appointment recruitment. Web refs: turn971526view2, turn793672view0.
+- WBHRB first-party search-indexed pages identify wbhealthprotal.org as 'Only Official Website', define selection/recommendation mandate, and list separate post/advertisement cycles. No first-party linkage recovered for hrb.wb.gov.in or wbhrb.in; direct page-open attempts failed. Web refs: turn992703search0, turn992703search1, turn992703search7.
+- Appended four Session 399 columns for edges #23, #24, #46 and #47. No canonical cycle IDs or graph mutations.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-399-senior-B2G9-1-WBBPE-and-WBHRB-domain-and-cycle-recheck.md. No tests/Actions/DB/runtime/deployment/billing/merge. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 398 — B2G-9.1 power utility and cooperative authority recheck (2026-12-09)
 
 - Reopened official WBERC section 86 functions: tariff, procurement regulation, transmission/wheeling, licensing, dispute, grid code and standards — regulatory functions, not utility recruitment. Web ref: turn767174view0 (page includes an unrelated spam navigation link; source integrity caveat recorded).
