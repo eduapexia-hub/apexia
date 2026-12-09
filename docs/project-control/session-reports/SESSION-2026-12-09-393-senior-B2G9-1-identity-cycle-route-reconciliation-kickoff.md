@@ -59,3 +59,10 @@ Created `docs/b2g/B2G-9.1_RELATION_POPULATION_BASELINE_SESSION393_2026-12-09.csv
 
 ## Next action
 Build a row-level reconciliation register for the 59 `exam_authority` edges using the existing F07 ledger as a prior disposition source, then inspect primary-source evidence for unresolved rows. Preserve current canonical/public arrays unchanged.
+
+## Publication and PR verification addendum
+- Draft PR #28 opened: https://github.com/eduapexia-hub/apexia/pull/28
+- PR #28 base: `senior/b2g90-product-surface-inventory-2026-12-09`; head: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Session 393 report, baseline CSV, archive README index, CURRENT_STATE, MASTER_ROADMAP, SESSION_LOG and WORK_REGISTER updates are committed on the B2G-9.1 branch.
+- At the last verified control-record update, the branch head was `874ed523244d14ad10aed3055bfc24cc6cb7a215`. This report amendment itself creates a further documentation-only commit; use the live PR #28 head as the authoritative final SHA.
+- PR #27 remains OPEN/DRAFT/UNMERGED and carries D-B2G-031 owner acceptance in its description. No merge/deployment occurred.
