@@ -1,13 +1,14 @@
-## Senior Session 425 — final proposal and exact-head validation (2026-12-09)
+## Senior Session 425 — final F07 owner approval packet (2026-12-09)
 
-- Read ApexJobMasterGPT.md v2.0 from Library, session archive README, latest reports and relevant project-control records; verified D-B2G-031 and B2G-7.3/B2G-1 F07 contract boundaries.
-- JUNIOR_TASKS: J-SOURCE-003 is READY but has no junior assignee. No junior task was started or accepted in this session.
-- Review/disposition coverage: 147/147 LOW-confidence and 95/95 lexical-only exam-post rows. Partial/unresolved source cases remain.
-- Semantic ledger 525x28; Session 424/425 review counts 86/61. F07 59x132; 41 unique rows annotated; 37 exact-cycle/notice gaps remain.
-- Added 37x12 exact-cycle gap candidate ledger and 59x15 canonical role/authority proposal register. All role proposals PROPOSED_NOT_APPLIED; no canonical mutation.
-- Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS. Later commits are project-control/report-only.
-- Session 425 report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
-- No canonical relation/role/identity/cycle, DB, deployment, billing or merge changes. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+- Read ApexJobMasterGPT.md v2.0, archive README, latest reports, project controls, D-B2G-031 and B2G-7.3/B2G-1 F07 contract boundaries.
+- JUNIOR_TASKS: J-SOURCE-003 READY, no junior assignee; no junior work started.
+- Review/disposition coverage 147/147 LOW-confidence and 95/95 lexical-only exam-post rows; partial/unresolved cases remain.
+- Semantic ledger 525x28; F07 ledger 59x132; 41 unique F07 rows annotated; 37 exact-cycle/notice gaps remain and are mapped in 37x12 candidate ledger.
+- Added 59x18 F07 canonical role proposal with exact zero-based JSON pointers; 35 OWNER_DECISION_READY and 24 HOLD_SOURCE_OR_IDENTITY_GAP. All 59 PROPOSED_NOT_APPLIED.
+- Added bounded owner approval packet for only the 35 ready rows; held 24 are explicitly excluded. No canonical mutation.
+- Latest validator checks 18-column proposal, pointers, 35/24 readiness, 37 gap mapping and source-review coverage; exact-head Actions pending.
+- Report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED.
 
 ---
 
