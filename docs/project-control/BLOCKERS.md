@@ -2756,3 +2756,12 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Semantic/provenance — OPEN:** six exam-family warnings and broader source URL gaps remain; 147/147 LOW and 95/95 lexical-only review coverage does not mean all relationships are accepted.
 - **Automation — GREEN:** push 48267265734 and PR 48267282430 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; 688-page build / 732 sitemap URLs. Automated integrity is not semantic acceptance.
 - **Scope:** D-B2G-032 authorizes exactly 35 rows. Keep remaining held rows excluded unless a new bounded owner decision is recorded. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+
+## B2G-9.3 — Session 446 location-removal disposition
+
+- **F9.3-001 — SOURCE REMEDIATED:** Owner approved removing IP-derived city/region collection while retaining optional user-selected district. Onboarding no longer calls IPAPI or writes `signup_city` / `signup_region`; three source assertions added; exact-source meta-check 20/20 PASS.
+- **Historical/deployed qualification remains:** Existing Supabase columns/rows were not inspected or deleted; other write paths, deployed version and runtime behavior remain unverified. No SQL/schema/RLS/auth/production change.
+- **Validation:** repository Node guard, TypeScript/build, Actions, browser/device/accessibility and live DB/RLS remain NOT RUN / UNVERIFIED.
+- **Other B2G-9.3 blockers remain:** F9.3-002 Admin PIN security-boundary copy; F9.3-003 push unsubscribe UI and retention; F9.3-004 accurate policy/data-rights process; F9.3-005 runtime check of push truthfulness; F9.3-006/007 responsive/accessibility and deployed security/runtime evidence. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 446 report.
