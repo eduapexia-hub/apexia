@@ -1,3 +1,14 @@
+## Owner clarification — repository KPS identity (Session 433, 2026-12-09)
+
+- **Approver/source:** Project owner, explicit clarification in the 2026-12-09 conversation.
+- **Clarification:** the repository's KPS examination is **Krishi Prayukti Sahayak** and is different from the KPS examination under WBPRB.
+- **Effect:** the WBPRB note in the owner-review response does not apply to the repository `kps` row. Retain the existing evidence that the 2016 examination was conducted by erstwhile WBSSC and finalized by WBPSC. Do not attach WBPRB roles, police-cycle details, posts or syllabus to this row.
+- **Scope limit:** this resolves the acronym/identity mismatch only. It does not authorize a canonical exam/authority/relation/cycle/post mutation and does not close the remaining subject/scheme evidence gap. Any separate WBPRB KPS exam must be treated as a different record with its own primary evidence.
+- **Affected records:** `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`, B2G-9.1 Session 433 report, `CURRENT_STATE.md`, `ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `WORK_REGISTER.csv`.
+- **Status:** clarification recorded; no canonical data changed.
+
+---
+
 ## D-B2G-030 — Owner-approved qualified B2G-8.6 seal and B2G-9.0 release (2026-12-09)
 
 - **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: “completely seal off 8.6 and proceed to the next sub milestone.”
