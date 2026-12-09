@@ -1,3 +1,15 @@
+## Senior Session 379 — B2G-8.5 safe-area-aware install prompt bounds (2026-12-09)
+
+- Continued from Session 378; verified live PR #25 and reconciled stale Session 378 report head reference. PR #25 remains OPEN/DRAFT/UNMERGED on `senior/b2g85-device-accessibility-validation-2026-12-09`.
+- Source review found the prior fixed max-height did not subtract the measured notice-stack offset and safe-area insets. Updated install prompt max-height to account for measured stack, top/bottom safe areas and spacing; no-notice fallback now reserves bottom safe area.
+- Added source assertions for dynamic displaced-prompt bounds, internal scrolling and both notice/no-notice height branches.
+- Latest source/test SHA: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; source implementation commit `360925046f1bc6fa5778d3be8b5bf5af3cea4c43`; test commit `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
+- Exact Actions run `48232456888` at fc3ebf9 is pending final production build/repository assertions. At checkpoint: locked install, B2G-8.5 source tests, inherited B2G-8.4 network UX and AdminEditors suites, and TypeScript all PASS. Full run conclusion not yet confirmed.
+- Full report: `session-reports/SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md`.
+- Android/browser installability, rendered layout/200% zoom, keyboard/screen reader/TalkBack, computed contrast, offline/API retry, storage, service-worker lifecycle, push/deep-link and no-JS manual checks remain NOT RUN. Source assertions/CI are not device/browser proof.
+- No deployment, production/DB/schema/RLS/auth/secrets/billing/merge/branch rewrite. No junior assignment or independent human review.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8.4 SEALED WITH QUALIFICATIONS; B2-F G-11 DEFERRED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible.
+
 ## Senior Session 367 — B2G-8.4 attached-question request-order correction (2026-12-09)
 
 - Found TestsEditor attached-question reads shared the general list error state and lacked request-order/unmount invalidation; delayed results could replace the linked set for a newer selected test.
