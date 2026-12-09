@@ -2390,3 +2390,8 @@ Current `components/PwaSetup.tsx` positions offline, registration-error, update-
 ### Session 377 — status-banner overlap source remediation; exact CI pending
 
 Fixed-position top status messages now use one responsive measured stack, with ResizeObserver height measurement, vertical gap, viewport wrapping and install prompt displacement; fixed 8/64/120px offsets removed. Added ninth source assertion. This addresses the source-derived collision risk but does not prove rendered behavior or screen-reader announcement order. Exact Actions run 48231321251 at SHA dffc36bab1f71d913bfae869a93b2036da72b440 was PENDING at checkpoint. Await exact run result; old run 48158453887 does not cover this app change. Manual/browser/device matrix remains NOT RUN. B2G-8.5 not sealed. See Session 377.
+
+
+### Session 378 — exact current-head CI and manual runtime gate
+
+Install prompt sizing follow-up bounds its content height/max-height and enables internal vertical overflow when shifted below measured notices. Source regression assertion added. Exact Actions run 48231321251 remains PENDING/empty jobs for an earlier candidate; no workflow run surfaced for latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. New source/test/build validation NOT VERIFIED. All actual browser/device/assistive-tech/rendered/network/storage/worker/push/no-JS checks NOT RUN. B2G-8.5 remains not sealed. See Session 378.
