@@ -1,3 +1,15 @@
+## Senior Session 380 — B2G-8.5 qualified seal; B2G-8.6 next (2026-12-09)
+
+- Owner expressly directed closure of B2G-8.5 and progression to 8.6. Recorded D-B2G-029: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**; this does not convert unrun manual checks into passes.
+- Exact source/test candidate `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) SUCCESS: 10/10 B2G-8.5 source assertions, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS.
+- Compared candidate `fc3ebf9` to last verified preview commit `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`: 20 commits ahead, with only project-control/report documentation files changed; no application/test/workflow delta after tested source candidate. Cloudflare branch preview successful at `6ea9fb0`; preview only, not production or device acceptance.
+- Manual/device/browser installation, standalone launch, rendered zoom/reflow/safe-area, keyboard/screen reader/TalkBack, computed contrast, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks remain NOT RUN and are explicitly carried forward.
+- PR #25 remains OPEN/DRAFT/UNMERGED. No merge, production deploy, DB/schema/RLS/auth/secrets/billing changes. B2G-8.4 qualified seal under D-B2G-028 unchanged; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- **Next:** begin B2G-8.6 performance, integrity and regression work on a new isolated branch based on the B2G-8.5 branch; preserve all 8.5 qualifications in the 8.6 acceptance matrix. B2G-8 overall remains NOT SEALED.
+- Full report: `session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md`.
+
+---
+
 ## Senior Session 379 — B2G-8.5 safe-area-aware install prompt bounds (2026-12-09)
 
 - Continued from Session 378; verified live PR #25 and reconciled stale Session 378 report head reference. PR #25 remains OPEN/DRAFT/UNMERGED on `senior/b2g85-device-accessibility-validation-2026-12-09`.
