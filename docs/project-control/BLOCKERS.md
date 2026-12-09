@@ -1,33 +1,11 @@
 ## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
 
-- **37 exact-cycle/notice gaps:** fully mapped in the 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.
+- **37 exact-cycle/notice gaps:** mapped one-to-one in the 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.
 - **Canonical F07 changes:** 59-row role/authority proposal exists; all remain PROPOSED_NOT_APPLIED pending explicit owner approval.
 - **Partial source adjudication:** 147 LOW-confidence and 95 lexical-only rows have review coverage, but partial/unresolved evidence remains.
-- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified.
+- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified; official CDN retrieval was attempted but unavailable through current access.
 - **Independent review:** no second human reviewer.
-- **CI scope:** exact snapshot/audit integrity only; not full app runtime or independent source-truth adjudication.
-
----
-
-## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
-
-- **37 exact-cycle/notice gaps:** all mapped in a 37-row candidate ledger, but canonical cycle IDs and authority links remain unbound.
-- **Canonical F07 changes:** a 59-row role/authority proposal exists; all remain PROPOSED_NOT_APPLIED pending explicit owner approval. Includes alias crosswalks, co-operative authority reassignment, DLSA/WBSLSA contradiction removal, Formflix portal correction, district employer splits, KPS succession, WBERC/utility separation and PSC-SAE removal candidate.
-- **Source adjudication:** 147 LOW-confidence and 95 lexical-only rows are reviewed, but partial/unresolved evidence remains; do not treat review coverage as acceptance.
-- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified.
-- **Independent review:** no second human reviewer.
-- **CI scope:** exact snapshot/audit integrity only; not full app runtime or independent source-truth adjudication.
-
----
-
-## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
-
-- **37 exact-cycle/notice gaps:** candidate disposition ledger now maps all 37 one-to-one, but canonical cycle IDs and authority links remain unbound.
-- **Partial/unresolved source adjudication:** 147 LOW-confidence and 95 lexical-only rows all have review/disposition coverage; this does not mean all relationships are accepted. Co-operative originals, municipal originals, forest post rules, copyist/typist and exact post title mappings remain open.
-- **Canonical corrections:** Formflix portal role, district judgeship employer splits, WBERC/utility contradictions, PSC-SAE unsupported relation, aliases and duplicate edges require exact row-level diff and separate owner approval.
-- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified.
-- **Independent review:** no second human reviewer.
-- **CI scope:** exact snapshot/audit integrity only; not full app runtime, source truth or independent review.
+- **CI scope:** exact snapshot/audit integrity only; not full application runtime or independent source-truth adjudication.
 
 ---
 
