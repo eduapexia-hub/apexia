@@ -2278,3 +2278,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - City Civil Court Employment Notification 01-2024, English Stenographer and Group-D, separate Judgeship and application portal: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11587
 - City Civil Court follow-up notice signed by Registrar, City Civil Court: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12343
 - F07 rows #15–22 annotated in `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv`; no canonical cycle or relation binding. Report: `docs/project-control/session-reports/SESSION-2026-12-09-409-senior-B2G9-1-court-recruitment-authority-and-portal-boundaries.md`.
+
+
+### Session 410 — Warder recruitment cycle reconciliation
+
+- WBPRB official 2023 Warder/Female Warder recruitment page: https://prb.wb.gov.in/recruitments/cc1e1084b87b1143
+- Issuer-authored 2023 Information to Applicants: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf — WBPRB selection stages and merit list; appointing authority deferred to Schedule-I of West Bengal Services (CCA) Rules 1971.
+- WBPRB 2020 interview notice for Warders/Female Warders under Directorate of Correctional Services, 2019: https://prb.wb.gov.in/uploads/recruitment/1655498863--1640249541_ff2c9a998b97e5d30b50.pdf
+- F07 edge #27 annotated; 2019 and 2023 are distinct cycles; no canonical cycle ID. Report: `docs/project-control/session-reports/SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md`.
