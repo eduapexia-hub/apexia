@@ -2639,3 +2639,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Operational gaps: mailbox delivery/access test, backup monitor, response targets/escalation, identity-verification and restricted case-record procedure, complete data map and tested export/deletion fulfilment.
 - Push source recheck: `supabase/step531_push.sql` and `supabase/functions/push-lifeline/index.ts`; endpoint+key-matched unsubscribe; no account owner field in inspected migration; delivery disabled; push_log retention absent from inspected migration; rate-limit RPC/backing state not inspected. Indexed code search no-result is not a full-repository absence proof.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md`. No live DB/mailbox/production/test/Actions validation.
+
+
+## Session 450 — R-018 rate-limit migration trace
+
+- Source: `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql` (PR #30 branch at `dcae2d58e46bfdb1106e3d404d707c8da83cfb0a`). It defines `push_rate_limits` and SECURITY DEFINER `consume_push_rate_limit`, callable by service_role only; function purges rows older than 24h by `window_started_at` during invocation.
+- Migration header: **VALIDATION PROJECT ONLY**; do not replay on validation DB or deploy to production. This is repository provenance only, not deployed-state evidence.
+- Related sources: `supabase/step531_push.sql`, `supabase/functions/push-lifeline/index.ts`, `supabase/schema.sql`, `supabase/migrations/20261128183255_b2f_schema_only_reconstruction_20261128.sql`, `supabase/step530_autopublish.sql`, `lib/push.ts`.
+- Push-lifeline uses rate-limit RPC and has no push_log writer/pruner in inspected file; Step 530 has no push logic. Complete writer/deleter inventory remains open.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md`. No deployed DB or test validation.
