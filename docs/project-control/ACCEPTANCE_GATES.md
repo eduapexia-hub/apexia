@@ -4,7 +4,7 @@
 |---|---|---|
 | Owner second review | PASS WITH QUALIFICATION — OWNER-PERFORMED | Six owner review PDFs and six semantic-family responses received. Owner explicitly volunteered to serve as second reviewer. This is not an external independent review. |
 | Seven notice/panel PDF custody | PASS WITH QUALIFICATION | Seven PDFs extracted; SHA-256 captured; Git blob SHA-1 matches owner upload branch. Archive/branch parity verified; upstream CDN bytes not independently fetched. |
-| Notice body-to-row mapping | PARTIAL — OPEN | Three filenames mismatch content; one source title says Counsellor and House Father but PDF body identifies Counsellor only; Purulia Memo 3158 date and application start conflict with existing lineage metadata; panel memo fields were blank. |
+| Notice body-to-row mapping | PARTIAL — OPEN | Three filenames mismatch content; one source title says Counsellor and House Father but PDF body identifies Counsellor only; Purulia Memo 3158 PDF memo date is 16-11-2026 (existing memo metadata says 26-11-2026); PDF application start is 17-11-2026 while 19-11-2026 is source-page publication date. Panel memo fields were blank. |
 | Owner review document custody | PASS | Six review PDFs extracted; text matches the six documents pasted in chat; Git blob SHA-1 matches owner upload branch. |
 | Six PSC semantic families | PARTIAL — OPEN | JE/SAE, MVI, ICDS, KPS, Miscellaneous Services and Forest Service reviewed. KPS response conflicts with repository identity; Misc post/employer/appointing-authority mapping remains held; MVI 2024 notices are indicative only. |
 | Historical 37-edge disposition | PARTIAL — OPEN | 16 cycle-bound, 3 contradicted, 6 source-ready held, 12 evidence-open; #41 source-ready outside denominator. |
