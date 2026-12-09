@@ -2035,3 +2035,10 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PR #25 current head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`; compare from exact tested candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`: 25 commits ahead, 0 behind, changed paths only docs/control/session-report/work-register. Source/test/package/workflow unchanged after Actions run 48158453887 SUCCESS.
 - Run 48158471966 CANCELLED; do not count it as evidence.
 - Session 376 source review identifies a potential fixed top-notice overlap risk at narrow/200% zoom when multiple variable-height status states coexist. Not confirmed without rendered browser/device execution. Manual matrix remains NOT RUN; see Session 376 report.
+
+
+### Session 377 — responsive PWA status stack source change
+
+- App commit `e78a8a5480cbf2d26e546c9653ed102e014e8368`: consolidates PWA status notices in responsive measured stack; replaces fixed top offsets; moves install prompt beneath stack. Test commit `dffc36bab1f71d913bfae869a93b2036da72b440` adds ninth source contract; workflow PR base corrected in commit `e8823288a5c6e2ba7fa4a2a913d2dc940251d6a3`.
+- Exact Actions run 48231321251 at test SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at report checkpoint; not PASS. Earlier successful run 48158453887 is old-source evidence only.
+- Manual rendered/device/assistive-tech/network/storage/worker/push/no-JS gates remain NOT RUN. See Session 377 report.
