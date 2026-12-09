@@ -1,3 +1,12 @@
+## Session 445 — B2G-9.3 account-data and privacy lifecycle inventory (2026-12-10)
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 445 maps local student stores vs limited profile-row sync, IP-derived city/region, Admin PIN, push subscription lifecycle, and policy export/delete claims. Inventory and owner-safe choices: `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`.
+
+Next sequence: owner disposition on IPAPI location and PIN treatment; finish contact/data-rights route audit; propose precise policy and push-removal UX; add assertions; exact-candidate automated validation; manual responsive/accessibility/no-JS/device checks. No privacy-sensitive behavior, DB/auth/RLS, production or deployment changes. F9.3-005 source copy corrected but runtime remains open.
+
+B2G-8 is a separate cross-stream: PR #29 remains open; 8.3 is not sealed pending atomicity, quota eviction/retry, read-back, device/browser/storage/compressed-size and production trust gates. 8.4–8.6 remain owner-sealed with qualifications.
+
+---
 ## Session 444 — push-delivery truthfulness correction (2026-12-10)
 
 F9.3-005 source-copy remediation: PushSetup now says browser subscription registration is possible but exam-alert delivery is disabled; no live-alert promise remains. Five assertions added to the existing 9.2 guard. B2G-9.2 narrowly reopened for this concrete defect only; prior D-B2G-035 qualified seal otherwise preserved. Assertions and runtime NOT RUN. B2G-9.3 remains open; F9.3-001..004 and F9.3-006..007 unresolved/unverified. Next: account-data/privacy and push lifecycle inventory, owner-safe proposals for location/PIN, then exact-candidate and manual responsive/accessibility validation. No DB/auth/RLS/production/Actions changes.
