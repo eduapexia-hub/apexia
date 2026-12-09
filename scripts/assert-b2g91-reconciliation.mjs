@@ -175,6 +175,20 @@ for (const r of cycleGapCandidates.records) {
   assert(r.candidate_disposition && r.remaining_gap && r.next_action_and_approval_gate, "F07 cycle candidate must have a disposition, gap and next action");
 }
 assert(lowConfidence.every((x) => x.session424_source_status !== "NOT_REVIEWED_SESSION424" || x.session425_source_status !== "NOT_REVIEWED_SESSION425"), "all low-confidence rows must be source-reviewed or explicitly dispositioned");
+const roleEdgeProposals = csv("docs/b2g/B2G-9.1_F07_59_CANONICAL_ROLE_EDGE_PROPOSAL_SESSION425_2026-12-09.csv");
+assert(roleEdgeProposals.records.length === 59 && roleEdgeProposals.headers.length === 15, "F07 canonical role proposal must be 59 rows / 15 columns");
+const roleProposalKeys = roleEdgeProposals.records.map((x) => x.ledger_edge_no);
+const allF07Keys = f07.records.map((x) => x.ledger_edge_no);
+assert(unique(roleProposalKeys) && roleProposalKeys.length === allF07Keys.length && roleProposalKeys.every((x) => allF07Keys.includes(x)), "F07 role proposal must map one-to-one to all 59 F07 edges");
+const allowedProposedRoles = new Set(["NONE", "exam_conducting_body", "recruiting_authority", "application_portal", "successor_finalising_authority"]);
+for (const r of roleEdgeProposals.records) {
+  assert(allowedProposedRoles.has(r.proposed_role), "F07 proposal uses an unapproved role vocabulary value");
+  assert(r.decision_state === "PROPOSED_NOT_APPLIED", "F07 role proposals must remain unapplied");
+  assert(r.owner_approval_gate.includes("SEPARATE_OWNER_APPROVAL_REQUIRED"), "F07 role proposal missing owner approval gate");
+}
+assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "16").proposed_role === "application_portal", "Formflix role proposal must be application_portal");
+assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "5").proposed_authority_reference.includes("webcsc-org"), "Co-operative bank authority proposal must distinguish WEBCSC from Municipal Service Commission");
+assert(roleEdgeProposals.records.find((x) => x.ledger_edge_no === "30").proposed_role === "successor_finalising_authority", "KPS PSC successor role proposal missing");
 const lineage = csv("docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv");
 assert(lineage.records.length === 7 && lineage.headers.length === 24, "notice-vacancy lineage audit must be 7 rows / 24 columns");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
