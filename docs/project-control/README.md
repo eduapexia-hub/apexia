@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 384 (2026-12-09)
+
+B2G-8.6 remains IN PROGRESS / NOT SEALED. Current candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; Actions run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468) has setup, locked dependency install and TypeScript PASS; build IN_PROGRESS; later checks pending. Audit v2 memoizes static asset measurements, avoids inline-JS double counting, uses Brotli quality 5 and emits complete generated HTML route inventory. Fixture regression passed on intermediate candidate and awaits current rerun. No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry. PR #25/#26 remain open/draft/unmerged; no production/cache/DB/auth/billing changes. See Session 384.
+
+---
+
 ## Current checkpoint — Senior Session 383 (2026-12-09)
 
 B2G-8.6 remains IN PROGRESS / NOT SEALED. Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) steps 1–8 PASS, static audit step 9 IN_PROGRESS, regression steps 10–13 PENDING. The source route inventory is 37 entries (Sessions 344/355); the current export checker checks 13 named paths, so full generated-export reconciliation remains OPEN. Approved 8.1 freshness/privacy contract confirms network-required default; current worker remains network-only with no Cache Storage content reads/writes. Offline asset-cache completeness is N/A, no-JS browser and fresh CWV/HTTP checks remain NOT RUN. PR #25/#26 remain open/draft/unmerged; no production, billing, DB/auth or cache enablement. See Session 383.
