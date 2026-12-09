@@ -1,3 +1,19 @@
+## Senior Session 442 — owner-approved B2G-9.2 qualified seal (2026-12-10)
+
+| Gate | Disposition | Evidence / qualification |
+|---|---|---|
+| TestPlayer persistence claim | PASS — COPY CORRECTED | Session-only answer state, no device-storage persistence, refresh/leave loss warning, actual save/advance control names. |
+| Tests-page exam equivalence/history sync | PASS — COPY CORRECTED | Timed practice language; local-only history, no account sync, browser storage clearing may remove it. |
+| Onboarding update completeness | PASS — COPY CORRECTED | No guarantee every update is detected; selection personalizes supported views. |
+| Email-alert delivery/preferences | PASS — COPY CORRECTED | Preferences only, delivery inactive; absolute spam/unsubscribe/frequency claims removed. |
+| Assertion guard | IMPLEMENTED / SOURCE META-CHECK PASS | 12 assertions authored/registered; exact-branch source meta-check 10/10 PASS; package JSON and command registration PASS. Repository Node script execution NOT RUN. |
+| Full claim inventory | QUALIFICATION / CARRY-FORWARD | Whole app surface/content-state/freshness/officialness/exhaustiveness/offline/sync claims not exhaustively scanned. |
+| Exact checkout TS/build/regression | NOT RUN / CARRY-FORWARD TO 9.4 | No exact checkout or Actions dispatch in Session 442. |
+| Browser/device/service runtime | NOT RUN | No live email/Supabase/runtime or device proof. |
+| Privacy/security | UNVERIFIED / 9.3 ENTRY GATE | IPAPI city/region and profile storage, admin PIN boundary, push subscription retention/deletion remain unreviewed. |
+| Overall B2G-9.2 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS | Owner direction in Session 442; closure is bounded to documented corrections. Unknowns are not converted to PASS. D-B2G-035. |
+
+---
 ## Senior Session 440 — B2G-9.2 truthfulness audit checkpoint (2026-12-10)
 
 | Gate | Status | Evidence / qualification |
