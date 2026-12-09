@@ -1,3 +1,15 @@
+## Session 406 — Forest Service and engineering identity distinctions
+
+- PSC detailed Advertisement 14/2018 (legacy PSC application domain, issuer-authored): https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf — combined WBFS/WBSFS 2018 examination; prelim/main/personality test; services remain distinct.
+- PSC indicative Advertisement 14/2018: https://pscwbapplication.in/pdf18/WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf.
+- PSC current recommendation index: https://psc.wb.gov.in/recommendation.jsp — 14/2018 recommendation for WBFS/WBSFS.
+- PSC current-host personality-test schedule: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement.
+- PSC detailed Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, Advt. 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement — this is JE, not SAE; do not bind it to F07 #48.
+- PSC indicative Advt. 09/2022: https://psc.wb.gov.in/Download?param1=An_20221105110212_indicative_9-22_compressed.pdf&param2=advertisement.
+- PSC 18-04-2023 postponement: https://www.psc.wb.gov.in/Download?param1=An_20230419164906_ANJRENG.pdf&param2=advertisement; 13-06-2024 announcement: https://psc.wb.gov.in/Download?param1=An_20240613163038_ANJE.pdf&param2=advertisement.
+- F07 #11/#48 annotated; both remain cycle-unbound. SAE first-party cycle notice, later Forest Service cycle coverage, detailed service rules and appointing-authority chain remain open.
+- Report: `session-reports/SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md`.
+
 ## Session 405 — Audit & Accounts recruitment / departmental examination distinction
 
 - PSC detailed open recruitment Advertisement 13/2022: https://psc.wb.gov.in/Download?param1=Cur_20221203122429_Advt13-2022.pdf&param2=advertisement — PSC holds the 2022 exam; West Bengal Audit and Accounts Service cadre; Finance Department named; prelim/main/personality test.
