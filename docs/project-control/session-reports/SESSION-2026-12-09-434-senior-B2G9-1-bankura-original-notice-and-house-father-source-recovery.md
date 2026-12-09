@@ -124,3 +124,13 @@ Implementation candidate `7848f824276ec4548c8ef3ae3ead074dbb039588` completed bo
 All seven workflow steps passed on both runs: exact revision checkout, Node setup, focused exam cycle-authority contract, full B2G-1 data-foundation validator, B2G-9.1 source/custody validator, and Jobs static build. B2G-1 reported 24 checks passed, six warnings, zero failures. B2G-9.1 integrity returned PASS. Jobs build generated 688 pages and 732 sitemap URLs.
 
 All subsequent commits after the tested candidate are project-control/report-only; branch comparison confirms no code or canonical-data changes after the successful runs.
+
+
+## Follow-on lineage annotation — current PR recheck
+
+After the source register passed, the `vac-001` lineage row was clarified so the uploaded 148 KB Counsellor PDF remains identified as Counsellor-only while the separate House Father UR/ST attachments are recorded as verified on the same official page. This does not change the original PDF-body observation or any canonical data.
+
+- Audit-only commit: `a5b63c59c57843e506c3d69c883a2f7cf0a28b0a`.
+- Push run [48354724231](https://github.com/eduapexia-hub/apexia/actions/runs/48354724231): SUCCESS.
+- PR recheck [48354739183](https://github.com/eduapexia-hub/apexia/actions/runs/48354739183): PENDING at the time of this update.
+- The previous code/source-register candidate `7848f824276ec4548c8ef3ae3ead074dbb039588` passed both push and PR runs. The latest commit changes only the audit CSV; no code or canonical data changed.
