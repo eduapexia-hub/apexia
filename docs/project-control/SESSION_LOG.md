@@ -1,6 +1,6 @@
 ## Senior Session 420 — B2G-9.1 notice-vacancy lineage reconciliation (2026-12-09)
 
-- Starting PR HEAD after Session 419: pending confirmation at Session 420 entry; active branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Starting PR HEAD after Session 419: `a15b78db668ca872b7f3d0ce0f5ad84e85b24e11`; active branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
 - Reviewed the seven existing notice-vacancy pairs in `relations.json` against the seven embedded notice records, seven embedded vacancy records and `notices.json` projection.
 - All seven pairs resolve by exact notice_key/notice_slug and vacancy_slug. All seven match title, source URL, start_date/posted_on and memo/notice_ref. Purulia CMOH uses one shared notice_slug for two notices; distinct notice_key values correctly separate CMOH/Samiti/1039 from CMOH/Samiti/990.
 - Four `kind` taxonomy mismatches remain: recruitment vs application-window for Additional Inspector, Purulia BCW & TD, and both CMOH records. No normalisation applied. Cancellation/panel end dates are not treated as application deadlines.
