@@ -99,3 +99,12 @@ A follow-up Session 428 current-gap CSV and validator assertion were committed a
 - Expanded the workflow path filter to include B2G-9.1 review-packet Markdown files.
 - Exact-head rerun **48266096490** is in progress on `9670ed76a05597f8e4a29b7258bdcd4c02020867`. Do not claim the current-gap assertion passed until this run completes successfully.
 - Independent review packet is prepared at `docs/b2g/B2G-9.1_SESSION428_INDEPENDENT_REVIEW_PACKET.md`.
+
+
+## Latest exact-head validation — Session 428 closeout update
+
+- Follow-up GitHub Actions workflow **48266148423** completed **SUCCESS** on the then-current PR #28 head `53f0c0e55ee65dd5e005cedff795602a63a2859e`.
+- All four workflow gates passed on this exact SHA: focused cycle-authority contract; full B2G-1 data foundation (24 checks, 6 warnings, 0 failures); B2G-9.1 source/legacy-parity/manifest/current-gap integrity; and Jobs static build (688 pages / 732 sitemap URLs).
+- The new current-gap assertion passes: **16/37** historical exact-cycle gaps have cycle records/role edges; **21/37** remain open. No cycle IDs, row counts or expected values were relaxed to obtain the pass.
+- The earlier ReferenceError in run 48265923699 was a validator declaration-order defect; the correction is covered by the successful exact-head rerun. This is recorded transparently and the failed run is not represented as a pass.
+- The latest source/implementation state is therefore CI-green, but B2G-9.1 remains IN PROGRESS / NOT SEALED pending the 21 open cycle gaps, seven original vacancy PDF bodies/hashes, residual semantic dispositions and independent review.
