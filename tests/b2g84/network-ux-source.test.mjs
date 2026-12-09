@@ -4,11 +4,12 @@ import { readFileSync } from "node:fs";
 
 const source = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
 
-test("PWA offline notice is announced and avoids claiming offline content", () => {
+test("PWA offline notice is announced and accurately scopes signed saved content", () => {
   const pwa = source("../../components/PwaSetup.tsx");
   assert.match(pwa, /role="status" aria-live="polite" aria-atomic="true"/);
-  assert.match(pwa, /browser reports that you’re offline/i);
-  assert.match(pwa, /no offline content is guaranteed/i);
+  assert.match(pwa, /You’re offline/i);
+  assert.match(pwa, /Previously saved, integrity-checked public pages, lessons and seed mocks may be available/i);
+  assert.match(pwa, /live services and unsaved content need a connection/i);
 });
 
 test("PWA lifecycle UX is driven by browser-confirmed worker states without forced activation", () => {
