@@ -1,3 +1,14 @@
+## Senior Session 390 — B2G-9.0 client state and persistence inventory (2026-12-09)
+
+- Added 12-row `docs/b2g/B2G-9.0_CLIENT_STATE_AND_PERSISTENCE_INVENTORY_SESSION390_2026-12-09.csv`.
+- Source-confirmed device/session/browser/remote surfaces: profile/follows/study days/lesson progress/mistakes/test history in localStorage; language and push dismissal in localStorage; LiveBoard 60-second sessionStorage snapshot; PushManager subscription + Supabase push endpoint; onboarding profile upsert only when signed in. No sync identified for several student-progress surfaces.
+- Candidate B2G-9.2 finding: TestPlayer says answers auto-save as tapped, but inspected code keeps in-progress answers in component state and writes result history only after submission. No per-answer persistence found in that component. Logged for later truthfulness disposition; no fix in 9.0 inventory.
+- Optional `ipapi.co/json` city/region lookup in signed-in onboarding sync requires privacy/consent review. Service worker remains network-only; LiveBoard session snapshot is not offline cache.
+- B2G-9.0 remains IN PROGRESS / PARTIAL; full storage API search, read/write/deletion caller mapping, privacy-policy crosswalk, shared components, dynamic route/build-output, orphan/test-owner matrix remain open. 9.1 gated.
+- Report: session-reports/SESSION-2026-12-09-390-senior-B2G9-0-client-state-and-persistence-inventory.md.
+
+---
+
 ## Senior Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
 
 - `public/jobs/search.json`: 662 rows / 659 distinct URLs. All 662 rows resolve to committed generated HTML targets (0 missing). Four register entries intentionally share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy detail routes. Created `docs/b2g/B2G-9.0_SEARCH_INDEX_TARGET_AUDIT_SESSION389_2026-12-09.csv` with all rows and target evidence.
