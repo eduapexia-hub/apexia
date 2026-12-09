@@ -1,3 +1,10 @@
+## Current checkpoint — Senior Session 442 (2026-12-10)
+
+B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-035. B2G-9.3 is NEXT / RELEASED. The seal is bounded to Sessions 440–441 truthfulness corrections and source-guard coverage. Full claim inventory, repo Node script execution, exact checkout TS/build/regressions, browser/device/service runtime and privacy clearance remain qualifications, not passes. IPAPI city/region, admin PIN and push-subscription retention/deletion are 9.3 entry gates. See Session 442 report, D-B2G-035 and CURRENT_STATE.
+
+Next: begin B2G-9.3 privacy/security/responsive/accessibility review. Exact-SHA regression validation remains B2G-9.4. Do not reopen sealed 9.1 or 8.4–8.6 absent concrete regression.
+
+---
 ## Current checkpoint — Senior Session 440 (2026-12-10)
 
 B2G-9.1 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** (Session 439 / D-B2G-034). B2G-9.2 is **IN PROGRESS / NOT SEALED**. Session 440 corrected false claims in TestPlayer answer persistence, Tests page exam-hall equivalence and account-sync, and onboarding update/email-alert copy; added a deterministic source assertion and package command; escalated IP-derived city/region handling to 9.3 privacy/security review. No test script execution, TypeScript/build, browser/device, email/Supabase runtime or privacy review is claimed. See [Session 440 report](session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md) and CURRENT_STATE.
