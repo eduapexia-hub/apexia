@@ -200,6 +200,15 @@ for (const row of currentCycleGapDisposition.records) {
 assert(currentCycleGapDisposition.records.filter((x) => ["CYCLE_ROLE_ADDED_VERIFIED", "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED"].includes(x.session428_current_status)).length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
 assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 11, "11 historical cycle gaps should remain evidence-open");
 assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED").length === 7, "seven held rows should be source-ready but not canonically applied");
+const heldSourceRecovery = csv("docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv");
+assert(heldSourceRecovery.records.length === 16 && heldSourceRecovery.headers.length === 11, "held-row source recovery must contain 16 candidate rows / 11 columns");
+const heldReadyEdges = new Set(heldSourceRecovery.records.filter((x) => x.source_recovery_status !== "NO_DISTINCT_2023_CYCLE_FOUND").map((x) => x.f07_edge_no));
+assert(JSON.stringify([...heldReadyEdges].sort()) === JSON.stringify(["1", "15", "17", "19", "21", "41", "50"].sort()), "source-ready held-row edge denominator mismatch");
+for (const row of heldSourceRecovery.records) {
+  if (row.first_party_source_url) assert(/^https:\/\//.test(row.first_party_source_url), `held source candidate must use HTTPS: ${row.candidate_cycle_id}`);
+}
+assert(!cycleManifest.records.some((x) => heldReadyEdges.has(x.f07_edge_no)), "held source-ready candidates must not be applied without owner approval");
+
 assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "CONTRADICTED_NO_POSITIVE_ROLE").length === 3, "three contradicted cycle-role candidates should remain without positive role edges");
 assert(!cycleManifest.records.some((x) => ["5", "40", "42"].includes(x.f07_edge_no)), "contradicted WBCSC/WBERC legacy edges must not produce positive cycle-role edges");
 
