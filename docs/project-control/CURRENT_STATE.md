@@ -1,3 +1,24 @@
+## Current checkpoint — Senior Session 436 (2026-12-09)
+
+B2G-8.3 has an implementation candidate and **automated CI PASS**, but remains **IN PROGRESS / NOT SEALED**. The owner explicitly authorized the full offline-cache implementation under D-B2G-033. The previous D-B2G-027 safety-only acceptance remains historical; it is not an offline-feature seal.
+
+- Branch: `senior/b2g8-relay-recovery-2026-12-09`; PR #29 OPEN / DRAFT / UNMERGED.
+- Starting SHA: `6bd9265b072ea9e754d46943b5655c0ac39405e2`; tested code candidate: `68f777ae3408251a1d2126993bf301fa3c16569e`; ending head is the current PR #29 head in GitHub metadata.
+- Exact push run **48375001284** and PR run **48375020039** both SUCCESS.
+- Tests: B2G-8.3 offline integration 17/17; service-worker safety 7/7; B2G-8.4 network UX 28/28; B2G-8.4 AdminEditors 16/16; B2G-8.5 installability/accessibility source regression 10/10. TypeScript, production static build, route/question-bank assertions, client-bundle bounds and static artifact audit PASS.
+- Offline manifest: 1,327 allowlisted resources / 81,678,878 decoded bytes (about 81.7 MB). Caching is lazy per resource; this is not an automatic full-device download. Static artifact audit: 2,024 HTML routes, zero missing local assets; sitemap 732 URLs; Jobs route assertion 728 pages.
+- The production build correctly remains `UNSIGNED_NETWORK_ONLY` because no production signing key is configured. Test-only ephemeral keys are used in CI; no production key or secret was created.
+- Additional hardening: bank-manifest mismatch, bank-shard mismatch and sampler mismatch now fail closed; signed manifest validation cross-checks the sampler resource path/count/hash/bytes/version; no unverified bank fallback.
+- B2G-8.4, 8.5 and 8.6 implementation remains sealed and unchanged. Only source-regression expectations were updated to reflect the truthful offline disclosure.
+- Open gates: no production trust configuration, physical Android/browser/offline lifecycle tests, supported-device quota measurement, allowlist-specific compressed-size measurement, release-wide snapshot atomicity proof, bounded quota eviction/retry or cache read-back verification. Do not claim whole-site offline availability.
+- No database/schema/auth/RLS, production data, billing, deployment, Cloudflare/GitHub secret, or PR merge changes. B2-F G-11 remains deferred; M5 not accepted; M6 not started.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md`. Implementation record: `docs/b2g/B2G-8.3_SIGNED_OFFLINE_CACHE_IMPLEMENTATION_2026-12-09.md`.
+
+Next: complete the remaining B2G-8.2 lifecycle requirements inside 8.3, run one comprehensive exact-head validation, then request separate approval for production key/Cloudflare setup and perform device validation. Do not reopen 8.4–8.6.
+
+---
+
 ## Senior Session 435 — B2G-8 relay recovery and closeout gate (2026-12-09)
 
 - Owner request: recover B2G-8 continuity and close the overall PWA/offline workstream; B2-F G-11 remains deferred.
