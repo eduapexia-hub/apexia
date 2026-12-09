@@ -2383,3 +2383,8 @@ PR #25 remains OPEN/DRAFT/UNMERGED at head `8d287971f694c69c2e5bd529d8ee0e2ab8f7
 ## Senior Session 377 — B2G-8.5 status-stack source remediation (2026-12-09)
 
 Latest app source change removes fixed 8/64/120px PWA status-notice offsets and consolidates messages in a measured ResizeObserver vertical stack; messages wrap at viewport boundaries and install pill shifts below the measured stack. Ninth source regression added; PR workflow base trigger corrected. Exact Actions run 48231321251 at SHA dffc36bab1f71d913bfae869a93b2036da72b440 PENDING at checkpoint, not PASS. Prior successful run 48158453887 is old-source evidence only. All real device/browser/rendered accessibility/installability/network/storage/worker/push/no-JS tests remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 377 report.
+
+
+## Senior Session 378 — B2G-8.5 prompt bound and CI status (2026-12-09)
+
+Follow-up source change bounds install prompt content height/max-height and adds internal overflow when it is shifted below measured status notices; source assertion added. PR #25 latest observed head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, OPEN/DRAFT/UNMERGED. Run 48231321251 remains pending with no job results for earlier candidate; no exact latest-head Actions run surfaced. New source/test/build gate NOT VERIFIED. Manual device/browser/rendered/assistive-tech/network/storage/worker/push/no-JS acceptance NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 deferred; M5 not accepted; M6 ineligible. See Session 378 report.
