@@ -1,3 +1,12 @@
+## Session 384 addendum — audit metrics and stale B2G-8.3 assertion
+
+- Exact run 48237067468: build, route/bank, bundle, fixture and static audit PASS; 2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing local refs.
+- Aggregate HTML/JS/CSS raw/gzip/Brotli-5 bytes respectively: 63,122,800/14,093,953/12,414,415; 3,485,886/1,257,027/1,147,221; 53,946/9,949/9,218.
+- Largest admin JS chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html largest route estimate 1,021,796 gzip; bundle gate passed.
+- B2G-8.3 test 5/6 passed; one stale wording expectation failed because current PwaSetup copy changed. Updated assertion to exact current truthful offline copy at commit `7b0470bccd369ee39c94a87cedd1973391d5e787`. Steps 12–14 skipped. Await exact rerun.
+
+---
+
 ## Senior Session 384 — audit correction and exact-CI replacement (2026-12-09)
 
 - Corrected static audit to memoize shared JS/CSS measurements, separate inline JS from external JS totals, use explicit Brotli quality 5/gzip level 9, and emit the complete generated HTML route inventory.
