@@ -1,3 +1,19 @@
+## Senior Session 421 — B2G-9.1 legacy relation semantic gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| 525 legacy relation row inventory | PASS — TRIAGE COVERAGE | 380 authority-post + 145 exam-post rows have 20-column semantic triage records; exact source snapshot SHAs retained. |
+| Structural endpoints / duplicate pairs | PASS — INHERITED SESSION 419 | All endpoints resolve and pairs are unique on exact snapshot; Session 421 did not rerun the structural checker. |
+| Authority/post role semantics | PARTIAL — OPEN | Alias duplicates and high-confidence contradictions flagged; many commission/portal/employer and mixed-family edges still require exact-cycle evidence. |
+| Exam/post semantic scope | PARTIAL — OPEN | 95 lexical matches only; 10 eligibility-test links use the wrong appointment relation type; six SAE edges unsupported by reviewed cycle evidence; remaining label variants need notice checks. |
+| F07 exact cycle/notice | PARTIAL — OPEN | 37/59 remain unbound. |
+| Canonical remediation | NOT AUTHORIZED / NOT PERFORMED | No identity merge, relation deletion/replacement, cycle ID or vacancy-post join. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | More source-level review and exact-SHA integrity checks required; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Artifact: `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_SEMANTIC_RECONCILIATION_SESSION421_2026-12-09.csv`. Report: `session-reports/SESSION-2026-12-09-421-senior-B2G9-1-legacy-relation-semantic-reconciliation.md`.
+
+---
+
 ## Senior Session 420 — notice-vacancy lineage (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
