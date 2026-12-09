@@ -1,3 +1,36 @@
+## Current checkpoint — Senior Session 386 (2026-12-09)
+
+B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030. Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS (14/14 steps; 62/62 explicit tests). Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. Admin JS chunk warning remains (1,911,989 raw / 773,993 gzip / 692,283 Brotli). No-JS browser, fresh CWV/HTTP, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader, offline/API retry/storage/worker/push/deep-link checks remain NOT RUN. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
+
+**Next: B2G-9.0 Product Surface Inventory and Traceability — START AUTHORIZED.** B2G-8 overall remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26 remain OPEN/DRAFT/UNMERGED; no merge/deployment. See Session 386 and D-B2G-030.
+
+---
+
+## Current checkpoint — Senior Session 385 (2026-12-09)
+
+B2G-8.6 automated technical gates are COMPLETE / PASS WITH QUALIFICATIONS on exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) succeeded across all 14 steps and 62/62 explicit tests. Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing refs. Admin JS chunk warning remains (1,867 KB). No-JS browser, fresh CWV/HTTP and carried 8.5 manual device/accessibility/network/storage/worker/push checks remain NOT RUN. B2G-8.6 is ready for owner acceptance but NOT SEALED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26 remain open/draft/unmerged. See Session 385.
+
+---
+
+## Current checkpoint — Senior Session 384 (2026-12-09)
+
+B2G-8.6 remains IN PROGRESS / NOT SEALED. Current candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; Actions run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468) has setup, locked dependency install and TypeScript PASS; build IN_PROGRESS; later checks pending. Audit v2 memoizes static asset measurements, avoids inline-JS double counting, uses Brotli quality 5 and emits complete generated HTML route inventory. Fixture regression passed on intermediate candidate and awaits current rerun. No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry. PR #25/#26 remain open/draft/unmerged; no production/cache/DB/auth/billing changes. See Session 384.
+
+---
+
+## Current checkpoint — Senior Session 383 (2026-12-09)
+
+B2G-8.6 remains IN PROGRESS / NOT SEALED. Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) steps 1–8 PASS, static audit step 9 IN_PROGRESS, regression steps 10–13 PENDING. The source route inventory is 37 entries (Sessions 344/355); the current export checker checks 13 named paths, so full generated-export reconciliation remains OPEN. Approved 8.1 freshness/privacy contract confirms network-required default; current worker remains network-only with no Cache Storage content reads/writes. Offline asset-cache completeness is N/A, no-JS browser and fresh CWV/HTTP checks remain NOT RUN. PR #25/#26 remain open/draft/unmerged; no production, billing, DB/auth or cache enablement. See Session 383.
+
+---
+
+## Current checkpoint — Senior Session 382 (2026-12-09)
+
+B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029. B2G-8.6 remains IN PROGRESS on isolated branch `senior/b2g86-performance-regression-2026-12-09`, draft PR #26 stacked on PR #25's 8.5 branch. Exact candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) has steps 1–8 PASS, static audit step 9 IN_PROGRESS and inherited regression steps 10–13 PENDING. Ten intervening commits are documentation-only. Static audit is HTML/JS/CSS only and not browser performance/HTTP transfer. Historical performance baselines date from 2026-11-20. Physical device/browser and Core Web Vitals checks remain NOT RUN. PR #25/#26 remain open/draft/unmerged; no cache enablement, merge, deployment, DB/auth or billing action. B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. See [Session 382](session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md).
+
+---
+
+
 ## Current checkpoint — Senior Session 380 (2026-12-09)
 
 B2G-8.5 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-029, on the owner's explicit instruction to close 8.5 and proceed. Exact Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) SUCCESS at source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`: 10/10 focused source assertions, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Android/browser/rendered accessibility/network/storage/worker/push/no-JS checks remain NOT RUN; they are not waived or represented as passed. B2G-8.6 performance/integrity/regression is next. PR #25 remains OPEN/DRAFT/UNMERGED; no merge/deployment. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See [Session 380](session-reports/SESSION-2026-12-09-380-senior-B2G8-5-qualified-seal-and-B2G8-6-release.md).

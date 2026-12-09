@@ -1,3 +1,19 @@
+## New report — 2026-12-09 (Session 386)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md](SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md) | Sole Senior — owner-approved B2G-8.6 qualified seal and B2G-9.0 kickoff | Records D-B2G-030: 8.6 SEALED WITH QUALIFICATIONS; 9.0 product-surface inventory START AUTHORIZED. Exact run 48237461428 passed 14/14 steps and 62/62 tests. Manual/device/browser qualifications and admin bundle warning retained. No merge/deployment/cache/DB/billing action. |
+
+---
+
+## New report — 2026-12-09 (Session 381)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md](SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md) | Sole Senior — B2G-8.6 performance, integrity and regression kickoff | Starts isolated B2G-8.6 PR #26; adds exact-build static artifact inventory, post-build route/bundle workflow and fail-closed cache cleanup regression. Existing perf metrics dated 2026-11-20 are not fresh browser evidence; first exact Actions run 48234137643 pending at report checkpoint. No cache writes or production changes. |
+
+---
+
 ## New report — 2026-12-09 (Session 380)
 
 | Report | Agent / task | Summary |
@@ -1656,3 +1672,22 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md](SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md) | Sole Senior — B2G-8.5 source reconciliation and manual acceptance | Reconciles stale Session 356 checklist findings against current PWA source/tests: offline live-region, wrapping/safe-area/touch targets, contrast borders, focus-visible and reduced-motion source checks now exist. Source CI remains PASS; actual Android/browser/assistive-tech/rendered contrast/network/storage/worker/push/no-JS execution remains NOT RUN. 8.5 not sealed. |
+
+
+## New report — 2026-12-09 (Session 382)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md](SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md) | Sole Senior — B2G-8.6 exact-run follow-up and source-boundary review | Independently reconciles PR #26 and exact candidate 517d005; steps 1–8 of Actions run 48234137643 passed while static artifact audit remained in progress and inherited suites pending. Reviews static-audit scope, stale performance baselines, network-only worker and carried 8.5 qualifications. No source changes or acceptance claims. |
+
+## New report — 2026-12-09 (Session 383)
+
+| [SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md](SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md) | Sole Senior — B2G-8.6 route denominator, freshness/privacy and offline/cache boundary review | Reconciles 37 source route entries vs 13 named export smoke paths; records exact CI still running at static audit step 9, 8.1 freshness/privacy policy, current network-only worker and NOT RUN no-JS/browser/performance evidence. No app/workflow changes or acceptance. |
+
+## New report — 2026-12-09 (Session 384)
+
+| [SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md](SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md) | Sole Senior — B2G-8.6 static artifact audit correction and exact-CI replacement | Memoizes shared assets, corrects inline-JS accounting, fixes Brotli quality at 5, adds audit fixture tests and complete generated-HTML inventory; records prior cancelled runs and current exact run 48237067468 still in progress. |
+
+## New report — 2026-12-09 (Session 385)
+
+| [SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md](SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md) | Sole Senior — B2G-8.6 exact-CI completion and qualified owner handoff | Final exact run 48237461428 PASS on 7b0470b; 62/62 explicit tests pass; static audit 2,024 HTML / 67 JS / 1 CSS / 0 missing references; documents metrics, admin-bundle warning, offline/privacy boundary and NOT RUN browser/manual qualifications. Ready for owner acceptance; not sealed. |

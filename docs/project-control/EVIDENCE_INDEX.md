@@ -1,3 +1,82 @@
+## Session 386 — B2G-8.6 owner acceptance and B2G-9.0 authorization (2026-12-09)
+
+- Owner decision: D-B2G-030 — B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
+- Exact tested candidate: `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all 14 steps and 62/62 explicit tests.
+- Static artifact audit: 2,024 generated HTML, 67 JS chunks, 1 CSS, zero missing local JS/CSS references. Admin chunk warning: 1,911,989 raw / 773,993 gzip / 692,283 Brotli.
+- Qualifications remain NOT RUN: no-JS, fresh CWV/HTTP/network, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader/contrast, offline/API retry/storage/worker lifecycle/push/deep-link. Network-only worker; Cache Storage content reads/writes disabled.
+- B2G-9.0 scope: Jobs surface/route inventory and traceability per `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
+- Report: `session-reports/SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md`.
+
+---
+
+## Session 385 — B2G-8.6 exact-CI completion evidence (2026-12-09)
+
+- Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all steps 1–14 pass.
+- Explicit test suites: audit fixture 2/2, B2G-8.3 SW 6/6, B2G-8.4 network UX 28/28, AdminEditors 16/16, B2G-8.5 installability/accessibility source 10/10; 62/62 total.
+- Static audit PASS: 2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing refs. HTML raw/gzip/Brotli5 63,122,800/14,094,242/12,415,470; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218.
+- Warning: admin JS 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html referenced gzip sum 1,021,798. Existing bundle gate passes but emits WARN(admin).
+- No-JS browser, fresh CWV/HTTP/network and B2G-8.5 manual device/browser/accessibility/storage/worker/push/deep-link evidence NOT RUN.
+- Report: `session-reports/SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md`.
+
+---
+
+## Session 384 addendum — exact audit evidence
+
+- Run 48237067468: build, route/bank, bundle, fixture and audit PASS; 2,024 generated HTML files; 67 JS chunks; 1 CSS; 0 missing local JS/CSS refs. Aggregate raw/gzip/Brotli-5: HTML 63,122,800/14,093,953/12,414,415; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218 bytes.
+- Largest admin chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html 1,021,796 gzip referenced estimate.
+- B2G-8.3 suite 5/6; stale offline copy assertion failed, not runtime worker. Updated test at commit `7b0470bccd369ee39c94a87cedd1973391d5e787`; inherited steps 12–14 skipped, awaiting rerun.
+
+---
+
+## Session 384 — audit correction and replacement CI (2026-12-09)
+
+- Candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; [run 48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468): setup, locked dependencies and TypeScript PASS; build IN_PROGRESS; later gates pending.
+- Audit v2: per-file memoized asset compression/hash; inline JS not double-counted; Brotli quality 5/gzip level 9; full generated HTML path inventory.
+- Fixture tests added for accounting and missing local JS/CSS references. Intermediate run 48236783051 passed the fixture step, but was cancelled during audit after quality optimization; no full audit or inherited regression pass.
+- Prior run 48234137643 cancelled during audit; steps 1–8 PASS; later steps skipped.
+- Report: `session-reports/SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md`.
+
+---
+
+## Session 383 — static audit accounting qualification
+
+- Audit source finding: per-route combined totals double-count inline JS because it is already included in HTML and is added again to JS. Combined per-route figures are provisional pending a code correction and fixture regression after current run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific double count.
+
+---
+
+## Session 383 — B2G-8.6 route and policy review (2026-12-09)
+
+- **Exact candidate/CI:** `517d005d00f5dacc8e47de481e8becddf1b9fe97`; [run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) still IN_PROGRESS. Steps 1–8 PASS; static audit IN_PROGRESS; steps 10–13 PENDING. No terminal output or metrics.
+- **Route denominator:** Session 344/355 source inventory 37/37; current `check:routes` checks 13 named export paths plus bank integrity. Full generated-export denominator remains OPEN.
+- **Policy/source:** approved 8.1 contract defines network-required default, privacy exclusions, checkedAt vs publishedAt; current `sw.js` remains network-only, no Cache Storage content reads/writes. Offline asset-cache completeness N/A.
+- **NOT RUN:** no-JS browser execution, fresh CWV/HTTP waterfall/live third-party requests, and carried 8.5 manual device/accessibility/network/storage/worker/push/deep-link checks.
+- **Report:** `session-reports/SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md`.
+
+---
+
+## Session 382 — B2G-8.6 exact-run evidence update (2026-12-09)
+
+- **PRs:** #26 OPEN/DRAFT/UNMERGED; #25 OPEN/DRAFT/UNMERGED. B2G-8.6 branch `senior/b2g86-performance-regression-2026-12-09`; tested candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`.
+- **Actions:** [Run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643), exact candidate; steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 inherited regressions PENDING. No terminal result/metrics.
+- **Independent diff:** 10 commits from candidate to PR head are documentation-only; no application/test/package/workflow source changed after candidate.
+- **Source:** current `public/sw.js` remains network-only; no fetch handler or Cache Storage content reads/writes; activation deletes only the exact legacy namespace. No cache resource allowlist or offline content cache admitted.
+- **Limitations:** static audit covers HTML/JS/CSS sizes and local JS/CSS references, not HTTP transfer/browser metrics/images/fonts/device memory. Both performance baselines dated 2026-11-20; no fresh Core Web Vitals or network waterfall.
+- **Report:** `session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md`.
+
+---
+
+## Session 381 — B2G-8.6 initial exact-build evidence (2026-12-09)
+
+- **Base:** 8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; isolated branch `senior/b2g86-performance-regression-2026-12-09`; draft PR #26.
+- **Candidate:** `517d005d00f5dacc8e47de481e8becddf1b9fe97`.
+- **Actions:** [Run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643), exact candidate; at checkpoint locked install PASS and TypeScript running; final result pending.
+- **New checks:** `scripts/b2g86-static-artifact-audit.mjs` / `npm run audit:b2g86-static`; `.github/workflows/b2g86-performance.yml`; fail-closed legacy-cache deletion rejection test in `tests/b2g83/service-worker-safety.test.mjs`.
+- **Current worker:** `public/sw.js` blob `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`, no fetch handler or Cache Storage content reads/writes; exact legacy namespace cleanup only. Manifest blob `9a63db483080c9d694cb0fab09864cd8628d803f`.
+- **Perf evidence limitation:** `docs/PERF_BASELINE.json` measured 2026-11-20; `docs/m2b/PERF_M2B_LOCAL.json` measured 2026-11-20. Existing assert-perf consumes committed metrics and supplies empty third-party route lists; it is not a fresh browser/network capture.
+- **Historical resource inventory:** Session 348 records 762 public files / 22,218,709 Git blob bytes; these are not HTTP transfer or device-budget measurements. No cache paths admitted.
+
+---
+
 ## Session 380 — B2G-8.5 qualified seal evidence (2026-12-09)
 
 - **Exact source/test candidate:** `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.

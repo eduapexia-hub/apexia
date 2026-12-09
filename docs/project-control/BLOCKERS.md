@@ -1,3 +1,92 @@
+## Session 386 disposition — B2G-8.6 accepted qualifications and B2G-9.0 entry (2026-12-09)
+
+- **Closed for 8.6 acceptance:** exact automated CI and static artifact audit; run 48237461428 passed all 14 steps and 62/62 explicit tests.
+- **Carry-forward / NOT RUN:** no-JS browser; fresh browser CWV/HTTP/network and resource/memory/storage measurements; Android/browser install/standalone; rendered accessibility/zoom/keyboard/screen-reader/contrast; offline/API retry/input preservation/storage/SW lifecycle/multi-tab/push/deep-link. Admin JS chunk remains a performance warning.
+- **B2G-9.0 entry:** product-surface inventory/traceability is now authorized. No identity/cycle/relation adjudication or canonical-data changes in 9.0.
+- B2G-8 overall, M5 and M6 statuses unchanged; B2-F G-11 remains deferred. PR #25/#26 remain draft/unmerged; no deployment/cache enablement/DB/auth/secrets/billing.
+
+---
+
+## Senior Session 385 — remaining B2G-8.6 qualifications (2026-12-09)
+
+Automated technical blockers are cleared on exact candidate 7b0470b (run 48237461428 SUCCESS, all steps 1–14 pass). Remaining items are qualifications / owner disposition, not hidden CI failures:
+
+- No-JavaScript browser execution/rendered fallback remains NOT RUN.
+- Fresh browser CWV/LCP/CLS, HTTP waterfall, third-party requests, image/font transfer, decoded-memory and device-storage evidence remains NOT RUN; historical baseline dated 2026-11-20.
+- Physical Android/browser installability/standalone launch, rendered zoom/accessibility, keyboard/screen reader/computed contrast, offline/API retry, storage, worker lifecycle/multi-tab, push/deep-link remain NOT RUN (carry from 8.5 D-B2G-029).
+- Admin JS bundle warning: 1,911,989 raw / 773,993 gzip / 692,283 Brotli; existing bundle gate passes with WARN(admin) 1,867 KB. Keep visible for follow-up performance work.
+- B2G-8.6 awaits explicit owner acceptance. No PR merge or B2G-8 overall seal authorized by this technical completion.
+
+---
+
+## Session 384 — current rerun status
+
+- Stale B2G-8.3 offline notice expectation corrected in test-only commit 7b0470b. Current exact run 48237461428: setup/npm ci/TypeScript PASS, build IN_PROGRESS, later gates pending.
+- Previous run 48237067468 had full build/route/bundle/audit passes (2,024 HTML, 67 JS, 1 CSS, 0 missing refs) but failed one stale wording assertion (5/6); later suites skipped. Rerun exact candidate before counting inherited suite passes.
+- No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry.
+
+---
+
+## Session 384 addendum — B2G-8.3 stale assertion
+
+- Run 48237067468 passed build, route/bank, bundle, audit fixture and full static artifact audit (2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing references).
+- Workflow stopped at B2G-8.3 suite: 5/6 pass; one test still expected old PwaSetup offline notice wording. Runtime copy is truthful and no longer uses that old string. Test updated to current copy in commit 7b0470b.
+- Network UX, AdminEditors and installability suites were skipped, not passed. Await exact rerun.
+- Performance warning: admin JS chunk 1,911,989 raw / 773,993 gzip; admin.html referenced estimate 1,021,796 gzip. Bundle gate passed; no browser CWV measured.
+
+---
+
+## Senior Session 384 — B2G-8.6 blocker update (2026-12-09)
+
+- Current exact run 48237067468, candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`: build IN_PROGRESS after setup/npm ci/TypeScript PASS; audit and inherited suites pending.
+- Intermediate run 48236783051 passed fixture regression but audit was cancelled when Brotli quality 5 optimization was pushed; inherited suites skipped. Prior run 48234137643 cancelled during earlier audit.
+- Audit v2 now memoizes shared assets, separates inline JS from external JS totals, fixes Brotli quality 5 and emits full generated HTML inventory. Await exact run output before acceptance.
+- No-JS browser execution and fresh CWV/HTTP waterfall remain NOT RUN. 8.5 manual qualifications remain NOT RUN.
+- Historical 37 source entries / 13 named smoke paths are distinct; full generated HTML count is pending exact build audit.
+
+---
+
+## Session 383 audit metric finding — 2026-12-09
+
+- **Per-route combined-size estimate has a source-level double count:** inline JavaScript is already included in HTML raw/gzip and is added again to JS totals before calculating `totalReferencedRaw/Gzip`. Global HTML and external JS/CSS inventory totals are not affected by this specific issue. Treat per-route combined totals as PROVISIONAL until corrected and regression-tested after run 48234137643 reaches terminal status. Do not cancel or mutate the current run.
+
+---
+
+## Senior Session 383 — B2G-8.6 blocker update (2026-12-09)
+
+- **Exact CI still running:** run 48234137643; steps 1–8 PASS, step 9 audit IN_PROGRESS, steps 10–13 PENDING. Do not claim a terminal pass/fail.
+- **Potential static-audit runtime bottleneck:** per-route loop recompresses/re-hashes shared JS/CSS. This is a hypothesis only; allow the 40-minute job timeout before changing code. If it times out, memoize per-file measurements without reducing coverage.
+- **Generated-route denominator OPEN:** 37 source entries are documented from Sessions 344/355; only 13 named export paths are checked by current script. Full generated HTML reconciliation still required.
+- **No-JS execution NOT RUN:** source/HTML inspection cannot prove no-JavaScript usability.
+- **Fresh browser performance NOT RUN:** no current CWV/HTTP waterfall/third-party request evidence; committed baseline dates 2026-11-20.
+- **Carry-forward NOT RUN:** B2G-8.5 Android/browser, accessibility/zoom/keyboard/screen reader, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks.
+
+---
+
+## Senior Session 382 — B2G-8.6 blocker status (2026-12-09)
+
+- **Exact CI not terminal:** run 48234137643 still IN_PROGRESS. Steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited regression steps 10–13 PENDING. Do not treat as a failure or a pass until terminal.
+- **Fresh browser performance baseline OPEN:** both committed metrics are dated 2026-11-20; assert-perf does not measure the current build or actual third-party requests.
+- **Static audit metrics PENDING:** code reviewed; it measures HTML/JS/CSS compression and discovered local JS/CSS references, not browser/network/device performance or images/fonts. Await exact run output.
+- **Route denominator OPEN:** existing check validates 13 named routes; complete generated HTML route count and coverage still need reconciliation.
+- **No-JS/freshness/privacy review OPEN:** source review started; no browser execution.
+- **Carry-forward from 8.5 — NOT RUN:** Android/browser install/standalone, rendered zoom/reflow/safe-area, keyboard/focus, TalkBack/desktop reader, computed contrast, offline/API retry/input preservation, storage, worker lifecycle/multi-tab, push/deep-link and no-JS checks.
+- PR #26 OPEN/DRAFT/UNMERGED; PR #25 OPEN/DRAFT/UNMERGED. B2G-8.6 IN PROGRESS/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Senior Session 381 — B2G-8.6 initial blockers and evidence gaps (2026-12-09)
+
+- **Fresh browser performance baseline OPEN:** `PERF_BASELINE.json` and `PERF_M2B_LOCAL.json` measurements are dated 2026-11-20. Existing `assert-perf.mjs` reads committed measurements and supplies an empty third-party list; it is not a current network/browser measurement. Do not claim current LCP/CLS/third-party request results from it.
+- **Static export audit ADDED / CI PENDING:** deterministic exact-build inventory now measures HTML/JS/CSS raw, gzip and Brotli, SHA-256 and missing local JS/CSS references. This does not measure HTTP transfer, runtime decode/memory, LCP/CLS or device quotas.
+- **Route/bundle checks:** existing `check:routes` checks 13 named static routes and question-bank integrity; `check:bundle` checks top 8 JS raw chunks and practice HTML. Full route denominator and coverage need review in 8.6.
+- **Cache/offline boundary:** current worker has no fetch handler or Cache Storage content reads/writes; it only deletes the exact legacy namespace at activation and preserves push. No offline resource allowlist or cache-versioned content pipeline exists. This is intentional fail-closed safety; do not implement cache writes under 8.6 without separate owner approval.
+- **Service-worker transition regression:** test now checks activation rejection when exact legacy-cache deletion fails; exact CI run 48234137643 pending at checkpoint.
+- **Carry-forward from 8.5 — NOT RUN:** Android/browser install/standalone, rendered zoom/reflow/safe-area, keyboard/focus, TalkBack/desktop reader, computed contrast, offline/API retry/input preservation, storage, worker lifecycle/multi-tab, push/deep-link and no-JS manual tests.
+- PR #26 OPEN/DRAFT/UNMERGED; PR #25 OPEN/DRAFT/UNMERGED. No production/deployment/DB/schema/RLS/auth/secrets/billing changes. B2G-8.6 IN PROGRESS/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 380 — B2G-8.5 qualified closure and 8.6 handoff (2026-12-09)
 
 - **B2G-8.5 closure decision:** OWNER ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-029, based on exact successful source/CI evidence and the owner's explicit instruction to proceed. This does not waive or pass the manual matrix.

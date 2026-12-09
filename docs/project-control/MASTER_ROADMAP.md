@@ -1,3 +1,53 @@
+## Current execution checkpoint — Senior Session 386 (2026-12-09)
+
+- B2G-8.6: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030; exact Actions 48237461428 SUCCESS (14/14 steps, 62/62 tests), static export 2,024 HTML / 67 JS / 1 CSS / 0 missing refs. Admin JS warning retained.
+- Qualifications remain NOT RUN: no-JS browser; fresh CWV/HTTP/network; Android/browser install; rendered accessibility/zoom/keyboard/screen-reader; offline/API retry/storage/worker/push/deep-link.
+- **Next: B2G-9.0 Product Surface Inventory and Traceability — START AUTHORIZED.** Inventory Jobs hub/search/filters/details/syllabus/learning/source evidence/saved/navigation/PWA/offline/error surfaces; map to canonical data/generated artifacts/source contracts/routes/owning milestones; list orphan consumers.
+- B2G-9.1 remains gated on 9.0 inventory gate. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- PR #25/#26 OPEN/DRAFT/UNMERGED; no merge/deployment/DB/auth/secrets/cache/billing changes. See Session 386 and D-B2G-030.
+
+---
+
+## Current execution checkpoint — Senior Session 385 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
+- B2G-8.6 automated technical gates COMPLETE / PASS WITH QUALIFICATIONS on candidate 7b0470b; exact run 48237461428 all steps 1–14 PASS; 62/62 explicit tests pass.
+- Static audit complete: 2,024 generated HTML, 67 JS chunks, 1 CSS, 0 missing local refs. Full metrics and admin bundle warning in Session 385.
+- Remaining no-JS browser, fresh browser CWV/HTTP/network and carried 8.5 manual/device/accessibility/storage/worker/push/deep-link checks NOT RUN.
+- B2G-8.6 READY FOR OWNER ACCEPTANCE, NOT SEALED. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Current execution checkpoint — Senior Session 384 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
+- B2G-8.6 remains IN PROGRESS on PR #26. Candidate e6ff51bbeee51e9c06da8d260a5c58a5664c2e19; run 48237067468 setup/npm ci/TypeScript PASS, build IN_PROGRESS.
+- Static audit corrected for memoized assets, inline JS accounting, Brotli quality 5 and complete generated HTML route inventory; fixture test passed on intermediate candidate, pending rerun on current candidate.
+- No-JS browser and fresh CWV/HTTP evidence remain NOT RUN; 8.5 manual qualifications carry forward.
+- B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Current execution checkpoint — Senior Session 383 (2026-12-09)
+
+- B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; manual/device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN.
+- B2G-8.6 remains IN PROGRESS on PR #26. Exact candidate run 48234137643 steps 1–8 PASS; static audit step 9 still running; regressions 10–13 pending.
+- Route denominator: 37 source entries inventoried in Sessions 344/355; current export checker validates 13 named paths; full generated export reconciliation remains OPEN.
+- 8.1 freshness/privacy contract re-read; current worker network-only; no Cache Storage content reads/writes. Offline asset-cache completeness is N/A, not a passed implementation.
+- Fresh browser performance and no-JS execution remain NOT RUN. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Current execution checkpoint — Senior Session 382 (2026-12-09)
+
+- **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Manual device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN and carry forward.
+- **B2G-8.6:** IN PROGRESS on `senior/b2g86-performance-regression-2026-12-09`, draft PR #26 stacked on the 8.5 branch. Exact candidate 517d005; Actions run 48234137643 steps 1–8 PASS, static audit step 9 IN_PROGRESS, inherited regressions 10–13 PENDING. Ten post-candidate commits are docs/control-only.
+- Static audit covers HTML/JS/CSS raw/gzip/Brotli, SHA-256 and local JS/CSS references; not HTTP/browser/device metrics. Existing performance baselines date from 2026-11-20; fresh Core Web Vitals/network evidence remains NOT RUN.
+- Keep worker network-only; no offline cache path admitted. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+
 ## Current execution checkpoint — Senior Session 380 (2026-12-09)
 
 - **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Exact Actions run 48232456888 SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; 10 source assertions, inherited suites, TypeScript, production build and repository assertions PASS. Device/browser/assistive-tech/network/storage/worker/push/no-JS manual gates remain NOT RUN and carry forward; no runtime pass is implied.

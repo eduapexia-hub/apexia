@@ -1,3 +1,132 @@
+## D-B2G-030 — B2G-8.6 qualified owner seal / B2G-9.0 entry (2026-12-09)
+
+- **B2G-8.6:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. Evidence: exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static export 2,024 HTML / 67 JS / 1 CSS / 0 missing local refs.
+- **Retained qualifications:** no-JS, fresh CWV/HTTP, physical device/install, rendered accessibility/zoom/keyboard/screen reader/contrast, offline/API retry/storage/SW/push/deep-link NOT RUN; admin JS bundle warning. These are not passes.
+- **B2G-9.0:** START AUTHORIZED. Entry task is read-only product surface/route inventory and traceability matrix. Exit: every visible surface has a contract and test owner; orphan/undocumented consumers listed.
+- B2G-8 overall remains separately NOT SEALED; M5 remains NOT ACCEPTED; M6 ineligible; B2-F G-11 DEFERRED. No merge/deployment/production/cache/DB/auth/billing action.
+
+---
+
+## Senior Session 385 — B2G-8.6 exact-CI acceptance disposition (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact build and TypeScript | PASS | Run 48237461428, exact candidate 7b0470b. |
+| Route/question-bank integrity | PASS | Exact build export; existing 13 named smoke paths plus bank manifest/shard checks. |
+| Bundle/practice HTML | PASS WITH WARNING | Admin chunk WARN at 1,867 KB; practice HTML 22,776 bytes. |
+| Audit accounting/missing-reference fixtures | PASS | 2/2; inline JS not double-counted, missing refs fail. |
+| Static artifact audit | PASS | 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs; full generated HTML inventory emitted. |
+| B2G-8.3 SW/cache safety | PASS | 6/6. |
+| B2G-8.4 network UX | PASS | 28/28. |
+| B2G-8.4 AdminEditors safety | PASS | 16/16. |
+| B2G-8.5 installability/accessibility source | PASS | 10/10. |
+| Fresh browser CWV/LCP/CLS/HTTP/third-party | NOT RUN | Historical baseline 2026-11-20; static export metrics are not browser/network measurements. |
+| No-JS browser execution | NOT RUN | Full generated HTML inventory does not prove no-JS runtime usability. |
+| B2G-8.5 manual/device/assistive-tech/network/storage/worker/push checks | NOT RUN — CARRIED | Remain outstanding under D-B2G-029. |
+| Offline content cache completeness | NOT APPLICABLE | Current service worker is network-only; no Cache Storage content reads/writes. |
+
+**Disposition: B2G-8.6 automated technical gates COMPLETE / PASS WITH QUALIFICATIONS; READY FOR OWNER ACCEPTANCE; NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Session 384 — exact rerun after stale test fix
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact candidate 7b0470b / run 48237461428 | IN PROGRESS | Setup, npm ci, TypeScript PASS; build IN_PROGRESS; later gates pending. |
+| Prior audit on e6ff51b | PASS — PRECEDING CANDIDATE | 2,024 HTML, 67 JS, 1 CSS, 0 missing refs; rerun on current exact candidate pending. |
+| B2G-8.3 stale offline-copy assertion | FIX COMMITTED | Updated test to match current truthful offline notice; exact rerun pending. |
+| B2G-8.4 network UX / AdminEditors / 8.5 installability | PENDING | Prior run skipped after stale assertion failure; current run has not reached these steps. |
+
+---
+
+## Session 384 addendum — audit pass and B2G-8.3 regression status
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact static artifact audit | PASS | Run 48237067468: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs; aggregate metrics in Session 384. |
+| Audit fixture regression | PASS | Inline JS accounting and missing asset fixture tests passed on candidate e6ff51b. |
+| B2G-8.3 service-worker regression | FAIL — STALE TEST EXPECTATION | 5/6 passed; only outdated offline notice wording assertion failed. Updated expected wording at commit 7b0470b; exact rerun pending. |
+| B2G-8.4 network UX / AdminEditors / B2G-8.5 installability suites | NOT RUN — SKIPPED | Workflow steps 12–14 skipped after step 11 failed. |
+
+---
+
+## Senior Session 384 — B2G-8.6 exact-CI checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Candidate 2acf / run 48236783051 | CANCELLED | Steps 1–9 PASS, including audit fixture test; static audit step 10 cancelled after explicit Brotli quality optimization; inherited steps 11–14 skipped. |
+| Current candidate e6ff / run 48237067468 | IN PROGRESS | Setup, locked install, TypeScript PASS; build IN_PROGRESS; later steps pending. |
+| Static audit fixture regression | PASS — INTERMEDIATE CANDIDATE | Run 48236783051 step 9 passed. Re-run on current exact candidate still pending. |
+| Static artifact audit metrics | PENDING | Current candidate audit not yet run. |
+| Full generated HTML inventory | PENDING — IMPLEMENTED | Audit v2 emits full generated HTML path inventory and count; awaiting exact run. |
+| No-JS browser / fresh CWV / HTTP waterfall | NOT RUN | No browser execution or live network performance evidence. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser/accessibility/zoom/keyboard/screen-reader/offline/storage/worker/push/deep-link/no-JS remain outstanding. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Session 383 static-audit accounting qualification (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Per-route combined HTML/JS/CSS estimate accounting | OPEN — SOURCE DEFECT IDENTIFIED | Inline JS is included in HTML bytes and counted again in JS before the combined total. Correct and add a focused fixture regression after current exact run terminates; do not use per-route combined totals for acceptance until then. |
+
+---
+
+## Senior Session 383 — B2G-8.6 route/policy checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA workflow | IN PROGRESS | Run 48234137643; steps 1–8 PASS, static audit step 9 IN_PROGRESS, regressions 10–13 PENDING. |
+| Static artifact metrics | PENDING | No terminal output, counts, compression totals or missing-reference result. |
+| Source route denominator | PASS WITH QUALIFICATIONS | 37/37 source entry files enumerated in Sessions 344/355; not a fresh tree enumeration in this session. |
+| Generated export denominator | OPEN | Existing check validates 13 named paths; no complete expected-vs-generated HTML route reconciliation. |
+| Freshness/privacy source contract | PASS — CONTRACT / SOURCE REVIEW | Approved 8.1 contract re-read; network-required default, no personal/account/admin/mutation/Supabase content caching; checkedAt distinct from publishedAt. |
+| Offline asset cache completeness | NOT APPLICABLE — CURRENT WORKER NETWORK-ONLY | No Cache Storage content reads/writes or offline payload cache; do not mark as implemented/pass. |
+| No-JS browser execution | NOT RUN | Static HTML/source review is not no-JS runtime proof. |
+| Fresh browser performance / CWV / HTTP waterfall | NOT RUN | Historical baselines 2026-11-20; assert-perf uses committed metrics. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Android/browser, rendered accessibility/zoom, keyboard/screen reader, offline/retry, storage, worker lifecycle, push/deep-link and no-JS checks remain outstanding. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** PR #26 remains OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Senior Session 382 — B2G-8.6 exact-run checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA workflow, candidate 517d005 | IN PROGRESS | Run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643); steps 1–8 PASS; step 9 static artifact audit IN_PROGRESS; steps 10–13 PENDING. |
+| Static artifact metrics | PENDING | No counts, raw/gzip/Brotli totals, missing-reference result or terminal audit output available yet. |
+| Route and question-bank integrity | PASS — EXACT CANDIDATE | Workflow step 7 completed successfully. Does not establish complete generated-route denominator; existing check lists 13 required paths. |
+| Bundle/practice HTML bounds | PASS — EXACT CANDIDATE | Workflow step 8 completed successfully. |
+| Service-worker/cache transition regression | PENDING | Workflow step 10 not yet started; worker remains network-only and no Cache Storage content reads/writes. |
+| Inherited network UX / AdminEditors / installability source suites | PENDING | Workflow steps 11–13 not yet started. |
+| Fresh browser performance / Core Web Vitals / HTTP waterfall | NOT RUN | Historical baselines dated 2026-11-20; assert-perf consumes committed metrics, not fresh browser data. |
+| No-JS route, freshness/privacy and offline asset completeness review | OPEN | Source review partial; no no-JS browser execution or full route-denominator review. No offline cache resources admitted. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser, rendered accessibility/zoom, keyboard/screen reader, contrast, offline/API retry, storage, worker lifecycle, push/deep-link and no-JS checks remain NOT RUN under D-B2G-029. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** Do not seal on partial CI. PR #26 OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
+## Senior Session 381 — B2G-8.6 initial exact-build baseline and regression gates (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA CI workflow | IN PROGRESS | Run [48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) on candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; locked dependency installation PASS, TypeScript was running at checkpoint. |
+| Deterministic static artifact audit | ADDED — EXECUTION PENDING | `scripts/b2g86-static-artifact-audit.mjs` measures exact export HTML/JS/CSS raw, gzip and Brotli sizes, SHA-256 and missing local JS/CSS references; not browser/Core Web Vitals. |
+| Bundle and route checks | EXISTING — SCHEDULED IN CI | `check:bundle` checks top 8 JS raw chunk bounds and practice HTML; `check:routes` checks 13 required export paths and question-bank shard integrity. |
+| Service-worker/cache transition safety | SOURCE + REGRESSION ADDED — CI PENDING | Worker remains network-only; new test asserts activation rejects if deletion of the exact known legacy cache fails. No Cache Storage content reads/writes. |
+| Fresh browser performance / Core Web Vitals | NOT RUN | Existing PERF_BASELINE and PERF_M2B_LOCAL measurements date from 2026-11-20; current static assertions are not fresh browser measurements. |
+| Offline asset allowlist/cache completeness | NOT IMPLEMENTED / NOT APPLICABLE TO CURRENT WORKER | No offline asset cache is admitted; do not add Cache Storage writes or imply offline content. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Device/browser install, rendered accessibility/zoom, keyboard/screen reader, computed contrast, network/storage/worker/push/no-JS checks remain explicitly NOT RUN under D-B2G-029. |
+
+**B2G-8.6: IN PROGRESS / NOT SEALED.** PR #26 OPEN/DRAFT/UNMERGED, based on the B2G-8.5 branch. B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 380 — B2G-8.5 owner-approved qualified seal and B2G-8.6 release (2026-12-09)
 
 | Gate | Status | Evidence / qualification |

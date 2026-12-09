@@ -1,3 +1,84 @@
+## Senior Session 386 — B2G-8.6 owner-qualified seal and B2G-9.0 kickoff (2026-12-09)
+
+- Owner decision D-B2G-030: B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
+- Verified exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; Actions 48237461428 SUCCESS, 14/14 steps, 62/62 tests; static audit 2,024 HTML/67 JS/1 CSS/0 missing refs. PR #26 head 2bf9a444eb4cdd311b2b3aa3eb0292b005119ae6; 21 docs/control-only commits beyond tested candidate.
+- Retained NOT RUN browser/device/accessibility/performance/network/storage/worker/push qualifications; admin chunk warning. Worker remains network-only.
+- Next: B2G-9.0 read-only product-surface and route traceability inventory. PR #25/#26 open/draft/unmerged; no merge/deploy/DB/auth/secrets/cache/billing. B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+- Full report: session-reports/SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md.
+
+---
+
+## Senior Session 385 — B2G-8.6 exact-CI completion and qualified handoff (2026-12-09)
+
+- Exact candidate 7b0470bccd369ee39c94a87cedd1973391d5e787; run 48237461428 SUCCESS, steps 1–14 all pass.
+- Tests: audit fixture 2/2; service-worker/cache safety 6/6; network UX 28/28; AdminEditors 16/16; installability/accessibility source 10/10; total 62/62.
+- Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. HTML raw/gzip/Brotli5 63,122,800/14,094,242/12,415,470; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218.
+- Bundle gate passed but reports WARN(admin) 1,867 KB; admin chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli. admin.html referenced gzip sum 1,021,798. Retain performance warning.
+- Current PR head is 11 docs-only commits ahead of tested candidate; no application/test/package/workflow source changes after candidate.
+- Remaining no-JS browser, fresh browser performance/network and B2G-8.5 physical/manual device/accessibility/storage/worker/push qualifications remain NOT RUN.
+- Session 385 report added/indexed. B2G-8.6 automated technical gates complete with qualifications; owner acceptance pending; not sealed. No merge/deployment/cache/db/auth/billing/M5/M6 changes.
+
+---
+
+## Session 384 addendum — audit metrics and stale B2G-8.3 assertion
+
+- Exact run 48237067468: build, route/bank, bundle, fixture and static audit PASS; 2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing local refs.
+- Aggregate HTML/JS/CSS raw/gzip/Brotli-5 bytes respectively: 63,122,800/14,093,953/12,414,415; 3,485,886/1,257,027/1,147,221; 53,946/9,949/9,218.
+- Largest admin JS chunk 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html largest route estimate 1,021,796 gzip; bundle gate passed.
+- B2G-8.3 test 5/6 passed; one stale wording expectation failed because current PwaSetup copy changed. Updated assertion to exact current truthful offline copy at commit `7b0470bccd369ee39c94a87cedd1973391d5e787`. Steps 12–14 skipped. Await exact rerun.
+
+---
+
+## Senior Session 384 — audit correction and exact-CI replacement (2026-12-09)
+
+- Corrected static audit to memoize shared JS/CSS measurements, separate inline JS from external JS totals, use explicit Brotli quality 5/gzip level 9, and emit the complete generated HTML route inventory.
+- Added fixture tests for inline-JS accounting and missing local asset failures; added npm script and workflow step/path filters.
+- Run 48234137643 cancelled during old audit; steps 1–8 PASS, later suites skipped. Intermediate run 48236783051 passed steps 1–9 including fixture tests, then cancelled during audit after Brotli runtime optimization; inherited suites skipped.
+- Replacement exact run 48237067468 on candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`: setup, locked dependency install and TypeScript PASS; build IN_PROGRESS at checkpoint; later steps pending.
+- Added Session 384 report and index. No production/cache/database/auth/billing/merge/M5/M6 changes. 8.6 remains IN PROGRESS / NOT SEALED.
+
+---
+
+## Session 383 — static audit accounting addendum (2026-12-09)
+
+- Source review identified per-route combined-size double counting: inline JS is included in HTML and added again to JS before combined totals. Per-route combined estimates remain provisional; fix and add a focused fixture regression after run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific issue.
+- No source change while exact-SHA run is active.
+
+---
+
+## Senior Session 383 — B2G-8.6 route, freshness and offline-boundary review (2026-12-09)
+
+- Re-polled exact candidate run 48234137643: steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited suites 10–13 PENDING. Job-log retrieval still returns storage 404 while active; not a test failure.
+- Reconciled route counts: 37/37 source route entries were enumerated in Sessions 344/355; existing export smoke gate checks 13 named paths; full generated HTML route denominator remains OPEN.
+- Re-read approved B2G-8.1 freshness/privacy contract and current fail-closed worker regression. Network-required default; no personal/account/admin/mutation or Supabase-published content caching; current worker remains network-only. Offline asset-cache completeness is N/A to current worker.
+- No-JS browser test, fresh browser/Core Web Vitals/HTTP waterfall and carried 8.5 manual checks remain NOT RUN.
+- Added report `session-reports/SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md` and indexed it. No source/workflow changes; no acceptance or deployment.
+
+---
+
+## Senior Session 382 — B2G-8.6 exact-run follow-up (2026-12-09)
+
+- Verified PR #26 current branch/head and confirmed ten commits after tested candidate 517d005 are project-control/session-report documentation only.
+- Exact Actions run 48234137643: steps 1–8 PASS; static artifact audit IN_PROGRESS; four inherited regression suites PENDING. No terminal result claimed.
+- Reviewed exact static audit, workflow, worker, manifest, PWA setup and push setup. Worker remains network-only; no Cache Storage content reads/writes. Static audit does not prove browser performance or HTTP transfer.
+- Recorded report and archive index: `session-reports/SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md`.
+- Next: poll run to terminal; inspect metrics and all regression results; then complete route-denominator, no-JS, freshness/privacy and cache-boundary review. Keep unrun device/browser/Core Web Vitals gates explicit.
+
+---
+
+## Senior Session 381 — B2G-8.6 performance/integrity/regression kickoff (2026-12-09)
+
+- Owner-authorized sequential continuation after B2G-8.5 qualified seal D-B2G-029.
+- Created isolated branch `senior/b2g86-performance-regression-2026-12-09` from 8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; draft PR #26 targets 8.5 branch. PR #25 remains OPEN/DRAFT/UNMERGED.
+- Initial code/test candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`; Actions run 48234137643 in progress at checkpoint; locked dependency installation passed, TypeScript underway.
+- Added static artifact audit script + package command, exact-build workflow, and fail-closed service-worker activation cleanup rejection test. No runtime worker/cache changes.
+- Audited existing performance artifacts: both baselines dated 2026-11-20; assert-perf consumes static committed metrics and synthesizes an empty third-party list. Not fresh browser/network evidence. Bundle and route checks existed outside the build chain; workflow now runs them post-build.
+- No Cache Storage writes, no offline asset allowlist, no production/deployment/DB/auth/secrets/billing action. B2G-8.5 manual qualifications remain NOT RUN and carry forward.
+- Next: inspect exact run terminal logs; measure current export, then obtain fresh browser metrics only with reproducible free tooling. If unavailable, retain LCP/CLS/HTTP/device metrics as NOT RUN.
+- Report: `session-reports/SESSION-2026-12-09-381-senior-B2G8-6-performance-integrity-regression-kickoff.md`.
+
+---
+
 ## Senior Session 380 — B2G-8.5 qualified seal and B2G-8.6 release (2026-12-09)
 
 - Owner explicitly directed closure of 8.5 and progression to 8.6; recorded D-B2G-029 as SEALED WITH QUALIFICATIONS — OWNER ACCEPTED.

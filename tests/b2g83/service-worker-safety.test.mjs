@@ -7,7 +7,7 @@ const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
 const workerUrl = new URL("../../public/sw.js", import.meta.url);
 const pwaSetupUrl = new URL("../../components/PwaSetup.tsx", import.meta.url);
 
-async function loadWorker() {
+async function loadWorker({ deleteFailure = null } = {}) {
   const source = await readFile(workerUrl, "utf8");
   const listeners = new Map();
   const deletedCaches = [];
@@ -36,6 +36,7 @@ async function loadWorker() {
   const caches = {
     async delete(name) {
       deletedCaches.push(name);
+      if (deleteFailure) throw deleteFailure;
       return true;
     },
     async open() {
@@ -71,6 +72,16 @@ test("activation deletes only the exact known legacy broad-cache namespace", asy
   assert.deepEqual(deletedCaches, [LEGACY_CACHE]);
 });
 
+test("activation fails closed when exact legacy-cache cleanup rejects", async () => {
+  const failure = new Error("legacy cache cleanup failed");
+  const { listeners, deletedCaches } = await loadWorker({ deleteFailure: failure });
+  let completion;
+  listeners.get("activate")({ waitUntil(promise) { completion = promise; } });
+  assert.ok(completion, "activation must await the exact legacy-cache deletion");
+  await assert.rejects(completion, /legacy cache cleanup failed/);
+  assert.deepEqual(deletedCaches, [LEGACY_CACHE]);
+});
+
 test("push notifications remain available without caching push data", async () => {
   const { listeners, notifications } = await loadWorker();
   let completion;
@@ -100,6 +111,6 @@ test("notification click keeps the supplied deep link", async () => {
 
 test("offline notice no longer promises saved pages or lessons work", async () => {
   const source = await readFile(pwaSetupUrl, "utf8");
-  assert.match(source, /Online-only pages and live updates may be unavailable/);
+  assert.match(source, /Your browser reports that you’re offline\. Live requests may fail; no offline content is guaranteed\./);
   assert.doesNotMatch(source, /saved Apexia pages & lessons still work/i);
 });

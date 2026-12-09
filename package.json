@@ -18,7 +18,9 @@
     "test:b2g83-sw": "node --test tests/b2g83/service-worker-safety.test.mjs",
     "test:b2g84-network-ux": "node --test tests/b2g84/network-ux-source.test.mjs",
     "test:b2g84-admin-editors": "node --test tests/b2g84/admin-editors-safety.test.mjs",
-    "test:b2g85-installability": "node --test tests/b2g85/installability-accessibility-source.test.mjs"
+    "test:b2g85-installability": "node --test tests/b2g85/installability-accessibility-source.test.mjs",
+    "audit:b2g86-static": "node scripts/b2g86-static-artifact-audit.mjs",
+    "test:b2g86-audit": "node --test tests/b2g86/static-artifact-audit.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

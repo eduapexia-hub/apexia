@@ -1,0 +1,97 @@
+name: B2G-8.6 performance, integrity and regression
+
+on:
+  push:
+    branches:
+      - senior/b2g86-performance-regression-2026-12-09
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "public/**"
+      - "scripts/**"
+      - "tests/b2g83/**"
+      - "tests/b2g84/**"
+      - "tests/b2g85/**"
+      - "tests/b2g86/**"
+      - "docs/PERF_BASELINE.json"
+      - "docs/PERF_WAIVERS.json"
+      - "docs/m2b/PERF_M2B_LOCAL.json"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g86-performance.yml"
+  pull_request:
+    branches:
+      - senior/b2g85-device-accessibility-validation-2026-12-09
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "public/**"
+      - "scripts/**"
+      - "tests/b2g83/**"
+      - "tests/b2g84/**"
+      - "tests/b2g85/**"
+      - "tests/b2g86/**"
+      - "docs/PERF_BASELINE.json"
+      - "docs/PERF_WAIVERS.json"
+      - "docs/m2b/PERF_M2B_LOCAL.json"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - ".github/workflows/b2g86-performance.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g86-performance-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-build-and-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out exact tested revision
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: TypeScript validation
+        run: npx tsc --noEmit
+
+      - name: Build and run existing repository assertions
+        run: npm run build
+
+      - name: Verify exported route and question-bank integrity
+        run: npm run check:routes
+
+      - name: Check client bundle and practice HTML bounds
+        run: npm run check:bundle
+
+      - name: Test static artifact audit accounting and missing-reference handling
+        run: npm run test:b2g86-audit
+
+      - name: Measure exact static-export artifacts
+        run: npm run audit:b2g86-static
+
+      - name: Run B2G-8.3 service-worker/cache-safety regression
+        run: npm run test:b2g83-sw
+
+      - name: Run inherited B2G-8.4 network UX regression
+        run: npm run test:b2g84-network-ux
+
+      - name: Run inherited B2G-8.4 AdminEditors safety regression
+        run: npm run test:b2g84-admin-editors
+
+      - name: Run inherited B2G-8.5 installability/accessibility source regression
+        run: npm run test:b2g85-installability
