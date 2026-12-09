@@ -62,7 +62,7 @@ The deterministic B2G-9.1 validator was extended to read the Session 437 disposi
 - no unapproved cycle/role mutations for F07 #37/#57;
 - updated 16 / 10 / 8 / 3 disposition counts.
 
-Exact push/PR CI results are to be appended after the current branch head completes its workflow.
+Exact push run 48372783709 and PR run 48372803193 both SUCCESS at tested code candidate 7863a83c7b58534da9ce717670a6834883187c72. Focused exam cycle-authority contract PASS; B2G-1 validator 24 checks / 6 documented warnings / 0 failures; B2G-9.1 source/legacy-parity validator PASS including the Session 437 source capture and 16/10/8/3 disposition; Jobs build 688 pages / 732 sitemap URLs PASS. Later descendants are project-control/report-only through branch head a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a.
 
 ## Preserved boundaries and remaining blockers
 
