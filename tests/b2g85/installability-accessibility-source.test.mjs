@@ -56,3 +56,17 @@ test("PWA offline state remains truthful and does not claim cached content", () 
   assert.match(pwa, /no offline content is guaranteed/i);
   assert.doesNotMatch(pwa, /caches\.open|caches\.match|cache\.put/);
 });
+
+
+test("PWA status notices share a measured responsive stack instead of fixed offsets", () => {
+  const pwa = read("../../components/PwaSetup.tsx");
+  assert.match(pwa, /statusStackRef = useRef<HTMLDivElement | null>/);
+  assert.match(pwa, /new ResizeObserver\(measure\)/);
+  assert.match(pwa, /getBoundingClientRect\(\)\.height/);
+  assert.match(pwa, /flexDirection: "column"/);
+  assert.match(pwa, /gap: 8/);
+  assert.match(pwa, /pointerEvents: "none"/);
+  assert.match(pwa, /pointerEvents: "auto"/);
+  assert.doesNotMatch(pwa, /top: offline \? 64 : 8/);
+  assert.doesNotMatch(pwa, /top: offline \|\| registrationError \? 120 : 8/);
+});
