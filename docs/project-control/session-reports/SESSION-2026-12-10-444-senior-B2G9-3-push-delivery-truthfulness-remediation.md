@@ -42,3 +42,7 @@ Continued B2G-9.3 from Session 443. F9.3-005 was a confirmed source contradictio
 4. Complete responsive/keyboard/screen-reader/contrast/200% zoom/no-JS/device checks with reproducible evidence.
 5. Preserve B2G-9.3 as IN PROGRESS until all P1 findings are fixed or explicitly dispositioned and the required acceptance evidence is reviewed.
 
+
+## 4. Post-edit source-content verification
+
+Fetched the exact branch contents of TestPlayer, OnboardingWizard, Tests page and PushSetup and evaluated the 17 expected source predicates in the tool runtime: **17/17 PASS**. This is an exact-source content/meta-check, not execution of `node scripts/assert-b2g92-truthfulness.mjs`, not a full checkout test, and not TypeScript/build/browser/runtime evidence. The repository Node command remains NOT RUN.
