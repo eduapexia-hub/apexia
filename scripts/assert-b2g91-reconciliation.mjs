@@ -179,7 +179,7 @@ assert(aliasBySlug.get("wbpsc-gov-in")?.canonical_authority_slug === "psc-wb-gov
 assert(aliasBySlug.get("old-westbengalssc-com")?.canonical_authority_slug === "westbengalssc-com" && aliasBySlug.get("old-westbengalssc-com")?.verification_status === "review_required", "WBSSC legacy host must remain review_required");
 assert(relations.exam_cycle_authority.every((x) => !aliasBySlug.has(x.authority_slug)), "legacy aliases must not become active cycle-role endpoints");
 const cycleGapCandidates = csv("docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv");
-const currentCycleGapDisposition = csv("docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv");
+const currentCycleGapDisposition = csv("docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv");
 assert(currentCycleGapDisposition.records.length === 37 && currentCycleGapDisposition.headers.length === 12, "current cycle-gap disposition must be 37 rows / 12 columns");
 assert(unique(currentCycleGapDisposition.records.map((x) => x.ledger_edge_no)), "current cycle-gap disposition edge numbers must be unique");
 const historicalGapByEdge = new Map(cycleGapCandidates.records.map((x) => [x.ledger_edge_no, x]));
@@ -193,13 +193,13 @@ for (const row of currentCycleGapDisposition.records) {
   assert(Number(row.verified_cycle_role_count) === expectedRoles.filter((x) => x.verification_status === "verified").length, `verified role count mismatch at edge ${row.ledger_edge_no}`);
   assert(Number(row.review_required_role_count) === expectedRoles.filter((x) => x.verification_status === "review_required").length, `review-required role count mismatch at edge ${row.ledger_edge_no}`);
   const contradictedEdges = new Set(["5", "40", "42"]);
-  const sourceReadyEdges = new Set(["1", "15", "17", "19", "21", "50"]);
+  const sourceReadyEdges = new Set(["1", "15", "17", "19", "21", "37", "50", "57"]);
   const expectedStatus = expectedRoles.length ? (expectedRoles.some((x) => x.verification_status === "review_required") ? "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED" : "CYCLE_ROLE_ADDED_VERIFIED") : (contradictedEdges.has(row.ledger_edge_no) ? "CONTRADICTED_NO_POSITIVE_ROLE" : (sourceReadyEdges.has(row.ledger_edge_no) ? "SOURCE_READY_OWNER_DECISION_REQUIRED" : "UNBOUND_REMAINS_OPEN"));
-  assert(row.session428_current_status === expectedStatus, `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
+  assert(row.session437_current_status === expectedStatus, `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
 }
-assert(currentCycleGapDisposition.records.filter((x) => ["CYCLE_ROLE_ADDED_VERIFIED", "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED"].includes(x.session428_current_status)).length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 12, "12 historical cycle gaps should remain evidence-open");
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED").length === 6, "six held source-ready edges are inside the historical 37-gap denominator");
+assert(currentCycleGapDisposition.records.filter((x) => ["CYCLE_ROLE_ADDED_VERIFIED", "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED"].includes(x.session437_current_status)).length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
+assert(currentCycleGapDisposition.records.filter((x) => x.session437_current_status === "UNBOUND_REMAINS_OPEN").length === 10, "10 historical cycle gaps should remain evidence-open after Session 437 source recovery");
+assert(currentCycleGapDisposition.records.filter((x) => x.session437_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED").length === 8, "eight held source-ready edges are inside the historical 37-gap denominator after Session 437 source recovery");
 const heldSourceRecovery = csv("docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv");
 assert(heldSourceRecovery.records.length === 16 && heldSourceRecovery.headers.length === 11, "held-row source recovery must contain 16 candidate rows / 11 columns");
 const heldReadyEdges = new Set(heldSourceRecovery.records.filter((x) => x.source_recovery_status !== "NO_DISTINCT_2023_CYCLE_FOUND").map((x) => x.f07_edge_no));
@@ -209,7 +209,22 @@ for (const row of heldSourceRecovery.records) {
 }
 assert(!cycleManifest.records.some((x) => heldReadyEdges.has(x.f07_edge_no)), "held source-ready candidates must not be applied without owner approval");
 
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "CONTRADICTED_NO_POSITIVE_ROLE").length === 3, "three contradicted cycle-role candidates should remain without positive role edges");
+const wbmscSourceCapture = csv("docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv");
+assert(wbmscSourceCapture.records.length === 16 && wbmscSourceCapture.headers.length === 27, "Session 437 WBMSC source capture must contain 16 rows / 27 columns");
+const wbmsc12 = wbmscSourceCapture.records.filter((x) => x.advertisement_no === "12 of 2025");
+const wbmsc02 = wbmscSourceCapture.records.filter((x) => x.advertisement_no === "02 of 2026");
+assert(wbmsc12.length === 3 && wbmsc12.every((x) => x.legacy_f07_edge_no === "37"), "WBMSC 12/2025 source capture must map three posts to F07 #37");
+assert(wbmsc02.length === 13 && wbmsc02.every((x) => x.legacy_f07_edge_no === "57"), "WBMSC 02/2026 source capture must map 13 requiring bodies to F07 #57");
+assert(new Set(wbmsc02.map((x) => x.canonical_authority_slug_candidate)).size === 13, "WBMSC 02/2026 requiring bodies must map one-to-one to 13 canonical authority entities");
+assert(wbmsc02.filter((x) => x.authority_name_match_status === "EXACT_CANONICAL_NAME").length === 10 && wbmsc02.filter((x) => x.authority_name_match_status.includes("VARIANT")).length === 3, "WBMSC 02/2026 must retain 10 exact and 3 first-party spelling-variant matches");
+assert(wbmsc12.every((x) => x.canonical_authority_slug_candidate === "changra-bandha-development-authority" && x.authority_name_match_status.includes("VARIANT")), "Changrabandha source name must remain a candidate match to Changra Bandha, not a new authority");
+assert(wbmscSourceCapture.records.every((x) => x.raw_bytes_retained === "false" && !x.sha256 && !x.git_blob_sha), "Session 437 must not claim unretained PDF byte hashes");
+assert(wbmscSourceCapture.records.every((x) => x.canonical_change_status === "NOT_APPLIED; OWNER_DECISION_REQUIRED"), "Session 437 source capture must remain audit-only");
+assert(wbmscSourceCapture.records.every((x) => x.appointing_authority_status.startsWith("NOT_STATED")), "WBMSC ads must not infer appointing-authority edges");
+assert(!cycleManifest.records.some((x) => ["37", "57"].includes(x.f07_edge_no)), "Session 437 source-ready rows must not create unapproved cycle or role records");
+assert(currentCycleGapDisposition.records.find((x) => x.ledger_edge_no === "37")?.session437_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED", "F07 #37 must be held for owner decision after exact 12/2025 source capture");
+assert(currentCycleGapDisposition.records.find((x) => x.ledger_edge_no === "57")?.session437_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED", "F07 #57 must be held for owner decision after exact 02/2026 source capture");
+assert(currentCycleGapDisposition.records.filter((x) => x.session437_current_status === "CONTRADICTED_NO_POSITIVE_ROLE").length === 3, "three contradicted cycle-role candidates should remain without positive role edges");
 assert(!cycleManifest.records.some((x) => ["5", "40", "42"].includes(x.f07_edge_no)), "contradicted WBCSC/WBERC legacy edges must not produce positive cycle-role edges");
 
 const candidates = csv("docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv");
@@ -337,5 +352,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 27, exam_cycle_authority: 27, authority_aliases: 2, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps have cycle records; 12 remain evidence-open; 6 source-ready within the 37-gap denominator; 3 contradicted without positive role. One additional source-ready held edge (#41) is outside that denominator.", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps have cycle records; 10 remain evidence-open; 8 source-ready within the 37-gap denominator (including Session 437 WBMSC ads #37/#57); 3 contradicted without positive role. One additional source-ready held edge (#41) is outside that denominator.", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
