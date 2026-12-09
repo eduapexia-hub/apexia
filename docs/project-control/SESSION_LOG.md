@@ -1,3 +1,13 @@
+## Senior Session 405 — B2G-9.1 Audit & Accounts recruitment and promotion-cycle separation (2026-12-09)
+
+- Starting HEAD: `cc8b4154670ed2e38592505690d720780959ebfc`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Reverified PSC detailed Audit & Accounts recruitment Advertisement 13/2022 and scheme; annual calendar for 2023 Advt. 18/2023; indicative 2024 Advt. 10/2024; departmental-exam index entries LDE 10/2022 and LDE 01/2025; detailed LDE 01/2025 ad.
+- Distinguished open recruitment from limited departmental promotion and officer professional exams. Annotated F07 edge #1 only; no canonical cycle IDs or graph changes. CSV now 59 rows / 60 columns, 58 not reverified this session; 37 exact-cycle-unbound remain.
+- Crosswalk commit `f4862a9eee9e20111293be292754dafe1ae04ecf`; report `docs/project-control/session-reports/SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md`.
+- No tests, Actions, builds, runtime, DB, app code, deployment, billing or merge. Next: Forest Service and SAE first-party cycle/source review, then remaining F07 rows and 380/145 relation reconciliation.
+
+---
+
 ## Senior Session 401 — B2G-9.1 WBMSC statutory and municipal cycle recheck (2026-12-09)
 
 - Reopened official UDMA Order 127(Law), 03-03-2025: WBMSC statutory recruitment framework for ULBs, industrial township authorities, Development Authorities and UDMA organisations; requisition route varies by employer type. Web ref: turn776074view0, lines 8–36.
