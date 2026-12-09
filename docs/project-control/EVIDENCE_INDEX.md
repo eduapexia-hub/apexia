@@ -1,3 +1,13 @@
+## Senior Session 423 — co-operative statutory rules and audit integrity (2026-12-09)
+
+- Official Government of West Bengal Co-operation Department *West Bengal Co-operative Societies Rules, 2011*: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf — Rules 104A–106 (PDF pp. 39–41) distinguish society post creation/direct recruitment and vacancies reported to the Co-operative Service Commission; Rule 152 (pp. 65–67) records Commission recruitment-guideline and appointment-related functions. Supports distinct statutory remit; does not bind a specific co-operative bank/post/cycle.
+- F07 append-only Session 423 evidence: `docs/b2g/B2G-9.1_EXAM_AUTHORITY_EDGE_RECONCILIATION_BASELINE_SESSION394_2026-12-09.csv` — 59 rows / 124 columns; #5 updated, 37 exact-cycle/notice-unbound unchanged.
+- Proposal-only 525-edge register: `docs/b2g/B2G-9.1_LEGACY_RELATION_REMEDIATION_CANDIDATES_SESSION423_2026-12-09.csv` — one proposal per semantic row; all PROPOSED_NOT_APPLIED.
+- Validator: `scripts/assert-b2g91-reconciliation.mjs`; workflow: `.github/workflows/b2g91-reconciliation.yml`. Exact head `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`; push run 48257054400 and PR run 48257067941 PASS. Scope is source snapshot/audit artifact integrity only.
+- Report: `session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md`.
+
+---
+
 - Acronym boundary: https://www.wbmsc.gov.in/recruitment-notice.php identifies West Bengal Medical Services Corporation Ltd.; it is not the West Bengal Municipal Service Commission. Preserve the Session 414 identity distinction and do not alias this domain to the municipal commission.
 ## Senior Session 422 — cooperative commission and health-board evidence (2026-12-09)
 
