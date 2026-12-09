@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 395)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-395-senior-B2G9-1-court-authority-and-portal-scope-evidence-review.md](SESSION-2026-12-09-395-senior-B2G9-1-court-authority-and-portal-scope-evidence-review.md) | Sole Senior — B2G-9.1 court authority and portal scope evidence review | Reverified the High Court Appellate/Original Side LDA notice and Bankura Judgeship recruitment notice. Clarifies that Formflix is a cycle-specific application portal, High Court and district recruitment roles must be split by establishment/cycle, and no generic authority/cycle IDs are inferred. Edges #15–22 annotated in the Session 394 reconciliation CSV; 37 other edges remain in triage. |
+
 ## New report — 2026-12-09 (Session 394)
 
 | Report | Agent / task | Summary |
