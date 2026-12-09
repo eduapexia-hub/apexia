@@ -193,13 +193,13 @@ for (const row of currentCycleGapDisposition.records) {
   assert(Number(row.verified_cycle_role_count) === expectedRoles.filter((x) => x.verification_status === "verified").length, `verified role count mismatch at edge ${row.ledger_edge_no}`);
   assert(Number(row.review_required_role_count) === expectedRoles.filter((x) => x.verification_status === "review_required").length, `review-required role count mismatch at edge ${row.ledger_edge_no}`);
   const contradictedEdges = new Set(["5", "40", "42"]);
-  const sourceReadyEdges = new Set(["1", "15", "17", "19", "21", "41", "50"]);
+  const sourceReadyEdges = new Set(["1", "15", "17", "19", "21", "50"]);
   const expectedStatus = expectedRoles.length ? (expectedRoles.some((x) => x.verification_status === "review_required") ? "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED" : "CYCLE_ROLE_ADDED_VERIFIED") : (contradictedEdges.has(row.ledger_edge_no) ? "CONTRADICTED_NO_POSITIVE_ROLE" : (sourceReadyEdges.has(row.ledger_edge_no) ? "SOURCE_READY_OWNER_DECISION_REQUIRED" : "UNBOUND_REMAINS_OPEN"));
   assert(row.session428_current_status === expectedStatus, `current cycle-gap status mismatch at edge ${row.ledger_edge_no}`);
 }
 assert(currentCycleGapDisposition.records.filter((x) => ["CYCLE_ROLE_ADDED_VERIFIED", "CYCLE_RECORDS_ADDED_REVIEW_REQUIRED_RETAINED"].includes(x.session428_current_status)).length === 16, "16 of the 37 historical cycle gaps should now have cycle records");
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 11, "11 historical cycle gaps should remain evidence-open");
-assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED").length === 7, "seven held rows should be source-ready but not canonically applied");
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "UNBOUND_REMAINS_OPEN").length === 12, "12 historical cycle gaps should remain evidence-open");
+assert(currentCycleGapDisposition.records.filter((x) => x.session428_current_status === "SOURCE_READY_OWNER_DECISION_REQUIRED").length === 6, "six held source-ready edges are inside the historical 37-gap denominator");
 const heldSourceRecovery = csv("docs/b2g/B2G-9.1_HELD_ROW_SOURCE_RECOVERY_CANDIDATES_SESSION429_2026-12-09.csv");
 assert(heldSourceRecovery.records.length === 16 && heldSourceRecovery.headers.length === 11, "held-row source recovery must contain 16 candidate rows / 11 columns");
 const heldReadyEdges = new Set(heldSourceRecovery.records.filter((x) => x.source_recovery_status !== "NO_DISTINCT_2023_CYCLE_FOUND").map((x) => x.f07_edge_no));
@@ -281,5 +281,5 @@ console.log(JSON.stringify({
   populations: { authorities: 268, exams: 35, posts: 348 },
   legacyRelations: { authority_post: 380, exam_post: 145, exam_authority: 59 },
   cycleRelations: { exam_cycles: 27, exam_cycle_authority: 27, authority_aliases: 2, vacancy_post: 0 },
-  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps have cycle records; 11 remain evidence-open; 7 source-ready awaiting owner decision; 3 contradicted without positive role", noticeVacancy: "7/7 exact metadata fields PASS" },
+  audits: { structural: "525/525 exact rows; endpoints resolve; unique pairs", semantic: "525/525 exact row mapping; Session 424 source review 86/525; Session 425 source review 61/525; LOW 147/147 reviewed; lexical-only 95/95 reviewed", remediationCandidates: "525/525 proposal-only rows; 53 alias, 36 contradiction, 10 eligibility-type, 95 lexical-only", f07: "59/59 exact keys and roles; Session 424 source review 32/59; Session 425 source review 10/59; 41/59 uniquely annotated; 37 exact-cycle/notice-unbound with 37-row candidate ledger", cycleGapDisposition: "16/37 historical exact-cycle gaps have cycle records; 12 remain evidence-open; 6 source-ready within the 37-gap denominator; 3 contradicted without positive role. One additional source-ready held edge (#41) is outside that denominator.", noticeVacancy: "7/7 exact metadata fields PASS" },
 }, null, 2));
