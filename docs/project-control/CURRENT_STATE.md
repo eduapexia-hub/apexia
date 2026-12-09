@@ -1,3 +1,10 @@
+## Current verified checkpoint — Senior Session 396 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 396 reverified the PSC's official 01-02-2024 domain-migration announcement: `wbpsc.gov.in` was retired in favour of `psc.wb.gov.in`. Twelve F07 PSC legacy-domain rows now carry bounded source provenance; they remain aliases, not extra Commission identities.
+- Reopened official P&RD Order 5198 (28-08-2023), confirming district-level selection committee structure for Panchayat-body recruitment, including a distinct GTA hill-area structure. Edges #13–14 remain contradiction-only; exact 6,652-post 2024 notice was not reverified from an official locator, so no district/cycle identity is inferred.
+- Session 396 append-only annotations are in the Session 394 reconciliation CSV. See docs/project-control/session-reports/SESSION-2026-12-09-396-senior-B2G9-1-PSC-domain-alias-and-Panchayat-DLSC-framework-review.md. B2G-9.0 remains owner-accepted sealed with qualifications; no B2G-9.1 closure.
+- No tests, Actions, DB operations, canonical mutations, deployment, billing, merge or PR closure. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Current verified checkpoint — Senior Session 395 (2026-12-09)
 
 - B2G-9.0 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED (D-B2G-031); PR #27 remains open/draft/unmerged.
