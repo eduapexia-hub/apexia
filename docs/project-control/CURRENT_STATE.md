@@ -1,3 +1,16 @@
+## Current checkpoint — Senior Session 442 (2026-12-10)
+
+**B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2G-9.3: NEXT / RELEASED.** Owner explicitly directed sealing 9.2 and proceeding. Closure is limited to the evidenced Sessions 440–441 truthfulness corrections/source guard; it does not imply whole-app audit, runtime/build/regression or privacy clearance.
+
+- Corrected TestPlayer session-only answers/no device persistence and loss warning; Tests page mock-equivalence copy and local-only history/account-sync disclosure; onboarding target-update completeness overclaim; email-alert delivery/preferences overclaims.
+- Session 441 repaired assertion script/package JSON newline corruption, registered check:b2g92-truthfulness, and added 12 source assertions. Exact-branch source meta-check 10/10 PASS, JSON/command registration PASS. Repo Node script itself NOT RUN.
+- Full app claim inventory, exact checkout TypeScript/build/regression, browser/device/service runtime NOT RUN. No exact-head PR workflow runs returned; no Actions dispatch.
+- Privacy remains UNVERIFIED: IPAPI city/region lookup and profile storage, admin PIN boundary, push subscription retention/deletion are 9.3 entry gates. No privacy clearance.
+- D-B2G-035 and Session 442 report record owner-qualified seal and 9.3 release. PR #30 remains OPEN/DRAFT/UNMERGED at head c4cd52a53b4273546fd211cc2a8089cf4ed453af at disposition; no merge/close.
+- 9.4 exact-SHA regression/validation, 9.5 independent review and 9.6 final disposition remain later; residual full-inventory/runtime checks carry forward and may trigger narrow 9.2 reopen on concrete defect.
+- B2G-9.1 remains sealed with qualifications; B2G-8.3 separately open; 8.4–8.6 sealed; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## Current checkpoint — Senior Session 441 (2026-12-10)
 
 **B2G-9.2 remains IN PROGRESS / NOT SEALED.** Session 441 continued the truthfulness audit and repaired gaps in Session 440's source guard/copy correction:
