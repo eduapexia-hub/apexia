@@ -1664,3 +1664,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md](SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md) | Sole Senior — B2G-8.5 source reconciliation and manual acceptance | Reconciles stale Session 356 checklist findings against current PWA source/tests: offline live-region, wrapping/safe-area/touch targets, contrast borders, focus-visible and reduced-motion source checks now exist. Source CI remains PASS; actual Android/browser/assistive-tech/rendered contrast/network/storage/worker/push/no-JS execution remains NOT RUN. 8.5 not sealed. |
+
+
+## New report — 2026-12-09 (Session 382)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md](SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md) | Sole Senior — B2G-8.6 exact-run follow-up and source-boundary review | Independently reconciles PR #26 and exact candidate 517d005; steps 1–8 of Actions run 48234137643 passed while static artifact audit remained in progress and inherited suites pending. Reviews static-audit scope, stale performance baselines, network-only worker and carried 8.5 qualifications. No source changes or acceptance claims. |
