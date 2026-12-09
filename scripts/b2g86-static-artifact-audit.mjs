@@ -4,7 +4,7 @@
 // a browser/Lighthouse/Core Web Vitals run and makes no network requests.
 import fs from "node:fs";
 import path from "node:path";
-import { gzipSync, brotliCompressSync } from "node:zlib";
+import { constants as zlibConstants, gzipSync, brotliCompressSync } from "node:zlib";
 import { createHash } from "node:crypto";
 
 const root = process.cwd();
@@ -25,7 +25,7 @@ const files = walk(out);
 const measureBuffer = (buffer) => ({
   raw: buffer.length,
   gzip: gzipSync(buffer, { level: 9 }).length,
-  brotli: brotliCompressSync(buffer).length,
+  brotli: brotliCompressSync(buffer, { params: { [zlibConstants.BROTLI_PARAM_QUALITY]: 5 } }).length,
   sha256: createHash("sha256").update(buffer).digest("hex"),
 });
 // Static assets are shared by many routes. Compress/hash each exact file once.
@@ -98,7 +98,7 @@ const summary = {
   schema: "apexia.b2g86.static-artifact-audit.v2",
   commit: process.env.GITHUB_SHA || null,
   generatedAt: new Date().toISOString(),
-  method: "Node.js gzip level 9 and Brotli over exact static-export files; each static asset compressed/hashed once; per-resource compression sums; no network/browser measurements",
+  method: "Node.js gzip level 9 and Brotli quality 5 over exact static-export files; each static asset compressed/hashed once; per-resource compression sums; no network/browser measurements",
   counts: { htmlRoutes: htmlFiles.length, jsChunks: jsFiles.length, cssFiles: cssFiles.length, missingLocalAssets: missingAssets.length },
   // Complete observed output denominator; this is the generated HTML inventory,
   // not a claim that every source route entry must emit one unique HTML file.
