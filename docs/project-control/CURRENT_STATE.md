@@ -2989,3 +2989,15 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - The tested source revision is `9af5298033739fd747d5eaca9ea9bc96f89e4732`; subsequent branch commits in this handover sequence are documentation-only (compare shows no application/data/test files changed).
 - The seven additional held edges require a separate explicit owner decision. Bankura and Murshidabad Judgeship authority entities are missing and must not be substituted with the High Court or district administration.
 - B2G-9.1 remains IN PROGRESS / NOT SEALED: 12 evidence-open cycle gaps, 7 original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Current verified checkpoint — Senior Session 430 (2026-12-09)
+
+- B2G-9.1 remains **IN PROGRESS / NOT SEALED** on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 remains OPEN / DRAFT / UNMERGED per latest recorded metadata. Current branch HEAD: `524d310dc349da1c8b9a035061283729aa43393c`.
+- Latest successful PR workflow run **48267282430** tested source revision `9af5298033739fd747d5eaca9ea9bc96f89e4732` through merge ref `de8174a1dcbcc1efae665313a800e5324c1329ce`. Compare to current branch HEAD: 4 commits ahead / 0 behind; only CURRENT_STATE and Session 429 report documentation changed. Application/data/test/workflow source is unchanged.
+- Exact gates: focused cycle contract PASS; B2G-1 validator 24 PASS / 6 warnings / 0 failures; B2G-9.1 reconciliation integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
+- D-B2G-032 remains limited to 35 approved rows. Additive canonical data: 27 cycles / 27 role edges / 2 aliases; 20 verified / 7 review_required. Legacy 59 exam_authority rows and 35 exams.authority_slugs values remain exact; vacancy_post=0.
+- F07 historical 37-gap disposition: 16 cycle-bound; 12 evidence-open; six source-ready held within denominator; three contradicted with no positive role. F07 #41 is one additional source-ready held candidate outside the 37 denominator. The seven source-recovered held candidates remain excluded; no scope expansion.
+- Seven original notice PDF bodies/hashes remain unverified; retrieval attempts failed at web CDN access and runtime DNS. Six B2G-1 warnings remain, including six PSC exam-family semantic reviews, 35/35 exam source_url gaps, 336/348 post source_url gaps and compatibility-only legacy role edges.
+- Owner second review packet updated; no owner review outcome recorded. B2G-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased. See Session 430 report.
+
