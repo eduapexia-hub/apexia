@@ -2385,3 +2385,8 @@ Still OPEN / NOT RUN: Android/browser install and standalone/update/deep-link; n
 ### Session 376 — fixed-position PWA status stack risk (UNVERIFIED / MANUAL)
 
 Current `components/PwaSetup.tsx` positions offline, registration-error, update-ready/failure and update-active banners using hard-coded top offsets (8/64/120px) while text/control height varies with viewport and zoom. Simultaneous states may overlap or obscure page content/focus at narrow widths or 200% zoom. This is a source-derived risk hypothesis, not a confirmed rendered defect. Required: reproduce with named browser/device, trigger concurrent states, capture screenshot and keyboard-focus observations; if confirmed, refactor to responsive stack and retest exact SHA. All actual device/browser manual gates remain NOT RUN; B2G-8.5 not sealed. See Session 376 report.
+
+
+### Session 377 — status-banner overlap source remediation; exact CI pending
+
+Fixed-position top status messages now use one responsive measured stack, with ResizeObserver height measurement, vertical gap, viewport wrapping and install prompt displacement; fixed 8/64/120px offsets removed. Added ninth source assertion. This addresses the source-derived collision risk but does not prove rendered behavior or screen-reader announcement order. Exact Actions run 48231321251 at SHA dffc36bab1f71d913bfae869a93b2036da72b440 was PENDING at checkpoint. Await exact run result; old run 48158453887 does not cover this app change. Manual/browser/device matrix remains NOT RUN. B2G-8.5 not sealed. See Session 377.
