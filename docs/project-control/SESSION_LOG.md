@@ -1,3 +1,13 @@
+## Senior Session 384 — audit correction and exact-CI replacement (2026-12-09)
+
+- Corrected static audit to memoize shared JS/CSS measurements, separate inline JS from external JS totals, use explicit Brotli quality 5/gzip level 9, and emit the complete generated HTML route inventory.
+- Added fixture tests for inline-JS accounting and missing local asset failures; added npm script and workflow step/path filters.
+- Run 48234137643 cancelled during old audit; steps 1–8 PASS, later suites skipped. Intermediate run 48236783051 passed steps 1–9 including fixture tests, then cancelled during audit after Brotli runtime optimization; inherited suites skipped.
+- Replacement exact run 48237067468 on candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`: setup, locked dependency install and TypeScript PASS; build IN_PROGRESS at checkpoint; later steps pending.
+- Added Session 384 report and index. No production/cache/database/auth/billing/merge/M5/M6 changes. 8.6 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Session 383 — static audit accounting addendum (2026-12-09)
 
 - Source review identified per-route combined-size double counting: inline JS is included in HTML and added again to JS before combined totals. Per-route combined estimates remain provisional; fix and add a focused fixture regression after run 48234137643 terminates. Global HTML and external JS/CSS inventory totals are not affected by this specific issue.
