@@ -1,3 +1,13 @@
+## Session 387 — B2G-9.0 product surface inventory kickoff (2026-12-09)
+
+- Branch `senior/b2g90-product-surface-inventory-2026-12-09`; draft PR #27 stacked on PR #26.
+- Read-only first-pass source inspection: `app/page.tsx`; `app/jobs/_gen/build.mjs`; `app/jobs/pages/jobs.js`; `app/jobs/pages/search.js`; detail helpers for authority/exam/state/vacancy-notice; M4 route/search reconciliation tests; exam/test/learning/practice/daily quiz/resources/syllabus routes; `components/PwaSetup.tsx` and worker boundary.
+- Key evidence: Jobs generator recreates `public/jobs/**`; static output must not be hand-edited. Search index is lazy-loaded; generated detail pages use committed data. Notice fragments map to vacancy detail routes. Current service worker is network-only and does not provide offline content caching.
+- Full route/sitemap/consumer matrix and saved-state storage ownership remain NOT COMPLETE. No runtime/browser proof or gate pass claimed.
+- Report: `session-reports/SESSION-2026-12-09-387-senior-B2G9-0-product-surface-inventory-kickoff.md`.
+
+---
+
 ## Session 386 — B2G-8.6 owner acceptance and B2G-9.0 authorization (2026-12-09)
 
 - Owner decision: D-B2G-030 — B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
