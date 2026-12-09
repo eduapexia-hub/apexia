@@ -1,3 +1,12 @@
+## Session 384 — current rerun after stale test correction
+
+- Test-only correction commit `7b0470bccd369ee39c94a87cedd1973391d5e787` aligns B2G-8.3 offline notice assertion with current truthful PwaSetup copy.
+- Exact rerun [48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428): setup/npm ci/TypeScript PASS; build IN_PROGRESS; later steps pending.
+- Prior exact candidate e6ff51b passed build, route/bank, bundle, fixture and static audit (2,024 HTML, 67 JS, 1 CSS, 0 missing refs), but B2G-8.3 suite failed only on stale copy expectation (5/6); later suites skipped. See Session 384.
+- No-JS browser and fresh CWV/HTTP remain NOT RUN; B2G-8.6 IN PROGRESS / NOT SEALED.
+
+---
+
 ## Session 384 addendum — exact audit metrics and stale regression assertion (2026-12-09)
 
 - Run 48237067468 candidate e6ff51b: build, route/bank, bundle, fixture and static audit PASS; audit reports 2,024 HTML routes, 67 JS chunks, 1 CSS file, 0 missing local references.
