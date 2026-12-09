@@ -1,3 +1,15 @@
+## Current verified checkpoint — Senior Session 414 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 414 reverified WBMSC Advertisement 02/2026 for Computer Assistant under 13 Development Authorities and the UDMA rules/order governing the Commission's recruitment route. The Development Authorities are the employing establishments; WBMSC is the recruitment commission, not the universal employer. The similarly named wbmsc.gov.in site identifies West Bengal Medical Services Corporation Ltd., not the Municipal Service Commission.
+- F07 #57 annotated with one exact candidate advertisement; the broad wbmsc-services family remains unbound to a single cycle. No cycle IDs, aliases, canonical identities or graph relations created.
+- F07 ledger: 59 rows / 96 columns, uniform widths; 37 exact-cycle/notice-unbound rows remain unbound. Session 414 annotated #57 only. Ledger commit: `d9ed6955aa37375d411cf0287ff08b127020d734`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: continue F07 exact-cycle and role gaps, then 380 authority-post and 145 exam-post relation inventories and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 413 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
