@@ -1,3 +1,15 @@
+## D-B2G-029 — Owner-approved qualified B2G-8.5 seal and B2G-8.6 release (2026-12-09)
+
+- **Approver:** Project owner, explicit instruction in the 2026-12-09 conversation: proceed to closure of 8.5 to move forward to 8.6.
+- **Decision:** B2G-8.5 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED**. B2G-8.6 performance/integrity/regression is released as the next sequential workstream.
+- **Basis:** Exact Actions run [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888) SUCCESS at source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`: 10/10 B2G-8.5 source tests, inherited network UX and AdminEditors suites, TypeScript, production build and repository assertions PASS. A successful Cloudflare branch preview was reported for `6ea9fb089cd348f18bc32de6e4a4fc8709b4030b`; preview is not production or physical-device proof. Compare confirms only project-control/report documentation changed after the tested source candidate.
+- **Accepted qualifications (NOT PASS):** physical Android/browser installation and standalone launch; rendered responsive/landscape/large-text/200% zoom/safe-area/notice overlap; keyboard/focus; TalkBack/desktop screen reader; computed contrast; offline/API failure/reconnect/retry/input preservation; storage/clear-data/reinstall; service-worker lifecycle/multi-tab; push/deep-link; no-JS route execution remain NOT RUN. No device/browser or assistive-technology evidence is claimed. These gaps remain in the B2G-8 residual-risk register and must be explicitly represented in 8.6/B2G-8 closeout.
+- **Alternatives considered:** hold 8.5 open until all manual device/browser checks can be executed, or accept a bounded qualified seal and advance performance/regression work while preserving every unrun item. Owner selected the latter.
+- **Boundaries:** This decision closes only B2G-8.5 with qualifications. It does not seal B2G-8 overall, waive a critical defect, claim offline content/cache functionality, accept M5, authorize M6, merge PR #25, deploy production, or authorize DB/schema/RLS/auth/secrets/billing changes. PR #25 remains OPEN/DRAFT/UNMERGED. B2G-8.4 D-B2G-028 is unchanged; B2-F G-11 remains DEFERRED.
+- **Affected records:** ACCEPTANCE_GATES, CURRENT_STATE, BLOCKERS, MASTER_ROADMAP, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, session archive and PR #25 description.
+
+---
+
 ## D-B2G-027 — Owner acceptance of B2G-8.3 qualified safety disposition (2026-12-08)
 
 - **Authority:** Explicit owner acceptance in Session 353 of the Session 352 recommendation.
