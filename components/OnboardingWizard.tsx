@@ -160,7 +160,7 @@ export default function OnboardingWizard() {
       {step === 3 && (
         <>
           <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">📬 Never miss <span className="gold-text">your exam&apos;s news</span></h1>
-          <p className="mt-1.5 font-medium">When a notification, admit card or result drops for YOUR target exams, Apexia can email you. You choose — and you can change this anytime.</p>
+          <p className="mt-1.5 font-medium">These are your preferences for future email alerts. Email alert delivery is not active yet; choosing options here does not subscribe you to a live notification service.</p>
           <label className="mt-5 block font-black text-[var(--color-cocoa)]">Email for alerts (optional)</label>
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
           <div className="mt-4 space-y-2.5">
