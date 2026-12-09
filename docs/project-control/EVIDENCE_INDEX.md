@@ -2196,3 +2196,15 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Old-host NTS Group-D 2025 notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_GroupD_1stSLSTNTS2025_05_Nov_2026merged.pdf. Old-host Upper Primary 1st SLST(AT) 2016 counselling notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Upper_79_Petitioners_1stSLSTAT2016_05_Nov_2026.pdf.
 - WBCSC mandate: https://www.wbcsc.org.in/wbcsc/Default.aspx. Online SET/recruitment portal: https://www.wbcsconline.in/. 27th SET Advt. 27/SET: https://www.wbcsconline.in/UploadDocument/Notice/728/27%20SET.pdf; extension: https://www.wbcsconline.in/UploadDocument/Notice/734/27TH%20WB%20SET.pdf.
 - Evidence is cycle/role-scoped; SET is eligibility, not appointment. College recruitment recommendations are distinct from employer appointment. Session 402 report contains the detailed claims and limitations.
+
+
+### Session 403 — Panchayat and Upper Primary evidence (2026-12-09)
+
+- P&RD Notification I/488949/2024 dated 27-02-2024, 6,652-post direct recruitment; district DLSCs and separate GTA hill-area DLSC: https://pnrdblob.blob.core.windows.net/public/PNRD_HRMS_PROD/BULLETINBOARD_IMG/f71af53b-09f1-4906-b5c8-357c96565feb-Order%20Copy.pdf
+- P&RD Order 5198-PN/O/III/2E-12/2012 dated 28-08-2023, district DLSC framework: https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf
+- Official P&RD Panchayat Recruitment Management System: https://wbprms.in/
+- WBSSC issuer-authored 1st SLST(AT) Upper Primary 2016 notification copy (third-party host; source-host limitation retained): https://www.wbsschelpdesk.com/info/downloads/TET2015/Notification-UPPER_PRIMARY-2016_web.pdf
+- WBSSC old-host Upper Primary 2016 counselling notice: https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Upper_79_Petitioners_1stSLSTAT2016_05_Nov_2026.pdf
+- WBBPE official notice index identifies TET-2022 and TET-2023 as Classes I-V Primary: https://wbbpe.wb.gov.in/pages/notice.aspx
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md`. Session 403 CSV annotations: F07 rows #13, #14, #53, #54; no canonical cycle/relationship binding.
+
