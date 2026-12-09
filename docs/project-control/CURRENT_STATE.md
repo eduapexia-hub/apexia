@@ -3104,3 +3104,15 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Seven original vacancy PDF bodies/hashes remain unverified. Six exam-family semantic warnings and broader source provenance gaps remain. Owner independent second review has not yet been recorded.
 - Session 431 report: `docs/project-control/session-reports/SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md`.
 - **B2G-9.1 remains IN PROGRESS / NOT SEALED.** B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
+
+
+## Current verified checkpoint — Senior Session 439 (2026-12-10)
+
+- **B2G-9.1: OWNER-ACCEPTED — SEALED WITH QUALIFICATIONS.** Owner explicitly approved the external independent senior review exception and qualified closure in Session 439. This is an owner waiver/exception, not an external independent review; Session 432 owner review input remains recorded.
+- PR #28 remains OPEN / DRAFT / UNMERGED. Session 438 exact candidate `e19c0f777930ad6470105f1122e00e99262147f9` passed push run 48378119192 and PR run 48378135847: cycle-authority contract, B2G-1 24 checks / 6 documented warnings / 0 failures, B2G-9.1 integrity, Jobs build 688 pages / 732 sitemap URLs.
+- Canonical additive data 27 cycles / 27 cycle-role edges / 2 aliases; 20 verified / 7 review_required. Legacy 59 exam_authority and 35 exams.authority_slugs values exact; vacancy_post=0.
+- F07 37 denominator: 16 cycle-bound, 9 evidence-open, 9 source-ready held, 3 contradicted/no-positive-role. #41 remains held outside denominator. Seven PDF body/hash custody gaps and residual semantic/source qualifications remain. PSC #48 proposal and #37/#57 remain unapplied; no held rows or new scope approved.
+- **Next: B2G-9.2 truthfulness audit**, sequentially. Do not loop/reopen 9.1 absent demonstrable regression or separately approved narrow correction.
+- **B2G-8.3 remains IN PROGRESS / NOT SEALED** on PR #29: code candidate 68f777ae passed runs 48375001284/48375020039 (17/17 cache integration, 7/7 worker safety, inherited 8.4 28/28, AdminEditors 16/16, 8.5 source regression 10/10, TS/build/artifact gates). Remaining release-wide atomicity, quota eviction/retry, post-write read-back, physical device/browser, storage/compressed-size and production trust gates remain open. Keep UNSIGNED_NETWORK_ONLY.
+- B2G-8.4/8.5/8.6 remain sealed and unchanged. B2-F G-11 DEFERRED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. No production, secrets, DB, billing or merge action.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md`.
