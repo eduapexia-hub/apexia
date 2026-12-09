@@ -1,3 +1,25 @@
+## Senior Session 438 — active blockers (2026-12-10)
+
+### B2G-9.1
+- **External independent senior review — OPEN:** Session 432 owner-performed second review is recorded, but the project acceptance gate still requires an external independent senior review. Obtain that review or an explicit owner-approved exception/waiver.
+- **Final owner acceptance — OPEN:** qualified exit matrix is ready; B2G-9.1 remains NOT SEALED.
+- **F07 #48 PSC JE identity — SOURCE-READY / OWNER DECISION REQUIRED:** PSC Advt. 09/2022 is Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, not SAE. Proposed rename/cycle packet exists; no canonical mutation.
+- **F07 #37/#57 WBMSC — SOURCE-READY / OWNER DECISION REQUIRED:** Session 437 exact source capture; no cycle/post/role mutation.
+- **Other source-ready held rows:** #1, #15, #17, #19, #21, #50 and #41 (outside 37-row denominator); no canonical mutation.
+- **Current 37-row disposition:** 16 cycle-bound; 9 evidence-open (#18/#20/#22/#23/#24/#34/#35/#36/#46); 9 source-ready held (#1/#15/#17/#19/#21/#37/#48/#50/#57); 3 contradicted (#5/#40/#42).
+- **Notice/PDF custody:** three filename/body mismatches; Purulia Memo 3158 memo/application/listing dates remain distinct; four additional Bankura official PDFs lack local byte hashes. WBMSC Session 437 portal PDF text was recovered, but raw bytes/SHA/Git blob were not retained; 09/2025 NKDA original remains unverified.
+- D-B2G-032 remains exactly bounded to 35 approved rows; 24 held rows remain excluded.
+
+### B2G-8.3 (cross-stream)
+- Production signing key/pinned key and Cloudflare secret not configured; no production deployment authorized.
+- Physical Android/browser offline lifecycle, multi-tab/update/rollback and real-device quota validation not performed.
+- Allowlist-specific compressed transfer size and supported-device storage budget not measured.
+- Release-wide snapshot atomicity not proven; current cache is lazy per-resource.
+- Bounded owned-cache eviction/retry and post-write body/marker read-back not implemented/proven.
+- B2G-8.4/8.5/8.6 remain sealed and must not be reopened. B2-F G-11 remains deferred.
+
+---
+
 ## Senior Session 437 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **F07 #37 and #57 — SOURCE-READY / OWNER DECISION REQUIRED:** exact issuer-authored WBMSC Advertisement 12/2025 and 02/2026 PDF text is now captured. #37 is the Changrabandha SAE Civil cycle; #57 has a 02/2026 Computer Assistant cycle under 13 named Development Authorities. No cycle/post/role records were applied. The separate 09/2025 NKDA original remains unverified.

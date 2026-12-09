@@ -1,3 +1,22 @@
+## Current checkpoint — Senior Session 438 (2026-12-10)
+
+B2G-9.1 remains **IN PROGRESS / NOT SEALED**, with a technical exit-gate review prepared for qualified owner acceptance. Session 438 moved only PSC JE identity row #48 from evidence-open to source-ready/owner-decision-held. No canonical data changed.
+
+- PR #28: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, OPEN / DRAFT / UNMERGED. Audit commit `e19c0f777930ad6470105f1122e00e99262147f9`.
+- Exact push run [48378119192](https://github.com/eduapexia-hub/apexia/actions/runs/48378119192) and PR run [48378135847](https://github.com/eduapexia-hub/apexia/actions/runs/48378135847) both PASS at the same SHA: focused cycle-authority contract, B2G-1 validator, B2G-9.1 validator and Jobs static build.
+- Fixed 37-row F07 disposition: **16 cycle-bound / 9 evidence-open / 9 source-ready owner-decision-held / 3 contradicted**. #41 remains one additional held row outside the denominator.
+- F07 #48 (`sae-psc`) is PSC Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination 2022, Advt. 09/2022. Proposed rename/cycle is prepared but unapplied pending owner approval.
+- Evidence-open rows: #18, #20, #22, #23, #24, #34, #35, #36, #46. Source-ready held rows: #1, #15, #17, #19, #21, #37, #48, #50, #57. Contradicted rows: #5, #40, #42.
+- 27 cycles / 27 role edges: 20 verified / 7 review_required. 59 legacy exam-authority edges and 35 exam authority-slug values preserved. 525 structural relation pairs complete; 525 semantic rows have explicit nonblank dispositions. LOW 147/147 and lexical-only 95/95 have source review/disposition.
+- Notice-vacancy lineage remains 7/7 metadata reconciled; no vacancy-post edge. Three filename/body mismatches, Purulia Memo 3158 date distinctions and four additional Bankura PDFs without local byte hashes remain qualified.
+- Owner second-review input from Session 432 is recorded. Repository KPS remains Krishi Prayukti Sahayak, distinct from WBPRB KPS. External independent senior review remains open; owner second review has not been recorded as a waiver.
+- B2G-8.3 PR #29 remains OPEN/DRAFT/UNMERGED at `94d05271779181fb623d51b2fe496c57824f194b`; code candidate `68f777ae3408251a1d2126993bf301fa3c16569e` has successful push/PR runs 48375001284/48375020039. Offline integration 17/17, worker safety 7/7, inherited 8.4 28/28 and AdminEditors 16/16, 8.5 source regression 10/10; TypeScript/build/route/bundle/artifact checks PASS. B2G-8.3 remains NOT SEALED: production key/device/browser/storage, compressed-size, release-wide atomicity, quota eviction/retry and read-back gates remain open. 8.4–8.6 remain sealed.
+- No merge, production deployment, database/schema/auth/RLS write, billing change or secret action. B2-F G-11 remains deferred; M5 not accepted; M6 not started.
+
+See `docs/b2g/B2G-9.1_SESSION438_EXIT_GATE_MATRIX.md` and the Session 438 report in the session archive.
+
+---
+
 ## Current checkpoint — Senior Session 437 (2026-12-09)
 
 B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 437 recovered issuer-authored text from the exact WBMSC application-portal PDFs for Advertisement 12/2025 and Advertisement 02/2026, cross-checked the named Development Authorities against UDMA first-party pages and the repository authority catalogue, and advanced two F07 rows to source-ready owner decision. No canonical data changed.

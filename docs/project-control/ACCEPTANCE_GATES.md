@@ -1,3 +1,23 @@
+## Senior Session 438 — B2G-9.1 exit-gate update (2026-12-10)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| D-B2G-032 approved scope | PASS | Exact 35 approved F07 rows retained; 24 held rows remain excluded. |
+| Cycle/role model | PASS WITH QUALIFICATION | 27 cycles / 27 role edges; 20 verified / 7 review_required. Review-required roles remain unpromoted. |
+| Legacy and alias parity | PASS | 59 legacy exam-authority edges and 35 exam authority-slug values preserved; aliases not used as active cycle-role endpoints. |
+| Structural relation inventory | PASS | 525/525 pairs (380 authority-post, 145 exam-post) unique with resolved endpoints. |
+| Semantic audit | PASS WITH QUALIFICATION | 525/525 rows have nonblank dispositions; 147/147 LOW and 95/95 lexical-only rows have source review/disposition. Remaining semantic uncertainty is held; no unsupported canonical role added. |
+| F07 exact-cycle disposition | PASS WITH QUALIFICATION — AUDIT ONLY | 16 cycle-bound / 9 evidence-open / 9 source-ready held / 3 contradicted; #41 remains held outside the denominator. |
+| PSC JE #48 | SOURCE-READY / OWNER DECISION REQUIRED | PSC Advt. 09/2022 identity correction and exact rename/cycle proposal recorded; no canonical mutation. |
+| Notice-vacancy and PDF custody | PASS WITH QUALIFICATION | 7/7 metadata mappings; no vacancy-post edge. Filename/body and PDF-byte custody qualifications remain. |
+| Owner second review | PASS WITH QUALIFICATION | Session 432 owner review recorded; external independent senior review remains separate and open. |
+| Exact-head CI | PASS — PUSH AND PR | 48378119192 and 48378135847 both SUCCESS at `e19c0f777930ad6470105f1122e00e99262147f9`. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Qualified exit matrix prepared; external independent review and final owner acceptance/exception remain open. |
+
+Cross-stream B2G-8.3 remains NOT SEALED despite successful exact code-candidate CI. Production trust, device/browser, storage, compressed size, release-wide atomicity, bounded quota eviction/retry and read-back gates remain open. 8.4–8.6 remain sealed.
+
+---
+
 ## Senior Session 437 — B2G-9.1 acceptance gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
