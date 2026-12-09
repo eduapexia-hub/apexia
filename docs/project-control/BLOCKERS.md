@@ -2609,3 +2609,14 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Semantic qualifications — OPEN:** six PSC-linked exam-family semantic warnings remain; 35/35 exam and 336/348 post public first-party source_url gaps remain visible; legacy v1 edges are compatibility-only, not verified role evidence.
 - **Do not expand scope:** D-B2G-032 authorizes exactly 35 rows. Keep all 24 held rows excluded, including the seven Session 429 source-recovery candidates, unless a new bounded owner decision is recorded.
 - Exact PR run 48267282430 is successful; automated integrity/build is not a substitute for semantic source acceptance, PDF custody or owner review. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+## B2G-9.1 — Session 431 current blockers
+
+- **Owner second review — PENDING:** the applied 35-row migration review packet is prepared; no independent owner review disposition has been recorded.
+- **Additional owner decision — PENDING:** seven held F07 edges have bounded source candidates (#1, #15, #17, #19, #21, #41, #50). They remain excluded from D-B2G-032 and no canonical records were added. Bankura and Murshidabad Judgeship authority identities require explicit approval before creation.
+- **Cycle disposition:** 16/37 historical gaps cycle-bound; 3/37 contradicted/no-positive-role; 6/37 source-ready held within denominator; 12/37 evidence-open; #41 is an additional source-ready row outside the denominator.
+- **PDF custody — OPEN:** seven original vacancy notice PDF bodies and SHA-256 hashes remain unverified. No bytes/hashes claimed.
+- **Semantic/provenance — OPEN:** six exam-family warnings and broader source URL gaps remain; 147/147 LOW and 95/95 lexical-only review coverage does not mean all relationships are accepted.
+- **Automation — GREEN:** push 48267265734 and PR 48267282430 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; 688-page build / 732 sitemap URLs. Automated integrity is not semantic acceptance.
+- **Scope:** D-B2G-032 authorizes exactly 35 rows. Keep remaining held rows excluded unless a new bounded owner decision is recorded. B2G-9.1 remains IN PROGRESS / NOT SEALED.
