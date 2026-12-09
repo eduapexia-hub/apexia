@@ -1,3 +1,16 @@
+## Current verified checkpoint — Senior Session 416 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 416 reverified UDMA Order 127(Law), 03-03-2025, which routes recruitment for ULB/Development Authority establishments through WBMSC while preserving the employer distinction.
+- F07 #34: candidate WBMSC Advertisement 03/2022, FSO under Kolkata Municipal Corporation. #36: candidate WBMSC Advertisement 04/2025, Conservancy Mazdoor under KMC. #37: candidate WBMSC Advertisement 17/2025, SAE Electrical under Midnapore Kharagpur Development Authority.
+- The three advertisement copies are issuer-authored documents hosted on third-party mirrors; official WBMSC-host copies are still needed before canonical cycle promotion. #35 Junior Assistant remains untouched due to insufficient exact notice evidence. No cycle IDs, employer authority identities or graph relations created.
+- F07 ledger: 59 rows / 104 columns, uniform widths; 37 exact-cycle/notice-unbound rows remain unbound. Session 416 annotated #34/#36/#37 only. Ledger commit: `bf62bf1e463b3e881e8822d4a3ecf15f32e6ba8f`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: retrieve official WBMSC-host copies and exact Junior Assistant evidence; continue municipal and power-sector contradictions, Primary TET and SAE boundaries, then relation inventories and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 415 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
