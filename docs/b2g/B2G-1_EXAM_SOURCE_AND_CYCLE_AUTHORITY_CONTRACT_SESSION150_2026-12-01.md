@@ -79,3 +79,30 @@ No exact cycle/authority rows are yet verified in the new model. Therefore the v
 
 
 The existing `docs/NUMBERS.json` values `authorities.conducts` and `authorities.publishes_only` remain legacy aggregate counts from the prior corpus/edge interpretation. They are no longer used to promote authorities into the verified-conductor directory. This implementation does not rewrite those count snapshots; a future replacement count requires a separate evidence-backed snapshot update and validator review.
+
+
+## Session 427 owner-approved additive alias crosswalk amendment — D-B2G-032 (2026-12-09)
+
+The project owner approved the bounded 35-row F07 proposal. To represent source-host aliases without duplicating authority identities or breaking legacy parity, this implementation adds an optional `relations.authority_aliases[]` crosswalk:
+
+Required fields:
+- `alias_slug`: existing authority slug used by historical/source records.
+- `canonical_authority_slug`: canonical authority slug to which the host alias resolves.
+- `alias_host`: exact host name represented by the alias.
+- `source_url`: HTTPS first-party evidence or explicit null.
+- `evidence_grade`: one of the existing evidence grades.
+- `verification_status`: one of the existing verification statuses.
+- `scope_note`: explicit scope and limits of the alias evidence.
+
+Rules:
+1. Alias and canonical endpoints must both resolve to existing authority slugs and must differ.
+2. A verified alias requires primary_exact evidence and an HTTPS first-party source. Otherwise it remains review_required/unverified.
+3. An alias slug must never be used as an active `exam_cycle_authority.authority_slug`; cycle roles target the canonical authority only.
+4. The crosswalk does not delete, rewrite or reinterpret the 59 legacy `exam_authority` rows or the 35 `exams.authority_slugs` values. Exact membership parity remains mandatory.
+5. Alias evidence does not establish a recruitment cycle or role by itself. Cycle-specific roles still require the separate exact-source threshold in §3.
+
+Current crosswalk rows:
+- `wbpsc-gov-in` → `psc-wb-gov-in`: verified as a legacy PSC host under the Commission's official site-migration announcement.
+- `old-westbengalssc-com` → `westbengalssc-com`: review_required; current Commission pages use the old host for some notices, but exact historical 2016 notice/identity continuity is not fully established.
+
+This amendment is additive and limited to the approved F07 set. It does not authorize removal from legacy v1 arrays or any of the 24 held F07 rows.
