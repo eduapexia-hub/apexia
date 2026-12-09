@@ -1,3 +1,14 @@
+## Session 384 — exact rerun after stale test fix
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact candidate 7b0470b / run 48237461428 | IN PROGRESS | Setup, npm ci, TypeScript PASS; build IN_PROGRESS; later gates pending. |
+| Prior audit on e6ff51b | PASS — PRECEDING CANDIDATE | 2,024 HTML, 67 JS, 1 CSS, 0 missing refs; rerun on current exact candidate pending. |
+| B2G-8.3 stale offline-copy assertion | FIX COMMITTED | Updated test to match current truthful offline notice; exact rerun pending. |
+| B2G-8.4 network UX / AdminEditors / 8.5 installability | PENDING | Prior run skipped after stale assertion failure; current run has not reached these steps. |
+
+---
+
 ## Session 384 addendum — audit pass and B2G-8.3 regression status
 
 | Gate | Status | Evidence / qualification |
