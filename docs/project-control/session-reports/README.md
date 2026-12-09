@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 403)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md](SESSION-2026-12-09-403-senior-B2G9-1-panchayat-and-upper-primary-evidence-reconciliation.md) | Sole Senior — B2G-9.1 Panchayat and Upper Primary evidence reconciliation | Added exact P&RD 6,652-post 2024 notification evidence for DLSC-led district recruitment; clarified 2011/2015 CSSC TET weightage vs separate Upper Primary SLST appointment. Four F07 rows annotated; original TET notice provenance and district/post mapping remain open. |
+
 ## New report — 2026-12-09 (Session 402)
 
 | Report | Agent / task | Summary |
