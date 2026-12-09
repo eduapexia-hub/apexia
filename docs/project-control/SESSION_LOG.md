@@ -1,3 +1,15 @@
+## Senior Session 425 — final proposal and exact-head validation (2026-12-09)
+
+- Review/disposition coverage: 147/147 LOW-confidence and 95/95 lexical-only exam-post rows. Partial/unresolved source cases remain.
+- Semantic ledger 525x28; Session 424/425 review counts 86/61. F07 59x132; 41 unique rows annotated; 37 exact-cycle/notice gaps remain.
+- Added 37x12 exact-cycle gap candidate ledger and 59x15 canonical role/authority proposal register. All role proposals PROPOSED_NOT_APPLIED; no canonical mutation.
+- Reviewed B2G-7.3, B2G-1 F07 and B2G-7-to-9 blueprint; separate owner approval is required before canonical role/identity/cycle/edge changes.
+- Final exact-head push #48260610123 and PR #48260617457 PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`.
+- Session 425 report: `session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md`.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; B2G-9.2 unreleased.
+
+---
+
 ## Senior Session 425 — low-confidence closure and canonical role proposal (2026-12-09)
 
 - Completed review/disposition coverage for all 147/147 LOW-confidence semantic rows and all 95/95 lexical-only exam-post rows; partial/unresolved cases remain.
