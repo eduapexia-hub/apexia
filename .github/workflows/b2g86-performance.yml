@@ -33,6 +33,7 @@ on:
       - "tests/b2g83/**"
       - "tests/b2g84/**"
       - "tests/b2g85/**"
+      - "tests/b2g86/**"
       - "docs/PERF_BASELINE.json"
       - "docs/PERF_WAIVERS.json"
       - "docs/m2b/PERF_M2B_LOCAL.json"
