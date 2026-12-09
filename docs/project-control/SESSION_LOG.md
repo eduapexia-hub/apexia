@@ -1,3 +1,16 @@
+## Senior Session 436 — B2G-8.3 offline-cache implementation and validation (2026-12-09)
+
+- Starting branch head: `6bd9265b072ea9e754d46943b5655c0ac39405e2`; branch `senior/b2g8-relay-recovery-2026-12-09`; tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Recorded owner implementation authorization D-B2G-033; no production keys/secrets, deployment, DB/auth/RLS, billing or merge authorized/performed.
+- Implemented signed manifest/allowlist validation, per-resource integrity and commit markers, current/previous manifest pointers, quota estimate admission, offline disclosure, bank-client credential omission and fail-closed bank manifest/shard/sampler mismatch handling.
+- Added regression coverage for signed sampler metadata mismatch, bank-manifest membership mismatch and no unverified network fallback. Updated 8.4 network UX and 8.5 offline disclosure source assertions only; no sealed 8.4/8.5/8.6 implementation code changed.
+- Exact push run 48375001284 and PR run 48375020039 both SUCCESS. Offline integration 17/17; service-worker safety 7/7; 8.4 network UX 28/28; AdminEditors 16/16; 8.5 source regression 10/10; TypeScript/build/route-bank/bundle/artifact PASS.
+- Manifest inventory: 1,327 resources / 81,678,878 decoded bytes; build unsigned network-only because no production signing key; static artifact audit 2,024 HTML routes / zero missing local assets; sitemap 732 URLs.
+- No deployment, secrets, billing, database/schema/auth/RLS, production data or PR merge.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED: release-wide snapshot atomicity, bounded quota eviction/retry, read-back verification, compressed-size/device storage measurements and physical Android/browser validation remain open. B2G-8.4/8.5/8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not started.
+
+---
+
 ## Senior Session 435 — B2G-8 relay recovery and closeout gate (2026-12-09)
 
 - Recovered Library operating prompt and exact B2G-8 PR/control records. Verified PR #24–#26 state, exact tested SHAs, Actions run 48237461428 and documentation-only post-test comparisons.
