@@ -1,3 +1,23 @@
+## Senior Session 424 — B2G-9.1 gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source snapshot / denominators | PASS — EXACT SNAPSHOT | Pinned source blobs and 268/35/348 populations unchanged. |
+| Structural relation integrity | PASS — STRUCTURAL ONLY | 525/525 endpoints resolve and pairs unique. |
+| Semantic source review | PARTIAL — OPEN | 86/525 Session 424 reviewed; 61 of 147 original LOW-confidence rows untouched; 46 of 95 lexical-only rows untouched. |
+| WBPRB post-family remit | PARTIAL — REVIEWED | 20/24 low-confidence families supported at broad remit level; four unresolved; exact post/cycle/appointment route remains notice-specific. |
+| WBBPE vs WBSSC boundary | PARTIAL — REVIEWED | Six WBBPE primary post rows supported; five scope-mismatch candidates with WBSSC sources; two remain unresolved. No canonical change. |
+| F07 cycle/notice binding | PARTIAL — OPEN | 32/59 received Session 424 source annotation; 37/59 exact-cycle/notice-unbound unchanged. |
+| Formflix role | CORRECTION CANDIDATE | High Court 2024 LDA notice confirms admit-card portal use, not conducting authority. No role mutation. |
+| Notice-vacancy lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes unverified. |
+| Canonical remediation | NOT APPLIED | No alias/role/relation/cycle changes; owner approval still required for exact diffs. |
+| Independent review | NOT PERFORMED | No second human reviewer. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Source gaps and owner-approved canonical remediation remain outstanding. |
+
+Exact-head CI push run 48258423163 PASS; PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`. Gate scope is snapshot/audit-artifact integrity, not full semantic source acceptance or app runtime.
+
+---
+
 ## Senior Session 423 — B2G-9.1 integrity and source gate (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
