@@ -1,3 +1,19 @@
+## Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 448 reconciled PR #30 head `58b061bf34a73c2030801bb02c755a6bf44b24a9` and prepared a documentation-only decision proposal for push retention and operational data-rights requests.
+
+Next dependency-aware sequence:
+1. Owner decides interim no-auto-pruning posture; no retention duration may be guessed.
+2. Owner confirms a real monitored data-rights request destination, accountable operator/backup and response/fulfilment model. Until then, retain the truthful policy disclosure and do not invent contact details.
+3. Complete source inventory of all push registry, push-log and rate-limit writers/deleters; separately authorize any deployed read-only inspection.
+4. Complete server/provider/storage/log/backup/local-device data map before designing export/delete implementation.
+5. Only after decisions and complete scope: implement bounded, testable workflow on the PR branch; no account-wide deletion, schema/RLS or production change without separate approval.
+6. Continue exact-candidate Node/TS/build/regression and manual responsive/accessibility/device/deployed gates.
+
+Proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`. No app code, DB, schema, auth/RLS, Edge Function, production, Actions, deployment, billing or merge changes. B2-F G-11 remains deferred; M5 not accepted; M6 closed.
+
+---
+
 ## Session 445 — B2G-9.3 account-data and privacy lifecycle inventory (2026-12-10)
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 445 maps local student stores vs limited profile-row sync, IP-derived city/region, Admin PIN, push subscription lifecycle, and policy export/delete claims. Inventory and owner-safe choices: `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`.
