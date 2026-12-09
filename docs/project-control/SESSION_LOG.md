@@ -1,3 +1,15 @@
+## Senior Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
+
+- Starting from the Session 439 relay: B2G-9.1 owner-accepted sealed with qualifications; no reopening. B2G-8.3 separately in progress/not sealed; 8.4–8.6 remain sealed.
+- New branch `senior/b2g92-truthfulness-audit-2026-12-10` from the B2G-9.1 relay branch. Source edits: TestPlayer answer persistence disclosure; onboarding exam-update completeness and email-alert delivery disclosure.
+- Added `scripts/assert-b2g92-truthfulness.mjs` (7 source assertions) and `check:b2g92-truthfulness` package command. Test not executed in this session; no full checkout/build/Actions/runtime claim.
+- IPAPI city/region lookup in signed-in onboarding is flagged for B2G-9.3 privacy/security review; not changed or privacy-cleared.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md`. Latest known commit after report/control updates: to be re-fetched and recorded before handoff.
+- No canonical data/frozen/generated outputs, DB/schema/auth/RLS, secrets, billing, production/deployment, merge/PR closure or Actions dispatch. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- B2G-9.2 remains IN PROGRESS / NOT SEALED. Next: expand truthfulness audit, run script plus exact-candidate build/regressions in approved zero-cost environment, prepare exit matrix. B2G-9.3 privacy/security/responsive/a11y follows sequentially.
+
+---
+
 ## Senior Session 438 — B2G-9.1 closeout review and B2G-8.3 relay recovery (2026-12-10)
 
 - Initial PR #28 branch head observed: `5d8de1c8be9dc5afa087b0c96b07cd8ecd389b6d`. Six intervening documentation-only commits were inspected and preserved through `00738ddd9de0ec08342c213eec20a0786c0bb055`.
