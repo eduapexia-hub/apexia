@@ -1355,3 +1355,8 @@ Session 404 additionally reviewed F07 Food SI edge #9: PSC official result/recom
 - Do not apply PSC #48 rename/cycle, WBMSC #37/#57 or any other held candidate under this seal. D-B2G-032 remains exactly 35 rows.
 - **Next sub-milestone: B2G-9.2 truthfulness audit**, proceed sequentially and avoid looping back to sealed 9.1 absent demonstrable regression or separately approved narrow correction.
 - B2G-8.3 remains separately IN PROGRESS / NOT SEALED; continue only remaining atomicity, cache eviction/retry, read-back, device/browser/storage and production trust gates. Do not reopen sealed 8.4–8.6.
+
+
+## Session 447 checkpoint — B2G-9.3 privacy lifecycle
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 447 corrected Admin PIN copy, implemented source-level current-browser push subscription removal/re-registration UX using the existing unsubscribe endpoint, and corrected privacy-policy statements about local study data, limited profile sync, disabled push delivery, and unavailable export/deletion/data-rights workflows. Exact-source meta-check 39/39 PASS (37 guard assertions plus two harness/command checks); repository Node/TS/build/Actions/browser/device/live DB/RLS/function checks NOT RUN. Push retention/account-wide cleanup and a monitored data-rights request workflow remain open. No DB/schema/auth/RLS/Edge Function/production/deployment/billing/merge action. See Session 447 report.
