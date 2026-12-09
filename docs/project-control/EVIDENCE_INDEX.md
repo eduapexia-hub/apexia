@@ -1,3 +1,13 @@
+## Session 415 — WBPRB Excise and police service cycle separation
+
+- WBPRB About: https://prb.wb.gov.in/about-us — Board states its mandate includes WBP Constable/SI, Kolkata Police Constable/SI/Sergeant, and recruitment for uniformed services including Excise. Web evidence: turn795798view0, lines 19–22.
+- Current recruitment index: https://prb.wb.gov.in/recruitments — separately lists WBP Constable 2024, WBP SI 2024, Kolkata Police Constable/Lady Constable 2024, Kolkata Police SI/Sub-Inspectress/Sergeant 2023, plus other drives. Web evidence: turn795798view1, lines 16–45.
+- WBP Constable 2024 drive: https://prb.wb.gov.in/recruitments/12bf94a84e003c37 — separate drive page and notice/result history. Web evidence: turn795798view3, lines 16–20, 28–51.
+- Excise Constable 2019 drive: https://prb.wb.gov.in/recruitments/651f1b18125e52cc — post is in Subordinate Excise Service under Finance Department; 2019–2022 lifecycle notices. Web evidence: turn795798view5, lines 16–20, 21–59.
+- Issuer-authored Excise Constable 2019 notice: https://prb.wb.gov.in/uploads/recruitment/1655501651-1640166115_5bf563506a7b83ec266d.pdf — explicitly identifies WBPRB selection process and Finance Department service. Web evidence: turn795798view6, lines 5–13, 36–43.
+- F07 #6/#44/#45 annotated; WBP/KP and Excise boundaries preserved; no cycle IDs or canonical relation mutations. 59 rows / 100 columns; 37 exact-cycle/notice-unbound remain.
+- Report: [Session 415](session-reports/SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md).
+
 ## Session 414 — WBMSC 2026 advertisement and employer boundary
 
 - WBMSC Advertisement 02/2026: https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf — issuer-named West Bengal Municipal Service Commission; Recruitment Examination 2026 for Computer Assistant under 13 Development Authorities; applications through mscwb.org; one vacancy at each authority; method/scheme to be notified later. Web evidence: turn134270view2, lines 0–12, 21–34, 69–80.
