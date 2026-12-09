@@ -1,3 +1,15 @@
+## Senior Session 381 — B2G-8.6 initial blockers and evidence gaps (2026-12-09)
+
+- **Fresh browser performance baseline OPEN:** `PERF_BASELINE.json` and `PERF_M2B_LOCAL.json` measurements are dated 2026-11-20. Existing `assert-perf.mjs` reads committed measurements and supplies an empty third-party list; it is not a current network/browser measurement. Do not claim current LCP/CLS/third-party request results from it.
+- **Static export audit ADDED / CI PENDING:** deterministic exact-build inventory now measures HTML/JS/CSS raw, gzip and Brotli, SHA-256 and missing local JS/CSS references. This does not measure HTTP transfer, runtime decode/memory, LCP/CLS or device quotas.
+- **Route/bundle checks:** existing `check:routes` checks 13 named static routes and question-bank integrity; `check:bundle` checks top 8 JS raw chunks and practice HTML. Full route denominator and coverage need review in 8.6.
+- **Cache/offline boundary:** current worker has no fetch handler or Cache Storage content reads/writes; it only deletes the exact legacy namespace at activation and preserves push. No offline resource allowlist or cache-versioned content pipeline exists. This is intentional fail-closed safety; do not implement cache writes under 8.6 without separate owner approval.
+- **Service-worker transition regression:** test now checks activation rejection when exact legacy-cache deletion fails; exact CI run 48234137643 pending at checkpoint.
+- **Carry-forward from 8.5 — NOT RUN:** Android/browser install/standalone, rendered zoom/reflow/safe-area, keyboard/focus, TalkBack/desktop reader, computed contrast, offline/API retry/input preservation, storage, worker lifecycle/multi-tab, push/deep-link and no-JS manual tests.
+- PR #26 OPEN/DRAFT/UNMERGED; PR #25 OPEN/DRAFT/UNMERGED. No production/deployment/DB/schema/RLS/auth/secrets/billing changes. B2G-8.6 IN PROGRESS/NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 380 — B2G-8.5 qualified closure and 8.6 handoff (2026-12-09)
 
 - **B2G-8.5 closure decision:** OWNER ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-029, based on exact successful source/CI evidence and the owner's explicit instruction to proceed. This does not waive or pass the manual matrix.
