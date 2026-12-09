@@ -1,3 +1,12 @@
+## Senior Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
+
+- `public/jobs/search.json`: 662 rows / 659 distinct URLs. All 662 rows resolve to committed generated HTML targets (0 missing). Four register entries intentionally share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy detail routes. Created `docs/b2g/B2G-9.0_SEARCH_INDEX_TARGET_AUDIT_SESSION389_2026-12-09.csv` with all rows and target evidence.
+- `public/sitemap.xml`: 732 URLs, 688 Jobs URLs, zero duplicate URL strings. All 688 Jobs URLs resolve to generated HTML files. The remaining 44 non-Jobs Next routes need build-output reconciliation; this source-tree check does not claim their rendered build/HTTP success.
+- B2G-9.0 remains IN PROGRESS / PARTIAL. Remaining: dynamic concrete URL and Next build output reconciliation; UI consumer semantics; detail/source/freshness/learning/syllabus links; saved/progress/notification/admin storage; shared component and orphan inventory; test owner assignment. 9.1 gated.
+- Report: session-reports/SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md.
+
+---
+
 ## Senior Session 388 — B2G-9.0 route and Jobs inventory checkpoint (2026-12-09)
 
 - Exact tree: 37 app page entry files + one `route.ts` endpoint. Committed `public/sitemap.xml`: 732 URLs, including 688 Jobs URLs. `public/jobs/search.json`: 662 rows (268 authority, 35 exam, 348 post, 4 register, 7 notice), 659 distinct URL strings, seven notice fragments; three repeated URL occurrences require adjudication.
