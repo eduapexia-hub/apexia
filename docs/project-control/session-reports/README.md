@@ -1847,3 +1847,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md](SESSION-2026-12-09-410-senior-B2G9-1-warder-recruitment-cycle-reconciliation.md) | Sole Senior — B2G-9.1 Warder recruitment cycle reconciliation | Reopens WBPRB's 2019 and 2023 Warder/Female Warder evidence; distinguishes cycles and WBPRB selection role from Correctional Administration employer context. Annotates F07 edge #27; appointing authority remains unresolved; no canonical cycle ID created. |
+
+## New report — 2026-12-09 (Session 411)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md](SESSION-2026-12-09-411-senior-B2G9-1-PSC-exam-family-cycle-separation.md) | Sole Senior — B2G-9.1 PSC exam-family cycle separation | Reconciles PSC F07 edges #1 Audit & Accounts, #3 Clerkship, #28 Judicial Service and #55 WBCS. Distinguishes multiple advertised cycles and PSC selection role from cadre/employer. No canonical cycle bindings. |
