@@ -9,6 +9,7 @@
 | WBMSC post/role mapping | OWNER DECISION REQUIRED | Computer Assistant post absent; 12/2025 SAE Civil scope must remain Civil-only. No employer/appointing/portal/conducting-body edges added. |
 | PDF byte custody | PARTIAL / OPEN | Session 437 PDF text retrieved from exact portal URLs; raw bytes/SHA/Git blob absent. Four additional Bankura PDFs also remain without local byte hashes. |
 | Notice body-to-row mapping | PARTIAL / OPEN | Three filename/body mismatches remain. Purulia Memo 3158 memo date, application start and source-page posted date remain distinct. |
+| Exact-head CI / deterministic validation | PASS — PUSH AND PR | Runs 48372783709 and 48372803193 SUCCESS at code candidate `7863a83c7b58534da9ce717670a6834883187c72`; contract PASS; B2G-1 24 checks / 6 warnings / 0 failures; B2G-9.1 validator PASS; Jobs build 688 pages / 732 URLs. Later descendants are documentation-only through head `a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a`. |
 | External independent review | OPEN | Owner second review is not an external independent senior review. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Remaining F07 evidence/owner decisions, semantic/source gaps, PDF byte custody and external independent review remain open. |
 
