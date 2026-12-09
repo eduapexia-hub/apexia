@@ -1,3 +1,9 @@
+## New report — 2026-12-10 (Session 444)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md](SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md) | Sole Senior — B2G-9.3 push-delivery truthfulness remediation | Corrects PushSetup copy to disclose that subscription registration works but exam-alert delivery is disabled; adds five regression assertions to the existing 9.2 truthfulness guard. B2G-9.2 narrowly reopened for this concrete defect; assertions/runtime not executed; 9.3 remains open. |
+
 ## New report — 2026-12-10 (Session 443)
 
 | Report | Agent / task | Summary |
