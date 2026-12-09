@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 407 (2026-12-09)
+
+- PSC Fire Operator edge #7 now has exact 2018 Advt. 15/2018 evidence. PSC's 2021 recommendation, 2023 court-compliance merit/objection and 2024 non-joining vacancy recommendations are later lifecycle actions against the same advertisement, not independent recruitment cycles.
+- PSC conducts/selects/recommends; the recruited post is Fire Operator in West Bengal Fire Services under Fire & Emergency Services Department. Do not conflate PSC with employer/appointing authority.
+- F07 remains 59 rows / 68 columns; Session 407 annotated #7 only, 58 not reverified; 37 exact-cycle-unbound unchanged. No canonical cycle IDs or graph changes.
+- Next: investigate remaining F07 rows, prioritising PSC ICDS Supervisor/Miscellaneous Services and High Court portal/authority identity, with primary notices/rules.
+
 ## Current execution checkpoint — Senior Session 406 (2026-12-09)
 
 - PSC Forest Service edge #11 now has issuer-authored 2018 Advt. 14/2018 evidence, corroborated by current PSC recommendation and personality-test pages. Combined exam but distinct WBFS and WBSFS service identities; no later-cycle extrapolation.
