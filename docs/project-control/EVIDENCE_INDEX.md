@@ -2188,3 +2188,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 
 - App source commit `0a868c984ccf29607fd8c74ee12b82e295d06239`: content-sized/max-height bounded install prompt with internal vertical overflow when shifted beneath measured status stack. Test follow-up/latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`.
 - Actions run 48231321251 still PENDING with empty job list for earlier SHA dffc36bab1f71d913bfae869a93b2036da72b440; no exact latest-head run surfaced. New source/build gate NOT VERIFIED. Manual browser/device acceptance NOT RUN. See Session 378 report.
+
+
+### Session 402 — WBSSC and WBCSC identity/cycle evidence (2026-12-09)
+
+- WBSSC current portal: https://www.westbengalssc.com/otrgrpcd/recruitment/ — lists 2nd SLST(AT) 2025, 1st SLST(SPL EDU) 2025 and 1st SLST(NTS) 2025; directs AT 2025 notice readers to the old site. NTS brochure: https://www.westbengalssc.com/otr/downloads/nts/How%20to%20apply%20NTS_latest.pdf.
+- Old-host NTS Group-D 2025 notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_PriliminaryInterviewList_GroupD_1stSLSTNTS2025_05_Nov_2026merged.pdf. Old-host Upper Primary 1st SLST(AT) 2016 counselling notice (05-11-2026): https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Upper_79_Petitioners_1stSLSTAT2016_05_Nov_2026.pdf.
+- WBCSC mandate: https://www.wbcsc.org.in/wbcsc/Default.aspx. Online SET/recruitment portal: https://www.wbcsconline.in/. 27th SET Advt. 27/SET: https://www.wbcsconline.in/UploadDocument/Notice/728/27%20SET.pdf; extension: https://www.wbcsconline.in/UploadDocument/Notice/734/27TH%20WB%20SET.pdf.
+- Evidence is cycle/role-scoped; SET is eligibility, not appointment. College recruitment recommendations are distinct from employer appointment. Session 402 report contains the detailed claims and limitations.
