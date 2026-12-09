@@ -91,7 +91,7 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
       return response(JSON.stringify(fixture.signed), url, "application/json");
     }
     if (network.offline) throw new TypeError("network offline");
-    if (pathname === "/about") return response(fixture.about, url, "text/html; charset=utf-8");
+    if (pathname === "/about" && !parsed.search) return response(fixture.about, url, "text/html; charset=utf-8");
     if (pathname === "/_next/static/chunks/app-abcdef123456.js") {
       return response(network.corruptAsset ? fixture.js + "tampered" : fixture.js, url, "text/javascript");
     }
