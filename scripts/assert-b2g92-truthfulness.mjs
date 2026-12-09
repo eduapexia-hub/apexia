@@ -9,6 +9,8 @@ assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
 assert.doesNotMatch(testPlayer, /Your answers auto-save as you tap/);
 assert.match(onboarding, /does not guarantee that every update will be detected/);
+assert.doesNotMatch(onboarding, /ipapi\.co\/json|signup_city|signup_region/);
+assert.match(onboarding, /district: district \|\| null/);
 assert.match(onboarding, /Email alert delivery is not active yet/);
 assert.match(onboarding, /saved alert preferences only/);
 assert.doesNotMatch(onboarding, /No spam, ever\. One-tap unsubscribe in every email/);
@@ -25,4 +27,4 @@ assert.match(pushSetup, /Registering now will not send exam updates/);
 assert.doesNotMatch(pushSetup, /Never miss your exam/);
 assert.doesNotMatch(pushSetup, /Free phone alerts when your followed exam publishes an update/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (17 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (20 assertions)");
