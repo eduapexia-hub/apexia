@@ -6,7 +6,7 @@
 | Additive cycle model | PASS — APPLIED | 27 distinct cycle records and 27 cycle-role edges; 20 verified, 7 review_required. |
 | Authority alias crosswalk | PASS — APPLIED WITH QUALIFICATION | PSC old host verified; WBSSC old host review_required; aliases never used as cycle-role endpoints. |
 | Legacy v1 compatibility | PASS — EXACT PARITY | All 59 exam_authority edges and 35 exams.authority_slugs values unchanged against Session 425 baseline. |
-| Historical cycle-gap disposition | PARTIAL — OPEN | 16/37 have cycle records/role edges; 21/37 remain open. Review_required roles do not count as verified. |
+| Historical cycle-gap disposition | PARTIAL — OPEN | 16/37 have cycle records/role edges; 18/37 remain open and 3/37 are contradicted with no positive role. Review_required roles do not count as verified. |
 | Focused cycle contract | PASS | Exact Actions run 48265571977. |
 | B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, 6 warnings, 0 failures. Six exam-family semantic reviews remain open. |
 | B2G-9.1 integrity / manifest | PASS | Exact Actions run 48265571977 validates source pins, legacy parity, approved 27-row manifest and 35-row owner disposition. |
