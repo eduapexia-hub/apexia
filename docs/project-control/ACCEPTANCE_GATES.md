@@ -1,4 +1,4 @@
-## Senior Session 425 — final B2G-9.1 gate update (2026-12-09)
+## Senior Session 425 — B2G-9.1 gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
 |---|---|---|
@@ -6,14 +6,12 @@
 | LOW-confidence semantic review | PASS — REVIEW COVERAGE | 147/147 reviewed/dispositioned; partial/unresolved rows remain. |
 | Lexical-only exam-post review | PASS — REVIEW COVERAGE | 95/95 reviewed/dispositioned; not all exact matches. |
 | F07 gap disposition | PASS — REGISTER COVERAGE | 37/37 unbound F07 rows mapped one-to-one; historical 37 remain unbound. |
-| F07 role proposal | PASS — PROPOSAL COVERAGE | 59/59 legacy exam-authority edges have proposed actions/roles/authority references; none applied. |
+| F07 role proposal | PASS — PROPOSAL COVERAGE | 59/59 edges mapped with JSON pointers; 35 ready for owner decision, 24 held; none applied. |
 | F07 cycle/notice binding | PARTIAL — OPEN | 37/59 remain unbound; candidate register is not canonical cycle binding. |
-| Canonical remediation | NOT APPLIED | Separate owner approval required. |
+| Canonical remediation | NOT APPLIED | Owner decision required for 35 ready rows; 24 held. |
 | Notice-vacancy document lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes unverified. |
 | Independent review | NOT PERFORMED | No second human reviewer. |
-| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, approved canonical changes, PDF custody and independent review remain open. |
-
-Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS. Subsequent commits are control/report-only.
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, owner decision, PDF custody and independent review remain open. |
 
 ---
 
