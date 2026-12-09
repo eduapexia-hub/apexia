@@ -1,3 +1,8 @@
+## Session 444 — push-delivery truthfulness correction (2026-12-10)
+
+F9.3-005 source-copy remediation: PushSetup now says browser subscription registration is possible but exam-alert delivery is disabled; no live-alert promise remains. Five assertions added to the existing 9.2 guard. B2G-9.2 narrowly reopened for this concrete defect only; prior D-B2G-035 qualified seal otherwise preserved. Assertions and runtime NOT RUN. B2G-9.3 remains open; F9.3-001..004 and F9.3-006..007 unresolved/unverified. Next: account-data/privacy and push lifecycle inventory, owner-safe proposals for location/PIN, then exact-candidate and manual responsive/accessibility validation. No DB/auth/RLS/production/Actions changes.
+
+---
 ## Session 443 — B2G-9.3 source audit checkpoint (2026-12-10)
 
 **B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Read-only source audit recorded in Session 443 report. P1 findings to resolve/disposition: IPAPI city/region collection disclosure/choice/purpose/retention; plaintext client-side Admin PIN and misleading lock language; push subscription endpoint/key/target lifecycle/deletion and retention; privacy policy sync/export/delete promises vs implemented local/account sync; push-alert marketing copy vs Edge Function's disabled delivery modes. P2 exact-candidate responsive/accessibility/no-JS/manual checks not run; deployed RLS/function config not verified.
