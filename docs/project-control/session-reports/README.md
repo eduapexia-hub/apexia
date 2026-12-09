@@ -1950,3 +1950,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-426-senior-B2G9-1-exact-head-integrity-and-closure-plan.md](SESSION-2026-12-09-426-senior-B2G9-1-exact-head-integrity-and-closure-plan.md) | Sole Senior — B2G-9.1 exact-head integrity and closure plan | Re-fetches PR #28 and Session 425 artifacts; confirms exact-head reconciliation workflow run 48262509904 SUCCESS at 49a4040; reaffirms 147/147 LOW and 95/95 lexical review coverage, 37 cycle gaps, 35 ready/24 held role proposals, seven PDF body/hash gaps and separate owner-approval boundary. B2G-9.1 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 427)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-427-senior-B2G9-1-owner-approved-35-row-disposition-and-compatibility-review.md](SESSION-2026-12-09-427-senior-B2G9-1-owner-approved-35-row-disposition-and-compatibility-review.md) | Sole Senior — B2G-9.1 owner-approved 35-row disposition and compatibility review | Records D-B2G-032 approval for exactly 35 ready F07 rows; creates a 35-row implementation disposition; rechecks additive cycle contract and consumers; preserves legacy relation parity; isolates source mismatches for Food SI, Misc Services, Power OE, Forest, historical WBSSC, Fire Operator and MVI. No canonical JSON changed; B2G-9.1 remains IN PROGRESS / NOT SEALED. |
