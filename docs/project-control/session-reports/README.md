@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 389)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md](SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md) | Sole Senior — B2G-9.0 search-index and sitemap target audit | 662 search rows / 659 distinct URLs; all targets exist in generated tree. Four register rows intentionally share one route; seven notice fragments map to vacancy detail. 732 sitemap URLs, 688 Jobs URLs, all Jobs targets exist, zero sitemap duplicates. 44 non-Jobs Next routes need build-output reconciliation. |
+
+---
+
 ## New report — 2026-12-09 (Session 388)
 
 | Report | Agent / task | Summary |
