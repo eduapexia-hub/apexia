@@ -1,3 +1,11 @@
+## Current checkpoint — Senior Session 386 (2026-12-09)
+
+B2G-8.6 is **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030. Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS (14/14 steps; 62/62 explicit tests). Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing local refs. Admin JS chunk warning remains (1,911,989 raw / 773,993 gzip / 692,283 Brotli). No-JS browser, fresh CWV/HTTP, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader, offline/API retry/storage/worker/push/deep-link checks remain NOT RUN. Network-only worker; no Cache Storage content reads/writes; offline cache N/A.
+
+**Next: B2G-9.0 Product Surface Inventory and Traceability — START AUTHORIZED.** B2G-8 overall remains NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26 remain OPEN/DRAFT/UNMERGED; no merge/deployment. See Session 386 and D-B2G-030.
+
+---
+
 ## Current checkpoint — Senior Session 385 (2026-12-09)
 
 B2G-8.6 automated technical gates are COMPLETE / PASS WITH QUALIFICATIONS on exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) succeeded across all 14 steps and 62/62 explicit tests. Static audit: 2,024 HTML, 67 JS, 1 CSS, 0 missing refs. Admin JS chunk warning remains (1,867 KB). No-JS browser, fresh CWV/HTTP and carried 8.5 manual device/accessibility/network/storage/worker/push checks remain NOT RUN. B2G-8.6 is ready for owner acceptance but NOT SEALED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. PR #25/#26 remain open/draft/unmerged. See Session 385.
