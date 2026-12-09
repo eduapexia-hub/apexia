@@ -1,3 +1,14 @@
+## Session 386 — B2G-8.6 owner acceptance and B2G-9.0 authorization (2026-12-09)
+
+- Owner decision: D-B2G-030 — B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.
+- Exact tested candidate: `7b0470bccd369ee39c94a87cedd1973391d5e787`; [Actions run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all 14 steps and 62/62 explicit tests.
+- Static artifact audit: 2,024 generated HTML, 67 JS chunks, 1 CSS, zero missing local JS/CSS references. Admin chunk warning: 1,911,989 raw / 773,993 gzip / 692,283 Brotli.
+- Qualifications remain NOT RUN: no-JS, fresh CWV/HTTP/network, Android/browser install, rendered accessibility/zoom/keyboard/screen-reader/contrast, offline/API retry/storage/worker lifecycle/push/deep-link. Network-only worker; Cache Storage content reads/writes disabled.
+- B2G-9.0 scope: Jobs surface/route inventory and traceability per `docs/b2g/B2G-7_TO_B2G-9_M5R0_SUBMILESTONE_BLUEPRINT_2026-12-06.md`.
+- Report: `session-reports/SESSION-2026-12-09-386-senior-B2G8-6-owner-qualified-seal-and-B2G9-0-kickoff.md`.
+
+---
+
 ## Session 385 — B2G-8.6 exact-CI completion evidence (2026-12-09)
 
 - Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all steps 1–14 pass.
