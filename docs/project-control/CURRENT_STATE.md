@@ -1,3 +1,16 @@
+## Current verified checkpoint — Senior Session 418 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
+- Session 418 confirms WBBPE conducts Primary TET-2022 and TET-2023. TET is an eligibility test, not an appointment/recommendation; primary teacher recruitment cycles remain distinct downstream processes.
+- Official WBBPE government site and issuer notices identify `wbbprimaryeducation.org` as Board website/portal. The separate observed domain `wbbeprimary.org` presents Board-labelled portal content, but no first-party ownership, migration or redirect proof was found. Keep its identity unresolved; do not merge.
+- F07 #47 WBBPE exam-conducting role confirmed, test/cycle bounded; #46 alternate host remains unresolved. No cycle IDs, alias identities or canonical graph relations created.
+- F07 ledger: 59 rows / 112 columns, uniform widths; 37 exact-cycle/notice-unbound rows remain unbound. Session 418 annotated #46/#47 only. Ledger commit: `c9a147b720e4103d5335890e1b25024c3c9d9f8a`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Qualified B2G-9.0 seal remains untouched.
+- Next: continue F07 SAE/PSC and municipal notice provenance; resolve alternate-domain identity only with first-party proof; then relation inventories and notice-vacancy lineage.
+
+---
+
 ## Current verified checkpoint — Senior Session 417 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28 (OPEN / DRAFT / UNMERGED); no owner acceptance or seal.
