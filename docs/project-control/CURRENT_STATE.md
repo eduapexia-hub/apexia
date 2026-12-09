@@ -1,3 +1,9 @@
+## Current verified checkpoint — Senior Session 400 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 400 reverified official WBPRB sources for Excise Constable 2019 (#6), WBP and KP Constable 2024 (#44), and WBP SI 2024 / KP SI 2023 (#45).
+- Constable family must split WBP vs KP: WBP Constable 2024 uses one written exam; KP Constable 2024 uses preliminary screening plus a separate final written exam. SI family must split WBP 2024 vs KP 2023. WBPRB's examination/recommendation role is distinct from appointing authority; WBP Constable 2024 rules expressly place recruitment with the Directorate's appropriate authority on Board recommendations.
+- Session 400 evidence annotations and report: docs/project-control/session-reports/SESSION-2026-12-09-400-senior-B2G9-1-WBPRB-police-cycle-reconciliation.md. No canonical cycle IDs or graph mutations; no tests, Actions, DB operations, deployment, billing, merge or PR closure.
+
 ## Current verified checkpoint — Senior Session 399 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 399 reverified WBBPE's 2025 official website migration notice and Primary TET notice index, plus current WBHRB identity/mandate/archive through first-party search-indexed pages.
