@@ -383,7 +383,12 @@ async function getBankManifest(manifest) {
 async function handleBankResource(request, manifest, entry) {
   if (request.credentials !== "omit") return fetch(request);
   const bankManifest = await getBankManifest(manifest);
-  if (!bankManifest) return fetch(request);
+  if (!bankManifest) {
+    // A failed/mismatched bank manifest must never fall through to an unverified second fetch.
+    return new Response(JSON.stringify({ error: "bank_manifest_unavailable_or_invalid" }), {
+      status: 503, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+    });
+  }
   if (entry.kind === "bank-shard") {
     const subject = manifest.bank.subjects.find((item) => item.name === entry.subject);
     const member = bankManifest.subjects.find((item) => item.name === entry.subject);
