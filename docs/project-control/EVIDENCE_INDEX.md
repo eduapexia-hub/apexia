@@ -1,5 +1,8 @@
 ## Session 420 — notice-vacancy lineage
 
+- Follow-up contract evidence: `app/jobs/_gen/build.mjs` blob `f7640db43626c4dceeb2bd8e3501889b3d02832e` defines vacancy-kind counts, `KIND_LABEL`, `sectionFor(kind)` and application-window status using `vacancy.kind`; `REL.notices.kind` is a distinct notice-document category. The four recruitment-to-application-window mappings are intentional; no taxonomy blocker remains. `app/jobs/_gen/feeds.mjs` blob `164fd24d22645c6a3c65b11075786570d59eaa8d` exports vacancy.kind and description_kind for the vacancy feed.
+
+
 - Bankura official recruitment category listing (two panel notices): https://bankura.gov.in/notice_category/recruitment/; individual notice pages: https://bankura.gov.in/notice/pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangalam-home-for-boys-bishnupur-bankura/ and https://bankura.gov.in/notice/panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-care-at-district-child-protection-unit-bankura/.
 - Bankura AYUSH cancellation: https://bankura.gov.in/notice/notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-no-5863-dated-03-12-2025/; Bankura Additional Inspector: https://bankura.gov.in/notice/advertisement-for-recruitment-of-additional-inspectorpurely-on-contractual-basis-bcw-td-bankura-district-2026/.
 - Purulia BCW & TD notice: https://purulia.gov.in/notice/notice-inviting-application-for-various-posts-under-backward-classes-welfare-tribal-development-section-office-of-the-district-magistrate-purulia/.
