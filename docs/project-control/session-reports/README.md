@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 418)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md](SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md) | Sole Senior — B2G-9.1 Primary TET cycle and domain identity boundary | WBBPE's Primary TET-2022/2023 conducting role verified; eligibility test separated from teacher appointment recruitment. Official legacy host wbbprimaryeducation.org distinguished from unresolved wbbeprimary.org. F07 #46/#47 annotated. |
+
 ## New report — 2026-12-09 (Session 417)
 
 | Report | Agent / task | Summary |
