@@ -1,3 +1,12 @@
+## Session 442 — B2G-9.2 qualified seal and B2G-9.3 release
+
+- Session report: docs/project-control/session-reports/SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md.
+- Owner decision D-B2G-035: bounded qualified seal for 9.2; next 9.3 privacy/security/responsive/accessibility review released.
+- PR #30: OPEN/DRAFT/UNMERGED; exact head at disposition c4cd52a53b4273546fd211cc2a8089cf4ed453af; no PR workflow runs for that exact head and no Actions dispatch.
+- Sessions 440–441 copy correction sources: components/TestPlayer.tsx, app/tests/page.tsx, components/OnboardingWizard.tsx; guard scripts/assert-b2g92-truthfulness.mjs; package command check:b2g92-truthfulness.
+- Evidence qualification: exact-source meta-check 10/10 and package parse/registration PASS; repository script/full build/regression/runtime NOT RUN. Privacy issues remain 9.3 entry gates.
+
+---
 ## Session 440 — B2G-9.2 truthfulness audit evidence (2026-12-10)
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md`.
