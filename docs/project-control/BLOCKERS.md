@@ -1,3 +1,17 @@
+## Senior Session 433 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **KPS acronym conflict — RESOLVED:** owner confirms repository `kps` means Krishi Prayukti Sahayak and is distinct from the WBPRB KPS examination. Do not apply WBPRB authority, police cycle, post or syllabus data to this row. Existing WBSSC-conducted / WBPSC-finalized evidence remains. The remaining detailed 2016 subject/scheme gap is separate and still open.
+- **12 evidence-open F07 cycle gaps** remain; historical 37-row disposition is 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open. #41 is source-ready outside the denominator.
+- **Six source-ready held F07 edges** (#1/#15/#17/#19/#21/#50) remain unapplied within the 37-row denominator; #41 is the additional held row outside it. No new owner approval for these rows was given in Session 433.
+- **House Father panel evidence remains missing:** the uploaded Counsellor PDF body does not include a House Father panel. Recover the correct issuer document or retain the edge unbound.
+- **Notice body alignment remains partial:** three uploaded filenames do not match PDF bodies; Purulia Memo 3158 body date 16-11-2026, application start 17-11-2026 and source-page publication 19-11-2026 remain distinct.
+- **Independent review:** owner-performed second review is received, but it is not an external independent senior review.
+- **Residual source/semantic gaps:** MVI detailed 2024 scheme/confirmed occurrence; Miscellaneous Services post-specific employer/appointing authority; WBHRB domain cross-link; WBMSC original binary advertisements and post-specific appointment mappings; other 12 F07 evidence-open cycle gaps.
+
+Validator repair: exact push run 48351230910 and PR run 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; 24 B2G-1 checks / 6 warnings / 0 failures; Jobs build 688 pages / 732 sitemap URLs. This is source/audit integrity, not complete semantic acceptance or runtime proof.
+
+---
+
 ## Senior Session 432 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **12 evidence-open F07 cycle gaps** remain; historical 37-row disposition is 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open. #41 is source-ready outside the denominator.
