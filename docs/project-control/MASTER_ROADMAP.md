@@ -1376,3 +1376,8 @@ Session 404 additionally reviewed F07 Food SI edge #9: PSC official result/recom
 ## Session 447 checkpoint — B2G-9.3 privacy lifecycle
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 447 corrected Admin PIN copy, implemented source-level current-browser push subscription removal/re-registration UX using the existing unsubscribe endpoint, and corrected privacy-policy statements about local study data, limited profile sync, disabled push delivery, and unavailable export/deletion/data-rights workflows. Exact-source meta-check 41/41 PASS (39 guard assertions plus two harness/command checks); repository Node/TS/build/Actions/browser/device/live DB/RLS/function checks NOT RUN. Push retention/account-wide cleanup and a monitored data-rights request workflow remain open. No DB/schema/auth/RLS/Edge Function/production/deployment/billing/merge action. See Session 447 report.
+
+
+## Session 449 — B2G-9.3 data-rights operational readiness
+
+Owner supplied a proposed privacy/data-rights inbox and confirmed primary monitoring: `edu.apexia@gmail.com`. This is not yet an operational public channel. Required gates: mailbox access/delivery test; backup-monitor decision; owner-approved response targets/escalation; secure intake/case process; identity verification; complete data map; export/deletion fulfilment and failure tests. Keep privacy-policy disclosure unchanged until gates pass. Push retention Option A remains recommended but not explicitly approved; no automatic pruning or guessed period.
