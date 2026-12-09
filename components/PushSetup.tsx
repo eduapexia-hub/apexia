@@ -138,6 +138,7 @@ export default function PushSetup() {
       const targets = profileTargets(getProfile());
       const journeys = targets.length ? targets : getFollows();
       await postPush({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys });
+      setManageAvailable(true);
       setDone(true);
       setStatus("");
       setTimeout(() => setShow(false), 4000);
