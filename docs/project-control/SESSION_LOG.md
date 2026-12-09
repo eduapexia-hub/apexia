@@ -1,3 +1,15 @@
+## Senior Session 416 — B2G-9.1 Municipal FSO, Mazdoor and SAE employer scope (2026-12-09)
+
+- Starting PR HEAD after Session 415: ee2b49d481e39cd6488f86f034be5e54ba7b75bf; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reverified UDMA Order 127(Law), 03-03-2025: WBMSC is the statutory recruitment route for ULB and Development Authority establishments; employer establishment remains distinct.
+- Recovered issuer-authored advertisement copies (third-party hosted): WBMSC Advt 03/2022 FSO under KMC; Advt 04/2025 Conservancy Mazdoor under KMC; Advt 17/2025 SAE Electrical under MKDA. Copies carry issuer, advertisement, date and employer details, but official-host source copies remain outstanding.
+- F07 #34/#36/#37 annotated as bounded candidate notice evidence; canonical cycle promotion deferred pending WBMSC-hosted copies. #35 Junior Assistant not changed due to insufficient exact notice evidence.
+- Ledger: 59 rows / 104 columns; Session 416 added four columns; only #34/#36/#37 annotated; 56 not reverified this session. Ledger commit bf62bf1e463b3e881e8822d4a3ecf15f32e6ba8f.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md`; report commit e2a818bd6f4e8776c4b933305532ab3ee31aed02.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 415 — B2G-9.1 WBPRB Excise and police service cycle separation (2026-12-09)
 
 - Starting PR HEAD after Session 414: 84fea55dd61ea4250f90c9cd604f873945e9bd4c; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
