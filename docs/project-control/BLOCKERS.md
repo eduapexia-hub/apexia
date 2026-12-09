@@ -2784,3 +2784,13 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-004 — POLICY COPY CORRECTED:** Unsupported full-progress sync and self-service export/delete claims removed. Policy discloses missing complete export/deletion controls and missing verified monitored data-rights request channel. Actual request workflow and data-rights fulfilment remain OPEN.
 - **Evidence:** 41/41 exact-source meta-check PASS (37 source guard assertions + two harness/command checks); repository Node guard itself, TypeScript/build, Actions, browser/device/a11y, live DB/RLS/function and production checks NOT RUN.
 - **F9.3-001 source path remains remediated with historical/deployed qualifications; F9.3-005 runtime remains open; F9.3-006/007 manual/deployed gates NOT RUN. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 447 report.
+
+
+## B2G-9.3 — Session 449 owner contact and operational readiness
+
+- **Data-rights destination — OWNER-SUPPLIED:** `edu.apexia@gmail.com`.
+- **Primary monitor — OWNER-CONFIRMED:** project owner states they will monitor this inbox.
+- **Operational verification — OPEN:** mailbox access/delivery has not been tested; no backup monitor, approved acknowledgement/completion targets, escalation or holiday coverage recorded. Keep policy disclosure unchanged; do not publish as verified operational channel or promise response times yet.
+- **Fulfilment — OPEN:** identity verification, restricted case storage, full server/provider/storage/log/backup/browser data map, and tested export/deletion workflow are not established. An inbox does not imply export/delete capability.
+- **Push retention — OPEN:** no automatic pruning or guessed period; Option A is recommended but not yet explicitly owner-approved. Current-browser unsubscribe remains. Rate-limit RPC backing implementation and complete writer/deleter inventory remain unverified; indexed code search with no result is not proof of absence.
+- No SQL/schema/RLS/Auth/Edge Function/production/data deletion or privacy-policy copy change. B2G-9.3 not sealed. See Session 449 report.
