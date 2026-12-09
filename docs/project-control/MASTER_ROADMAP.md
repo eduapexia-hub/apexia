@@ -1,3 +1,16 @@
+## Current execution checkpoint — Senior Session 425 (2026-12-09)
+
+- Semantic triage review coverage is now 147/147 LOW-confidence rows and 95/95 lexical-only exam-post rows. Some rows remain partial/unresolved; this is not acceptance.
+- Semantic ledger 525x28: Session 424 reviewed 86, Session 425 reviewed 61. F07 59x132: Session 424 annotated 32, Session 425 annotated 10, 41 unique rows annotated.
+- 37/59 F07 exact-cycle/notice gaps remain. New 37x12 candidate disposition ledger maps one-to-one to all 37 gaps, separating exact cycle candidates from issuer-copy gaps, portal/role corrections, aliases, district employer splits and contradictions.
+- Owner-approved B2G-7.3 contract and B2G-7-to-9 blueprint require reviewed row-level diffs and separate owner approval before canonical role/identity/cycle mutations. No canonical changes performed.
+- Exact-head Actions on final Session 425 candidate pending; latest validator enforces 147/147 LOW review, 95/95 lexical review, 37 F07 candidate mapping and empty canonical cycle arrays.
+- Next: finish exact cycle/source adjudication, produce canonical JSON row-level proposal and consumer impact, obtain owner approval, verify seven notice PDF bodies/hashes and independent review.
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Current execution checkpoint — Senior Session 424 (2026-12-09)
 
 - Session 424 adds 86 primary-source source-review annotations to the 525-row semantic ledger (24 columns) and 32/59 F07 exam-authority annotations (128 columns).
