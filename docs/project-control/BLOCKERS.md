@@ -1,3 +1,9 @@
+## Session 383 audit metric finding — 2026-12-09
+
+- **Per-route combined-size estimate has a source-level double count:** inline JavaScript is already included in HTML raw/gzip and is added again to JS totals before calculating `totalReferencedRaw/Gzip`. Global HTML and external JS/CSS inventory totals are not affected by this specific issue. Treat per-route combined totals as PROVISIONAL until corrected and regression-tested after run 48234137643 reaches terminal status. Do not cancel or mutate the current run.
+
+---
+
 ## Senior Session 383 — B2G-8.6 blocker update (2026-12-09)
 
 - **Exact CI still running:** run 48234137643; steps 1–8 PASS, step 9 audit IN_PROGRESS, steps 10–13 PENDING. Do not claim a terminal pass/fail.
