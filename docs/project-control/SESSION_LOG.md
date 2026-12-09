@@ -2617,3 +2617,12 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Actions run 48158453887 remains exact app SHA e7b5b53f8c6a7900fc6d0724ec75482529a738e1 SUCCESS (8.5 source 8, network UX 28/28, AdminEditors 16/16, TS/build/assertions PASS); current head only documentation/control commits since tested source.
 - No physical device/browser or screen reader was accessible/executed; manual matrix explicitly NOT RUN. No app changes, merge, deploy, DB/auth/RLS/secrets/cache/billing action.
 - B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 375 report.
+
+
+## Senior Session 376 — B2G-8.5 live source lifecycle stacking review (2026-12-09)
+
+- Recovered Library operating instructions, Session 375, Session 356 manual matrix, PR #25 and current source/control records. PR #25 OPEN/DRAFT/UNMERGED, branch `senior/b2g85-device-accessibility-validation-2026-12-09`, latest head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca`.
+- Reconfirmed exact automated candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run 48158453887 SUCCESS; compare says 25 commits ahead/0 behind and only docs/control/report/work-register changes since candidate. App/test/package/workflow unchanged. Run 48158471966 CANCELLED; not evidence.
+- Fresh source review found a potential fixed-position notice stack overlap/obscuration risk: offline, registration-error, update-ready/failure/active states use hard-coded top offsets 8/64/120px despite variable text/control heights. This is an unverified rendered risk, not a confirmed defect; prioritize simultaneous statuses at narrow viewport and 200% zoom.
+- No browser/device/screen-reader execution available. Manual matrix remains NOT RUN; no app changes, merge, deployment, DB/auth/RLS/secrets/cache/billing action.
+- B2G-8.5 IN PROGRESS / NOT SEALED; B2G-8 NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible. See Session 376 report.
