@@ -1,3 +1,13 @@
+## Senior Session 398 — B2G-9.1 power utility and cooperative authority recheck (2026-12-09)
+
+- Reopened official WBERC section 86 functions: tariff, procurement regulation, transmission/wheeling, licensing, dispute, grid code and standards — regulatory functions, not utility recruitment. Web ref: turn767174view0 (page includes an unrelated spam navigation link; source integrity caveat recorded).
+- Reopened WBSETCL REC/2026/04: direct recruitment includes JE Electrical Grade-II and Office Executive; WBSEDCL MPP/2025/04: Assistant Manager HR&A/F&A and JE Electrical Grade-II, no Office Executive. Web refs: turn767174view1, turn767174view3.
+- Reopened official Co-operative Societies Rules 2011: Rules 104A–106 and Appendix differentiate Board, society committee, Co-operative Service Commission-reportable vacancies, CCE autonomy and Group-D route. Web refs: turn333830view0, turn333830view2.
+- Appended four Session 398 columns for edges #5, #40, #42 and #43. No canonical cycle IDs or graph mutations.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-398-senior-B2G9-1-power-utility-and-cooperative-authority-recheck.md. No tests/Actions/DB/runtime/deployment/billing/merge. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 397 — B2G-9.1 PSC exam-family cycle evidence review (2026-12-09)
 
 - Reopened official PSC primary notices for eight edges. Candidate cycles: AAS 12/2021; Clerkship 12/2024; Fire Operator 15/2018; ICDS Supervisor 08/2019; Judicial Service 9/2024; Miscellaneous Services 13/2024; MVI Non-Technical 17/2024 and Technical 18/2024; WBCS 08/2024.
