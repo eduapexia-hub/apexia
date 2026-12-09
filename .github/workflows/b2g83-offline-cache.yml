@@ -1,4 +1,5 @@
 name: B2G-8.3 signed offline-cache implementation
+# Re-run the inherited 8.4/8.5 source regressions when the signed-cache UI/client contract changes.
 
 on:
   push:
