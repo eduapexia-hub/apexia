@@ -1,3 +1,14 @@
+## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
+
+- **37 exact-cycle/notice gaps:** candidate disposition ledger now maps all 37 one-to-one, but canonical cycle IDs and authority links remain unbound.
+- **Partial/unresolved source adjudication:** 147 LOW-confidence and 95 lexical-only rows all have review/disposition coverage; this does not mean all relationships are accepted. Co-operative originals, municipal originals, forest post rules, copyist/typist and exact post title mappings remain open.
+- **Canonical corrections:** Formflix portal role, district judgeship employer splits, WBERC/utility contradictions, PSC-SAE unsupported relation, aliases and duplicate edges require exact row-level diff and separate owner approval.
+- **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified.
+- **Independent review:** no second human reviewer.
+- **CI scope:** exact snapshot/audit integrity only; not full app runtime, source truth or independent review.
+
+---
+
 ## Senior Session 424 — remaining B2G-9.1 blockers (2026-12-09)
 
 - **37 F07 exact-cycle/notice gaps** remain. Session 424 added exact cycle candidates for PSC Fire Operator 2018, Forest Service 2018, WBPRB 2019/2023/2024, PSC 2023/2024 and other families, but no canonical cycle IDs or cycle-authority links are created.
