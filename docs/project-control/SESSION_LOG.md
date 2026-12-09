@@ -1,3 +1,16 @@
+## Senior Session 417 — B2G-9.1 Power utility, regulator and employer boundaries (2026-12-09)
+
+- Starting PR HEAD after Session 416: c8c6991d44da100f577c313ca9c427f6e432c851; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reverified Department of Power's official entity distinctions: WBERC is regulator; WBSETCL transmission utility; WBSEDCL distribution utility; WBPDCL generation entity. WBERC careers archive lists regulator consultant/project-engineer engagements, not the utility cycles reviewed.
+- Verified WBSETCL REC/2026/04 (25-11-2026): JE (Electrical) Gr-II (100) and Office Executive (20) recruited directly for WBSETCL.
+- Verified WBSEDCL MPP/2017/04 Office Executive (247) and MPP/2018/05(ii) lifecycle entries; WBSEDCL MPP/2025/04 JE (Electrical) Gr-II with revised 401 vacancy distribution notice dated 01-12-2026.
+- F07 #40/#42 WBERC conducting edges contradicted for the identified utility cycles; #43 supported only for WBSEDCL's own Office Executive cycles and remains overbroad as a power-wide family. No canonical replacement links or cycle IDs created.
+- Ledger: 59 rows / 108 columns; Session 417 appended four columns; only #40/#42/#43 annotated; 56 not reverified this session. Ledger commit 1f556b3b50b4b9652596f817d7ba866e404821b8.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md`; report commit fba05f116fab210799fdfe6fcd4c00ca5e4d183c.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 416 — B2G-9.1 Municipal FSO, Mazdoor and SAE employer scope (2026-12-09)
 
 - Starting PR HEAD after Session 415: ee2b49d481e39cd6488f86f034be5e54ba7b75bf; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
