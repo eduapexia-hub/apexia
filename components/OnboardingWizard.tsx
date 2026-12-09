@@ -54,17 +54,11 @@ export default function OnboardingWizard() {
       const sb = getSupabase();
       const user = (await sb?.auth.getUser())?.data.user;
       if (sb && user) {
-        let geo: { city?: string; region?: string } = {};
-        try {
-          const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 2500);
-          const g = await (await fetch("https://ipapi.co/json/", { signal: ctl.signal })).json();
-          clearTimeout(t); geo = { city: g?.city, region: g?.region };
-        } catch { /* optional area lookup; profile sync can continue without it */ }
         const { error: profileSyncError } = await sb.from("profiles").upsert({
           id: user.id, name: profile.name, target_exam: profile.targetExam, target_exams: chosen,
           qualification, lang, applicant_category: category, alert_email: email.trim() || null,
           email_alerts: alerts, email_digest: digest, onboarded_at: new Date().toISOString(),
-          district: district || null, signup_city: geo.city ?? null, signup_region: geo.region ?? null,
+          district: district || null,
           last_seen_at: new Date().toISOString(),
         });
         if (profileSyncError) throw profileSyncError;
