@@ -1,3 +1,14 @@
+## Senior Session 408 — B2G-9.1 ICDS and Miscellaneous Services cycle reconciliation (2026-12-09)
+
+- Starting PR HEAD: `629cad3d9cdd033acd5a18527babbf03cdd76e06`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Reverified PSC issuer-authored ICDS Supervisor (Female only) detailed Advertisement 8/2019 and PSC scheme/announcement; confirmed direct recruitment under WCD&SW Department and PSC-run stages.
+- Reverified distinct PSC Miscellaneous Services Examination 2023 Advt. 11/2023 and 2024 Advt. 13/2024 detailed advertisements; both cover multi-department post groups, PSC is conducting body not universal employer.
+- Appended Session 408 evidence columns to F07 #25/#32; 59 rows retained, 57 not reverified, 37 exact-cycle-unbound unchanged; no canonical IDs/relations.
+- Ledger commit recorded in the Session 408 report; report: `SESSION-2026-12-09-408-senior-B2G9-1-ICDS-and-Miscellaneous-cycle-reconciliation.md`.
+- No tests/Actions/build/runtime/DB/app/deployment/billing/merge. Next: remaining F07 evidence gaps, then 380/145 relation inventories.
+
+---
+
 ## Senior Session 407 — B2G-9.1 Fire Operator 2018 cycle and recommendation lifecycle (2026-12-09)
 
 - Starting HEAD: `caae95b1b46eb7fcaf75ca41438eb921d4f8a7fa`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
