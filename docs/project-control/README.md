@@ -780,3 +780,11 @@ Published `docs/b2g/B2G-8.3_PUBLIC_RESOURCE_INVENTORY_SESSION348_2026-12-08.csv`
 ### Session 372 final automated result
 
 B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/48155821333) SUCCESS: 7/7 8.5 source checks, inherited 8.4 suites 28/28 and 16/16, TypeScript/build, 1,300 pages and repository assertions PASS at `7a57d672c09c653b485a71c394f6ea0590855c56`. Current PR head `1309fcff49bcd72f46238f25a7e59995488a464d` adds documentation only. Manual/device/browser gates remain NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED.
+
+
+
+## Current project checkpoint — Senior Session 446 (2026-12-10)
+
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Owner-approved IP-derived city/region collection removal is source-complete; optional user-selected district retained. Exact-source meta-check 20/20 PASS; repository Node/TS/build/Actions/runtime/manual checks NOT RUN.
+- No historical profile values/schema columns deleted or inspected; no DB/schema/auth/RLS/production/deployment/billing/merge action. F9.3-002..007 remain open or unverified. PR #30 OPEN/DRAFT/UNMERGED.
+- Report: `session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
