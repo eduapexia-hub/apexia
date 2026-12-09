@@ -1,3 +1,12 @@
+## Senior Session 442 — B2G-9.2 carry-forward qualifications / 9.3 entry gates (2026-12-10)
+
+- Full inventory-driven truthfulness scan across all UI/data/content-state/freshness/source/officialness/exhaustiveness/offline/sync/saved-state claims remains incomplete. Qualified 9.2 seal does not represent exhaustive audit; narrowly reopen on concrete defect.
+- Repository npm run check:b2g92-truthfulness was not executed in a full checkout. 12 checks are authored; fetched-source meta-checks and package registration were reviewed. Exact-candidate TypeScript/build/regression are NOT RUN; carry to 9.4.
+- Browser/device/accessibility and live email/Supabase/service behavior NOT RUN.
+- B2G-9.3 privacy/security entry gates: IPAPI-derived city/region lookup and Supabase profile persistence (purpose, disclosure/consent, minimization, third party, retention, deletion); admin PIN boundary; push subscription lifecycle/retention/deletion. No privacy clearance.
+- Owner accepted B2G-9.2 qualified closure under D-B2G-035; these remain visible qualifications, not silently waived passes.
+
+---
 ## Senior Session 438 — active blockers (2026-12-10)
 
 ### B2G-9.1
