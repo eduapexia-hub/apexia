@@ -2,7 +2,7 @@
  "meta": {
   "source": "jobs schema (read-only); columns limited to public-safe fields",
   "exported_on": "2026-11-22",
-  "note": "Relations and classifications only. Counts are checked against docs/NUMBERS.json at build time.",
+  "note": "Legacy relation arrays remain unchanged for v1 compatibility. exam_cycles, exam_cycle_authority and authority_aliases are additive evidence-layer projections under D-B2G-032.",
   "withheld_from_public": [
    "departments",
    "post_department"
@@ -33,7 +33,10 @@
    "notice_vacancy": 7,
    "vacancy_post": 0,
    "authority_contact": 268,
-   "research_added_evidence": 14
+   "research_added_evidence": 14,
+   "exam_cycles": 27,
+   "exam_cycle_authority": 27,
+   "authority_aliases": 2
   },
   "internal_only_posts_excluded": 0,
   "rule": "Every canonical post (348) is published, including posts whose source line is not traced. Provenance fields are not published."
