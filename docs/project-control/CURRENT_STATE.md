@@ -1,3 +1,12 @@
+## Current verified checkpoint — Senior Session 407 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 407 reverified PSC Fire Operator Advertisement 15/2018.
+- F07 #7: issuer-authored detailed advertisement identifies direct recruitment of permanent Fire Operator posts in West Bengal Fire Services under Fire & Emergency Services Department, through PSC written, physical measurement, endurance and personality-test stages. Current PSC-hosted 2021 recommendation list confirms 1,452 posts. 2023 provisional/final merit and objection actions comply with Calcutta High Court orders but remain under the same 15/2018 advertisement; 2024 recommendations for 167 and 9 non-joining vacancies are also expressly under 15/2018, not new cycles.
+- PSC is conducting/selection/recommendation body; West Bengal Fire Services / Fire & Emergency Services Department is the employing service/department context. Detailed appointing-authority chain remains open.
+- Session 407 appended four columns; F07 CSV now 59 rows / 68 columns, #7 annotated, 58 not reverified, zero malformed widths; 37 exact-cycle-unbound unchanged. No canonical IDs/relations created.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-407-senior-B2G9-1-fire-operator-2018-cycle-and-lifecycle.md`; CSV commit `794d7cb151b663c9f3c8e8ed10b5a0dbc9a2bafb`.
+- No app/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Next: PSC ICDS Supervisor/Miscellaneous Services and High Court identity rows, then 380 authority-post and 145 exam-post relation reviews.
+
 ## Current verified checkpoint — Senior Session 406 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 406 reviewed PSC Forest Service and engineering-family evidence.
