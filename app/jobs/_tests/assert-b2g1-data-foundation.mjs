@@ -388,6 +388,10 @@ for (const [i, alias] of aliasRows.entries()) {
   if (cycleAuthorityRows.some((edge) => edge.authority_slug === alias.alias_slug)) fail(`authority_aliases: alias ${alias.alias_slug} must not be used as an active cycle-role endpoint`);
 }
 ok(`authority_aliases: ${aliasRows.length} alias crosswalk row(s) schema-checked`);
+for (const [name, count] of [["exam_cycles", cycleRows.length], ["exam_cycle_authority", cycleAuthorityRows.length], ["authority_aliases", aliasRows.length]]) {
+  if (relations.meta?.public_counts?.[name] !== count) fail(`relations.meta.public_counts.${name} must equal ${count}`);
+}
+ok("additive cycle/alias public count metadata matches canonical arrays");
 
 for (const [i, exam] of exams.entries()) {
   if (!Object.hasOwn(exam, "source_url")) fail(`exams: source_url field is missing on ${exam.slug}`);
