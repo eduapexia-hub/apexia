@@ -11,10 +11,10 @@
 | B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, 6 warnings, 0 failures. Six exam-family semantic reviews remain open. |
 | B2G-9.1 integrity / manifest | PASS | Exact Actions run 48265571977 validates source pins, legacy parity, approved 27-row manifest and 35-row owner disposition. |
 | Jobs static build | PASS | 688 pages, 732 sitemap URLs, no dangling relation slugs. |
-| Latest 37-row current-gap assertion | PENDING EXACT-HEAD CI | Added after run 48265571977; latest branch head must complete workflow before this assertion is accepted. |
+| Latest 37-row current-gap assertion | PASS — EXACT HEAD | Run 48266148423 SUCCESS at 53f0c0e; 16/37 historical gaps now have cycle records/roles; 21 remain open. |
 | Seven vacancy PDF bodies/hashes | OPEN | Metadata reconciled; original bytes/hashes unverified. |
 | Independent review | NOT PERFORMED | Owner review packet still to be prepared. |
-| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exact latest-head validation, 21 cycle gaps, PDF custody, residual semantics and independent review remain open. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exact-head CI is green; 21 cycle gaps, PDF custody, residual semantics and independent review remain open. |
 
 ---
 
