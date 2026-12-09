@@ -1,3 +1,13 @@
+## Current execution checkpoint — Senior Session 386 (2026-12-09)
+
+- B2G-8.6: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030; exact Actions 48237461428 SUCCESS (14/14 steps, 62/62 tests), static export 2,024 HTML / 67 JS / 1 CSS / 0 missing refs. Admin JS warning retained.
+- Qualifications remain NOT RUN: no-JS browser; fresh CWV/HTTP/network; Android/browser install; rendered accessibility/zoom/keyboard/screen-reader; offline/API retry/storage/worker/push/deep-link.
+- **Next: B2G-9.0 Product Surface Inventory and Traceability — START AUTHORIZED.** Inventory Jobs hub/search/filters/details/syllabus/learning/source evidence/saved/navigation/PWA/offline/error surfaces; map to canonical data/generated artifacts/source contracts/routes/owning milestones; list orphan consumers.
+- B2G-9.1 remains gated on 9.0 inventory gate. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+- PR #25/#26 OPEN/DRAFT/UNMERGED; no merge/deployment/DB/auth/secrets/cache/billing changes. See Session 386 and D-B2G-030.
+
+---
+
 ## Current execution checkpoint — Senior Session 385 (2026-12-09)
 
 - B2G-8.5 remains SEALED WITH QUALIFICATIONS under D-B2G-029.
