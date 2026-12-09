@@ -1,3 +1,13 @@
+## Session 383 — B2G-8.6 route and policy review (2026-12-09)
+
+- **Exact candidate/CI:** `517d005d00f5dacc8e47de481e8becddf1b9fe97`; [run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643) still IN_PROGRESS. Steps 1–8 PASS; static audit IN_PROGRESS; steps 10–13 PENDING. No terminal output or metrics.
+- **Route denominator:** Session 344/355 source inventory 37/37; current `check:routes` checks 13 named export paths plus bank integrity. Full generated-export denominator remains OPEN.
+- **Policy/source:** approved 8.1 contract defines network-required default, privacy exclusions, checkedAt vs publishedAt; current `sw.js` remains network-only, no Cache Storage content reads/writes. Offline asset-cache completeness N/A.
+- **NOT RUN:** no-JS browser execution, fresh CWV/HTTP waterfall/live third-party requests, and carried 8.5 manual device/accessibility/network/storage/worker/push/deep-link checks.
+- **Report:** `session-reports/SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md`.
+
+---
+
 ## Session 382 — B2G-8.6 exact-run evidence update (2026-12-09)
 
 - **PRs:** #26 OPEN/DRAFT/UNMERGED; #25 OPEN/DRAFT/UNMERGED. B2G-8.6 branch `senior/b2g86-performance-regression-2026-12-09`; tested candidate `517d005d00f5dacc8e47de481e8becddf1b9fe97`.
