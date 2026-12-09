@@ -1,3 +1,20 @@
+## Senior Session 419 — B2G-9.1 evidence progress (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| F07 identity/role evidence | PARTIAL — APPEND-ONLY | #37 Development Authority SAE route supported by official UDMA 2019 rules; MKDA Advt. 17/2025 is a third-party-hosted candidate copy. #48 PSC SAE remains unresolved; JE 09/2022 is not SAE. Only #37/#48 reviewed this session. |
+| 380 authority-post legacy edges | STRUCTURAL PASS ONLY | 380 unique pairs; zero duplicate pairs; zero unresolved authority/post endpoints. Semantic/employer/cycle scope not reviewed. |
+| 145 exam-post legacy edges | STRUCTURAL PASS ONLY | 145 unique pairs; zero duplicate pairs; zero unresolved exam/post endpoints. Exam-family/cycle/notice scope not reviewed. |
+| 525-row inventory | PASS — STRUCTURAL | 525 data rows, 13 columns, uniform widths; source blob SHAs recorded. Not semantic acceptance. |
+| Exact-cycle/notice-unbound F07 rows | OPEN | 37 remain unbound; no reduction in Session 419. |
+| Notice-vacancy lineage | OPEN | Seven existing notice-vacancy links still require source-level lineage; vacancy-post remains empty. |
+| Canonical relations / identities / cycle IDs | UNCHANGED | No canonical JSON, graph, identity or cycle mutation. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exit gate not yet met; PR #28 OPEN/DRAFT/UNMERGED. |
+
+Report: `session-reports/SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md`. B2G-9.0 qualified seal D-B2G-031 unchanged. B2-F G-11 remains deferred; M5 not accepted; M6 ineligible.
+
+---
+
 ## Senior Session 391 — B2G-9.0 inventory/traceability technical exit (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
