@@ -22,6 +22,8 @@ Disposition:
 - Do not attach WBPRB authority roles, police recruitment cycle data, police posts or police syllabus to this row.
 - If the WBPRB examination is separately in scope, it must be treated as a distinct exam with its own primary evidence.
 
+F07 impact: proposal rows #30 and #31 remain in the 24-row held set. Row #30 proposes the historical WBSSC successor/finalising role but there is no canonical WBSSC authority entity; row #31 is the PSC legacy-host alias/duplicate-edge action coupled to that succession. The owner clarification resolves the acronym mismatch but does not approve either canonical change. The owner approval packet and 59-row proposal register now record this boundary.
+
 This resolves the acronym/identity mismatch only. It does not close the remaining KPS content/scheme gap: the original detailed 2016 advertisement was not recovered from a first-party host, and the current subject representation still needs to account for the 30-mark English précis paper documented in the WBAT judgment. No canonical exam, authority, relation, cycle or post data was changed.
 
 ## Exact CI diagnosis and repair
