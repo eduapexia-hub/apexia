@@ -146,7 +146,7 @@ async function getReleaseManifests() {
     const previous = await readMeta(PREVIOUS_KEY);
     for (const saved of [active, previous]) {
       if (!saved?.manifest || !Number.isFinite(saved.verifiedAt) ||
-          Date.now() < saved.verifiedAt || Date.now() - saved.verifiedAt > MAX_MANIFEST_FALLBACK_MS) continue;
+          Date.now() < saved.verifiedAt) continue;
       if (validateManifestShape(saved.manifest) && await verifySignedManifest(saved.manifest)) manifests.push(saved.manifest);
     }
   } else {
