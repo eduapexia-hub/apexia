@@ -2734,3 +2734,12 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F07 ledger: 59 rows / 80 columns. Session 410 appended four fields and annotated #27 only; 58 rows not reverified in this session. No canonical cycle IDs or relation mutations.
 - Session 409 court pass annotated #15–22; Session 410 annotated #27. Continue remaining F07 evidence review, then 380 authority-post / 145 exam-post inventories, notice-vacancy lineage and deterministic integrity checks. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
+
+
+## Current verified checkpoint — Senior Session 411 (2026-12-09)
+
+- **B2G-9.1 remains IN PROGRESS / NOT ACCEPTED** on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 OPEN / DRAFT / UNMERGED. B2G-9.0 remains owner-accepted sealed with qualifications.
+- Session 411 reverified PSC F07 edges #1 Audit & Accounts, #3 Clerkship, #28 Judicial Service and #55 WBCS. Official notices distinguish Audit & Accounts 2019/2020/2023/2024, Clerkship 2019/2023, Judicial Service 2022/2024, and WBCS 2023/2024. PSC is selection/conducting body, not employer; services/cadres and employing departments vary by examination/post.
+- F07 ledger: 59 rows / 84 columns. Session 411 annotated four edges; 55 rows not reverified in this session. No canonical cycle or relationship IDs changed. Exact-cycle-unbound dispositions remain unchanged.
+- Next: continue F07 edge review (municipal, police, HRB, primary TET, power-sector, SAE/MVI and other unresolved edges); then reconcile 380 authority-post and 145 exam-post relations, notice-vacancy lineage and deterministic integrity checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
