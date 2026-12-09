@@ -1,3 +1,14 @@
+## Session 384 addendum — exact audit metrics and stale regression assertion (2026-12-09)
+
+- Run 48237067468 candidate e6ff51b: build, route/bank, bundle, fixture and static audit PASS; audit reports 2,024 HTML routes, 67 JS chunks, 1 CSS file, 0 missing local references.
+- Aggregate raw/gzip/Brotli-5 bytes: HTML 63,122,800 / 14,093,953 / 12,414,415; JS 3,485,886 / 1,257,027 / 1,147,221; CSS 53,946 / 9,949 / 9,218.
+- Largest JS chunk is admin page bundle: 1,911,989 raw / 773,993 gzip / 692,283 Brotli. Largest route estimate admin.html 1,021,796 gzip. Existing bundle gate passed; retain admin as performance warning.
+- Run failed at B2G-8.3 regression: 5/6 passed; remaining assertion expected stale offline copy. Actual PwaSetup copy accurately says live requests may fail and no offline content is guaranteed. Updated test expectation in commit `7b0470bccd369ee39c94a87cedd1973391d5e787`.
+- Workflow steps 12–14 skipped after step 11. Rerun on new exact head pending; no inherited suite pass claimed.
+- No-JS browser and fresh CWV/HTTP evidence remain NOT RUN.
+
+---
+
 ## Senior Session 384 — B2G-8.6 audit correction and replacement CI (2026-12-09)
 
 - Candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; exact run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468). Latest poll: setup, npm ci, TypeScript PASS; production build IN_PROGRESS; all later gates pending.
