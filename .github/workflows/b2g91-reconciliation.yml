@@ -29,6 +29,9 @@ on:
       - "docs/b2g/B2G-9.1_*.csv"
       - "docs/project-control/**"
       - "scripts/assert-b2g91-reconciliation.mjs"
+      - "app/jobs/_tests/**"
+      - "app/jobs/_gen/**"
+      - "docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md"
       - ".github/workflows/b2g91-reconciliation.yml"
 
 permissions:
