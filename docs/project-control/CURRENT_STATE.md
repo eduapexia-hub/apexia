@@ -1,3 +1,12 @@
+## Current verified checkpoint — Senior Session 402 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 402 reverified WBSSC current/old host and cycle boundaries plus WBCSC SET/recommendation remit.
+- WBSSC current portal lists separate 2nd SLST(AT) 2025, 1st SLST(SPL EDU) 2025 and 1st SLST(NTS) 2025 streams; old host is explicitly referenced for AT 2025 notices. Old-host official notices also evidence 1st SLST(NTS) Group D 2025 and 1st SLST(AT) Upper Primary 2016 counselling. Upper Primary appointment selection is not TET eligibility testing.
+- WBCSC official About page distinguishes SET-conducting from selection/recommendation for Assistant Professors, Librarians and Principals. 27th SET Advt. 27/SET is an eligibility-test cycle, not an appointment cycle. Inherited WBP/KP role-note text on F07 edge #50 is unrelated and explicitly disavowed in Session 402 evidence.
+- Six F07 edges (#50–54, #58) received append-only Session 402 annotations. The 59-row crosswalk now has 48 columns; 6 reviewed / 53 explicitly not reverified this session. No canonical IDs, identities, public relations, DB/schema or app code changed.
+- CSV commit: `8477eb8b3711e27191c1819abb7760ff6eb57973`; report: `docs/project-control/session-reports/SESSION-2026-12-09-402-senior-B2G9-1-WBSSC-and-WBCSC-identity-cycle-reconciliation.md`.
+- No tests, Actions, builds, runtime checks, deployment, billing, merge or PR closure. B2G-9.0 qualifications remain active. Next: exact primary-source Upper Primary eligibility-test and remaining municipal relationship triage.
+
 ## Current verified checkpoint — Senior Session 401 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 401 reverified first-party UDMA Order 127(Law), 03-03-2025, confirming WBMSC recruitment framework for ULBs, industrial township authorities, Development Authorities and other UDMA organisations; requisition routes differ by employer type.
