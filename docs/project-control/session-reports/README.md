@@ -1971,3 +1971,17 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md](SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md) | Sole Senior — B2G-9.1 held-row source recovery and owner decision | Recovers primary sources for seven held F07 edges (#1, #15, #17, #19, #21, #41, #50), creates 16-row source-recovery CSV and a bounded owner decision packet. Within the historical 37-gap denominator: 16 cycle-bound, 3 contradicted/no positive role, 6 source-ready awaiting owner decision, 12 evidence-open; #41 is outside denominator. Exact push/PR CI runs 48267265734 / 48267282430 PASS. No held-row canonical changes; B2G-9.1 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 429)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md](SESSION-2026-12-09-429-senior-B2G9-1-held-row-source-recovery-and-owner-decision.md) | Sole Senior — B2G-9.1 held-row source recovery | Recovered first-party source candidates for seven held F07 edges (#1, #15, #17, #19, #21, #41, #50); 16 candidate rows; no canonical changes. Exact PR run 48267282430 SUCCESS at tested source revision 9af5298; 12 historical cycle gaps remain evidence-open, six source-ready held within denominator, three contradicted, and seven PDF bodies/hashes remain open. Additional seven rows require separate owner approval. |
+
+## New report — 2026-12-09 (Session 430)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md](SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md) | Sole Senior — B2G-9.1 exact-head closeout readiness and owner review | Reconciles current branch head 524d310 with successful PR run 48267282430; four commits ahead of tested source revision are docs-only. Confirms 27 cycles/27 role edges/2 aliases, exact legacy parity, 24 held rows excluded, 12 evidence-open cycle gaps, seven PDF body/hash gaps, six semantic warnings and pending owner second review. B2G-9.1 remains IN PROGRESS / NOT SEALED. |
+
