@@ -1,3 +1,16 @@
+## Session 437 — WBMSC source recovery and current B2G-9.1 position (2026-12-09)
+
+- Recovered issuer-authored WBMSC application-portal PDF text for Advertisement 12/2025 (Changrabandha Development Authority; AE Civil, SAE Civil, Draftsman; SAE Civil 200 written + 40 Personality Test) and Advertisement 02/2026 (Computer Assistant under 13 Development Authorities; method/syllabus deferred).
+- The 13 Development Authority names map to 13 existing canonical authority records: 10 exact-name matches and three first-party UDMA spelling variants. No new authority entities or alias records were added.
+- F07 #37 and #57 moved from evidence-open to SOURCE_READY_OWNER_DECISION_REQUIRED for the exact captured cycles. The historical 37-row denominator remains fixed: **16 cycle-bound; 10 evidence-open; 8 source-ready held; 3 contradicted/no-positive-role**. #41 remains an additional source-ready held row outside the denominator.
+- The separate WBMSC 09/2025 NKDA original remains unverified. Raw bytes/SHA/Git blob were not retained for the 12/2025 and 02/2026 portal PDFs. No canonical cycle/post/role changes were applied.
+- Bounded owner decision packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`. D-B2G-032 remains limited to its exact 35 approved rows; the 24 held rows remain excluded. The Session 437 proposal is a separate owner decision.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. Residual 10 evidence-open gaps, 8 held rows, three contradicted rows, PDF byte custody, semantic/source review and external independent senior review remain.
+- B2G-8.3 offline-cache implementation is being resumed on separate PR #29; do not treat it as sealed until its exact CI and remaining acceptance gates are verified.
+- B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; do not start M6.
+
+---
+
 ## Session 429 held-row source recovery — 2026-12-09
 
 - Seven previously held F07 edges now have bounded primary-source candidates: #1 Audit & Accounts, #15 High Court LDA, #17 Group-D, #19 LDC, #21 Stenographer, #41 WBSEDCL JE 2025, #50 WBCSC SET 2024/2025. No canonical rows were added for these held edges.
