@@ -1,3 +1,16 @@
+## Session 420 — notice-vacancy lineage
+
+- Bankura official recruitment category listing (two panel notices): https://bankura.gov.in/notice_category/recruitment/; individual notice pages: https://bankura.gov.in/notice/pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangalam-home-for-boys-bishnupur-bankura/ and https://bankura.gov.in/notice/panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-care-at-district-child-protection-unit-bankura/.
+- Bankura AYUSH cancellation: https://bankura.gov.in/notice/notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-no-5863-dated-03-12-2025/; Bankura Additional Inspector: https://bankura.gov.in/notice/advertisement-for-recruitment-of-additional-inspectorpurely-on-contractual-basis-bcw-td-bankura-district-2026/.
+- Purulia BCW & TD notice: https://purulia.gov.in/notice/notice-inviting-application-for-various-posts-under-backward-classes-welfare-tribal-development-section-office-of-the-district-magistrate-purulia/.
+- Purulia CMOH/Samiti/1039: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia-2/; CMOH/Samiti/990: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/.
+- Exact source snapshot: `public/data/jobs/relations.json` `15126f62c5949d16818bf230d8bd8d9212abd0c1`; `public/data/jobs/notices.json` `406ce92b9b746565e20d445059361c0389318651`.
+- Added `docs/b2g/B2G-9.1_NOTICE_VACANCY_LINEAGE_RECONCILIATION_SESSION420_2026-12-09.csv` (7 rows / 24 columns). All seven notice keys/slugs, vacancy IDs, titles, source URLs, start dates and memo references match exactly. Two Purulia CMOH rows reuse one notice slug but distinct notice_key values correctly disambiguate their source URLs and vacancy IDs.
+- Four classification differences remain: `notices.kind=recruitment` vs `vacancy.kind=application-window` for Additional Inspector, Purulia BCW & TD and both CMOH notices. Keep taxonomy axes distinct pending contract review. Cancellation/panel end dates are not application deadlines.
+- PDF bodies were not independently opened or hashed; official district listing pages were located and the committed CDN URLs/metadata match. No canonical relation mutation; `vacancy_post` remains empty.
+
+---
+
 ## Session 419 — SAE, municipal and legacy relation structural evidence
 
 - UDMA, Government of West Bengal, *Development Authority (Recruitment and Promotion) Rules, 2019*, Kolkata Gazette 02-09-2019: https://udma.wb.gov.in/public/uploads/act_rules_pdf/recruitment_and_promotional_rules_2019.pdf — rules 2(i), 3(1), 3(5)–(6), 12(9)–(11): defines Municipal Service Commission; Development Authority Group A/B/C direct recruitment through MSC; CEO/Executive Officer appointing authority; specifically lists SAE Civil/Electrical/Mechanical. Applies to Development Authorities, not automatically KMC or every ULB. Web evidence: turn439198view0, lines 24–31, 56–81, 233–295.
