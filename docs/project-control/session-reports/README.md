@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 377)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-377-senior-B2G8-5-responsive-status-stack-remediation-and-ci.md](SESSION-2026-12-09-377-senior-B2G8-5-responsive-status-stack-remediation-and-ci.md) | Sole Senior — B2G-8.5 responsive status stack remediation and exact CI | Refactors fixed 8/64/120px status banners into measured ResizeObserver vertical stack, viewport wrapping and install prompt displacement; adds ninth source regression and fixes PR workflow base trigger. Exact Actions run 48231321251 pending at report; manual/device/browser gates remain NOT RUN, 8.5 not sealed. |
+
 ## New report — 2026-12-09 (Session 376)
 
 | Report | Agent / task | Summary |
