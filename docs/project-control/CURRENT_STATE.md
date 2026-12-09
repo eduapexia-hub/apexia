@@ -1,3 +1,11 @@
+## Current verified checkpoint — Senior Session 405 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 405 reverified official PSC Audit & Accounts evidence: open recruitment 2022 Advt. 13/2022 (detailed advertisement and scheme); 2023 Advt. 18/2023 (official 2025 annual calendar); and 2024 Advt. 10/2024 (indicative advertisement dated 07-12-2024).
+- PSC's official departmental-exam index separately lists LDE Advt. 10/2022 and LDE for the 2024 service-year Advt. 01/2025; the latter detailed ad confirms eligibility is restricted to serving Government employees for promotion. Half-yearly professional exams for officers are another separate population. PSC is examination/selection administrator; Finance Department is the named service department in the detailed 2022 ad.
+- F07 edge #1 annotated with four append-only Session 405 columns. CSV: 59 rows / 60 columns; one row annotated, 58 not reverified; zero malformed row widths; exact-cycle-unbound count remains 37. Edge #1 remains unbound; no canonical cycle IDs or graph joins.
+- Session 405 report: `docs/project-control/session-reports/SESSION-2026-12-09-405-senior-B2G9-1-audit-accounts-recruitment-and-promotion-cycle-separation.md`. Crosswalk commit: `f4862a9eee9e20111293be292754dafe1ae04ecf`.
+- No application/DB/schema/canonical changes, tests/Actions/build/runtime checks, deployment, billing, merge or PR closure. Next: recover detailed PSC Forest Service and SAE evidence, then continue remaining F07 and relation inventories.
+
 ## Session 404 extension — Food SI evidence
 
 - Session 404 also reverified PSC's official result/recommendation for Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018, and PSC's 2020-21 annual report entry recording exam date 27-01-2019. Food & Supplies Department is the named department/service context; PSC result/recommendation is evidence of its selection involvement, not employer identity. Original detailed advertisement/rules and appointing authority remain unresolved.
