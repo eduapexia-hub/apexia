@@ -838,3 +838,15 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - Exact Actions run 48265571977 SUCCESS at `ee8a510b514bfc9084beb830d233cfcdc6538038`: focused contract PASS; data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages and 732 sitemap URLs PASS.
 - Session 428 current gap disposition records 16/37 historical exact-cycle gaps with cycle records/roles, 18 still open and three contradicted/no-positive-role dispositions. A later assertion for this 37-row current disposition is committed after the run and requires exact-head CI.
 - Seven original vacancy PDF body/hash checks and independent review remain open; B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+## D-B2G-034 — Owner-approved external-review exception and qualified B2G-9.1 seal (2026-12-10)
+
+- **Approver:** Project owner, explicit current-session approval: “I do approve. Now read everything below and proceed with the milestone.”
+- **Decision:** Accept B2G-9.1 as **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**, using an owner-authorized exception to the external independent senior review gate. The exception is not external review and must not be represented as such. Session 432 owner review input remains the actual recorded owner review.
+- **Basis:** Session 438 exit matrix and exact successful push/PR CI 48378119192 / 48378135847 at `e19c0f777930ad6470105f1122e00e99262147f9`; additive cycle contract, full data-foundation validator (24 checks, six documented warnings), reconciliation integrity and 688-page / 732-sitemap build all pass.
+- **Qualifications:** Seven source notice/PDF body/hash custody gaps; nine evidence-open F07 rows; nine source-ready but held rows; three contradicted/no-positive-role rows; #41 held outside denominator; residual semantic/source warnings; seven review_required cycle-role edges. These remain excluded/unresolved, not waived into verified canonical facts.
+- **Scope:** D-B2G-032 remains exactly 35 approved rows. No approval for PSC #48 rename/cycle, WBMSC #37/#57 or other held candidates. Legacy compatibility remains exact; no vacancy-post edge.
+- **Next:** B2G-9.2 truthfulness audit, sequentially. Do not reopen 9.1 absent a demonstrable regression or separately approved narrow correction. PR #28 stays open/draft/unmerged.
+- **Other boundaries:** B2G-8.3 separate and not sealed; B2G-8.4–8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not eligible; no deployment, DB/secrets/billing or merge.
+- **Affected records:** Session 439 report, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, ACCEPTANCE_GATES, SESSION_LOG and archive README.
