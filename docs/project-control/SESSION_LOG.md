@@ -3357,6 +3357,6 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Admin PIN copy and labels corrected to convenience-only browser-local UI lock; removed unsupported recovery claim. No PIN storage, auth, OwnerGate, RLS or server-side security changes.
 - Added globally visible current-browser push management. Existing unsubscribe Edge Function mode receives endpoint+subscription keys; server registry deletion precedes browser unsubscribe. Re-registration path added. No retention/pruning/account linkage/database/Edge Function changes.
 - Privacy policy corrected to distinguish local study data from limited onboarding profile sync and remove unsupported full-sync/export/delete claims. Missing monitored data-rights channel and complete workflows explicitly disclosed; no such workflow/channel was created.
-- Exact-source meta-check 39/39 PASS (37 source assertions plus two harness/command checks); repository Node script, TypeScript/build, Actions, browser/device/a11y and live DB/RLS/function checks NOT RUN.
+- Exact-source meta-check 41/41 PASS (39 source assertions plus two harness/command checks); repository Node script, TypeScript/build, Actions, browser/device/a11y and live DB/RLS/function checks NOT RUN.
 - No DB/schema/auth/RLS/secrets/production/deployment/billing/merge/close action. B2G-9.3 remains IN PROGRESS / NOT SEALED.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
