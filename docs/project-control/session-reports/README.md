@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 388)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md](SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md) | Sole Senior — B2G-9.0 route and generated Jobs inventory reconciliation | Exact tree: 37 app page entries + one JSON route handler; committed sitemap 732 URLs / 688 Jobs URLs; Jobs search index 662 rows across five kinds, 659 distinct URLs and seven notice fragments. Added 38-row CSV route register. Full dynamic URL, component, storage, consumer and orphan mapping remains open. |
+
+---
+
 ## New report — 2026-12-09 (Session 387)
 
 | Report | Agent / task | Summary |
