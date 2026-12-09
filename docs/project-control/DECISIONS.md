@@ -799,3 +799,13 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Not authorised:** Any of the 24 held rows; unrelated 525-edge semantic proposals; unsupported cycle IDs; vacancy-post joins; DB/schema/auth/RLS/secrets changes; PR merge/closure; production deployment; paid services or billing. B2-F G-11 remains DEFERRED.
 - **Implementation gate:** Before canonical write, publish a complete before/after JSON diff and test plan; preserve source locators and rollback SHA; run exact-head focused contract, full data-foundation, CSV parity, static build and B2G-9.1 assertions. Independent owner review remains a separate final acceptance gate; it does not block non-destructive preparation.
 - **Affected records:** Session 427 report; B2G-9.1 F07 proposal and evidence crosswalk; CURRENT_STATE; WORK_REGISTER; MASTER_ROADMAP; ACCEPTANCE_GATES; session-report index.
+
+
+### D-B2G-032 implementation addendum — Session 428 (2026-12-09)
+
+- Applied the approved additive migration in `public/data/jobs/relations.json`: 27 exam cycle records, 27 cycle-authority edges and two authority-alias crosswalks. Twenty cycle-role edges are verified; seven remain review_required.
+- Preserved the 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values exactly against the Session 425 baseline. Legacy parity is asserted by `scripts/assert-b2g91-reconciliation.mjs` and the full B2G-1 data-foundation validator.
+- No legacy v1 edge deletion/rewrite; no unsupported alias role; no positive DLSA/WBSLSA/WBERC role; no vacancy-post join.
+- Exact Actions run 48265571977 SUCCESS at `ee8a510b514bfc9084beb830d233cfcdc6538038`: focused contract PASS; data foundation 24 checks PASS / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages and 732 sitemap URLs PASS.
+- Session 428 current gap disposition records 16/37 historical exact-cycle gaps with cycle records/roles and 21 still open. A later assertion for this 37-row current disposition is committed after the run and requires exact-head CI.
+- Seven original vacancy PDF body/hash checks and independent review remain open; B2G-9.1 remains IN PROGRESS / NOT SEALED.
