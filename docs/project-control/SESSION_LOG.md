@@ -1,3 +1,13 @@
+## Senior Session 406 — B2G-9.1 Forest Service and SAE identity review (2026-12-09)
+
+- Starting HEAD: `8dfe544feb74ad66c10d56d8b24078cfaaee2df0`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- PSC detailed/indicative Advt. 14/2018, recommendation index and current PSC-hosted personality-test schedule reviewed for WBFS/WBSFS. Combined 2018 exam, two distinct services; PSC conducts/recommends; Forests Department service context.
+- PSC detailed and indicative Advt. 09/2022 plus 2023 postponement and 2024 announcement reviewed. They identify Junior Engineers (Civil/Mechanical/Electrical), not Sub-Assistant Engineer; no SAE match inferred.
+- F07 #11/#48 annotated; 59 rows / 64 columns, 57 not reverified; 37 exact-cycle-unbound unchanged. Crosswalk commit `814cb4a8fddcb97462f3d26aefc5eb114ab809fc`; report `SESSION-2026-12-09-406-senior-B2G9-1-forest-service-and-sae-identity-review.md`.
+- No canonical IDs/relations, app/DB/schema, tests/Actions, deployment, billing or merge. Next: continue remaining F07 source/identity rows, then 380/145 relation reconciliation.
+
+---
+
 ## Senior Session 405 — B2G-9.1 Audit & Accounts recruitment and promotion-cycle separation (2026-12-09)
 
 - Starting HEAD: `cc8b4154670ed2e38592505690d720780959ebfc`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
