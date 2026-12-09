@@ -1,3 +1,9 @@
+## Current checkpoint — Senior Session 420 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 420 reconciled all seven existing notice-vacancy links: each resolves by notice_key and vacancy_slug, with exact title, source URL, start date and memo matches. Two Purulia CMOH records share a notice slug but are safely distinguished by separate notice_key values. Four notice-kind/vacancy-kind taxonomy differences remain open. PDF bodies and hashes were not independently verified; no canonical relation or vacancy-post changes. B2G-9.0 D-B2G-031 remains untouched; B2-F G-11 deferred; M5 not accepted; M6 ineligible.
+
+---
+
 ## Current checkpoint — Senior Session 419 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 OPEN/DRAFT/UNMERGED. Session 419 added a 525-row structural inventory of the 380 authority-post and 145 exam-post legacy relations: all endpoints resolve and all pairs are unique on the exact reviewed snapshot, but semantic/cycle scope remains unreviewed. F07 #37 has official Development Authority statutory-route support for WBMSC SAE recruitment; the MKDA Advt. 17/2025 copy remains secondary-hosted. F07 #48 remains unresolved; PSC JE Advt. 09/2022 is not SAE. The F07 crosswalk is 59 rows / 116 columns; #37/#48 annotated, 57 not reverified, and 37 exact-cycle/notice-unbound remain. No canonical/app/DB changes or tests/Actions/build/runtime were performed. B2G-9.0 qualified owner seal D-B2G-031 unchanged; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
