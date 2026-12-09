@@ -2743,3 +2743,12 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F07 ledger: 59 rows / 84 columns. Session 411 annotated four edges; 55 rows not reverified in this session. No canonical cycle or relationship IDs changed. Exact-cycle-unbound dispositions remain unchanged.
 - Next: continue F07 edge review (municipal, police, HRB, primary TET, power-sector, SAE/MVI and other unresolved edges); then reconcile 380 authority-post and 145 exam-post relations, notice-vacancy lineage and deterministic integrity checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
+
+
+## Current verified checkpoint — Senior Session 412 (2026-12-09)
+
+- **B2G-9.1 remains IN PROGRESS / NOT ACCEPTED** on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 OPEN / DRAFT / UNMERGED.
+- Session 412 annotated F07 edge #38 (MVI → PSC). PSC notices distinguish MVI (Non-Technical) Advt 21/2018 and 32/2019, MVI (Non-Technical) 17/2024, and MVI (Technical) 18/2024. Later court-compliance recommendations for 21/2018 remain downstream lifecycle events, not new cycles. PSC conducts selection; Transport Department is the named department. No canonical cycle ID created.
+- F07 ledger: 59 rows / 88 columns; Session 412 annotated #38 only. Sessions 409, 410, 411 annotated #15–22, #27, #1/#3/#28/#55 respectively. Existing cycle-unbound states remain unchanged.
+- Continue F07 board/municipal/police/Primary TET/power-sector/SAE and other unresolved rows; then 380 authority-post and 145 exam-post relation inventories, notice-vacancy lineage and deterministic exit checks. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
