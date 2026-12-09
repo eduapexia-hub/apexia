@@ -1,3 +1,13 @@
+## Current project checkpoint — Senior Session 448 (2026-12-10)
+
+- **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 448 prepared a documentation-only push-retention and operational data-rights workflow proposal after rechecking PR #30 source and Contact route. No retention period or contact address invented; no data/production mutation. See `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md` and Session 448 report.
+- **PR #30:** OPEN / DRAFT / UNMERGED at `58b061bf34a73c2030801bb02c755a6bf44b24a9` at bootstrap; exact-head Actions run/status queries returned zero records, not passes.
+- **B2G-8:** PR #29 remains a separate open workstream; B2G-8.3 remains NOT SEALED; 8.4–8.6 remain owner-sealed with qualifications.
+- **B2-F G-11:** DEFERRED. **M5:** NOT ACCEPTED. **M6:** CLOSED / NOT ELIGIBLE.
+- No application/SQL/DB/schema/auth/RLS/Edge Function/production/Actions/deployment/billing/merge changes in Session 448.
+
+---
+
 ## Current project checkpoint — Senior Session 445 (2026-12-10)
 
 - **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 445 mapped account/local data, IPAPI location, Admin PIN, push subscription lifecycle and policy export/delete claims. See `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md` and [Session 445 report](session-reports/SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md).
