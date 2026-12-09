@@ -1,7 +1,7 @@
 ## Senior Session 433 — KPS clarification and lineage-validator repair (2026-12-09)
 
 - Starting branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, starting SHA `7006b3a68e0a116a63344a2907b0dbd59a77873f`; implementation candidate `ab880bb35e514f372343d69b55ac7d10dc21032e`.
-- Owner clarified repository KPS = Krishi Prayukti Sahayak, distinct from WBPRB KPS. The WBPRB note does not apply to this row; existing WBSSC-conducted / WBPSC-finalized evidence remains. KPS subject/scheme gap remains separate.
+- Owner clarified repository KPS = Krishi Prayukti Sahayak, distinct from WBPRB KPS. The WBPRB note does not apply to this row; existing WBSSC-conducted / WBPSC-finalized evidence remains. KPS subject/scheme gap remains separate. F07 proposal rows #30/#31 remain held pending a canonical historical WBSSC entity and separate owner approval for successor/alias changes.
 - Repaired `scripts/assert-b2g91-reconciliation.mjs` for the Session 432 42-column notice-lineage extension. It validates all appended PDF custody fields, seven SHA-256 hashes, seven Git blob hashes, three filename mismatches, one Purulia Memo 3158 body/listing date contradiction and two panel memo captures.
 - Exact push run 48351230910 and PR run 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; focused cycle contract PASS; B2G-1 validator 24 checks / 6 warnings / 0 failures; B2G-9.1 integrity PASS; Jobs build 688 pages / 732 sitemap URLs PASS.
 - No canonical data, database/schema/auth/RLS/secrets, deployment, billing or merge changes. PR #28 remains OPEN/DRAFT/UNMERGED; B2G-9.1 remains IN PROGRESS / NOT SEALED.
