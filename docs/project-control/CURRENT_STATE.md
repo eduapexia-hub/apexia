@@ -1,3 +1,14 @@
+## Senior Session 388 — B2G-9.0 route and Jobs inventory checkpoint (2026-12-09)
+
+- Exact tree: 37 app page entry files + one `route.ts` endpoint. Committed `public/sitemap.xml`: 732 URLs, including 688 Jobs URLs. `public/jobs/search.json`: 662 rows (268 authority, 35 exam, 348 post, 4 register, 7 notice), 659 distinct URL strings, seven notice fragments; three repeated URL occurrences require adjudication.
+- Added `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv` (38 source-entry rows). It is an initial source register, not complete surface/consumer acceptance.
+- M4 legacy route classification (133 pre-policy app entries; 44 include / 89 exclude) is explicitly source-level with rendered build not obtained; retain as historical evidence, not current runtime proof. D6 maps seven notice fragments to seven vacancy detail routes.
+- Remaining: concrete dynamic URL/sitemap reconciliation; all search-row target/duplicate audit; generated Jobs orphan/discovery mapping; shared component and storage/persistence consumers; source/freshness and syllabus/learning crosswalk; test owners and orphan list.
+- B2G-9.0 remains IN PROGRESS / INVENTORY PARTIAL; B2G-9.1 gated. No app/data/generated/runtime changes.
+- Report: session-reports/SESSION-2026-12-09-388-senior-B2G9-0-route-and-generated-jobs-inventory-reconciliation.md.
+
+---
+
 ## Senior Session 387 — B2G-9.0 product surface inventory (2026-12-09)
 
 - B2G-8.6 remains SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-030. B2G-9.0 START AUTHORIZED.
