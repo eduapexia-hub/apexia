@@ -1,3 +1,16 @@
+## Senior Session 418 — B2G-9.1 Primary TET cycle and domain identity boundary (2026-12-09)
+
+- Starting PR HEAD after Session 417: b019d9014c6880a1550af85a8bfb5da68c8bd53a; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reverified WBBPE issuer notification 1945/WBBPE/2023: Board conducts Primary TET-2023 under statutory powers; its 04-12-2023 rescheduling notice sets 24-12-2023. WBBPE official event page confirms TET-2022 held 11-12-2022 and result/certificate lifecycle.
+- TET is an eligibility test, not a teacher appointment/recommendation; issuer notice explicitly says passing TET confers no enforceable appointment right. Keep TET-2022, TET-2023 and Primary Teacher Recruitment cycles distinct.
+- WBBPE official current site and issuer notices identify `wbbprimaryeducation.org` as Board website/portal; current official government site links Board/Institute login there. The distinct `wbbeprimary.org` site displays Board-labelled content, but first-party ownership/migration/redirect/equivalence evidence was not found. Do not merge.
+- F07 #47 WBBPE exam-conducting role confirmed for TET-2022/2023, cycle/test-type bounded. #46 alternate domain identity remains unresolved. No canonical cycle IDs, alias identities or graph changes.
+- Ledger: 59 rows / 112 columns; Session 418 appended four columns; only #46/#47 annotated; 57 not reverified this session. Ledger commit c9a147b720e4103d5335890e1b25024c3c9d9f8a.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-418-senior-B2G9-1-primary-TET-cycle-and-domain-identity-boundary.md`; report commit 01becc0f308e23e88ba06bfdb8a4e2fca4c8f4ab.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 417 — B2G-9.1 Power utility, regulator and employer boundaries (2026-12-09)
 
 - Starting PR HEAD after Session 416: c8c6991d44da100f577c313ca9c427f6e432c851; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
