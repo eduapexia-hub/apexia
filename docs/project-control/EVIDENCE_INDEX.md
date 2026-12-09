@@ -2618,5 +2618,5 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Admin PIN UI now states convenience-only/local-browser status; no auth/RLS mechanism changed.
 - PushSetup exposes current-browser manage/remove/re-register control. Existing endpoint+key-verified unsubscribe API called before browser subscription unsubscribe; no retention/account-wide cleanup.
 - Privacy policy corrected for local-only study activity, limited onboarding profile sync, disabled push delivery and absent complete export/delete/data-rights workflows.
-- Exact-source meta-check 39/39 PASS (37 guard assertions + two harness/command checks); repository Node/TS/build/Actions/browser/device/live DB/RLS/function validation NOT RUN.
-- Key source blobs: PushSetup `e0ccc2af33972e77f0258846ec345496efb2d3cf`; Admin `e4d1e8fd4cb350e9de317f978e8dcda428fc9f63`; privacy policy `86e9da8d4296a97354b81a1d984de9643e2221cc`; guard `56efbf9724b1b26bb81bf8b48ec4bdd4e43a4364`.
+- Exact-source meta-check 41/41 PASS (39 guard assertions + two harness/command checks); repository Node/TS/build/Actions/browser/device/live DB/RLS/function validation NOT RUN.
+- Key source blobs: PushSetup `156f3a7299ea11ab9b41df9c9da49143831f5c21`; Admin `e4d1e8fd4cb350e9de317f978e8dcda428fc9f63`; privacy policy `86e9da8d4296a97354b81a1d984de9643e2221cc`; guard `ecee1592eca9062c6e7700595f16aba6191ee3e2`.
