@@ -1,3 +1,17 @@
+## Senior Session 433 — B2G-9.1 acceptance gate update (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| KPS acronym identity | RESOLVED — OWNER CLARIFICATION | Owner confirms repository `kps` is Krishi Prayukti Sahayak, distinct from WBPRB KPS. Existing WBSSC-conducted / WBPSC-finalized evidence remains applicable; WBPRB does not apply. Detailed scheme/subject reconciliation remains open. |
+| Notice-lineage validator | PASS — EXACT PUSH AND PR | Runs 48351230910 and 48351249358 SUCCESS at `ab880bb35e514f372343d69b55ac7d10dc21032e`; 42-column / 7-row lineage, PDF custody hashes and explicit discrepancy dispositions validated. |
+| B2G-1 data-foundation validator | PASS WITH WARNINGS | 24 checks passed, six documented warnings, zero failures. |
+| Jobs static build | PASS | 688 pages and 732 sitemap URLs. |
+| Notice body-to-row mapping | PARTIAL — OPEN | Three filename/body mismatches; House Father body evidence absent; Purulia Memo 3158 date/application/publication fields remain distinct and documented. |
+| Historical 37-edge disposition | PARTIAL — OPEN | 16 cycle-bound, 3 contradicted, 6 source-ready held and 12 evidence-open; #41 is source-ready outside the denominator. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | KPS acronym conflict is resolved, but remaining source/cycle/notice/semantic gaps and external independent review remain open. |
+
+---
+
 ## Senior Session 432 — B2G-9.1 acceptance gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
