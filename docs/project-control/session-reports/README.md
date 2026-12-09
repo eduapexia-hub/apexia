@@ -1979,3 +1979,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md](SESSION-2026-12-09-430-senior-B2G9-1-exact-head-closeout-readiness-and-owner-review.md) | Sole Senior — B2G-9.1 exact-head closeout readiness and owner review | Reconciles current branch head 524d310 with successful PR run 48267282430; four commits ahead of tested source revision are docs-only. Confirms 27 cycles/27 role edges/2 aliases, exact legacy parity, 24 held rows excluded, 12 evidence-open cycle gaps, seven PDF body/hash gaps, six semantic warnings and pending owner second review. B2G-9.1 remains IN PROGRESS / NOT SEALED. |
 
+
+
+## New report — 2026-12-09 (Session 431)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md](SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md) | Sole Senior — B2G-9.1 latest branch and owner-decision handover | Reconciles latest branch head against tested source revision; confirms documentation-only descendants, exact successful push/PR CI, 27 cycles/27 roles/2 aliases, exact legacy parity, 16 cycle-bound / 3 contradicted / 6 source-ready held / 12 evidence-open, plus #41 outside denominator. Seven held rows and independent review remain pending; B2G-9.1 not sealed. |
