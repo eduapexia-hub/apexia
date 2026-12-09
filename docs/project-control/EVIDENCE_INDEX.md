@@ -1,3 +1,15 @@
+## Session 417 — Power utility, regulator and employer boundaries
+
+- Department of Power: https://power.wb.gov.in/ — describes WBERC as State Regulatory Commission, WBSETCL as transmission company, WBSEDCL as distribution company and WBPDCL as generation entity. Web evidence: turn586091search3.
+- WBERC careers archive: https://wberc.gov.in/archive-careers — regulator career archive includes consultant, regulatory affairs and project engineer engagements. Web evidence: turn290586view1, lines 20–21 and 90–111.
+- WBSETCL career index: https://www.wbsetcl.in/career.php — company identity and Employment Notification REC/2026/04. Web evidence: turn290586view2, lines 17–20 and 73–80.
+- WBSETCL REC/2026/04: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf — direct recruitment for WBSETCL's offices; JE Electrical Gr-II and Office Executive. Web evidence: turn290586view3, lines 0–34, 55–61, 71–76.
+- WBSEDCL Office Executive MPP/2017/04: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Office_Executive.pdf — issuer circular dated 02-05-2017, advertisement 21-04-2017, 247 posts. Web evidence: turn290586view5, lines 0–10 and 21–26.
+- WBSEDCL career index: https://portal.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html — includes MPP/2018/05(ii) and MPP/2017/04 OE lifecycle. Web evidence: turn586091search5 and turn212619search7.
+- WBSEDCL JE Electrical MPP/2025/04: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notice%20-%20Revised%20Distribution%20of%20Vacancy_02_12.pdf — issuer notice 01-12-2026; JE Gr-II under notification 24-11-2025; revised vacancy total 401. Web evidence: turn290586view4, lines 0–10, 26–37.
+- F07 #40/#42 contradicted for reviewed utility recruitment cycles; #43 bounded to WBSEDCL OE cycle(s). No canonical replacement relation or cycle IDs. 59 rows / 108 columns; 37 exact-cycle/notice-unbound remain.
+- Report: [Session 417](session-reports/SESSION-2026-12-09-417-senior-B2G9-1-power-utility-regulator-and-employer-boundaries.md).
+
 ## Session 416 — Municipal FSO, Mazdoor and SAE employer scope
 
 - UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — WBMSC conducts recruitment for ULB/Development Authority establishments; requisition paths differ by employer type. Web evidence: turn453645view3, lines 8–19 and 28–36.
