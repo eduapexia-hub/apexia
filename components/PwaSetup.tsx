@@ -8,6 +8,7 @@ export default function PwaSetup() {
   const [deferred, setDeferred] = useState<any>(null);
   const [dismissed, setDismissed] = useState(false);
   const [offline, setOffline] = useState(false);
+  const [offlineContentStatus, setOfflineContentStatus] = useState<{ state: string; checkedAt: number; kind: string } | null>(null);
   const [updateReady, setUpdateReady] = useState(false);
   const [updateActive, setUpdateActive] = useState(false);
   const [updateFailed, setUpdateFailed] = useState(false);
@@ -25,8 +26,14 @@ export default function PwaSetup() {
     let registration: ServiceWorkerRegistration | null = null;
     let installing: ServiceWorker | null = null;
     const onPrompt = (e: any) => { e.preventDefault(); setDeferred(e); setInstallError(false); };
-    const onOnline = () => setOffline(false);
+    const onOnline = () => { setOffline(false); setOfflineContentStatus(null); };
     const onOffline = () => setOffline(true);
+    const onWorkerMessage = (event: MessageEvent) => {
+      const data = event.data;
+      if (data?.type === "APEXIA_OFFLINE_CONTENT" && Number.isFinite(data.checkedAt)) {
+        setOfflineContentStatus({ state: String(data.state || "saved"), checkedAt: Number(data.checkedAt), kind: String(data.kind || "public content") });
+      }
+    };
     const onControllerChange = () => { setUpdateReady(false); setUpdateFailed(false); setUpdateActive(true); };
     const onInstallingState = () => {
       if (installing?.state === "installed" && navigator.serviceWorker.controller) setUpdateReady(true);
@@ -45,6 +52,7 @@ export default function PwaSetup() {
     try { setDismissed(localStorage.getItem("apexia-pwa-dismiss") === "1"); } catch {}
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
+      navigator.serviceWorker.addEventListener("message", onWorkerMessage);
       navigator.serviceWorker.register("/sw.js").then((reg) => {
         if (!active) return;
         registration = reg;
@@ -64,7 +72,10 @@ export default function PwaSetup() {
       window.removeEventListener("beforeinstallprompt", onPrompt);
       window.removeEventListener("online", onOnline);
       window.removeEventListener("offline", onOffline);
-      if ("serviceWorker" in navigator) navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
+        navigator.serviceWorker.removeEventListener("message", onWorkerMessage);
+      }
       registration?.removeEventListener("updatefound", onUpdateFound);
       installing?.removeEventListener("statechange", onInstallingState);
       if (registrationRef.current === registration) registrationRef.current = null;
@@ -130,7 +141,12 @@ export default function PwaSetup() {
       {hasStatusNotice && <div ref={statusStackRef} style={{ position: "fixed", top: "max(8px, env(safe-area-inset-top, 0px))", left: 0, right: 0, zIndex: 9999, display: "flex", flexDirection: "column", alignItems: "center", gap: 8, padding: "0 8px", boxSizing: "border-box", pointerEvents: "none" }}>
       {offline && (
         <div role="status" aria-live="polite" aria-atomic="true" style={{ pointerEvents: "auto", background: "linear-gradient(135deg,#FFF3C4,#FFD54F)", color: "#7A4d00", border: "2px solid #E8A100", borderRadius: 16, padding: "8px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.35)", width: "max-content", maxWidth: "100%", boxSizing: "border-box", whiteSpace: "normal", overflowWrap: "anywhere", textAlign: "center" }}>
-          📴 Your browser reports that you’re offline. Live requests may fail; no offline content is guaranteed.
+          📴 You’re offline. Saved public pages, lessons and seed mocks may be available on this device; live services and unsaved content need a connection.
+        </div>
+      )}
+      {offline && offlineContentStatus && (
+        <div role="status" aria-live="polite" aria-atomic="true" style={{ pointerEvents: "auto", background: "#FFFDF5", color: "#6D4C00", border: "1px solid #B28700", borderRadius: 12, padding: "7px 12px", fontSize: 12, fontWeight: 700, width: "max-content", maxWidth: "100%", boxSizing: "border-box", textAlign: "center" }}>
+          {offlineContentStatus.state === "stale" ? "Stale saved content" : "Saved public content"} · Last checked {new Date(offlineContentStatus.checkedAt).toLocaleDateString()}
         </div>
       )}
       {registrationError && (
