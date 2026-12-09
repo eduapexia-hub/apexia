@@ -2601,3 +2601,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Current 37-edge gap disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION428_2026-12-09.csv`.
 - Exact PR workflow run 48267282430 SUCCESS at tested source revision 9af5298033739fd747d5eaca9ea9bc96f89e4732; PR #28 remains open/draft/unmerged. Later branch commits are documentation-only.
 - Additional held-row approval remains pending; no canonical data changes were made for the seven source-recovered held edges.
+
+
+
+## B2G-9.3 Session 446 — location minimization
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md`.
+- Onboarding IPAPI request and `signup_city` / `signup_region` profile writes removed; optional user-selected district retained. Exact-branch source meta-check 20/20 PASS; three location assertions added to the registered truthfulness guard.
+- Source blobs: onboarding `6a1b7581425e84aa8f7ad9399567b4a7b53d79f8`; guard `3294ddde16fece9d7aec5321b83e1d7fff7fa227`; package `e8ef1a879cced3340cc4f6c181d51e150ede008b`.
+- No historical DB values/columns deleted or inspected; no schema/auth/RLS/production changes. Repository Node/TS/build/Actions/browser/device/live checks NOT RUN.
