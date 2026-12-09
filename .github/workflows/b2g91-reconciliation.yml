@@ -24,6 +24,7 @@ on:
       - "public/data/jobs/relations.json"
       - "public/data/jobs/notices.json"
       - "docs/b2g/B2G-9.1_*.csv"
+      - "docs/project-control/**"
       - "scripts/assert-b2g91-reconciliation.mjs"
       - ".github/workflows/b2g91-reconciliation.yml"
 
