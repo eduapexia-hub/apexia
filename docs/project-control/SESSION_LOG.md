@@ -1,3 +1,13 @@
+## Senior Session 445 — B2G-9.3 account-data and push-lifecycle inventory (2026-12-10)
+
+- Starting branch `senior/b2g92-truthfulness-audit-2026-12-10`, exact head `1eb2493c2daff3c2dfe4e77e88d78d91c3dec3a5`; PR #30 OPEN/DRAFT/UNMERGED.
+- Read-only inventory covers `lib/student.ts`, `lib/learnProgress.ts`, login/onboarding/dashboard/privacy/admin/OwnerGate/PushSetup, push Edge Function, Supabase schema and onboarding/push/student SQL.
+- Found local-only study/profile stores vs limited onboarding profile upsert; IPAPI city/region collection without visible choice; PIN is a local UI lock; unsubscribe exists server-side but not in UI; privacy policy export/delete/sync claims unsupported by inspected routes/source.
+- Added detailed inventory and owner-safe decision packet; updated control centre. No app/DB/auth/RLS/secret/production/Actions/deployment/merge changes; no tests/runtime run.
+- Next: owner disposition for IP location and PIN; complete contact/data-rights route audit; implement only bounded approved copy/UX changes; exact-candidate tests and manual accessibility/responsive validation.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md`.
+
+---
 ## Senior Session 444 — B2G-9.3 push-delivery truthfulness remediation (2026-12-10)
 
 - Continued from Session 443. Reconfirmed concrete F9.3-005 mismatch between PushSetup alert promises and disabled Edge Function delivery; narrow B2G-9.2 reopen is within Session 443's recorded qualification.
