@@ -1,3 +1,19 @@
+## Senior Session 379 — B2G-8.5 viewport/safe-area layout and exact CI (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Install prompt viewport width/wrapping | PASS — SOURCE CONTRACT | Existing assertions retain bounded width, wrapping and overflow-wrap. |
+| Install prompt below measured status notices | PASS — SOURCE CONTRACT | Dynamic top offset uses measured notice-stack height. |
+| Install prompt remaining height with notices | PASS — SOURCE CONTRACT | max-height subtracts measured stack height, top safe area, bottom safe area and reserved spacing; internal vertical overflow retained. |
+| Install prompt height without notices | PASS — SOURCE CONTRACT | Fallback max-height reserves bottom safe-area inset and viewport spacing. |
+| Focused B2G-8.5 / inherited B2G-8.4 source suites | PASS — EXACT CANDIDATE CHECKPOINT | Actions run 48232456888 at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; source suite, network UX and AdminEditors steps PASS. |
+| TypeScript | PASS — EXACT CANDIDATE CHECKPOINT | Same run, TypeScript step PASS. |
+| Production build/repository assertions | PENDING AT CHECKPOINT | Await terminal result of run 48232456888; do not claim overall CI PASS yet. |
+| Rendered Android/browser installability/accessibility | NOT RUN | No device/browser runtime evidence; source checks are not rendered or assistive-technology proof. |
+| Offline/API/storage/service-worker/push/no-JS manual matrix | NOT RUN | Must be executed or remain explicitly qualified before seal. |
+
+**Overall B2G-8.5: IN PROGRESS / NOT SEALED.** PR #25 remains OPEN / DRAFT / UNMERGED. B2G-8.4 qualified seal preserved; B2-F G-11 DEFERRED; B2G-8 overall NOT SEALED; M5 NOT ACCEPTED; M6 ineligible. See Session 379 report.
+
 ## Senior Session 367 — B2G-8.4 TestsEditor attached-question lifecycle
 
 | Gate | Status | Evidence / qualification |
