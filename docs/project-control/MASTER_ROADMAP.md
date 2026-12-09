@@ -1,3 +1,9 @@
+## Current execution checkpoint — Senior Session 396 (2026-12-09)
+
+- Reverified PSC Important Announcement 122/2024: official migration to psc.wb.gov.in and retirement of wbpsc.gov.in. Twelve legacy alias rows (#2, #4, #8, #10, #12, #26, #29, #31, #33, #39, #49, #56) now carry first-party alias evidence; no per-cycle role is inferred.
+- Reverified official P&RD Order 5198 (28-08-2023): district-level selection committees are the recruitment framework for Panchayat bodies, with separate GTA hill-area committee composition. Edges #13–14 remain contradiction-only pending official 2024 6,652-post notification and district/cycle evidence.
+- Session 396 report and append-only CSV annotations added. B2G-9.1 remains IN PROGRESS; no canonical mutation.
+
 ## Current execution checkpoint — Senior Session 395 (2026-12-09)
 
 - B2G-9.1 court-family evidence triage reverified official High Court Notification 6785-RG (01-08-2024) and Bankura Employment Notification 01-2024 (22-05-2024).
