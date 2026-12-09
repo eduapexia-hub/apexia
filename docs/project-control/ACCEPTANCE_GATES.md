@@ -1,3 +1,21 @@
+## Senior Session 383 — B2G-8.6 route/policy checkpoint (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Exact-SHA workflow | IN PROGRESS | Run 48234137643; steps 1–8 PASS, static audit step 9 IN_PROGRESS, regressions 10–13 PENDING. |
+| Static artifact metrics | PENDING | No terminal output, counts, compression totals or missing-reference result. |
+| Source route denominator | PASS WITH QUALIFICATIONS | 37/37 source entry files enumerated in Sessions 344/355; not a fresh tree enumeration in this session. |
+| Generated export denominator | OPEN | Existing check validates 13 named paths; no complete expected-vs-generated HTML route reconciliation. |
+| Freshness/privacy source contract | PASS — CONTRACT / SOURCE REVIEW | Approved 8.1 contract re-read; network-required default, no personal/account/admin/mutation/Supabase content caching; checkedAt distinct from publishedAt. |
+| Offline asset cache completeness | NOT APPLICABLE — CURRENT WORKER NETWORK-ONLY | No Cache Storage content reads/writes or offline payload cache; do not mark as implemented/pass. |
+| No-JS browser execution | NOT RUN | Static HTML/source review is not no-JS runtime proof. |
+| Fresh browser performance / CWV / HTTP waterfall | NOT RUN | Historical baselines 2026-11-20; assert-perf uses committed metrics. |
+| B2G-8.5 manual qualifications | NOT RUN — CARRIED | Android/browser, rendered accessibility/zoom, keyboard/screen reader, offline/retry, storage, worker lifecycle, push/deep-link and no-JS checks remain outstanding. |
+
+**B2G-8.6 remains IN PROGRESS / NOT SEALED.** PR #26 remains OPEN/DRAFT/UNMERGED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 382 — B2G-8.6 exact-run checkpoint (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
