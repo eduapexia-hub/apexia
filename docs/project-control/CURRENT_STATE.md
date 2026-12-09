@@ -2969,3 +2969,13 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - Seven original vacancy PDF bodies/hashes remain unverified; independent owner review not yet performed; semantic triage remains partially unresolved despite 147/147 LOW and 95/95 lexical-only review coverage.
 - Session 428 report: `docs/project-control/session-reports/SESSION-2026-12-09-428-senior-B2G9-1-additive-cycle-authority-migration-and-ci.md`.
 - PR #28 remains OPEN / DRAFT / UNMERGED. B2G-9.1 remains IN PROGRESS / NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-9.2 unreleased.
+
+
+## Current verified checkpoint — Senior Session 428 exact-head closeout (2026-12-09)
+
+- Latest PR #28 head at validation: `53f0c0e55ee65dd5e005cedff795602a63a2859e`; GitHub Actions run **48266148423 SUCCESS**.
+- Exact-head gates: focused B2G-1 cycle-authority contract PASS; B2G-1 data foundation **24 checks PASS / 6 warnings / 0 failures**; B2G-9.1 source snapshot, legacy parity, approved manifest and current 37-edge gap disposition PASS; Jobs static build **688 pages / 732 sitemap URLs PASS**.
+- Current F07 gap assertion passes: 16/37 historical exact-cycle gaps have cycle records/role edges; 21/37 remain open. No denominator relaxation.
+- Canonical additive migration remains 27 cycles / 27 role edges / 2 aliases; 20 verified / 7 review_required. All 59 legacy exam_authority edges and 35 exams.authority_slugs values remain exact against baseline; vacancy_post=0.
+- Earlier run 48265923699 failed on a validator declaration-order ReferenceError; fixed without changing expected data/counts. Exact-head run 48266148423 confirms the corrected validator passes.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED: 21 cycle gaps, seven original vacancy PDF bodies/hashes, residual semantic review and independent owner review remain open.
