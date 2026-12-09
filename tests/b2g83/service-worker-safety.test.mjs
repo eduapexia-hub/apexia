@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import vm from "node:vm";
+import { TextEncoder, TextDecoder } from "node:util";
 
 const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
 const workerUrl = new URL("../../public/sw.js", import.meta.url);
@@ -49,7 +50,7 @@ async function loadWorker({ deleteFailure = null } = {}) {
       throw new Error("Cache reads must remain disabled");
     },
   };
-  vm.runInNewContext(source, { self, caches, console });
+  vm.runInNewContext(source, { self, caches, TextEncoder, TextDecoder, console });
   return { source, listeners, deletedCaches, notifications, openedWindows };
 }
 
