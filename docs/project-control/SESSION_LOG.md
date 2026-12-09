@@ -2803,3 +2803,11 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - Qualifications retained: no per-path Next export artifact; no 9.0 tests; no browser/HTTP/device/accessibility/privacy/security runtime checks; TestPlayer autosave copy; onboarding IP lookup; admin PIN boundary; push lifecycle; independent review unavailable.
 - B2G-9.0 SEALED WITH QUALIFICATIONS — OWNER ACCEPTED. B2G-9.1 released as next sequential workstream. No application/data/DB/auth/RLS/secrets/Actions/deployment/billing/merge action.
 - See `session-reports/SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md`.
+
+## Senior Session 393 — B2G-9.1 identity/cycle/route/relation reconciliation kickoff (2026-12-09)
+
+- Released B2G-9.1 after owner-qualified B2G-9.0 seal D-B2G-031. Created isolated branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09` from PR #27's final documentation/control SHA `0529297383bcdf57df3cb69b9b611064ce6ae9f7`; opened draft stacked PR #28 targeting PR #27 branch.
+- Recovered B2G-7-to-B2G-9 blueprint, owner-approved B2G-7.3 identity/provenance contract, F07 59-edge ledger and B2G-7.0 denominator diagnostic.
+- Verified public exports: authorities 268/268 unique slugs; exams 35/35; posts 348/348. relations.json arrays: authority_post 380; exam_post 145; exam_authority 59; register_member 70; vacancy 7; notices 7; notice_vacancy 7; authority_contact 268; research_added_evidence 14; exam_cycles 0; exam_cycle_authority 0; vacancy_post 0.
+- Added `docs/b2g/B2G-9.1_RELATION_POPULATION_BASELINE_SESSION393_2026-12-09.csv` and Session 393 kickoff report.
+- No canonical mutation, test/Actions execution, database operation, external runtime check, deployment, billing or merge. Next: row-level 59-edge exam-authority reconciliation using F07 ledger and primary-source cycle evidence; no inferred joins or identity merges.
