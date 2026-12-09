@@ -1,3 +1,15 @@
+## Session 381 — B2G-8.6 initial exact-build evidence (2026-12-09)
+
+- **Base:** 8.5 branch head `badd9691833b36ccfe4c27ba1604201e906150b7`; isolated branch `senior/b2g86-performance-regression-2026-12-09`; draft PR #26.
+- **Candidate:** `517d005d00f5dacc8e47de481e8becddf1b9fe97`.
+- **Actions:** [Run 48234137643](https://github.com/eduapexia-hub/apexia/actions/runs/48234137643), exact candidate; at checkpoint locked install PASS and TypeScript running; final result pending.
+- **New checks:** `scripts/b2g86-static-artifact-audit.mjs` / `npm run audit:b2g86-static`; `.github/workflows/b2g86-performance.yml`; fail-closed legacy-cache deletion rejection test in `tests/b2g83/service-worker-safety.test.mjs`.
+- **Current worker:** `public/sw.js` blob `f3884875244cd4ba56a4869c7f59fe63d2e0bab3`, no fetch handler or Cache Storage content reads/writes; exact legacy namespace cleanup only. Manifest blob `9a63db483080c9d694cb0fab09864cd8628d803f`.
+- **Perf evidence limitation:** `docs/PERF_BASELINE.json` measured 2026-11-20; `docs/m2b/PERF_M2B_LOCAL.json` measured 2026-11-20. Existing assert-perf consumes committed metrics and supplies empty third-party route lists; it is not a fresh browser/network capture.
+- **Historical resource inventory:** Session 348 records 762 public files / 22,218,709 Git blob bytes; these are not HTTP transfer or device-budget measurements. No cache paths admitted.
+
+---
+
 ## Session 380 — B2G-8.5 qualified seal evidence (2026-12-09)
 
 - **Exact source/test candidate:** `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
