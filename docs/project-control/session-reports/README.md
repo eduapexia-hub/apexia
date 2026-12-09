@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 433)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-433-senior-B2G9-1-KPS-clarification-and-lineage-validator-repair.md](SESSION-2026-12-09-433-senior-B2G9-1-KPS-clarification-and-lineage-validator-repair.md) | Sole Senior — B2G-9.1 KPS clarification and notice-lineage validator repair | Owner clarified repository KPS is Krishi Prayukti Sahayak, distinct from WBPRB KPS. Repaired the 42-column PDF-lineage validator to preserve explicit memo discrepancies/captures; exact push 48351230910 and PR 48351249358 PASS, B2G-1 24 checks/6 warnings, Jobs build 688 pages/732 URLs. No canonical changes; B2G-9.1 remains open. |
+
+---
+
 ## Session 425 — 2026-12-09
 
 | Report | Agent / task | Summary |
