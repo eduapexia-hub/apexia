@@ -1675,3 +1675,7 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 ## New report — 2026-12-09 (Session 383)
 
 | [SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md](SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md) | Sole Senior — B2G-8.6 route denominator, freshness/privacy and offline/cache boundary review | Reconciles 37 source route entries vs 13 named export smoke paths; records exact CI still running at static audit step 9, 8.1 freshness/privacy policy, current network-only worker and NOT RUN no-JS/browser/performance evidence. No app/workflow changes or acceptance. |
+
+## New report — 2026-12-09 (Session 384)
+
+| [SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md](SESSION-2026-12-09-384-senior-B2G8-6-audit-correction-and-exact-ci-replacement.md) | Sole Senior — B2G-8.6 static artifact audit correction and exact-CI replacement | Memoizes shared assets, corrects inline-JS accounting, fixes Brotli quality at 5, adds audit fixture tests and complete generated-HTML inventory; records prior cancelled runs and current exact run 48237067468 still in progress. |
