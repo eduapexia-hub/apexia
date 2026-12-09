@@ -1,3 +1,10 @@
+## Current verified checkpoint — Senior Session 399 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 399 reverified WBBPE's 2025 official website migration notice and Primary TET notice index, plus current WBHRB identity/mandate/archive through first-party search-indexed pages.
+- WBBPE's migration notice names wbbpe.org and wbbprimaryeducation.org as old official sites replaced by wbbpe.wb.gov.in; it does not name wbbeprimary.org. Primary TET-2022 and TET-2023 are separate Board-conducted eligibility-test cycles, not teacher appointment recruitment.
+- WBHRB's current site self-identifies as 'Only Official Website' at wbhealthprotal.org and its mandate is selection/recommendation; appointing authority remains H&FW Government or subordinate authority. hrb.wb.gov.in and wbhrb.in remain unverified historical/alternate host observations, not second authorities. Direct page-open retrieval for WBHRB failed; search-index evidence limitation is recorded.
+- Session 399 CSV annotations and report: docs/project-control/session-reports/SESSION-2026-12-09-399-senior-B2G9-1-WBBPE-and-WBHRB-domain-and-cycle-recheck.md. No canonical graph, cycle, identity or DB mutations; no tests, Actions, deployment, billing, merge or PR closure.
+
 ## Current verified checkpoint — Senior Session 398 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 398 reverified official power-utility and cooperative statutory sources for F07 edges #5, #40, #42 and #43.
