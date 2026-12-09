@@ -1,3 +1,19 @@
+## Senior Session 421 — B2G-9.1 semantic reconciliation (2026-12-09)
+
+- Start: branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, verified PR #28 HEAD `5221ebb1b9649be13f827a97a5b838b93cb8504e`.
+- Read master protocol `ApexJobMasterGPT.md`, current control centre, latest Session 420/419 reports, owner-approved identity/provenance contract and B2G-7–9 blueprint.
+- Reviewed exact source snapshot: 268 authorities, 35 exam families, 348 posts; 380 authority-post and 145 exam-post legacy edges; 59 exam-authority edges. Source blob SHAs recorded in Session 421 report.
+- Added 525-row / 20-column semantic triage CSV. 53 exact alias-duplicate edges (46 PSC + 7 WBSSC); high-confidence contradictions include 12 DLSA/WBSLSA Panchayat, two WBERC utility, eight non-Group-D WBGDRB and two WBSSC post-family edges. Five PRB conflicts retained. Ten eligibility-test-to-appointment edges and six unsupported PSC-SAE edges flagged.
+- Exam-post triage: 95 descriptive text matches are lexical only; 15 label variants; 12 contradicted/non-post-family; one missing declared scope; one designation variant; two utility routes need splitting; ten eligibility-test links wrong type; six SAE unsupported; three generic WBCS family labels.
+- F07 crosswalk remains 59 rows / 116 columns; 37 exact-cycle/notice-unbound. No denominator reduction.
+- Official sources reopened/used: P&RD Order 5198 and Notification I/488949/2024; Bankura Judgeship notice; PSC migration announcement 122/2024; current WBHRB/WBSSC/WBCSC portals; prior Session 395/402/403/417 evidence. Full locators in Session 421 report and EVIDENCE_INDEX.
+- CSV row-width integrity: 525 rows / 20 columns, uniform. No app tests/build/Actions/runtime/HTTP/browser/device tests; no code changes.
+- No canonical JSON/relations/identities/cycle IDs, DB/schema/auth/RLS/secrets, live writes, vacancy-post joins, deployment, billing, merge or PR closure. No junior task assigned.
+- Semantic artifact final classification commit `415bed7c599e462b2722c4bfa2a0b4e991d368a2`; report created in commit `a55e04edb0259f6d91dd0e0f5bf3d8a4d0a7223a`. Project-control synchronization continues in this session.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED. Next: exact-source review of remaining F07 gaps and medium/low-confidence edges, then propose any canonical remediation separately for approval.
+
+---
+
 ## Senior Session 420 — B2G-9.1 notice-vacancy lineage reconciliation (2026-12-09)
 
 - Starting PR HEAD after Session 419: `a15b78db668ca872b7f3d0ce0f5ad84e85b24e11`; active branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
