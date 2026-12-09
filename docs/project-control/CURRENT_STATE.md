@@ -1,3 +1,20 @@
+## Current checkpoint — Senior Session 437 (2026-12-09)
+
+B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 437 recovered issuer-authored text from the exact WBMSC application-portal PDFs for Advertisement 12/2025 and Advertisement 02/2026, cross-checked the named Development Authorities against UDMA first-party pages and the repository authority catalogue, and advanced two F07 rows to source-ready owner decision. No canonical data changed.
+
+- New source register: `docs/b2g/B2G-9.1_WBMSC_SOURCE_CAPTURE_SESSION437_2026-12-09.csv` (16 rows / 27 columns). Advertisement 12/2025 covers AE Civil, SAE Civil and Draftsman under Changrabandha Development Authority; the SAE Civil scheme is 200 written + 40 Personality Test. Advertisement 02/2026 covers Computer Assistant under 13 Development Authorities; method/syllabus are deferred by the advertisement.
+- The 13 Development Authority names in Advertisement 02/2026 map to 13 existing canonical authority records: 10 exact-name matches and three first-party UDMA spelling variants (Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha, Gazaldoba/Gazoldoba). No new authority entities or alias records are required.
+- New disposition: `docs/b2g/B2G-9.1_CURRENT_CYCLE_GAP_DISPOSITION_SESSION437_2026-12-09.csv`. Historical 37-row denominator remains fixed: 16 cycle-bound; **10 evidence-open; 8 source-ready/owner-decision-held within the denominator; 3 contradicted/no-positive-role**. #41 remains source-ready held outside the denominator.
+- F07 #37 and #57 are source-ready only for the exact captured WBMSC cycles and await a separate owner decision. The WBMSC 09/2025 NKDA original remains unverified. The owner decision packet is `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`.
+- Both portal PDF texts were retrieved, but raw PDF bytes were not retained locally; SHA-256 and Git blob fields remain blank. Do not claim binary custody.
+- No exam cycle, exam-cycle-authority, exam-post, authority-post, post, authority, alias or canonical relation was changed. D-B2G-032 remains limited to its exact 35 approved rows.
+- Validator updated to require the Session 437 source register and new 16/10/8/3 disposition. Exact-head push/PR CI is pending final confirmation.
+- PR #28 remains OPEN / DRAFT / UNMERGED. Four additional Bankura official PDFs still lack local byte hashes; three filename/body mismatches and Purulia Memo 3158 date/application/publication distinctions remain explicit. Residual semantic/source review and external independent senior review remain open.
+
+Next: obtain the owner's explicit decision on the bounded #37/#57 WBMSC proposal; continue the remaining 10 evidence-open and 8 held rows; recover missing PDF bytes/hashes if a permitted route becomes available; complete external independent review. Do not seal B2G-9.1 yet.
+
+---
+
 ## Current checkpoint — Senior Session 434 (2026-12-09)
 
 B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 434 recovered the official Bankura original DCPU notices and the separate House Father UR/ST panel attachments from Bankura District's government website. It also corrected the DCPU panel memo prefix from DPCS to **DCPS** using the original PDF images and official listing metadata.
