@@ -8,7 +8,7 @@ Continued B2G-8.5 from Session 378. Read the Library copy of `ApexJobMasterGPT.m
 - Branch: `senior/b2g85-device-accessibility-validation-2026-12-09`.
 - PR #25 remains OPEN / DRAFT / UNMERGED; base is `senior/b2g84-admineditors-audit-2026-12-08`.
 - Session 378's report recorded source/test head `a76d588648c43c80849f8ea5f5d27226301ef4fe`, while the live PR at session start was `a398346b47d50cae5b0b2c47e348e217efb9cade`. The latter was verified live; Session 378 report's older head reference was not reused.
-- Latest source/test candidate for this session: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
+- Starting live PR head: `a398346b47d50cae5b0b2c47e348e217efb9cade`. Latest source/test candidate for this session: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`. Final task-branch HEAD after relay/control updates: `3c8d13134583dc019f261b27bf28039ac8a29c15`.
 - Relevant implementation commit: `360925046f1bc6fa5778d3be8b5bf5af3cea4c43`; regression-test follow-up: `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
 
 ## Investigation and changes
@@ -24,7 +24,7 @@ Updated `tests/b2g85/installability-accessibility-source.test.mjs` to assert bot
 
 ## Exact validation
 - GitHub Actions run: [48232456888](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888), exact source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`.
-- At report preparation: locked dependency installation PASS; B2G-8.5 source suite PASS; inherited B2G-8.4 network UX suite PASS; inherited AdminEditors safety suite PASS; TypeScript PASS; production build/repository assertions still IN PROGRESS. Do not claim full Actions success until run conclusion is SUCCESS.
+- **Terminal result: SUCCESS.** Run `48232456888` completed successfully at exact source/test SHA `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`. Locked dependency installation, all 10 B2G-8.5 source tests, inherited B2G-8.4 network UX suite, inherited AdminEditors safety suite, TypeScript, production build and repository assertions all PASS. See [exact Actions run](https://github.com/eduapexia-hub/apexia/actions/runs/48232456888).
 - Earlier intermediate runs were superseded/cancelled by subsequent source/test refinements; they are not acceptance evidence for the final candidate.
 - The prior exact successful candidate `0a868c984ccf29607fd8c74ee12b82e295d06239` (run `48231587524`) predates this session's new layout changes and does not validate them.
 
@@ -34,10 +34,9 @@ Actual Android/browser installability and standalone launch, responsive landscap
 No production deployment, Cloudflare control change, database/schema/RLS/auth mutation, secret handling, billing action, PR merge, or branch rewrite. No junior task was assigned; no independent human review is claimed.
 
 ## Next action
-1. Poll Actions run `48232456888` to terminal state and inspect every job. If any failure occurs, diagnose and rerun the exact corrected SHA.
-2. Reconcile the final CI SHA and run result into project-control records.
-3. Conduct the named browser/device/manual matrix or keep each item explicitly NOT RUN and obtain an owner-approved qualified disposition before any seal.
-4. Keep PR #25 open/draft until acceptance evidence and owner decision are complete. Do not reopen B2G-8.4 or B2-F G-11.
+1. Exact Actions run `48232456888` is terminal SUCCESS; all workflow steps were checked.
+2. Conduct the named browser/device/manual matrix or keep each item explicitly NOT RUN and obtain an owner-approved qualified disposition before any seal.
+3. Keep PR #25 open/draft until acceptance evidence and owner decision are complete. Do not reopen B2G-8.4 or B2-F G-11.
 
 ## Milestone disposition
 B2G-8.5 IN PROGRESS / NOT SEALED. B2G-8 overall NOT SEALED. B2G-8.4 SEALED WITH QUALIFICATIONS under D-B2G-028. B2-F G-11 DEFERRED. M5 NOT ACCEPTED; M6 ineligible.
