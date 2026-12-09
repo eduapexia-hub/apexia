@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 397)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-397-senior-B2G9-1-PSC-exam-family-cycle-evidence-review.md](SESSION-2026-12-09-397-senior-B2G9-1-PSC-exam-family-cycle-evidence-review.md) | Sole Senior — B2G-9.1 PSC exam-family cycle evidence review | Reverified first-party PSC notices for eight exam-family edges and recorded candidate advertisement cycles. Preserves distinctions among examination administration, recruiting recommendation, employing department and appointment authority; no cycle IDs or public graph changes. |
+
 ## New report — 2026-12-09 (Session 396)
 
 | Report | Agent / task | Summary |
