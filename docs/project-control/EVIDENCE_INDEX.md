@@ -2019,3 +2019,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - GitHub Actions run [48135043358](https://github.com/eduapexia-hub/apexia/actions/runs/48135043358) SUCCESS: B2G-8.4 network UX 28/28; AdminEditors safety 12/12; `npx tsc --noEmit` PASS; `npm run build` PASS; 1,300/1,300 static pages; repository build assertions PASS.
 - AdminEditors tests cover guards, failed-row CSV retry, generation compensation, question-link serialization, resource cleanup, all-seven-editor load error/empty states and accessible status semantics. These are source-contract tests, not live API/browser interaction evidence.
 - Dependency install still reports 8 vulnerabilities (1 moderate, 7 high); no upgrades applied. See `session-reports/SESSION-2026-12-08-363-senior-B2G8-4-admineditors-mutation-hardening.md`.
+
+
+### Session 374 — B2G-8.5 exact-head CI and PR source continuity
+
+- Exact tested application candidate: `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`; Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS.
+- Eight B2G-8.5 source tests; inherited B2G-8.4 network UX/AdminEditors suites; locked dependency install; TypeScript; production build and repository assertions all PASS.
+- PR #25 current head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d`; compare from tested candidate: 12 commits ahead, zero behind, changed paths only project-control docs, session report archive and work register. No app/test/package/workflow changes after exact CI.
+- Cloudflare preview success bot comment for b4b39d7 is preview-only evidence; not production or rendered accessibility proof.
+- Session 356 manual/device matrix remains NOT RUN; see Session 374 report. B2G-8.5 not sealed.
