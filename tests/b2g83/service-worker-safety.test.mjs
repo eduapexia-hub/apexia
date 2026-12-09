@@ -111,6 +111,6 @@ test("notification click keeps the supplied deep link", async () => {
 
 test("offline notice no longer promises saved pages or lessons work", async () => {
   const source = await readFile(pwaSetupUrl, "utf8");
-  assert.match(source, /Online-only pages and live updates may be unavailable/);
+  assert.match(source, /Your browser reports that you’re offline\. Live requests may fail; no offline content is guaranteed\./);
   assert.doesNotMatch(source, /saved Apexia pages & lessons still work/i);
 });
