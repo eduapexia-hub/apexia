@@ -265,10 +265,10 @@ test("question-bank loader uses credential-free requests eligible for the signed
   const worker = source("../../public/sw.js");
   assert.equal((bank.match(/credentials: "omit"/g) || []).length, 3);
   assert.match(bank, /signed, integrity-checked offline cache/i);
-  assert.match(worker, /request\\.credentials !== "omit"/);
+  assert.match(worker, /request\.credentials !== "omit"/);
   assert.match(worker, /validateQuestionRows/);
   assert.match(worker, /bank_manifest_unavailable_or_invalid/);
-  assert.doesNotMatch(bank, /caches\\.(?:open|put|delete)/);
+  assert.doesNotMatch(bank, /caches\.(?:open|put|delete)/);
 });
 
 test("admin question-bank count reports unavailable and offers a same-operation retry", () => {
