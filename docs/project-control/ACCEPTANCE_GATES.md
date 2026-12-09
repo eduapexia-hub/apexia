@@ -5,7 +5,7 @@
 | TestPlayer persistence claim | PASS — COPY CORRECTED | Replaced false auto-save claim with session-only state, explicit save/advance controls, no device-storage persistence and refresh/leave loss warning. Tests page now qualifies mock/exam-hall equivalence and discloses local-only test history without account sync. |
 | Onboarding target completeness claim | PASS — COPY CORRECTED | No longer implies every update is detected; target selection is described as personalization of supported surfaces. |
 | Email-alert delivery claim | PASS — COPY CORRECTED | States preferences only and delivery not active; removed absolute spam/unsubscribe/service promises. |
-| Source assertion | IMPLEMENTED / NOT RUN | `scripts/assert-b2g92-truthfulness.mjs` (7 assertions), package command added; runtime execution not performed. |
+| Source assertion | IMPLEMENTED / NOT RUN | `scripts/assert-b2g92-truthfulness.mjs` (10 assertions; fetched-source check 10/10 PASS), package command added; runtime execution not performed. |
 | IP-derived city/region collection | ESCALATED TO 9.3 | Signed-in onboarding optionally queries IPAPI and stores city/region in profile upsert. Privacy disclosure, consent, minimization, third-party, retention and deletion review not performed. |
 | Full app claim inventory | IN PROGRESS | More surfaces and content-state claims remain to audit. |
 | Exact candidate TS/build/regression | NOT RUN | No full checkout/runtime/Actions validation this session. |
