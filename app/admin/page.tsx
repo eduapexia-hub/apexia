@@ -62,14 +62,14 @@ function AdminStudio() {
       <div className="card-gold hero-glow p-7">
         <span className="text-5xl">🛠️</span>
         <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Apexia Admin Studio</h1>
-        <p className="mt-1 font-medium">{pinSet ? "Enter your owner PIN to open the control desk." : "First visit: create your owner PIN. Remember it — it protects this desk on this device. (Your secure owner account protects this desk.)"}</p>
+        <p className="mt-1 font-medium">{pinSet ? "Enter your owner PIN to open the control desk." : "First visit: create a convenience PIN for this browser. It is only a local UI lock, not a security boundary; authenticated owner access and server-side authorization protect privileged operations."}</p>
         <label className="mt-5 block font-black text-[var(--color-cocoa)]">{pinSet ? "Owner PIN" : "Create PIN (4+ numbers)"}</label>
         <input value={pin} onChange={(e) => setPin(e.target.value)} type="password" inputMode="numeric" placeholder="••••" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 text-center text-xl font-black tracking-[.4em] outline-none" />
         {!pinSet && (<><label className="mt-3 block font-black text-[var(--color-cocoa)]">Type PIN again</label>
         <input value={pin2} onChange={(e) => setPin2(e.target.value)} type="password" inputMode="numeric" placeholder="••••" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 text-center text-xl font-black tracking-[.4em] outline-none" /></>)}
         {err && <p className="mt-3 rounded-xl bg-[#FFF1E6] px-3 py-2 text-[.88rem] font-bold text-[#9A3412]">{err}</p>}
         <button onClick={pinSet ? unlock : createPin} className="btn-gold mt-5 w-full">{pinSet ? "🔓 Open Admin Studio" : "🔐 Create PIN & Open Studio"}</button>
-        <p className="mt-3 text-center text-[.78rem] font-medium text-[var(--color-toffee)]">Forgot PIN? On this device build, clear the site data — at deployment, PIN recovery works via owner email.</p>
+        <p className="mt-3 text-center text-[.78rem] font-medium text-[var(--color-toffee)]">This PIN is stored only in this browser. It is not a substitute for authenticated owner sign-in or server-side authorization.</p>
       </div>
     </main><BottomNav /></>
   );
