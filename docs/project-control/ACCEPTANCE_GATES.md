@@ -1,3 +1,23 @@
+## Senior Session 423 — B2G-9.1 integrity and source gate (2026-12-09)
+
+| Gate | Status | Evidence / qualification |
+|---|---|---|
+| Source snapshot / denominators | PASS — EXACT SNAPSHOT | Pinned Git blob SHAs and expected 268/35/348 populations and relation denominators pass. |
+| Legacy relation structural integrity | PASS — STRUCTURAL ONLY | 525/525 edges have resolvable endpoints and unique pairs. Does not prove semantic correctness. |
+| Semantic triage coverage | PASS — INVENTORY ONLY | 525/525 rows mapped; 147 LOW-confidence rows remain, and 95 exam-post matches are lexical only. |
+| Remediation proposal coverage | PASS — PROPOSAL ONLY | 525 proposal rows; 53 alias, 36 contradiction/scope, 10 eligibility-type, six unsupported-cycle, five conflicting-route, 95 lexical-only and 320 scoped-review rows. None applied. |
+| F07 exact-cycle/notice binding | PARTIAL — OPEN | 37/59 remain unbound; #5 statutory evidence improved but exact notice/cycle remains open. |
+| Notice-vacancy lineage | PARTIAL — OPEN | 7/7 metadata fields pass; seven PDF bodies/hashes not verified. |
+| Canonical remediation | NOT AUTHORIZED / NOT PERFORMED | No alias merge, relation deletion/reassignment, relation-type migration or cycle IDs. |
+| Independent review | NOT PERFORMED | No second human reviewer. |
+| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Exit condition “no unsupported edge or identity merge” is not evidenced yet. |
+
+Exact-head CI: push run 48257054400 PASS; PR run 48257067941 PASS at `bb2b562970a8e106c682e71c064c4c54dbe2f5ca`. This is a deterministic audit integrity check, not full app testing or source-truth validation.
+
+Report: `session-reports/SESSION-2026-12-09-423-senior-B2G9-1-cooperative-rules-and-reconciliation-integrity.md`.
+
+---
+
 ## Senior Session 422 — B2G-9.1 targeted source gate (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
