@@ -26,7 +26,7 @@
 
 ## Exact-source evidence
 
-Fetched the exact branch sources after all changes and evaluated **39 source-meta checks: 39 repository guard assertions plus two guard/harness checks**. All 39 PASS. The guard contains 39 assert.match / assert.doesNotMatch statements and reports PASS (39 assertions); package.json still registers npm run check:b2g92-truthfulness.
+Fetched the exact branch sources after all changes and evaluated **41 source-meta checks: 39 repository guard assertions plus two guard/harness checks**. All 41 PASS. The guard contains 39 assert.match / assert.doesNotMatch statements and reports PASS (39 assertions); package.json still registers npm run check:b2g92-truthfulness.
 
 Key source blobs:
 - components/PushSetup.tsx: 156f3a7299ea11ab9b41df9c9da49143831f5c21
