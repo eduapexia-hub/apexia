@@ -113,3 +113,14 @@ Exact-head push and PR CI for the validator/source-register changes were still p
 6. Obtain an external independent senior review; owner second review is not a substitute.
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. No deployment, merge or milestone seal occurred in Session 434.
+
+
+## Exact-head CI result after report creation
+
+Implementation candidate `7848f824276ec4548c8ef3ae3ead074dbb039588` completed both exact workflow runs:
+- Push [48353732766](https://github.com/eduapexia-hub/apexia/actions/runs/48353732766): SUCCESS.
+- PR [48353746532](https://github.com/eduapexia-hub/apexia/actions/runs/48353746532): SUCCESS.
+
+All seven workflow steps passed on both runs: exact revision checkout, Node setup, focused exam cycle-authority contract, full B2G-1 data-foundation validator, B2G-9.1 source/custody validator, and Jobs static build. B2G-1 reported 24 checks passed, six warnings, zero failures. B2G-9.1 integrity returned PASS. Jobs build generated 688 pages and 732 sitemap URLs.
+
+Eight subsequent commits through `ba64f91099f70cd2cf35f2821a0adabb65fc7e5f` are documentation/report-only; comparison against the tested candidate confirms no code or canonical-data changes after the successful runs.
