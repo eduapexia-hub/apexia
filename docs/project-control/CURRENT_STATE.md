@@ -1,3 +1,22 @@
+## Current checkpoint — Senior Session 434 (2026-12-09)
+
+B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 434 recovered the official Bankura original DCPU notices and the separate House Father UR/ST panel attachments from Bankura District's government website. It also corrected the DCPU panel memo prefix from DPCS to **DCPS** using the original PDF images and official listing metadata.
+
+- Active branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; implementation candidate before Session 434: `7848f824276ec4548c8ef3ae3ead074dbb039588`; PR #28 remains OPEN/DRAFT/UNMERGED.
+- Official source recovery: 1342/DCPS/BNK original DCPU notice (4 pages); 1343/DCPS/BNK original Sumangalam Home notice (4 pages); Protection Officer panel (1 page); Counsellor panel (1 page); House Father UR panel (1 page); House Father ST panel (1 page).
+- Original notices confirm 1342 and 1343 are distinct DCPU recruitment notices dated 11-12-2025. 1342 covers Protection Officer and Outreach Worker; 1343 covers Counsellor and House Father (ST-1, UR-1). Their application window is 12-12-2025 to 01-01-2026; tentative exam date 17-18 January 2026.
+- The 1343 panel page lists three separate attachments: Counsellor (148 KB), House Father UR (138 KB) and House Father ST (142 KB). The two House Father PDFs each show four panel candidates (one selected, three empanelled) and validity up to 08-02-2028. The earlier uploaded 148 KB PDF is Counsellor-only; the separate House Father attachments resolve the source-level scope gap.
+- New source register: `docs/b2g/B2G-9.1_BANKURA_DCPU_NOTICE_AND_PANEL_SOURCE_CAPTURE_SESSION434_2026-12-09.csv` (6 rows / 17 columns). Two panel PDFs are already archive/branch-hash verified. Four additional official PDFs (two original notices and House Father UR/ST) were visually inspected from the official page/PDF, but bytes were not retrieved into the runtime; SHA-256/Git blob fields remain blank.
+- Memo correction: original notices and panel PDFs show `1342/DCPS/BNK` and `1343/DCPS/BNK`, not the earlier `DPCS` transcription. The original notice lineage and custody manifest now use the verified `DCPS` prefix.
+- Exact CI for the Session 434 candidate is pending at checkpoint creation. Do not claim a pass until the exact push and PR runs complete.
+- No canonical exam/authority/post/relation/cycle/vacancy mutation, no PR merge, no deployment, no DB/schema/auth/RLS/secrets/billing or paid-service action.
+- B2G-9.1 still has 12 evidence-open F07 cycle gaps; six source-ready held edges within the 37-row denominator and #41 outside it; three contradicted/no-positive-role rows; three filename/body mismatches; Purulia Memo 3158 date/application/publication distinctions; remaining semantic/source gaps; and no external independent senior review. F07 KPS rows #30/#31 remain held pending a separate historical WBSSC entity/role approval.
+- B2-F G-11 remains DEFERRED. M5 remains NOT ACCEPTED; M6 remains ineligible.
+
+Next: retrieve binary bytes/hashes for the four additional official PDFs if a permitted route becomes available; continue the remaining F07 and semantic/source gaps; preserve all audit-only distinctions and do not mutate canonical data without the exact owner-approved change plan. B2G-9.1 remains open.
+
+---
+
 ## Current checkpoint — Senior Session 433 (2026-12-09)
 
 B2G-9.1 remains **IN PROGRESS / NOT SEALED**. Session 433 resolved the KPS acronym mismatch through owner clarification and repaired the deterministic notice-lineage integrity validator to match the Session 432 evidence extension.
