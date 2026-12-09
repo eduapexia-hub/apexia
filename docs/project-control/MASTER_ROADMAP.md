@@ -1,3 +1,12 @@
+## Current execution checkpoint — Senior Session 381 (2026-12-09)
+
+- **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Manual device/browser/assistive-tech/network/storage/worker/push/no-JS items remain NOT RUN and carry forward.
+- **B2G-8.6:** IN PROGRESS on `senior/b2g86-performance-regression-2026-12-09`, draft PR #26 stacked on PR #25's 8.5 branch. Added exact-build static artifact audit, post-build route/bundle checks, fail-closed service-worker cleanup regression and read-only exact-SHA workflow. First run 48234137643 was in progress at checkpoint.
+- Existing PERF_BASELINE and PERF_M2B_LOCAL dates are 2026-11-20; existing assert-perf consumes committed metrics rather than measuring the current build. Fresh browser/Core Web Vitals evidence is still required or must remain NOT RUN.
+- Keep worker network-only; no offline cache path admitted. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Current execution checkpoint — Senior Session 380 (2026-12-09)
 
 - **B2G-8.5:** SEALED WITH QUALIFICATIONS — OWNER ACCEPTED under D-B2G-029. Exact Actions run 48232456888 SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; 10 source assertions, inherited suites, TypeScript, production build and repository assertions PASS. Device/browser/assistive-tech/network/storage/worker/push/no-JS manual gates remain NOT RUN and carry forward; no runtime pass is implied.
