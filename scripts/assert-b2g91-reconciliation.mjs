@@ -286,10 +286,32 @@ assert(lineage.records.every((x) => /^[a-f0-9]{40}$/i.test(x.session432_upload_b
 assert(lineage.records.filter((x) => x.session432_pdf_filename_matches_body === "false").length === 3, "exactly three uploaded filenames must remain explicitly marked as body mismatches");
 assert(unique(lineage.records.map((x) => x.notice_key)), "notice-vacancy lineage notice_key values must be unique");
 for (const r of lineage.records) {
-  for (const field of ["key_slug_vacancy_exists", "title_exact", "source_url_exact", "start_date_exact", "memo_exact"]) {
+  for (const field of ["key_slug_vacancy_exists", "title_exact", "source_url_exact", "start_date_exact"]) {
     assert(r[field] === "PASS", `notice-vacancy lineage ${r.notice_key}: ${field} is not PASS`);
   }
+  if (r.memo_exact === "PASS") {
+    assert(
+      ["PDF_BODY_DATE_MATCHES", "PDF_BODY_AND_LISTING_METADATA_ALIGN"].includes(r.session432_notice_memo_review_status),
+      `notice-vacancy lineage ${r.notice_key}: memo PASS lacks matching PDF-body review`,
+    );
+  } else if (r.memo_exact === "CONTRADICTED_BY_PDF_BODY; BODY_DATE_16_11_2026") {
+    assert(
+      r.session432_pdf_body_memo_date === "2026-11-16" &&
+      r.session432_notice_memo_review_status === "PDF_BODY_OVERRIDES_LISTING_MEMO_DATE",
+      `notice-vacancy lineage ${r.notice_key}: Purulia memo-date contradiction is not fully documented`,
+    );
+  } else if (r.memo_exact === "CAPTURED_FROM_PDF_BODY; SOURCE_LISTING_FIELD_EMPTY") {
+    assert(
+      ["1342/DPCS/BNK", "1343/DPCS/BNK"].includes(r.session432_pdf_body_memo_number) &&
+      r.session432_notice_memo_review_status === "PDF_BODY_MEMO_CAPTURED_LISTING_EMPTY",
+      `notice-vacancy lineage ${r.notice_key}: panel memo capture is not fully documented`,
+    );
+  } else {
+    fail(`notice-vacancy lineage ${r.notice_key}: unsupported memo disposition ${r.memo_exact}`);
+  }
 }
+assert(lineage.records.filter((x) => x.memo_exact === "CONTRADICTED_BY_PDF_BODY; BODY_DATE_16_11_2026").length === 1, "exactly one Purulia Memo 3158 body/listing date contradiction must remain explicit");
+assert(lineage.records.filter((x) => x.memo_exact === "CAPTURED_FROM_PDF_BODY; SOURCE_LISTING_FIELD_EMPTY").length === 2, "both Bankura panel memo numbers must be captured from their PDF bodies");
 console.log(JSON.stringify({
   result: "PASS",
   scope: "read-only repository snapshot and audit-artifact integrity; not semantic source acceptance",
