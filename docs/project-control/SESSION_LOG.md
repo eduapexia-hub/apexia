@@ -2916,3 +2916,10 @@ Actions run [48155821333](https://github.com/eduapexia-hub/apexia/actions/runs/4
 - CSV commit `1360bf8c4a10c69db40b8dfa32c531e949aec779`; report `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`.
 - 2024 detailed notice/post list remains unresolved. No canonical/app/DB changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
 
+
+
+### Session 404 extension — Food SI (F07 edge #9)
+
+- PSC official result/recommendation identifies Sub-Inspector, Subordinate Food & Supplies Service Grade-III, 2018, Advt. 26/2018; PSC annual report records examination date 27-01-2019. Food & Supplies Department is named department/service context; PSC is the selection/recommendation body, not employer. Original detailed advertisement/rules and appointing authority remain unresolved.
+- CSV rows #3 and #9 annotated; 57/59 not reverified; 59 rows / 56 columns / 0 malformed. Latest CSV commit `00d651fb2b889ccf0d56c3f1064a5fb8f1640e52`. Report `docs/project-control/session-reports/SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md`.
+
