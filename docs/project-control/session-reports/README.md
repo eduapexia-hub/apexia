@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 413)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md](SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md) | Sole Senior — B2G-9.1 WBHRB current-host and domain-boundary reverification | Reopened current WBHRB "Only Official Website" declaration and distinguished the Department H&FW application portal. F07 #23/#24 reverified; alternate-domain ownership/history remains unresolved; no cycle IDs or aliases. |
+
 ## New report — 2026-12-09 (Session 408)
 
 | Report | Agent / task | Summary |
