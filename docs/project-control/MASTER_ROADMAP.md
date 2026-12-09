@@ -1,3 +1,14 @@
+## Current execution checkpoint — Senior Session 427 (2026-12-09)
+
+- Owner decision D-B2G-032 approves the 35 F07 OWNER_DECISION_READY rows; 24 held rows remain excluded. Exact row dispositions: `docs/b2g/B2G-9.1_APPROVED_35_ROW_IMPLEMENTATION_DISPOSITION_SESSION427_2026-12-09.csv`.
+- B2G-1 additive cycle model is implemented in the Jobs build/validator contract. Keep 59 legacy `exam_authority` rows and all 35 `exams.authority_slugs` values unchanged/in exact parity; legacy `conducting` remains compatibility-only.
+- Consumer review: build only counts verified `exam_conducting_body` cycle edges after exact-primary HTTPS source, verified status and scope checks. Use distinct stable cycle IDs; do not bulk-promote or collapse multiple cycles.
+- Corrected source-scope concerns: Food SI #9 (ICDS locator mismatch), Misc Services #32 (2024 source missing), Power OE #43 (WBSEDCL 2017 vs WBSETCL 2026 distinct), Forest #11 partial post scope, WBSSC historical #51/#58 review-required, Fire Operator #7 custody qualification, MVI #38 non-technical 2018 only.
+- Session 427 produced decision and row disposition only; canonical JSON unchanged. Next is exact additive before/after diff, source correction, adversarial tests, then exact-head focused/full tests and independent-review packet.
+- B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED; 37 exact-cycle gaps, seven PDF bodies/hashes and independent review remain open.
+
+---
+
 ## Current execution checkpoint — Senior Session 425 (2026-12-09)
 
 - Review/disposition coverage: 147/147 LOW-confidence semantic rows and 95/95 lexical-only exam-post rows; partial/unresolved rows remain, so this is not acceptance.
