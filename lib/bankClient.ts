@@ -3,8 +3,10 @@
    scripts/gen-bank-json.mjs). A page fetches ONLY the slice it needs:
    manifest (tiny) -> one subject shard -> questions. The full bank is never
    bundled into JS and never downloaded eagerly. In-memory promises avoid repeat
-   fetches during this page session; the network-only service worker provides no
-   Cache Storage or offline-availability guarantee. */
+   fetches during this page session. Credential-free exact bank resources are
+   eligible for the service worker's signed, integrity-checked offline cache
+   when a pinned release key and sufficient device storage are available;
+   otherwise they remain network-only. The page itself never writes Cache Storage. */
 import type { BankQ } from "./questionbank";
 
 export type ShardQ = BankQ & { id: string };
@@ -47,7 +49,8 @@ export function fetchSampler(): Promise<ShardQ[]> {
 }
 
 /* Full-bank load — ONLY for full mocks, and only when a paper is started.
-   Loads shards in parallel; every shard is SW-cached for reuse. */
+   Loads shards in parallel; each shard is eligible for signed worker caching,
+   but may remain network-only when release trust or storage checks fail. */
 export async function fetchAllShards(): Promise<ShardQ[]> {
   const m = await fetchBankManifest();
   const all = await Promise.all(m.subjects.map((s) => fetchSubjectShard(s.name)));
