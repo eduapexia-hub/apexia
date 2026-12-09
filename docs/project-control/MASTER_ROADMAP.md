@@ -1,7 +1,7 @@
 ## Current execution checkpoint — Senior Session 420 (2026-12-09)
 
 - All seven existing notice-vacancy links now have row-level lineage checks: notice_key/slug and vacancy_slug resolve; title, source URL, start date and memo match. Two Purulia CMOH records share a slug but distinct notice_key values correctly disambiguate them.
-- Four notice/vacancy kind mismatches remain (recruitment vs application-window); preserve pending taxonomy-contract review. Cancellation/panel end dates are not application deadlines.
+- Four recruitment notices map to application-window vacancy records by the explicit build contract; panel and cancellation map one-to-one. Taxonomy concern resolved; cancellation/panel end dates are not application deadlines.
 - Official Bankura/Purulia district listing pages located; direct CDN PDF body retrieval failed, so no document SHA-256 or PDF-body verification claimed.
 - No vacancy-post links inferred; canonical relations unchanged. B2G-9.1 remains IN PROGRESS / NOT SEALED.
 - Next: resolve taxonomy differences, inspect source PDFs/hashes if accessible, then continue semantic review of 525 legacy authority-post/exam-post edges and remaining F07 gaps.
