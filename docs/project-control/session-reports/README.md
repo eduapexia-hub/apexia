@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 392)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md](SESSION-2026-12-09-392-senior-B2G9-0-owner-qualified-seal-and-B2G9-1-release.md) | Sole Senior — owner-qualified B2G-9.0 seal and B2G-9.1 release | Owner accepted the Session 391 inventory gate with explicit qualifications under D-B2G-031. Records the exact route/component/state inventory and unrun browser/runtime/test/independent-review limitations; releases B2G-9.1 as an isolated sequential workstream. No app/data/DB/deployment/merge changes. |
+
 ## New report — 2026-12-09 (Session 391)
 
 | Report | Agent / task | Summary |
