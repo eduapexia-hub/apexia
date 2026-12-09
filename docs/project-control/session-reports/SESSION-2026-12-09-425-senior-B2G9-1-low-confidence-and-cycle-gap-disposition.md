@@ -135,7 +135,7 @@ The previous exact-head Actions checks at Session 424 passed at `5616dabacd77c39
 1. Turn the 37-edge candidate ledger into an exact row-level proposed canonical diff: candidate cycle records, authority roles, employer routes, portal roles and alias/contradiction actions, with no inferred IDs.
 2. Present the exact proposed JSON diff and consumer-impact analysis for explicit owner approval before canonical changes.
 3. Recover the original WEBCSC and WBMSC notices and seven vacancy PDF bodies/hashes.
-4. Resolve the remaining partial source/title mappings and the 61/147 low-confidence rows that are only review-covered but still not accepted; the review denominator is complete, the evidence adjudication is not.
+4. Resolve the remaining partial source/title mappings among the 147 LOW-confidence rows; all 147 have been reviewed, but review coverage is not equivalent to acceptance and some dispositions remain partial or unresolved.
 5. Obtain independent review and run all exact-head tests after any approved canonical change.
 
 Session 425 materially completes the review-coverage portion of semantic triage, but does not close B2G-9.1. B2G-9.2 remains unreleased. B2G-9.0's qualified seal and B2-F G-11 deferred status remain unchanged.
