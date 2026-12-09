@@ -1,3 +1,14 @@
+## Session 385 — B2G-8.6 exact-CI completion evidence (2026-12-09)
+
+- Exact candidate `7b0470bccd369ee39c94a87cedd1973391d5e787`; [run 48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) SUCCESS, all steps 1–14 pass.
+- Explicit test suites: audit fixture 2/2, B2G-8.3 SW 6/6, B2G-8.4 network UX 28/28, AdminEditors 16/16, B2G-8.5 installability/accessibility source 10/10; 62/62 total.
+- Static audit PASS: 2,024 HTML routes, 67 JS chunks, 1 CSS, 0 missing refs. HTML raw/gzip/Brotli5 63,122,800/14,094,242/12,415,470; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218.
+- Warning: admin JS 1,911,989 raw / 773,993 gzip / 692,283 Brotli; admin.html referenced gzip sum 1,021,798. Existing bundle gate passes but emits WARN(admin).
+- No-JS browser, fresh CWV/HTTP/network and B2G-8.5 manual device/browser/accessibility/storage/worker/push/deep-link evidence NOT RUN.
+- Report: `session-reports/SESSION-2026-12-09-385-senior-B2G8-6-exact-ci-completion-qualified-handoff.md`.
+
+---
+
 ## Session 384 addendum — exact audit evidence
 
 - Run 48237067468: build, route/bank, bundle, fixture and audit PASS; 2,024 generated HTML files; 67 JS chunks; 1 CSS; 0 missing local JS/CSS refs. Aggregate raw/gzip/Brotli-5: HTML 63,122,800/14,093,953/12,414,415; JS 3,485,886/1,257,027/1,147,221; CSS 53,946/9,949/9,218 bytes.
