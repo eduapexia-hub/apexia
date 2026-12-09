@@ -1,3 +1,12 @@
+## Session 416 — Municipal FSO, Mazdoor and SAE employer scope
+
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — WBMSC conducts recruitment for ULB/Development Authority establishments; requisition paths differ by employer type. Web evidence: turn453645view3, lines 8–19 and 28–36.
+- WBMSC Advertisement 03/2022, FSO under Kolkata Municipal Corporation (issuer-authored copy, third-party host): https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf — Recruitment Examination 2022; KMC named employer; written test/personality test. Web evidence: turn453645view0, lines 0–8, 25–42, 78–89.
+- WBMSC Advertisement 04/2025, Conservancy Mazdoor under KMC (issuer-authored copy, third-party host): https://www.indiaexamalert.com/wp-content/uploads/2025/08/indiaexamalert-WBMSC-Mazdoor-under-KMC-Notification-2025-1.pdf — Recruitment Examination 2025; KMC named employer; 675 vacancies. Web evidence: turn453645view1, lines 0–14 and 20–40.
+- WBMSC Advertisement 17/2025, SAE Electrical under Midnapore Kharagpur Development Authority (issuer-authored copy, third-party host): https://gyanspot.in/storage/uploads/job_attachments/1766560240_emp_notice_emp_notice_advt_no_17_wbmsc_web_46_direct_dated_20122025.pdf — one SAE Electrical post under MKDA; WBMSC named as recruitment commission. Web evidence: turn453645view2, lines 0–11 and 21–27.
+- F07 #34/#36/#37 annotated as candidate notice evidence; canonical promotion deferred pending official-host copies. #35 not changed. No cycle IDs or graph changes.
+- Report: [Session 416](session-reports/SESSION-2026-12-09-416-senior-B2G9-1-municipal-FSO-mazdoor-and-SAE-employer-scope.md).
+
 ## Session 415 — WBPRB Excise and police service cycle separation
 
 - WBPRB About: https://prb.wb.gov.in/about-us — Board states its mandate includes WBP Constable/SI, Kolkata Police Constable/SI/Sergeant, and recruitment for uniformed services including Excise. Web evidence: turn795798view0, lines 19–22.
