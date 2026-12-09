@@ -93,3 +93,10 @@ Before enabling any Cache Storage content reads/writes, obtain a separate explic
 Once the owner selects the intended product scope, continue with a bounded 8.3 trust-root and resource-budget design review, then implementation only after the exact allowlist, validation, staged-commit, rollback and test contracts are accepted.
 
 B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED. M6 remains ineligible. No PR merge or production deployment is implied.
+
+
+## 8. Publication addendum
+
+The B2G-8 work register has now been reconciled: the overall row is IN PROGRESS with the 8.3 offline-cache feature explicitly open; historical 8.4/8.5 task rows are marked superseded by D-B2G-028/D-B2G-029; 8.0, 8.1, 8.5 owner acceptance, 8.6 owner acceptance and the 8.3 cache-delivery continuation are individually registered. The archive README and project-control records are updated and verified on this relay branch.
+
+**End-of-work control checkpoint:** `6bd9265b072ea9e754d46943b5655c0ac39405e2` (the work-register reconciliation commit; the subsequent report publication amendment is documentation-only).
