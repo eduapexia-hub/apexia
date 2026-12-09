@@ -1,3 +1,11 @@
+## Senior Session 422 — cooperative and health-board evidence (2026-12-09)
+
+- **WBMSC / co-operative family:** Official UDMA Order 127(Law) scopes WBMSC recruitment to ULBs, Development Authorities and UDMA organisations. Issuer-authored WEBCSC Advt. 01/2025 and 02/2025 copies identify co-operative-bank/society recruitment. Copies are third-party-hosted; official webcsc.org originals and exact bank/post/cycle mapping remain outstanding. F07 #5 remains contradicted/composite; no canonical replacement.
+- **HRB historical host:** Current Board site states wbhealthprotal.org is its only official website. Six post families have official archive advertisements, but hrb.wb.gov.in alias/redirect provenance remains unproven. wbhrb.in remains unresolved. No host merge.
+- **F07 cycle gaps:** 37/59 exact-cycle/notice-unbound remain. Session 422 did not reduce the denominator.
+
+---
+
 ## Senior Session 421 — semantic reconciliation exceptions (2026-12-09)
 
 - **Legacy relation semantics remain partially unverified:** 525 rows now have triage dispositions, but the 95 exam-post lexical matches and many authority-post associations lack exact per-cycle source evidence. Do not treat the inventory as acceptance.
