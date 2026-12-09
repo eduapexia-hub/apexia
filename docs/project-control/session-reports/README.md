@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 379)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md](SESSION-2026-12-09-379-senior-B2G8-5-safe-area-aware-install-prompt.md) | Sole Senior — B2G-8.5 safe-area-aware install prompt bounds | Corrects prompt max-height to account for measured notice stack and both safe-area insets; adds source assertions for both banner-present and banner-absent cases. Exact run 48232456888 at fc3ebf9 is pending final production build/repository assertions; focused suites and TypeScript passed at checkpoint. Manual device/browser/accessibility gates remain NOT RUN; 8.5 not sealed. |
+
 ## New report — 2026-12-09 (Session 378)
 
 | Report | Agent / task | Summary |
