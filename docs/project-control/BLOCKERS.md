@@ -2599,3 +2599,13 @@ Fixed-position top status messages now use one responsive measured stack, with R
 ### Session 378 — exact current-head CI and manual runtime gate
 
 Install prompt sizing follow-up bounds its content height/max-height and enables internal vertical overflow when shifted below measured notices. Source regression assertion added. Exact Actions run 48231321251 remains PENDING/empty jobs for an earlier candidate; no workflow run surfaced for latest PR head `a76d588648c43c80849f8ea5f5d27226301ef4fe`. New source/test/build validation NOT VERIFIED. All actual browser/device/assistive-tech/rendered/network/storage/worker/push/no-JS checks NOT RUN. B2G-8.5 remains not sealed. See Session 378.
+
+
+## B2G-9.1 — Session 430 closeout blockers
+
+- **Owner second review — PENDING:** Session 428/430 review packet is prepared; no reviewer outcome has been recorded. Do not self-certify independent review.
+- **Cycle evidence — PARTIAL / OPEN:** 12/37 historical exact-cycle gaps remain evidence-open; six source-ready rows within the denominator and one outside it remain held under the owner's 24-row exclusion boundary. Three contradicted rows have no positive role.
+- **PDF custody — OPEN:** seven original notice PDF bodies and SHA-256 hashes remain unverified. Session 430 attempted web retrieval and runtime access; CDN access failed and runtime DNS resolution failed. No bytes/hash are claimed.
+- **Semantic qualifications — OPEN:** six PSC-linked exam-family semantic warnings remain; 35/35 exam and 336/348 post public first-party source_url gaps remain visible; legacy v1 edges are compatibility-only, not verified role evidence.
+- **Do not expand scope:** D-B2G-032 authorizes exactly 35 rows. Keep all 24 held rows excluded, including the seven Session 429 source-recovery candidates, unless a new bounded owner decision is recorded.
+- Exact PR run 48267282430 is successful; automated integrity/build is not a substitute for semantic source acceptance, PDF custody or owner review. B2G-9.1 remains IN PROGRESS / NOT SEALED.
