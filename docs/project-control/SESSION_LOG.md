@@ -9,7 +9,7 @@
 - Official sources reopened/used: P&RD Order 5198 and Notification I/488949/2024; Bankura Judgeship notice; PSC migration announcement 122/2024; current WBHRB/WBSSC/WBCSC portals; prior Session 395/402/403/417 evidence. Full locators in Session 421 report and EVIDENCE_INDEX.
 - CSV row-width integrity: 525 rows / 20 columns, uniform. No app tests/build/Actions/runtime/HTTP/browser/device tests; no code changes.
 - No canonical JSON/relations/identities/cycle IDs, DB/schema/auth/RLS/secrets, live writes, vacancy-post joins, deployment, billing, merge or PR closure. No junior task assigned.
-- Semantic artifact final classification commit `415bed7c599e462b2722c4bfa2a0b4e991d368a2`; report created in commit `a55e04edb0259f6d91dd0e0f5bf3d8a4d0a7223a`. Project-control synchronization continues in this session.
+- Semantic artifact final classification commit `415bed7c599e462b2722c4bfa2a0b4e991d368a2`; report created in commit `a55e04edb0259f6d91dd0e0f5bf3d8a4d0a7223a`. Final PR #28 head verified after control sync: `5e0192dcb25d1283276f2db7a86b13342a325e95`.
 - B2G-9.1 remains IN PROGRESS / NOT SEALED; PR #28 OPEN/DRAFT/UNMERGED. Next: exact-source review of remaining F07 gaps and medium/low-confidence edges, then propose any canonical remediation separately for approval.
 
 ---
