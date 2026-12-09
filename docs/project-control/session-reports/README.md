@@ -1617,3 +1617,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md](SESSION-2026-12-09-374-senior-B2G8-5-exact-ci-closure-and-manual-gate-continuation.md) | Sole Senior — B2G-8.5 exact-head CI closure and manual-gate continuation | Rechecked run 48158453887 SUCCESS at e7b5b53f; all 8.5 source tests, inherited 8.4 suites, TypeScript/build/assertions PASS. Current PR head b4b39d7 is 12 docs/control commits ahead only. Manual device/browser/accessibility/installability/network/storage/push/no-JS gates remain NOT RUN; 8.5 remains IN PROGRESS / NOT SEALED. |
+
+
+## New report — 2026-12-09 (Session 375)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md](SESSION-2026-12-09-375-senior-B2G8-5-source-reconciliation-and-manual-acceptance.md) | Sole Senior — B2G-8.5 source reconciliation and manual acceptance | Reconciles stale Session 356 checklist findings against current PWA source/tests: offline live-region, wrapping/safe-area/touch targets, contrast borders, focus-visible and reduced-motion source checks now exist. Source CI remains PASS; actual Android/browser/assistive-tech/rendered contrast/network/storage/worker/push/no-JS execution remains NOT RUN. 8.5 not sealed. |
