@@ -73,4 +73,4 @@ Run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/482370674
 
 ### Current exact-candidate rerun
 - Fix commit: `7b0470bccd369ee39c94a87cedd1973391d5e787`.
-- A fresh push run is expected for that exact head; retrieve its run ID and wait for terminal status. Only the stale assertion was changed after the audited candidate; the static audit/build source remains unchanged.
+- A fresh exact-head run [48237461428](https://github.com/eduapexia-hub/apexia/actions/runs/48237461428) is running on the test-fix commit. Latest poll: setup/dependency install/TypeScript PASS; build IN_PROGRESS; later gates pending. Only the stale assertion changed after the audited candidate; application, audit and build source remain unchanged.
