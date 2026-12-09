@@ -7,7 +7,7 @@ const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
 const workerUrl = new URL("../../public/sw.js", import.meta.url);
 const pwaSetupUrl = new URL("../../components/PwaSetup.tsx", import.meta.url);
 
-async function loadWorker() {
+async function loadWorker({ deleteFailure = null } = {}) {
   const source = await readFile(workerUrl, "utf8");
   const listeners = new Map();
   const deletedCaches = [];
@@ -36,6 +36,7 @@ async function loadWorker() {
   const caches = {
     async delete(name) {
       deletedCaches.push(name);
+      if (deleteFailure) throw deleteFailure;
       return true;
     },
     async open() {
@@ -68,6 +69,16 @@ test("activation deletes only the exact known legacy broad-cache namespace", asy
   handler({ waitUntil(promise) { completion = promise; } });
   assert.ok(completion, "activation must wait for cache cleanup");
   await completion;
+  assert.deepEqual(deletedCaches, [LEGACY_CACHE]);
+});
+
+test("activation fails closed when exact legacy-cache cleanup rejects", async () => {
+  const failure = new Error("legacy cache cleanup failed");
+  const { listeners, deletedCaches } = await loadWorker({ deleteFailure: failure });
+  let completion;
+  listeners.get("activate")({ waitUntil(promise) { completion = promise; } });
+  assert.ok(completion, "activation must await the exact legacy-cache deletion");
+  await assert.rejects(completion, /legacy cache cleanup failed/);
   assert.deepEqual(deletedCaches, [LEGACY_CACHE]);
 });
 
