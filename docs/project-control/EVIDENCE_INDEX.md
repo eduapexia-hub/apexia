@@ -1,3 +1,12 @@
+## Session 414 — WBMSC 2026 advertisement and employer boundary
+
+- WBMSC Advertisement 02/2026: https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf — issuer-named West Bengal Municipal Service Commission; Recruitment Examination 2026 for Computer Assistant under 13 Development Authorities; applications through mscwb.org; one vacancy at each authority; method/scheme to be notified later. Web evidence: turn134270view2, lines 0–12, 21–34, 69–80.
+- UDMA Recruitment & Promotional Rules 2019: https://udma.wb.gov.in/public/uploads/act_rules_pdf/recruitment_and_promotional_rules_2019.pdf — Computer Assistant direct recruitment by Municipal Service Commission. Web evidence: turn546543search7.
+- UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — ULB and Development Authority recruitment routed through WBMSC; requisition paths vary by employer type. Web evidence: turn546543search8.
+- Acronym collision: https://wbmsc.gov.in/recruitment-notice.php identifies West Bengal Medical Services Corporation Ltd., not Municipal Service Commission. Web evidence: turn464243view0, lines 0–3 and 15–22.
+- F07 #57 annotated; 59 rows / 96 columns; 37 exact-cycle/notice-unbound remain. No umbrella cycle binding or employer merge.
+- Report: [Session 414](session-reports/SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md).
+
 ## Session 413 — WBHRB current-host and domain-boundary reverification
 
 - Current WBHRB homepage: https://www.wbhealthprotal.org/ — self-identifies as the Board's "Only Official Website"; provides Online Application, interview call-letter and Notices sections; current notices include post-specific advertisements and HRB SEC / Department of H&FW follow-ups. Web evidence: turn134270view0, lines 2–16, 21–30 and 33–52.
