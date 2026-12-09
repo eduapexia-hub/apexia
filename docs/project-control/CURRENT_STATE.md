@@ -1,3 +1,19 @@
+## Current checkpoint — Senior Session 425 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 425 reviewed the remaining 61 LOW-confidence rows; together with Session 424, all 147/147 LOW-confidence rows now have explicit source review/disposition. All 95/95 lexical-only exam-post rows have source review/disposition. These are review-coverage results, not acceptance of every relationship; partial and unresolved cases remain.
+
+Semantic ledger: 525 rows / 28 columns (Session 424: 86 source reviews; Session 425: 61). F07 ledger: 59 rows / 132 columns (Session 424: 32 annotations; Session 425: 10; 41 unique F07 rows annotated across both sessions). Historical exact-cycle/notice-unbound denominator remains 37/59.
+
+Created `docs/b2g/B2G-9.1_F07_37_EXACT_CYCLE_GAP_CANDIDATE_DISPOSITION_SESSION425_2026-12-09.csv`: 37 rows / 12 columns, one-to-one with all 37 unbound F07 edges. It classifies exact-cycle candidates, multi-cycle families, portal/authority role corrections, district employer splits, issuer-copy gaps, aliases and contradictions. It is a proposal register only; no canonical cycle IDs or role/edge changes.
+
+Reviewed the B2G-7.3 owner-approved identity/provenance contract and B2G-1 F07 contract: exact cycle rows require a reviewed row-level diff; the B2G-7-to-9 blueprint still requires separate owner approval before canonical data/role/identity mutation. No canonical data, DB, deployment, billing or PR merge changed.
+
+The latest validator now enforces semantic 525x28, 147/147 LOW and 95/95 lexical review coverage, F07 59x132, 37 exact-cycle gaps, and one-to-one 37-row candidate ledger mapping. Exact-head Actions for the final Session 425 commit are pending at this checkpoint; do not claim a pass until checked. See [Session 425 report](session-reports/SESSION-2026-12-09-425-senior-B2G9-1-low-confidence-and-cycle-gap-disposition.md).
+
+B2G-9.0's qualified seal and B2-F G-11 deferred status remain unchanged. B2G-9.2 remains unreleased.
+
+---
+
 ## Current checkpoint — Senior Session 424 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 424 added 86 primary-source source-review annotations across the 525-row semantic ledger (now 24 columns) and 32/59 F07 exam-authority annotations (now 128 columns). The 37 exact-cycle/notice-unbound F07 rows remain unbound; no canonical cycle IDs or relations were created.
