@@ -1,7 +1,7 @@
 ## Senior Session 425 — remaining B2G-9.1 blockers (2026-12-09)
 
-- **37 exact-cycle/notice gaps:** mapped one-to-one in the 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.
-- **Canonical F07 changes:** 59-row role/authority proposal exists; all remain PROPOSED_NOT_APPLIED pending explicit owner approval.
+- **37 exact-cycle/notice gaps:** mapped one-to-one in a 37-row candidate ledger; canonical cycle IDs/authority links remain unbound.
+- **Owner decision:** 59-row F07 role proposal has exact JSON pointers and readiness classification; 35 rows are ready for owner decision, 24 remain held. No canonical action applied.
 - **Partial source adjudication:** 147 LOW-confidence and 95 lexical-only rows have review coverage, but partial/unresolved evidence remains.
 - **PDF custody:** seven vacancy notice PDF bodies and SHA-256 hashes remain unverified; official CDN retrieval was attempted but unavailable through current access.
 - **Independent review:** no second human reviewer.
