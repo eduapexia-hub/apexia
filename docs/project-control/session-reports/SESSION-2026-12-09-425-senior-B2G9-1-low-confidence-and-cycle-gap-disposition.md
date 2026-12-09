@@ -1,5 +1,13 @@
 # Senior Session 425 — low-confidence closure and F07 cycle-gap disposition (2026-12-09)
 
+## Bootstrap and continuity verification
+
+- Read `ApexJobMasterGPT.md` v2.0 from the Library and followed its senior operating loop, project-control and archive requirements.
+- Read `docs/project-control/session-reports/README.md`, latest Sessions 424/425, current control records, `DECISIONS.md` and the owner decision D-B2G-031. Confirmed B2G-9.0 is owner-accepted with qualifications and B2G-9.1 is the released next sub-milestone.
+- Read `JUNIOR_TASKS.md`. J-SOURCE-003 is READY but has no junior identity/assignee; it is a separate B1 discovery task, not a B2G-9.1 dependency. No junior work was started or accepted in this session.
+- Verified repository `eduapexia-hub/apexia`, active branch and PR #28 OPEN/DRAFT/UNMERGED. No unexplained local working-tree changes were available through the GitHub connector; all work was committed through the isolated senior branch.
+- Consolidated duplicate Session 425 checkpoint blocks in project-control records and the session archive index, preserving the prior session history.
+
 ## Context and authorization boundary
 
 Continued B2G-9.1 from Session 424 on the existing branch. Owner approval to continue development was in force. Reviewed the owner-approved B2G-7.3 identity/provenance contract, B2G-1 Data Contract v1 and Session 150 F07 cycle-authority contract.
