@@ -45,4 +45,4 @@ assert.doesNotMatch(privacyPolicy, /bookmarks/);
 assert.match(privacyPolicy, /does not yet have a verified, monitored data-rights request channel/);
 assert.doesNotMatch(privacyPolicy, /You may view, correct, export or delete your account data at any time/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (36 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (35 assertions)");
