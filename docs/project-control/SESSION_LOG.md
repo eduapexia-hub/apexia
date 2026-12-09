@@ -1,3 +1,17 @@
+## Senior Session 419 — B2G-9.1 SAE/municipal source and legacy relation structural review (2026-12-09)
+
+- Starting PR HEAD after Session 418: `b2e7237cdcb26846475086857d7d71de9a5f56a3`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Official UDMA Development Authority (Recruitment and Promotion) Rules 2019 confirm Municipal Service Commission direct recruitment for Development Authority Group A/B/C posts, specifically SAE Civil/Electrical/Mechanical; CEO/Executive Officer is appointing authority and issues formal appointment orders on MSC recommendation.
+- WBMSC Advertisement 17/2025 reproduction identifies one SAE Electrical under MKDA and written test/personality test, but the PDF is third-party-hosted; official WBMSC original/archive locator remains outstanding. Do not merge MKDA with KMC or other employer cycles.
+- PSC Advt. 09/2022 remains a Junior Engineer notice, not SAE. No exact first-party PSC SAE cycle was recovered; F07 #48 remains unresolved and cycle-unbound, not relabelled JE.
+- Appended Session 419 columns to F07 crosswalk; only #37 and #48 annotated; other 57 rows explicitly not reverified. The 37 exact-cycle/notice-unbound count is unchanged. Crosswalk commit `c50002aefbf197900617ca1270bd434e9ebc30cf`.
+- Added `docs/b2g/B2G-9.1_LEGACY_RELATION_EDGE_STRUCTURAL_RECONCILIATION_SESSION419_2026-12-09.csv`: 525 row-level structural dispositions. Exact source snapshot: 268 authorities, 35 exam families, 348 posts; 380 authority-post and 145 exam-post pairs; zero duplicate pairs and zero unresolved endpoint references. This is structural integrity only, not semantic/cycle approval. Inventory commit `083cf09b40cd8e42ee5f28f4a7f920c5cebc17d7`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-419-senior-B2G9-1-SAE-municipal-source-and-legacy-relation-structural-review.md`.
+- No tests/Actions/build/runtime/DB/app/schema/canonical changes, deployment, billing, merge or PR closure. No junior task assigned. B2G-9.1 remains IN PROGRESS; qualified B2G-9.0 seal unchanged.
+- Next: retrieve official WBMSC notice originals; continue exact F07 gaps; semantically adjudicate 525 legacy edges and all seven notice-vacancy links without synthesizing vacancy-post joins.
+
+---
+
 ## Senior Session 418 — B2G-9.1 Primary TET cycle and domain identity boundary (2026-12-09)
 
 - Starting PR HEAD after Session 417: b019d9014c6880a1550af85a8bfb5da68c8bd53a; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
