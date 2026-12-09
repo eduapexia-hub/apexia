@@ -2325,3 +2325,8 @@ Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/481584538
 Run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS at exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`: locked dependency install, eight B2G-8.5 source tests, inherited B2G-8.4 network UX/AdminEditors suites, TypeScript, production build and repository assertions all PASS. Current PR #25 head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d` is 12 docs/control-only commits ahead; no app/test/package/workflow source changed after tested candidate. Cloudflare preview success is preview-only.
 
 Manual/device/rendered accessibility/installability/network/storage/service-worker/push/no-JS gates remain NOT RUN. B2G-8.5 IN PROGRESS / NOT SEALED; no owner acceptance inferred. See Session 374 report.
+
+
+### Session 376 — current candidate and manual stack-layout risk
+
+Exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS for 8.5 source tests, inherited network UX 28/28, AdminEditors 16/16, TypeScript, production build and repository assertions. Current PR #25 head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca` is 25 commits ahead/0 behind, docs/control/report/work-register only. New run 48158471966 is CANCELLED. A source-derived potential overlap risk in fixed-position variable-height status banners remains unverified pending narrow/200% zoom rendered execution. All manual/device/browser/assistive-tech/network/storage/worker/push/no-JS acceptance remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 376 report.
