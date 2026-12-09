@@ -1,3 +1,22 @@
+## Current checkpoint — Senior Session 424 (2026-12-09)
+
+B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 424 added 86 primary-source source-review annotations across the 525-row semantic ledger (now 24 columns) and 32/59 F07 exam-authority annotations (now 128 columns). The 37 exact-cycle/notice-unbound F07 rows remain unbound; no canonical cycle IDs or relations were created.
+
+Evidence strengthened:
+- WBPRB official mandate supports 20 of 24 mixed-family authority-post rows; fire-service and Probation-cum-After Care Officer rows remain unresolved under that mandate.
+- WBBPE official notices support six primary/primary-special-education post rows; five secondary/upper-primary/higher-secondary/Clerk/Group-D rows are WBBPE-scope mismatch candidates with WBSSC evidence; Headmaster and Librarian remain unresolved.
+- PSC issuer-hosted notices support Clerkship 2023, Food SI 2018, ICDS 2019, Miscellaneous Services 2023, MVI 2018, Fire Operator 2018 and Forest Service 2018. Other post/service matches are marked exact, partial or still unresolved without over-normalising.
+- High Court's official 2024 LDA notice explicitly uses Formflix for e-admit cards; Formflix is a portal, not conducting authority. This is a canonical role-correction candidate, not applied.
+- WBMSC statutory remit and utility employer/cycle distinctions are carried forward; official WBMSC original ad recovery remains open.
+
+The original 147 LOW-confidence rows remain the denominator; 86 received Session 424 source review, 61 remain untouched. Of 95 lexical-only exam-post rows, 49 received Session 424 review and 46 remain untouched. These are review counts, not acceptance counts.
+
+Updated deterministic validator requires semantic 525x24 / 86 source-reviewed and F07 59x128 / 32 source-reviewed, preserves 37 exact-cycle gaps and asserts no unapproved cycle rows. Exact-head push run 48258423163 and PR run 48258434055 both PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+
+No canonical relation/role/identity/cycle mutation, DB write, deployment, billing or PR merge. PR #28 remains OPEN/DRAFT/UNMERGED. See [Session 424 report](session-reports/SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md). B2G-9.0's qualified seal and B2-F G-11 deferred status remain unchanged.
+
+---
+
 ## Current checkpoint — Senior Session 423 (2026-12-09)
 
 B2G-9.1 remains IN PROGRESS / NOT SEALED. Session 423 reverified the official Government of West Bengal Co-operation Department Rules 104A–106 and 152, strengthening the statutory distinction between co-operative-society recruitment/WEBCSC and the municipal commission. F07 #5 now has append-only first-party statutory evidence; official webcsc.org notice originals and exact bank/post/cycle mapping remain open. F07 is 59 rows / 124 columns with 37 exact-cycle/notice-unbound edges unchanged.
