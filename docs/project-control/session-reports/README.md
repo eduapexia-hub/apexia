@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 398)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-398-senior-B2G9-1-power-utility-and-cooperative-authority-recheck.md](SESSION-2026-12-09-398-senior-B2G9-1-power-utility-and-cooperative-authority-recheck.md) | Sole Senior — B2G-9.1 power utility and cooperative authority recheck | Reverified WBERC's regulatory remit, separate WBSEDCL/WBSETCL recruitment notices, and cooperative statutory recruitment routes. Annotated edges #5, #40, #42 and #43; no authority/cycle mutations. |
+
 ## New report — 2026-12-09 (Session 397)
 
 | Report | Agent / task | Summary |
