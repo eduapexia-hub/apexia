@@ -6,7 +6,7 @@
 - The separate WBMSC 09/2025 NKDA original remains unverified. Raw bytes/SHA/Git blob were not retained for the 12/2025 and 02/2026 portal PDFs. No canonical cycle/post/role changes were applied.
 - Bounded owner decision packet: `docs/b2g/B2G-9.1_SESSION437_WBMSC_CYCLE_OWNER_DECISION_PACKET.md`. D-B2G-032 remains limited to its exact 35 approved rows; the 24 held rows remain excluded. The Session 437 proposal is a separate owner decision.
 - B2G-9.1 remains IN PROGRESS / NOT SEALED. PR #28 remains OPEN / DRAFT / UNMERGED. Residual 10 evidence-open gaps, 8 held rows, three contradicted rows, PDF byte custody, semantic/source review and external independent senior review remain.
-- B2G-8.3 offline-cache implementation is being resumed on separate PR #29; do not treat it as sealed until its exact CI and remaining acceptance gates are verified.
+- B2G-8.3: D-B2G-033 owner-authorized implementation candidate on PR #29; push/PR CI runs 48375001284 and 48375020039 pass (17 offline integration, 7 worker safety, inherited 8.4/8.5 regression suites); manifest inventory 1,327 resources / 81.7 MB decoded. No production key, physical device, supported-device storage, release-wide snapshot atomicity, bounded quota eviction/retry or read-back proof; remain IN PROGRESS / NOT SEALED. 8.4–8.6 implementation remains sealed.
 - B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; do not start M6.
 
 ---
