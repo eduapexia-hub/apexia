@@ -1,3 +1,15 @@
+## Senior Session 384 — B2G-8.6 audit correction and replacement CI (2026-12-09)
+
+- Candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`; exact run [48237067468](https://github.com/eduapexia-hub/apexia/actions/runs/48237067468). Latest poll: setup, npm ci, TypeScript PASS; production build IN_PROGRESS; all later gates pending.
+- Static audit fixed: shared JS/CSS file metrics memoized; inline JS reported separately and excluded from external JS subtotal; Brotli quality 5/gzip level 9; full generated HTML path inventory emitted.
+- New fixture test `tests/b2g86/static-artifact-audit.test.mjs` covers no inline-JS double count, generated route inventory, and missing local assets. Intermediate run 48236783051 passed this fixture (steps 1–9) but was cancelled during audit after Brotli optimization; no inherited suite pass claimed.
+- Prior run 48234137643 was cancelled during audit; steps 1–8 passed, later regression steps skipped.
+- Historical source route inventory = 37 entries; named output smoke check = 13; revised audit will emit full generated HTML denominator for the exact export, not a one-to-one source-route mapping.
+- Approved 8.1 freshness/privacy contract unchanged; worker remains network-only, no Cache Storage content reads/writes. Offline asset cache N/A. No-JS browser and fresh CWV/HTTP evidence NOT RUN; 8.5 manual qualifications carry.
+- Session 384 report indexed. B2G-8.6 IN PROGRESS / NOT SEALED; B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Session 383 static-audit accounting addendum (2026-12-09)
 
 - Source review found the per-route combined-size estimate double-counts inline JS (already within HTML, then added again to JS). Treat per-route combined totals as provisional; correct with a fixture regression after run 48234137643 reaches terminal status. No code change during active run.
