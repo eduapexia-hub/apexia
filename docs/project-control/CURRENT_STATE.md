@@ -1,6 +1,6 @@
 ## Current checkpoint — Senior Session 421 (2026-12-09)
 
-B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. Session 421 added a 525-row / 20-column semantic triage inventory for all 380 authority-post and 145 exam-post legacy edges. The inventory distinguishes employer, recruiter/conducting body, portal, legacy host, eligibility-test and post-family semantics; it does not mutate canonical relations. Structural uniqueness/orphan results are inherited from Session 419. High-confidence exceptions include 53 exact alias-duplicate edges (46 PSC legacy host + 7 WBSSC old host), 12 DLSA/WBSLSA-to-Panchayat contradictions, two WBERC utility-employer contradictions, eight non-Group-D WBGDRB edges and two WBSSC post-family contradictions. 37 of 59 F07 edges remain unbound to exact cycle/notice. The 95 exam-post lexical text matches are not source verification. No canonical changes, tests/build/Actions, DB changes or deployment.
+B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. Verified branch HEAD: `5e0192dcb25d1283276f2db7a86b13342a325e95`. Session 421 added a 525-row / 20-column semantic triage inventory for all 380 authority-post and 145 exam-post legacy edges. The inventory distinguishes employer, recruiter/conducting body, portal, legacy host, eligibility-test and post-family semantics; it does not mutate canonical relations. Structural uniqueness/orphan results are inherited from Session 419. High-confidence exceptions include 53 exact alias-duplicate edges (46 PSC legacy host + 7 WBSSC old host), 12 DLSA/WBSLSA-to-Panchayat contradictions, two WBERC utility-employer contradictions, eight non-Group-D WBGDRB edges and two WBSSC post-family contradictions. 37 of 59 F07 edges remain unbound to exact cycle/notice. The 95 exam-post lexical text matches are not source verification. No canonical changes, tests/build/Actions, DB changes or deployment.
 
 ---
 
@@ -12,7 +12,7 @@ B2G-9.1 remains IN PROGRESS / NOT SEALED on PR #28 OPEN/DRAFT/UNMERGED. All seve
 
 # Current State — Apexia Jobs
 
-**As of:** 2026-12-09, Senior Session 420  
+**As of:** 2026-12-09, Senior Session 421  
 **Repository:** `eduapexia-hub/apexia`  
 **Active branch:** `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 **Pull request:** [#28 — B2G-9.1](https://github.com/eduapexia-hub/apexia/pull/28), OPEN / DRAFT / UNMERGED
