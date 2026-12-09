@@ -4,7 +4,7 @@
 **Workstream:** M5 → B2 → B2G-9 → B2G-9.1  
 **Branch:** `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 **Starting SHA:** `a8a6935a8abc4ef8926351d054d75dbe749356e4`  
-**Ending SHA:** recorded in the final PR #28 head after this report/control-record sync.  
+**Ending SHA:** `a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a` (PR #28 current head; later descendants after tested code candidate are project-control/report-only).  
 **PR:** #28 — OPEN / DRAFT / UNMERGED.
 
 ## Objective
