@@ -1,3 +1,20 @@
+## Senior Session 424 — primary-source cycle and authority reconciliation (2026-12-09)
+
+- Continued from Session 423 on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
+- Appended Session 424 source status/locators/scope/gap columns to the semantic audit (525 rows / 24 columns) and F07 crosswalk (59 rows / 128 columns).
+- Semantic source review: 86/525 rows; includes 37 low-confidence WBPRB/WBBPE authority-post rows and 49 exam-post lexical/alias rows. 61 of original 147 LOW-confidence rows remain untouched; 46 of 95 lexical-only exam-post rows remain untouched.
+- F07 source review: 32/59 rows. Exact-cycle/notice-unbound remains 37/59; no canonical cycle rows/IDs minted.
+- WBPRB official mandate supports 20/24 service-family rows; 4 remain unresolved under reviewed mandate. Exact WBPRB Excise Constable 2019, Warder 2023, WBP/KP Constable 2024, WBP SI 2024 and KP SI/Sergeant 2023 sources reverified.
+- WBBPE primary teacher and primary special-education sources support six rows; five secondary/upper-primary/higher-secondary/Clerk/Group-D rows marked scope mismatch candidates with WBSSC primary-source evidence; Headmaster/Librarian remain unresolved.
+- PSC exact source cycles reverified: Clerkship 2023, Food SI 2018, ICDS 2019, Misc Services 2023, MVI 2018, Fire Operator 2018, Forest Service 2018, WBCS 2023 preference sheet and Audit & Accounts 2024.
+- High Court 2024 LDA notification proves Formflix is an e-admit-card portal for that bounded cycle; current canonical `conducting` role is a role-correction candidate, not applied. District judiciary notices distinguish City Civil Court as employer for its own posts.
+- Carried forward UDMA Order 127/2025, WBMSC employer-specific cycle evidence, WBERC-vs-utility distinction, WBSEDCL/WBSETCL Office Executive split.
+- Updated `scripts/assert-b2g91-reconciliation.mjs` to enforce Session 424 denominators and role evidence; exact-head push run 48258423163 PASS and PR run 48258434055 PASS at `1af433b3e179e231cd02147022a7ef8315bf98a2`.
+- Report: `session-reports/SESSION-2026-12-09-424-senior-B2G9-1-primary-source-cycle-and-authority-reconciliation.md`.
+- No canonical relations/roles/identities/cycles, database writes, deployment, billing or PR merge. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 423 — B2G-9.1 co-operative rules and reconciliation integrity (2026-12-09)
 
 - Start branch: `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; handover SHA verified at entry: `07a2c583277a9bc34c0b648ed26c382cde2449f8`.
