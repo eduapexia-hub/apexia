@@ -1,3 +1,14 @@
+## Cross-stream B2G-8.3 evidence — Session 436 (separate PR #29 branch)
+
+- Branch: `senior/b2g8-relay-recovery-2026-12-09`; PR #29 OPEN / DRAFT / UNMERGED.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md`.
+- Implementation dossier: `docs/b2g/B2G-8.3_SIGNED_OFFLINE_CACHE_IMPLEMENTATION_2026-12-09.md`.
+- Owner authorization D-B2G-033; push run 48375001284 and PR run 48375020039 SUCCESS at code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Offline integration 17/17; worker safety 7/7; inherited 8.4 network UX 28/28, AdminEditors 16/16 and 8.5 source regression 10/10. TypeScript/build/route-bank/bundle/artifact PASS.
+- 1,327 eligible resources / 81,678,878 decoded bytes; production build remains unsigned/network-only. B2G-8.3 is not sealed; production key, device/storage, release-wide atomicity, quota eviction/retry and read-back gates remain open. 8.4–8.6 implementation remains sealed.
+
+---
+
 ## Senior Session 437 — WBMSC source recovery and F07 disposition
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-09-437-senior-B2G9-1-WBMSC-primary-source-recovery-and-disposition.md`.
