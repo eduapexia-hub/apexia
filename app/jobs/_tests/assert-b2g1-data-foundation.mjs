@@ -370,6 +370,25 @@ for (const [i, edge] of cycleAuthorityRows.entries()) {
 ok(`exam_cycles: ${cycleRows.length} cycle(s) schema-checked`);
 ok(`exam_cycle_authority: ${cycleAuthorityRows.length} cycle-scoped role edge(s) schema-checked`);
 
+const authorityAliases = relations.authority_aliases;
+if (!Array.isArray(authorityAliases)) fail("authority_aliases: collection is missing or not an array");
+const aliasRows = Array.isArray(authorityAliases) ? authorityAliases : [];
+const aliasIds = uniqueIndex(aliasRows, "alias_slug", "authority_aliases");
+endpoint(aliasRows, "alias_slug", authorityIds, "authority_aliases");
+endpoint(aliasRows, "canonical_authority_slug", authorityIds, "authority_aliases");
+for (const [i, alias] of aliasRows.entries()) {
+  if (alias.alias_slug === alias.canonical_authority_slug) fail(`authority_aliases: alias and canonical authority are identical at row ${i + 1}`);
+  if (typeof alias.alias_host !== "string" || !alias.alias_host.trim()) fail(`authority_aliases: missing alias_host at row ${i + 1}`);
+  if (!Object.hasOwn(alias, "source_url")) fail(`authority_aliases: source_url must be explicit (HTTPS or null) at row ${i + 1}`);
+  if (alias.source_url !== null && alias.source_url !== undefined && !isHttpsSource(alias.source_url)) fail(`authority_aliases: source_url must be HTTPS or null at row ${i + 1}`);
+  if (!EXAM_EVIDENCE_GRADES.includes(alias.evidence_grade)) fail(`authority_aliases: invalid evidence_grade at row ${i + 1}`);
+  if (!EXAM_VERIFICATION_STATUSES.includes(alias.verification_status)) fail(`authority_aliases: invalid verification_status at row ${i + 1}`);
+  if (typeof alias.scope_note !== "string" || !alias.scope_note.trim()) fail(`authority_aliases: missing scope_note at row ${i + 1}`);
+  if (alias.verification_status === "verified" && (alias.evidence_grade !== "primary_exact" || !isHttpsSource(alias.source_url))) fail(`authority_aliases: verified alias lacks exact primary HTTPS evidence at row ${i + 1}`);
+  if (cycleAuthorityRows.some((edge) => edge.authority_slug === alias.alias_slug)) fail(`authority_aliases: alias ${alias.alias_slug} must not be used as an active cycle-role endpoint`);
+}
+ok(`authority_aliases: ${aliasRows.length} alias crosswalk row(s) schema-checked`);
+
 for (const [i, exam] of exams.entries()) {
   if (!Object.hasOwn(exam, "source_url")) fail(`exams: source_url field is missing on ${exam.slug}`);
   if (exam.source_url !== null && exam.source_url !== undefined && !isHttpsSource(exam.source_url)) fail(`exams: source_url must be HTTPS or null on ${exam.slug}`);
