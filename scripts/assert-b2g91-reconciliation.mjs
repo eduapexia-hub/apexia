@@ -46,7 +46,7 @@ const unique = (items) => new Set(items).size === items.length;
 const pair = (a, b) => `${a}| ${b}`.replace("| ", "|");
 
 const sourceFiles = {
-  authorities: ["public/data/jobs/authorities.json", "49b08381ec2af26409e2248296d0fb37b857dda2"],
+  authorities: ["public/data/jobs/authorities.json", "49b08381ec2af26409c3714860d9a094c4295b2d"],
   posts: ["public/data/jobs/posts.json", "bd99acaf4fae5c03b448df3c0c6951c5c90119df"],
   exams: ["public/data/jobs/exams.json", "5bf9c33877578fe0a68d1574d2ffad488296071b"],
   relations: ["public/data/jobs/relations.json", "15126f62c5949d16818bf230d8bd8d9212abd0c1"],
