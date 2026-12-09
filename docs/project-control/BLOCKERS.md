@@ -1,3 +1,13 @@
+## Senior Session 380 — B2G-8.5 qualified closure and 8.6 handoff (2026-12-09)
+
+- **B2G-8.5 closure decision:** OWNER ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-029, based on exact successful source/CI evidence and the owner's explicit instruction to proceed. This does not waive or pass the manual matrix.
+- **Carried qualifications — NOT RUN:** physical Android/browser installability and standalone launch; rendered landscape/large-text/200% zoom/safe-area/notice overlap; keyboard/focus; TalkBack/desktop screen reader; computed contrast; offline/API failure/reconnect/retry/input preservation; storage/clear-data/reinstall; service-worker lifecycle/multi-tab; push/deep-link; no-JS routes. These remain visible for later B2G-8 and product closeout; execute where feasible during 8.6 or retain as NOT RUN.
+- Exact CI blocker CLOSED: Actions run 48232456888 SUCCESS at `fc3ebf9f5d02fb1183b09a132d37853ae0ecf319`; 10 focused source assertions, inherited suites, TypeScript, production build and repository assertions PASS.
+- **Next active work:** B2G-8.6 performance/integrity/regression. Entry is owner-authorized by this qualified 8.5 close; exact-SHA baseline, route/offline asset completeness, version transitions, no-JS fallback, bundle/asset budgets, performance and regression checks remain to be scoped and executed.
+- PR #25 OPEN/DRAFT/UNMERGED; no merge/deployment/production/DB/schema/RLS/auth/secrets/billing action. B2G-8 overall NOT SEALED; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 ineligible.
+
+---
+
 ## Senior Session 379 — B2G-8.5 current blockers (2026-12-09)
 
 - **Layout source remediation:** install prompt max-height now accounts for measured notice-stack height and top/bottom safe-area insets; no-notice fallback accounts for bottom safe area. Source regression assertions added.
