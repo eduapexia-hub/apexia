@@ -1,3 +1,13 @@
+## Senior Session 383 — B2G-8.6 route, freshness and offline-boundary review (2026-12-09)
+
+- Re-polled exact candidate run 48234137643: steps 1–8 PASS; static audit step 9 IN_PROGRESS; inherited suites 10–13 PENDING. Job-log retrieval still returns storage 404 while active; not a test failure.
+- Reconciled route counts: 37/37 source route entries were enumerated in Sessions 344/355; existing export smoke gate checks 13 named paths; full generated HTML route denominator remains OPEN.
+- Re-read approved B2G-8.1 freshness/privacy contract and current fail-closed worker regression. Network-required default; no personal/account/admin/mutation or Supabase-published content caching; current worker remains network-only. Offline asset-cache completeness is N/A to current worker.
+- No-JS browser test, fresh browser/Core Web Vitals/HTTP waterfall and carried 8.5 manual checks remain NOT RUN.
+- Added report `session-reports/SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md` and indexed it. No source/workflow changes; no acceptance or deployment.
+
+---
+
 ## Senior Session 382 — B2G-8.6 exact-run follow-up (2026-12-09)
 
 - Verified PR #26 current branch/head and confirmed ten commits after tested candidate 517d005 are project-control/session-report documentation only.
