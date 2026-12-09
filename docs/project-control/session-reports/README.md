@@ -1,3 +1,11 @@
+## New report — 2026-12-09 (Session 435)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-435-senior-B2G8-relay-recovery-and-closeout-gate.md](SESSION-2026-12-09-435-senior-B2G8-relay-recovery-and-closeout-gate.md) | Sole Senior — B2G-8 relay recovery and overall closeout gate | Reconciles PR #24–#26 exact candidates and owner-accepted 8.4–8.6 seals. Identifies B2G-8.3 offline-cache delivery as the remaining overall gate; safety-only D-B2G-027 does not authorize Cache Storage reads/writes. No code/cache/DB/deployment changes; owner scope/security decision required before cache enabling.
+
+---
+
 ## New report — 2026-12-09 (Session 386)
 
 | Report | Agent / task | Summary |
