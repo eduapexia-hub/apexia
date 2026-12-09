@@ -38,6 +38,8 @@ assert.match(pushSetup, /Manage browser alerts/);
 assert.match(pushSetup, /You can remove this browser's subscription at any time/);
 assert.match(pushSetup, /await postPush\(\{ mode: "unsubscribe"[\s\S]*?const browserRemoved = await sub\.unsubscribe\(\)/);
 assert.match(pushSetup, /setManageAvailable\(true\);[\s\S]*?setDone\(true\)/);
+assert.match(pushSetup, /subscriptionRemoved/);
+assert.match(pushSetup, /Register again/);
 assert.match(adminPage, /Local convenience PIN/);
 assert.doesNotMatch(adminPage, /Owner PIN/);
 assert.match(privacyPolicy, /not automatically synced to your account by the current app flow/);
@@ -45,4 +47,4 @@ assert.doesNotMatch(privacyPolicy, /bookmarks/);
 assert.match(privacyPolicy, /does not yet have a verified, monitored data-rights request channel/);
 assert.doesNotMatch(privacyPolicy, /You may view, correct, export or delete your account data at any time/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (35 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (37 assertions)");
