@@ -1,3 +1,13 @@
+## Senior Session 401 — B2G-9.1 WBMSC statutory and municipal cycle recheck (2026-12-09)
+
+- Reopened official UDMA Order 127(Law), 03-03-2025: WBMSC statutory recruitment framework for ULBs, industrial township authorities, Development Authorities and UDMA organisations; requisition route varies by employer type. Web ref: turn776074view0, lines 8–36.
+- Rechecked issuer-authored candidate ads: KMC FSO Advt 3/2022, KMC Junior Assistant Advt 1/2022 and 15/2024, KMC Mazdoor 2020/2022/2025 (with Paribesh Bandhu separate), KMC SAE 01/02/05 of 2023, NKDA Advt 09/2025, Changrabandha DA Advt 12/2025, 13 DAs Computer Assistant Advt 02/2026. Ads retain their host provenance and cycle-specific employers; no generic exam scheme inferred.
+- WBMSC main domain mscwb.org returned a verification challenge. Advt 09/2025 copy is mirror-hosted; Advt 12/2025 and 02/2026 are application-portal-hosted; first-party main-site originals remain a source recovery task. Web refs: turn314424view1, turn366384view2.
+- Appended four Session 401 columns for edges #34–37 and #57. No canonical cycle IDs or graph mutations.
+- Report: docs/project-control/session-reports/SESSION-2026-12-09-401-senior-B2G9-1-WBMSC-statutory-and-municipal-cycle-recheck.md. No tests/Actions/DB/runtime/deployment/billing/merge. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 400 — B2G-9.1 WBPRB police cycle reconciliation (2026-12-09)
 
 - Reopened WBPRB Excise Constable 2019 archive and applicant information; exact cycle and Finance Department context verified. Web refs: turn900432view6, turn900432view7.
