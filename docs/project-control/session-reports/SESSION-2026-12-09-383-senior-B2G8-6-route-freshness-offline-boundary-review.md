@@ -65,3 +65,7 @@ Reviewed `tests/b2g83/service-worker-safety.test.mjs`: it asserts no fetch inter
 - Candidate: https://github.com/eduapexia-hub/apexia/commit/517d005d00f5dacc8e47de481e8becddf1b9fe97
 - Route inventory: docs/b2g/B2G-8.0_EXISTING_PWA_IMPLEMENTATION_AND_CLAIMS_INVENTORY_2026-12-08.md
 - Offline/freshness contract: docs/b2g/B2G-8.1_OFFLINE_PRODUCT_CONTRACT_AND_FRESHNESS_SEMANTICS_2026-12-08.md
+
+## Static audit metric-accounting finding (source review)
+
+A further source review found a deterministic accounting issue in the audit's per-route estimate: inline JavaScript bytes are included in the full HTML file's raw/gzip size and are then added again to `jsRaw`/`jsGzip`, which is included in `totalReferencedRaw`/`totalReferencedGzip`. This double-counts inline scripts in per-route total estimates. Global HTML totals and separate JS/CSS asset inventories are not affected by that specific double count, but per-route combined totals must be treated as provisional until corrected. The current CI run is allowed to finish unchanged; after its terminal result, correct the accounting and add a focused fixture regression, then rerun exact-SHA CI. Do not use the affected per-route total as a release acceptance metric before that fix.
