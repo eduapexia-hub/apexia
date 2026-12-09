@@ -1,3 +1,12 @@
+## Session 389 — B2G-9.0 search-index and sitemap target audit (2026-12-09)
+
+- `public/jobs/search.json`: 662 rows; kinds authority 268 / exam 35 / post 348 / register 4 / notice 7; 659 distinct URL strings; all targets present in exact generated Git tree. Four register rows share `/jobs/registers/`; seven notice fragments map via M4 D6 to vacancy details.
+- `public/sitemap.xml`: 732 URLs / 688 Jobs URLs; zero duplicates; all 688 Jobs target files present. 44 non-Jobs Next routes require separate build-output mapping.
+- Full row-level evidence: `docs/b2g/B2G-9.0_SEARCH_INDEX_TARGET_AUDIT_SESSION389_2026-12-09.csv`.
+- Report: `session-reports/SESSION-2026-12-09-389-senior-B2G9-0-search-index-and-sitemap-target-audit.md`.
+
+---
+
 ## Session 388 — B2G-9.0 route and Jobs index inventory (2026-12-09)
 
 - Exact Git tree: 37 app page entry files and one route handler; full list in `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv` (38 rows).
