@@ -1,3 +1,12 @@
+## Senior Session 388 — B2G-9.0 route and generated Jobs inventory reconciliation (2026-12-09)
+
+- Exact current tree: 37 app page entries + one JSON route handler; committed sitemap 732 URLs / 688 Jobs URLs; Jobs search index 662 rows, 659 distinct URL strings, seven notice fragments. Distinct denominators recorded.
+- Added 38-row `docs/b2g/B2G-9.0_PRODUCT_SURFACE_ROUTE_INVENTORY_SESSION388_2026-12-09.csv`; legacy M4 133/44/89 classification is historical source-level evidence only (rendered build not obtained).
+- Dynamic concrete URL/sitemap, search duplicates/targets, generated page discovery/orphans, shared components, storage/persistence, learning/syllabus/source evidence and test-owner mapping remain OPEN. B2G-9.0 inventory partial; 9.1 gated.
+- No app/data/generated/runtime/DB/deployment/billing changes. See Session 388 report.
+
+---
+
 ## Senior Session 387 — B2G-9.0 product surface inventory kickoff (2026-12-09)
 
 - Started owner-authorized B2G-9.0 on isolated branch `senior/b2g90-product-surface-inventory-2026-12-09`, draft PR #27 stacked on PR #26 branch.
