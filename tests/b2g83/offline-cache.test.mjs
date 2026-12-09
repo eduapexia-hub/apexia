@@ -230,6 +230,17 @@ test("unknown storage quota fails closed for writes but does not block valid net
   assert.equal(h.store.get("apexia-offline-v1-b2g83-test-build")?.has(ORIGIN + "/_next/static/chunks/app-abcdef123456.js") || false, false);
 });
 
+test("a page is not announced as saved when quota prevents its cache commit", async () => {
+  const h = harness();
+  await h.activate();
+  h.setQuota(100, 100);
+  const result = await h.dispatch(h.pageRequest("/about"));
+  assert.equal(await result.text(), h.fixture.about);
+  assert.equal(h.messages.length, 0);
+  const cache = h.store.get("apexia-offline-v1-b2g83-test-build");
+  assert.equal(cache?.has(ORIGIN + "/about") || false, false);
+});
+
 test("a bad release signature disables caching rather than falling back to an untrusted manifest", async () => {
   const f = makeFixture();
   f.signed = { ...f.signed, buildId: "tampered-build" };
