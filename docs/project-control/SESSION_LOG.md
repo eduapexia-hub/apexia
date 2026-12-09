@@ -1,3 +1,15 @@
+## Senior Session 413 — B2G-9.1 WBHRB current-host and domain-boundary reverification (2026-12-09)
+
+- Starting verified PR HEAD: 687036b3bd593445f4b4322a88c29ca643a6fa32; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; PR #28 OPEN / DRAFT / UNMERGED.
+- Reopened the live WBHRB homepage: it self-identifies as the Board's "Only Official Website" at wbhealthprotal.org and lists post-specific advertisements and HRB SEC / H&FW follow-up notices.
+- Distinguished the separate hr.wbhealth.gov.in ApplicantLogin page, which identifies Department of Health and Family Welfare and hosts district/programme applications; the inspected page does not prove WBHRB ownership or redirect/alias relationships.
+- F07 #23/#24 annotated with bounded current-host evidence; hrb.wb.gov.in and wbhrb.in remain unresolved historical/alternate-domain observations. No alias merge, cycle IDs, appointing-employer inference or canonical relation changes.
+- F07 ledger: 59 data rows / 92 columns, uniform widths; 37 exact-cycle/notice-unbound rows remain unbound. Session 413 appended four columns; only #23/#24 reverified. Ledger commit c209c3c2576b869eea859b0358e7535d32481284.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-09-413-senior-B2G9-1-WBHRB-current-host-and-domain-boundary-reverification.md`; report commit fb87d614b44c780347c0309c7b170e8321d938fd.
+- No tests/Actions/build/runtime/DB/app/schema/canonical writes, deployment, billing, merge or PR closure. B2G-9.1 remains IN PROGRESS.
+
+---
+
 ## Senior Session 408 — B2G-9.1 ICDS and Miscellaneous Services cycle reconciliation (2026-12-09)
 
 - Starting PR HEAD: `629cad3d9cdd033acd5a18527babbf03cdd76e06`; branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`.
