@@ -1,3 +1,11 @@
+## Current execution checkpoint — Senior Session 394 (2026-12-09)
+
+- B2G-9.1 structural crosswalk of 59 public exam_authority edges to F07 ledger: 59/59 exact composite-key matches and 59/59 role-value matches. This is not primary-source re-verification.
+- 37/59 remain unbound to exact cycle/notice; 12 PSC legacy-domain aliases preserved; contradictions, composite-family, role-misclassification, successor and host-only dispositions remain unchanged.
+- Next: primary-source evidence triage for unbound and role-misclassified edges; distinguish issuer, authority identity, host alias, recruiting authority, exam conductor and employer. No canonical mutations or inferred cycle IDs.
+
+---
+
 ## Current execution checkpoint — Senior Session 393 (2026-12-09)
 
 - B2G-9.0 is owner-accepted SEALED WITH QUALIFICATIONS under D-B2G-031; PR #27 remains draft/unmerged as a stacked evidence branch.
