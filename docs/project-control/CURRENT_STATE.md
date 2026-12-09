@@ -1,3 +1,10 @@
+## Current verified checkpoint — Senior Session 401 (2026-12-09)
+
+- B2G-9.1 remains IN PROGRESS on PR #28. Session 401 reverified first-party UDMA Order 127(Law), 03-03-2025, confirming WBMSC recruitment framework for ULBs, industrial township authorities, Development Authorities and other UDMA organisations; requisition routes differ by employer type.
+- F07 edges #34–37 and #57 now carry bounded statutory/cycle evidence. KMC FSO, Junior Assistant, Conservancy Mazdoor and SAE advertisements are distinct cycles/post groups; WBMSC remains commission, named KMC/NKDA/other Development Authorities remain employers. WBMSC umbrella Ads 09/2025, 12/2025 and 02/2026 each have distinct employer/post scope.
+- WBMSC main domain returned a verification challenge; historical/2025 ads include secondary-mirror and Commission application-portal copies. Provenance limitations remain; no mirror promoted to canonical source_url. See docs/project-control/session-reports/SESSION-2026-12-09-401-senior-B2G9-1-WBMSC-statutory-and-municipal-cycle-recheck.md.
+- No cycle IDs or canonical graph/DB mutations; no tests, Actions, deployment, billing, merge or PR closure.
+
 ## Current verified checkpoint — Senior Session 400 (2026-12-09)
 
 - B2G-9.1 remains IN PROGRESS on PR #28. Session 400 reverified official WBPRB sources for Excise Constable 2019 (#6), WBP and KP Constable 2024 (#44), and WBP SI 2024 / KP SI 2023 (#45).
