@@ -90,3 +90,12 @@ A follow-up Session 428 current-gap CSV and validator assertion were committed a
 - B2G-9.0 remains owner-accepted SEALED WITH QUALIFICATIONS (D-B2G-031).
 - B2-F G-11 remains DEFERRED.
 - M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+
+## Follow-up current-gap validator correction
+
+- The new 37-row current-gap disposition assertion initially failed in run **48265923699** because the historical gap CSV was referenced before its declaration (`ReferenceError: Cannot access 'cycleGapCandidates' before initialization`). The focused contract and full B2G-1 data-foundation checks had passed in that run; the B2G-9.1 validator failed before build.
+- Corrected the declaration order in `scripts/assert-b2g91-reconciliation.mjs`; no data or expected counts were relaxed.
+- Expanded the workflow path filter to include B2G-9.1 review-packet Markdown files.
+- Exact-head rerun **48266096490** is in progress on `9670ed76a05597f8e4a29b7258bdcd4c02020867`. Do not claim the current-gap assertion passed until this run completes successfully.
+- Independent review packet is prepared at `docs/b2g/B2G-9.1_SESSION428_INDEPENDENT_REVIEW_PACKET.md`.
