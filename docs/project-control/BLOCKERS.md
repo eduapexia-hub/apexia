@@ -2373,3 +2373,10 @@ Still OPEN / NOT RUN: physical Android/browser installability and standalone lau
 **Closed:** Exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1` Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS: npm ci, eight B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Current PR #25 head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d` is 12 docs/control-only commits ahead; application/test/package/workflow source unchanged.
 
 **Still OPEN / NOT RUN:** named Android/browser installability and standalone launch; rendered narrow/landscape/large-text/200% zoom/safe-area/reflow; keyboard/focus; TalkBack/desktop screen reader; rendered contrast; airplane-mode/origin/API failure/reconnect/retry/input preservation; storage pressure/clear-data/reinstall; worker waiting/activation/multi-tab; push/deep-link and no-JS route checks. B2G-8.5 remains IN PROGRESS / NOT SEALED. Do not infer device/browser acceptance from CI or preview. See Session 374.
+
+
+### Session 375 — source gaps reconciled; runtime/manual gate remains open
+
+Session 356 checklist has stale source findings: current source now includes offline status live-region semantics, responsive/wrapping install prompt with safe-area and 44px controls, contrast assertions, visible focus indicator and reduced-motion override assertions. Do not continue calling these absent in source. However, these tests do not prove rendered/browser/assistive-tech behavior.
+
+Still OPEN / NOT RUN: Android/browser install and standalone/update/deep-link; narrow/landscape/large text/200% zoom/safe-area/reflow and fixed-notice stacking; keyboard/focus; TalkBack/desktop screen reader; actual computed contrast; airplane/offline/origin/API failure/reconnect/retry/input preservation; storage pressure/clear/reinstall; worker waiting/activation/multi-tab; push and no-JS route. B2G-8.5 IN PROGRESS / NOT SEALED. Session 375 details.
