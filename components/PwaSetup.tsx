@@ -2,8 +2,9 @@
 import { useEffect, useRef, useState } from "react";
 
 /* Step 212 PWA: registers the service worker, shows a golden install pill
-   and a warm offline notice. The worker remains network-only; no offline
-   content is promised and update activation remains browser-controlled. */
+   and a warm offline notice. Offline fallback is limited to previously saved,
+   signed and integrity-checked public resources; live services and update
+   activation remain network/browser controlled. */
 export default function PwaSetup() {
   const [deferred, setDeferred] = useState<any>(null);
   const [dismissed, setDismissed] = useState(false);
@@ -141,7 +142,7 @@ export default function PwaSetup() {
       {hasStatusNotice && <div ref={statusStackRef} style={{ position: "fixed", top: "max(8px, env(safe-area-inset-top, 0px))", left: 0, right: 0, zIndex: 9999, display: "flex", flexDirection: "column", alignItems: "center", gap: 8, padding: "0 8px", boxSizing: "border-box", pointerEvents: "none" }}>
       {offline && (
         <div role="status" aria-live="polite" aria-atomic="true" style={{ pointerEvents: "auto", background: "linear-gradient(135deg,#FFF3C4,#FFD54F)", color: "#7A4d00", border: "2px solid #E8A100", borderRadius: 16, padding: "8px 14px", fontSize: 13, fontWeight: 700, boxShadow: "0 4px 14px rgba(180,120,0,.35)", width: "max-content", maxWidth: "100%", boxSizing: "border-box", whiteSpace: "normal", overflowWrap: "anywhere", textAlign: "center" }}>
-          📴 You’re offline. Saved public pages, lessons and seed mocks may be available on this device; live services and unsaved content need a connection.
+          📴 You’re offline. Previously saved, integrity-checked public pages, lessons and seed mocks may be available on this device; live services and unsaved content need a connection.
         </div>
       )}
       {offline && offlineContentStatus && (
