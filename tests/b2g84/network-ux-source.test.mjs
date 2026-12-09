@@ -260,10 +260,15 @@ test("practice completion is duplicate-guarded and preserves answers if local sa
   assert.match(practice, /Your answers are still on this page/i);
   assert.match(practice, /role="alert"/);
 });
-test("question bank loader makes no service-worker cache or offline guarantee", () => {
+test("question-bank loader uses credential-free requests eligible for the signed worker cache", () => {
   const bank = source("../../lib/bankClient.ts");
-  assert.match(bank, /network-only service worker provides no[\s\S]*Cache Storage or offline-availability guarantee/i);
-  assert.doesNotMatch(bank, /runtime-cached by the service worker/i);
+  const worker = source("../../public/sw.js");
+  assert.equal((bank.match(/credentials: "omit"/g) || []).length, 3);
+  assert.match(bank, /signed, integrity-checked offline cache/i);
+  assert.match(worker, /request\\.credentials !== "omit"/);
+  assert.match(worker, /validateQuestionRows/);
+  assert.match(worker, /bank_manifest_unavailable_or_invalid/);
+  assert.doesNotMatch(bank, /caches\\.(?:open|put|delete)/);
 });
 
 test("admin question-bank count reports unavailable and offers a same-operation retry", () => {
