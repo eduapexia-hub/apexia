@@ -1,3 +1,7 @@
+## Session 404 extension — additional PSC Food SI evidence
+
+Session 404 also reverified the official PSC result/recommendation for Sub-Inspector in Subordinate Food & Supplies Service, Grade-III, 2018, Advt. 26/2018, and the PSC annual report's 27-01-2019 exam date. F07 edge #9 annotated; original detailed advertisement/rules remain unrecovered. Two Session 404 rows (#3 and #9) now annotated; 57 not reverified. See [Session 404 report](SESSION-2026-12-09-404-senior-B2G9-1-PSC-clerkship-cycle-separation.md).
+
 ## New report — 2026-12-09 (Session 404)
 
 | Report | Agent / task | Summary |
