@@ -1,3 +1,13 @@
+## Session 429 held-row source recovery — 2026-12-09
+
+- Seven previously held F07 edges now have bounded primary-source candidates: #1 Audit & Accounts, #15 High Court LDA, #17 Group-D, #19 LDC, #21 Stenographer, #41 WBSEDCL JE 2025, #50 WBCSC SET 2024/2025. No canonical rows were added for these held edges.
+- Within the historical 37-edge gap ledger: 16 cycle records/roles, 3 contradicted/no positive role, 6 source-ready awaiting owner decision, 12 evidence-open. #41 is an additional source-ready row outside the 37-gap denominator.
+- Bankura and Murshidabad Judgeship need distinct authority identities; do not map to the High Court or district administration. Exact source and authority proposals are in the Session 429 owner packet.
+- Exact CI: push 48267265734 and PR 48267282430 SUCCESS; focused contract, 24-check B2G-1 validator (6 warnings), B2G-9.1 integrity and 688-page / 732-URL build all PASS.
+- Next: obtain bounded owner decision for these seven held rows; continue 12 evidence-open cycle gaps and seven PDF body/hash checks; complete residual semantic and independent review. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Session 428 exact-head closeout — 2026-12-09
 
 - Latest exact head `53f0c0e55ee65dd5e005cedff795602a63a2859e` passed GitHub Actions run **48266148423**: focused B2G-1 contract, full data-foundation (24 checks / 6 warnings / 0 failures), B2G-9.1 integrity including 37-row current gap disposition, and Jobs build (688 pages / 732 sitemap URLs).
