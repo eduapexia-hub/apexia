@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 414)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md](SESSION-2026-12-09-414-senior-B2G9-1-WBMSC-2026-advertisement-and-employer-boundary.md) | Sole Senior — B2G-9.1 WBMSC 2026 advertisement and employer boundary | WBMSC Advt. 02/2026 identifies Computer Assistant recruitment under 13 Development Authorities; UDMA rules distinguish commission from employers. Similar acronym wbmsc.gov.in is Medical Services Corporation Ltd. F07 #57 annotated; no umbrella cycle binding. |
+
 ## New report — 2026-12-09 (Session 413)
 
 | Report | Agent / task | Summary |
