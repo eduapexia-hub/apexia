@@ -488,3 +488,12 @@ WBPSC first-party Indicative Advertisement 18/2024 (31-12-2024) confirms direct 
 ### Acceptance/non-actions
 
 No canonical exam, syllabus, source_url, generated CSV, application code, database/Supabase, production, security/RLS, deployment, secret, billing or paid resource changed. No tests/build/CI/Termux validation. WBCS source-sequence ambiguity is resolved at the scheme-document level; B2G-1 F03 overall remains HIGH / OPEN pending complete 35-exam source and cycle review, exact cycle-level source mapping and acceptance checks.
+
+
+## Session 433 owner clarification — repository KPS is distinct from WBPRB KPS (2026-12-09)
+
+The project owner clarified that the repository's `kps` examination is **Krishi Prayukti Sahayak** and is different from the KPS examination under the West Bengal Police Recruitment Board (WBPRB). The WBPRB KPS statement in the owner-review response therefore does not apply to this repository row.
+
+This clarification aligns with the existing first-party evidence already recorded above: the 2016 Krishi Prayukti Sahayak examination was conducted by the erstwhile WBSSC and finalized by WBPSC following the statutory succession. Do not attach a WBPRB authority, police-recruitment cycle, police post, or police syllabus to `kps`. If the WBPRB examination is separately in scope, it must be represented and sourced as a distinct examination.
+
+This resolves the **acronym/identity mismatch only**. It does not close the remaining KPS content review: the detailed original 2016 advertisement is still not recovered from a first-party host, and the current subject representation must still account for the 30-mark English précis paper documented in the Tribunal judgment. No canonical exam, authority, relation, cycle or post data was changed or approved by this clarification.
