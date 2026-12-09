@@ -1,3 +1,9 @@
+## New report — 2026-12-09 (Session 415)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md](SESSION-2026-12-09-415-senior-B2G9-1-WBPRB-excise-and-police-service-cycle-separation.md) | Sole Senior — B2G-9.1 WBPRB Excise and police service cycle separation | WBPRB mandate and exact Excise Constable 2019 drive reverified; separated WBP vs Kolkata Police Constable 2024 and SI/Sergeant 2023/2024 drives. F07 #6/#44/#45 annotated; no canonical cycle IDs. |
+
 ## New report — 2026-12-09 (Session 414)
 
 | Report | Agent / task | Summary |
