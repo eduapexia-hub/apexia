@@ -1,3 +1,13 @@
+## Senior Session 384 — B2G-8.6 blocker update (2026-12-09)
+
+- Current exact run 48237067468, candidate `e6ff51bbeee51e9c06da8d260a5c58a5664c2e19`: build IN_PROGRESS after setup/npm ci/TypeScript PASS; audit and inherited suites pending.
+- Intermediate run 48236783051 passed fixture regression but audit was cancelled when Brotli quality 5 optimization was pushed; inherited suites skipped. Prior run 48234137643 cancelled during earlier audit.
+- Audit v2 now memoizes shared assets, separates inline JS from external JS totals, fixes Brotli quality 5 and emits full generated HTML inventory. Await exact run output before acceptance.
+- No-JS browser execution and fresh CWV/HTTP waterfall remain NOT RUN. 8.5 manual qualifications remain NOT RUN.
+- Historical 37 source entries / 13 named smoke paths are distinct; full generated HTML count is pending exact build audit.
+
+---
+
 ## Session 383 audit metric finding — 2026-12-09
 
 - **Per-route combined-size estimate has a source-level double count:** inline JavaScript is already included in HTML raw/gzip and is added again to JS totals before calculating `totalReferencedRaw/Gzip`. Global HTML and external JS/CSS inventory totals are not affected by this specific issue. Treat per-route combined totals as PROVISIONAL until corrected and regression-tested after run 48234137643 reaches terminal status. Do not cancel or mutate the current run.
