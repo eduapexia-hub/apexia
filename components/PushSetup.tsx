@@ -129,14 +129,14 @@ export default function PushSetup() {
       {show && (
         <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts" aria-describedby="push-setup-status">
           {done ? (
-            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Exam-alert registration was accepted by the alert service.</p>
+            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Browser push subscription registered. Alert delivery is currently disabled.</p>
           ) : (
             <>
-              <p className="font-black text-[var(--color-cocoa)]">🔔 Never miss your exam&apos;s news</p>
-              <p className="mt-1 text-[.85rem] font-medium">Free phone alerts when your followed exam publishes an update. Tap an alert to open that update.</p>
+              <p className="font-black text-[var(--color-cocoa)]">🔔 Register this browser for future exam alerts</p>
+              <p className="mt-1 text-[.85rem] font-medium">Apexia can register this browser for push notifications, but exam-alert delivery is currently disabled. Registering now will not send exam updates.</p>
               {status && <p id="push-setup-status" className="mt-3 text-sm font-semibold" role="alert">{status}</p>}
               <div className="mt-3 flex gap-2">
-                <button type="button" onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Setting up…" : status ? "Retry setup" : "⚡ Turn On — Free"}</button>
+                <button type="button" onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Setting up…" : status ? "Retry setup" : "Register browser"}</button>
                 <button type="button" onClick={() => { try { localStorage.setItem(DISMISS, String(Date.now())); } catch {} setShow(false); }} className="btn-cream !min-h-[44px] !px-3 !text-[.85rem]">Later</button>
               </div>
             </>
