@@ -1,3 +1,10 @@
+## Current execution checkpoint — Senior Session 402 (2026-12-09)
+
+- Reverified WBSSC current portal identity and separate 2nd SLST(AT), 2025; 1st SLST(SPL EDU), 2025; and 1st SLST(NTS), 2025 streams. Current portal explicitly directs candidates to the old host for 2nd SLST(AT), 2025 notices; old-host first-party notices also show NTS Group-D 2025 and 1st SLST(AT) Upper Primary 2016 counselling. Do not equate upper-primary teacher appointment selection with TET.
+- Reverified WBCSC first-party remit: conducts SET and separately selects/recommends Assistant Professors, Librarians and Principals to aided colleges. 27th SET (Advt. 27/SET) is an eligibility-test cycle, not an appointment cycle. The inherited WBP/KP role-note phrase on edge #50 is unrelated and not accepted for WBCSC.
+- Session 402 appended four columns to the 59-edge F07 crosswalk for edges #50–54 and #58; 53 rows explicitly not reverified in this session. No canonical IDs, relations, authority identities or DB changes.
+- Next: continue unresolved education and municipal relationships, especially exact primary evidence for Upper Primary TET vs appointment, and avoid generic WBMSC employer/exam assumptions. B2G-9.1 remains IN PROGRESS.
+
 ## Current execution checkpoint — Senior Session 401 (2026-12-09)
 
 - Reverified official UDMA Order 127(Law), 03-03-2025: WBMSC recruitment framework covers ULBs, industrial township authorities, Development Authorities and other UDMA organisations; municipalities/NAAs requisition via DLB, Municipal Corporations/Development Authorities via UDMA. WBMSC is commission, not employer; order says exam where necessary, not every cycle has one uniform exam.
