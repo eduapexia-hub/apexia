@@ -1133,3 +1133,7 @@ Session 403 strengthens F07 evidence for Panchayat and Upper Primary rows withou
 
 Session 404 verified the PSC official index's Clerkship Examination 2024 indicative announcement (Advt. 12/2024) and a separate 2023 detailed advertisement (Advt. 13/2023). The 2023 notice identifies PSC as the examination body for recruitment to LDA/LDC and similar posts across government Secretariat, Directorates, District Offices and regional offices. These annual cycles must remain distinct; PSC is not the single employer. F07 edge #3 has append-only evidence, but the broad family remains unbound and the 2024 detailed notice/post list remains outstanding. No canonical cycle IDs or joins. Next: continue other unreviewed F07 rows, then reconcile 380 authority-post and 145 exam-post relations. B2G-9.1 remains IN PROGRESS.
 
+
+
+Session 404 additionally reviewed F07 Food SI edge #9: PSC official result/recommendation for Sub-Inspector, Subordinate Food & Supplies Service Grade-III, 2018, Advt. 26/2018, with annual-report exam date 27-01-2019. Food & Supplies Department is the service/department context, not PSC employer. Original advertisement/rules remain missing. Session 404 annotations now cover #3 (Clerkship) and #9 (Food SI); 57 F07 rows not reverified this session. Broad family remains cycle-unbound and no canonical IDs/joins created.
+
