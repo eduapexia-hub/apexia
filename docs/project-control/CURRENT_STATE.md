@@ -2725,3 +2725,12 @@ Follow-up source change bounds install prompt content height/max-height and adds
 - F07 ledger now has 59 rows / 76 columns. Session 409 appended four evidence fields and annotated #15–22; 51 rows not reverified in this session. Existing cycle-binding states and IDs were preserved; no canonical IDs/relations were created. Exact-cycle-unbound denominator remains unchanged.
 - Next: continue remaining F07 edge review; then reconcile 380 authority-post and 145 exam-post relations, inspect notice-vacancy lineage, and prepare deterministic integrity assertions and consolidated exit evidence. Do not infer vacancy-post edges or authority roles.
 - No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Current verified checkpoint — Senior Session 410 (2026-12-09)
+
+- **B2G-9.1 remains IN PROGRESS / NOT ACCEPTED** on `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, PR #28 draft/unmerged. B2G-9.0 remains owner-accepted sealed with qualifications.
+- Session 410 reverified F07 edge #27 using WBPRB's official 2023 Warder/Female Warder recruitment page and applicant information plus its 2020 notice for the separate 2019 Warder/Female Warder recruitment. The two are distinct cycles. WBPRB is the conducting/selection body; the named Correctional Administration/Correctional Services department is not WBPRB. Exact 2023 appointing authority remains unresolved under Schedule-I reference.
+- F07 ledger: 59 rows / 80 columns. Session 410 appended four fields and annotated #27 only; 58 rows not reverified in this session. No canonical cycle IDs or relation mutations.
+- Session 409 court pass annotated #15–22; Session 410 annotated #27. Continue remaining F07 evidence review, then 380 authority-post / 145 exam-post inventories, notice-vacancy lineage and deterministic integrity checks. B2-F G-11 remains DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No app/DB/schema changes, tests/Actions/build/runtime, deployment, billing, merge or PR closure.
