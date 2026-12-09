@@ -1,3 +1,9 @@
+## New report — 2026-12-10 (Session 443)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-443-senior-B2G9-3-privacy-security-accessibility-source-audit.md](SESSION-2026-12-10-443-senior-B2G9-3-privacy-security-accessibility-source-audit.md) | Sole Senior — B2G-9.3 privacy/security/accessibility source audit | Source-level findings F9.3-001..007; P1 location disclosure, client PIN, push subscription retention/UI, privacy-policy sync/delete promises and disabled push delivery conflict. Responsive/accessibility/runtime tests not run. 9.3 remains open/not accepted/not sealed. |
+
 ## New report — 2026-12-10 (Session 442)
 
 | Report | Agent / task | Summary |
