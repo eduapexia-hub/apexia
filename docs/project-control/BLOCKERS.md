@@ -2366,3 +2366,10 @@ Still OPEN / NOT RUN: physical Android/browser installability and standalone lau
 **AUTOMATED SOURCE/BUILD: PASS** at exact application candidate e7b5b53f8c6a7900fc6d0724ec75482529a738e1, Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS: npm ci, eight B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions all passed. Current PR #25 head 4432875a631a8f1c1e2153e8a55b44de25772029 is six documentation-only commits ahead; application/test/package/workflow tree is unchanged from tested candidate.
 
 **Still OPEN / NOT RUN:** physical Android/browser installability and standalone launch; rendered portrait/landscape/200% zoom/safe-area/reflow; keyboard/focus and TalkBack/desktop screen reader; rendered text/non-text contrast; airplane-mode/API failure/reconnect/retry; storage/clear-data/reinstall; service-worker waiting/activation/multi-tab; push/deep-link and no-JS. B2G-8.5 remains IN PROGRESS / NOT SEALED. See Session 373 report.
+
+
+### Session 374 — exact CI blocker closed; manual acceptance remains open
+
+**Closed:** Exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1` Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS: npm ci, eight B2G-8.5 source tests, inherited network UX/AdminEditors suites, TypeScript, production build and repository assertions PASS. Current PR #25 head `b4b39d701b7df2daaf3e37b0e8250cb78aeb6c5d` is 12 docs/control-only commits ahead; application/test/package/workflow source unchanged.
+
+**Still OPEN / NOT RUN:** named Android/browser installability and standalone launch; rendered narrow/landscape/large-text/200% zoom/safe-area/reflow; keyboard/focus; TalkBack/desktop screen reader; rendered contrast; airplane-mode/origin/API failure/reconnect/retry/input preservation; storage pressure/clear-data/reinstall; worker waiting/activation/multi-tab; push/deep-link and no-JS route checks. B2G-8.5 remains IN PROGRESS / NOT SEALED. Do not infer device/browser acceptance from CI or preview. See Session 374.
