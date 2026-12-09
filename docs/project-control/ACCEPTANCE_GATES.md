@@ -2330,3 +2330,8 @@ Manual/device/rendered accessibility/installability/network/storage/service-work
 ### Session 376 — current candidate and manual stack-layout risk
 
 Exact application candidate `e7b5b53f8c6a7900fc6d0724ec75482529a738e1`, Actions run [48158453887](https://github.com/eduapexia-hub/apexia/actions/runs/48158453887) SUCCESS for 8.5 source tests, inherited network UX 28/28, AdminEditors 16/16, TypeScript, production build and repository assertions. Current PR #25 head `8d287971f694c69c2e5bd529d8ee0e2ab8f76aca` is 25 commits ahead/0 behind, docs/control/report/work-register only. New run 48158471966 is CANCELLED. A source-derived potential overlap risk in fixed-position variable-height status banners remains unverified pending narrow/200% zoom rendered execution. All manual/device/browser/assistive-tech/network/storage/worker/push/no-JS acceptance remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 376 report.
+
+
+### Session 377 — status-stack remediation exact source gate pending
+
+The new source candidate consolidates PWA status notices in a measured responsive stack and shifts install prompt below it; ninth source assertion added and workflow base-branch trigger corrected. Exact Actions run [48231321251](https://github.com/eduapexia-hub/apexia/actions/runs/48231321251) at `dffc36bab1f71d913bfae869a93b2036da72b440` was PENDING at checkpoint. Do not reuse prior run 48158453887 as validation for the changed source. Await exact run completion. Manual device/browser/rendered accessibility/installability/network/storage/worker/push/no-JS remains NOT RUN; B2G-8.5 IN PROGRESS / NOT SEALED. See Session 377 report.
