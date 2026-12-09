@@ -4,7 +4,7 @@
 **Workstream:** M5 → B2 → B2G-9 → B2G-9.1  
 **Branch:** `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`  
 **Starting SHA:** `a8a6935a8abc4ef8926351d054d75dbe749356e4`  
-**Ending SHA:** `a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a` (PR #28 current head; later descendants after tested code candidate are project-control/report-only).  
+**Ending SHA:** `b02f4f92b680cfa1642e7fe5f7e153cd742131be` (PR #28 current head; later descendants after tested code candidate are project-control/report-only).  
 **PR:** #28 — OPEN / DRAFT / UNMERGED.
 
 ## Objective
@@ -62,7 +62,7 @@ The deterministic B2G-9.1 validator was extended to read the Session 437 disposi
 - no unapproved cycle/role mutations for F07 #37/#57;
 - updated 16 / 10 / 8 / 3 disposition counts.
 
-Exact push run 48372783709 and PR run 48372803193 both SUCCESS at tested code candidate 7863a83c7b58534da9ce717670a6834883187c72. Focused exam cycle-authority contract PASS; B2G-1 validator 24 checks / 6 documented warnings / 0 failures; B2G-9.1 source/legacy-parity validator PASS including the Session 437 source capture and 16/10/8/3 disposition; Jobs build 688 pages / 732 sitemap URLs PASS. Later descendants are project-control/report-only through branch head a8ecfb4eabbd237a554ad6b697dbcd2c3390db5a.
+Exact push run 48372783709 and PR run 48372803193 both SUCCESS at tested code candidate 7863a83c7b58534da9ce717670a6834883187c72. Focused exam cycle-authority contract PASS; B2G-1 validator 24 checks / 6 documented warnings / 0 failures; B2G-9.1 source/legacy-parity validator PASS including the Session 437 source capture and 16/10/8/3 disposition; Jobs build 688 pages / 732 sitemap URLs PASS. Later descendants are project-control/report-only through branch head b02f4f92b680cfa1642e7fe5f7e153cd742131be.
 
 ## Preserved boundaries and remaining blockers
 
