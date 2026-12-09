@@ -1,3 +1,12 @@
+## Session 386 disposition — B2G-8.6 accepted qualifications and B2G-9.0 entry (2026-12-09)
+
+- **Closed for 8.6 acceptance:** exact automated CI and static artifact audit; run 48237461428 passed all 14 steps and 62/62 explicit tests.
+- **Carry-forward / NOT RUN:** no-JS browser; fresh browser CWV/HTTP/network and resource/memory/storage measurements; Android/browser install/standalone; rendered accessibility/zoom/keyboard/screen-reader/contrast; offline/API retry/input preservation/storage/SW lifecycle/multi-tab/push/deep-link. Admin JS chunk remains a performance warning.
+- **B2G-9.0 entry:** product-surface inventory/traceability is now authorized. No identity/cycle/relation adjudication or canonical-data changes in 9.0.
+- B2G-8 overall, M5 and M6 statuses unchanged; B2-F G-11 remains deferred. PR #25/#26 remain draft/unmerged; no deployment/cache enablement/DB/auth/secrets/billing.
+
+---
+
 ## Senior Session 385 — remaining B2G-8.6 qualifications (2026-12-09)
 
 Automated technical blockers are cleared on exact candidate 7b0470b (run 48237461428 SUCCESS, all steps 1–14 pass). Remaining items are qualifications / owner disposition, not hidden CI failures:
