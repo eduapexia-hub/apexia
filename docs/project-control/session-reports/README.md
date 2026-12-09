@@ -1671,3 +1671,7 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md](SESSION-2026-12-09-382-senior-B2G8-6-exact-run-follow-up-and-source-boundary-review.md) | Sole Senior — B2G-8.6 exact-run follow-up and source-boundary review | Independently reconciles PR #26 and exact candidate 517d005; steps 1–8 of Actions run 48234137643 passed while static artifact audit remained in progress and inherited suites pending. Reviews static-audit scope, stale performance baselines, network-only worker and carried 8.5 qualifications. No source changes or acceptance claims. |
+
+## New report — 2026-12-09 (Session 383)
+
+| [SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md](SESSION-2026-12-09-383-senior-B2G8-6-route-freshness-offline-boundary-review.md) | Sole Senior — B2G-8.6 route denominator, freshness/privacy and offline/cache boundary review | Reconciles 37 source route entries vs 13 named export smoke paths; records exact CI still running at static audit step 9, 8.1 freshness/privacy policy, current network-only worker and NOT RUN no-JS/browser/performance evidence. No app/workflow changes or acceptance. |
