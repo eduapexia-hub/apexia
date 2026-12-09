@@ -1,4 +1,4 @@
-## Senior Session 425 — final gate update (2026-12-09)
+## Senior Session 425 — final B2G-9.1 gate update (2026-12-09)
 
 | Gate | Status | Evidence / qualification |
 |---|---|---|
@@ -13,45 +13,7 @@
 | Independent review | NOT PERFORMED | No second human reviewer. |
 | Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, approved canonical changes, PDF custody and independent review remain open. |
 
-Final exact-head push #48260610123 and PR #48260617457 PASS at `9f334a4487cc1866fb48807c65246ef8b7bee41a`.
-
----
-
-## Senior Session 425 — B2G-9.1 gate update (2026-12-09)
-
-| Gate | Status | Evidence / qualification |
-|---|---|---|
-| Source snapshot / structural integrity | PASS — SNAPSHOT ONLY | Exact source pins and 525/525 structural relations remain intact. |
-| LOW-confidence semantic review | PASS — REVIEW COVERAGE | 147/147 reviewed/dispositioned; not all accepted, partial/unresolved rows remain. |
-| Lexical-only exam-post review | PASS — REVIEW COVERAGE | 95/95 reviewed/dispositioned; not all exact matches. |
-| F07 gap disposition | PASS — REGISTER COVERAGE | 37/37 unbound F07 rows mapped one-to-one; historical 37 remain unbound. |
-| F07 role proposal | PASS — PROPOSAL COVERAGE | 59/59 legacy exam-authority edges have explicit proposed actions/roles/authority references; none applied. |
-| F07 cycle/notice binding | PARTIAL — OPEN | 37/59 remain unbound; candidate register is not canonical cycle binding. |
-| Canonical remediation | NOT APPLIED | Separate owner approval required before any role/identity/edge/cycle mutation. |
-| Notice-vacancy document lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes unverified. |
-| Independent review | NOT PERFORMED | No second human reviewer. |
-| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, owner-approved canonical changes, PDF custody and independent review remain open. |
-
-Exact-head push #48260353926 and PR #48260364291 PASS at `68ddfc9f9c8130dedc585136e2814b19e4407c65`.
-
----
-
-## Senior Session 425 — B2G-9.1 gate update (2026-12-09)
-
-| Gate | Status | Evidence / qualification |
-|---|---|---|
-| Source snapshot / structural integrity | PASS — SNAPSHOT ONLY | Exact source pins and 525/525 structural relations remain intact. |
-| LOW-confidence semantic review | PASS — REVIEW COVERAGE | 147/147 reviewed/dispositioned; not all accepted, partial/unresolved statuses remain. |
-| Lexical-only exam-post review | PASS — REVIEW COVERAGE | 95/95 reviewed/dispositioned; not all exact matches. |
-| F07 candidate disposition | PASS — REGISTER COVERAGE | 37/37 unbound F07 rows mapped one-to-one in candidate ledger. |
-| F07 cycle/notice binding | PARTIAL — OPEN | Historical 37/59 remain unbound; candidate register does not create canonical cycle binding. |
-| Authority identity and role | PARTIAL — OPEN | Formflix, WBERC/utility, district employer, WBSSC/PSC succession and alias corrections require exact row-level canonical proposal. |
-| Notice-vacancy document lineage | PARTIAL — OPEN | 7/7 metadata pass; seven PDF bodies/hashes remain unverified. |
-| Canonical remediation | NOT APPLIED | No canonical role/identity/edge/cycle changes; separate owner approval required. |
-| Independent review | NOT PERFORMED | No second human reviewer. |
-| Overall B2G-9.1 | IN PROGRESS / NOT SEALED | Cycle binding, approved canonical changes, PDF custody and independent review remain open. |
-
-Final Session 425 exact-head CI pending; no pass claim until exact SHA is verified.
+Final tested candidate `9f334a4487cc1866fb48807c65246ef8b7bee41a`: push #48260610123 and PR #48260617457 PASS. Subsequent commits are control/report-only.
 
 ---
 
