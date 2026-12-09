@@ -1,3 +1,15 @@
+## Senior Session 434 — Bankura DCPU original notice and House Father source recovery (2026-12-09)
+
+- Retrieved official Bankura District source pages for 1342/DCPS/BNK and 1343/DCPS/BNK; visually inspected the two original four-page notices and four one-page panel PDFs.
+- Original 1342 notice covers Protection Officer (1 SC) and Outreach Worker (1 EWS-EC); original 1343 notice covers Counsellor (1 SC) and House Father (2: ST-1, UR-1). Both dated 11-12-2025; application window 12-12-2025 to 01-01-2026; tentative exam 17-18 January 2026.
+- Official 1343 panel page lists separate Counsellor, House Father UR and House Father ST attachments. House Father UR/ST panels each show four candidates, one Selected and three Empanelled, with validity up to 08-02-2028. House Father evidence gap is resolved at source level.
+- Corrected memo prefix from DPCS to DCPS for 1342 and 1343 after direct PDF visual inspection and official listing corroboration. Updated the Session 420 lineage, Session 432 custody manifest and validator expectation.
+- Created six-row / 17-column source capture register. The two uploaded panel PDFs retain archive SHA-256 and Git blob hashes. The two original notices and House Father UR/ST PDFs were not downloaded into the runtime; their hash fields remain blank.
+- Updated `scripts/assert-b2g91-reconciliation.mjs` to validate the new source capture and the corrected memo identities. Exact push/PR CI pending at report creation.
+- No canonical exam/authority/post/relation/cycle/vacancy mutation, no PR merge, no deployment, no DB/schema/auth/RLS/secrets or billing action. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+---
+
 ## Senior Session 433 — KPS clarification and lineage-validator repair (2026-12-09)
 
 - Starting branch `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`, starting SHA `7006b3a68e0a116a63344a2907b0dbd59a77873f`; implementation candidate `ab880bb35e514f372343d69b55ac7d10dc21032e`.
