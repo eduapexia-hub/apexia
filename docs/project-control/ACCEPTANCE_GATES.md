@@ -1,3 +1,18 @@
+## Session 462 — B2G-9.3 mail-log adapter and CI update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Mail-log claim/retry/finalization orchestration | SOURCE EXTRACTED / FAKE-CLIENT TESTED | `mail-log.ts`; tests cover insert, duplicates, failed-only retry, concurrent conditional claim, lookup/insert/update errors and pending-only finalization. |
+| Repository truthfulness guard | PASS — EXACT CI | Node 22 `npm run check:b2g92-truthfulness`; 61 assertions reported PASS in run 48500203820 at `5eb86c6`. |
+| Deno lifecycle + fake-client suites | PASS — EXACT CI | Deno 2 tests both `lifecycle.test.ts` and `mail-log.test.ts`; run 48500203820 SUCCESS at `5eb86c6`. |
+| Supabase deployed query/RLS behavior | OPEN / NOT PROVEN BY FAKE CLIENT | Verify unique constraint, builder semantics, grants/RLS and deployed Edge Function only through approved read-only/isolated checks. |
+| Daily cap concurrency | OPEN / NOT ATOMIC | Per-invocation count cannot reserve global quota; reviewed transactional design needed. |
+| Stale pending/provider reconciliation | OPEN | Define lease and accepted-provider/finalization failure workflow. |
+| Retention, privacy, data-rights/export-delete | OPEN | Owner/security decisions and complete propagation/fulfilment evidence required. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Full build/runtime/manual/deployed gates remain mandatory. |
+
+---
+
 ## Session 461 exact CI update
 
 | Gate | Status | Evidence / next action |
