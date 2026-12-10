@@ -3438,3 +3438,12 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Identified mail-lifeline writer storing recipient addresses in mail_log for test/instant/digest; retention/deletion and provider log lifecycle unverified. Distinguished content-editor CRUD and feed-fetcher operational writes from student-account deletion.
 - Added lifecycle addendum and Session 456 report; updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and EVIDENCE_INDEX.
 - Source-only review. No Node/TS/build/tests/Actions/browser/device/a11y, live DB/provider/mailbox, deployed Auth/RLS, or export/delete dry-run. No data/security/SQL/production/deployment/mailbox/merge/PR-close action. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; PR #30 OPEN/DRAFT/UNMERGED.
+
+
+## Senior Session 457 — B2G-9.3 Auth and mail-log lifecycle reconciliation (2026-12-10)
+
+- Reconciled Supabase client construction: no explicit auth storage/persistSession/storageKey override; actual SDK defaults and browser persistence require pinned-version/runtime verification.
+- Confirmed ownerSignOut exists, but it only signs out the current client; generic dbDelete is row-level content/admin CRUD, not account deletion. No Auth admin delete-user/orchestrated deletion found in inspected paths.
+- Traced mail_log schema/writers: Step 527 defines recipient email/send metadata with RLS/no policies and service_role-only intent; mail-lifeline writes test/instant/digest rows, with no prune/delete visible in inspected function.
+- Flagged source ACL discrepancy: B2F schema-only reconstruction grants broad anon/authenticated table privileges to mail_log while RLS is enabled. This does not prove row access or deployment; reconcile authoritative migrations/deployed ACLs read-only. No changes made.
+- Created Session 457 addendum/report; updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and EVIDENCE_INDEX. No live tokens/rows/secrets/provider, deployed ACL/RLS, mailbox, or runtime checks; no data/SQL/Auth/RLS/production/merge action. B2G-9.3 remains open.
