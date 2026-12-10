@@ -2712,3 +2712,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Source refs: `lib/supabase.ts`, `components/OwnerGate.tsx`, `lib/bridge.ts`, `supabase/step527_mail.sql`, mail-lifeline Edge Function, B2F schema-only reconstruction migration.
 - Auth sign-out exists; no account deletion orchestration evidenced in inspected paths. Client factory has no explicit auth storage config. mail_log stores recipient data; Step 527 documents RLS/no policies/service_role-only while schema-only reconstruction contains broad anon/authenticated table grants with RLS enabled. Treat as source artifact discrepancy; deployed ACL/RLS unverified.
 - No live tokens/rows/secrets/provider/deployed query or runtime test. No SQL/schema/Auth/RLS/production change. B2G-9.3 remains open.
+
+
+## Session 458 — Admin Students historical-location minimization
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md`.
+- Addendum: `docs/b2g/B2G-9.3_SESSION458_ADMIN_STUDENTS_HISTORICAL_LOCATION_MINIMIZATION_2026-12-10.md`.
+- Changes: `components/AdminStudents.tsx` removes historical signup_city/signup_region from select/search/display/CSV; `scripts/assert-b2g92-truthfulness.mjs` adds four assertions and reports 61.
+- Fetched-source meta-check 8/8 PASS; Node guard/TS/build/tests/Actions/browser/admin export runtime NOT RUN. Historical data/columns untouched; no live DB/provider query. B2G-9.3 remains open.
