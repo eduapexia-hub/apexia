@@ -1,3 +1,23 @@
+## Session 462 full automated validation update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Node repository truthfulness guard | PASS | 61 assertions in Actions 48500854617, exact SHA `aead21f`. |
+| Deno lifecycle/mail-log fake-client tests | PASS | 16/16; does not prove deployed Supabase query/RLS. |
+| TypeScript | PASS | `npx tsc --noEmit` exact CI. |
+| Production build/static export | PASS | `npm run build`; Next compiled 26.9s; 1,300/1,300 pages, 2/2 export; all embedded repository guards passed. |
+| B2G-8.3 service-worker regression | PASS | 6/6. |
+| B2G-8.4 network UX regression | PASS | 28/28. |
+| B2G-8.4 admin editor regression | PASS | 16/16. |
+| B2G-8.5 installability/accessibility source regression | PASS | 10/10 source assertions; not rendered device/AT test. |
+| B2G-8.6 static artifact audit | PASS | 2/2. |
+| Deployed Supabase/provider/ACL and global cap | OPEN | Requires approved read-only/deployed checks and separately reviewed atomic-cap design. |
+| Pending recovery, retention, data-rights/export-delete | OPEN | Define and verify operational/data lifecycle. |
+| Browser/device/assistive technology/manual privacy | OPEN | Execute on real supported browsers/devices and deployed environment. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Automated gates pass; operational and deployed gates remain. |
+
+---
+
 ## Session 462 final-head CI confirmation
 
 The focused Node 22 truthfulness + Deno 2 lifecycle/mail-log test workflow passed again on exact final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` (Actions run 48500453846 SUCCESS). GitHub compare shows post-source changes are documentation/report-only. Gate remains limited to repository truthfulness assertions and pure helper/fake-client orchestration tests; full TS/build/regression, deployed Supabase/provider, concurrency, retention, privacy/data-rights, export/delete, device and accessibility remain OPEN.
