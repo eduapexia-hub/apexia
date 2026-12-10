@@ -1,3 +1,12 @@
+## Senior Session 462 — mail-log orchestration tests and expanded CI (2026-12-10)
+
+- Re-read Library master protocol v2.0, archive index and Sessions 460/461; re-fetched PR #30, current source, roadmap and controls. Starting HEAD `a19a1cde15737ba4258e1d91466beb8f63a9926a`.
+- Extracted mail-log operations to `mail-log.ts`; added fake-client tests for new pending insert, sent/pending duplicate suppression, failed retry, concurrent single winner, lookup/insert/retry-update errors, pending-only finalization and finalization failure/missing row.
+- Expanded package test command and GitHub Actions to Node 22 truthfulness guard plus Deno 2 helper/adapter tests. Exact run 48500203820 SUCCESS at `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f`; 61 truthfulness assertions and both Deno suites passed.
+- Fake-client coverage is not deployed Supabase query/RLS proof. TypeScript/full build/regression, deployed function/provider/mailbox, cap concurrency, stale pending, retention, data-rights, export/delete and browser/device/a11y remain open. No production mutation. B2G-9.3 not sealed.
+
+---
+
 ## Session 461 exact CI result
 
 - Focused workflow run 48499107776 completed SUCCESS at exact PR head `acdd1501f239435e774f5bb074c5f6f3ad11ebca`; Deno 2 setup, checkout and lifecycle test step passed. Run: https://github.com/eduapexia-hub/apexia/actions/runs/48499107776.
