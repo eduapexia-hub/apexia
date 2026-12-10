@@ -6,7 +6,8 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
+import { deliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
+import { claimMailLog, finishMailLog, type MailLogClient } from "./mail-log.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -58,40 +59,13 @@ async function sentToday(): Promise<number> {
 }
 
 type MailKind = "instant" | "digest";
-async function claimMailLog(kind: MailKind, to: string, subject: string, ref: string): Promise<string | null> {
-  const inserted = await sb.from("mail_log").insert({ kind, to_email: to, subject, ref_key: ref, status: "pending" }).select("id").maybeSingle();
-  if (!inserted.error) return inserted.data?.id ?? null;
-  if (inserted.error.code !== "23505") {
-    console.error("mail_log claim insert failed", inserted.error.code, inserted.error.message);
-    return null;
-  }
-  const existing = await sb.from("mail_log").select("status").eq("ref_key", ref).maybeSingle();
-  if (existing.error || !existing.data || !canClaimExistingStatus(existing.data.status)) return null;
-  // Atomic conditional claim: only one concurrent retry can move failed -> pending.
-  const retried = await sb.from("mail_log").update({ status: "pending" }).eq("ref_key", ref).eq("status", "failed").select("id").maybeSingle();
-  if (retried.error) {
-    console.error("mail_log retry claim failed", retried.error.code, retried.error.message);
-    return null;
-  }
-  return retried.data?.id ?? null;
-}
-
-async function finishMailLog(id: string, status: "sent" | "failed"): Promise<boolean> {
-  const { data, error } = await sb.from("mail_log").update({ status }).eq("id", id).eq("status", "pending").select("id").maybeSingle();
-  if (error || !data?.id) {
-    console.error("mail_log finalization failed", error?.code ?? "NO_PENDING_ROW", error?.message ?? "pending row not updated");
-    return false;
-  }
-  return true;
-}
-
 async function deliverWithLog(kind: MailKind, to: string, subject: string, html: string, ref: string): Promise<boolean> {
-  const id = await claimMailLog(kind, to, subject, ref);
+  const id = await claimMailLog(sb as unknown as MailLogClient, kind, to, subject, ref, (message, detail) => console.error(message, detail));
   if (!id) return false;
   let ok = false;
   try { ok = await send(to, subject, html); }
   catch (error) { console.error("mail provider request failed", error instanceof Error ? error.message : "unknown error"); }
-  await finishMailLog(id, deliveryStatus(ok));
+  await finishMailLog(sb as unknown as MailLogClient, id, deliveryStatus(ok), (message, detail) => console.error(message, detail));
   return ok;
 }
 
