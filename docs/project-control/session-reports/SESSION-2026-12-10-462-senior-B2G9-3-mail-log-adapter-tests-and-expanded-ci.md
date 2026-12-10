@@ -116,3 +116,32 @@ These are repository build/source regression gates. They do not establish real-b
 ## Final source/workflow position
 
 The exact code/workflow SHA tested above is `aead21fd1a34138f0ba5926e7025ba307936638a`. Final branch/PR head after project-control report/index synchronization is tracked in GitHub and remains PR #30 OPEN / DRAFT / UNMERGED. Any later report/control-only commits do not alter the tested application source; do not claim a different SHA was built unless another run proves it.
+
+
+## Supabase JS builder test and exact full-CI confirmation
+
+A real Supabase JS query-builder test suite was added using the same pinned `@supabase/supabase-js@2.109.0` package version as the deployed function import. The Deno workflow installs the committed npm lockfile before running the suite. The first two attempts exposed runner dependency-resolution issues (missing Deno npm node_modules, then missing `@types/node` for the esm.sh type graph); the final test uses the pinned npm package after `npm ci` in the mail job.
+
+Final exact push run **48502085319** completed **SUCCESS** at candidate SHA `3d5a97846c29b759a33e50bef0651214552b766b` (https://github.com/eduapexia-hub/apexia/actions/runs/48502085319):
+- Node repository truthfulness guard: 61 assertions PASS.
+- Deno lifecycle + fake-client + real Supabase JS query-builder tests: **19 passed / 0 failed**.
+- `npm ci`, `npx tsc --noEmit`, `npm run build`: PASS.
+- Next compile: 19.5s; static pages: 1,300/1,300; export: 2/2.
+- Build assertions: B2G-1 snapshot manifest, numeric/performance checks, R18 (60 typed counts in 728 Jobs pages), gallery exclusion and editable reasoning export (88/88 URLs; 85 deep lessons and 3 legacy/baseline parity checks): PASS.
+- B2G-8.3 service-worker: 6/6; B2G-8.4 network UX: 28/28; B2G-8.4 admin editors: 16/16; B2G-8.5 installability: 10/10; B2G-8.6 static audit: 2/2.
+
+## Read-only production Supabase inspection — material blockers confirmed
+
+Inspected the active `apexia Project` through catalog/schema metadata and the Edge Function read API only. No user mail addresses, message contents or row-level mail data were queried.
+
+- Production `mail_log`: RLS enabled; no policies; unique constraint `mail_log_ref_key_key` on `ref_key`; `status` is NOT NULL with default `'sent'`; no status check constraint. The table grants all listed table privileges (DELETE, INSERT, REFERENCES, SELECT, TRIGGER, TRUNCATE, UPDATE) to both `anon` and `authenticated`, as well as service_role. With no RLS policies, direct row access is currently policy-blocked, but broad grants are still an unnecessary least-privilege exposure and remain a hardening blocker.
+- Production `public.mail_sent_today()`: `SECURITY DEFINER`, `search_path=public`, and EXECUTE privilege is true for `anon`, `authenticated` and `service_role`. It returns an aggregate count of sent rows. Supabase security issues also flags this function as publicly executable and the mail_log table as RLS-enabled-with-no-policy.
+- Deployed Edge Function `mail-lifeline`: ACTIVE version 4, `verify_jwt=false`, guarded by the function's shared header secret. Retrieved deployed source confirms old behavior: daily count RPC error/malformed data is not distinguished (non-number becomes zero); instant/digest rows are inserted without explicit status before provider send; the table default marks those rows sent before provider acceptance; failures are not transitioned to failed. The Session 461/462 source correction is NOT deployed.
+- Supabase migration listing for the active production project returned an empty array. The repo has migration files, including the B2F schema reconstruction and staging-only security remediation; migration-state reconciliation is required before any production DDL can be safely considered.
+- The separate `apexia-b2f-validation` project is INACTIVE, so it cannot presently serve as a live validation target. The B2F staging security migration is not evidence of production hardening and was not applied to production.
+
+The repository contains `20261128184501_b2f_staging_security_remediation_20261128.sql`, which proposes restrictive table grants, owner-only read policy and an invoker-scoped count RPC for validation. It is staging-specific and includes assumptions such as owner-role checks; it must not be copied/applied to production without project-specific schema, authorization and migration-state review. No production changes were made.
+
+## Updated closure assessment
+
+Automated source/build gates are now PASS, including tests against the actual Supabase JS query builder. B2G-9.3 remains NOT ACCEPTED / NOT SEALED because production is still running the old Edge Function and has unresolved mail-log grants/RLS/RPC exposure, migration history reconciliation, atomic cap reservation, stale pending/provider reconciliation, retention and data-rights/export-delete. No deployment, SQL, migration, grant, policy, function or data mutation was performed.
