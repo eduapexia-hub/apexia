@@ -1421,3 +1421,8 @@ Session 456 expanded the exact-source data inventory with additional local answe
 ## B2G-9.3 Auth and mail-log lifecycle continuation — Session 457
 
 Session 457 found that ownerSignOut is only session sign-out, not account deletion; the generic dbDelete helper is content/admin row CRUD. Supabase client construction leaves auth persistence to SDK defaults, requiring pinned-version and browser verification. mail_log stores recipient email/send metadata; Step 527 documents RLS/no policies/service_role-only intent, while the schema-only reconstruction emits broad anon/authenticated table grants with RLS enabled. Treat as source-artifact ACL discrepancy pending authoritative deployed reconciliation, not proof of live exposure. Next: verify SDK defaults in controlled browser test; trace all mail_log writers/jobs and provider retention; compare grants/RLS against deployed source via approved read-only review; then continue operational data-rights and test-account export/delete gates. No production changes. B2G-9.3 remains open.
+
+
+## B2G-9.3 Admin Students location minimization — Session 458
+
+Applied a source-level privacy minimization to remove historical IP-derived signup_city/signup_region from Admin Students reads, search, display and CSV while preserving optional user-selected district. Historical data is not deleted. Added four source assertions; exact fetched-source meta-check 8/8 PASS; actual Node/TS/build/tests/CI and browser/admin export runtime remain unrun. Next continue mail-log retention and ACL/RLS reconciliation, Auth persistence verification, operational data-rights SOP and test-account export/delete design; do not claim complete export/deletion or deployed state. B2G-9.3 remains open.
