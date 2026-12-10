@@ -1,3 +1,9 @@
+## Session 461 — B2G-9.3 current position
+
+Mail-lifeline delivery-state and daily-cap count validation source corrections are committed; a focused Deno 2 PR workflow has been added. Exact workflow execution is pending. The daily cap remains per-invocation (not atomic across concurrent invocations), stale pending recovery and provider-finalization reconciliation are open, and retention/data-rights/export-delete plus deployed/manual acceptance remain unverified. B2G-9.3 is IN PROGRESS / NOT ACCEPTED / NOT SEALED. See Session 461 report, CURRENT_STATE, BLOCKERS and ACCEPTANCE_GATES.
+
+---
+
 ## Session 459 ACL provenance clarification
 
 The restrictive B2F ACL migration is explicitly validation-project-only and not approved for production; it is not a production baseline. Live mail_log RLS/no policies, broad anon/auth grants and publicly executable SECURITY DEFINER aggregate RPC are recorded as a bounded least-privilege review, not proof of recipient-row exposure. No production change was made.
