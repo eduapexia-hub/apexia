@@ -1,3 +1,14 @@
+## Session 452 — data-rights operational SOP gate
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Request handling SOP | DRAFT / OWNER REVIEW ONLY | Session 452 proposal defines minimal intake, restricted case notes, account-control verification, scope separation and escalation decision points. Not approved or operational. |
+| Owner-supplied request inbox | OWNER-CONFIRMED MONITORING / DELIVERY UNVERIFIED | `edu.apexia@gmail.com`; owner primary and associates collectively backup. No named backup; mailbox access/inbound-outbound delivery test not evidenced. |
+| Response targets / escalation | OPEN / NOT APPROVED | Owner to decide acknowledgement/completion target or no SLA, named backup and secure case handling. |
+| Account export/deletion | BLOCKED / DATA MAP AND TESTS INCOMPLETE | Local device data, server records, push registry, providers/logs/backups not comprehensively mapped or tested; no complete account-wide promise. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 452 is documentation-only; exact-candidate runtime, mailbox, deployed, responsive/accessibility/device validation remain open. |
+
+---
 ## Senior Session 448 — B2G-9.3 retention and data-rights gates
 
 | Gate | Status | Evidence / next action |
