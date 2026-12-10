@@ -164,7 +164,6 @@ Deno.serve(async (req) => {
       .gte("apply_last", today).lte("apply_last", new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10)).limit(10);
     const li = (arr: { title: string; apply_last?: string }[] | null, empty: string) =>
       arr?.length ? `<ul style="font-size:14px;line-height:1.6;padding-left:18px">${arr.map((x) => `<li>${escapeHtml(x.title)}${x.apply_last ? ` — <strong>last date ${escapeHtml(String(x.apply_last).slice(0, 10))}</strong>` : ""}</li>`).join("")}</ul>` : `<p style="font-size:14px">${escapeHtml(empty)}</p>`;
-      arr?.length ? `<ul style="font-size:14px;line-height:1.6;padding-left:18px">${arr.map((x) => `<li>${x.title}${x.apply_last ? ` — <strong>last date ${String(x.apply_last).slice(0, 10)}</strong>` : ""}</li>`).join("")}</ul>` : `<p style="font-size:14px">${empty}</p>`;
     for (const p of profs) {
       if (!p.email_digest || !p.alert_email) { skipped++; continue; }
       const ref = `digest:${today}:${p.id}`;
