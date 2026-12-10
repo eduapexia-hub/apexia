@@ -2135,3 +2135,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md](SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md) | Sole Senior — B2G-9.3 extended data lifecycle map and closure ledger | Expands source inventory across localStorage current/legacy study stores, Supabase Auth/profile/schema progress tables, minimized IP location with historical/deployed caveat, push registry/log/rate-limit, providers/hosting logs/backups and browser/device data. Defines owner, operational, export/delete and runtime/deployed closure gates. No retention duration or production deletion; source inspection only; Node/TS/build/tests/CI, device/a11y, deployed and mailbox checks not run. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 456)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md](SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md) | Sole Senior — B2G-9.3 additional data lifecycle and admin export inventory | Identifies two additional local learning answer/timestamp stores, last-visit/admin/preference state, Admin Students subset CSV including historical location columns, and mail-lifeline recipient-address logging. Source-only; no live data, retention, runtime/build/CI, device/a11y or mailbox checks. B2G-9.3 remains open. |
