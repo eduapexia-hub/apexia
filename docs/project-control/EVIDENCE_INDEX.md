@@ -2,7 +2,7 @@
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|
-| PR stack | PR #30/#31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED, base PR #31, latest head `930103e18dedb30566c7e3726587e8ec3ac9ecb7`; last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Preserves #30 → #31 → #32; no merge/branch rewrite. |
+| PR stack | PR #30/#31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED, base PR #31, with subsequent documentation-only descendants; last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Preserves #30 → #31 → #32; no merge/branch rewrite. |
 | Final exact-head CI | [Actions 48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) SUCCESS at `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Both jobs/all steps passed: Node guard; mail Deno tests; mail/push function checks; push validation tests; TS/build; B2G-8.3–8.6. No SQL execution, real DB concurrency, provider or manual testing. |
 | F9.3-005 | Alert disclosure correction in PR #32 | False disabled/inactive and unconditional unsubscribe claims removed; individual delivery remains unverified/not guaranteed. |
 | F9.3-009 | `last_attempt_at`, advisory-locked UTC daily `reserve_mail_daily_slot`, mocked RPC tests | Source candidate only. Production lacks column/RPC; CI does not prove real PostgreSQL concurrency. |
