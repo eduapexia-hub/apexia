@@ -2802,3 +2802,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Scope warning:** migration explicitly says VALIDATION PROJECT ONLY and prohibits replay/deployment to production. Do not treat this as deployed production behavior or as a retention policy for push_subscriptions / push_log.
 - Inspected push-lifeline calls RPC but has no push_log write/prune; Step 530 contains no push logic; complete writer/deleter inventory and deployed state remain open.
 - No live DB, production or provider queried. No data or code changed. Owner contact operational gates remain open as recorded in Session 449. B2G-9.3 not sealed.
+
+
+## B2G-9.3 — Session 451 inbox coverage and push lifecycle inventory
+
+- Owner supplied `edu.apexia@gmail.com`, confirmed self as primary monitor, and confirmed associates regularly check the inbox in owner's absence. Backup coverage owner-confirmed, collective/unnamed; no individual backup recorded.
+- Operational gates still open: mailbox access/delivery test, approved response targets/escalation, secure intake/identity/case handling, complete data map and tested export/deletion fulfilment. Keep privacy policy unchanged until gates pass.
+- Exact branch source/path inventory reviewed: push-lifeline, shared validation and Deno test source, PushSetup, Step 531, R-018 validation-only migration, Contact/Privacy, account-data inventory and recursive Git tree. No other tracked push/cleanup/cron path names found in bounded search; not proof of absence from deployed/external systems. Deno tests not run.
+- Current-browser push unsubscribe only; no retention/pruning/account-wide cleanup. Push retention remains undecided; Option A not explicitly owner-approved. No code/SQL/schema/RLS/Auth/production/data changes. B2G-9.3 not sealed.
