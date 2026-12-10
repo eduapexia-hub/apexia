@@ -1,3 +1,17 @@
+# Senior Session 469 — B2G-9.3 Jobs Data API least-privilege design (11 December 2026)
+
+- Read Library master protocol v84173 and current project-control records; re-fetched PR #30/#31/#32. PR #32 OPEN/DRAFT/UNMERGED at starting head 83859da0965493a20e924cbc4a11af2e7669e268.
+- Rechecked Actions 48632752034: exact starting head SUCCESS; web-regression and mail-lifecycle passed.
+- Rechecked Supabase ACTIVE_HEALTHY, PostgreSQL 17.11, empty live migration registry and Jobs view/function definitions read-only.
+- Security Advisor identifies eight Jobs SECURITY DEFINER views and maps anon-executable jobs.search(q text) to /rest/v1/rpc/search. Advisor metadata is not an HTTP request.
+- Created JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md. Recommendation: private operational Jobs schema + existing static /jobs/search.json for first-party public discovery. No first-party consumer found in inspected paths; external consumers UNKNOWN.
+- Documented why blindly setting security_invoker=true is unsafe: client roles lack SELECT on most underlying tables; broad grants could create direct table exposure unless column grants, RLS and schema exposure are designed together.
+- No production SQL, grant/revoke, RLS/policy, schema exposure setting, migration, HTTP request, user data read, deployment, merge, CI trigger, paid resource or branch rewrite. Documentation/design only.
+- F9.3-007 PARTIAL/OPEN; F9.3-011 OPEN; F9.3-010 OPEN. B2G-9.3 not accepted/sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+- Next: repository/external consumer inventory, HTTP test plan, authoritative live schema/migration baseline, then owner decision.
+
+---
+
 # Senior Session 468 — B2G-9.3 Jobs Data API object-level security audit (11 December 2026)
 
 - Re-read the canonical ApexJobMasterGPT v3.0 operating manual, current project-control records and Session 467 report; refreshed PR #30/#31/#32. All remain OPEN/DRAFT/UNMERGED; PR #32 takeover HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, stacked on PR #31.

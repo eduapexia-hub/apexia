@@ -1,3 +1,12 @@
+# Session 469 blocker delta — Jobs Data API
+
+- **F9.3-007:** Security Advisor explicitly identifies jobs.search(q text) as anon-callable through /rest/v1/rpc/search; eight Jobs views remain SECURITY DEFINER findings. Advisor route mapping is not a captured anonymous HTTP request. External consumers unknown. Gate PARTIAL/OPEN.
+- **F9.3-011:** Object-by-object least-privilege design recorded. Recommended target: private operational jobs schema plus existing static public artifacts. No production grants, revokes, RLS, view/function or Exposed Schemas changes. Owner approval and consumer inventory required.
+- **F9.3-010:** Production migration registry empty; schema baseline not authoritative. Blocks production DDL/ACL/schema changes. Do not replay validation-only B2F SQL or hand-author production migrations.
+- **CI:** exact PR #32 head 83859da0965493a20e924cbc4a11af2e7669e268 passed Actions 48632752034; both jobs SUCCESS. Does not close deployed database/HTTP/manual gates.
+
+---
+
 # Blocker classification and action boundaries — Session 467 (historical chronology retained)
 
 Do not treat every open item as a blocker for every milestone. Record the exact action blocked and the frozen criterion failed. Older P0/P1 labels are provisional until impact, reachability and active-scope mapping are revalidated.

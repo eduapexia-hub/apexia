@@ -1,4 +1,18 @@
-# Session 468 — Jobs Data API object-level reachability and least-privilege audit
+# Session 469 — Jobs Data API least-privilege design and CI confirmation
+
+| Evidence | Exact result | Limitation |
+|---|---|---|
+| PR #32 | Starting head 83859da0965493a20e924cbc4a11af2e7669e268; OPEN/DRAFT/UNMERGED | Re-fetched before design write. |
+| Actions | 48632752034 SUCCESS; web-regression and mail-lifecycle passed | Source suites only; no SQL/HTTP/device/provider proof. |
+| Security Advisor | Eight Jobs SECURITY DEFINER views; jobs.search anon-executable at /rest/v1/rpc/search | Advisor route mapping, not captured HTTP response. |
+| Live definitions | Eight view projections and both Jobs functions re-read | No individual contact/user/endpoint values queried. |
+| Migration registry | Empty | No authoritative migration ledger; production DDL/ACL blocked pending baseline recovery. |
+| Consumer search | Static /jobs/search.json first-party path; GitHub indexed searches returned zero matches | No consumer found in checked paths/index; external consumers UNKNOWN. |
+| Design | Private operational Jobs schema + static first-party artifacts recommended | Candidate only; consumer inventory and owner approval required. |
+
+---
+
+## Session 468 historical evidence
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|
