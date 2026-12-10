@@ -225,3 +225,13 @@ B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-001/002/004/006/00
 ## 9. Update rules
 
 A milestone changes only when its frozen criteria and owner gates are met. Qualified seal preserves non-passes; deferred is not complete; blocked names the exact action it blocks; not run is never pass. Any scope, denominator, exception or acceptance change requires a decision record before execution.
+
+
+## Session 470 — current 9.3 security-disposition checkpoint (10 December 2026)
+
+PR #33 remains OPEN/DRAFT/UNMERGED. Read-only catalogue work classified seven SECURITY DEFINER functions and all eight Jobs views individually. Preserve RLS/trigger functions with proven dependencies; retain mail_sent_today server access while deployed mail v4 uses it. push_sub_count has no current application/Edge/cron/catalog dependency found, but offline/operator/external use is not excluded. All eight Jobs views are owner-executed (security_invoker=false) with anon/auth SELECT; some projections include authority contact/notes and watcher/parser metadata. jobs.search is client-executable SECURITY DEFINER.
+
+The actual Data API Exposed schemas setting remains UNVERIFIED. SQL session settings did not reveal it, and a no-row REST probe failed at DNS before an HTTP request. The 28-Nov schema snapshot explicitly excludes supabase_admin defaults, with no current public/jobs relation owned by that role; this is not active object drift. Candidate SQL remains unvalidated on clean PostgreSQL 17 and concurrent transactions because no local PostgreSQL/CLI/container is available and the validation project is inactive. No production mutation or paid activation.
+
+**Next single action:** obtain the production project's Dashboard API Settings → Exposed schemas value or a trusted network-capable no-row `Accept-Profile: jobs` probe. After that, complete view/search disposition and proceed to clean-PostgreSQL migration validation. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`.
+

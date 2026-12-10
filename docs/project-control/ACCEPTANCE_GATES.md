@@ -3258,3 +3258,20 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | mail_log anon/auth ACL least privilege (F9.3-011) | OPEN / P1 | has_table_privilege confirms anon/auth have all seven table privileges including TRUNCATE and REFERENCES. RLS does not apply to TRUNCATE/REFERENCES. Revoke unnecessary privileges in reviewed migration; direct HTTP TRUNCATE path not demonstrated. |
 | Production migration registry (F9.3-010) | BLOCKED / NO REGISTRY | supabase_migrations schema/table absent; do not replay snapshot or validation-only migrations. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Production security correction requires live baseline, isolated validation and explicit approval. |
+
+
+## Senior Session 470 — B2G-9.3 production object disposition (2026-12-10)
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Jobs schema Data API exposure (F9.3-007) | OPEN / UNVERIFIED | jobs schema USAGE and view/function grants exist; actual Dashboard Exposed schemas setting unavailable. No-row HTTP probe failed DNS before request. Obtain setting or trusted probe. |
+| Eight Jobs SECURITY DEFINER views | OPEN / RISK CONFIRMED AT CATALOG LEVEL; HTTP REACHABILITY UNVERIFIED | All eight are security_invoker=false with anon/auth SELECT; authority contact/notes and watcher/parser fields appear in projections. No view rows read. |
+| jobs.search(q text) | OPEN / OBJECT CLASSIFIED | SECURITY DEFINER, client EXECUTE; current Jobs UI source uses static search JSON, but external consumers and schema exposure are not ruled out. |
+| Policy/trigger helper functions | PRESERVE / DEPENDENCIES CONFIRMED | is_owner_admin (RLS), apexia_current_profile_role (profile UPDATE policy), handle_new_user (Auth trigger), prevent_profile_role_escalation (profile trigger). Do not blanket revoke. |
+| mail_sent_today() | OPEN / SERVER DEPENDENCY CONFIRMED | Deployed mail v4 uses it; 48 recent 24h requests were server-secret Edge Runtime calls. Keep service execution through runtime cutover; client/Public revoke candidate awaits validation. |
+| push_sub_count() | OPEN / COMPATIBILITY DISPOSITION PENDING | No app/Edge/cron/catalog dependency found, no recent route; historical anon/auth counters are undated. Check offline/operator/external integrations, then decide client/Public revoke; retain service_role. |
+| Registry ACLs (F9.3-011) | OPEN / CANDIDATE ONLY | RLS/no policies and broad anon/auth ACLs on mail_log, push_log, push_subscriptions; includes TRUNCATE/REFERENCES. No direct REST exploit demonstrated. Candidate not applied. |
+| supabase_admin default ACLs | RECONCILED / NO ACTIVE PUBLIC/JOBS OWNED OBJECT DRIFT | Snapshot header explicitly excludes these provider defaults; no public/jobs relations owned by supabase_admin. |
+| Migration ledger / clean PG17 validation | BLOCKED / OPEN | Production migration list empty; schema_migrations absent; local PG/CLI/container not available and validation project inactive. |
+| B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Manual/deployed/operational/independent/owner acceptance gates remain open. |
+

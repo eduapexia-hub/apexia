@@ -1462,3 +1462,14 @@ Session 457 found that ownerSignOut is only session sign-out, not account deleti
 ## B2G-9.3 Admin Students location minimization — Session 458
 
 Applied a source-level privacy minimization to remove historical IP-derived signup_city/signup_region from Admin Students reads, search, display and CSV while preserving optional user-selected district. Historical data is not deleted. Added four source assertions; exact fetched-source meta-check 8/8 PASS; actual Node/TS/build/tests/CI and browser/admin export runtime remain unrun. Next continue mail-log retention and ACL/RLS reconciliation, Auth persistence verification, operational data-rights SOP and test-account export/delete design; do not claim complete export/deletion or deployed state. B2G-9.3 remains open.
+
+
+## Current project checkpoint — Senior Session 470 (2026-12-10)
+
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. PR #33 is OPEN/DRAFT/UNMERGED on `senior/b2g93-mail-content-safety-2026-12-10`; starting HEAD was `17aedb428cabb6f10208e06417ddd57a8d1537df`. The mail-content source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` passed Actions 48561695321; source is not deployed.
+- Production remains PostgreSQL 17.11 / ACTIVE_HEALTHY, with no migration registry/list and deployed mail v4 / push v3. Session470 classified the seven flagged SECURITY DEFINER functions and eight Jobs views; preserve RLS/trigger dependencies. The Jobs schema Exposed schemas value remains UNVERIFIED and no-row HTTP probe failed DNS before request.
+- `supabase_admin` default ACLs are explicitly excluded in the 28-Nov snapshot; no public/jobs relation is owned by that role. No active-object drift shown.
+- Candidate SQL remains unvalidated on clean PG17/concurrent transactions; local PG/CLI/container unavailable and validation project inactive. No production change or paid activation.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`. Next action: obtain authoritative Dashboard API Settings → Exposed schemas evidence or a trusted network-capable no-row Jobs REST probe; then complete Jobs view/search disposition.
+- B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
