@@ -1,3 +1,8 @@
+## Senior Session 452 — B2G-9.3 data-rights SOP draft (2026-12-10)
+
+**B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** PR #30 re-fetched OPEN/DRAFT/UNMERGED at starting HEAD `b84077e9a5d8d716a48402b5da0ad343680c73e2`. Session 452 created `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md` as DRAFT FOR OWNER REVIEW / NOT APPROVED / NOT OPERATIONAL. It records owner-supplied `edu.apexia@gmail.com`, owner-confirmed primary monitoring and associates' collective backup coverage, while preserving mailbox delivery/access test, named backup, restricted case handling, identity verification, response targets, escalation and complete data map/export/delete as open. No public contact/policy copy changed. Documentation-only; no app/DB/schema/RLS/Auth/Edge Function/production/deployment/data deletion or runtime test. Session 452 report is indexed; exact ending head must be verified after control-doc commits. B2G-8.3 remains separately OPEN, B2-F G-11 DEFERRED, M5 NOT ACCEPTED, M6 CLOSED.
+
+---
 ## Senior Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
 
 **B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Reconciled live PR #30 at exact head `58b061bf34a73c2030801bb02c755a6bf44b24a9` (OPEN/DRAFT/UNMERGED). Prepared a documentation-only proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
