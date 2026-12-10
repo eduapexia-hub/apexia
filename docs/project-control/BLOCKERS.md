@@ -2845,3 +2845,13 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Data-rights operations OPEN:** owner email/associate coverage is owner-confirmed but delivery test, named handler/backup, restricted case register, identity verification, response target/no-SLA, escalation and secure fulfilment remain unverified.
 - **Runtime/deployed acceptance OPEN:** Node guard, TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth and mailbox/export/delete tests NOT RUN.
 - New source map/ledger: `docs/b2g/B2G-9.3_EXTENDED_DATA_LIFECYCLE_MAP_AND_CLOSURE_LEDGER_SESSION454_2026-12-10.md`; Session 454 report indexed. No production/data/security/destructive change.
+
+
+## Session 456 — additional B2G-9.3 lifecycle findings
+
+- **Local data map still partial:** added ranking pilot answers/timestamps, ranking application answers/timestamp, last-visit timestamp, site settings, Admin PIN/session unlock, PWA/push prompt dismissal and public LiveBoard session cache. No complete device-local export/erase mechanism was found in inspected components.
+- **Admin profile export scope:** Admin Students source reads up to 1,000 profile rows and generates a subset CSV; it still selects/exports historical signup_city/signup_region columns. Current onboarding no longer writes those fields, but historical values/deployed population were not inspected. CSV is not a complete account export.
+- **Mail recipient records:** mail-lifeline writes `mail_log.to_email` for test/instant/digest sends. Retention, provider log lifecycle and deletion/propagation remain unverified.
+- **Further source work:** inspect Supabase client/auth storage configuration, all mail_log writers and SQL/RPC/retention jobs, and reconcile admin export least-privilege/handling.
+- **No operational or runtime closure:** mailbox/delivery, named handler/backup, restricted case system, identity verification, export/delete dry-run, deployed provider/Auth/DB/RLS, Node/TS/build/tests/CI and browser/device/a11y remain open or NOT RUN. No live rows or secrets queried; no data deletion or production action.
+- Report/addendum: Session 456 report and `docs/b2g/B2G-9.3_SESSION456_ADDITIONAL_DATA_LIFECYCLE_AND_ADMIN_EXPORT_INVENTORY_2026-12-10.md`. B2G-9.3 remains NOT ACCEPTED / NOT SEALED.
