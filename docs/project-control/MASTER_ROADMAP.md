@@ -1,3 +1,9 @@
+## Session 462 — full automated validation milestone (2026-12-10)
+
+Focused Node/Deno and broader web-regression CI now pass on exact candidate `aead21f` (Actions 48500854617). npm ci, TypeScript, production build and static export passed (1,300 pages); adjacent B2G-8.3/8.4/8.5/8.6 source regression suites passed. Next dependency order: deployed Supabase unique constraint/query/RLS/ACL and Edge Function verification (read-only/approved); stale-pending and provider reconciliation design; global daily-cap atomic reservation design; approved retention/provider-log lifecycle; operational data-rights and complete export/delete; real browser/device/assistive-tech and privacy/manual acceptance. Automated source/build success is not a 9.3 seal or M5 acceptance.
+
+---
+
 ## Session 462 final-head CI confirmation
 
 Final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` passed focused Node + Deno CI in Actions run 48500453846. The exact final-head run includes repository truthfulness guard and both Deno lifecycle/mail-log fake-client suites; compare from source-tested SHA `5eb86c6` confirms only control/report documentation followed. Continue with full TS/build/regression, deployed Supabase/security and unresolved lifecycle/privacy/data-rights gates; no 9.3 seal.
