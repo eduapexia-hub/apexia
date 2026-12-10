@@ -1,3 +1,18 @@
+## New report — 2026-12-10 (Session 469)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md](SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md) | Senior — B2G-9.3 expanded F9.3-010 production catalog and F9.3-007/011 security reconciliation | Read-only comparison expanded to registry tables, profiles/policies/triggers, eight jobs views, seven flagged SECURITY DEFINER functions and default ACLs. Supabase advisor reports eight critical views and seven client-executable functions. Current rolling 24h edge logs show 48 HTTP 200 mail_sent_today RPC calls under an sb_secret_ Deno Edge Runtime client, with no push_sub_count or Jobs-view routes observed. Cumulative anon/auth statements are undated and may be audit probes; custom jobs-schema API reachability remains unverified. Migration registry absent; 28-Nov remains schema-only; 9.3 not sealed. |
+
+---
+
+## New report — 2026-12-10 (Session 468)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md](SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md) | Senior — B2G-9.3 F9.3-007a mail content safety and F9.3-010 production baseline | PR #33 source correction for untrusted email HTML/HTTPS links; exact-head Actions 48561695321 SUCCESS at 18d8f43 (32 mail tests, four push tests, TS/build/B2G-8.3–8.6); Cloudflare PR preview only. Read-only catalog delta confirms empty production migration ledger and broad registry-table grants; validation archive/snapshot is not a production migration chain. 9.3 remains not sealed. |
+
+---
 ## New report — 2026-12-10 (Session 467)
 
 | Report | Agent / task | Summary |
@@ -2242,3 +2257,18 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
 
+
+
+## New report — 2026-12-10 (Session 470)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md](SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md) | Sole Senior — B2G-9.3 object-level security disposition and migration path | Read-only production review of seven SECURITY DEFINER functions, eight Jobs views, registry grants, API exposure and migration path. Preserves RLS/trigger dependencies, refines push_sub_count compatibility and reconciles supabase_admin snapshot exclusion. Jobs Data API exposure and clean PG17 validation remain open; no production mutation; 9.3 not sealed. |
+
+
+
+## New report — 2026-12-10 (Session 471)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md](SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md) | Sole Senior — B2G-9.3 API exposure configuration access path and live-head verification | Confirms current PR #33 mail-lifecycle workflow pass at exact docs HEAD and docs-only ancestry from the mail/web-regression source candidate. Establishes the official read-only Supabase Management API path and required permission, but the connected action surface cannot retrieve the Exposed schemas value. F9.3-007 remains OPEN / UNVERIFIED pending production Dashboard evidence; no production changes. |

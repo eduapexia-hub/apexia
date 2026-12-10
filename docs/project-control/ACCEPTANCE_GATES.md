@@ -1,4 +1,53 @@
-# Acceptance authority and 9.3 scope freeze — Session 467 (historical chronology retained)
+## Session 469 addendum C — current 24-hour API-gateway logs (10 December 2026)
+
+| Finding | Current-window evidence | Disposition |
+|---|---|---|
+| F9.3-007 — API exposure | 48 POST /rest/v1/rpc/mail_sent_today requests returned HTTP 200 in the rolling 24-hour edge-log window. All used an `sb_secret_` key prefix and Deno Supabase Edge Runtime client signature. No logged calls appeared for push_sub_count, jobs.search or the eight Jobs views. | Observed mail RPC traffic is consistent with deployed server-side mail v4, not anon/auth traffic. Custom `jobs` schema exposure remains UNVERIFIED; absence from one 24h window is not proof of non-exposure. |
+| F9.3-011 — least privilege | The 48 calls require the live service path to remain intact until deployment changes; the candidate mail migration revokes client/Public execution while retaining server execution. Historical one-per-role anon/auth RPC statement counters have no timestamp and may be audit probes. | Preserve server compatibility; keep the candidate client revocation after validation. `push_sub_count()` still needs explicit object-by-object disposition. |
+
+No production grant or deployment was changed. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+---
+
+# Acceptance authority — Session 469 call-site / PostgREST evidence delta (10 December 2026)
+
+| Finding | New evidence | Disposition |
+|---|---|---|
+| F9.3-007 — API exposure | Cumulative PostgreSQL statement statistics show PostgREST-generated calls to `public.mail_sent_today()` and `public.push_sub_count()` under anon and authenticated roles (one each). The eight custom-schema Jobs views still have no confirmed HTTP/PostgREST response; no-row probe blocked by workspace DNS. | PUBLIC AGGREGATE RPC INVOCATION OBSERVED; JOBS CUSTOM-SCHEMA REACHABILITY UNVERIFIED. No response status/caller identity retained. |
+| F9.3-011 — least privilege | `mail_sent_today()` has 1,474 service_role calls and one call per client role; `push_sub_count()` one call per client role. `is_owner_admin()` is used by numerous live RLS policies; profile-role and trigger functions have policy/trigger dependencies. | OBJECT-BY-OBJECT REMEDIATION REQUIRED. Candidate mail revocation remains pending; explicitly disposition `push_sub_count()`; preserve RLS/trigger paths and test them before changing grants. |
+
+Statistics are cumulative since 2026-11-07T07:53:33Z, not a time series or attribution of current product traffic. The existing Session 469 migration baseline and other F9.3 dispositions remain open. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+---
+
+# Acceptance authority — Session 469 delta (10 December 2026)
+
+## Current F9.3 updates
+
+| Finding | Session 469 evidence | Disposition |
+|---|---|---|
+| F9.3-007 — jobs API/security | Eight jobs views and seven flagged SECURITY DEFINER functions were compared against the 28-Nov snapshot. Supabase security advisor reports eight critical SECURITY DEFINER views and seven client-executable SECURITY DEFINER functions for each client role. Jobs schema exposure could not be verified: no API-settings result or HTTP response; probe blocked by DNS before request. | PARTIAL / SECURITY-ADVISOR FINDINGS CONFIRMED; ACTUAL DATA API EXPOSURE AND HOSTILE-PATH TEST OPEN. No exploit proven. |
+| F9.3-010 — production migration baseline | Expanded read-only comparison covers three registry tables, profiles, profile policies/triggers, eight jobs views, seven flagged functions and represented PostgreSQL-owner default ACLs. Production migration list/registry remain absent; eleven migration records are validation-only; snapshot is not history; supabase_admin public default ACLs are not represented. | OPEN / EXPANDED CATALOGUE BASELINE ONLY; AUTHORITATIVE MIGRATION HISTORY, DEFAULT-ACL PROVENANCE AND CLEAN-DB VALIDATION REQUIRED BEFORE DDL. |
+| F9.3-011 — least privilege | Three registry tables retain broad anon/auth grants and RLS/no policies; eight SECURITY DEFINER views and seven client-executable functions remain. Candidate revocations remain unapplied; function-level public intent is not yet dispositioned object by object. | PARTIAL / ADVISOR AND CATALOG FINDINGS REQUIRE OBJECT-BY-OBJECT REVIEW, API-REACHABILITY PROOF AND VALIDATED MIGRATION. No exploit proven. |
+
+The Session 468 F9.3-007a mail content/link candidate and its exact-source CI evidence remain unchanged. All other F9.3-001…011 dispositions remain in force unless explicitly updated above. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED.
+
+---
+
+# Acceptance authority — Session 468 delta (10 December 2026)
+
+## Current F9.3 updates
+
+| Finding | Session 468 evidence | Disposition |
+|---|---|---|
+| F9.3-007a — untrusted mail HTML and source links | Confirmed source interpolation defect in instant/digest mail paths. PR #33 adds HTML escaping, HTTPS-only URL parser with credential/control/non-standard-port rejection and Live Board fallback, subject sanitisation and four Deno tests. Actions 48561695321 SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`; 32 mail tests passed. | SOURCE CANDIDATE FIXED / EXACT-HEAD CI PASS; PR OPEN/DRAFT/UNMERGED; NOT DEPLOYED. Guard is not an official-domain allowlist. |
+| F9.3-007 — jobs API/security | Eight SECURITY DEFINER jobs views and seven flagged functions remain. `jobs` schema USAGE/SELECT grants exist for anon/authenticated; `pgrst.db_schemas` returned NULL, so PostgREST exposure is unverified. | PARTIAL / API-SCHEMA AND HOSTILE-PATH REVIEW OPEN; no exploit demonstrated. |
+| F9.3-010 — production migration baseline | Empty migration API result; `supabase_migrations.schema_migrations` absent. The 28-Nov schema-only snapshot is not a historical chain. Bounded three-table mail/push comparison matches columns/constraints/indexes but is not a full baseline. | OPEN / AUTHORITATIVE FULL BASELINE AND CLEAN-DB VALIDATION REQUIRED BEFORE DDL. |
+
+All other F9.3-001…011 dispositions from the Session 467 matrix remain in force unless explicitly updated above. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED.
+
+---
+## Historical acceptance checkpoint — Session 467 (10 December 2026)
 
 ## Gate governance (effective immediately)
 
@@ -3209,3 +3258,20 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | mail_log anon/auth ACL least privilege (F9.3-011) | OPEN / P1 | has_table_privilege confirms anon/auth have all seven table privileges including TRUNCATE and REFERENCES. RLS does not apply to TRUNCATE/REFERENCES. Revoke unnecessary privileges in reviewed migration; direct HTTP TRUNCATE path not demonstrated. |
 | Production migration registry (F9.3-010) | BLOCKED / NO REGISTRY | supabase_migrations schema/table absent; do not replay snapshot or validation-only migrations. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Production security correction requires live baseline, isolated validation and explicit approval. |
+
+
+## Senior Session 470 — B2G-9.3 production object disposition (2026-12-10)
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Jobs schema Data API exposure (F9.3-007) | OPEN / UNVERIFIED | jobs schema USAGE and view/function grants exist; actual Dashboard Exposed schemas setting unavailable. No-row HTTP probe failed DNS before request. Obtain setting or trusted probe. |
+| Eight Jobs SECURITY DEFINER views | OPEN / RISK CONFIRMED AT CATALOG LEVEL; HTTP REACHABILITY UNVERIFIED | All eight are security_invoker=false with anon/auth SELECT; authority contact/notes and watcher/parser fields appear in projections. No view rows read. |
+| jobs.search(q text) | OPEN / OBJECT CLASSIFIED | SECURITY DEFINER, client EXECUTE; current Jobs UI source uses static search JSON, but external consumers and schema exposure are not ruled out. |
+| Policy/trigger helper functions | PRESERVE / DEPENDENCIES CONFIRMED | is_owner_admin (RLS), apexia_current_profile_role (profile UPDATE policy), handle_new_user (Auth trigger), prevent_profile_role_escalation (profile trigger). Do not blanket revoke. |
+| mail_sent_today() | OPEN / SERVER DEPENDENCY CONFIRMED | Deployed mail v4 uses it; 48 recent 24h requests were server-secret Edge Runtime calls. Keep service execution through runtime cutover; client/Public revoke candidate awaits validation. |
+| push_sub_count() | OPEN / COMPATIBILITY DISPOSITION PENDING | No app/Edge/cron/catalog dependency found, no recent route; historical anon/auth counters are undated. Check offline/operator/external integrations, then decide client/Public revoke; retain service_role. |
+| Registry ACLs (F9.3-011) | OPEN / CANDIDATE ONLY | RLS/no policies and broad anon/auth ACLs on mail_log, push_log, push_subscriptions; includes TRUNCATE/REFERENCES. No direct REST exploit demonstrated. Candidate not applied. |
+| supabase_admin default ACLs | RECONCILED / NO ACTIVE PUBLIC/JOBS OWNED OBJECT DRIFT | Snapshot header explicitly excludes these provider defaults; no public/jobs relations owned by supabase_admin. |
+| Migration ledger / clean PG17 validation | BLOCKED / OPEN | Production migration list empty; schema_migrations absent; local PG/CLI/container not available and validation project inactive. |
+| B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Manual/deployed/operational/independent/owner acceptance gates remain open. |
+

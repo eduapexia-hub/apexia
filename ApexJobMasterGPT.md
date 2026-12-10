@@ -135,12 +135,17 @@ M6 is separate from B2G-6 (Watchdog Tier 2 strategy). M6 remains CLOSED / NOT EL
 
 Complete or qualify any prerequisite needed to accept the current M5 product (truthful data lifecycle, least privilege, non-production validation/recovery, retention/data-rights disclosure, accessibility and release/rollback boundary) in M5. Do not drag future M6 product development into M5 simply because it is desirable.
 
-## 12. Current continuation checkpoint — 10 December 2026
+## 12. Current continuation checkpoint — Session 471 (10 December 2026)
 
-- PR #30 observed OPEN / DRAFT / UNMERGED at head `d79ce579bff0ead40410d89149adca146bc1c472`, branch `senior/b2g92-truthfulness-audit-2026-12-10`; parent is `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`. Re-fetch before acting.
-- Latest tested app/workflow candidate: `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions run `48504464082` SUCCESS. Later PR #30 commits to observed head were recorded as docs-only; do not say CI ran on a different SHA.
-- B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Production mail-lifeline remained v4 in last read-only inspection. B2G-8.3 separately OPEN. Qualified seals D-B2G-031/034/035 remain unchanged. B2-F G-11 deferred; M5 not accepted; M6 closed.
-- **First next action:** consolidate F9.3-001…011 into one disposition matrix against frozen 9.3 scope. Then fix only confirmed in-scope defects and complete specific QA. Do not restart 9.0–9.2 or unrelated source/semantics work absent a trigger.
+- Live repository: `eduapexia-hub/apexia`; branch `senior/b2g93-mail-content-safety-2026-12-10`; PR #33 OPEN / DRAFT / UNMERGED at starting HEAD `51d3508b3898a1fdd9934395e0ae782c1a69c558`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. PRs #30–#33 remain OPEN / DRAFT / UNMERGED. Re-fetch live metadata before any next write.
+- Current-head Actions run `48579276220` SUCCESS on `51d3508b3898a1fdd9934395e0ae782c1a69c558` for the B2G-9.3 mail-lifecycle workflow. Full mail-content/web-regression source run `48561695321` SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`; GitHub compare confirms the later eight commits modify documentation only. Cloudflare is PR preview only, not production.
+- Production Supabase ref `grpljrehqhauydoxvgwx` is ACTIVE_HEALTHY / PostgreSQL 17.11; live migration list is empty. Validation project remains inactive and untouched under the $0 rule.
+- Session 470's object/function dispositions remain in force. Preserve confirmed RLS/trigger helpers; preserve `mail_sent_today()` server dependency until mail v4 runtime cutover; keep `push_sub_count()` compatibility open. Eight Jobs views remain `security_invoker=false` with anon/auth SELECT; `jobs.search` remains client-executable SECURITY DEFINER. No view rows were read.
+- Session 471 checked the connected Supabase action surface and official read-only retrieval route. `get_project` does not return the effective Data API Exposed schemas list; no connected action exposes `GET /v1/projects/{ref}/postgrest`. Official endpoint requires OAuth `rest:read` and `data_api_config_read`; no Management API credential was requested or exposed.
+- **F9.3-007 remains OPEN / UNVERIFIED:** the effective Exposed schemas value is required to establish whether `jobs` is on the Data API allowlist. Earlier SQL setting lookup returned NULL; earlier no-row HTTP probe failed DNS before a request. Neither proves reachability or safety.
+- Candidate SQL remains unapplied, not clean-PG17/concurrency tested, and not production migration history. No production SQL/DDL/grant/RLS/Auth/function/runtime/provider/schedule/data/deployment change; no paid activation; no merge/close/rewrite.
+- B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Single next action:** obtain the production Dashboard → Integrations → Data API → Settings → Exposed schemas value for project `grpljrehqhauydoxvgwx`, especially whether `jobs` is listed, or a trusted read-only Management API response. Then complete object-by-object Jobs view/search disposition. No exposure inference or production change before evidence and required approval.
 
 ## 13. End-of-session rule
 

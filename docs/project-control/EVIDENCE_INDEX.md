@@ -1,3 +1,38 @@
+# Session 469 — expanded production catalogue and security-advisor evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR/source lineage | PR #33 OPEN/DRAFT/UNMERGED; audit-start HEAD 057228f0418ba2e6c6bc30525f72b8045cc5d456; tested source SHA 18d8f4342b259476c8e57f8828ea866f53680e74; compare shows two documentation-only commits after tested source | CI evidence remains applicable to unchanged application/workflow source. Re-fetch the live branch HEAD before edits. |
+| Exact-head Actions | [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at 18d8f4342b259476c8e57f8828ea866f53680e74 | 32 mail tests, four push validation tests, repository guard, Edge Function checks, TS/build and B2G-8.3–8.6 regressions passed. No SQL, Postgres concurrency, deployment or manual tests. |
+| Production migration registry | list_migrations empty; supabase_migrations.schema_migrations absent | No authoritative migration history; validation-project archive must not be treated as production history. |
+| Registry structures | mail_log, push_subscriptions, push_log columns/defaults/constraints/indexes match 28-Nov snapshot; RLS on/no policies | Catalogue evidence only; anon/auth table grants remain broad. No rows inspected. |
+| Profile lifecycle | profiles schema/policies and Auth/profile triggers match 28-Nov snapshot | Historical signup_city/signup_region columns remain; no row access/deletion or owner-write tests. |
+| Jobs views | Eight definitions match snapshot; default owner-security semantics; anon/auth SELECT and jobs USAGE | Projections include operational fields; actual Data API exposure not confirmed. |
+| Flagged functions | Seven SECURITY DEFINER functions present with anon/auth EXECUTE; definitions/search_path inspected | Different functions have different intended roles; no blanket revoke or direct route-response test. |
+| Supabase security advisor | 8 critical SECURITY DEFINER view findings; 7 anon-executable and 7 authenticated-executable SECURITY DEFINER function findings | Advisor evidence, not independent proof of an HTTP exploit or data disclosure. |
+| PostgreSQL-owner default ACLs | public broad table/function/sequence defaults and jobs service_role defaults match the snapshot | MAINTAIN is represented in snapshot defaults; not a newly identified drift. |
+| supabase_admin default ACLs | Additional public table/function/sequence defaults exist, absent from 28-Nov snapshot; no current public/jobs relation owned by supabase_admin | Snapshot/default-creation provenance remains open; no current in-scope object impact proven. |
+| API probe | Supabase project URL/key retrieved for read-only probe; workspace DNS resolution failed before HTTP request | No HTTP status or endpoint response. Actual jobs schema exposure remains UNVERIFIED. Key not recorded in this report. |
+| Milestone disposition | B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 not accepted; M6 closed | Manual/deployed/operational/independent owner gates remain open. |
+
+---
+
+# Session 468 — exact-candidate mail content safety and migration-baseline evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #33 OPEN/DRAFT/UNMERGED on `senior/b2g93-mail-content-safety-2026-12-10`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` | #30 → #31 → #32 → #33 preserved; no merge or branch rewrite. |
+| Source delta | `mail-content.ts`, `mail-content.test.ts`, `mail-lifeline/index.ts`, `b2g93-mail-lifecycle.yml` | Contextual HTML escaping, HTTPS scheme/credential/control/port guard, Live Board fallback and subject sanitisation; no official-domain allowlist. |
+| Exact-head Actions | [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74` | Mail lifecycle 32/32 Deno tests, push validation 4/4, repository guard, Edge Function type checks, TypeScript/build and B2G-8.3–8.6 regression all passed. |
+| Cloudflare | PR preview check SUCCESS for `18d8f43` | Preview only; not production deployment. |
+| Production migration ledger | list migrations empty; `supabase_migrations.schema_migrations` absent | No authoritative live migration history. |
+| Validation archive provenance | `supabase/migrations/README-B2F-RECOVERY.md`; 11/28 snapshot `20261128183255_b2f_schema_only_reconstruction_20261128.sql` | Eleven ledger entries came from validation project; snapshot is not a production migration chain and must not be replayed. |
+| Bounded table baseline | Current production columns/constraints/indexes for mail_log, push_subscriptions and push_log match 11/28 snapshot/step DDL | Limited three-table comparison only; does not certify entire schema or migration history. |
+| Live grants/RLS | Three registry tables RLS enabled/zero policies; anon/auth have broad DML/TRUNCATE/REFERENCES/TRIGGER privileges | Catalog privileges only; no HTTP exploit demonstrated. Candidate revocations remain unapplied. |
+| Jobs views/functions | 8 SECURITY DEFINER views, 7 flagged functions; jobs USAGE/SELECT grants; PostgREST schema exposure unknown | Bounded risk requiring API-schema/hostile-path review; no exploit demonstrated. |
+| Milestone disposition | B2G-9.3 IN PROGRESS / NOT SEALED; B2G-9.4 NOT STARTED | Owner/manual/deployed/independent review gates remain open. |
+
+---
 # Session 467 — exact-head CI, mail quota, push lifecycle and production metadata
 
 | Evidence | Exact result | What it proves / limitation |
@@ -2909,3 +2944,54 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Read-only has_table_privilege query for anon and authenticated returned true for SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log.
 - RLS is enabled and pg_policies has zero rows for mail_log. This default-denies normal row operations but does not protect TRUNCATE or REFERENCES; see PostgreSQL Row Security Policies and Privileges documentation: https://www.postgresql.org/docs/16/ddl-rowsecurity.html and https://www.postgresql.org/docs/16/ddl-priv.html.
 - A direct PostgREST/HTTP TRUNCATE path was not demonstrated. Treat this as excessive table-level ACL exposure, not proof of a successful remote exploit. Revoke anon/auth privileges in a reviewed migration; no production change made.
+
+## Session 469 addendum — call-site and role-level API evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| Statistics window | `pg_stat_statements_info.stats_reset = 2026-11-07T07:53:33.599935Z`; `track_functions=none` | Cumulative counters since reset, not a time series; function stats view has no counters. |
+| `public.mail_sent_today()` | 1,479 calls: service_role 1,474; postgres 3; anon 1; authenticated 1. Both client-role entries are PostgREST-generated scalar-RPC wrappers. | Shows this public RPC was invoked through PostgREST under both anon/auth in the cumulative period; caller identity and HTTP response/status are not retained. High service-role count is consistent with deployed mail v4. |
+| `public.push_sub_count()` | Four calls: postgres 2, anon 1, authenticated 1. Client-role entries are PostgREST-generated scalar-RPC wrappers. | Shows this public RPC was also invoked under both client roles; the current PR #32 migration has not yet explicitly dispositioned the function. |
+| `public.is_owner_admin()` | Authenticated 55, postgres 28, supabase_admin 3, anon 1; authenticated query text is SQL `DO` tests. | Referenced by multiple live RLS policies; revocation can break owner and public-read policies. Not an ordinary API-only helper. |
+| Profile-role and trigger helpers | `apexia_current_profile_role()` is used by authenticated own-profile-update policy; `handle_new_user()` and `prevent_profile_role_escalation()` are attached to Auth/profile triggers. | Preserve dependency-aware grants; no blanket revoke. |
+| Jobs views and search | Eight view names and `jobs.search` appear in cumulative stats, mostly as postgres. Anon authority-view statements are diagnostic aggregate SQL, not PostgREST wrappers. | Does not establish the custom `jobs` schema Data API exposure. |
+| Application source | Current Jobs search/listing modules use static `/jobs/search.json`; the inspected UI modules do not call `jobs.search` or Jobs views. | Bounded source-path review only; does not rule out other consumers. |
+| Runtime mismatch | Deployed mail v4 calls `mail_sent_today()`; branch mail candidate uses `reserve_mail_daily_slot`. Deployed push v3 lacks `consume_push_rate_limit` and endpoint/key-matched unsubscribe; branch candidate adds them. | Production/candidate runtime mismatch remains; no production deploy. |
+
+**Acceptance effect:** PostgREST invocation is observed for the two public aggregate RPCs, but successful HTTP response, external caller identity and ongoing product traffic are not established. The eight custom-schema Jobs views remain unverified for HTTP reachability. F9.3-007/011 remain open and least-privilege changes must be object-specific. No grants or production objects were changed.
+
+
+
+## Addendum C — current 24-hour API-gateway log verification
+
+A read-only query of the Supabase unified `edge_logs` stream (default rolling 24-hour window at audit time) filtered the target RPCs and all eight Jobs view paths:
+- `POST /rest/v1/rpc/mail_sent_today`: 48 requests, all HTTP 200.
+- Every matching row used the `sb_secret_` API-key prefix class and `supabase-js/2.119.0; runtime=deno; runtime-version=supabase-edge-runtime-1.79.1` client signature. This is consistent with the deployed mail-lifeline v4 Edge Function using its server-held secret/service credential.
+- The same filtered query returned no edge-log rows for `push_sub_count`, `jobs.search` or any of the eight named Jobs views during this 24-hour window.
+
+This refines the earlier cumulative `pg_stat_statements` evidence. The one-per-role anon/auth PostgREST-shaped calls for `mail_sent_today()` and `push_sub_count()` are cumulative since 7-Nov and have no per-call timestamp; they may be prior audit/test probes. They are not evidence of anonymous or authenticated traffic in the latest 24-hour window. The 48 observed mail RPC calls are server-secret Edge Function traffic, not evidence of an anonymous call.
+
+**Disposition:** keep `mail_sent_today()` available to the deployed server runtime until that runtime is replaced and verified, but retain the candidate's planned client/Public revocation after clean-DB and runtime validation. `push_sub_count()` remains undispositioned and has no observed last-24h call; check any offline/operator dependency before removing client execution. No Jobs-view route appeared in the query, but absence from a 24-hour window does not establish that `jobs` is not in the exposed-schema configuration. Actual Jobs custom-schema API exposure remains UNVERIFIED. No grant, object, function or deployment was changed.
+
+
+
+## Session 470 — object-level security and migration evidence
+
+- Production PostgreSQL 17.11 catalogue: jobs schema USAGE for anon/auth; eight views postgres-owned, security_invoker=false, anon/auth SELECT; jobs.search SECURITY DEFINER, anon/auth EXECUTE. Projections include contact/notes and parser/watch operation metadata; no rows read.
+- Function map: is_owner_admin (multiple RLS policies); apexia_current_profile_role (own-profile UPDATE policy); handle_new_user (auth.users trigger); prevent_profile_role_escalation (profiles trigger); mail_sent_today (deployed mail v4 runtime); push_sub_count (no current in-repo/Edge/cron/pg_catalog dependency found, external/offline use unverified); jobs.search (current UI source uses static search JSON).
+- Latest 24-hour sample from Session469: 48 successful mail_sent_today RPCs with sb_secret_ key class and Supabase Deno Edge Runtime signature; no routes for push_sub_count/jobs.search/eight views. Cumulative anon/auth push_sub_count counters are undated.
+- API exposure: current_setting('pgrst.db_schemas',true) NULL; authenticator role config has only preload/timeouts. Supabase custom-schema docs require Dashboard API Settings → Exposed schemas. No-row probe failed DNS before request; actual jobs schema exposure remains UNVERIFIED.
+- supabase_admin default ACLs exist in provider-managed schemas but are expressly excluded from the 28-Nov snapshot; no public/jobs relation owned by that role. Treat as documented snapshot exclusion, not active object drift.
+- Validation: production migration registry absent; migration list empty; no local psql/postgres/initdb/docker/podman/Supabase CLI; validation project inactive. Candidate migrations not clean-PG17 or concurrency validated.
+- No production schema, grant, RLS, data, runtime, deployment or schedule changed. B2G-9.3 remains NOT SEALED. See `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`.
+
+
+## Session 471 — live PR-head CI and Data API configuration retrieval
+
+- PR #33 OPEN / DRAFT / UNMERGED at `51d3508b3898a1fdd9934395e0ae782c1a69c558`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`.
+- Actions [48579276220](https://github.com/eduapexia-hub/apexia/actions/runs/48579276220) completed SUCCESS on the exact current documentation head for the B2G-9.3 mail-lifecycle workflow.
+- Actions [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) completed SUCCESS at source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`, including mail and web regression; eight later commits (14 changed paths) to current HEAD are documentation-only.
+- Production ref `grpljrehqhauydoxvgwx`: ACTIVE_HEALTHY / PostgreSQL 17.11; `list_migrations` returned an empty list. Project metadata does not return the Data API Exposed schemas value.
+- Official read endpoint: [GET PostgREST service config](https://supabase.com/docs/reference/api/v1-get-postgrest-service-config), returns `db_schema`; requires OAuth `rest:read` and fine-grained `data_api_config_read`. Connected Supabase actions do not surface this endpoint.
+- [Using Custom Schemas](https://supabase.com/docs/guides/api/using-custom-schemas) confirms Dashboard Exposed schemas inclusion and SQL grants are separate requirements. Existing Jobs grants do not prove exposure; previous no-row HTTP probe failed DNS before request.
+- No production change, paid activation, merge, close or deployment. F9.3-007 remains OPEN / UNVERIFIED. See [Session 471 report](session-reports/SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md).

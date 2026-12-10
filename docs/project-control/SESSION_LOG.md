@@ -1,3 +1,14 @@
+# Senior Session 468 — B2G-9.3 mail content safety and migration-baseline delta (10 December 2026)
+
+- Re-read canonical v3.0 manual, Session 467 state and current PR #32; created child draft PR #33 from exact PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. PR #33 OPEN/DRAFT/UNMERGED at tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; stack #30 → #31 → #32 → #33 preserved.
+- F9.3-007a: corrected untrusted feed/profile interpolation in generated mail HTML with contextual escaping, HTTPS scheme/credential/control validation, Live Board fallback and subject sanitisation; added four Deno tests and registered them in the mail lifecycle workflow. URL guard is not an official-domain allowlist.
+- Exact-head Actions [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`: mail-lifecycle and web-regression passed; mail Deno 32/32, push validation 4/4, repository guard, mail/push type checks, TypeScript/build and B2G-8.3–8.6 regression passed. Cloudflare Pages preview passed; not production.
+- F9.3-010 read-only delta: production migration list empty and `supabase_migrations.schema_migrations` absent. `mail_log`, `push_subscriptions` and `push_log` current columns/constraints/indexes match the 28-Nov schema-only snapshot in a bounded comparison; proposed column/RPC/table absent. Recovery README says the 11-entry archive is validation-project history and the snapshot is not a production migration chain.
+- Production registry tables have RLS enabled with zero policies and broad anon/auth privileges including table DML, TRUNCATE, REFERENCES and TRIGGER. `mail_sent_today` and `push_sub_count` remain SECURITY DEFINER aggregates with client EXECUTE. Eight SECURITY DEFINER jobs views/seven flagged functions remain; `jobs` schema reachability through PostgREST is unverified (`pgrst.db_schemas` NULL); no exploit demonstrated.
+- No production DB/DDL/RPC/ACL/RLS/Auth/function/Cron/deploy/provider/send/delete/secrets/billing action; no merge/close/retarget/force-push; no manual browser/device/AT or data-rights mailbox test.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED; B2G-8.3 OPEN; B2G-8.6 qualified owner-sealed. See Session 468 report.
+
+---
 # Senior Session 467 — B2G-9.3 source remediation and exact-head validation (10 December 2026)
 
 - Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32; latest documentation-only descendants follow the last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`.
@@ -3625,3 +3636,53 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Added lifecycle helper and Deno tests; registered `test:b2g93-mail-lifecycle`. Application candidate: `26b0d9d6cc267240a71e39693b1235f36688704a`; session report and index subsequently committed.
 - Exact-head Actions returned zero runs; Deno/Node/TS/build/regression and deployed mail delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical state, retention and data-rights remain open. No production/DB/ACL/RLS/deployment changes.
 - Report: `session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
+
+## Senior Session 469 — B2G-9.3 expanded production catalog and security reconciliation (2026-12-10)
+
+- Reconciled PR #33 live metadata and source lineage. PR #33 remains OPEN/DRAFT/UNMERGED on its existing branch; audit-start HEAD 057228f0418ba2e6c6bc30525f72b8045cc5d456; source SHA 18d8f4342b259476c8e57f8828ea866f53680e74 is still the last executable candidate. GitHub compare shows only documentation-only descendants after the successful exact-source Actions run 48561695321; no executable source changed.
+- Expanded read-only production catalogue comparison against the 28-Nov schema-only snapshot: mail/push registries, profiles, five profile policies, two profile/Auth triggers, eight jobs views, seven flagged SECURITY DEFINER functions and represented default ACLs.
+- PostgreSQL-owner public/job default ACLs match the snapshot, including MAINTAIN. Separate supabase_admin public default ACLs are not represented; no current public/jobs relation is owned by that role. Record as unresolved provenance/coverage, not confirmed active drift.
+- Supabase security advisor reports eight critical SECURITY DEFINER views and seven SECURITY DEFINER functions executable by anon and authenticated. Actual jobs Data API exposure remains UNVERIFIED; no-row HTTP probe could not resolve the host before request.
+- Production migration registry absent; eleven recovered migrations remain validation-only; 28-Nov is not historical production history. Candidate mail/push objects remain absent and migrations unapplied/unvalidated.
+- No user rows, secrets, recipient addresses or subscription endpoints queried. No production SQL/DDL/grant/RLS/function/Cron/Auth/deployment/provider/data mutation; no manual/mobile/accessibility/mailbox test; no PR merge/close/retarget/force-push.
+- Session 469 report and control-centre addenda recorded. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 not accepted; M6 closed. Next: establish jobs API exposure, disposition eight views/seven functions individually, reconcile supabase_admin defaults, and validate migrations in clean PostgreSQL 17 before any production-specific approval.
+
+## Senior Session 469 — call-site and PostgREST invocation addendum (2026-12-10)
+
+- The production pg_stat_statements cumulative window resets 2026-11-07T07:53:33.599935Z; track_functions=none.
+- PostgREST-generated scalar-RPC statements for public.mail_sent_today() and public.push_sub_count() are recorded under anon and authenticated (one each per role). mail_sent_today() has 1,474 service_role calls, consistent with deployed mail v4. Counters do not provide caller identity, time series or HTTP response/status.
+- is_owner_admin() has dependencies in multiple RLS policies; apexia_current_profile_role() in the authenticated own-profile-update policy; handle_new_user() and prevent_profile_role_escalation() in Auth/profile triggers. Avoid blanket revocation.
+- Current Jobs search UI uses static /jobs/search.json. Statement stats for the eight Jobs views/jobs.search are mostly postgres; anon authority_public query is diagnostic SQL, not a PostgREST wrapper. Custom jobs-schema API exposure remains UNVERIFIED.
+- Production mail v4/push v3 remain different from the PR source candidates: mail v4 calls mail_sent_today(); candidate branch uses reserve_mail_daily_slot. Push v3 lacks consume_push_rate_limit/unsubscribe; candidate uses the rate-limit RPC and endpoint/key-matched unsubscribe. push_sub_count() remains to be explicitly dispositioned.
+- No production grant or schema change, deployment, send, merge or close. B2G-9.3 NOT SEALED.
+
+## Senior Session 469 — current API log and route classification addendum (2026-12-10)
+
+- Current rolling 24-hour Supabase edge logs show 48 HTTP 200 POST requests to /rest/v1/rpc/mail_sent_today, all with an sb_secret_ key prefix and a Deno Supabase Edge Runtime client signature, consistent with deployed mail v4. No calls in the same log query for push_sub_count, jobs.search or any of the eight Jobs views.
+- Earlier cumulative pg_stat_statements contains one anon and one authenticated PostgREST-shaped statement each for mail_sent_today and push_sub_count, but no per-call timestamps/caller identity. These may be previous audit/testing, not current user traffic.
+- Custom jobs schema API exposure remains UNVERIFIED; lack of logs in one rolling 24h interval is not proof of non-exposure. Candidate mail revocation of client/Public remains appropriate after clean validation; retain server access until v4 replacement. push_sub_count() requires an explicit least-privilege decision.
+- No production grant, deployment or object change. B2G-9.3 NOT SEALED.
+
+
+
+## Senior Session 470 — production object-level security disposition (2026-12-10)
+
+- PR #33 OPEN/DRAFT/UNMERGED at starting HEAD `17aedb428cabb6f10208e06417ddd57a8d1537df`; PR #32 parent unchanged. PR33 source CI at 18d8f434... remains valid; no code change or CI rerun.
+- Production ACTIVE_HEALTHY / PostgreSQL 17.11; migration list empty and schema_migrations absent; mail v4 / push v3 remain deployed. No production mutation.
+- Classified all seven flagged SECURITY DEFINER functions individually. Preserve is_owner_admin, apexia_current_profile_role, handle_new_user and prevent_profile_role_escalation dependencies. mail_sent_today remains needed by mail v4. push_sub_count has no current app/Edge/cron/catalog dependency found, but external/offline use remains unverified.
+- All eight Jobs views are security_invoker=false with anon/auth SELECT; jobs.search is client-executable SECURITY DEFINER. Some projections include authority contact/notes and parser/watch metadata. No rows read.
+- Jobs Data API Exposed schemas value unavailable through connected metadata/SQL; no-row HTTP probe failed DNS before request. HTTP exposure remains UNVERIFIED.
+- supabase_admin defaults are explicitly excluded by the 28-Nov snapshot header; no public/jobs relation owned by that role. This is not active object drift.
+- Clean PG17/concurrency validation remains blocked by no local PostgreSQL/CLI/container and inactive validation project. No paid activation.
+- B2G-9.3 NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`. Next action: obtain authoritative Data API Exposed schemas evidence or trusted no-row REST probe.
+
+
+
+## Senior Session 471 — API exposure configuration access path and live-head verification (2026-12-10)
+
+- Continued from Session 470's single next action; frozen baselines reused, no 9.0–9.2 re-audit.
+- PR #33 OPEN/DRAFT/UNMERGED at `51d3508b3898a1fdd9934395e0ae782c1a69c558`, base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. Current-head mail-lifecycle workflow Actions 48579276220 SUCCESS. Source/web-regression run 48561695321 SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`; eight later commits / 14 paths are docs-only.
+- Production Supabase project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY / PostgreSQL 17.11; migration list empty. Connected project metadata/action surface does not expose the Exposed schemas setting.
+- Verified official read-only Management API route `GET /v1/projects/{ref}/postgrest` and required `rest:read` / `data_api_config_read` permissions. Dashboard custom-schema exposure is separate from SQL grants.
+- F9.3-007 remains OPEN / UNVERIFIED; exact Dashboard Exposed schemas value is required, especially whether `jobs` is listed. No production SQL/grant/RLS/runtime/data/deploy/provider/paid/PR lifecycle action. B2G-9.3 not sealed.
+- Full report: `session-reports/SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md`.
