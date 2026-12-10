@@ -1,3 +1,18 @@
+## D-B2G-035 — Owner-approved qualified B2G-9.2 closure and B2G-9.3 release (2026-12-10)
+
+**Approver:** Project owner, explicit instruction in current conversation: “Plz seal off 9.2 so that we can proceed to the next sub milestone.”
+
+**Decision:** B2G-9.2 is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS, limited to Sessions 440–441 truthfulness corrections and source-guard coverage. B2G-9.3 privacy/security/responsive/accessibility review is released as the next sequential sub-milestone.
+
+**Qualifications are not waived as passes:** full claim inventory, exact-checkout Node guard execution, TypeScript/build/regression validation, browser/device/service runtime and privacy clearance remain NOT RUN/UNVERIFIED. Carry these forward to B2G-9.3 (privacy/security and broader source inventory) and B2G-9.4 (exact-SHA validation); narrowly reopen 9.2 if those checks find a concrete truthfulness defect/regression.
+
+**Evidence:** Session 441 exact-branch re-fetch, package JSON parse/command registration and 10/10 source meta-checks; 12 assertion guard authored but repository script itself not executed. PR #30 current head at disposition c4cd52a53b4273546fd211cc2a8089cf4ed453af, OPEN/DRAFT/UNMERGED; exact-head PR workflow query empty; no dispatch. Session 442 report.
+
+**Privacy boundary:** IPAPI city/region lookup/profile storage, admin PIN boundary and push-subscription retention/deletion are not privacy-cleared; review remains a required 9.3 entry gate.
+
+**Affected records:** CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER.csv, ACCEPTANCE_GATES.md, BLOCKERS.md, EVIDENCE_INDEX.md, SESSION_LOG.md, archive README and Session 442 report. No app/data/DB/schema/auth/RLS/secrets/billing/production/deployment/merge/PR-close changes. B2G-9.1 stays sealed with qualifications; B2G-8.3 separate/open; 8.4–8.6 sealed; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## D-B2G-033 — Owner authorization for full B2G-8.3 offline-cache implementation (2026-12-09)
 
 **Approver:** Project owner, explicitly reaffirmed in the current handover; the included prior-agent response records acceptance of the owner's earlier approval.

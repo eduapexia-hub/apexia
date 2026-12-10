@@ -1,14 +1,14 @@
 import LegalPage from "@/components/LegalPage";
 export default function Page() { return (
-<LegalPage icon="🔐" title="Privacy Policy" updated="7 November 2026">
+<LegalPage icon="🔐" title="Privacy Policy" updated="10 December 2026">
   <h2>What We Collect</h2>
-  <p>Account details you give us (name, email, target exam, qualification, language), your learning activity (lessons completed, test attempts, scores, bookmarks) and basic device/browser information needed to run the website.</p>
+  <p>Account details you provide, such as your name, email address, target exams, qualification and language. During signed-in onboarding, Apexia stores a limited set of profile details and alert preferences in your account profile. Study activity such as lesson progress, test history, scores, mistakes and followed exams is currently stored in this browser or device; it is not automatically synced to your account by the current app flow.</p>
   <h2>How We Use It</h2>
-  <p>To show your progress, find your weak topics, recommend what to study next, send alerts you asked for, and improve Apexia. We do <strong>not</strong> sell your personal data.</p>
-  <h2>On-Device Mode</h2>
-  <p>Before you connect an email account, your profile and progress stay in your own browser storage on your device. Connecting an email syncs this data securely to your account.</p>
-  <h2>Sharing & Security</h2>
-  <p>Data is shared only with the service providers needed to operate Apexia (hosting, database, payments when active) under their security standards. Passwords are never stored by us — email login uses secure magic links via our authentication provider.</p>
-  <h2>Your Rights</h2>
-  <p>You may view, correct, export or delete your account data at any time from your Dashboard/Settings, or by contacting us. Deletion removes your personal learning data permanently.</p>
+  <p>On this device, Apexia uses your saved study activity to show progress, highlight weak topics and help you decide what to study next. Account profile details support the signed-in profile and onboarding experience. Push registration, where enabled, stores the browser push endpoint, subscription keys, selected exam targets and registration/last-seen timestamps. Exam-alert delivery is currently disabled, so registering a browser does not send exam updates. We do <strong>not</strong> sell your personal data.</p>
+  <h2>On-Device Mode and Account Profiles</h2>
+  <p>Most learning and test activity remains in browser/device storage. Signing in or completing onboarding does not currently upload or synchronize all local study progress, test history or mistakes. Only the limited profile fields submitted by the onboarding flow are written to the account profile. If you use more than one browser or device, local study activity may not appear across them.</p>
+  <h2>Sharing and Security</h2>
+  <p>Data is processed by service providers needed to operate Apexia, including hosting, database and authentication providers. Push subscription details are sent to the push-registration service when you register this browser. The Admin PIN is only a convenience lock stored in this browser; authenticated owner access and server-side authorization, not that PIN, protect privileged operations. Email login uses secure magic links through our authentication provider.</p>
+  <h2>Your Choices and Data Requests</h2>
+  <p>You can clear browser/site storage through your browser settings, but doing so may permanently remove study activity stored only on that device. The current Dashboard does not provide complete account-data export or deletion controls, and Apexia does not yet have a verified, monitored data-rights request channel. We therefore do not promise that account data can currently be exported or deleted through Dashboard/Settings or by contacting us. We will publish an operational request channel and documented handling process before claiming those capabilities are available. Removing a browser push subscription is available from the browser-alert management control when a subscription is active.</p>
 </LegalPage>); }

@@ -7,20 +7,20 @@ import AutoSeries from "@/components/AutoSeries";
 import ExamMocks from "@/components/ExamMocks";
 
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Free Mock Tests — Real Exam Hall Experience", description: "Timed mock tests with palette, negative marking, result analysis and weak-topic mapping for WB Police, Clerkship and more." };
+export const metadata: Metadata = { title: "Free Mock Tests — Timed Practice", description: "Timed mock tests with palette, negative marking, result analysis and weak-topic mapping for WB Police, Clerkship and more." };
 
 export default function TestsPage() {
   return (
     <>
       <Header />
       <main className="mx-auto max-w-6xl px-4 pt-8 pb-16">
-        <span className="chip">🏆 Mock Tests · Real Exam Feeling</span>
+        <span className="chip">🏆 Mock Tests · Timed Practice</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">Test <span className="gold-text">Yourself</span></h1>
-        <p className="mt-2 max-w-2xl font-medium">Same pressure as the real exam hall — timer, palette, negative marking. Then a full report: score, accuracy, weak topics and explained solutions.</p>
+        <p className="mt-2 max-w-2xl font-medium">Timed mock practice inspired by exam conditions — timer, palette and negative marking. Then a report with score, accuracy, weak topics and explained solutions.</p>
 
         <div className="card-gold mt-6 flex flex-col items-center gap-3 p-5 text-center md:flex-row md:text-left">
           <span className="text-4xl">🎛️</span>
-          <p className="flex-1 font-medium"><strong className="font-black text-[var(--color-cocoa)]">How it works:</strong> Pick a test → Read 10-second rules → Write in the exam hall → Submit → See exactly which topics to study next. Your test history saves on this device (account sync in Dashboard step).</p>
+          <p className="flex-1 font-medium"><strong className="font-black text-[var(--color-cocoa)]">How it works:</strong> Pick a test → Read 10-second rules → Practise with the timer and question palette → Submit → See exactly which topics to study next. Your test history is saved on this device only. Test-history account sync is not implemented; clearing browser storage can remove it.</p>
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">

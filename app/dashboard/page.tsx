@@ -31,8 +31,8 @@ export default function DashboardPage() {
   if (!profile) return (
     <><Header /><main className="mx-auto max-w-xl px-4 pt-10 pb-16"><div className="card-gold hero-glow p-8 text-center">
       <span className="text-5xl">👋</span><h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Namaskar! Let&apos;s set up your study home</h1>
-      <p className="mt-2 font-medium">20 seconds — your name, your dream exam, your language. Then this page becomes YOUR dashboard: progress, streak, weak areas &amp; next steps.</p>
-      <Link href="/login" className="btn-gold mt-6 w-full">🚀 Create My Free Account</Link>
+      <p className="mt-2 font-medium">20 seconds — your name, your dream exam, your language. Then this page shows this browser's study profile, local progress, streak, weak areas &amp; next steps.</p>
+      <Link href="/login" className="btn-gold mt-6 w-full">🚀 Create My Study Profile</Link>
       <Link href="/learn" className="btn-cream mt-3 w-full">Or explore lessons first →</Link>
     </div></main><BottomNav /></>
   );
@@ -65,7 +65,7 @@ export default function DashboardPage() {
         {!profile.onboarded && (
           <Link href="/onboarding" className="card-gold hero-glow mt-6 flex items-center gap-4 p-5">
             <span className="text-4xl">🎯</span>
-            <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">Personalise Apexia in 20 seconds</span><span className="text-[.88rem] font-medium">Choose your target exams — deadlines, dashboard and email alerts will follow only YOUR exams.</span></span>
+            <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">Personalise Apexia in 20 seconds</span><span className="text-[.88rem] font-medium">Choose target exams to personalize available dashboard views. Email alert delivery is not active, and exam dates depend on published information.</span></span>
             <span className="btn-gold !min-h-[44px] shrink-0 !px-4 !text-[.85rem]">Start →</span>
           </Link>
         )}

@@ -1,3 +1,153 @@
+## Session 462 — production mail security and runtime blockers confirmed
+
+- **Production function stale — P0:** active `mail-lifeline` is still version 4. Read-only source retrieval confirms pre-send insert with no explicit status (table default marks sent), no provider-failure transition, and malformed RPC count becomes zero. Session 461/462 corrected source is NOT deployed.
+- **mail_log ACL/RLS — P0:** production RLS enabled, no policies; unique `ref_key` constraint exists; status NOT NULL defaults to `sent`; no status check constraint. anon/authenticated have all table privileges including DELETE/INSERT/SELECT/UPDATE/TRUNCATE/REFERENCES/TRIGGER. No production hardening applied.
+- **mail_sent_today RPC — P0:** production function is SECURITY DEFINER, search_path public, callable by anon/authenticated/service_role. Supabase security issues flag it as publicly executable.
+- **Migration state — P1:** Supabase migration listing for active project returned empty despite repository migration files. Must reconcile before DDL. Separate B2F validation project is inactive; staging-only migration is not production approval.
+- **Daily cap concurrency — OPEN:** per-invocation check not an atomic global reservation.
+- **Pending/provider recovery — OPEN:** crash can strand pending; accepted provider plus failed finalization needs reconciliation; no automatic retry policy.
+- **Retention/data rights — OPEN:** approved retention, provider log propagation, complete account export/delete and operational request handling not evidenced.
+- **Manual/deployed — OPEN:** real browser/device/assistive tech, privacy, provider/mailbox and deployed function validation not run.
+
+Automated CI is now PASS (run 48502085319; Node 61 assertions; Deno 19/19; TS/build; adjacent B2G suites), but this does not close the above production and operational blockers.
+
+---
+
+## Session 462 full CI result
+
+- **Automated source/build/regression gates — PASS:** Actions 48500854617 SUCCESS at exact SHA `aead21f`; npm ci, TypeScript, production build/static export, Node truthfulness guard (61 assertions), Deno mail lifecycle/fake-client (16/16), B2G-8.3 (6/6), B2G-8.4 network (28/28) and admin (16/16), B2G-8.5 (10/10), B2G-8.6 (2/2). See report for build details.
+- **F9.3-008 deployed Supabase behavior remains OPEN:** fake-client orchestration tests do not verify actual Supabase query builder, unique index, grants/RLS, deployed function or provider.
+- **Daily cap concurrency OPEN:** per-invocation count check is not an atomic global reservation.
+- **Pending recovery/provider reconciliation OPEN:** stale pending and provider-accepted/finalization-failed paths need explicit operational policy.
+- **Retention/data-rights/export-delete OPEN:** no approved retention or complete propagation/fulfilment evidence.
+- **Manual/deployed acceptance OPEN:** browser/device/assistive technology, privacy, deployed DB/function/provider/mailbox not verified.
+
+---
+
+## Session 462 final-head CI confirmation
+
+Focused CI run 48500453846 SUCCESS on final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; Node truthfulness guard and Deno lifecycle/mail-log fake-client tests passed. This closes only the focused automated source-test gate. It does not close deployed Supabase query/RLS, global cap concurrency, stale pending recovery, provider reconciliation, retention, data-rights/export-delete or full build/runtime/device/accessibility blockers.
+
+---
+
+## Session 462 — B2G-9.3 mail-log lifecycle blockers
+
+- **F9.3-008 — SOURCE + FAKE-CLIENT CI PASS; deployed DB behavior OPEN:** claim/retry/finalization orchestration extracted; tests cover pending insert, sent/pending duplicate suppression, failed-only retry, concurrent single-winner claim, lookup/insert/retry-update/finalization errors and missing rows. Actions 48500203820 SUCCESS at exact SHA `5eb86c6`. This is not proof of deployed Supabase query semantics, unique constraint, RLS/grants or live Edge Function.
+- **Daily cap concurrency OPEN:** per-invocation count-check is not an atomic global reservation; simultaneous invocations may race.
+- **Pending recovery OPEN:** crash after pending claim can strand a row; stale lease/timeout/recovery policy not defined.
+- **Provider reconciliation OPEN:** provider acceptance followed by finalization failure can leave pending; no reconciliation/monitoring workflow.
+- **Security/retention/data rights OPEN:** production ACL/RLS/RPC hardening, approved retention, provider propagation, complete export/delete and operational request fulfilment remain unverified.
+- **Broader acceptance OPEN:** full typecheck/build/regression, deployed/runtime, browser/device/accessibility and mailbox/provider validation not run.
+
+---
+
+## Session 461 — B2G-9.3 mail lifecycle validation blockers
+
+- **F9.3-008 / P1 — source correction expanded, execution OPEN:** malformed/null/non-integer/negative/unsafe `mail_sent_today()` results now fail closed rather than being treated as zero. Deno tests expanded; focused Deno 2 PR workflow added. Exact workflow execution has not yet been verified; Node/TS/build/regression and deployed mail provider remain untested.
+- **Daily cap concurrency remains OPEN:** current count-check is per invocation, not an atomic global reservation; concurrent Edge Function invocations can exceed the cap. No DB RPC/schema change without separate review/approval.
+- **Pending-state recovery remains OPEN:** process crash can leave pending row; no stale-pending recovery/lease policy. Provider-accepted plus failed finalization can also leave pending for reconciliation.
+- Historical pre-send rows marked sent cannot be safely reclassified. Retention/provider logs/account deletion/data-rights and production ACL/RPC hardening remain separate open gates.
+
+---
+
+## Session 459 clarification — production ACL assessment
+
+- The restrictive B2F ACL migration is explicitly validation-project-only and not approved for production; it is not the production baseline. Do not call its absence a production migration failure.
+- Live `mail_log`: RLS enabled/no policies; broad anon/auth table grants. Under the observed no-policy RLS posture, grants alone do not prove recipient-row access. The live `mail_sent_today()` SECURITY DEFINER RPC has public EXECUTE and returns an aggregate count; review whether this public aggregate is necessary and whether abuse/rate controls are appropriate.
+- No production grant/RLS/function change is authorized or performed. Keep F9.3-008 open for least-privilege review, aggregate RPC review, send-state correctness and retention/provider propagation.
+
+---
+
+## Session 459 — live mail-log lifecycle and ACL blockers
+
+- **F9.3-008 / P1 — mail-log retention and delivery-state correctness OPEN.** Live `mail_log` has RLS enabled/no policies, while anon/authenticated retain broad table grants. This is a least-privilege hardening concern; no direct row exposure was proven. Deployed `mail-lifeline` v4 inserts instant/digest log rows before provider send; default status is `sent`; failure path does not update status, and unique ref keys can suppress retries. Define pending/sent/failed semantics and retry/idempotency tests on the PR branch only.
+- **Retention decision remains OPEN.** No approved purpose/period/scope, pruning or deletion path; no provider-log/backup retention evidence. Do not auto-prune or infer a period.
+- **Data-rights and complete deletion remain OPEN.** mail_log has no user foreign key in inspected schema; no account-wide cascade can be assumed. Operational mailbox test, restricted case register, identity verification, SLA/no-SLA, escalation and tested fulfilment remain outstanding.
+- **Deployed ACL qualification:** RLS enabled and no mail_log policies were observed. Broad grants do not by themselves establish row access under RLS. Require a reviewed least-privilege proposal and approved security validation; do not mutate production grants.
+- Exact-head Node/TS/build/regressions/Actions/browser/device/a11y/mail delivery/provider/mailbox/export-delete checks remain NOT RUN or unverified.
+
+---
+
+## Session 455 — additional lifecycle and validation blockers
+
+- **Local data inventory expanded:** `lib/learnProgress.ts` writes `apexia-progress-legacy-backup-*` copies before replacing existing canonical progress. This key family must be included in any future export/erase scope. Test-history display slicing (30) is not storage deletion; study-day and mistake caps are application write limits, not an approved retention policy.
+- **Profile schema/deployment alignment OPEN:** current onboarding upsert includes extended fields; older `supabase/schema.sql` profile declaration is narrower; the schema-only reconstruction contains extended fields plus historical `signup_city`/`signup_region`. No deployed migration, historical row or provider-log state was inspected. Do not infer deployment or perform cleanup.
+- **Stale source documentation corrected:** `lib/student.ts` no longer claims local stores merge into Supabase after login; three regression assertions added. Source edit committed; repository guard itself remains NOT RUN.
+- **All operational gates remain OPEN:** push retention decision, monitored mailbox delivery test, named backup, restricted case system, identity verification, SLA/escalation, complete export/delete, provider/deployed lifecycle and exact-candidate runtime/manual validation.
+
+---
+## Session 453 — source truthfulness and lifecycle blockers
+
+- **Login/account-sync overclaims REMEDIATED IN SOURCE:** Login now describes local study profile vs sign-in, local history and absent full sync/export/delete; removed cross-device vault/first-to-know/guaranteed alert claims. Dashboard/contact claims also corrected. 25/25 focused exact-source content meta-check PASS; repository guard runtime and UI/device validation NOT RUN.
+- **F9.3-003 push retention OPEN / OWNER DECISION:** Step 531 defines endpoint/key/target/timestamp subscription and push_log tables without retention policy. R-018 24h cleanup belongs to validation-only rate-limit buckets; not push registry/log or production retention. No auto-pruning period may be inferred. Full push_log writers, external/deployed lifecycle and retention basis unverified.
+- **F9.3-004 operational data-rights channel OPEN:** Contact page now truthful that no verified monitored request channel/form exists. SOP Session 452 is draft only. Owner-supplied inbox and collective backup coverage are owner-confirmed, but mailbox test, named handler, restricted case system, identity verification, SLA/escalation and secure fulfilment remain open.
+- **Complete export/delete BLOCKED:** Device-local study data, account profile/auth, push registry, provider/log/backup lifecycle not comprehensively mapped or tested; no complete account-wide export/delete controls or proven workflow.
+- **Runtime/acceptance gates OPEN:** repository Node guard, TypeScript/build/test/CI, browser/device/a11y, deployed DB/RLS/function and mailbox delivery remain NOT RUN / UNVERIFIED. No seal.
+
+---
+## Session 452 — data-rights SOP draft and operational blockers
+
+- **F9.3-004 remains OPEN / NOT OPERATIONAL:** Session 452 drafted a handling SOP at `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md`. It is for owner review only; inbox access/delivery, named backup, restricted case system, approved identity verification, response/completion target, escalation and secure fulfilment remain unverified/unapproved. Do not publish a live request channel or SLA.
+- **Complete export/deletion remains BLOCKED:** SOP explicitly distinguishes limited Supabase onboarding profile fields from browser/device-local study data and unlinked push registry rows. Complete Auth/app/provider/log/backup/local-device lifecycle and fulfilment tests are not established; do not claim account-wide export/delete or delete data.
+- PR #30 source/control docs remain OPEN/DRAFT/UNMERGED; exact ending head must be reconciled after all sequential commits. No runtime, mailbox, live DB or deployed tests were run in Session 452.
+
+---
+## Senior Session 448 — retention and data-rights decision blockers (2026-12-10)
+
+- **F9.3-003 / P1 — retention policy OPEN:** inspected `push_subscriptions` stores endpoint and subscription keys, targets and timestamps; no auth-user ownership field appears in the inspected migration. The inspected Edge Function implements endpoint+key-matched unsubscribe but no age-pruning path. `push_log` is also defined without a retention rule in the inspected migration; rate-limit RPC backing-state lifecycle is not yet fully inventoried. Do not infer deployed state or delete rows. Proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
+- **F9.3-004 / P1 — operational request channel OPEN:** exact Contact page says the in-app Help/Contact form is future work and official email will be published at launch. No monitored destination, named operator/backup, identity verification, restricted case register, response target or secure fulfilment process is evidenced. Do not publish a fictional contact address or response SLA.
+- **Account export/deletion — BLOCKED on complete data map:** local browser stores cannot be remotely cleared by server-side account deletion; push registry rows currently lack account linkage in inspected migration. No account-wide deletion or export promise until server/provider/local-device scope and identity linkage are verified.
+- **Validation carry-forward:** repository Node guard, TypeScript/build/regression, browser/device/a11y, live DB/RLS/function/config and deployed retention behavior remain NOT RUN / UNVERIFIED. PR #30 exact-head run/status queries returned zero records; no workflow was dispatched.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
+## Session 445 addendum — F9.3-004 contact channel
+
+Exact-head `app/contact/page.tsx` (blob `194a7e6b457b5ea54538743490db8c2284cbc6ed`) describes the Help/Contact form as future work and says official email will be published at launch. No operational data-rights request channel is evidenced. Do not rely on a contact fallback in the privacy policy until a monitored channel and request process exist.
+
+---
+## Session 445 — B2G-9.3 account-data lifecycle blockers
+
+- **F9.3-001 / P1:** IPAPI city/region collection and profile storage have no visible onboarding disclosure/choice; provider terms, purpose, retention/deletion and deployed behavior remain unverified. Owner disposition required before changing collection.
+- **F9.3-002 / P1:** plaintext localStorage PIN is only a UI convenience lock; server-side OwnerGate/RLS is the security boundary. Correct UI wording; do not change auth/RLS without separate approval.
+- **F9.3-003 / P1:** endpoint/key-matched unsubscribe exists in Edge Function, but PushSetup has no in-app remove action; subscription rows are not user-linked in inspected migration and no retention/account-deletion cleanup is evidenced. Define UX and retention before implementation.
+- **F9.3-004 / P1:** policy claims broad profile/progress sync and Dashboard/Settings export/delete; inspected code supports only limited onboarding profile upsert, and app route inventory has no Settings route/dashboard export/delete UI. Contact-based request workflow remains unverified.
+- **F9.3-005 / P1:** source copy remediated in Session 444; 17 assertions authored and source meta-check 17/17 PASS, but repository Node guard/TS/build/runtime NOT RUN.
+- **F9.3-006 / P2:** responsive, keyboard, screen-reader, contrast, 200% zoom, no-JS and device checks NOT RUN.
+- **F9.3-007 / P2:** deployed RLS, Edge Function configuration/version, live auth/logging and production security state UNVERIFIED.
+- Inventory: `docs/b2g/B2G-9.3_ACCOUNT_DATA_AND_PRIVACY_LIFECYCLE_INVENTORY_SESSION445_2026-12-10.md`; report Session 445. B2G-9.3 remains open.
+
+---
+## Session 444 — F9.3-005 source-copy remediation
+
+- **F9.3-005:** PushSetup no longer promises “Never miss” or free live exam alerts. It now states that browser subscription registration is available but exam-alert delivery is disabled; success copy reports registration only. Five source assertions added to `scripts/assert-b2g92-truthfulness.mjs`. **Status: SOURCE COPY REMEDIATED / ASSERTIONS AUTHORED / NOT EXECUTED.** Exact-candidate Node/TS/build/browser/live push validation remains open. This is the narrowly qualified B2G-9.2 reopen permitted by Session 443; other D-B2G-035 scope remains preserved.
+
+---
+## Session 443 — B2G-9.3 privacy/security/accessibility findings (2026-12-10)
+
+| ID | Severity | Finding | Status / action |
+|---|---|---|---|
+| F9.3-001 | P1 Privacy | Onboarding fetches IPAPI city/region and stores signup_city/signup_region on signed-in profile; no visible consent/opt-out in inspected flow; privacy policy/provider/retention disclosure incomplete. | OPEN / UNVERIFIED; remove unless justified or add prior disclosure/choice, minimization, provider and retention/deletion plan; no live data action. |
+| F9.3-002 | P1 Security | Admin PIN is plaintext localStorage + client comparison/sessionStorage unlock; bypassable; OwnerGate Supabase owner role is actual security boundary. UI copy implies PIN protects desk. | OPEN; label as convenience lock or remove; verify deployed owner auth/RLS separately. |
+| F9.3-003 | P1 Privacy/Security | Push subscriptions retain endpoint, subscription keys, target slugs and timestamps; Edge function supports unsubscribe/delete but inspected UI lacks management action; no retention pruning/deletion-on-account-removal evident. | OPEN / UNVERIFIED; add accessible manage/remove path and reviewed retention/deletion lifecycle; no DB/schema change without approval. |
+| F9.3-004 | P1 Privacy/Truthfulness | Privacy policy claims email connection syncs “this data” and data can be exported/deleted at any time via Dashboard/Settings/contact; onboarding upsert is a subset, student data remains local in inspected module; self-service controls not confirmed. | OPEN / PARTIAL; inventory sync and management routes, align policy, verify/implement controls. |
+| F9.3-005 | P1 Truthfulness | PushSetup promises free alerts/“Never miss”; Edge function rejects news/reengage/test delivery with 503 push_delivery_disabled, only subscribe/heartbeat/unsubscribe supported. | OPEN / CONFIRMED SOURCE CONFLICT; correct copy/status; consider narrow B2G-9.2 reopen for concrete overclaim. |
+| F9.3-006 | P2 Accessibility/Responsive | No 320/360/390px, keyboard, screen reader, contrast, 200% zoom, no-JS, physical Android checks. | NOT RUN; exact-candidate automated/manual QA required. |
+| F9.3-007 | P2 Security/QA | Source hardening visible (OwnerGate, push body cap, endpoint host allowlist, Origin check, rate limit) but deployed RLS/function/config/logging/secret exposure not verified. | UNVERIFIED; inspect source and approved test environment only; no live probing. |
+
+Session 443 report is evidence. B2G-9.3 remains OPEN / NOT ACCEPTED / NOT SEALED. P1s must be fixed or owner-dispositioned; unknowns cannot be marked PASS.
+
+---
+## Senior Session 442 — B2G-9.2 carry-forward qualifications / 9.3 entry gates (2026-12-10)
+
+- Full inventory-driven truthfulness scan across all UI/data/content-state/freshness/source/officialness/exhaustiveness/offline/sync/saved-state claims remains incomplete. Qualified 9.2 seal does not represent exhaustive audit; narrowly reopen on concrete defect.
+- Repository npm run check:b2g92-truthfulness was not executed in a full checkout. 12 checks are authored; fetched-source meta-checks and package registration were reviewed. Exact-candidate TypeScript/build/regression are NOT RUN; carry to 9.4.
+- Browser/device/accessibility and live email/Supabase/service behavior NOT RUN.
+- B2G-9.3 privacy/security entry gates: IPAPI-derived city/region lookup and Supabase profile persistence (purpose, disclosure/consent, minimization, third party, retention, deletion); admin PIN boundary; push subscription lifecycle/retention/deletion. No privacy clearance.
+- Owner accepted B2G-9.2 qualified closure under D-B2G-035; these remain visible qualifications, not silently waived passes.
+
+---
 ## Senior Session 438 — active blockers (2026-12-10)
 
 ### B2G-9.1
@@ -2710,3 +2860,117 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Semantic/provenance — OPEN:** six exam-family warnings and broader source URL gaps remain; 147/147 LOW and 95/95 lexical-only review coverage does not mean all relationships are accepted.
 - **Automation — GREEN:** push 48267265734 and PR 48267282430 SUCCESS; 24 B2G-1 checks / 6 warnings / 0 failures; 688-page build / 732 sitemap URLs. Automated integrity is not semantic acceptance.
 - **Scope:** D-B2G-032 authorizes exactly 35 rows. Keep remaining held rows excluded unless a new bounded owner decision is recorded. B2G-9.1 remains IN PROGRESS / NOT SEALED.
+
+
+
+## B2G-9.3 — Session 446 location-removal disposition
+
+- **F9.3-001 — SOURCE REMEDIATED:** Owner approved removing IP-derived city/region collection while retaining optional user-selected district. Onboarding no longer calls IPAPI or writes `signup_city` / `signup_region`; three source assertions added; exact-source meta-check 20/20 PASS.
+- **Historical/deployed qualification remains:** Existing Supabase columns/rows were not inspected or deleted; other write paths, deployed version and runtime behavior remain unverified. No SQL/schema/RLS/auth/production change.
+- **Validation:** repository Node guard, TypeScript/build, Actions, browser/device/accessibility and live DB/RLS remain NOT RUN / UNVERIFIED.
+- **Other B2G-9.3 blockers remain:** F9.3-002 Admin PIN security-boundary copy; F9.3-003 push unsubscribe UI and retention; F9.3-004 accurate policy/data-rights process; F9.3-005 runtime check of push truthfulness; F9.3-006/007 responsive/accessibility and deployed security/runtime evidence. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 446 report.
+
+
+## B2G-9.3 — Session 447 disposition
+
+- **F9.3-002 — SOURCE COPY CORRECTED:** Admin PIN is labelled browser-local convenience lock, not an owner credential/security boundary. PIN remains plaintext localStorage; actual auth/server-side enforcement and deployed RLS/API state remain unverified. No security mechanism changed.
+- **F9.3-003 — CURRENT-BROWSER REMOVE UX SOURCE IMPLEMENTED:** Global UI exposes management for an active browser subscription; calls existing endpoint+key-matched unsubscribe before browser unsubscribe; offers re-registration. No Edge Function/SQL/DB changes. Retention schedule/pruning, account linkage, account-wide cleanup, stale-row handling and deployed behavior remain OPEN/UNVERIFIED.
+- **F9.3-004 — POLICY COPY CORRECTED:** Unsupported full-progress sync and self-service export/delete claims removed. Policy discloses missing complete export/deletion controls and missing verified monitored data-rights request channel. Actual request workflow and data-rights fulfilment remain OPEN.
+- **Evidence:** 41/41 exact-source meta-check PASS (37 source guard assertions + two harness/command checks); repository Node guard itself, TypeScript/build, Actions, browser/device/a11y, live DB/RLS/function and production checks NOT RUN.
+- **F9.3-001 source path remains remediated with historical/deployed qualifications; F9.3-005 runtime remains open; F9.3-006/007 manual/deployed gates NOT RUN. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 447 report.
+
+
+## B2G-9.3 — Session 449 owner contact and operational readiness
+
+- **Data-rights destination — OWNER-SUPPLIED:** `edu.apexia@gmail.com`.
+- **Primary monitor — OWNER-CONFIRMED:** project owner states they will monitor this inbox.
+- **Operational verification — OPEN:** mailbox access/delivery has not been tested; no backup monitor, approved acknowledgement/completion targets, escalation or holiday coverage recorded. Keep policy disclosure unchanged; do not publish as verified operational channel or promise response times yet.
+- **Fulfilment — OPEN:** identity verification, restricted case storage, full server/provider/storage/log/backup/browser data map, and tested export/deletion workflow are not established. An inbox does not imply export/delete capability.
+- **Push retention — OPEN:** no automatic pruning or guessed period; Option A is recommended but not yet explicitly owner-approved. Current-browser unsubscribe remains. Rate-limit RPC backing implementation and complete writer/deleter inventory remain unverified; indexed code search with no result is not proof of absence.
+- No SQL/schema/RLS/Auth/Edge Function/production/data deletion or privacy-policy copy change. B2G-9.3 not sealed. See Session 449 report.
+
+
+## B2G-9.3 — Session 450 rate-limit source trace
+
+- Found `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql`: it defines `push_rate_limits` and `consume_push_rate_limit`; each RPC call deletes rate-limit rows older than 24 hours by `window_started_at`.
+- **Scope warning:** migration explicitly says VALIDATION PROJECT ONLY and prohibits replay/deployment to production. Do not treat this as deployed production behavior or as a retention policy for push_subscriptions / push_log.
+- Inspected push-lifeline calls RPC but has no push_log write/prune; Step 530 contains no push logic; complete writer/deleter inventory and deployed state remain open.
+- No live DB, production or provider queried. No data or code changed. Owner contact operational gates remain open as recorded in Session 449. B2G-9.3 not sealed.
+
+
+## B2G-9.3 — Session 451 inbox coverage and push lifecycle inventory
+
+- Owner supplied `edu.apexia@gmail.com`, confirmed self as primary monitor, and confirmed associates regularly check the inbox in owner's absence. Backup coverage owner-confirmed, collective/unnamed; no individual backup recorded.
+- Operational gates still open: mailbox access/delivery test, approved response targets/escalation, secure intake/identity/case handling, complete data map and tested export/deletion fulfilment. Keep privacy policy unchanged until gates pass.
+- Exact branch source/path inventory reviewed: push-lifeline, shared validation and Deno test source, PushSetup, Step 531, R-018 validation-only migration, Contact/Privacy, account-data inventory and recursive Git tree. No other tracked push/cleanup/cron path names found in bounded search; not proof of absence from deployed/external systems. Deno tests not run.
+- Current-browser push unsubscribe only; no retention/pruning/account-wide cleanup. Push retention remains undecided; Option A not explicitly owner-approved. No code/SQL/schema/RLS/Auth/production/data changes. B2G-9.3 not sealed.
+
+
+## Session 454 — expanded data lifecycle and closure blockers
+
+- **Full lifecycle remains PARTIAL / P1:** local study data is distributed across profile/follows/study-days/test-history/mistakes/lesson-progress versioned and legacy browser keys; no comprehensive app export/erase routine. Account deletion cannot clear other browsers/devices.
+- **Supabase lifecycle PARTIAL:** magic-link auth and limited profile upsert are source-observed; progress tables/RLS in schema do not prove app writer/sync, populated data or deployed policy. Auth/provider logs/backups and delete propagation unverified.
+- **Push registry/log retention OPEN:** endpoint/key/targets/timestamps stored; inspected registry has no auth-user linkage, push_log lifecycle incomplete and no retention rule. R-018 24h rate-limit cleanup is validation-only and unrelated. No auto-pruning or deletion absent owner-approved purpose/period/scope and evidence.
+- **Provider/hosting/browser backup map OPEN:** Supabase Auth/database/backups/logs, hosting logs, email/auth provider, historic IP-derived location, browser/device storage and backup restore/deletion propagation require evidence.
+- **Data-rights operations OPEN:** owner email/associate coverage is owner-confirmed but delivery test, named handler/backup, restricted case register, identity verification, response target/no-SLA, escalation and secure fulfilment remain unverified.
+- **Runtime/deployed acceptance OPEN:** Node guard, TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth and mailbox/export/delete tests NOT RUN.
+- New source map/ledger: `docs/b2g/B2G-9.3_EXTENDED_DATA_LIFECYCLE_MAP_AND_CLOSURE_LEDGER_SESSION454_2026-12-10.md`; Session 454 report indexed. No production/data/security/destructive change.
+
+
+## Session 456 — additional B2G-9.3 lifecycle findings
+
+- **Local data map still partial:** added ranking pilot answers/timestamps, ranking application answers/timestamp, last-visit timestamp, site settings, Admin PIN/session unlock, PWA/push prompt dismissal and public LiveBoard session cache. No complete device-local export/erase mechanism was found in inspected components.
+- **Admin profile export scope:** Admin Students source reads up to 1,000 profile rows and generates a subset CSV; it still selects/exports historical signup_city/signup_region columns. Current onboarding no longer writes those fields, but historical values/deployed population were not inspected. CSV is not a complete account export.
+- **Mail recipient records:** mail-lifeline writes `mail_log.to_email` for test/instant/digest sends. Retention, provider log lifecycle and deletion/propagation remain unverified.
+- **Further source work:** inspect Supabase client/auth storage configuration, all mail_log writers and SQL/RPC/retention jobs, and reconcile admin export least-privilege/handling.
+- **No operational or runtime closure:** mailbox/delivery, named handler/backup, restricted case system, identity verification, export/delete dry-run, deployed provider/Auth/DB/RLS, Node/TS/build/tests/CI and browser/device/a11y remain open or NOT RUN. No live rows or secrets queried; no data deletion or production action.
+- Report/addendum: Session 456 report and `docs/b2g/B2G-9.3_SESSION456_ADDITIONAL_DATA_LIFECYCLE_AND_ADMIN_EXPORT_INVENTORY_2026-12-10.md`. B2G-9.3 remains NOT ACCEPTED / NOT SEALED.
+
+
+## Session 457 — Auth and mail-log lifecycle blockers
+
+- **Auth persistence — UNVERIFIED:** Supabase client has no explicit auth storage/persistence/storageKey override. Confirm installed SDK version and actual browser persistence/sign-out behavior in a controlled test without exposing tokens.
+- **No account deletion workflow evidenced:** ownerSignOut is sign-out only; generic dbDelete is row-level content/admin CRUD. No Auth admin delete-user or orchestrated account deletion identified in inspected paths. Continue complete dependency map before design.
+- **Mail-log retention — OPEN:** Step 527 stores recipient email, subject, ref, status and timestamp; mail-lifeline writes test/instant/digest rows; no prune/delete path visible in inspected function.
+- **ACL reconciliation — P1 REVIEW:** Step 527 documents RLS/no policies/service_role-only, while the schema-only reconstruction grants broad table privileges to anon/authenticated for mail_log and other tables with RLS enabled. Reconcile source artifacts with authoritative migrations and deployed ACL/RLS via approved read-only review; do not infer production state or replay reconstruction.
+- No live data, tokens, secrets, deployed ACL/RLS, provider logs or retention jobs queried. Runtime, build, CI, browser/device/a11y and data-rights operational gates remain open. See Session 457 report/addendum.
+
+
+## Session 458 — Admin Students location minimization disposition
+
+- **SOURCE-MINIMIZED:** Admin Students no longer selects/searches/displays/exports historical `signup_city` / `signup_region`; optional user-selected district remains. Historical stored values were not deleted or inspected.
+- Added four regression assertions; guard output label 61; package command registered. Fetched-source meta-check 8/8 PASS only; repository Node guard, TS/build/tests/Actions and browser/admin export runtime NOT RUN.
+- Admin Students remains a privileged subset CSV, not complete account export. Deployed profile rows/columns, ACL/RLS and historic values remain unverified. Do not infer deletion or production state.
+- Report/addendum: Session 458. B2G-9.3 remains NOT ACCEPTED / NOT SEALED; mail-log retention/ACL, auth lifecycle, operational data-rights, full export/delete and runtime/deployed gates remain open.
+
+
+## B2G-9.3 — Session 460 mail-lifeline correction
+
+- **F9.3-008 delivery-state source defect — SOURCE CORRECTED:** instant/digest now claim `pending` before provider send, then set `sent` or `failed`; a unique-key collision can retry only a row currently marked failed, using a conditional failed→pending update. Lifecycle helper and Deno tests were added; npm command `test:b2g93-mail-lifecycle` registered.
+- **Validation remains OPEN:** Deno test command not run; Node guard, TypeScript/build, exact-head Actions, broader regression and deployed delivery not run. PR #30 exact-head Actions returned zero records.
+- **Residual correctness risks:** daily-cap count is local to one invocation and is not an atomic cross-invocation reservation; a crash can leave a pending row with no automatic stale-claim recovery; status finalization failure after provider acceptance can leave pending state; historical rows previously pre-marked sent are not automatically classified or retried.
+- **Retention/data-rights remain OPEN:** no retention period, pruning, provider-log policy, historical deletion, account-wide export/delete or push lifecycle change. No production DB/ACL/RLS/function mutation. Do not apply the B2-F staging-only security migration.
+- B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 460 report.
+
+## B2G-9.3 — Session 463 cross-day mail retry accounting
+
+- **F9.3-009 — P1 / OPEN:** daily-cap accounting undercounts cross-day failed-row retries. countReservedMailSlots filters sent/pending/unknown by current-day created_at; claimMailLog retries an old failed row by changing only status, preserving its prior-day created_at. The sending invocation increments only its local counter; later invocations on the same day exclude the successful retry from the cap query. Production mail_log has created_at only; no attempted_at/sent_at column.
+- **Global cap remains non-atomic:** concurrent invocations can still reserve/send beyond the configured cap. Refreshing count after skipped claims does not create a transactional global reservation.
+- **Required correction:** add a separately recorded attempt/reservation timestamp or append-only attempt ledger and a service_role-only atomic quota reservation transaction. Do not rewrite created_at. Add a regression for prior-day failed retry followed by a second invocation on the same UTC day.
+- Current exact-head run 48504464082 at 7e21aa8... completed SUCCESS: both mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regressions. Earlier run 48502085319 also passed at an older candidate.
+- Production read-only snapshot: mail_log RLS enabled/no policies; anon/auth broad table grants; status default sent/no status check; only created_at; mail_sent_today SECURITY DEFINER EXECUTE true for anon/auth/service_role; migration list empty; deployed mail-lifeline v4 remains old. No production mutation.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No schema/RPC/ACL/deployment change until migration history, project-specific design, isolated validation and explicit approval.
+
+## B2G-9.3 — Session 463 migration-history reconciliation blocker
+
+- **F9.3-010 — P1 / OPEN:** the active production project has no supabase_migrations schema or schema_migrations table (to_regclass returns NULL; the schema itself is absent), and list_migrations returns an empty array. The repository contains 13 SQL migration files, but no production migration ledger exists to establish which, if any, were applied.
+- The repository's 2026-11-28 schema-only reconstruction explicitly says it is a current schema snapshot, NOT a reconstructed historical migration chain. It creates mail_log with status default sent, enables RLS, and grants all table privileges to anon/authenticated/service_role; this resembles the live catalog but does not prove the file was applied to production.
+- The 2026-11-28 B2F staging security remediation explicitly says apply only to isolated validation and NOT approved for production. It revokes anon/auth mail_log grants, grants a narrow owner-only read policy, and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. Do not apply or replay it against production.
+- **Required correction:** produce an authoritative live schema/ACL/function baseline, map each repository migration's intent and target, then create a reviewed production migration plan from that baseline. Do not invent migration history or replay reconstruction/staging files.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No migration, schema, grant, policy, RPC or deployment change was made.
+ 
+## B2G-9.3 — Session 463 mail_log table-level ACL exposure
+
+- **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
+- **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
+- Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.

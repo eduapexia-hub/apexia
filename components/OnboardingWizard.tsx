@@ -54,17 +54,11 @@ export default function OnboardingWizard() {
       const sb = getSupabase();
       const user = (await sb?.auth.getUser())?.data.user;
       if (sb && user) {
-        let geo: { city?: string; region?: string } = {};
-        try {
-          const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 2500);
-          const g = await (await fetch("https://ipapi.co/json/", { signal: ctl.signal })).json();
-          clearTimeout(t); geo = { city: g?.city, region: g?.region };
-        } catch { /* optional area lookup; profile sync can continue without it */ }
         const { error: profileSyncError } = await sb.from("profiles").upsert({
           id: user.id, name: profile.name, target_exam: profile.targetExam, target_exams: chosen,
           qualification, lang, applicant_category: category, alert_email: email.trim() || null,
           email_alerts: alerts, email_digest: digest, onboarded_at: new Date().toISOString(),
-          district: district || null, signup_city: geo.city ?? null, signup_region: geo.region ?? null,
+          district: district || null,
           last_seen_at: new Date().toISOString(),
         });
         if (profileSyncError) throw profileSyncError;
@@ -107,7 +101,7 @@ export default function OnboardingWizard() {
       {step === 1 && (
         <>
           <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">🎯 Which exams are <span className="gold-text">you preparing for?</span></h1>
-          <p className="mt-1.5 font-medium">Pick one or more. Your dashboard, deadlines and (soon) email alerts will follow ONLY these — nothing irrelevant, nothing missed.</p>
+          <p className="mt-1.5 font-medium">Pick one or more to personalize your dashboard and target-exam views. Some alert and deadline features may depend on published data or later delivery work; this selection does not guarantee that every update will be detected.</p>
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="🔍 Search — e.g. Police, WBCS, Primary, Clerkship…" className="mt-4 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
           <div className="mt-3 max-h-[320px] space-y-2 overflow-auto pr-1">
             {shown.map((e) => {
@@ -160,13 +154,13 @@ export default function OnboardingWizard() {
       {step === 3 && (
         <>
           <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">📬 Never miss <span className="gold-text">your exam&apos;s news</span></h1>
-          <p className="mt-1.5 font-medium">When a notification, admit card or result drops for YOUR target exams, Apexia can email you. You choose — and you can change this anytime.</p>
+          <p className="mt-1.5 font-medium">These are your preferences for future email alerts. Email alert delivery is not active yet; choosing options here does not subscribe you to a live notification service.</p>
           <label className="mt-5 block font-black text-[var(--color-cocoa)]">Email for alerts (optional)</label>
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
           <div className="mt-4 space-y-2.5">
             {([
-              ["⚡ Instant alerts", "Email me the moment my exam publishes anything important", alerts, setAlerts],
-              ["📰 Morning digest", "One daily email: today's deadlines, CA and new items", digest, setDigest],
+              ["⚡ Instant alerts", "Preference: send an instant email alert when supported exam updates are available", alerts, setAlerts],
+              ["📰 Morning digest", "Preference: include supported deadlines, current affairs and new items in a daily digest", digest, setDigest],
             ] as const).map(([t, d, val, set]) => (
               <button key={t} onClick={() => set(!val)} aria-pressed={val} className={`flex w-full items-center gap-3 rounded-2xl border p-4 text-left ${val ? "border-[var(--color-gold)] bg-[#FEF3C7]" : "border-[var(--color-champagne)] bg-[#FFFDF5]"}`}>
                 <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">{t}</span><span className="text-[.82rem] font-medium">{d}</span></span>
@@ -174,7 +168,7 @@ export default function OnboardingWizard() {
               </button>
             ))}
           </div>
-          <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.85rem] font-bold text-[var(--color-copper)]">🔒 No spam, ever. One-tap unsubscribe in every email. Alerts switch on fully with the Email Lifeline sprint.</p>
+          <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.85rem] font-bold text-[var(--color-copper)]">🔒 These are saved alert preferences only. Delivery, frequency and unsubscribe controls depend on the email-alert service being implemented and activated.</p>
           <div className="mt-5 flex gap-2">
             <button onClick={() => setStep(2)} className="btn-cream !min-h-[52px] !px-5">← Back</button>
             <button onClick={finish} disabled={syncBusy} className="btn-gold flex-1 !text-lg disabled:opacity-50">{syncBusy ? "Saving your profile…" : "🚀 Build My Dashboard"}</button>

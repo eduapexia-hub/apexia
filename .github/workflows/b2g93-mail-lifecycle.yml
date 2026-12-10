@@ -1,0 +1,83 @@
+name: B2G-9.3 mail lifecycle tests
+
+on:
+  push:
+    branches:
+      - senior/b2g92-truthfulness-audit-2026-12-10
+    paths:
+      - "supabase/functions/mail-lifeline/**"
+      - "package.json"
+      - "scripts/assert-b2g92-truthfulness.mjs"
+      - "components/**"
+      - "app/**"
+      - "lib/**"
+      - ".github/workflows/b2g93-mail-lifecycle.yml"
+  pull_request:
+    paths:
+      - "supabase/functions/mail-lifeline/**"
+      - "package.json"
+      - "scripts/assert-b2g92-truthfulness.mjs"
+      - "components/**"
+      - "app/**"
+      - "lib/**"
+      - ".github/workflows/b2g93-mail-lifecycle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g93-mail-lifecycle-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mail-lifecycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run repository truthfulness guard
+        run: npm run check:b2g92-truthfulness
+      - name: Install locked dependencies for Supabase JS adapter tests
+        run: npm ci
+      - name: Set up Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Type-check the Edge Function entrypoint
+        run: deno check supabase/functions/mail-lifeline/index.ts
+      - name: Run mail delivery lifecycle unit tests
+        run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts
+
+  web-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run TypeScript check
+        run: npx tsc --noEmit
+      - name: Run production build and repository assertions
+        run: npm run build
+      - name: Run B2G-8.3 service-worker regression
+        run: npm run test:b2g83-sw
+      - name: Run B2G-8.4 network UX regression
+        run: npm run test:b2g84-network-ux
+      - name: Run B2G-8.4 admin editor regression
+        run: npm run test:b2g84-admin-editors
+      - name: Run B2G-8.5 installability regression
+        run: npm run test:b2g85-installability
+      - name: Run B2G-8.6 static audit regression
+        run: npm run test:b2g86-audit

@@ -24,8 +24,14 @@ export default function PushSetup() {
   const [status, setStatus] = useState("");
   const [heartbeatIssue, setHeartbeatIssue] = useState(false);
   const [heartbeatBusy, setHeartbeatBusy] = useState(false);
+  const [manageAvailable, setManageAvailable] = useState(false);
+  const [manageOpen, setManageOpen] = useState(false);
+  const [removeBusy, setRemoveBusy] = useState(false);
+  const [manageStatus, setManageStatus] = useState("");
+  const [subscriptionRemoved, setSubscriptionRemoved] = useState(false);
   const heartbeatRef = useRef(false);
   const enableRef = useRef(false);
+  const removeRef = useRef(false);
 
   const retryHeartbeat = async () => {
     if (heartbeatRef.current) return;
@@ -56,7 +62,8 @@ export default function PushSetup() {
           try {
             const reg = await navigator.serviceWorker.ready;
             const sub = await reg.pushManager.getSubscription();
-            if (!sub) return;
+            if (!sub) { if (active) setShow(true); return; }
+            if (active) setManageAvailable(true);
             await postPush({ mode: "heartbeat", endpoint: sub.endpoint, subscription: sub.toJSON() });
             if (active) setHeartbeatIssue(false);
           } catch {
@@ -75,11 +82,42 @@ export default function PushSetup() {
     return () => { active = false; if (timer) clearTimeout(timer); };
   }, []);
 
+  const removeSubscription = async () => {
+    if (removeRef.current) return;
+    removeRef.current = true;
+    setRemoveBusy(true);
+    setManageStatus("");
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const sub = await reg.pushManager.getSubscription();
+      if (!sub) {
+        setManageAvailable(false);
+        setManageStatus("No active browser subscription was found.");
+        return;
+      }
+      // Remove the server-side registry record first. If this fails, retain the
+      // browser subscription so the user can safely retry the same operation.
+      await postPush({ mode: "unsubscribe", endpoint: sub.endpoint, subscription: sub.toJSON() });
+      const browserRemoved = await sub.unsubscribe();
+      setManageAvailable(false);
+      setSubscriptionRemoved(true);
+      setManageStatus(browserRemoved
+        ? "This browser's push subscription has been removed from Apexia and this browser."
+        : "Apexia's registry entry was removed. The browser reports that the subscription was already inactive.");
+    } catch {
+      setManageStatus("Apexia could not confirm removal. The browser subscription was kept where possible; please retry.");
+    } finally {
+      removeRef.current = false;
+      setRemoveBusy(false);
+    }
+  };
+
   const enable = async () => {
     if (enableRef.current) return;
     enableRef.current = true;
     setBusy(true);
     setStatus("");
+    setManageStatus("");
     try {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
         setStatus("Push alerts are not supported by this browser.");
@@ -103,6 +141,8 @@ export default function PushSetup() {
       const targets = profileTargets(getProfile());
       const journeys = targets.length ? targets : getFollows();
       await postPush({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys });
+      setManageAvailable(true);
+      setSubscriptionRemoved(false);
       setDone(true);
       setStatus("");
       setTimeout(() => setShow(false), 4000);
@@ -126,17 +166,37 @@ export default function PushSetup() {
           </div>
         </div>
       )}
+      {(manageAvailable || subscriptionRemoved) && !manageOpen && (
+        <button type="button" onClick={() => { setManageStatus(""); setManageOpen(true); }} className="fixed bottom-4 left-4 z-[9997] rounded-xl border border-[var(--color-gold)] bg-[#FFFDF5] px-4 py-3 text-sm font-bold text-[var(--color-cocoa)] shadow-lg">
+          {manageAvailable ? "Manage browser alerts" : "Register browser alerts"}
+        </button>
+      )}
+      {manageOpen && (
+        <div className="fixed bottom-4 left-4 z-[9998] max-w-[320px] rounded-2xl border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-xl" role="dialog" aria-label="Manage browser exam-alert registration">
+          <p className="font-black text-[var(--color-cocoa)]">Browser alert registration</p>
+          <p className="mt-1 text-sm">{manageAvailable ? "This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser's subscription at any time." : "This browser’s previous push subscription was removed. Exam-alert delivery is currently disabled; you can register this browser again if you wish."}</p>
+          {manageStatus && <p className="mt-3 text-sm font-semibold" role="status" aria-live="polite">{manageStatus}</p>}
+          <div className="mt-3 flex gap-2">
+            {manageAvailable ? (
+              <button type="button" onClick={removeSubscription} disabled={removeBusy} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{removeBusy ? "Removing…" : "Remove browser"}</button>
+            ) : subscriptionRemoved ? (
+              <button type="button" onClick={enable} disabled={busy} className="btn-gold min-h-[44px] flex-1 !px-3 !text-sm">{busy ? "Registering…" : "Register again"}</button>
+            ) : null}
+            <button type="button" onClick={() => setManageOpen(false)} className="btn-cream min-h-[44px] !px-3 !text-sm">Close</button>
+          </div>
+        </div>
+      )}
       {show && (
         <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts" aria-describedby="push-setup-status">
           {done ? (
-            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Exam-alert registration was accepted by the alert service.</p>
+            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Browser push subscription registered. Alert delivery is currently disabled.</p>
           ) : (
             <>
-              <p className="font-black text-[var(--color-cocoa)]">🔔 Never miss your exam&apos;s news</p>
-              <p className="mt-1 text-[.85rem] font-medium">Free phone alerts when your followed exam publishes an update. Tap an alert to open that update.</p>
+              <p className="font-black text-[var(--color-cocoa)]">🔔 Register this browser for future exam alerts</p>
+              <p className="mt-1 text-[.85rem] font-medium">Apexia can register this browser for push notifications, but exam-alert delivery is currently disabled. Registering now will not send exam updates.</p>
               {status && <p id="push-setup-status" className="mt-3 text-sm font-semibold" role="alert">{status}</p>}
               <div className="mt-3 flex gap-2">
-                <button type="button" onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Setting up…" : status ? "Retry setup" : "⚡ Turn On — Free"}</button>
+                <button type="button" onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Setting up…" : status ? "Retry setup" : "Register browser"}</button>
                 <button type="button" onClick={() => { try { localStorage.setItem(DISMISS, String(Date.now())); } catch {} setShow(false); }} className="btn-cream !min-h-[44px] !px-3 !text-[.85rem]">Later</button>
               </div>
             </>

@@ -1,3 +1,101 @@
+## Session 462 Supabase JS test and production-inspection addendum
+
+Final exact full CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node truthfulness guard 61 assertions; Deno lifecycle/fake-client/real Supabase JS query-builder tests 19/19; npm ci, TypeScript, production build and 1,300-page static export; B2G-8.3 6/6, B2G-8.4 network 28/28/admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2. Read-only production inspection confirms mail-lifeline still deployed v4 with old pre-send logging, mail_log broad anon/auth grants/no policies/default status sent, and mail_sent_today SECURITY DEFINER callable by anon/auth. Migration history empty; validation project inactive. No production mutation. Full details in Session 462 report.
+
+---
+
+## Session 462 full repository validation addendum
+
+Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) completed SUCCESS at exact application/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`. Node 22 truthfulness guard (61 assertions) and Deno 2 lifecycle/mail-log tests (16/16) passed. Web regression job passed `npm ci`, `npx tsc --noEmit`, `npm run build` (1,300 static pages; 2/2 export), B2G-8.3 service-worker (6/6), B2G-8.4 network UX (28/28) and admin editor (16/16), B2G-8.5 installability (10/10), and B2G-8.6 static audit (2/2). This is automated repo/build evidence, not deployed Supabase/provider or real-device/assistive-tech proof. See complete Session 462 report.
+
+---
+
+## Session 462 final-head verification addendum
+
+The complete Session 462 report and project-control documentation were committed after the source candidate. PR #30 final HEAD `165f021175556d2840549bbc3714fa20cd5849b6` was revalidated by Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846), SUCCESS. Compare confirms only project-control/report documentation changed after tested code/workflow SHA `5eb86c6`. The final-head run repeats Node truthfulness and Deno lifecycle/mail-log fake-client suites. Full build/deployed/manual gates remain open.
+
+---
+
+## New report — 2026-12-10 (Session 462)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md](SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md) | Senior — B2G-9.3 mail-log adapter extraction and expanded CI | Extracts claim/retry/finalization orchestration into a testable module; fake-client tests cover insert, duplicate states, failed-only retry, concurrent single-winner claim, lookup/update errors and finalization. Expanded Node 22 truthfulness + Deno 2 CI PASS at exact SHA `5eb86c6` (Actions 48500203820). Fake client does not prove deployed Supabase query/RLS behavior; full build/runtime/privacy/retention/data-rights gates remain open. B2G-9.3 not sealed. |
+
+---
+
+## New report — 2026-12-10 (Session 461)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md](SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md) | Sole Senior — B2G-9.3 fail-closed mail-cap validation and focused CI | Fixes malformed/null daily mail-count fail-open path; validates non-negative safe integer; adds invalid-state/count tests and a focused Deno 2 PR workflow. Exact Actions/test execution pending; cap concurrency, stale pending, retention/data-rights and deployed/manual gates remain open. B2G-9.3 not sealed. |
+
+## New report — 2026-12-10 (Session 459)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md](SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 live mail-log ACL and delivery lifecycle | Read-only Supabase catalog inspection confirms mail_log RLS enabled/no policies but broad anon/authenticated table grants; not evidence of direct row exposure. Deployed mail-lifeline v4 source reveals instant/digest pre-send log insert with default sent status and no failed-send update, risking false sent counts and blocked retries. F9.3-008 opened. No DB/function/data mutation; exact-head CI absent; runtime/build/device/mailbox/provider checks remain open. |
+
+---
+
+## New report — 2026-12-10 (Session 455)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md](SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 source lifecycle reconciliation | Session 455 reconciled browser-local lifecycle keys and truncation semantics; discovered and documented the apexia-progress-legacy-backup-* store; reconciled onboarding profile writes against schema artifacts without inferring deployed state; corrected a stale Supabase-sync comment and added three guard assertions. Node/TS/build/tests/CI/browser/device/deployed/mailbox validation remain NOT RUN. PR #30 remains OPEN/DRAFT/UNMERGED; B2G-9.3 remains not accepted/not sealed. |
+
+---
+## New report — 2026-12-10 (Session 453)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-453-senior-B2G9-3-comprehensive-truthfulness-remediation-and-lifecycle-reconciliation.md](SESSION-2026-12-10-453-senior-B2G9-3-comprehensive-truthfulness-remediation-and-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 comprehensive truthfulness remediation and lifecycle reconciliation | Corrects account-sync, cross-device, member-library, alert and contact-channel overclaims across login/dashboard/contact; expands regression source guard; 25/25 exact-source meta-check. Reconciles validation-only R-018 rate-limit cleanup vs push retention. Data-rights channel, retention period, complete export/delete, full lifecycle, runtime/build/device/deployed/mailbox gates remain open. Documentation/UI copy only. |
+
+---
+## New report — 2026-12-10 (Session 452)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md](SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md) | Sole Senior — B2G-9.3 data-rights SOP draft and current-head reconciliation | Reconciles PR #30 exact starting head `b84077e9a5d8d716a48402b5da0ad343680c73e2`, records Cloudflare preview deployment as provider-reported only, and drafts a non-operational owner-review intake SOP. Inbox test, named backup, SLA, complete data map/export/delete and all runtime/device/deployed gates remain open. Documentation-only; no production/data/security changes. |
+
+---
+## New report — 2026-12-10 (Session 448)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-448-senior-B2G9-3-retention-and-data-rights-proposal.md](SESSION-2026-12-10-448-senior-B2G9-3-retention-and-data-rights-proposal.md) | Sole Senior — B2G-9.3 push retention and data-rights workflow proposal | Reconciles PR #30 exact head and inspects push registry/function plus Contact route. Creates an owner-decision proposal for no automatic pruning pending approved retention and a real monitored data-rights channel. Records data-map and operational prerequisites. Documentation-only; no retention period/contact/SLA invented; no app/DB/production changes; exact-head Actions queries empty and no runtime validation. B2G-9.3 remains open. |
+
+---
+
+## New report — 2026-12-10 (Session 445)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md](SESSION-2026-12-10-445-senior-B2G9-3-account-data-and-push-lifecycle-inventory.md) | Sole Senior — B2G-9.3 account-data and push-lifecycle inventory | Maps local student data vs limited onboarding profile sync, IPAPI location collection, Admin PIN boundary, push subscription storage/unsubscribe/retention, and unsupported self-service export/delete policy claims. Adds owner-safe options; no app/DB/auth/RLS/production changes; no tests/runtime run. |
+
+---
+## New report — 2026-12-10 (Session 444)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md](SESSION-2026-12-10-444-senior-B2G9-3-push-delivery-truthfulness-remediation.md) | Sole Senior — B2G-9.3 push-delivery truthfulness remediation | Corrects PushSetup copy to disclose that subscription registration works but exam-alert delivery is disabled; adds five regression assertions to the existing 9.2 truthfulness guard. Exact-source meta-check 17/17 PASS; repository Node script, TS/build and runtime NOT RUN. B2G-9.2 narrowly reopened for this concrete defect; 9.3 remains open. |
+
+## New report — 2026-12-10 (Session 443)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-443-senior-B2G9-3-privacy-security-accessibility-source-audit.md](SESSION-2026-12-10-443-senior-B2G9-3-privacy-security-accessibility-source-audit.md) | Sole Senior — B2G-9.3 privacy/security/accessibility source audit | Source-level findings F9.3-001..007; P1 location disclosure, client PIN, push subscription retention/UI, privacy-policy sync/delete promises and disabled push delivery conflict. Responsive/accessibility/runtime tests not run. 9.3 remains open/not accepted/not sealed. |
+
+## New report — 2026-12-10 (Session 442)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md](SESSION-2026-12-10-442-senior-B2G9-2-owner-approved-qualified-seal-and-B2G9-3-release.md) | Sole Senior — owner-approved qualified B2G-9.2 seal and B2G-9.3 release | Records owner direction to seal 9.2 with qualifications and release 9.3. Corrected copy/guard scope is accepted; full claim inventory, exact checkout Node/TS/build/regressions, browser/device/service runtime and privacy clearance remain NOT RUN/UNVERIFIED carry-forwards. D-B2G-035. PR #30 remains open/draft/unmerged. |
+
+## Session 440 — B2G-9.2 truthfulness audit (2026-12-10)
+
+- [Session 440 report](SESSION-2026-12-10-440-senior-B2G9-2-truthfulness-audit-and-copy-corrections.md): corrected false TestPlayer answer auto-save disclosure and onboarding completeness/email-alert delivery overclaims; added 7 source assertions and package command. IP-derived city/region collection escalated to 9.3 privacy/security. Script/build/runtime not executed; B2G-9.2 IN PROGRESS / NOT SEALED.
+
 ## New report — 2026-12-10 (Session 438)
 
 | Report | Agent / task | Summary |
@@ -2028,3 +2126,87 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md](SESSION-2026-12-09-431-senior-B2G9-1-latest-branch-and-owner-decision-handover.md) | Sole Senior — B2G-9.1 latest branch and owner-decision handover | Reconciles latest branch head against tested source revision; confirms documentation-only descendants, exact successful push/PR CI, 27 cycles/27 roles/2 aliases, exact legacy parity, 16 cycle-bound / 3 contradicted / 6 source-ready held / 12 evidence-open, plus #41 outside denominator. Seven held rows and independent review remain pending; B2G-9.1 not sealed. |
 | [SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md](SESSION-2026-12-10-439-senior-B2G9-1-owner-approved-qualified-seal-and-B2G83-continuation.md) | Sole Senior — owner-approved qualified B2G-9.1 seal and B2G-8.3 continuation | Records explicit owner exception to external independent review (not falsely claimed as external review), qualified B2G-9.1 seal, exact successful CI, held/evidence gaps, next B2G-9.2 truthfulness audit and separate 8.3 remaining gates. |
+
+## New report — 2026-12-10 (Session 441)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md](SESSION-2026-12-10-441-senior-B2G9-2-truthfulness-audit-continuation-and-guard-repair.md) | Sole Senior — B2G-9.2 truthfulness audit continuation and source guard repair | Found/fixed remaining exam-hall-equivalence copy, malformed literal `\\n` in script/package JSON, and missing tests-page assertions; 12 assertion source guard registered. Exact source checks and package JSON validation pass; full Node/build/CI not run. B2G-9.2 remains IN PROGRESS / NOT SEALED. |
+
+
+
+## New report — 2026-12-10 (Session 446)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md](SESSION-2026-12-10-446-senior-B2G9-3-ip-derived-location-removal-and-source-guard.md) | Sole Senior — B2G-9.3 owner-approved IP-derived location removal | Removes IPAPI city/region lookup and profile writes while preserving optional user-selected district; adds three assertions; exact fetched-source meta-check 20/20 PASS. Historical data/schema untouched; repository Node/TS/build/Actions/runtime/manual validation NOT RUN. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 447)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md](SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md) | Sole Senior — B2G-9.3 Admin PIN, push lifecycle and privacy-policy corrections | Corrects PIN copy; adds current-browser push unsubscribe/re-register UI using existing endpoint+key verification; corrects policy sync/export/delete claims. 41/41 exact-source meta-check PASS; runtime/Actions/manual/live checks NOT RUN. Retention/account-wide cleanup and operational data-rights workflow remain open. |
+
+
+## New report — 2026-12-10 (Session 449)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md](SESSION-2026-12-10-449-senior-B2G9-3-owner-contact-confirmation-and-workflow-continuation.md) | Sole Senior — B2G-9.3 owner contact confirmation and workflow continuation | Records owner-supplied edu.apexia@gmail.com and owner-confirmed primary monitoring. Mailbox test, backup monitor, response targets, data map and export/deletion workflow remain unverified/open; privacy policy unchanged. Rechecks push lifecycle and rate-limit call; no full-repository/deployed proof, no production or data changes. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 450)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md](SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md) | Sole Senior — B2G-9.3 rate-limit retention source trace | Traces `consume_push_rate_limit` to an explicitly VALIDATION PROJECT ONLY migration; its 24-hour cleanup applies to rate-limit rows in that migration, not push subscriptions/logs and is not production evidence. Rechecks push SQL/function/library paths. Owner inbox remains owner-supplied; mailbox/backup/SLA gates open. No deployed or destructive changes. |
+
+
+## New report — 2026-12-10 (Session 451)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md](SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md) | Sole Senior — B2G-9.3 inbox coverage and push lifecycle inventory | Owner confirms associates regularly check owner-supplied edu.apexia@gmail.com during owner's absence. No named backup; mailbox test/response targets/secure SOP remain open. Expanded exact-branch push path inventory; Deno tests inspected but not run. Current-browser unsubscribe only; no retention/deletion implementation. Privacy copy unchanged; no production changes. |
+
+
+## New report — 2026-12-10 (Session 454)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md](SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md) | Sole Senior — B2G-9.3 extended data lifecycle map and closure ledger | Expands source inventory across localStorage current/legacy study stores, Supabase Auth/profile/schema progress tables, minimized IP location with historical/deployed caveat, push registry/log/rate-limit, providers/hosting logs/backups and browser/device data. Defines owner, operational, export/delete and runtime/deployed closure gates. No retention duration or production deletion; source inspection only; Node/TS/build/tests/CI, device/a11y, deployed and mailbox checks not run. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 456)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md](SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md) | Sole Senior — B2G-9.3 additional data lifecycle and admin export inventory | Identifies two additional local learning answer/timestamp stores, last-visit/admin/preference state, Admin Students subset CSV including historical location columns, and mail-lifeline recipient-address logging. Source-only; no live data, retention, runtime/build/CI, device/a11y or mailbox checks. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 457)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md](SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 Auth and mail-log lifecycle reconciliation | Confirms sign-out is not account deletion; Supabase client has no explicit auth storage override; mail_log recipient storage and source writer identified; flags schema-only reconstruction grants vs Step 527 RLS/service_role intent for deployed reconciliation. Source-only; no live ACL/RLS/runtime checks or changes. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 458)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md](SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md) | Sole Senior — B2G-9.3 Admin Students historical-location minimization | Removes legacy IP-derived city/region fields from Admin Students selection/search/display/CSV while preserving optional district and historical stored values. Adds four assertions; fetched-source meta-check 8/8 PASS. Node/TS/build/tests/CI/browser runtime not run; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 460)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md](SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md) | Sole Senior — B2G-9.3 mail-lifeline delivery-state correction | Instant/digest now claim pending, finalize sent/failed, and conditionally retry failed unique-key rows; adds lifecycle helpers/tests and npm command. Source committed at 26b0d9d. Deno/Node/TS/build/Actions and deployed delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, retention and historical reconciliation remain open; B2G-9.3 not sealed. |
+
+## New report — 2026-12-10 (Session 463)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+
