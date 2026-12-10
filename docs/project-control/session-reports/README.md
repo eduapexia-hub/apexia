@@ -2149,3 +2149,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md](SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 Auth and mail-log lifecycle reconciliation | Confirms sign-out is not account deletion; Supabase client has no explicit auth storage override; mail_log recipient storage and source writer identified; flags schema-only reconstruction grants vs Step 527 RLS/service_role intent for deployed reconciliation. Source-only; no live ACL/RLS/runtime checks or changes. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 458)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md](SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md) | Sole Senior — B2G-9.3 Admin Students historical-location minimization | Removes legacy IP-derived city/region fields from Admin Students selection/search/display/CSV while preserving optional district and historical stored values. Adds four assertions; fetched-source meta-check 8/8 PASS. Node/TS/build/tests/CI/browser runtime not run; B2G-9.3 remains open. |
