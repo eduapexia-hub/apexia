@@ -1,3 +1,19 @@
+# Authoritative current state — Session 464 (10 December 2026)
+
+**Control reset:** Repository-root `ApexJobMasterGPT.md` v3.0 is the canonical senior manual. `M5_M6_MASTER_EXECUTION_PLAN.md` is the consolidated execution WBS. The Library copy is a mirror, not the status authority. Every senior verifies live branch/PR/head and uses delta-only revalidation.
+
+**PR stack at reset:** PR #30 OPEN / DRAFT / UNMERGED; branch `senior/b2g92-truthfulness-audit-2026-12-10`; base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; observed head `d79ce579bff0ead40410d89149adca146bc1c472`. The control reset is on a separate draft branch stacked on that head. Re-fetch before any further edit.
+
+**Validation truth:** application/workflow candidate `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5` passed Actions run 48504464082, including mail-lifecycle and web-regression jobs, TypeScript/build and B2G-8.3–8.6 source suites. Later PR #30 descendants to the observed head were recorded as documentation-only. Do not claim the run executed on the later docs head; repeat only if relevant source/workflow/inputs changed or a gate requires it.
+
+**Milestones:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN / NOT SEALED; B2G-9.0, 9.1 and 9.2 qualified owner seals D-B2G-031/034/035 preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+**Immediate next action:** freeze and classify F9.3-001…011 against the accepted 9.3 criteria. Fix only confirmed in-scope defects; complete specific manual/accessibility/security checks; then 9.4 exact integration, 9.5 independent review and 9.6 product disposition. Do not redo 9.0–9.2 or unrelated source inventories absent a concrete trigger.
+
+**Safety:** $0 only; no Termux; no production database/schema/Auth/RLS/ACL/RPC/secrets/deploy, merge, branch rewrite, paid resources or destructive data actions were performed or authorized by this reset.
+
+---
+
 ## Senior Session 463 — B2G-9.3 takeover and exact-head validation (2026-12-10)
 
 PR #30 remains OPEN / DRAFT / UNMERGED. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head CI run 48504464082 passed on that SHA. Session 463 project-control/report updates were committed afterward as documentation-only changes; no application-source changes followed the tested candidate. Fetch the live PR head before any further commit. The branch advanced during bootstrap from `da1192cb1d9cf1cb5e2f4e7c531576423c4476bd`; current PR metadata was re-fetched. Exact current-head GitHub Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including repository truthfulness guard, Deno lifecycle/mail-log/Supabase JS builder tests, Edge Function type-check, TypeScript, production build and B2G-8.3–8.6 regression suites. Earlier full CI run 48502085319 also passed at an older candidate; current-head run supersedes it.
