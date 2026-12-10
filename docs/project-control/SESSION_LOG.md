@@ -3447,3 +3447,10 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Traced mail_log schema/writers: Step 527 defines recipient email/send metadata with RLS/no policies and service_role-only intent; mail-lifeline writes test/instant/digest rows, with no prune/delete visible in inspected function.
 - Flagged source ACL discrepancy: B2F schema-only reconstruction grants broad anon/authenticated table privileges to mail_log while RLS is enabled. This does not prove row access or deployment; reconcile authoritative migrations/deployed ACLs read-only. No changes made.
 - Created Session 457 addendum/report; updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and EVIDENCE_INDEX. No live tokens/rows/secrets/provider, deployed ACL/RLS, mailbox, or runtime checks; no data/SQL/Auth/RLS/production/merge action. B2G-9.3 remains open.
+
+
+## Senior Session 458 — B2G-9.3 Admin Students historical-location minimization (2026-12-10)
+
+- Removed historical `signup_city` / `signup_region` from Admin Students profile selection, search, display and CSV. Optional user-selected district remains. UI explicitly says this does not delete previously stored values.
+- Added four guard assertions and updated guard output label to 61. Package command remains registered. Fetched-source meta-check 8/8 PASS; repository Node guard, TS/build/tests/Actions and browser/admin export runtime NOT RUN.
+- No historical DB rows/columns, live provider, SQL/schema/RLS/Auth, production, deployment or mailbox touched. Admin CSV remains a subset export, not full account export. B2G-9.3 remains open/not accepted/not sealed.
