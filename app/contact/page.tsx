@@ -1,6 +1,6 @@
 import LegalPage from "@/components/LegalPage";
 export default function Page() { return (
-<LegalPage icon="✉️" title="Contact Us" updated="7 November 2026">
+<LegalPage icon="✉️" title="Contact Us" updated="10 December 2026">
   <p>This page currently provides information only; an operational contact form and monitored public support channel have not yet been verified. Do not send passwords, sign-in tokens or sensitive personal documents.</p>
   <h2>For Students</h2>
   <p>The in-app Help/Contact form is not currently available. A verified support and data-rights request channel will be published when its intake and fulfilment process is operational. Do not treat this page as a request submission or acknowledgement channel.</p>
