@@ -1,3 +1,18 @@
+## Session 462 — production mail security and runtime blockers confirmed
+
+- **Production function stale — P0:** active `mail-lifeline` is still version 4. Read-only source retrieval confirms pre-send insert with no explicit status (table default marks sent), no provider-failure transition, and malformed RPC count becomes zero. Session 461/462 corrected source is NOT deployed.
+- **mail_log ACL/RLS — P0:** production RLS enabled, no policies; unique `ref_key` constraint exists; status NOT NULL defaults to `sent`; no status check constraint. anon/authenticated have all table privileges including DELETE/INSERT/SELECT/UPDATE/TRUNCATE/REFERENCES/TRIGGER. No production hardening applied.
+- **mail_sent_today RPC — P0:** production function is SECURITY DEFINER, search_path public, callable by anon/authenticated/service_role. Supabase security issues flag it as publicly executable.
+- **Migration state — P1:** Supabase migration listing for active project returned empty despite repository migration files. Must reconcile before DDL. Separate B2F validation project is inactive; staging-only migration is not production approval.
+- **Daily cap concurrency — OPEN:** per-invocation check not an atomic global reservation.
+- **Pending/provider recovery — OPEN:** crash can strand pending; accepted provider plus failed finalization needs reconciliation; no automatic retry policy.
+- **Retention/data rights — OPEN:** approved retention, provider log propagation, complete account export/delete and operational request handling not evidenced.
+- **Manual/deployed — OPEN:** real browser/device/assistive tech, privacy, provider/mailbox and deployed function validation not run.
+
+Automated CI is now PASS (run 48502085319; Node 61 assertions; Deno 19/19; TS/build; adjacent B2G suites), but this does not close the above production and operational blockers.
+
+---
+
 ## Session 462 full CI result
 
 - **Automated source/build/regression gates — PASS:** Actions 48500854617 SUCCESS at exact SHA `aead21f`; npm ci, TypeScript, production build/static export, Node truthfulness guard (61 assertions), Deno mail lifecycle/fake-client (16/16), B2G-8.3 (6/6), B2G-8.4 network (28/28) and admin (16/16), B2G-8.5 (10/10), B2G-8.6 (2/2). See report for build details.
