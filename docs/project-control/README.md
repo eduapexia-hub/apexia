@@ -1,3 +1,9 @@
+## Session 461 exact test result
+
+The focused Deno 2 mail lifecycle helper workflow passed on exact candidate `acdd1501f239435e774f5bb074c5f6f3ad11ebca` (Actions run 48499107776). This is a narrow helper-test pass, not adapter, deployed mail or overall B2G-9.3 acceptance. Daily cap concurrency, stale pending recovery, retention and data-rights remain open.
+
+---
+
 ## Session 461 — B2G-9.3 current position
 
 Mail-lifeline delivery-state and daily-cap count validation source corrections are committed; a focused Deno 2 PR workflow has been added. Exact workflow execution is pending. The daily cap remains per-invocation (not atomic across concurrent invocations), stale pending recovery and provider-finalization reconciliation are open, and retention/data-rights/export-delete plus deployed/manual acceptance remain unverified. B2G-9.3 is IN PROGRESS / NOT ACCEPTED / NOT SEALED. See Session 461 report, CURRENT_STATE, BLOCKERS and ACCEPTANCE_GATES.
