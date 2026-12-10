@@ -2970,3 +2970,18 @@ The R-018 rate-limit migration's 24-hour cleanup is confined to rate-limit bucke
 ## Session 451 — B2G-9.3 operational contact readiness
 
 Owner confirms associates regularly check the proposed inbox in owner's absence. Record primary monitor and collective backup coverage as owner-confirmed, but not an independently tested mailbox. Remaining acceptance gates: successful mailbox access/delivery test; owner-approved acknowledgement/completion target or explicit no-SLA posture; escalation and secure request SOP; identity verification; complete data map; tested export/deletion fulfilment. Privacy policy remains unchanged until operational readiness is demonstrated. Push retention stays undecided; no auto-pruning.
+
+
+## Session 454 — extended B2G-9.3 lifecycle acceptance ledger
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Browser-local data inventory/export/erase | SOURCE-MAPPED / IMPLEMENTATION OPEN | Profile, follows, study days, legacy/current test history, mistakes, lesson progress span localStorage keys; no full export/erase UI. Define safe per-device instructions and test before claiming capability. |
+| Supabase Auth/profile/progress lifecycle | PARTIAL / DEPLOYED UNVERIFIED | Magic-link and limited profile upsert source observed; schema progress tables do not establish active sync/writers or deployed RLS. Trace writers/deleters and verify test account/deployed state. |
+| Push registry/log/rate-limit retention | OPEN / OWNER DECISION | Registry stores endpoint/keys/targets/timestamps; user linkage and retention absent in inspected migration; push_log lifecycle incomplete. R-018 24h cleanup is validation-only rate-limit state. Approve purpose/period/scope before pruning. |
+| Provider/hosting logs/backups and deletion propagation | NOT VERIFIED | Obtain provider/config evidence for Auth, DB backups/logs, hosting, email/auth and any historical location data; define deletion propagation and scope. |
+| Operational request intake/fulfilment | OPEN / NOT OPERATIONAL | Owner email/associate monitoring confirmed, but mailbox test, named backup, restricted case register, identity verification, SLA/no-SLA, escalation and secure fulfilment not verified. |
+| Complete export/delete | BLOCKED / NOT SUPPORTED OR VERIFIED | Requires full map including server, push, provider/log/backup and per-device local data; test account dry-run and explicit authorization. No production deletion. |
+| Exact checkout Node/TS/build/tests/CI | NOT RUN | Run with exact candidate checkout and record commands, outputs and commit SHA. |
+| Browser/device/a11y/deployed validation | NOT RUN / UNVERIFIED | Responsive, keyboard, screen reader, contrast, zoom, no-JS, device, deployed Auth/RLS/function/mailbox and export/delete tests outstanding. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 454 lifecycle map is planning/evidence only; operational and runtime gates open. |
