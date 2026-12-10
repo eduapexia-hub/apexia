@@ -1,4 +1,22 @@
-# Acceptance authority and 9.3 scope freeze — Session 468 delta (11 December 2026; prior chronology retained)
+# Acceptance authority — Session 469 Jobs API least-privilege design delta (11 December 2026)
+
+## Session 469 delta — F9.3-007 / F9.3-010 / F9.3-011
+
+Security Advisor explicitly maps jobs.search(q text) to anon-executable Data API route /rest/v1/rpc/search; eight Jobs views remain SECURITY DEFINER findings. This is advisor metadata, not a captured HTTP response. Exact PR #32 head 83859da0965493a20e924cbc4a11af2e7669e268 passed Actions 48632752034, both jobs SUCCESS.
+
+Design recommends static /jobs/search.json for first-party public discovery and keeping operational jobs schema outside public Data API, subject to external consumer inventory and owner approval. See JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md. No production change made.
+
+| Gate | Session 469 status |
+|---|---|
+| F9.3-007 | PARTIAL / OPEN — advisor route mapping established; anonymous HTTP request, external consumer inventory and hostile-path tests remain |
+| F9.3-010 | OPEN — production migration registry empty; authoritative live schema baseline required before DDL/ACL change |
+| F9.3-011 | OPEN — design recorded; owner approval, consumer inventory and eventual implementation/testing remain |
+
+Do not treat design as authorization to revoke privileges, change Exposed Schemas, move schemas or apply SQL. Other 9.3 dispositions unchanged.
+
+---
+
+## Session 468 historical checkpoint
 
 ## Session 468 delta — Jobs Data API reachability (F9.3-007 / F9.3-011)
 

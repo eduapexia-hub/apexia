@@ -1,6 +1,26 @@
-# Authoritative current state — Session 468 (11 December 2026)
+# Authoritative current state — Session 469 (11 December 2026)
 
-## Session 468 — current verified checkpoint
+## Session 469 — current verified checkpoint
+
+PR #32 remains OPEN/DRAFT/UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10; starting head 83859da0965493a20e924cbc4a11af2e7669e268, design commit 94fb07c8d739a886688ef8676937777e4b75ef0b. This session adds control documentation only; no app/workflow or production DB changes. Re-fetch live PR #32 HEAD before the next write.
+
+**Exact-head CI:** Actions [48632752034](https://github.com/eduapexia-hub/apexia/actions/runs/48632752034) SUCCESS on 83859da0965493a20e924cbc4a11af2e7669e268; web-regression and mail-lifecycle both passed. No SQL/HTTP runtime proof.
+
+**F9.3-007 / F9.3-011:** Supabase Security Advisor reports eight Jobs SECURITY DEFINER views and explicitly maps anon-executable jobs.search(q text) to /rest/v1/rpc/search. This confirms advisor route mapping, not an actual unauthenticated HTTP response. Recommended target: keep operational jobs schema out of public Data API and continue first-party static /jobs/search.json. External/partner consumers UNKNOWN. Object-by-object design: [JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+Authority contact/notes, source parser/watch URLs, watch transport settings, internal register aggregates and vacancy rows without a publication predicate are not approved public API payloads. Remove anon/auth access to legacy views and jobs.search only after external consumer inventory and owner approval. No DDL/ACL/RLS/Exposed Schemas change.
+
+Production migration registry remains empty; B2F SQL is validation-only. F9.3-010 remains a hard prerequisite for production DDL/ACL/schema changes.
+
+**Acceptance:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; F9.3-007 PARTIAL/OPEN; F9.3-011 OPEN; F9.3-010 OPEN; B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Other 9.3 gates unchanged from Session 468.
+
+**Next:** repository/external consumer inventory; HTTP test plan; authoritative live schema/migration baseline. Only then prepare exact owner-approved production changes.
+
+---
+
+## Historical checkpoint — Session 468
+
+### Session 468 prior checkpoint
 
 **Live PR stack:** PR #30 OPEN/DRAFT/UNMERGED at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN/DRAFT/UNMERGED at `b4f50c6ab5716a1365645298347e6cc46e63145b`; PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on exact PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`. Session 468 starts at PR #32 HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. This session adds control documentation only; no app/workflow code changes. Last application/workflow candidate remains `2032052718d0a5e3503beadf8e74b1b731bf36d0`, with Actions 48547797519 SUCCESS. Do not mislabel that CI as running on the later docs head.
 
