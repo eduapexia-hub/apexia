@@ -6,7 +6,7 @@
 - Bounded source consumer review reconfirmed Jobs search is static `/jobs/search.json`; checked Jobs pages/build paths do not call Jobs views/RPC. Generic Auth/feed Supabase usage is on Auth/public-schema paths. External consumers remain UNKNOWN.
 - Reviewed B2F validation-only hardening migration: narrow column grants and curated invoker views are useful design evidence only; do not replay.
 - Added the row-safe anonymous HTTP probe and integrated its job into the existing mail-lifecycle workflow. Probe script has no bearer Authorization header, makes HEAD/zero-row projection checks and a unique no-match RPC, and does not print response bodies/rows. Local DNS prevented direct requests.
-- Exact current candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70` has no Actions run or commit status in the queried GitHub records. Prior run 48635611405 passed only on previous candidate `915dc283...`.
+- Exact source/workflow candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70` has no Actions run or commit status in the queried GitHub records; the live PR #32 head is now the documentation-only descendant `7672a0615632a625913036462a3988c48f5afa5a`. Prior run 48635611405 passed only on previous candidate `915dc283...`.
 - Observed open draft PR #33 based on an older PR #32 base SHA `3ed71f8...`; no action taken.
 - F9.3-007 PARTIAL/OPEN; F9.3-010 OPEN; F9.3-011 OPEN. No production data/SQL/ACL/RLS/Data API setting/function/deployment change; no merge/PR lifecycle change. B2G-9.3 not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
 

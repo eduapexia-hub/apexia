@@ -2,7 +2,9 @@
 
 ## Session 470 — B2G-9.3 Jobs API anonymous access review and probe preparation (11 December 2026)
 
-**Scope and status:** continued Sessions 468–469 on PR #32. Read-only production catalog/role simulation and bounded first-party consumer review completed. A row-safe anonymous HTTP probe was added to the existing PR workflow, but **no Actions run or commit status exists for the new candidate SHA**; live HTTP remains NOT RUN. No production changes.
+**Scope and status:** continued Sessions 468–469 on PR #32. Read-only production catalog/role simulation and bounded first-party consumer review completed. A row-safe anonymous HTTP probe was added to the existing PR workflow, but **no Actions run or commit status exists for the new source/workflow candidate SHA**; live HTTP remains NOT RUN. No production changes.
+
+- Live PR #32 head after Session 470's source and control-record commits: `7672a0615632a625913036462a3988c48f5afa5a` (the final `7672...` commit reorders/updates control documents only). The source/workflow candidate underneath those documentation-only commits is `42b0f3a663f63349aeb0e65bb105b0c14786da70`.
 
 - PR #32: OPEN / DRAFT / UNMERGED; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; final source/workflow candidate before this documentation update: `42b0f3a663f63349aeb0e65bb105b0c14786da70`; base PR #31 HEAD `b4f50c6ab5716a1365645298347e6cc46e63145b`.
 - Session 470 commits: probe added at `37c98fc3be2b6ea90ec6b3ba62f5f5d6c528183d`; regex correction at `12fd15db22c89d5007c73af59bca83b617193f7e`; probe job integrated into the existing mail-lifecycle workflow at `42b0f3a663f63349aeb0e65bb105b0c14786da70`.

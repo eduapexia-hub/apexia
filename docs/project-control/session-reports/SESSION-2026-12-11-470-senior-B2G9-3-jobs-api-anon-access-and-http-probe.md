@@ -129,4 +129,4 @@ No production SQL/DDL/DML, grants/revokes, RLS/policies, function definition/ACL
 3. Reconstruct an authoritative production schema/ACL/policy/function baseline because the migration registry remains empty. Generate and validate any future migration via the repository's normal CLI and a disposable clean database; do not replay validation-only SQL.
 4. Only after those gates, prepare exact ACL/view/schema changes and request specific owner approval before any production mutation.
 
-**Relay instruction:** resume from PR #32 head `42b0f3a663f63349aeb0e65bb105b0c14786da70` (or re-fetch live head first). Preserve PR #33 as a separate older-base draft until its stack is reconciled. Continue B2G-9.3 only; do not start 9.4 or claim M5/M6 acceptance.
+**Relay instruction:** always re-fetch the live PR #32 HEAD before the next write. At Session 470 source validation, the source/workflow candidate was `42b0f3a663f63349aeb0e65bb105b0c14786da70`; control-record commits are documentation-only descendants. Preserve PR #33 as a separate older-base draft until its stack is reconciled. Continue B2G-9.3 only; do not start 9.4 or claim M5/M6 acceptance.
