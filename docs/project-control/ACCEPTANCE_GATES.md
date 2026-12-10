@@ -4,25 +4,27 @@
 
 Close gates only against frozen package criteria and exact evidence. Classify findings as mandatory exit blocker, in-scope defect, cross-package safety prerequisite, bounded risk, deferred/owner decision, or closed/qualified. An old P0/P1 label alone does not establish active-gate relevance. Full re-audits require a changed source/data/contract, failed invariant, new primary-source contradiction, changed consumer/security boundary, or final M5 matrix gap. See root `ApexJobMasterGPT.md` §§3–9 and `M5_M6_MASTER_EXECUTION_PLAN.md`.
 
-## B2G-9.3 consolidated disposition
+## B2G-9.3 consolidated disposition — Session 466
 
-| Finding | Evidence-backed state | 9.3 treatment |
+| Finding | Current evidence-backed state | 9.3 classification / next gate |
 |---|---|---|
-| F9.3-001 IP location | IPAPI city/region fetch/write removed from current source; Admin Students historical location selection/display/CSV removed; historical DB values and deployed/alternate paths not fully verified | Source remediation; targeted check and historical-data limitation. No destructive deletion. |
-| F9.3-002 Admin PIN | Copy says browser-local convenience PIN; plaintext localStorage remains; not an auth boundary | Verify no privileged action trusts it. Keep server role checks independent; no redesign absent demonstrated defect. |
-| F9.3-003 push lifecycle | Current-browser unsubscribe/re-register source exists; account linkage, retention and deployed lifecycle unverified | Separate browser removal from account-wide deletion. No guessed retention or auto-pruning. |
-| F9.3-004 data rights | Unsupported sync/export/delete copy corrected; owner and associates confirmed inbox monitoring; mailbox test, case controls, escalation, response target and fulfilment remain unverified | Keep disclosure truthful; do not ask owner to reconfirm monitoring coverage. |
-| F9.3-005 push claims | Copy separates subscription from disabled delivery | Targeted runtime check; no broad 9.2 reopen. |
-| F9.3-006/007 responsive/a11y and deployed security | Manual browser/device/AT/no-JS and deployed Auth/RLS/function checks remain NOT RUN / UNVERIFIED | Explicit 9.3 QA gates; execute safely or carry precise qualification. |
-| F9.3-008 mail lifecycle | Branch source updated to pending/sent/failed/retry; fake-client/SDK builder suites passed. Production v4 remained old in last read-only inspection | Source pass is not deployed pass. Deployment separate and approval-gated. |
-| F9.3-009 cross-day quota | Confirmed defect: prior-day failed retry preserves old `created_at`, so later current-day count omits it; concurrent reservation race also remains | Fix before accepting the mail-send capability if it is in frozen 9.3 scope; otherwise track as separate mail-service blocker. Test cross-day retry, a second same-day call and concurrency. Never repurpose `created_at`. |
-| F9.3-010 migration registry | Production migration listing empty; `supabase_migrations.schema_migrations` absent in read-only inspection | Safety prerequisite before production DDL; not automatically an app or 9.3 blocker when no DDL is in scope. |
-| F9.3-011 table ACL | anon/auth have broad privileges incl. TRUNCATE/REFERENCES; RLS on/no policies; no direct PostgREST/HTTP TRUNCATE path demonstrated | Bounded threat-path/RPC analysis; not a proven remote exploit. Reassess old P1 label from reachability/impact. |
+| F9.3-001 IP-derived location | Source collection and Admin Students legacy location projection/export removed. Current production has one profile and no value in checked legacy location fields. | SOURCE REMEDIATED; HISTORICAL SCOPE QUALIFIED. External logs/backups/older copies not fully inventoried; no deletion. |
+| F9.3-002 Admin PIN | Browser-local PIN is convenience only. OwnerGate checks authenticated user + server-side owner role; live owner RLS policies exist. | SOURCE + CATALOG CHECK PASS; MANUAL POSITIVE/NEGATIVE OWNER-ROUTE AND WRITE TEST OPEN. |
+| F9.3-003 push lifecycle | Production push v3 lacks unsubscribe; UI calls unsubscribe. Branch source supports it but calls a rate-limit RPC/table absent in production. Current push registry is empty. | BLOCKED BY SOURCE/PRODUCTION MISMATCH; retention/account-link/cleanup decision also open. |
+| F9.3-004 data rights | Owner/associate inbox monitoring remains owner-confirmed. Mailbox test, case controls, identity verification, escalation/response target and tested fulfilment remain unverified. | QUALIFIED / OPERATIONAL GATE OPEN; do not ask owner to reconfirm or publish untested SLA. |
+| F9.3-005 delivery claims | Four production Cron jobs are active; deployed mail v4 and push v3 are active. Twelve matched retained instant-mail and twelve push-news responses reported zero sends; one profile has no alert email and push subscriptions=0. | BLOCKED / CLAIM-TO-RUNTIME DIVERGENCE. “Delivery disabled” is not a verified statement about production capability; sampled zero sends do not prove no historical delivery. |
+| F9.3-006 responsive/accessibility | Real mobile/browser, keyboard, screen-reader, contrast, 200% zoom, no-JS and Android-device checks not run. | BLOCKED / MANUAL ACCEPTANCE EVIDENCE REQUIRED. |
+| F9.3-007 deployed security | Owner role/RLS verified by source/catalog; broad anon/auth grants and eight SECURITY DEFINER `jobs` views reviewed. API schema exposure not established. | PARTIAL / HOSTILE-PATH AND API-SCHEMA REVIEW OPEN; no exploit demonstrated. |
+| F9.3-008 mail lifecycle | Branch pending/sent/failed/retry code and fake-client/SDK-builder CI pass; scheduled production mail v4 remains old. | BLOCKED / DEPLOYED v4 STALE; no provider/delivery test. |
+| F9.3-009 cross-day quota | Failed retry preserves prior-day `created_at`, so later current-day count omits accepted retry. Global reservation remains non-atomic; production mail schedules active. | CONFIRMED SOURCE DEFECT AND IN-SCOPE OPERATIONAL BLOCKER. Add attempt ledger/timestamp and atomic reservation; test cross-day retry, second same-day invocation and concurrency. Never repurpose `created_at`. |
+| F9.3-010 migration registry | Migration listing empty; no production `supabase_migrations.schema_migrations` visible. Branch push source depends on missing rate-limit RPC/table. | OPEN / DDL-AND-DEPLOYMENT PREREQUISITE. Reconstruct live baseline before any production DDL. |
+| F9.3-011 least privilege | Broad anon/auth grants incl. TRUNCATE/REFERENCES; RLS enabled/no policies on mail/push log tables. Eight SECURITY DEFINER `jobs` views and `jobs.search` have anon/auth database access. | OPEN / BOUNDED SECURITY + OWNER REVIEW. No direct HTTP TRUNCATE or anonymous jobs API exploit proven. |
 
-**Other mail operational risks:** non-atomic global cap, stale pending recovery, provider-accepted/finalization-failed reconciliation, historical sent rows and provider-log retention. These block safely enabling production sends as applicable; they do not justify repeating 9.0–9.2 audits.
+**Active mail operational risks:** cross-day retry undercount, non-atomic global cap, stale pending recovery, provider-accepted/finalization-failed reconciliation, stale deployed v4 and provider-log retention. Active schedules make mail a real operational release capability; these risks must be fixed or explicitly owner-dispositioned before 9.3 acceptance.
 
-**Overall 9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. The matrix is classification, not acceptance. Complete targeted tests and real manual/device checks, independent review and owner acceptance. 9.4 owns broad integration/regression; 9.5 owns independent review/defect closure; 9.6 owns B2G disposition.
+**Close sequence:** resolve production schedule/copy truth; fix mail attempt/cap accounting; pair push unsubscribe with a production-ready rate-limit primitive; complete security/API-surface review; perform manual responsive/accessibility/data-rights checks; final-candidate validation; independent review; explicit owner acceptance.
 
+**Overall B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. No 9.4 start, M5 acceptance or M6 start is implied.
 ---
 
 ## Session 462 Supabase JS and production security update
