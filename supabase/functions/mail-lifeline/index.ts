@@ -92,7 +92,7 @@ async function deliverWithLog(kind: MailKind, to: string, subject: string, html:
   try { ok = await send(to, subject, html); }
   catch (error) { console.error("mail provider request failed", error instanceof Error ? error.message : "unknown error"); }
   const finalized = await finishMailLog(id, deliveryStatus(ok));
-  return ok && finalized;
+  return ok;
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
