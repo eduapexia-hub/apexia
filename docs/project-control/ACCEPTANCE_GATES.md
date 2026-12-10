@@ -1,3 +1,17 @@
+## Session 453 — B2G-9.3 truthfulness/lifecycle status
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Login/account-sync and cross-device feature claims | SOURCE REMEDIATED | Login now distinguishes local profile from account sign-in and discloses no full sync/export/delete or active alert service; 25 focused source meta-checks PASS. Node guard/runtime and UI validation NOT RUN. |
+| Dashboard target and alert claims | SOURCE REMEDIATED | Does not imply email alerts or universal deadline tracking follow selected exams. Exact source meta-check included; runtime/accessibility NOT RUN. |
+| Contact/help/data-rights channel | SOURCE TRUTHFUL / OPERATIONAL GATE OPEN | Contact page says informational only; no verified help/contact intake or monitored public request channel. Owner-supplied inbox coverage is confirmed, but mailbox delivery, named backup, case storage, verification, SLA/escalation and fulfilment remain unverified. |
+| Push registry/log retention | OPEN / OWNER DECISION REQUIRED | Step 531 has no policy. R-018 24-hour cleanup is validation-only rate-limit bucket state, not push retention or deployed production evidence. Do not auto-prune pending approved purpose/period/scope and deployment validation. |
+| Full account data map/export/delete | BLOCKED / NOT IMPLEMENTED OR VERIFIED | Local browser stores vs limited profile sync; push registry not account-linked in inspected migration; provider/log/backup/Auth/deployed lifecycle incomplete. No complete export/delete promise or production deletion. |
+| Source meta-check | PASS 25/25 | Session 453 fetched exact branch source and evaluated content assertions. Repository Node guard itself, TS/build/tests/CI NOT RUN. |
+| Browser/device/a11y/deployed security/mailbox | NOT RUN / UNVERIFIED | Requires exact checkout, safe test environment, actual device/browser and verified channel/deployed evidence. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 453 source-copy remediation only; operational and runtime acceptance gates remain open. |
+
+---
 ## Session 452 — data-rights operational SOP gate
 
 | Gate | Status | Evidence / next action |
