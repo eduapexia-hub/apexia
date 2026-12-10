@@ -6,7 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
+import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -65,6 +65,8 @@ async function claimMailLog(kind: MailKind, to: string, subject: string, ref: st
     console.error("mail_log claim insert failed", inserted.error.code, inserted.error.message);
     return null;
   }
+  const existing = await sb.from("mail_log").select("status").eq("ref_key", ref).maybeSingle();
+  if (existing.error || !existing.data || !canClaimExistingStatus(existing.data.status)) return null;
   // Atomic conditional claim: only one concurrent retry can move failed -> pending.
   const retried = await sb.from("mail_log").update({ status: "pending" }).eq("ref_key", ref).eq("status", "failed").select("id").maybeSingle();
   if (retried.error) {
