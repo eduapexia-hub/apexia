@@ -1,3 +1,17 @@
+# Session 464 — control-reset evidence anchors
+
+| Evidence | Exact reference | What it proves / limitation |
+|---|---|---|
+| PR #30 | `senior/b2g92-truthfulness-audit-2026-12-10`, observed head `d79ce579bff0ead40410d89149adca146bc1c472`, base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09` | OPEN / DRAFT / UNMERGED at reset; refresh before further work. |
+| Tested application/workflow candidate | `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) | SUCCESS at that exact candidate. Does not claim CI ran on the later documentation head. |
+| Session 463 report | `session-reports/SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md` | Cross-day retry defect, empty migration listing, broad table ACL and deployed mail-lifeline v4; read-only, no production mutation. |
+| D-B2G-035 | `DECISIONS.md#D-B2G-035` | 9.2 qualified owner seal and release of 9.3; preserve its scope/qualifications. |
+| Canonical senior manual | `/ApexJobMasterGPT.md` v3.0 | Mandatory incoming senior operating instructions. |
+| M5/M6 execution plan | `M5_M6_MASTER_EXECUTION_PLAN.md` v1.0 | R0–R11/B2G-7/8/9 WBS, F9.3 classification, M5 R10 and proposed M6 stages. |
+| Session 464 | `session-reports/SESSION-2026-12-10-464-senior-control-centre-reset-m5-m6-relay-system.md` | Control changes, evidence reused, safety boundary and next task. |
+
+---
+
 ## Session 462 exact builder and production schema evidence
 
 - Full exact CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node 61 assertions, Deno 19/19 (includes real Supabase JS 2.109.0 query-builder mock), npm ci, TypeScript, production build/static export, adjacent B2G regression suites.
