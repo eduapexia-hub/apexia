@@ -1,3 +1,11 @@
+## New report — 2026-12-10 (Session 459)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md](SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 live mail-log ACL and delivery lifecycle | Read-only Supabase catalog inspection confirms mail_log RLS enabled/no policies but broad anon/authenticated table grants; not evidence of direct row exposure. Deployed mail-lifeline v4 source reveals instant/digest pre-send log insert with default sent status and no failed-send update, risking false sent counts and blocked retries. F9.3-008 opened. No DB/function/data mutation; exact-head CI absent; runtime/build/device/mailbox/provider checks remain open. |
+
+---
+
 ## New report — 2026-12-10 (Session 455)
 
 | Report | Agent / task | Summary |
