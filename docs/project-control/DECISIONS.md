@@ -865,3 +865,16 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 - **Next:** B2G-9.2 truthfulness audit, sequentially. Do not reopen 9.1 absent a demonstrable regression or separately approved narrow correction. PR #28 stays open/draft/unmerged.
 - **Other boundaries:** B2G-8.3 separate and not sealed; B2G-8.4–8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not eligible; no deployment, DB/secrets/billing or merge.
 - **Affected records:** Session 439 report, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, ACCEPTANCE_GATES, SESSION_LOG and archive README.
+
+---
+
+## D-PC-001 — Owner-authorized control-centre and relay reset (2026-12-10)
+
+- **Authority:** Project owner expressly directed a complete control-centre update, replacement of stale/confusing senior instructions, a remaining M5 submilestone plan and a proposed M6 breakdown.
+- **Decision:** Repository-root `ApexJobMasterGPT.md` v3.0 is the canonical operating manual; `M5_M6_MASTER_EXECUTION_PLAN.md` is the consolidated M5 R0–R11 and B2G-7/8/9 execution crosswalk. Apply scope lock, finding classification, frozen-baseline/delta-only revalidation, exact-SHA testing and concise relay reporting.
+- **Scope:** Documentation/governance only. Existing owner-accepted package seals/qualifications remain unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Not authorized:** application/runtime implementation, network acquisition outside existing finite approval, unapproved Actions dispatch, canonical data changes, database/schema/migration/Auth/RLS/ACL/RPC/secrets, production writes/deployment, mail send/deletion, paid services/billing, PR merge/close or branch rewrite.
+- **Acceptance:** This is a process decision, not technical acceptance. M5 remains exclusively an R10 explicit owner decision; M6 needs a separate owner start approval.
+- **Evidence:** Session 464 report; PR #30 observed head `d79ce579bff0ead40410d89149adca146bc1c472`; Actions 48504464082 at app/workflow candidate `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`.
+- **Affected records:** root manual; project-control README, current state, roadmap, acceptance gates, blockers, work register, evidence index, session log and archive.
+
