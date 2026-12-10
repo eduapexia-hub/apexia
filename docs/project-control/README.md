@@ -20,7 +20,13 @@ Do not restart from chat history or old branch names. Verify live branch/PR/head
 
 ## Current milestone truth
 
-B2G-9.3 remains open/not accepted/not sealed; B2G-8.3 separately remains open; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. The execution plan is not milestone acceptance or implementation authority. PR merges, production changes and paid resources remain approval-gated.
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 466's read-only runtime reconciliation; active mail/push schedules and stale deployed functions are explicit blockers. B2G-8.3 separately remains OPEN; B2G-8.6 remains owner-sealed with qualifications; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+
+---
+
+## Session 466 — scheduled production runtime reconciliation
+
+Four active production Cron jobs target the old deployed mail/push functions (mail v4; push v3). Twelve retained matched instant-mail and twelve push-news responses reported zero sends; current production has one profile with no alert email and zero push subscriptions. Current push unsubscribe UI does not match deployed v3; branch push source depends on a missing production rate-limit RPC/table. Mail cross-day retry and global cap remain blockers. Eight SECURITY DEFINER views in the `jobs` schema require bounded API/security review; anonymous HTTP exposure is not proven. No production mutation. B2G-9.3 remains open; see [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md).
 
 ---
 
