@@ -1,3 +1,14 @@
+## Session 455 — B2G-9.3 source lifecycle reconciliation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md`.
+- Addendum: `docs/b2g/B2G-9.3_SESSION455_SOURCE_LIFECYCLE_RECONCILIATION_2026-12-10.md`.
+- Inspected exact starting candidate `d78ebb47a910d3a0e774ef83993866e84e5240ff`: `lib/student.ts` blob `dcd464b6e90b006a7afca2126e9b28c011d94f31`; `lib/learnProgress.ts` `706ffcfba52bcc5395a917203b7ac83836156852`; `components/TestPlayer.tsx` `93aa0776b2a9a713f9df4555396d165c9b1ec71d`; `components/OnboardingWizard.tsx` `6a1b7581425e84aa8f7ad9399567b4a7b53d79f8`; `supabase/schema.sql` `2fdc4405d71883deed9e5a00f4abe2d8167258f3`; B2F schema-only reconstruction `b5cf29aae63cc21d15372d62198e318718a2d7b0`.
+- Additional findings: lesson-progress legacy backup key family; bounded writer caps vs read/display slicing; profile schema artifact mismatch and historical location columns remain unverified for deployment.
+- Source correction commit `b9243f86fd663f7d3c1e45f1ab9cc6402703d124`; guard update commit `73e49f9a8807b0e49f2f101d3c95f9864cd9666a`. Three new guard assertions; guard script NOT RUN.
+- Exact PR-head Actions run/status queries returned zero records; no workflow dispatched. No Node/TS/build/tests/browser/device/a11y/deployed DB/RLS/Auth/function/provider/mailbox tests.
+- No SQL/schema/RLS/Auth/Edge Function/secret/production/deployment/data deletion/merge/PR-close action.
+
+---
 ## Session 453 — comprehensive B2G-9.3 truthfulness remediation and lifecycle reconciliation
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-453-senior-B2G9-3-comprehensive-truthfulness-remediation-and-lifecycle-reconciliation.md`.
