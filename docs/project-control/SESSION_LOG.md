@@ -1,3 +1,16 @@
+# Senior Session 465 — manual mirror and identifier-integrity audit (2026-12-10)
+
+- Re-fetched PR #30/#31; PR #31 remained OPEN/DRAFT/UNMERGED, stacked on the observed PR #30 head. Starting branch HEAD: `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`.
+- Replaced Library `/ApexJobMasterGPT.md` v2.0 with v3.0. Full fetch-back comparison against repository-root manual blob `b2afdcf75b3af0fd6be382e27774552fd902edce`: exact match, 148 lines.
+- Corrected Session 464's reuse of D-PC-001: preserved the 2026-11-25 historical branch decision as D-PC-001; reset decision now D-PC-027. Updated the Session 464 report.
+- Audited duplicate decision/work IDs and published `IDENTIFIER_COLLISIONS.md`; preserved historical text/rows and recorded compound-reference rules.
+- Updated CURRENT_STATE, project-control README, DECISIONS, WORK_REGISTER, EVIDENCE_INDEX and archive README; added Session 465 report. One grouped docs-only commit; no app tests run because app/workflow inputs did not change.
+- No app/workflow/canonical data/DB/Auth/RLS/ACL/RPC/secrets/provider/mail/production/deployment/billing/merge/PR-close changes.
+- B2G-9.3 and B2G-8.3 remain open; M5 not accepted; M6 closed; G-11 deferred; existing qualified seals preserved.
+- Next: bounded F9.3-001…011 disposition matrix, starting with explicit mail-sending scope classification for F9.3-009.
+
+---
+
 # Senior Session 464 — control-centre reset (2026-12-10)
 
 - Owner authorized a full control-centre, operating-manual and M5/M6 roadmap reset.

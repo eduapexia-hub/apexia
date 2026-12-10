@@ -212,7 +212,7 @@
 
 # Decisions and Adjudications
 
-This file records project-control decisions. Owner approval is distinguished from senior working decisions and recommendations.
+This file records project-control decisions. Owner approval is distinguished from senior working decisions and recommendations. For historical duplicate identifiers, use the exact ID + heading + date compound reference in `IDENTIFIER_COLLISIONS.md`; do not cite a colliding ID alone.
 
 ## D-PC-001 — Development branch is the active project base
 
@@ -868,7 +868,7 @@ Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance
 
 ---
 
-## D-PC-001 — Owner-authorized control-centre and relay reset (2026-12-10)
+## D-PC-027 — Owner-authorized control-centre and relay reset (2026-12-10)
 
 - **Authority:** Project owner expressly directed a complete control-centre update, replacement of stale/confusing senior instructions, a remaining M5 submilestone plan and a proposed M6 breakdown.
 - **Decision:** Repository-root `ApexJobMasterGPT.md` v3.0 is the canonical operating manual; `M5_M6_MASTER_EXECUTION_PLAN.md` is the consolidated M5 R0–R11 and B2G-7/8/9 execution crosswalk. Apply scope lock, finding classification, frozen-baseline/delta-only revalidation, exact-SHA testing and concise relay reporting.

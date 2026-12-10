@@ -23,7 +23,7 @@ The owner directed a repository-first senior manual, a complete control-centre c
 - Added repository-root `ApexJobMasterGPT.md` v3.0: live-state bootstrap, scope lock, finding classification, frozen-baseline/delta-only review, exact-SHA validation, approval boundaries and relay rules.
 - Added `docs/project-control/M5_M6_MASTER_EXECUTION_PLAN.md`: consolidated R0–R11 plus B2G-7/8/9, F9.3-001…011 classification, 9.3→9.4→9.5→9.6 sequence, M5 R10 owner gate and proposed M6.0–6.9 stages.
 - Updated quick-start/readout records: project-control README, CURRENT_STATE, MASTER_ROADMAP, ACCEPTANCE_GATES, BLOCKERS, DECISIONS, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG and session-report index.
-- Added decision D-PC-001 for the authorized governance reset. No previous milestone acceptance or production authority was changed.
+- Added decision D-PC-027 for the authorized governance reset (the older D-PC-001 is preserved for the 2026-11-25 development-base decision). No previous milestone acceptance or production authority was changed.
 
 ## 4. Finding classification correction
 

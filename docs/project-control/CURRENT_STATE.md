@@ -1,4 +1,17 @@
-# Authoritative current state — Session 464 (10 December 2026)
+# Authoritative current state — Session 465 (10 December 2026)
+
+**Session 465 verification:** Library `/ApexJobMasterGPT.md` is v3.0 and its full fetched-back text exactly matches the repository-root manual on this branch (148 lines; repository blob `b2afdcf75b3af0fd6be382e27774552fd902edce`). The repository version remains on PR #31's draft branch; it is not yet merged into the default branch. Use the branch-specific manual link and refresh GitHub before editing.
+
+**Control branch:** PR #31 OPEN / DRAFT / UNMERGED; branch `senior/control-centre-m5-m6-reset-2026-12-10`; Session 465 started from `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`, stacked on PR #30's observed head `d79ce579bff0ead40410d89149adca146bc1c472`. Refresh the exact resulting branch HEAD after this documentation-only commit. PR #30 remains OPEN / DRAFT / UNMERGED; refresh both PRs before work.
+
+**Identifier-integrity correction:** the Session 464 reset decision is now D-PC-027; historical D-PC-001 remains the 2026-11-25 development-base decision. Additional pre-existing decision/work-register collisions are documented in `IDENTIFIER_COLLISIONS.md`; historical entries are preserved and must be referenced by exact heading/title until a cross-reference-safe remap is completed.
+
+**Milestone truth unchanged:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN / NOT SEALED; D-B2G-031/034/035 qualified seals preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No merge, production change or milestone acceptance occurred.
+
+**Next action:** refresh PR #30/#31 and complete the bounded F9.3-001…011 disposition matrix against frozen 9.3 criteria. Resolve whether mail-sending is within the frozen 9.3 product surface before implementing F9.3-009 work. Do not repeat accepted 9.0–9.2 audits or start M6.
+
+---
+
 
 **Control reset:** Repository-root `ApexJobMasterGPT.md` v3.0 is the canonical senior manual. `M5_M6_MASTER_EXECUTION_PLAN.md` is the consolidated execution WBS. The Library copy is a mirror, not the status authority. Every senior verifies live branch/PR/head and uses delta-only revalidation.
 

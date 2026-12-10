@@ -8,6 +8,11 @@
 4. **`ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `DECISIONS.md`** — gate status, blocker relevance, approvals and qualifications.
 5. **`WORK_REGISTER.csv`, `EVIDENCE_INDEX.md`, `SESSION_LOG.md`** — active tasks, evidence and chronology.
 6. **`session-reports/README.md`** — report index; read newest report and follow only direct links.
+7. **`IDENTIFIER_COLLISIONS.md`** — legacy duplicate decision/work IDs; use exact title/date until references are safely reconciled.
+
+## Publication and mirror status
+
+The v3.0 manual and reset control-centre documents are on PR #31's branch `senior/control-centre-m5-m6-reset-2026-12-10` (OPEN / DRAFT / UNMERGED), stacked on PR #30. They are **not yet present on the default branch**. The Library `/ApexJobMasterGPT.md` mirror was fetched back and exact-text matched to the branch file; this does not merge or publish the PR. Use the branch-specific file URL and verify live PR state.
 
 ## Takeover principle
 

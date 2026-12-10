@@ -1,3 +1,15 @@
+# Session 465 — manual mirror and identifier-integrity evidence
+
+| Evidence | Exact reference | What it proves / limitation |
+|---|---|---|
+| Library senior manual | `/ApexJobMasterGPT.md` v3.0; modified 2026-12-10 | Full fetched-back text exactly matches repository-root manual blob `b2afdcf75b3af0fd6be382e27774552fd902edce` (148 lines). This is a Library mirror, not evidence that PR #31 has merged. |
+| PR #31 branch | `senior/control-centre-m5-m6-reset-2026-12-10`; starting HEAD `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`; base PR #30 head `d79ce579bff0ead40410d89149adca146bc1c472` | OPEN / DRAFT / UNMERGED at start of Session 465. Refresh live PR metadata and resulting branch HEAD before further edits. |
+| Decision identifier correction | `DECISIONS.md#D-PC-027` | Session 464 reset decision now has a unique ID; historical 2026-11-25 D-PC-001 remains unchanged. |
+| Legacy identifier audit | `IDENTIFIER_COLLISIONS.md` | Lists remaining duplicated historical decision/work IDs and the compound-reference rule; no historical entries deleted or silently renumbered. |
+| Session 465 | `session-reports/SESSION-2026-12-10-465-senior-control-centre-mirror-and-identifier-audit.md` | Scope, verification, limitations, protected milestones and next action. |
+
+---
+
 # Session 464 — control-reset evidence anchors
 
 | Evidence | Exact reference | What it proves / limitation |
