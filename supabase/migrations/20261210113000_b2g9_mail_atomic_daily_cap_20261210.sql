@@ -100,6 +100,18 @@ BEGIN
 END;
 $function$;
 
+-- mail_log is server-only: RLS has no client policies, but TRUNCATE is
+-- not governed by RLS, so remove unnecessary client table privileges explicitly.
+REVOKE ALL ON TABLE public.mail_log
+  FROM PUBLIC, anon, authenticated;
+
+-- Keep the historical count helper available to the Edge Function's service role,
+-- but do not expose aggregate delivery counts to browser/API client roles.
+REVOKE ALL ON FUNCTION public.mail_sent_today()
+  FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.mail_sent_today()
+  TO service_role;
+
 REVOKE ALL ON FUNCTION public.reserve_mail_daily_slot(uuid, integer)
   FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.reserve_mail_daily_slot(uuid, integer)
