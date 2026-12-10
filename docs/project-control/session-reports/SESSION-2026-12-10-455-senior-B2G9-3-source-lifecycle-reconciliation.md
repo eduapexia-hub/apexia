@@ -6,6 +6,7 @@
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g92-truthfulness-audit-2026-12-10`  
 **Starting PR head:** `d78ebb47a910d3a0e774ef83993866e84e5240ff`  
+**Final verified PR head before this report-finalization commit:** `7166f49db4d4a1197a6cc459b633901b61ad87dc`  
 **PR #30:** OPEN / DRAFT / UNMERGED  
 **Status:** IN PROGRESS / NOT ACCEPTED / NOT SEALED
 
