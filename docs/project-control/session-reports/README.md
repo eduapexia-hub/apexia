@@ -1,3 +1,11 @@
+## New report — 2026-12-10 (Session 466)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md](SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md) | Senior — B2G-9.3 production runtime, mail/push schedules and lifecycle reconciliation | Confirms four active production Cron jobs target mail/push Edge Functions (mail v4, push v3). Twelve retained matched instant-mail and twelve push-news responses report zero sends; current profile/subscription counts are one/no alert email and zero subscriptions. Documents push unsubscribe/RPC mismatch, cross-day mail cap defect, broad ACL/SECURITY DEFINER review, and open manual/data-rights gates. No production mutation; 9.3 remains open. |
+
+---
+
 ## New report — 2026-12-10 (Session 465)
 
 | Report | Agent / task | Summary |
