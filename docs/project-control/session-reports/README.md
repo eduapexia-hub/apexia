@@ -1,3 +1,9 @@
+## New report — 2026-12-10 (Session 461)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md](SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md) | Sole Senior — B2G-9.3 fail-closed mail-cap validation and focused CI | Fixes malformed/null daily mail-count fail-open path; validates non-negative safe integer; adds invalid-state/count tests and a focused Deno 2 PR workflow. Exact Actions/test execution pending; cap concurrency, stale pending, retention/data-rights and deployed/manual gates remain open. B2G-9.3 not sealed. |
+
 ## New report — 2026-12-10 (Session 459)
 
 | Report | Agent / task | Summary |
