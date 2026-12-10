@@ -1,4 +1,17 @@
-# Acceptance authority and 9.3 scope freeze — Session 467 (historical chronology retained)
+# Acceptance authority — Session 468 delta (10 December 2026)
+
+## Current F9.3 updates
+
+| Finding | Session 468 evidence | Disposition |
+|---|---|---|
+| F9.3-007a — untrusted mail HTML and source links | Confirmed source interpolation defect in instant/digest mail paths. PR #33 adds HTML escaping, HTTPS-only URL parser with credential/control/non-standard-port rejection and Live Board fallback, subject sanitisation and four Deno tests. Actions 48561695321 SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`; 32 mail tests passed. | SOURCE CANDIDATE FIXED / EXACT-HEAD CI PASS; PR OPEN/DRAFT/UNMERGED; NOT DEPLOYED. Guard is not an official-domain allowlist. |
+| F9.3-007 — jobs API/security | Eight SECURITY DEFINER jobs views and seven flagged functions remain. `jobs` schema USAGE/SELECT grants exist for anon/authenticated; `pgrst.db_schemas` returned NULL, so PostgREST exposure is unverified. | PARTIAL / API-SCHEMA AND HOSTILE-PATH REVIEW OPEN; no exploit demonstrated. |
+| F9.3-010 — production migration baseline | Empty migration API result; `supabase_migrations.schema_migrations` absent. The 28-Nov schema-only snapshot is not a historical chain. Bounded three-table mail/push comparison matches columns/constraints/indexes but is not a full baseline. | OPEN / AUTHORITATIVE FULL BASELINE AND CLEAN-DB VALIDATION REQUIRED BEFORE DDL. |
+
+All other F9.3-001…011 dispositions from the Session 467 matrix remain in force unless explicitly updated above. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED.
+
+---
+## Historical acceptance checkpoint — Session 467 (10 December 2026)
 
 ## Gate governance (effective immediately)
 

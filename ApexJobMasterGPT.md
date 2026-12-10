@@ -140,7 +140,16 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - PR #30 observed OPEN / DRAFT / UNMERGED at head `d79ce579bff0ead40410d89149adca146bc1c472`, branch `senior/b2g92-truthfulness-audit-2026-12-10`; parent is `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`. Re-fetch before acting.
 - Latest tested app/workflow candidate: `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions run `48504464082` SUCCESS. Later PR #30 commits to observed head were recorded as docs-only; do not say CI ran on a different SHA.
 - B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Production mail-lifeline remained v4 in last read-only inspection. B2G-8.3 separately OPEN. Qualified seals D-B2G-031/034/035 remain unchanged. B2-F G-11 deferred; M5 not accepted; M6 closed.
-- **First next action:** consolidate F9.3-001…011 into one disposition matrix against frozen 9.3 scope. Then fix only confirmed in-scope defects and complete specific QA. Do not restart 9.0–9.2 or unrelated source/semantics work absent a trigger.
+- **Session 467 first next action (completed):** consolidate F9.3-001…011 into one disposition matrix against frozen 9.3 scope, then fix confirmed defects and complete specific QA. The Session 468 continuation checkpoint below supersedes this action.
+
+### Session 468 continuation checkpoint — 10 December 2026
+
+- PR #33 is OPEN / DRAFT / UNMERGED on `senior/b2g93-mail-content-safety-2026-12-10`, child of PR #32 at base SHA `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. Tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; Actions 48561695321 SUCCESS (mail-lifecycle and web-regression). Cloudflare check is PR preview only.
+- F9.3-007a: untrusted mail content interpolation/URL defect corrected in PR #33 candidate with HTML escaping, strict HTTPS scheme/credential/control/port validation, Live Board fallback, subject sanitisation and four focused Deno tests. No production deploy.
+- F9.3-010: production migration listing and schema_migrations registry absent. Eleven migration archive entries belong to validation project; 28-Nov schema-only snapshot is not historical chain and must not be replayed. Bounded mail/push table snapshot comparison is complete; full 9.3 baseline delta remains.
+- Production mail v4/push v3 active; proposed mail attempt column/RPC and push rate-limit table/RPC absent; registry tables RLS/no policies with broad anon/auth grants; eight SECURITY DEFINER jobs views and seven flagged functions; PostgREST jobs-schema exposure remains unknown. No exploit proven.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production DDL/deployment/provider send/merge/close occurred.
+- **First next action:** continue read-only F9.3-010 catalog-versus-28-Nov-snapshot delta for all 9.3-touched tables, constraints, indexes, triggers, functions, views, policies and grants. Stop before DDL until an authoritative production-specific migration plan, backup/restore/rollback proof and specific owner approval exist. Complete remaining manual, deployed, data-rights and independent-review gates before owner acceptance.
 
 ## 13. End-of-session rule
 

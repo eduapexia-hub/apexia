@@ -1,8 +1,18 @@
+## Session 468 addendum — F9.3-007a and migration-baseline evidence
+
+- **F9.3-007a — untrusted mail content / safe links:** confirmed raw feed/profile-derived values were interpolated into generated email HTML. PR #33 source-only candidate escapes titles, item types, deadlines, digest titles/dates/profile names, validates HTTPS source URLs, rejects URL credentials/control characters/non-standard ports, falls back to Live Board and sanitises subject headers. Four new Deno tests pass within Actions 48561695321 at exact SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; total mail tests 32/32. Draft PR only; not merged/deployed. URL validation does not impose an official-government-domain allowlist.
+- **F9.3-010 — migration baseline:** production migration API is empty and `supabase_migrations.schema_migrations` is absent. The repository recovery README says the eleven-entry ledger is from the isolated validation project; the 28-Nov schema-only reconstruction is a snapshot, not historical migration history, and must not be replayed. A limited live-vs-snapshot comparison matched current columns/constraints/indexes on mail_log, push_subscriptions and push_log, but does not establish a full production baseline. No DDL.
+- **F9.3-011 — registry ACL evidence refinement:** live catalog shows RLS enabled with no policies and broad anon/auth table privileges including SELECT/INSERT/UPDATE/DELETE/TRUNCATE/REFERENCES/TRIGGER across mail_log, push_subscriptions and push_log. Candidate revocations on PR #32 are unapplied. Do not claim RLS protects TRUNCATE or imply an HTTP path was demonstrated.
+- **Jobs API bounded risk:** eight SECURITY DEFINER views include fields such as authority contact/notes and source/watch parser/TLS/deep-link metadata; anon/auth roles have jobs schema USAGE and view SELECT. `pgrst.db_schemas` is NULL; actual PostgREST exposure remains unverified. Seven SECURITY DEFINER functions remain flagged. No exploit demonstrated; API-schema/hostile-path review remains.
+- **Automated evidence:** Actions 48561695321 SUCCESS at exact candidate SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; mail-lifecycle and web-regression passed; Cloudflare Pages preview succeeded (not production).
+- **Non-actions:** no production migration/SQL/ACL/RLS/function/Cron/deployment/provider send/data deletion/secrets/billing; no PR merge/close/retarget/force-push; no manual browser/device/AT or mailbox test.
+
+---
 # Blocker classification and action boundaries — Session 467 (historical chronology retained)
 
 Do not treat every open item as a blocker for every milestone. Record the exact action blocked and the frozen criterion failed. Older P0/P1 labels are provisional until impact, reachability and active-scope mapping are revalidated.
 
-### Active B2G-9.3 items — Session 467 current disposition
+### Active B2G-9.3 items — Session 467 historical snapshot (superseded where Session 468 addendum applies)
 
 - **F9.3-003 — push unsubscribe/rate-limit:** PR #32 contains endpoint/key-matched source unsubscribe and a separate hashed-bucket rate-limit RPC/table candidate; push type-check/Deno tests pass exact-head CI. Production v3 still lacks unsubscribe and the new table/RPC. Candidate SQL is unapplied/not CLI or clean-DB validated. Push delivery remains disabled; retention, account ownership and account-wide cleanup remain owner-decision gaps. Do not deploy unchanged.
 - **F9.3-004 — data rights/fulfilment:** owner and associate inbox monitoring is already confirmed. Mailbox delivery/access test, case register, identity verification, response target/escalation and complete export/delete fulfilment remain unverified. Do not ask owner to reconfirm or publish an untested SLA.

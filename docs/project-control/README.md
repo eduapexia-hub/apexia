@@ -1,3 +1,10 @@
+## Session 468 — mail content safety and production migration-baseline delta
+
+PR #33 is a new OPEN/DRAFT/UNMERGED child of PR #32. It fixes a confirmed untrusted email-content/safe-link defect in the mail-lifeline source candidate. Exact-head Actions [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`, including 32 mail Deno tests, four push validation tests, TypeScript/build and B2G-8.3–8.6 regression. Cloudflare Pages result is a PR preview, not production.
+
+Read-only Supabase evidence: production migration ledger/list absent; 11-entry archive is validation-project history; 28-Nov schema-only snapshot is not a production migration chain. The bounded mail/push table shape matches that snapshot, but broad anon/auth grants remain. B2G-9.3 remains open; see [Session 468 report](session-reports/SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md).
+
+---
 ## Session 467 — source remediation and exact-head validation
 
 PR #32 (OPEN/DRAFT/UNMERGED) now includes alert-disclosure correction, mail retry/quota reservation candidate, push unsubscribe/rate-limit candidate, targeted mail/push registry ACL revocations and mail/push CI coverage. Exact-head Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed all steps on `2032052718d0a5e3503beadf8e74b1b731bf36d0`. The two SQL files are hand-authored, unapplied candidates—not CLI-generated or clean-Postgres/concurrency tested. Production services are unchanged and lack their dependencies. B2G-9.3 remains open; see [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).

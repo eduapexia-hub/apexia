@@ -1,4 +1,27 @@
-# Authoritative current state — Session 467 (10 December 2026)
+# Authoritative current state — Session 468 (10 December 2026)
+
+## Session 468 — current verified checkpoint
+
+**Live PR stack:** PR #30 OPEN/DRAFT/UNMERGED; PR #31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED; PR #33 OPEN/DRAFT/UNMERGED as a child of PR #32. PR #33 branch `senior/b2g93-mail-content-safety-2026-12-10`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`. No PR merged or closed.
+
+**Exact-candidate CI:** [Actions 48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at source/workflow SHA `18d8f4342b259476c8e57f8828ea866f53680e74`. Mail-lifecycle and web-regression passed; 32 mail Deno tests and four push validation tests passed; repository guard, mail/push type checks, TypeScript, production build and B2G-8.3/8.4/8.5/8.6 regression passed. Cloudflare Pages PR preview passed; preview only, not production.
+
+**New F9.3 source delta:** F9.3-007a untrusted mail-content interpolation/safe-link defect is addressed in PR #33 source candidate. HTML escaping covers instant title/item type/deadline and digest titles/dates/profile-name; feed source URLs must be absolute HTTPS without credentials, control characters or non-standard ports or they fall back to Live Board; subjects are sanitised. Four focused Deno tests pass. URL guard is not an official-domain allowlist. Source is not merged or deployed.
+
+**Read-only production baseline:** Supabase project ACTIVE_HEALTHY; mail-lifeline ACTIVE v4 and push-lifeline ACTIVE v3. Migration list remains empty; `supabase_migrations.schema_migrations` absent. Production lacks `mail_log.last_attempt_at`, `reserve_mail_daily_slot`, `push_rate_limits` and `consume_push_rate_limit`. Current `mail_log`, `push_subscriptions` and `push_log` columns, constraints and indexes match the 28-Nov schema-only snapshot in a bounded comparison; this does not recover full migration history. Their RLS is enabled with zero policies and anon/authenticated have broad DML/TRUNCATE/REFERENCES/TRIGGER table privileges. `mail_sent_today()` and `push_sub_count()` remain client-executable SECURITY DEFINER aggregates. Eight SECURITY DEFINER jobs views and seven flagged functions remain; database grants exist but PostgREST reachability is unverified (`pgrst.db_schemas` NULL). No exploit demonstrated.
+
+**Migration provenance:** `supabase/migrations/README-B2F-RECOVERY.md` records eleven migrations recovered from the isolated validation project. The 28-Nov schema-only snapshot is not historical migration history and must not be replayed against production. PR #32's 10-Dec mail/push SQL are unvalidated production candidates. No production SQL/migration/ACL/function/deployment action occurred.
+
+**Remaining 9.3 gates:** F9.3-001 historical/provider/backup/external location scope; F9.3-002 actual owner-route/write tests; F9.3-003 production unsubscribe/rate-limit/retention/account-link/cleanup; F9.3-004 mailbox and secure data-rights fulfilment; F9.3-006 responsive/accessibility/keyboard/screen-reader/contrast/200% zoom/no-JS/Android checks; F9.3-007 API-schema/hostile-path and deployed security; F9.3-008 deployed mail v4/provider tests; F9.3-009 clean-DB/real concurrency and approved rollout; F9.3-010 authoritative full baseline; F9.3-011 full least-privilege/API review; independent review and explicit owner acceptance.
+
+**Other milestone truth:** B2G-8.3 OPEN / NOT SEALED; B2G-8.6 owner-sealed with qualifications under D-B2G-030; D-B2G-031/034/035 seals preserved; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-9.4 NOT STARTED; do not start before explicit 9.3 owner acceptance.
+
+**Next action:** continue read-only F9.3-010 current-catalog versus 28-Nov snapshot delta for all 9.3-touched tables, constraints, indexes, triggers, functions, views, policies and grants. Do not apply DDL or production changes before an authoritative production-specific migration plan, backup/restore/rollback evidence and specific owner approval.
+
+Full detail: [Session 468 report](session-reports/SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md).
+
+---
+## Historical checkpoint — Session 467 (10 December 2026)
 
 ## Session 467 — current verified checkpoint
 

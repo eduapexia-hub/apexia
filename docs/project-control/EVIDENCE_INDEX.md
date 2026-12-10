@@ -1,3 +1,19 @@
+# Session 468 — exact-candidate mail content safety and migration-baseline evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #33 OPEN/DRAFT/UNMERGED on `senior/b2g93-mail-content-safety-2026-12-10`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` | #30 → #31 → #32 → #33 preserved; no merge or branch rewrite. |
+| Source delta | `mail-content.ts`, `mail-content.test.ts`, `mail-lifeline/index.ts`, `b2g93-mail-lifecycle.yml` | Contextual HTML escaping, HTTPS scheme/credential/control/port guard, Live Board fallback and subject sanitisation; no official-domain allowlist. |
+| Exact-head Actions | [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74` | Mail lifecycle 32/32 Deno tests, push validation 4/4, repository guard, Edge Function type checks, TypeScript/build and B2G-8.3–8.6 regression all passed. |
+| Cloudflare | PR preview check SUCCESS for `18d8f43` | Preview only; not production deployment. |
+| Production migration ledger | list migrations empty; `supabase_migrations.schema_migrations` absent | No authoritative live migration history. |
+| Validation archive provenance | `supabase/migrations/README-B2F-RECOVERY.md`; 11/28 snapshot `20261128183255_b2f_schema_only_reconstruction_20261128.sql` | Eleven ledger entries came from validation project; snapshot is not a production migration chain and must not be replayed. |
+| Bounded table baseline | Current production columns/constraints/indexes for mail_log, push_subscriptions and push_log match 11/28 snapshot/step DDL | Limited three-table comparison only; does not certify entire schema or migration history. |
+| Live grants/RLS | Three registry tables RLS enabled/zero policies; anon/auth have broad DML/TRUNCATE/REFERENCES/TRIGGER privileges | Catalog privileges only; no HTTP exploit demonstrated. Candidate revocations remain unapplied. |
+| Jobs views/functions | 8 SECURITY DEFINER views, 7 flagged functions; jobs USAGE/SELECT grants; PostgREST schema exposure unknown | Bounded risk requiring API-schema/hostile-path review; no exploit demonstrated. |
+| Milestone disposition | B2G-9.3 IN PROGRESS / NOT SEALED; B2G-9.4 NOT STARTED | Owner/manual/deployed/independent review gates remain open. |
+
+---
 # Session 467 — exact-head CI, mail quota, push lifecycle and production metadata
 
 | Evidence | Exact result | What it proves / limitation |

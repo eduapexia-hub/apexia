@@ -1,3 +1,10 @@
+## New report — 2026-12-10 (Session 468)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md](SESSION-2026-12-10-468-senior-B2G9-3-mail-content-safety-and-migration-baseline.md) | Senior — B2G-9.3 F9.3-007a mail content safety and F9.3-010 production baseline | PR #33 source correction for untrusted email HTML/HTTPS links; exact-head Actions 48561695321 SUCCESS at 18d8f43 (32 mail tests, four push tests, TS/build/B2G-8.3–8.6); Cloudflare PR preview only. Read-only catalog delta confirms empty production migration ledger and broad registry-table grants; validation archive/snapshot is not a production migration chain. 9.3 remains not sealed. |
+
+---
 ## New report — 2026-12-10 (Session 467)
 
 | Report | Agent / task | Summary |

@@ -5,6 +5,15 @@
 
 This plan consolidates the legacy M5 R0–R11 roadmap, B2G-7/8/9 blueprints, current owner decisions and the Session 463 checkpoint. Historical plans remain preserved as evidence/criteria. Their old branch names and old status snapshots are not live status.
 
+## Session 468 addendum — 9.3 source and migration-baseline delta (10 December 2026)
+
+- F9.3-007a mail content safety: PR #33 adds contextual HTML escaping, HTTPS source-link scheme guard with Live Board fallback, subject sanitisation and four Deno tests. Actions 48561695321 SUCCESS at exact source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; source candidate only, not merged/deployed.
+- F9.3-010 baseline: production migration registry/list remains absent. Eleven archived migration records belong to the isolated validation project; the 28-Nov schema-only production snapshot is not historical migration history and must not be replayed. Only the mail_log/push_subscriptions/push_log table delta has been compared to live catalog so far.
+- F9.3-011 security boundary: RLS/no-policy and broad anon/auth registry-table grants confirmed read-only. Eight SECURITY DEFINER jobs views/seven flagged functions remain; jobs schema grants are present but PostgREST reachability is unverified. No exploit demonstrated.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Continue bounded read-only baseline delta, then complete manual/deployed/operational and independent-review gates. Do not start 9.4 before explicit owner acceptance.
+
+---
+
 ## 1. Status truth
 
 | Area | Current recorded position | Rule |

@@ -1,3 +1,14 @@
+# Senior Session 468 — B2G-9.3 mail content safety and migration-baseline delta (10 December 2026)
+
+- Re-read canonical v3.0 manual, Session 467 state and current PR #32; created child draft PR #33 from exact PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. PR #33 OPEN/DRAFT/UNMERGED at tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; stack #30 → #31 → #32 → #33 preserved.
+- F9.3-007a: corrected untrusted feed/profile interpolation in generated mail HTML with contextual escaping, HTTPS scheme/credential/control validation, Live Board fallback and subject sanitisation; added four Deno tests and registered them in the mail lifecycle workflow. URL guard is not an official-domain allowlist.
+- Exact-head Actions [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`: mail-lifecycle and web-regression passed; mail Deno 32/32, push validation 4/4, repository guard, mail/push type checks, TypeScript/build and B2G-8.3–8.6 regression passed. Cloudflare Pages preview passed; not production.
+- F9.3-010 read-only delta: production migration list empty and `supabase_migrations.schema_migrations` absent. `mail_log`, `push_subscriptions` and `push_log` current columns/constraints/indexes match the 28-Nov schema-only snapshot in a bounded comparison; proposed column/RPC/table absent. Recovery README says the 11-entry archive is validation-project history and the snapshot is not a production migration chain.
+- Production registry tables have RLS enabled with zero policies and broad anon/auth privileges including table DML, TRUNCATE, REFERENCES and TRIGGER. `mail_sent_today` and `push_sub_count` remain SECURITY DEFINER aggregates with client EXECUTE. Eight SECURITY DEFINER jobs views/seven flagged functions remain; `jobs` schema reachability through PostgREST is unverified (`pgrst.db_schemas` NULL); no exploit demonstrated.
+- No production DB/DDL/RPC/ACL/RLS/Auth/function/Cron/deploy/provider/send/delete/secrets/billing action; no merge/close/retarget/force-push; no manual browser/device/AT or data-rights mailbox test.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED; B2G-8.3 OPEN; B2G-8.6 qualified owner-sealed. See Session 468 report.
+
+---
 # Senior Session 467 — B2G-9.3 source remediation and exact-head validation (10 December 2026)
 
 - Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32; latest documentation-only descendants follow the last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`.
