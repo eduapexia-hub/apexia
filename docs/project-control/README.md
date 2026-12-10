@@ -1,3 +1,9 @@
+## Session 462 — expanded automated validation passed
+
+Actions [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) SUCCESS at exact source/workflow SHA `aead21f`: Node truthfulness guard 61 assertions; Deno mail lifecycle/fake-client 16/16; npm ci, TypeScript and production build/static export (1,300 pages); B2G-8.3/8.4/8.5/8.6 regression suites all passed. Remaining blockers are deployed Supabase/provider/security, global cap concurrency, stale pending/reconciliation, retention/data-rights/export-delete and real browser/device/assistive-tech. B2G-9.3 remains open/not sealed.
+
+---
+
 ## Session 462 final-head CI confirmation
 
 The exact final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` passed focused Node + Deno CI (run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846)). Post-source commits were documentation/report-only. B2G-9.3 remains open: full build, deployed Supabase/provider, global cap, pending recovery, retention, data-rights/export-delete and manual/device/a11y gates remain.
