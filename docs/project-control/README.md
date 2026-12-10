@@ -1,6 +1,8 @@
 ## Session 463 — exact-head CI pass; production mail blockers remain
 
-PR #30 current audited HEAD `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5` remains OPEN/DRAFT/UNMERGED. Exact current-head Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regression suites. Read-only production inspection confirms mail-lifeline v4 is old, mail_log RLS/no policies and broad anon/auth grants, public SECURITY DEFINER mail_sent_today, empty migration listing and inactive validation project. New P1 F9.3-009: prior-day failed retry retains old created_at and is omitted from subsequent current-day quota counts. No production mutation; B2G-9.3 remains open.
+PR #30 remains OPEN/DRAFT/UNMERGED. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regression suites. Read-only production inspection confirms mail-lifeline v4 is old, mail_log RLS/no policies and broad anon/auth grants, public SECURITY DEFINER mail_sent_today, empty migration listing and inactive validation project. New P1 F9.3-009: prior-day failed retry retains old created_at and is omitted from subsequent current-day quota counts. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head full CI run 48504464082 passed on that SHA. Session 463 project-control/report updates were committed afterward as documentation-only changes (first docs commit `d7dade52eaa6d581947eb813073c1360d11818ec`); no application-source changes followed the tested candidate. Fetch the live PR head before any further commit.
+
+No production mutation; B2G-9.3 remains open.
 
 ---
 
