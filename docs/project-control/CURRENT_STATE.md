@@ -1,6 +1,23 @@
-# Authoritative current state — Session 466 (10 December 2026)
+# Authoritative current state — Session 467 (10 December 2026)
 
-## Session 466 — current verified checkpoint (10 December 2026)
+## Session 467 — current verified checkpoint
+
+Live PR stack: PR #30 OPEN/DRAFT/UNMERGED at d79ce579bff0ead40410d89149adca146bc1c472; PR #31 OPEN/DRAFT/UNMERGED at b4f50c6ab5716a1365645298347e6cc46e63145b; PR #32 OPEN/DRAFT/UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10. Source commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c; guard-fix commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5. Refresh PR #32 HEAD before the next write. No PR is merged or closed.
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 467 corrected disabled/inactive alert-delivery claims and unsupported Never miss / unconditional browser-removal wording across five app-facing surfaces, onboarding metadata and the source guard. Initial run 48543867615 failed at one over-specific assertion; web-regression passed. The guard wording was corrected and follow-up run 48544455783 was IN_PROGRESS at checkpoint. No CI pass is claimed.
+
+Production refresh is read-only: project ACTIVE_HEALTHY, mail-lifeline ACTIVE v4, push-lifeline ACTIVE v3; migration listing empty. Security advisor reports eight SECURITY DEFINER jobs views, seven anon and seven authenticated function warnings, and 20 RLS-enabled/no-policy tables. Anon/auth have jobs schema USAGE and SELECT on all eight views. PostgREST exposure remains unverified because pgrst.db_schemas returned NULL; no HTTP exploit demonstrated.
+
+Remaining 9.3 gates: F9.3-003 deployed unsubscribe/rate-limit mismatch; F9.3-004 data-rights fulfilment; F9.3-006 manual responsive/accessibility/device tests; F9.3-007 API/hostile-path security review; F9.3-008 deployed mail v4 mismatch; F9.3-009 retry undercount and non-atomic cap; F9.3-010 migration baseline; F9.3-011 least-privilege/API review; manual owner-path checks, independent review and explicit owner acceptance. The copy fix does not close these.
+
+Other milestone truth: B2G-8.3 separately OPEN / NOT SEALED; B2G-8.6 owner-sealed with qualifications under D-B2G-030; D-B2G-031/034/035 seals preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-9.4 has not started and must wait for 9.3 owner acceptance.
+
+Full detail: [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
+
+---
+
+## Historical checkpoint — Session 466 (10 December 2026)
+
 
 **Live PR stack:** PR #30 remains OPEN / DRAFT / UNMERGED on `senior/b2g92-truthfulness-audit-2026-12-10`; PR #31 remains OPEN / DRAFT / UNMERGED on `senior/control-centre-m5-m6-reset-2026-12-10`, correctly stacked on PR #30. Session 466 report and control updates are documentation-only commits on PR #31; application/workflow source is unchanged. Re-fetch live PR metadata before the next write.
 

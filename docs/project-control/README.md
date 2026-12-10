@@ -1,3 +1,9 @@
+## Session 467 — alert runtime disclosure correction
+
+PR #32 corrects alert-related UI and privacy copy to reflect active scheduled processing without promising individual delivery. Browser removal is described as a server-confirmed request. The initial exact-PR workflow failed one over-specific guard assertion; the guard was corrected and follow-up run 48544455783 was in progress at the checkpoint. Production services remain unchanged. B2G-9.3 remains open; see [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
+
+---
+
 # Project control centre — start here
 
 ## Canonical senior-developer entry points
@@ -20,7 +26,7 @@ Do not restart from chat history or old branch names. Verify live branch/PR/head
 
 ## Current milestone truth
 
-B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 466's read-only runtime reconciliation; active mail/push schedules and stale deployed functions are explicit blockers. B2G-8.3 separately remains OPEN; B2G-8.6 remains owner-sealed with qualifications; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 467's source-disclosure correction and read-only production refresh. PR #32 corrects alert disclosures, but deployed push/mail lifecycle, quota, security, manual accessibility and data-rights gates remain open. B2G-8.3 separately remains OPEN; B2G-8.6 remains owner-sealed with qualifications; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
 
 ---
 

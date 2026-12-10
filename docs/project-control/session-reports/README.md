@@ -1,3 +1,11 @@
+## New report — 2026-12-10 (Session 467)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md](SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md) | Senior — B2G-9.3 scheduled-alert truthfulness correction | Corrects disabled/inactive alert claims despite scheduled production mail/push; removes Never miss and unconditional browser-removal promises; extends source guard. PR #32 draft stacked on PR #31. Initial CI failed one guard phrase check; follow-up pending. 9.3 remains open. |
+
+---
+
 ## New report — 2026-12-10 (Session 466)
 
 | Report | Agent / task | Summary |

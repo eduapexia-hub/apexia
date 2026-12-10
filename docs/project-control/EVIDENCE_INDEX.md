@@ -1,4 +1,21 @@
-# Session 466 — production runtime, scheduled delivery and security evidence
+# Session 467 — alert disclosure correction and refreshed production metadata
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #30 OPEN/DRAFT at d79ce579bff0ead40410d89149adca146bc1c472; PR #31 OPEN/DRAFT at b4f50c6ab5716a1365645298347e6cc46e63145b; PR #32 OPEN/DRAFT on new branch | PR #32 is stacked on PR #31; no merge or branch rewrite. |
+| Source correction | Commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c; seven intended source paths | Five UI surfaces, onboarding metadata and truthfulness guard changed; source-only. |
+| Guard fix | Commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5 | Relaxes one over-specific phrase assertion; no application behavior change. |
+| Exact-PR Actions | Run 48543867615 FAILED in Node truthfulness guard; web-regression passed. Follow-up 48544455783 IN_PROGRESS at record time. | Do not claim CI passed until follow-up completes on exact source SHA. |
+| Production functions | mail-lifeline ACTIVE v4; push-lifeline ACTIVE v3 | Read-only metadata; functions unchanged. |
+| Migration listing | Empty | No production migration applied; missing ledger remains a DDL prerequisite. |
+| Security advisor | Eight SECURITY DEFINER jobs views; seven anon and seven authenticated function warnings; 20 RLS-enabled/no-policy tables | Advisor evidence is a review input, not proof of exploit. |
+| jobs role access | anon/auth have schema USAGE and SELECT on all eight jobs views; pgrst.db_schemas returned NULL | PostgREST exposed-schema reachability unverified; no HTTP exploit demonstrated. |
+| Source static review | 13 targeted source-copy invariants checked | Static review only, not Node guard/full CI. |
+
+---
+
+## Historical evidence baseline — Session 466
+
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|

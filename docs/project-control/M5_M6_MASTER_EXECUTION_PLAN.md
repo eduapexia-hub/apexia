@@ -175,6 +175,14 @@ Before M5 acceptance, complete or explicitly qualify whatever is needed to claim
 6. Crosswalk existing R1–R8 artifacts; close B2G-7 and B2G-8.3 residuals without reopening accepted predecessor work.
 7. Do not start M6 or alter production.
 
+## Session 467 addendum — alert runtime disclosure correction (10 December 2026)
+
+Session 467 corrected F9.3-005 user-facing alert disclosures on PR #32. Application copy acknowledges active scheduled processing while stating that individual delivery is not verified or guaranteed. The Never miss and unconditional browser-removal promises were removed. This is a UI-copy and Node source-guard change only; deployed runtime is unchanged.
+
+Initial exact-PR run 48543867615 failed in the source guard on one over-specific phrase expectation; the web-regression job passed including TypeScript, production build and B2G-8.3–8.6 suites. The assertion was corrected in commit bd91d8c; follow-up 48544455783 was running at report time. No pass is claimed pending completion.
+
+F9.3-003/004/006/007/008/009/010/011 remain open, as do independent review and explicit owner acceptance. B2G-9.4 is NOT STARTED and must wait for 9.3 acceptance.
+
 ## 9. Update rules
 
 A milestone changes only when its frozen criteria and owner gates are met. Qualified seal preserves non-passes; deferred is not complete; blocked names the exact action it blocks; not run is never pass. Any scope, denominator, exception or acceptance change requires a decision record before execution.

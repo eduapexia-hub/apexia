@@ -1,3 +1,14 @@
+# Senior Session 467 — B2G-9.3 scheduled-alert truthfulness remediation (10 December 2026)
+
+- Re-read Library ApexjobmasterGPT.md v3.0; followed Session 466 and verified live PR #30/#31 heads before writing.
+- Created PR #32 as a separate draft stacked on PR #31. Source commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c corrects alert disclosures and extends the truthfulness guard; guard wording fix commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5.
+- Initial Actions 48543867615 failed in one Node truthfulness assertion because of an overly exact phrase; web-regression passed including TypeScript/build/B2G-8.3–8.6. Follow-up run 48544455783 was IN_PROGRESS at report time; no exact-PR CI pass claimed.
+- Read-only Supabase refresh: project ACTIVE_HEALTHY, mail-lifeline v4/push-lifeline v3 ACTIVE, migration listing empty. Security advisor and jobs schema role grants recorded; PostgREST exposure remains unverified.
+- No mail/push send, production function deployment, Cron change, DB/schema/migration/RPC/grant/policy/RLS/Auth write, secret access, recipient-row inspection, deletion, paid resource, merge, PR close, force push or branch rewrite.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-003/004/006/007/008/009/010/011, independent review and owner acceptance remain open. B2G-9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred.
+
+---
+
 # Senior Session 466 — B2G-9.3 production runtime and scheduled-lifecycle reconciliation (2026-12-10)
 
 - Re-read Library `/ApexjobmasterGPT.md` v3.0 and the canonical repository control-centre/acceptance records; resumed from PR #30 HEAD `d79ce579bff0ead40410d89149adca146bc1c472` and PR #31 HEAD `05a54c3e1596042d1f3324fe18e61609b2b46a95`. Both remain OPEN/DRAFT/UNMERGED.
