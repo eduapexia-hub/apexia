@@ -74,3 +74,8 @@ No production mutation occurred.
 ## Session 461 verification addendum — push-trigger follow-up
 
 Added a push trigger restricted to the active PR branch and the same mail-lifecycle paths, so the focused test workflow can run on branch updates as well as PR synchronization and manual dispatch. Workflow update commit: `eb30c5f309142b403598abfa9ca569bb23587935`. Exact push and pull_request run queries for this SHA still return zero; commit status remains pending with zero status records. Therefore the workflow is committed but execution is NOT VERIFIED. Do not interpret an empty run list as a pass or a failure. PR #30 remains OPEN/DRAFT/UNMERGED. Later control-document commits are documentation-only.
+
+
+## Session 461 exact CI result — PASS
+
+GitHub Actions run **48499107776** completed with conclusion **SUCCESS** on exact PR head `acdd1501f239435e774f5bb074c5f6f3ad11ebca`. The Deno 2 setup, exact candidate checkout and `deno test supabase/functions/mail-lifeline/lifecycle.test.ts` step all completed successfully. Run: https://github.com/eduapexia-hub/apexia/actions/runs/48499107776. This proves the focused pure lifecycle helper tests only; it does not validate the Supabase query adapter, live function, provider delivery, global cap concurrency, retention, deployed ACL/RLS or broader B2G-9.3 gates. The final branch may have later documentation-only commits; the tested source SHA is recorded explicitly.
