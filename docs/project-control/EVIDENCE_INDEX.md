@@ -1,3 +1,13 @@
+## Session 462 full automated validation evidence
+
+- Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) SUCCESS at exact source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`.
+- Mail job: Node truthfulness guard 61 assertions PASS; Deno lifecycle/mail-log fake-client 16/16 PASS.
+- Web job: npm ci + `npx tsc --noEmit` + `npm run build` PASS; Next compile 26.9s; 1,300/1,300 static pages, 2/2 export; repository snapshot, numeric/perf, R18, gallery exclusion and editable reasoning export checks PASS.
+- Adjacent suites: B2G-8.3 service worker 6/6; B2G-8.4 network UX 28/28, admin editors 16/16; B2G-8.5 installability 10/10; B2G-8.6 static audit 2/2.
+- Not evidence for deployed Supabase/RLS/ACL, Brevo, mailbox, cap concurrency, pending recovery, retention, data rights, export/delete, real browser/device/AT.
+
+---
+
 ## Session 462 final-head CI evidence
 
 - Final PR #30 head `165f021175556d2840549bbc3714fa20cd5849b6` verified by Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846): SUCCESS; Node 22 repository truthfulness guard and Deno 2 lifecycle/mail-log fake-client tests passed.
