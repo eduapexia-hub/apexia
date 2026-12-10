@@ -1,4 +1,4 @@
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2.109.0";
+import { createClient } from "npm:@supabase/supabase-js@2.109.0";
 import { claimMailLog, finishMailLog, type MailLogClient } from "./mail-log.ts";
 
 interface RequestRecord { url: URL; method: string; body: unknown }
