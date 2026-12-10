@@ -1,3 +1,12 @@
+## Senior Session 455 — B2G-9.3 source lifecycle reconciliation (2026-12-10)
+
+- Read Library `ApexJobMasterGPT.md` v2.0, Session 454 report/lifecycle ledger, archive README and current PR-branch controls. Verified PR #30 OPEN/DRAFT/UNMERGED; starting head `d78ebb47a910d3a0e774ef83993866e84e5240ff`.
+- Inspected exact branch local stores, onboarding upsert, TestPlayer history writes, Supabase schema artifacts, push migration/function and exact-head CI/status. Found `apexia-progress-legacy-backup-*`; distinguished write caps from storage retention; reconciled broader onboarding upsert vs older schema and schema-only reconstruction.
+- Corrected stale `lib/student.ts` comment claiming automatic Supabase merge; commit `b9243f86fd663f7d3c1e45f1ab9cc6402703d124`. Added three local-store assertions to `scripts/assert-b2g92-truthfulness.mjs`; commit `73e49f9a8807b0e49f2f101d3c95f9864cd9666a`.
+- Added source reconciliation addendum and this report. Exact source inspection only; guard Node script, TS/build/tests/Actions/browser/device/a11y/deployed/provider/mailbox checks NOT RUN. Exact-head pull_request workflow/status results empty; no dispatch.
+- No DB/schema/RLS/Auth/Edge Function/secrets/production/deployment/data deletion/merge/PR-close actions. B2G-9.3 remains open; B2G-8.3 separate/open; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## Senior Session 453 — B2G-9.3 comprehensive truthfulness remediation and lifecycle reconciliation (2026-12-10)
 
 - Re-fetched PR #30 exact starting HEAD `469e7571eb8cc1c52ec383f4facef0a0b0bdb9f4`; reviewed Sessions 452/451/450/448/445, current controls and recursive exact candidate Git tree.
