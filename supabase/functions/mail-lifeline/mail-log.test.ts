@@ -137,6 +137,14 @@ Deno.test("finalization only updates a pending row", async () => {
   equal(db.row?.status, "sent", "sent row remains sent");
 });
 
+Deno.test("ambiguous provider outcomes finalize to unknown and are never retried", async () => {
+  const db = fixture("pending");
+  equal(await finishMailLog(db, "existing-1", "unknown"), true, "unknown outcome is finalized");
+  equal(db.row?.status, "unknown", "row is quarantined");
+  equal(await claimMailLog(db, ...args), null, "unknown outcome is not retryable");
+  equal(db.row?.status, "unknown", "quarantined state remains unchanged");
+});
+
 Deno.test("finalization database errors are surfaced and return false", async () => {
   const db = fixture("pending");
   db.failUpdate = { code: "08006", message: "connection lost" };
