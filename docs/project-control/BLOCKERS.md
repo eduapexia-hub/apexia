@@ -1,3 +1,11 @@
+## Session 455 — additional lifecycle and validation blockers
+
+- **Local data inventory expanded:** `lib/learnProgress.ts` writes `apexia-progress-legacy-backup-*` copies before replacing existing canonical progress. This key family must be included in any future export/erase scope. Test-history display slicing (30) is not storage deletion; study-day and mistake caps are application write limits, not an approved retention policy.
+- **Profile schema/deployment alignment OPEN:** current onboarding upsert includes extended fields; older `supabase/schema.sql` profile declaration is narrower; the schema-only reconstruction contains extended fields plus historical `signup_city`/`signup_region`. No deployed migration, historical row or provider-log state was inspected. Do not infer deployment or perform cleanup.
+- **Stale source documentation corrected:** `lib/student.ts` no longer claims local stores merge into Supabase after login; three regression assertions added. Source edit committed; repository guard itself remains NOT RUN.
+- **All operational gates remain OPEN:** push retention decision, monitored mailbox delivery test, named backup, restricted case system, identity verification, SLA/escalation, complete export/delete, provider/deployed lifecycle and exact-candidate runtime/manual validation.
+
+---
 ## Session 453 — source truthfulness and lifecycle blockers
 
 - **Login/account-sync overclaims REMEDIATED IN SOURCE:** Login now describes local study profile vs sign-in, local history and absent full sync/export/delete; removed cross-device vault/first-to-know/guaranteed alert claims. Dashboard/contact claims also corrected. 25/25 focused exact-source content meta-check PASS; repository guard runtime and UI/device validation NOT RUN.
