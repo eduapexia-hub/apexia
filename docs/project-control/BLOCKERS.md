@@ -1,3 +1,11 @@
+## Session 459 clarification — production ACL assessment
+
+- The restrictive B2F ACL migration is explicitly validation-project-only and not approved for production; it is not the production baseline. Do not call its absence a production migration failure.
+- Live `mail_log`: RLS enabled/no policies; broad anon/auth table grants. Under the observed no-policy RLS posture, grants alone do not prove recipient-row access. The live `mail_sent_today()` SECURITY DEFINER RPC has public EXECUTE and returns an aggregate count; review whether this public aggregate is necessary and whether abuse/rate controls are appropriate.
+- No production grant/RLS/function change is authorized or performed. Keep F9.3-008 open for least-privilege review, aggregate RPC review, send-state correctness and retention/provider propagation.
+
+---
+
 ## Session 459 — live mail-log lifecycle and ACL blockers
 
 - **F9.3-008 / P1 — mail-log retention and delivery-state correctness OPEN.** Live `mail_log` has RLS enabled/no policies, while anon/authenticated retain broad table grants. This is a least-privilege hardening concern; no direct row exposure was proven. Deployed `mail-lifeline` v4 inserts instant/digest log rows before provider send; default status is `sent`; failure path does not update status, and unique ref keys can suppress retries. Define pending/sent/failed semantics and retry/idempotency tests on the PR branch only.
