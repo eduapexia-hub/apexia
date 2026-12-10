@@ -1401,3 +1401,8 @@ The 24-hour cleanup found in the R-018 `consume_push_rate_limit` migration appli
 ## Session 451 — B2G-9.3 data-rights contact coverage gate
 
 Owner confirms primary monitoring and collective associate backup coverage for proposed inbox `edu.apexia@gmail.com`. This closes the owner input on coverage, not mailbox verification or SOP acceptance. Still require mailbox access/delivery test, approved response targets/escalation, secure intake/identity/case procedure, full data map and tested export/deletion. Keep policy unchanged until these gates pass. No account-wide export/delete claims.
+
+
+## Session 454 — B2G-9.3 lifecycle closure path (2026-12-10)
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 454 produced an extended data lifecycle map and closure ledger. Next dependency order: (1) owner approves interim push retention posture and data-rights SOP decisions; (2) verify inbox delivery, named accountable backup, restricted case register, identity verification and escalation/response target or no-SLA; (3) complete source writer/reader/deleter and provider/log/backup/device data map; (4) define and test export/delete on isolated test account, with explicit production deletion authorization separately; (5) run exact candidate Node guard, TypeScript/build/relevant tests and CI; (6) complete browser/device/accessibility and deployed DB/RLS/function/Auth/mailbox validations; (7) reconcile all control docs and owner acceptance at exact final SHA before seal. No retention duration, production deletion, schema/security change or operational capability claim is authorized by Session 454. PR #30 open/draft/unmerged; B2G-8.3 separately open; B2-F G-11 deferred; M5 not accepted; M6 closed.
