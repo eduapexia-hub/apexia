@@ -1,3 +1,10 @@
+## New report — 2026-12-10 (Session 455)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md](SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 source lifecycle reconciliation | Session 455 reconciled browser-local lifecycle keys and truncation semantics; discovered and documented the apexia-progress-legacy-backup-* store; reconciled onboarding profile writes against schema artifacts without inferring deployed state; corrected a stale Supabase-sync comment and added three guard assertions. Node/TS/build/tests/CI/browser/device/deployed/mailbox validation remain NOT RUN. PR #30 remains OPEN/DRAFT/UNMERGED; B2G-9.3 remains not accepted/not sealed. |
+
+---
 ## New report — 2026-12-10 (Session 453)
 
 | Report | Agent / task | Summary |
