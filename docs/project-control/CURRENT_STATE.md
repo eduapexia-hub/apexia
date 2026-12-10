@@ -1,3 +1,9 @@
+## Session 459 clarification — staging-only ACL remediation boundary
+
+The B2F staging security remediation migration explicitly says “Apply only to the isolated validation project; not approved for production.” Its restrictive mail_log grants/owner-only policy and SECURITY INVOKER aggregate RPC are not a production-approved baseline. Do not characterize live production as having failed to apply that staging migration. Live production remains RLS enabled/no policies, broad anon/auth table grants, and SECURITY DEFINER `mail_sent_today()` with public EXECUTE returning only an aggregate count. No recipient-row exposure is proven. Any production hardening requires separate review and approval; do not apply the staging migration.
+
+---
+
 ## Senior Session 459 — B2G-9.3 live mail-log ACL and delivery lifecycle (2026-12-10)
 
 **B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Read-only live Supabase catalog inspection confirms `public.mail_log` RLS enabled with no policies, but broad SELECT/INSERT/UPDATE/DELETE grants to anon/authenticated. This is a least-privilege concern, not proof of direct row access under RLS. Deployed `mail-lifeline` v4 source shows instant/digest rows inserted before delivery with default `status='sent'`; failed sends are not marked failed and unique ref keys can suppress retries. New F9.3-008 recorded. `mail_sent_today()` is SECURITY DEFINER and exposes an aggregate count only in inspected definition. No recipient rows/secrets queried. No DB/ACL/function changes. Exact PR-head workflow runs/statuses: zero returned. Node/TS/build/tests/browser/device/a11y/mailbox/provider-retention/export-delete remain NOT RUN. PR #30 OPEN/DRAFT/UNMERGED; B2G-8.3 separate/open; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
