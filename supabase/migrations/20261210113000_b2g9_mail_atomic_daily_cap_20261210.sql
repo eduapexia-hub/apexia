@@ -10,6 +10,10 @@ ALTER TABLE public.mail_log
 COMMENT ON COLUMN public.mail_log.last_attempt_at IS
   'UTC-day quota accounting timestamp for the latest actual or in-flight mail attempt; created_at remains immutable.';
 
+CREATE INDEX IF NOT EXISTS mail_log_daily_attempt_status_idx
+  ON public.mail_log (last_attempt_at)
+  WHERE status IN ('pending', 'sent', 'unknown');
+
 -- Conservative cutover for rows created today that are still potentially accepted.
 -- Do not infer attempts for historical failed rows; a retry will write a fresh timestamp.
 WITH utc_boundary AS (
@@ -29,10 +33,11 @@ CREATE OR REPLACE FUNCTION public.reserve_mail_daily_slot(
 RETURNS text
 LANGUAGE plpgsql
 SECURITY DEFINER
-SET search_path TO 'public', 'pg_temp'
+SET search_path TO 'pg_catalog', 'public', 'pg_temp'
 AS $function$
 DECLARE
-  v_utc_day date := (clock_timestamp() AT TIME ZONE 'UTC')::date;
+  v_now timestamptz;
+  v_utc_day date;
   v_day_start timestamptz;
   v_day_end timestamptz;
   v_reserved bigint;
@@ -45,13 +50,22 @@ BEGIN
       USING ERRCODE = '22023';
   END IF;
 
+  -- Re-check the UTC day after acquiring the lock, so a call queued at
+  -- midnight cannot reserve against yesterday while stamping today's attempt.
+  LOOP
+    v_now := clock_timestamp();
+    v_utc_day := (v_now AT TIME ZONE 'UTC')::date;
+
+    PERFORM pg_advisory_xact_lock(
+      hashtextextended('apexia:mail-daily-cap:' || v_utc_day::text, 0)
+    );
+
+    v_now := clock_timestamp();
+    EXIT WHEN (v_now AT TIME ZONE 'UTC')::date = v_utc_day;
+  END LOOP;
+
   v_day_start := v_utc_day::timestamp AT TIME ZONE 'UTC';
   v_day_end := (v_utc_day + 1)::timestamp AT TIME ZONE 'UTC';
-
-  -- Serialize every sender for the same UTC day across all Edge Function workers.
-  PERFORM pg_advisory_xact_lock(
-    hashtextextended('apexia:mail-daily-cap:' || v_utc_day::text, 0)
-  );
 
   SELECT count(*)::bigint
   INTO v_reserved
@@ -74,7 +88,7 @@ BEGIN
   END IF;
 
   UPDATE public.mail_log
-  SET last_attempt_at = clock_timestamp()
+  SET last_attempt_at = v_now
   WHERE id = p_mail_log_id
     AND status = 'pending';
 
