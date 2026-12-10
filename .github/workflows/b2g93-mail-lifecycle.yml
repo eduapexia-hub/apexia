@@ -7,6 +7,10 @@ on:
     paths:
       - "supabase/functions/mail-lifeline/**"
       - "package.json"
+      - "scripts/assert-b2g92-truthfulness.mjs"
+      - "components/**"
+      - "app/**"
+      - "lib/**"
       - ".github/workflows/b2g93-mail-lifecycle.yml"
   pull_request:
     paths:
@@ -29,6 +33,12 @@ jobs:
     steps:
       - name: Check out exact candidate
         uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run repository truthfulness guard
+        run: npm run check:b2g92-truthfulness
       - name: Set up Deno
         uses: denoland/setup-deno@v2
         with:
