@@ -1,3 +1,9 @@
+## Session 462 final-head CI confirmation
+
+The exact final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` passed focused Node + Deno CI (run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846)). Post-source commits were documentation/report-only. B2G-9.3 remains open: full build, deployed Supabase/provider, global cap, pending recovery, retention, data-rights/export-delete and manual/device/a11y gates remain.
+
+---
+
 ## Session 462 — B2G-9.3 current position
 
 The mail-log claim/retry/finalization module and fake-client tests are committed. Focused CI run [48500203820](https://github.com/eduapexia-hub/apexia/actions/runs/48500203820) passed on exact candidate `5eb86c6`: Node 22 repository truthfulness guard (61 assertions) and Deno 2 lifecycle/mail-log tests. This does not validate deployed Supabase query/RLS behavior or full project build/runtime. Daily-cap concurrency, stale-pending recovery, provider reconciliation, retention, data-rights/export-delete and device/accessibility gates remain open. B2G-9.3 is not accepted or sealed. See Session 462 report.
