@@ -1,3 +1,10 @@
+## Session 461 focused workflow trigger follow-up
+
+- Workflow path: `.github/workflows/b2g93-mail-lifecycle.yml`; final workflow source includes push to active PR branch, pull_request path filter and manual dispatch.
+- Workflow commit: `eb30c5f309142b403598abfa9ca569bb23587935`. Exact push/pull_request run queries returned zero; status pending/no records. This is not a pass or failure result; execution unverified.
+
+---
+
 ## Senior Session 461 — B2G-9.3 mail-cap fail-closed correction and focused CI
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md`.
