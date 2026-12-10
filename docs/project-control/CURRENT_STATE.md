@@ -1,3 +1,9 @@
+## Session 461 exact CI result — focused lifecycle tests PASS
+
+GitHub Actions run [48499107776](https://github.com/eduapexia-hub/apexia/actions/runs/48499107776) completed SUCCESS on exact PR head `acdd1501f239435e774f5bb074c5f6f3ad11ebca`. Deno 2 setup, checkout and `deno test supabase/functions/mail-lifeline/lifecycle.test.ts` passed. This validates pure helper tests only, not Supabase adapter/runtime/provider, concurrency, retention, deployed security or overall B2G-9.3. Later branch commits are project-control documentation only.
+
+---
+
 ## Session 461 verification addendum — exact workflow state
 
 The focused Deno workflow was extended to trigger on pushes to the active PR branch for mail-lifecycle paths (workflow commit `eb30c5f`). Exact push and pull_request queries for that SHA returned zero runs; commit status is pending with zero status records. Workflow execution remains NOT VERIFIED; no test pass is claimed. Later commits are control-document updates only.
