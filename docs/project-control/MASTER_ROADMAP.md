@@ -1,3 +1,15 @@
+# M5/M6 execution authority — Session 464
+
+The authoritative work breakdown and current execution order are now in `docs/project-control/M5_M6_MASTER_EXECUTION_PLAN.md`. This file remains the chronological roadmap/evidence archive; old snapshots and branch names below are historical, not live operating state. Do not add another unstructured status checkpoint instead of updating current state and the work register.
+
+**M5 remains NOT ACCEPTED.** Current close order: (1) B2G-7 remaining syllabus gates; (2) B2G-8.3 only (8.4–8.6 retain qualified owner seals); (3) B2G-9.3 bounded closure; (4) 9.4 exact-candidate regression; (5) 9.5 independent review; (6) 9.6 B2G disposition; (7) reconcile R1–R8 once against existing evidence; (8) R9 final integrated candidate; (9) R10 owner acceptance. R0 is continuous; R11 is the separate M6 proposal/start gate.
+
+**B2G-9.3 scope reset:** use the F9.3-001…011 consolidated disposition in the execution plan. A new finding does not automatically extend 9.3. F9.3-009 is a confirmed retry-quota defect whose 9.3 blocking relevance depends on whether mail sending is in the frozen accepted surface; F9.3-010 is a production DDL safety prerequisite; F9.3-011 is a least-privilege concern pending bounded reachability analysis, not a proven remote exploit. No production mutation was performed.
+
+**M6 remains CLOSED / NOT ELIGIBLE.** The proposed M6.0–6.9 WBS is planning only; M5 owner acceptance and separate M6 approval are mandatory. B2G-6 is not M6. B2-F G-11 remains deferred.
+
+---
+
 ## Session 462 — automated pass, production mail gates still open
 
 Full exact CI run 48502085319 passed at `3d5a978`: Node 61 assertions, Deno 19/19 including Supabase JS query-builder mock, TypeScript, production build/static export, and adjacent B2G-8.3 through B2G-8.6 suites. Read-only production inspection then confirmed deployed mail-lifeline v4 is stale; mail_log has RLS/no policy, broad anon/auth grants and status default sent; mail_sent_today remains publicly executable SECURITY DEFINER. Production migration listing is empty and validation project inactive. Next steps are migration-state reconciliation and a separately approved project-specific ACL/RLS/RPC plan, isolated validation, explicit deployment authorization, then atomic cap/pending reconciliation, retention/data-rights/export-delete and manual browser/device/a11y. No production changes; no 9.3 seal.
