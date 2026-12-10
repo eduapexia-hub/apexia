@@ -1,3 +1,14 @@
+## Session 462 — B2G-9.3 mail-log lifecycle blockers
+
+- **F9.3-008 — SOURCE + FAKE-CLIENT CI PASS; deployed DB behavior OPEN:** claim/retry/finalization orchestration extracted; tests cover pending insert, sent/pending duplicate suppression, failed-only retry, concurrent single-winner claim, lookup/insert/retry-update/finalization errors and missing rows. Actions 48500203820 SUCCESS at exact SHA `5eb86c6`. This is not proof of deployed Supabase query semantics, unique constraint, RLS/grants or live Edge Function.
+- **Daily cap concurrency OPEN:** per-invocation count-check is not an atomic global reservation; simultaneous invocations may race.
+- **Pending recovery OPEN:** crash after pending claim can strand a row; stale lease/timeout/recovery policy not defined.
+- **Provider reconciliation OPEN:** provider acceptance followed by finalization failure can leave pending; no reconciliation/monitoring workflow.
+- **Security/retention/data rights OPEN:** production ACL/RLS/RPC hardening, approved retention, provider propagation, complete export/delete and operational request fulfilment remain unverified.
+- **Broader acceptance OPEN:** full typecheck/build/regression, deployed/runtime, browser/device/accessibility and mailbox/provider validation not run.
+
+---
+
 ## Session 461 — B2G-9.3 mail lifecycle validation blockers
 
 - **F9.3-008 / P1 — source correction expanded, execution OPEN:** malformed/null/non-integer/negative/unsafe `mail_sent_today()` results now fail closed rather than being treated as zero. Deno tests expanded; focused Deno 2 PR workflow added. Exact workflow execution has not yet been verified; Node/TS/build/regression and deployed mail provider remain untested.
