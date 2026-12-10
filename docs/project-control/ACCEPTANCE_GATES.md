@@ -1,3 +1,18 @@
+## Session 459 — B2G-9.3 live mail-log and ACL gates (2026-12-10)
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Live mail_log RLS/policies | VERIFIED — BOUNDED CATALOG | RLS enabled; no policies returned. This does not alone prove all bypass paths safe. |
+| Live mail_log table grants | OPEN — LEAST-PRIVILEGE REVIEW | anon/authenticated have broad SELECT/INSERT/UPDATE/DELETE grants despite RLS/no policies. Review intended grants and deployed bypass paths; no production change. |
+| mail_sent_today RPC | VERIFIED — BOUNDED DEFINITION | SECURITY DEFINER, postgres owner, public-facing EXECUTE; inspected aggregate count only. Review abuse/disclosure need and safe search_path/privilege posture. |
+| Deployed mail-lifeline v4 source | SOURCE VERIFIED | Custom header gate; instant/digest insert before provider send; default status sent; no failed-send update; unique ref can suppress retry. No invocation. |
+| F9.3-008 send-state/retry correctness | OPEN | Design pending/sent/failed state and retry/idempotency behavior; implement PR-only with focused tests; no deploy. |
+| Mail-log retention/provider propagation | OPEN / OWNER DECISION | No approved period, pruning path or provider/backup retention evidence. |
+| Account deletion/data-rights propagation | BLOCKED / INCOMPLETE MAP | mail_log lacks user FK in inspected definition; map recipient-to-account linkage and provider copies; test isolated dry-run. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | All operational, full lifecycle, exact-candidate runtime and manual gates remain mandatory. |
+
+---
+
 ## Session 455 — B2G-9.3 lifecycle reconciliation gates (2026-12-10)
 
 | Gate | Status | Evidence / next action |
