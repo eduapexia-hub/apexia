@@ -1,3 +1,11 @@
+## Current project checkpoint — Senior Session 455 (2026-12-10)
+
+- **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 455 refined local-data lifecycle and profile-schema provenance, corrected a stale local-store sync comment and extended the guard. See `docs/b2g/B2G-9.3_SESSION455_SOURCE_LIFECYCLE_RECONCILIATION_2026-12-10.md` and Session 455 report.
+- **PR #30:** OPEN / DRAFT / UNMERGED; Session 455 starting head `d78ebb47a910d3a0e774ef83993866e84e5240ff`; source commits `b9243f86fd663f7d3c1e45f1ab9cc6402703d124` and `73e49f9a8807b0e49f2f101d3c95f9864cd9666a`; control/report commits follow on the same isolated branch.
+- **Validation:** no PR-head workflow runs or status records returned; repository Node guard/TS/build/tests/browser/device/a11y/deployed/mailbox validation NOT RUN.
+- **B2G-8:** separate PR #29/B2G-8.3 remains open; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## Current project checkpoint — Senior Session 448 (2026-12-10)
 
 - **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 448 prepared a documentation-only push-retention and operational data-rights workflow proposal after rechecking PR #30 source and Contact route. No retention period or contact address invented; no data/production mutation. See `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md` and Session 448 report.
