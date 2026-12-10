@@ -31,8 +31,8 @@ export default function DashboardPage() {
   if (!profile) return (
     <><Header /><main className="mx-auto max-w-xl px-4 pt-10 pb-16"><div className="card-gold hero-glow p-8 text-center">
       <span className="text-5xl">👋</span><h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Namaskar! Let&apos;s set up your study home</h1>
-      <p className="mt-2 font-medium">20 seconds — your name, your dream exam, your language. Then this page becomes YOUR dashboard: progress, streak, weak areas &amp; next steps.</p>
-      <Link href="/login" className="btn-gold mt-6 w-full">🚀 Create My Free Account</Link>
+      <p className="mt-2 font-medium">20 seconds — your name, your dream exam, your language. Then this page shows this browser's study profile, local progress, streak, weak areas &amp; next steps.</p>
+      <Link href="/login" className="btn-gold mt-6 w-full">🚀 Create My Study Profile</Link>
       <Link href="/learn" className="btn-cream mt-3 w-full">Or explore lessons first →</Link>
     </div></main><BottomNav /></>
   );
