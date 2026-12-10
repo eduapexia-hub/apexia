@@ -1,0 +1,30 @@
+name: B2G-9.3 mail lifecycle tests
+
+on:
+  pull_request:
+    paths:
+      - "supabase/functions/mail-lifeline/**"
+      - "package.json"
+      - ".github/workflows/b2g93-mail-lifecycle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g93-mail-lifecycle-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mail-lifecycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Run mail delivery lifecycle unit tests
+        run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts
