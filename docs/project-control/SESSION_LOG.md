@@ -1,3 +1,13 @@
+## Senior Session 459 — B2G-9.3 live mail-log ACL and delivery lifecycle (2026-12-10)
+
+- Recovered ApexJobMasterGPT.md v2.0, PR #30 exact branch/head, project controls and Sessions 455–458.
+- Read-only Supabase catalog inspection: mail_log RLS enabled/no policies; broad anon/authenticated table grants; mail_sent_today SECURITY DEFINER aggregate RPC. No recipient rows/secrets queried.
+- Retrieved deployed mail-lifeline v4 source; confirmed instant/digest pre-send log insert, status default sent, no failed-send update, unique ref retry suppression risk. Added F9.3-008 finding.
+- Added Session 459 lifecycle addendum and report; updated control centre/archive index. No DB/ACL/RLS/function/data/production/deployment/mailbox/merge mutation.
+- Exact PR-head workflow runs/statuses zero returned; Node/TS/build/tests/browser/device/a11y/mailbox/provider retention/export-delete NOT RUN. B2G-9.3 open; B2G-8.3 separate/open; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
+
 ## Senior Session 455 — B2G-9.3 source lifecycle reconciliation (2026-12-10)
 
 - Read Library `ApexJobMasterGPT.md` v2.0, Session 454 report/lifecycle ledger, archive README and current PR-branch controls. Verified PR #30 OPEN/DRAFT/UNMERGED; starting head `d78ebb47a910d3a0e774ef83993866e84e5240ff`.
