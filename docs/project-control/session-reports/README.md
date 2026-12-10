@@ -1,3 +1,9 @@
+## Session 462 final-head verification addendum
+
+The complete Session 462 report and project-control documentation were committed after the source candidate. PR #30 final HEAD `165f021175556d2840549bbc3714fa20cd5849b6` was revalidated by Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846), SUCCESS. Compare confirms only project-control/report documentation changed after tested code/workflow SHA `5eb86c6`. The final-head run repeats Node truthfulness and Deno lifecycle/mail-log fake-client suites. Full build/deployed/manual gates remain open.
+
+---
+
 ## New report — 2026-12-10 (Session 462)
 
 | Report | Agent / task | Summary |
