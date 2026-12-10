@@ -1,3 +1,13 @@
+## Session 462 — Supabase JS builder CI and production security inspection (2026-12-10)
+
+Exact full CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: 61 Node truthfulness assertions PASS; Deno lifecycle/fake-client/real Supabase JS builder tests 19/19; npm ci, TypeScript, production build/static export PASS (1,300/1,300 pages, 2/2 export); B2G-8.3 6/6, B2G-8.4 network 28/28/admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2 PASS.
+
+Read-only active production Supabase inspection materially confirms: `mail-lifeline` ACTIVE v4 still contains old pre-send insert/default-sent/failure-not-transition behavior; `mail_log` RLS enabled with no policies, unique ref_key constraint, default status `sent`, and all table privileges granted to anon/authenticated; `mail_sent_today()` is SECURITY DEFINER with search_path public and EXECUTE for anon/authenticated/service_role. Production migration listing returned empty; B2F validation project is inactive. Repo B2F security migration is staging-only, not applied to production. No production SQL/grant/policy/function/data/deployment changes.
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Critical next gates: reconcile production migration history; project-specific reviewed production ACL/RLS/RPC plan and approval; deploy corrected mail-lifeline only after isolated validation/explicit approval; atomic daily cap; stale-pending/provider reconciliation; retention/data-rights/export-delete; real browser/device/a11y. See Session 462 report.
+
+---
+
 ## Session 462 full repository CI — PASS (2026-12-10)
 
 Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) completed SUCCESS at exact tested source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`. Mail job: Node 22 truthfulness guard 61 assertions PASS; Deno 2 lifecycle/mail-log fake-client tests 16/16 PASS. Web job: `npm ci`, `npx tsc --noEmit`, `npm run build` PASS; Next compiled in 26.9s, generated 1,300/1,300 static pages, exported 2/2; snapshot/numbers/perf/R18/gallery/editable reasoning checks PASS. Adjacent regression suites: B2G-8.3 service worker 6/6; B2G-8.4 network UX 28/28 and admin editors 16/16; B2G-8.5 installability 10/10; B2G-8.6 static audit 2/2. This materially closes automated source/build validation gaps but not deployed Supabase query/RLS/ACL, Brevo/mailbox, global cap concurrency, stale pending/reconciliation, retention/data-rights/export-delete or real browser/device/assistive-tech gates. No production mutation. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. See Session 462 report.
