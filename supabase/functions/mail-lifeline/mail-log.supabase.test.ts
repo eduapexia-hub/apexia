@@ -71,6 +71,14 @@ Deno.test("Supabase JS duplicate retry uses exact ref and failed-state predicate
   equal((requests[2].body as Record<string, unknown>).status, "pending", "retry claim state");
 });
 
+Deno.test("Supabase JS can persist unknown outcome without making it retryable", async () => {
+  const requests: RequestRecord[] = [];
+  const db = clientFor("finish", requests);
+  equal(await finishMailLog(db, "existing-1", "unknown"), true, "unknown finalization result");
+  equal((requests[0].body as Record<string, unknown>).status, "unknown", "unknown state persisted");
+  equal(requests[0].url.searchParams.get("status"), "eq.pending", "unknown finalization still requires pending row");
+});
+
 Deno.test("Supabase JS finalization updates only a pending row by id", async () => {
   const requests: RequestRecord[] = [];
   const db = clientFor("finish", requests);
