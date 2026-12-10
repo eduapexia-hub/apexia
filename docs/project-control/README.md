@@ -1,3 +1,9 @@
+## Session 462 — B2G-9.3 current position
+
+The mail-log claim/retry/finalization module and fake-client tests are committed. Focused CI run [48500203820](https://github.com/eduapexia-hub/apexia/actions/runs/48500203820) passed on exact candidate `5eb86c6`: Node 22 repository truthfulness guard (61 assertions) and Deno 2 lifecycle/mail-log tests. This does not validate deployed Supabase query/RLS behavior or full project build/runtime. Daily-cap concurrency, stale-pending recovery, provider reconciliation, retention, data-rights/export-delete and device/accessibility gates remain open. B2G-9.3 is not accepted or sealed. See Session 462 report.
+
+---
+
 ## Session 461 exact test result
 
 The focused Deno 2 mail lifecycle helper workflow passed on exact candidate `acdd1501f239435e774f5bb074c5f6f3ad11ebca` (Actions run 48499107776). This is a narrow helper-test pass, not adapter, deployed mail or overall B2G-9.3 acceptance. Daily cap concurrency, stale pending recovery, retention and data-rights remain open.
