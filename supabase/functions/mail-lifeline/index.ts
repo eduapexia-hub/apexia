@@ -135,6 +135,7 @@ Deno.serve(async (req) => {
         if (result === "sent") sent++;
         else skipped++;
         if (result === "sent" || result === "unknown") dailySent++;
+        else if (result === "skipped") dailySent = await sentToday();
       }
     }
     return Response.json({ ok: true, mode, sent, skipped });
@@ -162,6 +163,7 @@ Deno.serve(async (req) => {
       if (result === "sent") sent++;
       else skipped++;
       if (result === "sent" || result === "unknown") dailySent++;
+      else if (result === "skipped") dailySent = await sentToday();
     }
     return Response.json({ ok: true, mode, sent, skipped });
   }
