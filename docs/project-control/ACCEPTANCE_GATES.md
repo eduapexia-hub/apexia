@@ -1,3 +1,14 @@
+# Acceptance authority — Session 469 call-site / PostgREST evidence delta (10 December 2026)
+
+| Finding | New evidence | Disposition |
+|---|---|---|
+| F9.3-007 — API exposure | Cumulative PostgreSQL statement statistics show PostgREST-generated calls to `public.mail_sent_today()` and `public.push_sub_count()` under anon and authenticated roles (one each). The eight custom-schema Jobs views still have no confirmed HTTP/PostgREST response; no-row probe blocked by workspace DNS. | PUBLIC AGGREGATE RPC INVOCATION OBSERVED; JOBS CUSTOM-SCHEMA REACHABILITY UNVERIFIED. No response status/caller identity retained. |
+| F9.3-011 — least privilege | `mail_sent_today()` has 1,474 service_role calls and one call per client role; `push_sub_count()` one call per client role. `is_owner_admin()` is used by numerous live RLS policies; profile-role and trigger functions have policy/trigger dependencies. | OBJECT-BY-OBJECT REMEDIATION REQUIRED. Candidate mail revocation remains pending; explicitly disposition `push_sub_count()`; preserve RLS/trigger paths and test them before changing grants. |
+
+Statistics are cumulative since 2026-11-07T07:53:33Z, not a time series or attribution of current product traffic. The existing Session 469 migration baseline and other F9.3 dispositions remain open. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+---
+
 # Acceptance authority — Session 469 delta (10 December 2026)
 
 ## Current F9.3 updates

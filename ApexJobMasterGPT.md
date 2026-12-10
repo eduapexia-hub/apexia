@@ -162,6 +162,15 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - **First next action:** obtain authoritative jobs Data API exposure or a network-capable no-row probe; then disposition all eight views and seven functions object by object. Reconcile supabase_admin default ACL provenance and validate candidate migrations on clean PostgreSQL 17 before any production-specific approval. Complete manual/deployed/operational/independent gates before asking for 9.3 acceptance.
 - Full handover: docs/project-control/session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md.
 
+### Session 469 addendum B — application call-sites and PostgREST evidence
+
+- Production `pg_stat_statements` reset: 2026-11-07T07:53:33.599935Z. Counts are cumulative since that reset; `track_functions=none`, so function counters are not independently available.
+- PostgREST-generated scalar-RPC statements for `public.mail_sent_today()` and `public.push_sub_count()` exist under both anon and authenticated roles (one per role/function in cumulative stats). These functions have been invoked through PostgREST in the cumulative period; caller identity and HTTP response/status are not retained. `mail_sent_today()` has 1,474 service_role calls, consistent with deployed mail v4.
+- `is_owner_admin()` is used by multiple RLS policies; `apexia_current_profile_role()` is used by the authenticated profile-update policy; `handle_new_user()` and `prevent_profile_role_escalation()` are trigger dependencies. Do not blanket-revoke any of these functions.
+- Current Jobs search UI uses static `/jobs/search.json`. Jobs view/search statement statistics are mostly attributed to postgres; anon authority-view query was diagnostic SQL, not a PostgREST wrapper. Custom `jobs` schema exposure remains UNVERIFIED.
+- Candidate/runtime mismatch remains: production mail v4 still calls `mail_sent_today()`; branch mail candidate calls `reserve_mail_daily_slot`. Production push v3 lacks the branch candidate's rate-limit RPC and endpoint/key-matched unsubscribe. `push_sub_count()` needs explicit least-privilege disposition in candidate plan.
+- No grant or production change occurred. See the updated Session 469 report. The security review remains open.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

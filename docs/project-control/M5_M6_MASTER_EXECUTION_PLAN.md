@@ -1,3 +1,13 @@
+## Session 469 addendum B — API and dependency classification (10 December 2026)
+
+- Cumulative Postgres statement stats since 2026-11-07T07:53:33Z show PostgREST-generated calls to public.mail_sent_today() and public.push_sub_count() under anon and authenticated (one each); mail_sent_today() has 1,474 service_role calls, consistent with deployed v4. No caller identity or HTTP status was retained; this is not an attribution of live user traffic.
+- is_owner_admin() is referenced by multiple owner RLS policies, apexia_current_profile_role() by authenticated own-profile update, and handle_new_user()/prevent_profile_role_escalation() by Auth/profile triggers. Do not blanket-revoke.
+- The current Jobs search UI reads static /jobs/search.json. The Jobs views/jobs.search appear in cumulative stats mainly under postgres; custom Jobs schema API exposure remains unverified. The two public aggregate RPCs are separately evidenced as PostgREST-invoked.
+- Production mail v4 still calls mail_sent_today(); branch source uses reserve_mail_daily_slot. Production push v3 lacks consume_push_rate_limit/unsubscribe; branch candidate adds them. Explicitly disposition push_sub_count() in the least-privilege plan.
+- No grants/deployment changed. F9.3-007/011 remain open; 9.3 not sealed.
+
+---
+
 ## Session 469 addendum — expanded production catalog and security findings (10 December 2026)
 
 - F9.3-010 read-only delta now covers mail_log, push_subscriptions, push_log, profiles, profile policies/triggers, all eight jobs views, seven flagged functions and snapshot-represented default ACLs. PostgreSQL-owner public/job defaults match the 28-Nov snapshot; additional supabase_admin public defaults are not represented and have no current public/jobs owned relation.

@@ -1,5 +1,17 @@
 # Authoritative current state — Session 469 (10 December 2026)
 
+## Session 469 addendum — application call-sites and PostgREST invocation evidence
+
+PostgreSQL statement statistics reset at `2026-11-07T07:53:33.599935Z` (cumulative since reset; `track_functions=none`). PostgREST-generated scalar-RPC statements for `public.mail_sent_today()` and `public.push_sub_count()` are recorded under both `anon` and `authenticated` roles, one per role/function. This shows both public RPCs were invoked through PostgREST in the cumulative period; the counters retain neither external caller identity nor HTTP status/response. `mail_sent_today()` has 1,474 service_role calls, consistent with deployed mail v4.
+
+`is_owner_admin()` is used by multiple live RLS policies; `apexia_current_profile_role()` by the authenticated own-profile-update policy; `handle_new_user()` and `prevent_profile_role_escalation()` are attached to Auth/profile triggers. Do not blanket-revoke these helpers. `push_sub_count()` remains explicitly undispositioned in the PR #32 migration candidate.
+
+Current Jobs search UI reads static `/jobs/search.json`. Jobs views and `jobs.search` occur in cumulative statement stats mostly under postgres; an anon `authority_public` statement is diagnostic aggregate SQL, not a PostgREST wrapper. Custom `jobs` schema HTTP reachability remains UNVERIFIED. Current deployed mail v4 still uses `mail_sent_today()`, while the mail candidate uses `reserve_mail_daily_slot`; deployed push v3 lacks the candidate rate-limit RPC and endpoint/key-matched unsubscribe.
+
+**F9.3-007/011 refinement:** PostgREST invocation is observed for the two public aggregate RPCs, but successful response, user identity and ongoing product traffic are not established. The eight Jobs custom-schema views remain unverified for HTTP exposure. Least-privilege changes must preserve RLS/trigger dependencies and be object-specific. No grants or production objects were changed.
+
+
+
 ## Session 469 — current verified checkpoint
 
 **Live PR stack:** PRs #30, #31, #32 and #33 remain OPEN / DRAFT / UNMERGED. PR #33 remains on senior/b2g93-mail-content-safety-2026-12-10, child of PR #32. Audit-start HEAD was 057228f0418ba2e6c6bc30525f72b8045cc5d456; tested application/workflow SHA remains 18d8f4342b259476c8e57f8828ea866f53680e74 with Actions 48561695321 SUCCESS. The compare from tested SHA to audit-start HEAD contains documentation-only descendants; no executable source changed after the successful run. Re-fetch live PR metadata before further writes.

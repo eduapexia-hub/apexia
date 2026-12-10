@@ -1,3 +1,9 @@
+## Session 469 addendum — PostgREST invocation evidence
+
+PostgreSQL cumulative statement statistics show PostgREST-generated anon/auth calls to both public aggregate RPCs `mail_sent_today()` and `push_sub_count()` (one per role each since the 7-Nov reset). The mail RPC has 1,474 service_role calls, consistent with deployed mail v4. `is_owner_admin()` remains a dependency of multiple RLS policies; profile-role and trigger helpers also have internal dependencies. The current Jobs search UI uses static `/jobs/search.json`; custom `jobs` schema HTTP exposure remains unverified. See the [Session 469 report](session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md). B2G-9.3 remains open.
+
+---
+
 ## Session 469 — expanded 9.3 production catalog and security review
 
 Read-only production comparison now covers the three mail/push registry tables, profiles and lifecycle policies/triggers, all eight jobs views, seven flagged SECURITY DEFINER functions and represented default ACLs. Supabase security advisor reports eight critical SECURITY DEFINER views and seven client-executable SECURITY DEFINER functions. The jobs API schema's actual Data API exposure remains UNVERIFIED; an HTTP probe was blocked by workspace DNS before a request. Production migration ledger remains absent and 28-Nov remains a schema-only snapshot, not migration history. B2G-9.3 remains open; see [Session 469 report](session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md).

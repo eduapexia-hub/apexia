@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md](SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md) | Senior — B2G-9.3 expanded F9.3-010 production catalog and F9.3-007/011 security reconciliation | Read-only comparison expanded to registry tables, profiles/policies/triggers, eight jobs views, seven flagged SECURITY DEFINER functions and default ACLs. Supabase advisor reports eight critical views and seven client-executable functions; jobs API reachability remains unverified. Migration registry absent; 28-Nov remains schema-only; 9.3 not sealed. |
+| [SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md](SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md) | Senior — B2G-9.3 expanded F9.3-010 production catalog and F9.3-007/011 security reconciliation | Read-only comparison expanded to registry tables, profiles/policies/triggers, eight jobs views, seven flagged SECURITY DEFINER functions and default ACLs. Supabase advisor reports eight critical views and seven client-executable functions. PostgREST-generated calls to mail_sent_today() and push_sub_count() under anon/auth are recorded; custom jobs-schema API reachability remains unverified. Migration registry absent; 28-Nov remains schema-only; 9.3 not sealed. |
 
 ---
 

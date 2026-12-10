@@ -3646,3 +3646,13 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Production migration registry absent; eleven recovered migrations remain validation-only; 28-Nov is not historical production history. Candidate mail/push objects remain absent and migrations unapplied/unvalidated.
 - No user rows, secrets, recipient addresses or subscription endpoints queried. No production SQL/DDL/grant/RLS/function/Cron/Auth/deployment/provider/data mutation; no manual/mobile/accessibility/mailbox test; no PR merge/close/retarget/force-push.
 - Session 469 report and control-centre addenda recorded. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 not accepted; M6 closed. Next: establish jobs API exposure, disposition eight views/seven functions individually, reconcile supabase_admin defaults, and validate migrations in clean PostgreSQL 17 before any production-specific approval.
+
+## Senior Session 469 — call-site and PostgREST invocation addendum (2026-12-10)
+
+- The production pg_stat_statements cumulative window resets 2026-11-07T07:53:33.599935Z; track_functions=none.
+- PostgREST-generated scalar-RPC statements for public.mail_sent_today() and public.push_sub_count() are recorded under anon and authenticated (one each per role). mail_sent_today() has 1,474 service_role calls, consistent with deployed mail v4. Counters do not provide caller identity, time series or HTTP response/status.
+- is_owner_admin() has dependencies in multiple RLS policies; apexia_current_profile_role() in the authenticated own-profile-update policy; handle_new_user() and prevent_profile_role_escalation() in Auth/profile triggers. Avoid blanket revocation.
+- Current Jobs search UI uses static /jobs/search.json. Statement stats for the eight Jobs views/jobs.search are mostly postgres; anon authority_public query is diagnostic SQL, not a PostgREST wrapper. Custom jobs-schema API exposure remains UNVERIFIED.
+- Production mail v4/push v3 remain different from the PR source candidates: mail v4 calls mail_sent_today(); candidate branch uses reserve_mail_daily_slot. Push v3 lacks consume_push_rate_limit/unsubscribe; candidate uses the rate-limit RPC and endpoint/key-matched unsubscribe. push_sub_count() remains to be explicitly dispositioned.
+- No production grant or schema change, deployment, send, merge or close. B2G-9.3 NOT SEALED.
+

@@ -121,3 +121,25 @@ The Library manual mirror was not overwritten: the available Library listing did
 5. Complete manual/deployed/data-rights/independent gates and present 9.3 for explicit owner acceptance. No 9.4 or M6 work before that acceptance.
 
 **Session 469 acceptance:** technical audit progress recorded; B2G-9.3 NOT SEALED. The next agent must fetch live PR #33 metadata and repository HEAD before any further write.
+
+
+## Addendum — application call-sites and PostgreSQL role-level invocation evidence
+
+A second read-only pass used PostgreSQL `pg_stat_statements` (without retrieving application data) and inspected the current Jobs search modules, Supabase client helper, PushSetup and the deployed mail/push Edge Function sources.
+
+### Database statistics
+
+- `pg_stat_statements_info.stats_reset` is `2026-11-07T07:53:33.599935Z`; these counts are cumulative since that reset, not a time series or proof of current traffic. Function instrumentation is disabled (`track_functions=none`), so `pg_stat_user_functions` does not provide independent function counters.
+- `public.mail_sent_today()`: 1,479 statement calls total — 1,474 under `service_role`, three under `postgres`, one under `anon` and one under `authenticated`. The anon/authenticated entries are PostgREST-generated scalar-RPC wrapper statements. This is direct evidence that the public RPC was invoked through the PostgREST path under both client roles at least once in the cumulative period; it does not identify the external caller or preserve the HTTP status/response. The high service-role count is consistent with the deployed mail v4 runtime.
+- `public.push_sub_count()`: four calls total — one each under `anon` and `authenticated` using PostgREST-generated scalar-RPC wrappers, and two under `postgres`. Its client-role route has therefore also been invoked through PostgREST at least once under each role in the cumulative period. The current PR #32 migration candidate does not yet explicitly disposition this function.
+- `public.is_owner_admin()`: 55 calls under `authenticated`, 28 under `postgres`, three under `supabase_admin` and one under `anon`. The captured authenticated statements are database `DO` test blocks, not PostgREST wrappers. The helper is referenced by multiple live RLS policies (owner write/read checks across content, settings, sources, feed items, email jobs, resources/storage and profiles). Do not revoke client execution without redesigning and retesting those policies.
+- `public.apexia_current_profile_role()` appears in the authenticated own-profile-update policy; its observed statements were under `postgres`, not PostgREST wrappers. `handle_new_user()` and `prevent_profile_role_escalation()` are attached to the auth.users and profiles triggers respectively; their calls appear in the trigger/database context. Trigger and RLS helper grants need their own dependency tests and must not be treated as ordinary public RPCs.
+- The eight jobs views and `jobs.search` also appear in statement statistics, but the captured calls were mostly under `postgres`. The three anon `authority_public` statements were plain aggregate/diagnostic SQL, not PostgREST-generated view RPC statements. This evidence does **not** prove the custom `jobs` schema is exposed by the Data API.
+- The current public Jobs search module fetches the static `/jobs/search.json` index; the inspected current search/listing UI modules do not call `jobs.search` or the eight database views. This is a bounded source check, not proof that no other/internal consumer exists.
+- The live PR-branch push candidate calls `consume_push_rate_limit`; deployed push v3 does not. The PR-branch mail candidate uses `reserve_mail_daily_slot`; deployed mail v4 still calls `mail_sent_today()`. The production/candidate mismatch remains open.
+
+### Security and acceptance impact
+
+The API-exposure statement is now refined: **PostgREST invocation is observed for the two public aggregate RPCs** `mail_sent_today()` and `push_sub_count()` under both anon and authenticated roles in cumulative statement statistics. The external no-row HTTP probe still could not run because workspace DNS failed; no HTTP status was obtained. The eight custom-schema Jobs views remain UNVERIFIED for HTTP reachability. No data disclosure or exploit is claimed.
+
+This strengthens F9.3-011: `mail_sent_today()` must remain service-role-only after the v4→candidate runtime transition; `push_sub_count()` needs an explicit least-privilege disposition; `is_owner_admin()`, `apexia_current_profile_role()` and trigger functions must be handled according to their RLS/trigger dependencies. No grants were changed.
