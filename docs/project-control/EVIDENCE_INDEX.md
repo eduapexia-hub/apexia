@@ -1,3 +1,10 @@
+## Session 461 exact CI evidence
+
+- GitHub Actions run **48499107776**: SUCCESS at exact candidate `acdd1501f239435e774f5bb074c5f6f3ad11ebca`; Deno 2 setup and `deno test supabase/functions/mail-lifeline/lifecycle.test.ts` passed. https://github.com/eduapexia-hub/apexia/actions/runs/48499107776
+- Test scope is pure helper functions only. No Supabase adapter, deployed Edge Function, Brevo, DB/ACL/RLS, global concurrency, retention or data-rights validation.
+
+---
+
 ## Session 461 focused workflow trigger follow-up
 
 - Workflow path: `.github/workflows/b2g93-mail-lifecycle.yml`; final workflow source includes push to active PR branch, pull_request path filter and manual dispatch.
