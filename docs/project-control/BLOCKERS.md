@@ -2968,3 +2968,9 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - The 2026-11-28 B2F staging security remediation explicitly says apply only to isolated validation and NOT approved for production. It revokes anon/auth mail_log grants, grants a narrow owner-only read policy, and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. Do not apply or replay it against production.
 - **Required correction:** produce an authoritative live schema/ACL/function baseline, map each repository migration's intent and target, then create a reviewed production migration plan from that baseline. Do not invent migration history or replay reconstruction/staging files.
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No migration, schema, grant, policy, RPC or deployment change was made.
+ 
+## B2G-9.3 — Session 463 mail_log table-level ACL exposure
+
+- **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
+- **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
+- Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.

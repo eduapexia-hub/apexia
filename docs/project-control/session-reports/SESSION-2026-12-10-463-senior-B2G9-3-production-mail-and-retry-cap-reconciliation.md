@@ -90,3 +90,9 @@ Further read-only reconciliation after the main audit confirmed:
 - The 2026-11-28 B2F security remediation explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log grants, creates an owner-only policy and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. It must not be replayed against production.
 
 **New P1 F9.3-010:** no authoritative production migration ledger exists to establish which repository SQL files were applied. The next safe step is to build a live schema/ACL/function baseline and reconcile each migration's target and intent before any production DDL. No migration or production change occurred.
+
+## Session 463 addendum — mail_log table-level ACL verification
+
+A further read-only has_table_privilege query returned true for anon and authenticated on all seven privileges for public.mail_log: SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER. The table has RLS enabled and no policies. PostgreSQL documentation explains that TRUNCATE and REFERENCES are not subject to RLS, even when normal row access is default-denied. Sources: https://www.postgresql.org/docs/16/ddl-rowsecurity.html and https://www.postgresql.org/docs/16/ddl-priv.html.
+
+No direct PostgREST/HTTP TRUNCATE path was demonstrated, so this is recorded as excessive table-level ACL exposure, not a confirmed remote exploit. Add P1 F9.3-011; remove anon/auth privileges in a reviewed migration and verify effective ACLs in isolated validation. Production change remains blocked by the absent migration registry (F9.3-010). No grant/policy/schema change was made.

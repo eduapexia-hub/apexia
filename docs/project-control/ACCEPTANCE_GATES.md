@@ -3170,3 +3170,11 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Repository migration intent reconciliation | OPEN / P1 | 13 SQL files exist. 2026-11-28 schema-only reconstruction states it is not a historical chain; B2F security remediation is explicitly validation-only/not approved for production. |
 | Cross-day failed-retry daily-cap accounting (F9.3-009) | OPEN / P1 | Prior-day created_at persists through retry; subsequent current-day quota count omits the accepted retry. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | No production DDL or security changes until baseline, project-specific review, isolated validation and explicit approval. |
+
+## Session 463 — mail_log table-level ACL exposure
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| mail_log anon/auth ACL least privilege (F9.3-011) | OPEN / P1 | has_table_privilege confirms anon/auth have all seven table privileges including TRUNCATE and REFERENCES. RLS does not apply to TRUNCATE/REFERENCES. Revoke unnecessary privileges in reviewed migration; direct HTTP TRUNCATE path not demonstrated. |
+| Production migration registry (F9.3-010) | BLOCKED / NO REGISTRY | supabase_migrations schema/table absent; do not replay snapshot or validation-only migrations. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Production security correction requires live baseline, isolated validation and explicit approval. |

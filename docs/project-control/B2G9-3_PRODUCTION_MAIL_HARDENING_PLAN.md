@@ -116,3 +116,11 @@ Two repository files require especially careful handling:
 - 20261128184501_b2f_staging_security_remediation_20261128.sql explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log privileges, creates an owner-only read policy, and changes mail_sent_today to SECURITY INVOKER/revokes anon execution. Do not replay this staging migration in production.
 
 F9.3-010 remains OPEN / P1. Before any production DDL, capture an authoritative live schema/ACL/function baseline, map each repository migration to its intended target and disposition, and prepare a project-specific reviewed migration sequence with rollback and validation evidence. Do not invent migration history or apply the schema-only reconstruction/staging security files. No migration was applied in Session 463.
+
+## 11. Session 463 — mail_log TRUNCATE/REFERENCES grants are not protected by RLS (new P1 blocker)
+
+Read-only has_table_privilege checks confirm that both anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER privileges on public.mail_log. The table has RLS enabled and no policies. PostgreSQL's row-security documentation states that the default-deny policy protects normal row operations, but whole-table operations such as TRUNCATE and REFERENCES are not subject to RLS. PostgreSQL's privileges documentation confirms TRUNCATE allows emptying a table.
+
+No direct PostgREST/HTTP route to issue TRUNCATE was demonstrated; do not claim a confirmed remote exploit. Nevertheless, granting TRUNCATE (and the other unnecessary table privileges) to anon/authenticated is a material least-privilege defect. Revoke all privileges from anon/authenticated and grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify effective privileges after applying to an isolated validation target.
+
+This change is not authorized for production in Session 463. F9.3-010 remains a prerequisite: production has no migration registry, so first establish a live schema/ACL/function baseline and reconcile the repository migrations. No production ACL or schema mutation occurred.

@@ -884,3 +884,7 @@ B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/action
 ## Session 463 addendum — migration-history blocker
 
 The active production database has no supabase_migrations schema or schema_migrations table; list_migrations is empty. The repository contains 13 SQL files, but the B2F schema-only reconstruction is expressly not a historical migration chain and the B2F security remediation is explicitly validation-only/not approved for production. New P1 F9.3-010: establish an authoritative live schema/ACL/function baseline before any production DDL. No migration was applied.
+
+## Session 463 addendum — mail_log ACL nuance
+
+has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.

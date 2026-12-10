@@ -2824,3 +2824,9 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - 2026-11-28 B2F schema-only reconstruction header states it is a current schema snapshot, NOT a reconstructed historical migration chain. Its mail_log definition has status default 'sent'; it enables RLS and grants all table privileges to anon/authenticated/service_role.
 - 2026-11-28 B2F staging security remediation header explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log privileges, grants narrow owner-only status/created_at read, creates an owner-only policy and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. Do not replay it to production.
 - New P1 F9.3-010: absent production migration registry prevents determining which repository migrations, if any, were applied. Build an authoritative live schema/ACL/function baseline before any production DDL.
+
+## Session 463 addendum — mail_log ACL capability check
+
+- Read-only has_table_privilege query for anon and authenticated returned true for SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log.
+- RLS is enabled and pg_policies has zero rows for mail_log. This default-denies normal row operations but does not protect TRUNCATE or REFERENCES; see PostgreSQL Row Security Policies and Privileges documentation: https://www.postgresql.org/docs/16/ddl-rowsecurity.html and https://www.postgresql.org/docs/16/ddl-priv.html.
+- A direct PostgREST/HTTP TRUNCATE path was not demonstrated. Treat this as excessive table-level ACL exposure, not proof of a successful remote exploit. Revoke anon/auth privileges in a reviewed migration; no production change made.

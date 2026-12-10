@@ -3376,3 +3376,7 @@ B2G-9.3 remains **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. On PR #30 branch `s
 ### Session 463 addendum — production migration registry
 
 Further read-only reconciliation confirmed that the production database has no supabase_migrations schema and no supabase_migrations.schema_migrations table; Supabase list_migrations is empty. The repository has 13 SQL migration files. The B2F schema-only reconstruction expressly says it is not a historical migration chain, while the B2F security remediation explicitly says validation-only / not approved for production. This creates P1 F9.3-010: no authoritative migration ledger exists to prove which repository SQL files were applied. Establish a live schema/ACL/function baseline before preparing any production migration. No migration was applied.
+
+### Session 463 addendum — mail_log table-level ACL nuance
+
+Further read-only has_table_privilege checks confirm anon and authenticated have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS with no policies default-denies normal row operations, but PostgreSQL documents that TRUNCATE and REFERENCES are not subject to RLS. No direct HTTP/PostgREST TRUNCATE path was demonstrated. Record P1 F9.3-011 and remove these unnecessary grants through a reviewed migration; no production ACL change was made.

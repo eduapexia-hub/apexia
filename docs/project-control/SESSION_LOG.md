@@ -1,3 +1,10 @@
+## Senior Session 463 addendum — mail_log table-level ACL exposure (2026-12-10)
+
+- Read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log.
+- RLS is enabled with no policies, default-denying normal row operations; PostgreSQL documents that TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated.
+- Added P1 F9.3-011: excessive table-level ACL exposure. Revoke anon/auth privileges through a reviewed migration; no production change made.
+- F9.3-010 remains a prerequisite: production has no supabase_migrations schema/table, so migration history must be reconstructed from an authoritative live baseline. B2F security SQL remains validation-only.
+
 ## Senior Session 463 addendum — production migration registry reconciliation (2026-12-10)
 
 - Read-only production query confirms the supabase_migrations schema and schema_migrations table are absent; Supabase list_migrations returned empty.
