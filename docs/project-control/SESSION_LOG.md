@@ -1,3 +1,12 @@
+## Session 462 full build/regression validation
+
+- Expanded CI run 48500854617 completed SUCCESS at exact source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`.
+- Node guard 61 assertions PASS; Deno lifecycle/mail-log fake-client tests 16/16 PASS.
+- npm ci, TypeScript, production build/static export PASS (1,300/1,300 pages, 2/2 export); B2G-8.3 6/6, B2G-8.4 network 28/28 and admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2.
+- Deployed Supabase/provider, concurrency, pending recovery, retention/data-rights/export-delete, real device/browser/a11y remain open. No production mutation.
+
+---
+
 ## Session 462 final-head verification
 
 - Final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; compare from tested source SHA `5eb86c6` is documentation/report-only.
