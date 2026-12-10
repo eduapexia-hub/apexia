@@ -1,3 +1,9 @@
+## Session 462 final-head CI confirmation
+
+The focused Node 22 truthfulness + Deno 2 lifecycle/mail-log test workflow passed again on exact final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` (Actions run 48500453846 SUCCESS). GitHub compare shows post-source changes are documentation/report-only. Gate remains limited to repository truthfulness assertions and pure helper/fake-client orchestration tests; full TS/build/regression, deployed Supabase/provider, concurrency, retention, privacy/data-rights, export/delete, device and accessibility remain OPEN.
+
+---
+
 ## Session 462 — B2G-9.3 mail-log adapter and CI update
 
 | Gate | Status | Evidence / next action |
