@@ -1,3 +1,9 @@
+## Senior Session 462 — mail-log orchestration tests and expanded CI (2026-12-10)
+
+B2G-9.3 remains **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. Extracted mail-log claim/retry/finalization orchestration into `mail-log.ts`, added fake fluent-client tests and explicit lookup-error logging, and expanded focused CI to run Node 22 repository truthfulness assertions plus Deno 2 lifecycle and mail-log suites. GitHub Actions run [48500203820](https://github.com/eduapexia-hub/apexia/actions/runs/48500203820) completed SUCCESS at exact tested source/workflow SHA `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f`; Node guard reported 61 assertions PASS and Deno suites PASS. Fake-client tests do not prove deployed Supabase query/RLS behavior. Full TypeScript/build/regression, deployed Edge Function/provider/mailbox, global cap concurrency, stale-pending recovery, retention, data-rights/export-delete, browser/device/a11y remain open. PR #30 OPEN/DRAFT/UNMERGED. No DB/production/secrets/deployment/merge action. B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 NOT ELIGIBLE. See Session 462 report.
+
+---
+
 ## Session 461 exact CI result — focused lifecycle tests PASS
 
 GitHub Actions run [48499107776](https://github.com/eduapexia-hub/apexia/actions/runs/48499107776) completed SUCCESS on exact PR head `acdd1501f239435e774f5bb074c5f6f3ad11ebca`. Deno 2 setup, checkout and `deno test supabase/functions/mail-lifeline/lifecycle.test.ts` passed. This validates pure helper tests only, not Supabase adapter/runtime/provider, concurrency, retention, deployed security or overall B2G-9.3. Later branch commits are project-control documentation only.
