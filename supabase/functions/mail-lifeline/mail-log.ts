@@ -1,4 +1,4 @@
-import { canClaimExistingStatus } from "./lifecycle.ts";
+import { canClaimExistingStatus, parseSentCount } from "./lifecycle.ts";
 
 export interface MailLogResult {
   data: { id?: string; status?: unknown } | null;
@@ -69,4 +69,35 @@ export async function finishMailLog(
     return false;
   }
   return true;
+}
+
+interface MailCountResult {
+  count: number | null;
+  error: { code?: string; message?: string } | null;
+}
+
+interface MailCountQuery extends PromiseLike<MailCountResult> {
+  select(columns: string, options: { count: "exact"; head: true }): MailCountQuery;
+  in(column: string, values: string[]): MailCountQuery;
+  gte(column: string, value: string): MailCountQuery;
+  lt(column: string, value: string): MailCountQuery;
+}
+
+export interface MailCountClient {
+  from(table: string): MailCountQuery;
+}
+
+export async function countReservedMailSlots(
+  db: MailCountClient,
+  dayStart: string,
+  dayEnd: string,
+): Promise<number> {
+  const { count, error } = await db.from("mail_log")
+    .select("id", { count: "exact", head: true })
+    .in("status", ["sent", "pending", "unknown"])
+    .gte("created_at", dayStart)
+    .lt("created_at", dayEnd);
+
+  if (error) throw new Error("mail_log daily count failed: " + (error.code ?? error.message ?? "unknown"));
+  return parseSentCount(count);
 }
