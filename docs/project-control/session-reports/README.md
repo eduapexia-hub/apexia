@@ -2142,3 +2142,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md](SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md) | Sole Senior — B2G-9.3 additional data lifecycle and admin export inventory | Identifies two additional local learning answer/timestamp stores, last-visit/admin/preference state, Admin Students subset CSV including historical location columns, and mail-lifeline recipient-address logging. Source-only; no live data, retention, runtime/build/CI, device/a11y or mailbox checks. B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 457)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md](SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md) | Sole Senior — B2G-9.3 Auth and mail-log lifecycle reconciliation | Confirms sign-out is not account deletion; Supabase client has no explicit auth storage override; mail_log recipient storage and source writer identified; flags schema-only reconstruction grants vs Step 527 RLS/service_role intent for deployed reconciliation. Source-only; no live ACL/RLS/runtime checks or changes. B2G-9.3 remains open. |
