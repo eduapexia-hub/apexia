@@ -65,7 +65,7 @@ export default function DashboardPage() {
         {!profile.onboarded && (
           <Link href="/onboarding" className="card-gold hero-glow mt-6 flex items-center gap-4 p-5">
             <span className="text-4xl">🎯</span>
-            <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">Personalise Apexia in 20 seconds</span><span className="text-[.88rem] font-medium">Choose your target exams — deadlines, dashboard and email alerts will follow only YOUR exams.</span></span>
+            <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">Personalise Apexia in 20 seconds</span><span className="text-[.88rem] font-medium">Choose target exams to personalize available dashboard views. Email alert delivery is not active, and exam dates depend on published information.</span></span>
             <span className="btn-gold !min-h-[44px] shrink-0 !px-4 !text-[.85rem]">Start →</span>
           </Link>
         )}
