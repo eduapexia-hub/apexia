@@ -6,7 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { deliveryStatus, hasDailyCapacity, parseSentCount, type ProviderOutcome } from "./lifecycle.ts";
+import { deliveryStatus, hasDailyCapacity, type ProviderOutcome } from "./lifecycle.ts";
 import { claimMailLog, countReservedMailSlots, finishMailLog, type MailCountClient, type MailLogClient } from "./mail-log.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
