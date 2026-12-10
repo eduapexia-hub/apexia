@@ -1,0 +1,32 @@
+name: B2G-9.3 Jobs API anonymous HTTP probe
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "scripts/security/b2g93-jobs-api-anon-http-probe.mjs"
+      - ".github/workflows/b2g93-jobs-api-anon-http-probe.yml"
+      - "lib/supabase.ts"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g93-jobs-api-anon-http-probe-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  anon-http-probe:
+    name: read-only-anonymous-Data-API
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out exact PR candidate
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Probe anonymous Data API without reading row contents
+        run: node scripts/security/b2g93-jobs-api-anon-http-probe.mjs
