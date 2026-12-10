@@ -1,3 +1,14 @@
+## Session 461 exact CI update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Lifecycle helper tests | PASS — EXACT CI | Run 48499107776 SUCCESS at `acdd1501f239435e774f5bb074c5f6f3ad11ebca`; Deno 2 lifecycle test step passed. |
+| Supabase claim/finalization adapter | OPEN / NOT TESTED | Add fake-client tests for insert, unique collision, failed-only conditional claim, sent/pending duplicate, update error and no-row finalization. |
+| Daily cap concurrency | OPEN / NOT ATOMIC | Per-invocation check can race across concurrent invocations; reviewed transactional reservation or explicit qualification required. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Full runtime, privacy, accessibility, retention, data-rights and deployed gates remain open. |
+
+---
+
 ## Session 461 — B2G-9.3 mail-lifecycle gates (2026-12-10)
 
 | Gate | Status | Evidence / next action |
