@@ -69,3 +69,8 @@ The workflow is deliberately limited to pure lifecycle tests. It does not access
 5. Continue the full B2G-9.3 manual/deployed privacy, accessibility, data-rights, retention, mail-provider and export/delete acceptance matrix.
 
 No production mutation occurred.
+
+
+## Session 461 verification addendum — push-trigger follow-up
+
+Added a push trigger restricted to the active PR branch and the same mail-lifecycle paths, so the focused test workflow can run on branch updates as well as PR synchronization and manual dispatch. Workflow update commit: `eb30c5f309142b403598abfa9ca569bb23587935`. Exact push and pull_request run queries for this SHA still return zero; commit status remains pending with zero status records. Therefore the workflow is committed but execution is NOT VERIFIED. Do not interpret an empty run list as a pass or a failure. PR #30 remains OPEN/DRAFT/UNMERGED. Later control-document commits are documentation-only.
