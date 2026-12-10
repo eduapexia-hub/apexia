@@ -2,7 +2,7 @@
 
 ## Session 466 — current verified checkpoint (10 December 2026)
 
-**Live PR stack:** PR #30 OPEN / DRAFT / UNMERGED at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN / DRAFT / UNMERGED at `05a54c3e1596042d1f3324fe18e61609b2b46a95`, stacked on PR #30. Session 466's report and control updates are written on PR #31 only; no application/workflow source changed.
+**Live PR stack (post-Session 466 docs update):** PR #30 OPEN / DRAFT / UNMERGED at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN / DRAFT / UNMERGED at `93b445e63819ca3d89e4903b05250de4d60cd42f`, stacked on PR #30. The Session 466 report and control updates are documentation-only commits on PR #31; application/workflow source is unchanged.
 
 **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Read-only production inspection confirms deployed mail-lifeline v4 and push-lifeline v3 remain active, with four active mail/push Cron jobs. Scheduler histories are successful; the 12 latest retained matched instant-mail and 12 push-news responses report zero sends. Production has one profile with no alert email and zero push subscriptions. This is not proof that delivery capability is disabled or that no historical message was ever sent. Current push unsubscribe UI does not match deployed v3; branch push code depends on a missing production rate-limit RPC/table. The cross-day mail retry defect and non-atomic cap remain open.
 
