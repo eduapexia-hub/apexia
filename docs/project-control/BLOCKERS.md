@@ -1,3 +1,14 @@
+## Session 462 full CI result
+
+- **Automated source/build/regression gates — PASS:** Actions 48500854617 SUCCESS at exact SHA `aead21f`; npm ci, TypeScript, production build/static export, Node truthfulness guard (61 assertions), Deno mail lifecycle/fake-client (16/16), B2G-8.3 (6/6), B2G-8.4 network (28/28) and admin (16/16), B2G-8.5 (10/10), B2G-8.6 (2/2). See report for build details.
+- **F9.3-008 deployed Supabase behavior remains OPEN:** fake-client orchestration tests do not verify actual Supabase query builder, unique index, grants/RLS, deployed function or provider.
+- **Daily cap concurrency OPEN:** per-invocation count check is not an atomic global reservation.
+- **Pending recovery/provider reconciliation OPEN:** stale pending and provider-accepted/finalization-failed paths need explicit operational policy.
+- **Retention/data-rights/export-delete OPEN:** no approved retention or complete propagation/fulfilment evidence.
+- **Manual/deployed acceptance OPEN:** browser/device/assistive technology, privacy, deployed DB/function/provider/mailbox not verified.
+
+---
+
 ## Session 462 final-head CI confirmation
 
 Focused CI run 48500453846 SUCCESS on final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; Node truthfulness guard and Deno lifecycle/mail-log fake-client tests passed. This closes only the focused automated source-test gate. It does not close deployed Supabase query/RLS, global cap concurrency, stale pending recovery, provider reconciliation, retention, data-rights/export-delete or full build/runtime/device/accessibility blockers.
