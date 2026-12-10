@@ -1,3 +1,10 @@
+## Session 452 — data-rights SOP draft and operational blockers
+
+- **F9.3-004 remains OPEN / NOT OPERATIONAL:** Session 452 drafted a handling SOP at `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md`. It is for owner review only; inbox access/delivery, named backup, restricted case system, approved identity verification, response/completion target, escalation and secure fulfilment remain unverified/unapproved. Do not publish a live request channel or SLA.
+- **Complete export/deletion remains BLOCKED:** SOP explicitly distinguishes limited Supabase onboarding profile fields from browser/device-local study data and unlinked push registry rows. Complete Auth/app/provider/log/backup/local-device lifecycle and fulfilment tests are not established; do not claim account-wide export/delete or delete data.
+- PR #30 source/control docs remain OPEN/DRAFT/UNMERGED; exact ending head must be reconciled after all sequential commits. No runtime, mailbox, live DB or deployed tests were run in Session 452.
+
+---
 ## Senior Session 448 — retention and data-rights decision blockers (2026-12-10)
 
 - **F9.3-003 / P1 — retention policy OPEN:** inspected `push_subscriptions` stores endpoint and subscription keys, targets and timestamps; no auth-user ownership field appears in the inspected migration. The inspected Edge Function implements endpoint+key-matched unsubscribe but no age-pruning path. `push_log` is also defined without a retention rule in the inspected migration; rate-limit RPC backing-state lifecycle is not yet fully inventoried. Do not infer deployed state or delete rows. Proposal: `docs/b2g/B2G-9.3_PUSH_RETENTION_AND_DATA_RIGHTS_WORKFLOW_PROPOSAL_SESSION448_2026-12-10.md`.
