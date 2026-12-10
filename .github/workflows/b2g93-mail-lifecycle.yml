@@ -4,8 +4,11 @@ on:
   push:
     branches:
       - senior/b2g92-truthfulness-audit-2026-12-10
+      - senior/b2g93-alert-runtime-truthfulness-2026-12-10
     paths:
       - "supabase/functions/mail-lifeline/**"
+      - "supabase/functions/push-lifeline/**"
+      - "supabase/migrations/**"
       - "package.json"
       - "scripts/assert-b2g92-truthfulness.mjs"
       - "components/**"
@@ -15,6 +18,8 @@ on:
   pull_request:
     paths:
       - "supabase/functions/mail-lifeline/**"
+      - "supabase/functions/push-lifeline/**"
+      - "supabase/migrations/**"
       - "package.json"
       - "scripts/assert-b2g92-truthfulness.mjs"
       - "components/**"
@@ -49,10 +54,14 @@ jobs:
         uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-      - name: Type-check the Edge Function entrypoint
+      - name: Type-check the mail Edge Function entrypoint
         run: deno check supabase/functions/mail-lifeline/index.ts
       - name: Run mail delivery lifecycle unit tests
         run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts
+      - name: Type-check the push subscription Edge Function entrypoint
+        run: deno check supabase/functions/push-lifeline/index.ts
+      - name: Run push subscription validation tests
+        run: deno test supabase/functions/push-lifeline/tests/validation_test.ts
 
   web-regression:
     runs-on: ubuntu-latest
