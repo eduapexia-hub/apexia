@@ -1,3 +1,29 @@
+# Blocker classification and action boundaries — Session 464
+
+Do not treat every open item as a blocker for every milestone. Record the exact action blocked and the frozen criterion failed. Older P0/P1 labels are provisional until impact, reachability and active-scope mapping are revalidated.
+
+### Active B2G-9.3 items
+
+- **F9.3-009 — confirmed mail quota accounting defect:** prior-day failed retry retains old `created_at`; subsequent current-day quota queries undercount. Fix with an attempt ledger/timestamp plus atomic reservation; test cross-day retry, another same-day invocation and concurrent requests. It blocks acceptance/enabling of the mail-send capability if that capability is in scope; otherwise track as a mail-service blocker.
+- **F9.3-010 — production DDL prerequisite:** no authoritative production migration registry was visible. Reconstruct live schema/ACL/function baseline before any DDL. This blocks a production migration, not unrelated source QA.
+- **F9.3-011 — least-privilege risk:** anon/auth have all seven checked mail_log table privileges, including TRUNCATE/REFERENCES; RLS enabled/no policies. No direct PostgREST/HTTP TRUNCATE path demonstrated; recipient-row exposure not proven. Complete bounded reachability/RPC analysis before calling it exploitable or retaining P1. Any fix requires a reviewed, project-specific migration and approval.
+- **Mail-lifeline production divergence:** deployed v4 was old in last read-only check; branch changes are not deployed. No deployed-verification claim; any deployment separately owner-approved.
+- **Global cap / pending recovery / provider reconciliation:** resolve/validate before relying on production sending; design and test in isolation. No production DDL/function deployment by default.
+- **Retention / data rights / export-delete:** policy, full data map, mailbox delivery test and operational fulfilment remain open. Owner/associate inbox monitoring is already confirmed; do not ask again.
+- **Manual QA:** responsive, keyboard, screen reader, contrast, 200% zoom, no-JS and supported-device evidence remain unrun unless a later report proves execution.
+
+### Package boundaries
+
+- 9.3: responsive/accessibility/privacy/security checks on the frozen user-facing surface and its in-scope defects.
+- 9.4: integrated exact-SHA build/regression across B2G-2…9 and M2B/M3/M4 consumers.
+- 9.5: independent review and defect disposition.
+- 9.6: B2G product-track result.
+- Migration history is a prerequisite to production DDL, not a generic reason to reopen sealed 9.0–9.2 or repeat full audits.
+
+No production schema, grant, RLS, RPC, Auth, secret, function, data, deployment or deletion action occurred in Session 464.
+
+---
+
 ## Session 462 — production mail security and runtime blockers confirmed
 
 - **Production function stale — P0:** active `mail-lifeline` is still version 4. Read-only source retrieval confirms pre-send insert with no explicit status (table default marks sent), no provider-failure transition, and malformed RPC count becomes zero. Session 461/462 corrected source is NOT deployed.
