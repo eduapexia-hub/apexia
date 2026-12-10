@@ -1,3 +1,35 @@
+# Project control centre — start here
+
+## Canonical senior-developer entry points
+
+1. **`/ApexJobMasterGPT.md`** — mandatory operating instructions, takeover bootstrap, scope lock, approvals, exact-SHA tests and relay.
+2. **`M5_M6_MASTER_EXECUTION_PLAN.md`** — consolidated M5 R0–R11 and B2G-7/8/9 sequence, F9.3 scope classification, M5 acceptance and proposed M6 WBS.
+3. **`CURRENT_STATE.md`** — newest verified checkpoint; re-fetch live metadata.
+4. **`ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `DECISIONS.md`** — gate status, blocker relevance, approvals and qualifications.
+5. **`WORK_REGISTER.csv`, `EVIDENCE_INDEX.md`, `SESSION_LOG.md`** — active tasks, evidence and chronology.
+6. **`session-reports/README.md`** — report index; read newest report and follow only direct links.
+7. **`IDENTIFIER_COLLISIONS.md`** — legacy duplicate decision/work IDs; use exact title/date until references are safely reconciled.
+
+## Publication and mirror status
+
+The v3.0 manual and reset control-centre documents are on PR #31's branch `senior/control-centre-m5-m6-reset-2026-12-10` (OPEN / DRAFT / UNMERGED), stacked on PR #30. They are **not yet present on the default branch**. The Library `/ApexJobMasterGPT.md` mirror was fetched back and exact-text matched to the branch file; this does not merge or publish the PR. Use the branch-specific file URL and verify live PR state.
+
+## Takeover principle
+
+Do not restart from chat history or old branch names. Verify live branch/PR/head, read latest checkpoint and report, reuse frozen baselines and execute only the next registered delta. A new finding must be classified before it expands the active milestone. One coherent update per meaningful session; preserve historic reports and owner decisions. Full rules: root `ApexJobMasterGPT.md` §§1–13.
+
+## Current milestone truth
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 466's read-only runtime reconciliation; active mail/push schedules and stale deployed functions are explicit blockers. B2G-8.3 separately remains OPEN; B2G-8.6 remains owner-sealed with qualifications; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+
+---
+
+## Session 466 — scheduled production runtime reconciliation
+
+Four active production Cron jobs target the old deployed mail/push functions (mail v4; push v3). Twelve retained matched instant-mail and twelve push-news responses reported zero sends; current production has one profile with no alert email and zero push subscriptions. Current push unsubscribe UI does not match deployed v3; branch push source depends on a missing production rate-limit RPC/table. Mail cross-day retry and global cap remain blockers. Eight SECURITY DEFINER views in the `jobs` schema require bounded API/security review; anonymous HTTP exposure is not proven. No production mutation. B2G-9.3 remains open; see [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md).
+
+---
+
 ## Session 463 — exact-head CI pass; production mail blockers remain
 
 PR #30 remains OPEN/DRAFT/UNMERGED. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regression suites. Read-only production inspection confirms mail-lifeline v4 is old, mail_log RLS/no policies and broad anon/auth grants, public SECURITY DEFINER mail_sent_today, empty migration listing and inactive validation project. New P1 F9.3-009: prior-day failed retry retains old created_at and is omitted from subsequent current-day quota counts. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head full CI run 48504464082 passed on that SHA. Session 463 project-control/report updates were committed afterward as documentation-only changes (first docs commit `d7dade52eaa6d581947eb813073c1360d11818ec`); no application-source changes followed the tested candidate. Fetch the live PR head before any further commit.

@@ -1,3 +1,50 @@
+# Session 466 — production runtime, scheduled delivery and security evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #30 OPEN/DRAFT/UNMERGED at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN/DRAFT/UNMERGED at `05a54c3e1596042d1f3324fe18e61609b2b46a95` | Starting state before this control-document update; refresh live metadata after commit. |
+| Exact source CI | SHA `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) SUCCESS | Node/Deno, Edge Function type-check, TypeScript/build and B2G-8.3–8.6 tests pass at exact SHA; not deployed/manual proof. |
+| Production Edge Functions | mail-lifeline ACTIVE v4 digest `ffb778e4dd6eb587d5f1d00d1d32a444d460ed49244d5a7bafe4d7d92b094669`; push-lifeline ACTIVE v3 digest `bec4218d315565d24a2be9a1af9f75249356a3ba949e9e7b27d50665df827a0c` | Production remains on older implementations; no deployment occurred. |
+| Active mail schedules | `apexia-mail-digest` `30 2 * * *` (30/30 retained scheduler runs succeeded); `apexia-mail-instant` `15,45 * * * *` (1,436/1,436) | Scheduler executions are active/successful; does not itself prove provider delivery. |
+| Active push schedules | `apexia-push-news` `5,35 * * * *` (1,435/1,435); `apexia-push-reengage` `30 3 * * *` (30/30) | Scheduler executions are active/successful; no payload/secret retrieved. |
+| Recent response counts | 12 matched retained instant-mail and 12 push-news responses: HTTP 200, `sent=0` | Sampled retained response records only; not all historical digest/reengagement/provider logs. |
+| Live data counts | profiles=1; checked alert_email/signup_city/signup_region/dob/district values=0; push_subscriptions=0; mail_log=1; pending=0; failed=0 | Aggregate-only query; no individual profile/recipient/endpoint/body/auth row read. |
+| Push runtime dependency | Deployed push v3 lacks unsubscribe; branch push source calls `consume_push_rate_limit`; production catalog has no such function or rate-limit backing relations | Branch push function cannot be deployed unchanged; R-018 migration is validation-only. |
+| RLS and owner checks | RLS enabled on checked app tables; own-user policies on profile/attempt/follow/progress; owner-only write paths; `is_owner_admin()` checks signed-in profile role | Read-only catalog/source evidence, not hostile-user UI or HTTP test. |
+| Table grants | anon/auth broad grants incl. TRUNCATE/REFERENCES; no row policies on mail_log/push_subscriptions/push_log | Normal row access is RLS-denied; TRUNCATE/REFERENCES are outside RLS. No direct HTTP path proven. |
+| SECURITY DEFINER views | Eight `jobs` views flagged; anon/auth have schema USAGE + SELECT; `jobs.search(text)` executable | API exposed-schema configuration and anonymous HTTP reachability not verified. No exploit/breach asserted. |
+| Migration history | Supabase migration list empty; no `supabase_migrations.schema_migrations` visible | Does not prove no SQL was applied; means historical migration chain cannot be assumed. No DDL applied. |
+| Manual/operational gates | Responsive/a11y/device, mailbox/case handling, retention, export/delete and provider delivery tests not executed | Explicit 9.3 gates remain open. |
+
+---
+
+# Session 465 — manual mirror and identifier-integrity evidence
+
+| Evidence | Exact reference | What it proves / limitation |
+|---|---|---|
+| Library senior manual | `/ApexJobMasterGPT.md` v3.0; modified 2026-12-10 | Full fetched-back text exactly matches repository-root manual blob `b2afdcf75b3af0fd6be382e27774552fd902edce` (148 lines). This is a Library mirror, not evidence that PR #31 has merged. |
+| PR #31 branch | `senior/control-centre-m5-m6-reset-2026-12-10`; starting HEAD `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`; base PR #30 head `d79ce579bff0ead40410d89149adca146bc1c472` | OPEN / DRAFT / UNMERGED at start of Session 465. Refresh live PR metadata and resulting branch HEAD before further edits. |
+| Cloudflare Pages integration | Check run `149075839389` for commit `e1c866d`; `IN_PROGRESS — Building` | External Pages check is running. Preview vs production target is not established; no deployed verification is claimed. GitHub Actions push/pull_request run query returned none. |
+| Decision identifier correction | `DECISIONS.md#D-PC-027` | Session 464 reset decision now has a unique ID; historical 2026-11-25 D-PC-001 remains unchanged. |
+| Legacy identifier audit | `IDENTIFIER_COLLISIONS.md` | Lists remaining duplicated historical decision/work IDs and the compound-reference rule; no historical entries deleted or silently renumbered. |
+| Session 465 | `session-reports/SESSION-2026-12-10-465-senior-control-centre-mirror-and-identifier-audit.md` | Scope, verification, limitations, protected milestones and next action. |
+
+---
+
+# Session 464 — control-reset evidence anchors
+
+| Evidence | Exact reference | What it proves / limitation |
+|---|---|---|
+| PR #30 | `senior/b2g92-truthfulness-audit-2026-12-10`, observed head `d79ce579bff0ead40410d89149adca146bc1c472`, base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09` | OPEN / DRAFT / UNMERGED at reset; refresh before further work. |
+| Tested application/workflow candidate | `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) | SUCCESS at that exact candidate. Does not claim CI ran on the later documentation head. |
+| Session 463 report | `session-reports/SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md` | Cross-day retry defect, empty migration listing, broad table ACL and deployed mail-lifeline v4; read-only, no production mutation. |
+| D-B2G-035 | `DECISIONS.md#D-B2G-035` | 9.2 qualified owner seal and release of 9.3; preserve its scope/qualifications. |
+| Canonical senior manual | `/ApexJobMasterGPT.md` v3.0 | Mandatory incoming senior operating instructions. |
+| M5/M6 execution plan | `M5_M6_MASTER_EXECUTION_PLAN.md` v1.0 | R0–R11/B2G-7/8/9 WBS, F9.3 classification, M5 R10 and proposed M6 stages. |
+| Session 464 | `session-reports/SESSION-2026-12-10-464-senior-control-centre-reset-m5-m6-relay-system.md` | Control changes, evidence reused, safety boundary and next task. |
+
+---
+
 ## Session 462 exact builder and production schema evidence
 
 - Full exact CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node 61 assertions, Deno 19/19 (includes real Supabase JS 2.109.0 query-builder mock), npm ci, TypeScript, production build/static export, adjacent B2G regression suites.

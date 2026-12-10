@@ -1,3 +1,54 @@
+# Authoritative current state — Session 466 (10 December 2026)
+
+## Session 466 — current verified checkpoint (10 December 2026)
+
+**Live PR stack:** PR #30 remains OPEN / DRAFT / UNMERGED on `senior/b2g92-truthfulness-audit-2026-12-10`; PR #31 remains OPEN / DRAFT / UNMERGED on `senior/control-centre-m5-m6-reset-2026-12-10`, correctly stacked on PR #30. Session 466 report and control updates are documentation-only commits on PR #31; application/workflow source is unchanged. Re-fetch live PR metadata before the next write.
+
+**B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Read-only production inspection confirms deployed mail-lifeline v4 and push-lifeline v3 remain active, with four active mail/push Cron jobs. Scheduler histories are successful; the 12 latest retained matched instant-mail and 12 push-news responses report zero sends. Production has one profile with no alert email and zero push subscriptions. This is not proof that delivery capability is disabled or that no historical message was ever sent. Current push unsubscribe UI does not match deployed v3; branch push code depends on a missing production rate-limit RPC/table. The cross-day mail retry defect and non-atomic cap remain open.
+
+**Security/data lifecycle:** broad anon/auth table grants remain; RLS is enabled, with no row policies on mail_log/push_subscriptions/push_log; no direct HTTP TRUNCATE path was demonstrated. Supabase flags eight SECURITY DEFINER views in `jobs`; anonymous HTTP/API schema exposure was not established. Production migration listing is empty and no migration registry is visible. Owner/associate inbox coverage is owner-confirmed; mailbox test, case controls, identity verification, escalation/response target and end-to-end fulfilment remain open.
+
+**Automated evidence:** Actions [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) SUCCESS at source/workflow SHA `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; it includes mail lifecycle and full web-regression build, TypeScript and B2G-8.3–8.6 suites. This does not close deployed or manual acceptance.
+
+**Separate submilestones:** B2G-8.3 remains OPEN / NOT SEALED; B2G-8.6 remains owner-sealed with qualifications under D-B2G-030. D-B2G-031/034/035 seals are preserved. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+**Next action:** resolve and fix the 9.3 production/runtime mismatch, source-level mail cap and push unsubscribe/rate-limit dependency; complete scoped security/API review and real manual/accessibility/data-rights tests; obtain independent review and explicit owner acceptance. **Do not start 9.4 before 9.3 closes.** No production mutation, deploy, merge or acceptance occurred.
+
+Full detail: [Session 466 report](session-reports/SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md).
+
+---
+
+## Historical checkpoint — Session 465
+
+**Session 465 verification:** Library `/ApexJobMasterGPT.md` is v3.0 and its full fetched-back text exactly matches the repository-root manual on this branch (148 lines; repository blob `b2afdcf75b3af0fd6be382e27774552fd902edce`). The repository version remains on PR #31's draft branch; it is not yet merged into the default branch. Use the branch-specific manual link and refresh GitHub before editing.
+
+**Control branch:** PR #31 OPEN / DRAFT / UNMERGED; branch `senior/control-centre-m5-m6-reset-2026-12-10`; Session 465 started from `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`, stacked on PR #30's observed head `d79ce579bff0ead40410d89149adca146bc1c472`. Refresh the exact resulting branch HEAD after this documentation-only commit. PR #30 remains OPEN / DRAFT / UNMERGED; refresh both PRs before work.
+
+**External Cloudflare status:** GitHub check run `149075839389` (`Cloudflare Pages`) for this documentation-only commit is **IN_PROGRESS — “Building”**; <https://dash.cloudflare.com/?to=/57b2e9329664cf6704da924f0d6eca8c/pages/view/apexiawb/09f8848d-0f5c-4819-b3f6-d263d2386e6a>. Push and pull_request GitHub Actions workflow-run queries returned no workflow runs. The available evidence does not identify whether the Pages target is a preview or production deployment. Do not call it deployed, successful or production-verified; owner/next senior must inspect the Cloudflare project status before making that claim. No direct Cloudflare deploy command was invoked.
+
+**Identifier-integrity correction:** the Session 464 reset decision is now D-PC-027; historical D-PC-001 remains the 2026-11-25 development-base decision. Additional pre-existing decision/work-register collisions are documented in `IDENTIFIER_COLLISIONS.md`; historical entries are preserved and must be referenced by exact heading/title until a cross-reference-safe remap is completed.
+
+**Milestone truth unchanged:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN / NOT SEALED; D-B2G-031/034/035 qualified seals preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No merge, production change or milestone acceptance occurred.
+
+**Next action:** refresh PR #30/#31 and complete the bounded F9.3-001…011 disposition matrix against frozen 9.3 criteria. Resolve whether mail-sending is within the frozen 9.3 product surface before implementing F9.3-009 work. Do not repeat accepted 9.0–9.2 audits or start M6.
+
+---
+
+
+**Control reset:** Repository-root `ApexJobMasterGPT.md` v3.0 is the canonical senior manual. `M5_M6_MASTER_EXECUTION_PLAN.md` is the consolidated execution WBS. The Library copy is a mirror, not the status authority. Every senior verifies live branch/PR/head and uses delta-only revalidation.
+
+**PR stack at reset:** PR #30 OPEN / DRAFT / UNMERGED; branch `senior/b2g92-truthfulness-audit-2026-12-10`; base `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`; observed head `d79ce579bff0ead40410d89149adca146bc1c472`. The control reset is on a separate draft branch stacked on that head. Re-fetch before any further edit.
+
+**Validation truth:** application/workflow candidate `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5` passed Actions run 48504464082, including mail-lifecycle and web-regression jobs, TypeScript/build and B2G-8.3–8.6 source suites. Later PR #30 descendants to the observed head were recorded as documentation-only. Do not claim the run executed on the later docs head; repeat only if relevant source/workflow/inputs changed or a gate requires it.
+
+**Milestones:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN / NOT SEALED; B2G-9.0, 9.1 and 9.2 qualified owner seals D-B2G-031/034/035 preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+**Immediate next action:** freeze and classify F9.3-001…011 against the accepted 9.3 criteria. Fix only confirmed in-scope defects; complete specific manual/accessibility/security checks; then 9.4 exact integration, 9.5 independent review and 9.6 product disposition. Do not redo 9.0–9.2 or unrelated source inventories absent a concrete trigger.
+
+**Safety:** $0 only; no Termux; no production database/schema/Auth/RLS/ACL/RPC/secrets/deploy, merge, branch rewrite, paid resources or destructive data actions were performed or authorized by this reset.
+
+---
+
 ## Senior Session 463 — B2G-9.3 takeover and exact-head validation (2026-12-10)
 
 PR #30 remains OPEN / DRAFT / UNMERGED. The tested source/workflow candidate was `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; exact-head CI run 48504464082 passed on that SHA. Session 463 project-control/report updates were committed afterward as documentation-only changes; no application-source changes followed the tested candidate. Fetch the live PR head before any further commit. The branch advanced during bootstrap from `da1192cb1d9cf1cb5e2f4e7c531576423c4476bd`; current PR metadata was re-fetched. Exact current-head GitHub Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including repository truthfulness guard, Deno lifecycle/mail-log/Supabase JS builder tests, Edge Function type-check, TypeScript, production build and B2G-8.3–8.6 regression suites. Earlier full CI run 48502085319 also passed at an older candidate; current-head run supersedes it.

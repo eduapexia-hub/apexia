@@ -1,3 +1,27 @@
+## New report — 2026-12-10 (Session 466)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md](SESSION-2026-12-10-466-senior-B2G9-3-extended-production-and-scheduled-runtime-reconciliation.md) | Senior — B2G-9.3 production runtime, mail/push schedules and lifecycle reconciliation | Confirms four active production Cron jobs target mail/push Edge Functions (mail v4, push v3). Twelve retained matched instant-mail and twelve push-news responses report zero sends; current profile/subscription counts are one/no alert email and zero subscriptions. Documents push unsubscribe/RPC mismatch, cross-day mail cap defect, broad ACL/SECURITY DEFINER review, and open manual/data-rights gates. No production mutation; 9.3 remains open. |
+
+---
+
+## New report — 2026-12-10 (Session 465)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-465-senior-control-centre-mirror-and-identifier-audit.md](SESSION-2026-12-10-465-senior-control-centre-mirror-and-identifier-audit.md) | Senior — Library manual synchronization and legacy identifier-integrity audit | Synced Library ApexJobMasterGPT.md v3.0 and exact-text verified 148 lines against PR #31; corrected Session 464's D-PC-001 collision to D-PC-027; catalogued legacy decision/work ID collisions without deleting or renumbering historic records. PR #31 remains draft/unmerged; no app or production changes. |
+
+---
+
+# New report — 2026-12-10 (Session 464)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-464-senior-control-centre-reset-m5-m6-relay-system.md](SESSION-2026-12-10-464-senior-control-centre-reset-m5-m6-relay-system.md) | Senior — control-centre reset and M5/M6 rebaseline | Canonical root manual v3.0; consolidated R0–R11/B2G-7/8/9 execution plan; F9.3-001…011 classification; delta-only revalidation, exact-SHA testing and clean relay. Documentation-only; preserves owner seals/deferrals. M5 not accepted; M6 closed. |
+
+---
+
 ## Session 462 Supabase JS test and production-inspection addendum
 
 Final exact full CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node truthfulness guard 61 assertions; Deno lifecycle/fake-client/real Supabase JS query-builder tests 19/19; npm ci, TypeScript, production build and 1,300-page static export; B2G-8.3 6/6, B2G-8.4 network 28/28/admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2. Read-only production inspection confirms mail-lifeline still deployed v4 with old pre-send logging, mail_log broad anon/auth grants/no policies/default status sent, and mail_sent_today SECURITY DEFINER callable by anon/auth. Migration history empty; validation project inactive. No production mutation. Full details in Session 462 report.

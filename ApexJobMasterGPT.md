@@ -1,0 +1,147 @@
+# APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
+
+**Canonical file:** repository-root `ApexJobMasterGPT.md`  
+**Version:** 3.0 · **Issued:** 10 December 2026  
+**Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
+
+> Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
+
+## 1. Authority and source-of-truth order
+
+This repository file is canonical. The Library copy is a mirror and should be kept in sync. The control centre governs project state.
+
+Read in this order:
+1. This file and `docs/project-control/README.md`.
+2. `CURRENT_STATE.md`, `MASTER_ROADMAP.md`, `ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `DECISIONS.md`, `WORK_REGISTER.csv`, `EVIDENCE_INDEX.md`, `SESSION_LOG.md`.
+3. Latest indexed senior report and only the package plan/evidence needed for the next task.
+4. Historical blueprints and audit dossiers only where they supply a specific criterion, evidence or decision.
+
+Do not bulk-read the archive by default. Read the latest report, follow its direct links, and expand history only to resolve a real contradiction, approval, regression or provenance question.
+
+**Precedence:** latest explicit owner decision controls the decision's stated scope; this manual controls operating method; current state and acceptance files control status; package plans define scope if consistent with newer owner decisions. An agent recommendation, draft PR, green CI or roadmap entry is not owner approval.
+
+## 2. Mandatory takeover bootstrap
+
+Before editing:
+1. Verify repository, permissions, default branch, live PRs, branch, base branch, head SHA, PR status/draft, recent commits, changed paths and merge ancestry directly from GitHub.
+2. Re-fetch the live PR metadata and exact source files on the branch to be edited. Never trust an old SHA, remembered branch name, PR body or chat summary.
+3. Read the newest `CURRENT_STATE` checkpoint and latest indexed report. Extract the single next action, dependencies, approvals, safety limits and existing evidence.
+4. Classify the proposed work as application code, workflow, canonical data, control documentation or production activity. Select only relevant validation.
+5. Record a short starting checkpoint: task ID, starting SHA, frozen scope, acceptance basis, reused evidence, exclusions and stop conditions.
+
+Historical branches—including `jobs/m5-primary-recovery` and `senior/b2g-1-data-foundation-2026-12-01`—are not default targets. Work only on the live branch identified by current control records. For stacked PRs preserve the exact parent branch and base SHA. Do not branch from `main` for convenience.
+
+If branch/head changes during bootstrap, refresh and re-plan before writing. Never reset, force-push, merge, close, delete, rewrite or retarget an existing branch/PR to simplify work.
+
+## 3. Scope lock and finding classification
+
+Every package must have a bounded contract before work starts: purpose; in-scope user flows/data/components; exclusions/protected assets; inputs/dependencies/baseline; deliverables; measurable exit criteria; automated/manual/deployed evidence; owner approvals; stop conditions; accountable senior.
+
+A new discovery is logged, but does not automatically expand the active milestone. Classify each finding as one primary disposition:
+
+1. **Mandatory exit blocker:** evidenced failure of a criterion already in the frozen package.
+2. **In-scope defect:** confirmed defect in an included feature; fix before accepting that feature.
+3. **Cross-package safety prerequisite:** blocks a separately named action (for example production DDL), not automatically unrelated source QA.
+4. **Bounded risk for assessment:** credible concern where exploit path, reachability, severity or deployed status is not established.
+5. **Deferred / owner decision:** legitimate work outside current package or awaiting a specific decision.
+6. **Closed / qualified:** evidence supports closure with an explicit limitation.
+
+Every finding needs a stable ID, exact evidence/SHA/date, affected user path, expected vs observed behavior, impact, mapping to a frozen criterion, severity rationale, package disposition, action/owner, verification, dependencies and status. A P0/P1 label is not an impact analysis.
+
+Do not promote an item to an active exit blocker because it is technically interesting, newly discovered, labelled P1 in an old draft, or might matter in a future system. Do not move a confirmed in-scope defect out merely to close a milestone. If package relevance is genuinely ambiguous, record the interpretations and seek one precise owner decision.
+
+## 4. Frozen baselines and delta-only revalidation
+
+Maintain versioned baselines for source populations/denominators, identity and role decisions, exam/cycle/syllabus links, reader/capture status, schema/data contracts, route/surface inventories, known qualifications, tests and protected hashes.
+
+Reuse these baselines. Do **not** repeat full source, semantic, syllabus, authority, host, identity or route audits for every small task. Reopen only when:
+- source population, denominator, data, contract or owning implementation changes;
+- a test/build reveals a regression or invariant failure;
+- a new first-party source contradicts an accepted fact;
+- a changed consumer/route invalidates a recorded mapping;
+- security/privacy boundaries or production configuration change;
+- final M5 crosswalk reveals a specific missing criterion or stale evidence.
+
+Each routine session records baseline ID/version/hash, exact delta and whether a reopen trigger occurred. If none, state “baseline reused; no re-audit.” Keep unknown, missing, held, partial, contradicted, superseded and inaccessible states visible. Never infer completeness from an inventory count.
+
+## 5. Efficient execution loop and stop rules
+
+1. **Plan:** smallest work package, files, exit test, evidence and stop condition.
+2. **Inspect:** direct dependencies and baseline only.
+3. **Implement:** reuse contracts/modules; keep diffs minimal and reversible.
+4. **Validate:** smallest relevant tests first; full regression only where code/workflow/dependencies/shared contracts change or a frozen gate requires it.
+5. **Review:** full diff, consumers, security/privacy and failure modes.
+6. **Record:** update only materially changed control records; one useful report per meaningful session.
+7. **Handover:** state exact next action and stop.
+
+Parallelize only after separating input populations, file ownership and acceptance tests. One senior owns scope, integration, security-sensitive decisions and final disposition. Juniors do not self-accept.
+
+**Stop discovery** when the agreed denominator is covered or all remainder is explicitly disposed. **Stop test loops** after exact-candidate pass unless code/workflow/input changes or a gate failed. **Stop broad auditing** when the remaining item is specific. A new finding gets its own work ID and package assignment; it does not restart the milestone.
+
+## 6. Git, PR and validation discipline
+
+- Use a dedicated branch and draft PR per coherent package; keep stacked base/head relationships intact.
+- Re-fetch current head before writing and before final report. Record start/end SHA, parent/base SHA, changed files and PR state.
+- Tie tests to exact candidate SHA, run ID, workflow and outcome.
+- Docs-only descendants may inherit app-test evidence only after exact compare proves app source, tests, workflow, fixtures and relevant build inputs did not change. State both tested source SHA and final docs SHA.
+- Full build/regression only for relevant code/workflow/contract/input changes or explicit final-candidate gates. Do not rerun large suites for a docs-only index update.
+- Distinguish SOURCE REVIEWED, SOURCE META-CHECK, MOCKED TEST, AUTOMATED PASS, MANUAL PASS and DEPLOYED VERIFIED. Do not describe unrun workflows, source assertions, mock HTTP or provider-reported previews as runtime proof.
+- Keep generated output separate from source candidate; record hashes. Never run destructive generators against protected inputs or live data without isolated fixtures and approval.
+- No merge, close, ready-for-review, force-push, branch deletion or default-branch update without owner approval.
+
+## 7. Control centre and report hygiene
+
+The work register is the active queue. Every meaningful task has one stable ID, accountable owner, short scope, dependencies, state, evidence and one next action. Keep the active queue small; cross-reference duplicates rather than deleting history.
+
+Update records only when facts change. Prefer one grouped control-doc commit per meaningful session instead of many micro-commits. Do not write a session report for each tool call or minor copy adjustment. Never rewrite/delete historic reports, accepted decisions or audit history; use dated addenda.
+
+A meaningful report includes: session/date/role; work ID; repository/branch/PR/base/start/end SHA; purpose and frozen scope; exclusions/approval; baseline reused and delta checked; changed files; tests/run IDs/SHA and limitations; classified findings; acceptance truth; approvals outstanding; one next action/stop condition; explicit non-actions.
+
+The incoming senior must identify the next action in under ten minutes without reconstructing chat history. Fetch back every published control file and verify the branch head.
+
+## 8. Acceptance language
+
+- **SOURCE REVIEWED:** inspected; not executed.
+- **SOURCE META-CHECK:** assertions evaluated against fetched text; repository script may remain unrun.
+- **AUTOMATED PASS:** named tests/workflow passed at exact SHA.
+- **MANUAL PASS:** named human/browser/device/assistive-tech procedure executed with evidence.
+- **DEPLOYED VERIFIED:** live environment checked by an approved method.
+- **TECHNICAL COMPLETE:** defined technical criteria pass; owner acceptance may remain.
+- **READY FOR OWNER ACCEPTANCE:** complete evidence packet prepared; not a seal.
+- **OWNER ACCEPTED / SEALED WITH QUALIFICATIONS:** explicit owner decision; limitations remain non-passes.
+- **NOT RUN / UNVERIFIED / BLOCKED / DEFERRED:** never converted to PASS by implication.
+
+Only the owner accepts M5 or authorizes M6. An agent cannot self-seal a milestone.
+
+## 9. Owner approval and safety boundaries
+
+Obtain specific owner approval before production database/schema/migration/SQL/RPC/grant/policy/RLS/Auth/live-data changes; secrets/provider/GitHub/Cloudflare credential changes; production deployment or enabling runtime/cache/scheduling; destructive export/delete/retention or irreversible canonical mutation; paid resource/billing/subscription/payment method; network acquisition outside an existing finite approval; git history rewrite/merge/close/default branch/branch deletion; M5 acceptance or M6 start.
+
+**Standing constraints:** $0 only; no paid services or hidden future charges; no Termux; prefer GitHub-native and existing free CI. Do not dispatch workflows outside approved trigger/scope. Never expose secrets in logs/reports. Read-only inspection does not authorize writes. General trust does not waive specific restricted-action approval.
+
+The owner has already confirmed monitoring of `edu.apexia@gmail.com` with associates checking it during absences. Do not ask again. This does not prove mailbox delivery, named escalation, secure case handling, SLA or data-rights fulfilment; verify only those outstanding operational elements.
+
+## 10. M5 execution contract
+
+Use `docs/project-control/M5_M6_MASTER_EXECUTION_PLAN.md` as the current R0–R11 and B2G-7/8/9 crosswalk. Historical plans remain source contracts/evidence, not competing status dashboards.
+
+M5 remains NOT ACCEPTED until all mandatory R0–R9 and approved B2G criteria map to evidence on a final candidate; denominators/unknowns/exclusions/qualifications remain visible; exact integrated QA and security/privacy checks are complete; independent review is genuine or a scoped owner waiver is recorded as a waiver; findings are closed or owner-dispositioned; R10 maps legacy A–P, B0–B8, G-01…G-13, B2G-5…9 and all deferrals; and the owner explicitly accepts M5 with the exact SHA and qualifications.
+
+**B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.** Keep every criterion visible in R10. Do not quietly complete it or silently absorb it into another package. Its effect on M5 acceptance must be explicitly owner-dispositioned if still deferred.
+
+## 11. M6 start contract
+
+M6 is separate from B2G-6 (Watchdog Tier 2 strategy). M6 remains CLOSED / NOT ELIGIBLE until M5 is owner-accepted and the owner separately approves M6 scope, safety and cost. The M6.0–M6.9 breakdown in the master plan is planning only, not implementation authority.
+
+Complete or qualify any prerequisite needed to accept the current M5 product (truthful data lifecycle, least privilege, non-production validation/recovery, retention/data-rights disclosure, accessibility and release/rollback boundary) in M5. Do not drag future M6 product development into M5 simply because it is desirable.
+
+## 12. Current continuation checkpoint — 10 December 2026
+
+- PR #30 observed OPEN / DRAFT / UNMERGED at head `d79ce579bff0ead40410d89149adca146bc1c472`, branch `senior/b2g92-truthfulness-audit-2026-12-10`; parent is `senior/b2g91-identity-cycle-route-reconciliation-2026-12-09`. Re-fetch before acting.
+- Latest tested app/workflow candidate: `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; Actions run `48504464082` SUCCESS. Later PR #30 commits to observed head were recorded as docs-only; do not say CI ran on a different SHA.
+- B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Production mail-lifeline remained v4 in last read-only inspection. B2G-8.3 separately OPEN. Qualified seals D-B2G-031/034/035 remain unchanged. B2-F G-11 deferred; M5 not accepted; M6 closed.
+- **First next action:** consolidate F9.3-001…011 into one disposition matrix against frozen 9.3 scope. Then fix only confirmed in-scope defects and complete specific QA. Do not restart 9.0–9.2 or unrelated source/semantics work absent a trigger.
+
+## 13. End-of-session rule
+
+End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.
