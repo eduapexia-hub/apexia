@@ -13,6 +13,14 @@ on:
       - "lib/**"
       - ".github/workflows/b2g93-mail-lifecycle.yml"
   pull_request:
+    paths:
+      - "supabase/functions/mail-lifeline/**"
+      - "package.json"
+      - "scripts/assert-b2g92-truthfulness.mjs"
+      - "components/**"
+      - "app/**"
+      - "lib/**"
+      - ".github/workflows/b2g93-mail-lifecycle.yml"
   workflow_dispatch:
 
 permissions:
