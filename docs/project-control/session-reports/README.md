@@ -1,3 +1,9 @@
+## Session 462 Supabase JS test and production-inspection addendum
+
+Final exact full CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node truthfulness guard 61 assertions; Deno lifecycle/fake-client/real Supabase JS query-builder tests 19/19; npm ci, TypeScript, production build and 1,300-page static export; B2G-8.3 6/6, B2G-8.4 network 28/28/admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2. Read-only production inspection confirms mail-lifeline still deployed v4 with old pre-send logging, mail_log broad anon/auth grants/no policies/default status sent, and mail_sent_today SECURITY DEFINER callable by anon/auth. Migration history empty; validation project inactive. No production mutation. Full details in Session 462 report.
+
+---
+
 ## Session 462 full repository validation addendum
 
 Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) completed SUCCESS at exact application/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`. Node 22 truthfulness guard (61 assertions) and Deno 2 lifecycle/mail-log tests (16/16) passed. Web regression job passed `npm ci`, `npx tsc --noEmit`, `npm run build` (1,300 static pages; 2/2 export), B2G-8.3 service-worker (6/6), B2G-8.4 network UX (28/28) and admin editor (16/16), B2G-8.5 installability (10/10), and B2G-8.6 static audit (2/2). This is automated repo/build evidence, not deployed Supabase/provider or real-device/assistive-tech proof. See complete Session 462 report.
