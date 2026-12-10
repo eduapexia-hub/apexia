@@ -49,6 +49,8 @@ jobs:
         uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
+      - name: Type-check the Edge Function entrypoint
+        run: deno check supabase/functions/mail-lifeline/index.ts
       - name: Run mail delivery lifecycle unit tests
         run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts
 
