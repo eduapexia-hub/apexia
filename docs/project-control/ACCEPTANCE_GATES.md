@@ -1,3 +1,20 @@
+## Session 462 Supabase JS and production security update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Supabase JS query-builder request shape | PASS — MOCKED HTTP | Pinned 2.109.0 client tests prove POST pending insert, duplicate GET, conditional PATCH failed-only retry and pending-only finalization. Actions 48502085319; 19 Deno tests total. No live DB call. |
+| Full repository validation | PASS | Node 61 assertions; npm ci; TypeScript; production build/static export 1,300 pages; B2G-8.3 6/6; B2G-8.4 28/28 + 16/16; B2G-8.5 10/10; B2G-8.6 2/2. |
+| Production mail-lifeline version | BLOCKED / STALE v4 | Deployed source remains old pre-send logging and fail-open malformed count. Needs isolated validation and explicit deploy approval. |
+| Production mail_log grants/RLS | BLOCKED / OWNER + SECURITY APPROVAL | RLS true/no policies; anon/auth have all table privileges; status default sent. Reconcile migration state, approve least-privilege plan, validate before applying. |
+| Production mail_sent_today RPC | BLOCKED / OWNER + SECURITY APPROVAL | SECURITY DEFINER, search_path public, anon/auth EXECUTE. Design scoped invoker/role access; no production change yet. |
+| Migration history reconciliation | OPEN | Active project migration listing empty; repository migration files exist; B2F validation project inactive. Reconcile without applying guessed DDL. |
+| Global cap / stale pending / provider reconciliation | OPEN | Atomic global reservation and manual/quarantine recovery policy required. |
+| Retention, data rights, export/delete | OPEN | Approved lifecycle policy and complete fulfilment evidence required. |
+| Real browser/device/assistive technology | OPEN | Manual test evidence still needed. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Automated gates pass; production/deployed/privacy/operational gates remain. |
+
+---
+
 ## Session 462 full automated validation update
 
 | Gate | Status | Evidence / next action |
