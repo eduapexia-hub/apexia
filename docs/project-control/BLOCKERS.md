@@ -1,3 +1,12 @@
+## Session 461 — B2G-9.3 mail lifecycle validation blockers
+
+- **F9.3-008 / P1 — source correction expanded, execution OPEN:** malformed/null/non-integer/negative/unsafe `mail_sent_today()` results now fail closed rather than being treated as zero. Deno tests expanded; focused Deno 2 PR workflow added. Exact workflow execution has not yet been verified; Node/TS/build/regression and deployed mail provider remain untested.
+- **Daily cap concurrency remains OPEN:** current count-check is per invocation, not an atomic global reservation; concurrent Edge Function invocations can exceed the cap. No DB RPC/schema change without separate review/approval.
+- **Pending-state recovery remains OPEN:** process crash can leave pending row; no stale-pending recovery/lease policy. Provider-accepted plus failed finalization can also leave pending for reconciliation.
+- Historical pre-send rows marked sent cannot be safely reclassified. Retention/provider logs/account deletion/data-rights and production ACL/RPC hardening remain separate open gates.
+
+---
+
 ## Session 459 clarification — production ACL assessment
 
 - The restrictive B2F ACL migration is explicitly validation-project-only and not approved for production; it is not the production baseline. Do not call its absence a production migration failure.
