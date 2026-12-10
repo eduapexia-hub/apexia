@@ -76,3 +76,11 @@ PR #30 remains OPEN / DRAFT / UNMERGED. B2G-8.3 remains separately OPEN. B2-F G-
 ## Precise next action
 
 Prepare a narrow PR-branch-only correction for mail-lifeline status/dedup semantics, with tests for success, provider failure, retry, duplicate suppression and daily-cap accounting. Keep production untouched. In parallel, retain the no-auto-prune posture until the owner approves a purpose, retention period, deletion scope and fulfilment procedure. Do not seal until all mandatory gates and owner acceptance are evidenced.
+
+
+## Session 459 clarification — staging-only migration boundary
+
+A further exact-source check of `supabase/migrations/20261128184501_b2f_staging_security_remediation_20261128.sql` is important: its header explicitly says it is an isolated B2-F validation-project candidate and **not approved for production**. It revokes broad mail_log grants, creates an owner-only SELECT policy, and changes `mail_sent_today()` to SECURITY INVOKER with authorization checks. These are validation-project design choices, not an authorized production baseline. Therefore the live production metadata must not be described as a migration failure or assumed drift from a production-approved migration. The migration-list connector returned no records, so deployment history is not established.
+
+The live production project remains as observed: mail_log RLS enabled/no policies; broad role table grants; mail_sent_today SECURITY DEFINER with `search_path=public` and public EXECUTE. Because RLS has no policies, the grants alone do not establish anon/authenticated row access. The RPC's aggregate count is publicly executable in the inspected ACL; this is a limited aggregate disclosure/abuse-surface consideration, not recipient-row exposure. Any production hardening requires its own security review, exact scope and explicit approval; do not apply the staging migration.
+
