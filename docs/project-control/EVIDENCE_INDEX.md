@@ -2703,3 +2703,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Exact-head source refs include `lib/rankingEvidence.ts`, `lib/rankingTransfer.ts`, RankingEvidence/RankingTransfer components, SinceVisit, LiveBoard, AdminStudents, Admin page, PWA/Push setup, SiteChrome, mail-lifeline and feed-fetcher.
 - Newly mapped local answer/timestamp stores, usage/admin/preference state, privileged subset profile CSV and `mail_log.to_email` writer. Admin CSV includes historical location columns although current onboarding no longer writes them; no live rows inspected.
 - Source-only; no runtime, test, build, CI, browser/device/a11y, live provider/mailbox or deployed DB/RLS validation. No data/production/security changes. B2G-9.3 remains open.
+
+
+## Session 457 — Auth and mail-log lifecycle reconciliation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-457-senior-B2G9-3-auth-and-mail-log-lifecycle-reconciliation.md`.
+- Addendum: `docs/b2g/B2G-9.3_SESSION457_AUTH_AND_MAIL_LOG_LIFECYCLE_RECONCILIATION_2026-12-10.md`.
+- Source refs: `lib/supabase.ts`, `components/OwnerGate.tsx`, `lib/bridge.ts`, `supabase/step527_mail.sql`, mail-lifeline Edge Function, B2F schema-only reconstruction migration.
+- Auth sign-out exists; no account deletion orchestration evidenced in inspected paths. Client factory has no explicit auth storage config. mail_log stores recipient data; Step 527 documents RLS/no policies/service_role-only while schema-only reconstruction contains broad anon/authenticated table grants with RLS enabled. Treat as source artifact discrepancy; deployed ACL/RLS unverified.
+- No live tokens/rows/secrets/provider/deployed query or runtime test. No SQL/schema/Auth/RLS/production change. B2G-9.3 remains open.
