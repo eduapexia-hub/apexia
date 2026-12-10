@@ -1,3 +1,12 @@
+## Session 453 — source truthfulness and lifecycle blockers
+
+- **Login/account-sync overclaims REMEDIATED IN SOURCE:** Login now describes local study profile vs sign-in, local history and absent full sync/export/delete; removed cross-device vault/first-to-know/guaranteed alert claims. Dashboard/contact claims also corrected. 25/25 focused exact-source content meta-check PASS; repository guard runtime and UI/device validation NOT RUN.
+- **F9.3-003 push retention OPEN / OWNER DECISION:** Step 531 defines endpoint/key/target/timestamp subscription and push_log tables without retention policy. R-018 24h cleanup belongs to validation-only rate-limit buckets; not push registry/log or production retention. No auto-pruning period may be inferred. Full push_log writers, external/deployed lifecycle and retention basis unverified.
+- **F9.3-004 operational data-rights channel OPEN:** Contact page now truthful that no verified monitored request channel/form exists. SOP Session 452 is draft only. Owner-supplied inbox and collective backup coverage are owner-confirmed, but mailbox test, named handler, restricted case system, identity verification, SLA/escalation and secure fulfilment remain open.
+- **Complete export/delete BLOCKED:** Device-local study data, account profile/auth, push registry, provider/log/backup lifecycle not comprehensively mapped or tested; no complete account-wide export/delete controls or proven workflow.
+- **Runtime/acceptance gates OPEN:** repository Node guard, TypeScript/build/test/CI, browser/device/a11y, deployed DB/RLS/function and mailbox delivery remain NOT RUN / UNVERIFIED. No seal.
+
+---
 ## Session 452 — data-rights SOP draft and operational blockers
 
 - **F9.3-004 remains OPEN / NOT OPERATIONAL:** Session 452 drafted a handling SOP at `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md`. It is for owner review only; inbox access/delivery, named backup, restricted case system, approved identity verification, response/completion target, escalation and secure fulfilment remain unverified/unapproved. Do not publish a live request channel or SLA.
