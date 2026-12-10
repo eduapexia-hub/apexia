@@ -1,4 +1,4 @@
-import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
+import { canClaimExistingStatus, deliveryStatus, finalDeliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
 
 function equal(actual: unknown, expected: unknown): void {
   if (actual !== expected) throw new Error("expected " + expected + ", received " + actual);
@@ -24,6 +24,15 @@ Deno.test("ambiguous HTTP outcomes are quarantined and not retryable", () => {
     equal(deliveryStatus({ kind: "response", ok: false, status }), "unknown");
   }
   equal(deliveryStatus({ kind: "transport_error" }), "unknown");
+});
+
+Deno.test("mail-log finalization failure converts any provider outcome to unknown", () => {
+  equal(finalDeliveryStatus("sent", false), "unknown");
+  equal(finalDeliveryStatus("failed", false), "unknown");
+  equal(finalDeliveryStatus("unknown", false), "unknown");
+  equal(finalDeliveryStatus("sent", true), "sent");
+  equal(finalDeliveryStatus("failed", true), "failed");
+  equal(finalDeliveryStatus("unknown", true), "unknown");
 });
 
 Deno.test("only definitively failed rows are eligible for a retry claim", () => {
