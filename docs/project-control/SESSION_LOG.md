@@ -1,3 +1,10 @@
+## Session 461 verification addendum
+
+- Added branch-push trigger to the focused Deno workflow for mail-lifecycle paths; workflow commit `eb30c5f309142b403598abfa9ca569bb23587935`.
+- Exact push and pull_request run queries for that SHA returned zero; status pending with no records. Execution NOT VERIFIED; do not claim tests pass.
+
+---
+
 ## Senior Session 461 — B2G-9.3 mail-cap fail-closed correction and focused CI (2026-12-10)
 
 - Re-fetched PR #30, exact branch/head, Session 460 source and current project controls.
