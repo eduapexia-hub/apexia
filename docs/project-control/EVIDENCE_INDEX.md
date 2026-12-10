@@ -2739,3 +2739,10 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Addendum: `docs/b2g/B2G-9.3_SESSION458_ADMIN_STUDENTS_HISTORICAL_LOCATION_MINIMIZATION_2026-12-10.md`.
 - Changes: `components/AdminStudents.tsx` removes historical signup_city/signup_region from select/search/display/CSV; `scripts/assert-b2g92-truthfulness.mjs` adds four assertions and reports 61.
 - Fetched-source meta-check 8/8 PASS; Node guard/TS/build/tests/Actions/browser/admin export runtime NOT RUN. Historical data/columns untouched; no live DB/provider query. B2G-9.3 remains open.
+
+
+## Session 460 — mail-lifeline delivery-state correction
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
+- Source: `supabase/functions/mail-lifeline/index.ts`; new `lifecycle.ts` and `lifecycle.test.ts`; `package.json` test command.
+- Candidate SHA: `26b0d9d6cc267240a71e39693b1235f36688704a`. Pending-before-send, sent/failed finalization, failed-only conditional retry and per-invocation cap helper committed. Deno test command registered but not run; exact-head Actions zero; Node/TS/build/deployed delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical row reconciliation, retention and data-rights remain open.
