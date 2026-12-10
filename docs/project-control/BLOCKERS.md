@@ -2,15 +2,21 @@
 
 Do not treat every open item as a blocker for every milestone. Record the exact action blocked and the frozen criterion failed. Older P0/P1 labels are provisional until impact, reachability and active-scope mapping are revalidated.
 
-### Active B2G-9.3 items
+### Active B2G-9.3 items — Session 466 current disposition
 
-- **F9.3-009 — confirmed mail quota accounting defect:** prior-day failed retry retains old `created_at`; subsequent current-day quota queries undercount. Fix with an attempt ledger/timestamp plus atomic reservation; test cross-day retry, another same-day invocation and concurrent requests. It blocks acceptance/enabling of the mail-send capability if that capability is in scope; otherwise track as a mail-service blocker.
-- **F9.3-010 — production DDL prerequisite:** no authoritative production migration registry was visible. Reconstruct live schema/ACL/function baseline before any DDL. This blocks a production migration, not unrelated source QA.
-- **F9.3-011 — least-privilege risk:** anon/auth have all seven checked mail_log table privileges, including TRUNCATE/REFERENCES; RLS enabled/no policies. No direct PostgREST/HTTP TRUNCATE path demonstrated; recipient-row exposure not proven. Complete bounded reachability/RPC analysis before calling it exploitable or retaining P1. Any fix requires a reviewed, project-specific migration and approval.
-- **Mail-lifeline production divergence:** deployed v4 was old in last read-only check; branch changes are not deployed. No deployed-verification claim; any deployment separately owner-approved.
-- **Global cap / pending recovery / provider reconciliation:** resolve/validate before relying on production sending; design and test in isolation. No production DDL/function deployment by default.
-- **Retention / data rights / export-delete:** policy, full data map, mailbox delivery test and operational fulfilment remain open. Owner/associate inbox monitoring is already confirmed; do not ask again.
-- **Manual QA:** responsive, keyboard, screen reader, contrast, 200% zoom, no-JS and supported-device evidence remain unrun unless a later report proves execution.
+- **F9.3-003 — production push removal mismatch:** current UI expects `unsubscribe`, but deployed push-lifeline v3 does not implement it. Branch source supports unsubscribe but requires a rate-limit RPC/table absent from production. Current push registry is empty; account ownership/retention/cleanup remain undefined. Do not deploy branch source unchanged.
+- **F9.3-004 — data rights/fulfilment:** owner and associate inbox monitoring is already confirmed. Mailbox delivery/access test, case register, identity verification, response target/escalation and complete export/delete fulfilment remain unverified. Do not ask owner to reconfirm or publish an untested SLA.
+- **F9.3-005 — scheduled delivery claim mismatch:** four production Cron jobs are active and target active mail v4/push v3 functions. Retained scheduler history is successful. Twelve matched retained instant-mail and twelve push-news responses report zero sends; current profile/subscription counts are one/no alert-email and zero subscriptions. This does not make delivery capability disabled or prove no historical messages were sent.
+- **F9.3-006 — manual accessibility:** real responsive/mobile, keyboard-only, screen-reader, contrast, 200% zoom, no-JS and supported-device verification remains unrun; CI source assertions do not substitute.
+- **F9.3-007 — deployed security:** OwnerGate and owner RLS checks pass source/catalog review. Broad anon/auth grants and eight SECURITY DEFINER `jobs` views need API-schema and hostile-path review. Anonymous HTTP exposure was not proven; no exploit is claimed.
+- **F9.3-008 — deployed mail lifecycle:** production mail-lifeline v4 remains old while the branch pending/sent/failed implementation is not deployed. Active schedules target production v4; no provider delivery test.
+- **F9.3-009 — confirmed cross-day retry defect:** branch retry updates failed status without recording a new attempt time, while cap queries filter by current-day `created_at`; later invocations undercount. Production mail schedules are active, so mail is an in-scope operational capability. Fix with an attempt ledger/timestamp and atomic daily reservation; test cross-day retry, second same-day invocation and concurrency. Do not repurpose `created_at`.
+- **F9.3-010 — production migration safety:** migration listing empty and no authoritative registry visible. Branch push function calls a rate-limit RPC/table absent from production. Reconstruct the live baseline before DDL; do not replay validation-only R-018 or B2F staging migrations.
+- **F9.3-011 — least privilege/view risk:** anon/auth have broad grants incl. TRUNCATE/REFERENCES. RLS with no policies denies ordinary row actions on mail/push log tables, but TRUNCATE/REFERENCES are outside RLS. Eight SECURITY DEFINER views and `jobs.search` have anon/auth database access. No direct HTTP TRUNCATE or jobs API exploit was demonstrated.
+- **Production/source divergence:** deployed mail v4 and push v3 are active; four active Cron schedules target them. Do not claim delivery disabled until public copy and actual runtime capability are reconciled.
+- **Data counts are narrow:** one profile with no checked alert/location values, zero push subscriptions and one mail_log row with no pending/failed rows. Do not infer complete historical/backup/provider/browser deletion.
+- **No production action:** this audit did not change DB/schema/RLS/ACL/RPC/Auth/functions/schedules/secrets/providers or send mail/push; any such change still requires specific approval.
+
 
 ### Package boundaries
 
