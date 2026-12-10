@@ -10,6 +10,7 @@ const loginPage = readFileSync("app/login/page.tsx", "utf8");
 const dashboardPage = readFileSync("app/dashboard/page.tsx", "utf8");
 const contactPage = readFileSync("app/contact/page.tsx", "utf8");
 const studentStore = readFileSync("lib/student.ts", "utf8");
+const adminStudents = readFileSync("components/AdminStudents.tsx", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -70,5 +71,9 @@ assert.match(contactPage, /verified public contact route is pending/);
 assert.match(studentStore, /browser-local profile, progress, history and streak/);
 assert.doesNotMatch(studentStore, /merge into Supabase after login/);
 assert.match(studentStore, /apexia-v1-test-history/);
+assert.doesNotMatch(adminStudents, /signup_city|signup_region/);
+assert.match(adminStudents, /Historical IP-derived city\/region fields are not selected, displayed or included in this CSV/);
+assert.match(adminStudents, /district,joined,last_seen/);
+assert.doesNotMatch(adminStudents, /district,city,region,joined,last_seen/);
 
-console.log("B2G-9.2/9.3 truthfulness and local-data lifecycle assertions: PASS (57 assertions)");
+console.log("B2G-9.2/9.3 truthfulness and local-data lifecycle assertions: PASS (61 assertions)");
