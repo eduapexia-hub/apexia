@@ -2,6 +2,8 @@
 
 ## Session 469 — current verified checkpoint
 
+**Session 469 final documentation HEAD:** `fd32557d242062d0d517f3e0b840b8b4fe3c4e4f` (documentation-only commits; no workflow run was created for this docs-only head). Re-fetch before the next write.
+
 PR #32 remains OPEN/DRAFT/UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10; starting head 83859da0965493a20e924cbc4a11af2e7669e268, design commit 94fb07c8d739a886688ef8676937777e4b75ef0b. This session adds control documentation only; no app/workflow or production DB changes. Re-fetch live PR #32 HEAD before the next write.
 
 **Exact-head CI:** Actions [48632752034](https://github.com/eduapexia-hub/apexia/actions/runs/48632752034) SUCCESS on 83859da0965493a20e924cbc4a11af2e7669e268; web-regression and mail-lifecycle both passed. No SQL/HTTP runtime proof.
