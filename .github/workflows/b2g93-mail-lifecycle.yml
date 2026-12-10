@@ -1,6 +1,13 @@
 name: B2G-9.3 mail lifecycle tests
 
 on:
+  push:
+    branches:
+      - senior/b2g92-truthfulness-audit-2026-12-10
+    paths:
+      - "supabase/functions/mail-lifeline/**"
+      - "package.json"
+      - ".github/workflows/b2g93-mail-lifecycle.yml"
   pull_request:
     paths:
       - "supabase/functions/mail-lifeline/**"
