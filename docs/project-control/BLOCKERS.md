@@ -1,3 +1,9 @@
+## Session 462 final-head CI confirmation
+
+Focused CI run 48500453846 SUCCESS on final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; Node truthfulness guard and Deno lifecycle/mail-log fake-client tests passed. This closes only the focused automated source-test gate. It does not close deployed Supabase query/RLS, global cap concurrency, stale pending recovery, provider reconciliation, retention, data-rights/export-delete or full build/runtime/device/accessibility blockers.
+
+---
+
 ## Session 462 — B2G-9.3 mail-log lifecycle blockers
 
 - **F9.3-008 — SOURCE + FAKE-CLIENT CI PASS; deployed DB behavior OPEN:** claim/retry/finalization orchestration extracted; tests cover pending insert, sent/pending duplicate suppression, failed-only retry, concurrent single-winner claim, lookup/insert/retry-update/finalization errors and missing rows. Actions 48500203820 SUCCESS at exact SHA `5eb86c6`. This is not proof of deployed Supabase query semantics, unique constraint, RLS/grants or live Edge Function.
