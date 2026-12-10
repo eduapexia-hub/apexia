@@ -1,3 +1,12 @@
+## Senior Session 461 — B2G-9.3 mail-cap fail-closed correction and focused CI (2026-12-10)
+
+- Re-fetched PR #30, exact branch/head, Session 460 source and current project controls.
+- Found malformed/null successful RPC payload still became zero; added `parseSentCount` strict validation, changed `sentToday()` to fail closed, widened retry-state helper input to unknown, and added Deno cases for invalid count/status values.
+- Added read-only focused Deno 2 PR workflow for mail-lifeline tests. Commits: `72b07d7c17c2c2d92ec7193ccde43894938e908e`, `71ee59df26c839c179bf293615318db97ce5bf07`, `44304c84e9cdb05e5eeeba5bd8d57471b7c95d01`, workflow `c16505313484996e34d3709b0dff92651add4ef7`.
+- Exact SHA `44304c8` pull_request/push run queries returned zero; no status records. Deno test/CI not yet verified. Node/TS/build/regression/manual/deployed/provider/mailbox/export-delete NOT RUN. No production mutation. B2G-9.3 remains open/not sealed.
+
+---
+
 ## Senior Session 459 clarification — staging-only ACL artifact (2026-12-10)
 
 - Reviewed B2F staging security remediation migration header and relevant statements. It explicitly applies only to isolated validation project and is not approved for production.
