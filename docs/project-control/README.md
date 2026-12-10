@@ -829,3 +829,10 @@ B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/action
 - Exact-source meta-check 41/41 PASS (39 guard assertions + two harness/command checks); repository Node/TS/build/Actions/browser/device/live checks NOT RUN. No DB/schema/auth/RLS/Edge Function/retention/production/deployment/billing/merge change.
 - F9.3-003 retention/account-wide cleanup and F9.3-004 operational data-rights process remain open; manual/deployed gates remain unverified. PR #30 OPEN/DRAFT/UNMERGED.
 - Report: `session-reports/SESSION-2026-12-10-447-senior-B2G9-3-admin-pin-push-lifecycle-and-policy-corrections.md`.
+
+
+## Current project checkpoint — Senior Session 460 (2026-12-10)
+
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Instant/digest mail-lifeline now logs pending before provider send, finalizes sent/failed, and conditionally retries only failed rows. Added lifecycle helper/tests and npm test command; candidate source SHA 26b0d9d.
+- Deno test command, Node/TS/build, Actions and deployed email delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical sent-row reconciliation, retention and data-rights remain open. No production/DB/ACL/RLS/deployment changes.
+- Report: `session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
