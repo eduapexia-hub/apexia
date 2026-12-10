@@ -8,7 +8,7 @@ const readStringConstant = (name) => {
   const match = supabaseSource.match(new RegExp(`const ${name} = "([^"]+)";`));
   return match?.[1] ?? "";
 };
-const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\\/+$/, "");
+const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\/+$/, "");
 const publishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || readStringConstant("KEY_FALLBACK");
 
 if (!baseUrl || !publishableKey) {
@@ -58,7 +58,7 @@ async function probe({ name, method = "HEAD", path, headers = {}, body, expectSt
   let count;
   if (reportCount) {
     const range = response.headers.get("content-range") || "";
-    const match = range.match(/\\/(\\d+|\\*)$/);
+    const match = range.match(/\/(\d+|\*)$/);
     if (match && match[1] !== "*") count = Number(match[1]);
   }
   results.push({ name, status: "OBSERVED", http: response.status, ...(count === undefined ? {} : { visibleRowCount: count }) });
