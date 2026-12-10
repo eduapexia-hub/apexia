@@ -21,7 +21,7 @@ export type MailLogLogger = (message: string, detail: string) => void;
 
 export async function claimMailLog(
   db: MailLogClient,
-  kind: "instant" | "digest",
+  kind: "instant" | "digest" | "test",
   to: string,
   subject: string,
   ref: string,
