@@ -1,3 +1,9 @@
+## Session 462 — automated pass, production mail gates still open
+
+Full exact CI run 48502085319 passed at `3d5a978`: Node 61 assertions, Deno 19/19 including Supabase JS query-builder mock, TypeScript, production build/static export, and adjacent B2G-8.3 through B2G-8.6 suites. Read-only production inspection then confirmed deployed mail-lifeline v4 is stale; mail_log has RLS/no policy, broad anon/auth grants and status default sent; mail_sent_today remains publicly executable SECURITY DEFINER. Production migration listing is empty and validation project inactive. Next steps are migration-state reconciliation and a separately approved project-specific ACL/RLS/RPC plan, isolated validation, explicit deployment authorization, then atomic cap/pending reconciliation, retention/data-rights/export-delete and manual browser/device/a11y. No production changes; no 9.3 seal.
+
+---
+
 ## Session 462 — full automated validation milestone (2026-12-10)
 
 Focused Node/Deno and broader web-regression CI now pass on exact candidate `aead21f` (Actions 48500854617). npm ci, TypeScript, production build and static export passed (1,300 pages); adjacent B2G-8.3/8.4/8.5/8.6 source regression suites passed. Next dependency order: deployed Supabase unique constraint/query/RLS/ACL and Edge Function verification (read-only/approved); stale-pending and provider reconciliation design; global daily-cap atomic reservation design; approved retention/provider-log lifecycle; operational data-rights and complete export/delete; real browser/device/assistive-tech and privacy/manual acceptance. Automated source/build success is not a 9.3 seal or M5 acceptance.
