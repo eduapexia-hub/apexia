@@ -2694,3 +2694,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Source map expands browser-local current/legacy keys, Auth/profile/schema progress lifecycle, minimized IP-location source with historical/deployed state caveat, push registry/log/rate-limit, provider/hosting logs/backups and device/browser deletion scope.
 - No retention period, complete export/delete claim or production deletion selected. Owner email coverage does not equal mailbox-tested operational intake.
 - GitHub source inspection only. Node/TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth, mailbox and export/delete tests NOT RUN. PR #30 remains OPEN/DRAFT/UNMERGED.
+
+
+## Session 456 — additional data lifecycle and admin export inventory
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-456-senior-B2G9-3-additional-data-lifecycle-and-admin-export-inventory.md`.
+- Addendum: `docs/b2g/B2G-9.3_SESSION456_ADDITIONAL_DATA_LIFECYCLE_AND_ADMIN_EXPORT_INVENTORY_2026-12-10.md`.
+- Exact-head source refs include `lib/rankingEvidence.ts`, `lib/rankingTransfer.ts`, RankingEvidence/RankingTransfer components, SinceVisit, LiveBoard, AdminStudents, Admin page, PWA/Push setup, SiteChrome, mail-lifeline and feed-fetcher.
+- Newly mapped local answer/timestamp stores, usage/admin/preference state, privileged subset profile CSV and `mail_log.to_email` writer. Admin CSV includes historical location columns although current onboarding no longer writes them; no live rows inspected.
+- Source-only; no runtime, test, build, CI, browser/device/a11y, live provider/mailbox or deployed DB/RLS validation. No data/production/security changes. B2G-9.3 remains open.
