@@ -110,7 +110,8 @@ assert.match(mailCapacityMigration, /REVOKE ALL ON TABLE public\.mail_log\s+FROM
 assert.match(mailCapacityMigration, /REVOKE ALL ON FUNCTION public\.mail_sent_today\(\)\s+FROM PUBLIC, anon, authenticated/i);
 assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.mail_sent_today\(\)\s+TO service_role/i);
 assert.match(pushRuntime, /consume_push_rate_limit/);
-assert.match(pushRuntime, /mode === "unsubscribe"/);
+assert.match(pushRuntime, /mode !== "subscribe" && mode !== "heartbeat" && mode !== "unsubscribe"/);
+assert.match(pushRuntime, /return await unsubscribe\(sub, origin\)/);
 assert.match(pushRateMigration, /CREATE TABLE public\.push_rate_limits/);
 assert.match(pushRateMigration, /CREATE OR REPLACE FUNCTION public\.consume_push_rate_limit/);
 assert.match(pushRateMigration, /SET search_path TO 'pg_catalog', 'public', 'pg_temp'/);
