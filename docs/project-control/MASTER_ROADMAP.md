@@ -1,3 +1,8 @@
+## Session 452 — B2G-9.3 data-rights SOP draft (2026-12-10)
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 452 re-fetched PR #30 OPEN/DRAFT/UNMERGED at starting HEAD `b84077e9a5d8d716a48402b5da0ad343680c73e2` and drafted a non-operational owner-review data-rights SOP: `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md`. The owner-supplied inbox and associate coverage are recorded without claiming mailbox delivery, named backup, SLA or verified operations. No complete export/delete promise or policy/contact page update. Next: owner reviews SOP; verifies inbox access/delivery; names authorized backup; decides response target/escalation and restricted case storage. Continue source-only full lifecycle mapping; no retention period or destructive data action without explicit scope and deployed-state evidence. Exact-candidate Node/TS/build/regression, browser/device/a11y, live DB/RLS/function, provider and mailbox validation remain NOT RUN. B2G-8.3 remains separately OPEN; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
+---
 ## Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 448 reconciled PR #30 head `58b061bf34a73c2030801bb02c755a6bf44b24a9` and prepared a documentation-only decision proposal for push retention and operational data-rights requests.
