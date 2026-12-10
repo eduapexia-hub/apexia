@@ -1,3 +1,12 @@
+## Senior Session 462 — B2G-9.3 mail-log orchestration and CI evidence
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md`.
+- Exact GitHub Actions run [48500203820](https://github.com/eduapexia-hub/apexia/actions/runs/48500203820): SUCCESS at candidate `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f`; Node 22 repository truthfulness guard reported 61 assertions PASS; Deno 2 lifecycle and mail-log fake-client suites PASS.
+- Source files: `supabase/functions/mail-lifeline/mail-log.ts`, `mail-log.test.ts`, updated `index.ts`, `package.json`, `.github/workflows/b2g93-mail-lifecycle.yml`.
+- Fake-client tests cover orchestration only; not deployed Supabase query/unique index/RLS semantics. Full typecheck/build/regression and all deployed/manual/privacy/retention/data-rights gates remain open.
+
+---
+
 ## Session 461 exact CI evidence
 
 - GitHub Actions run **48499107776**: SUCCESS at exact candidate `acdd1501f239435e774f5bb074c5f6f3ad11ebca`; Deno 2 setup and `deno test supabase/functions/mail-lifeline/lifecycle.test.ts` passed. https://github.com/eduapexia-hub/apexia/actions/runs/48499107776
