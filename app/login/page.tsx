@@ -50,7 +50,7 @@ export default function LoginPage() {
         <div className="card-gold hero-glow p-6 md:p-8">
           <span className="chip">👋 Welcome to Apexia</span>
           <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)]">Your journey <span className="gold-text">starts here</span></h1>
-          <p className="mt-2 font-medium">Create your free account in 20 seconds. No password headache, no fees — just your name and your dream exam.</p>
+          <p className="mt-2 font-medium">Set up a study profile in 20 seconds. No password or sign-in required for this local profile.</p>
 
           <label htmlFor="login-name" className="mt-6 block font-black text-[var(--color-cocoa)]">Your name</label>
           <input id="login-name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="e.g. Priya Sharma" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
@@ -71,13 +71,13 @@ export default function LoginPage() {
           </div>
 
           {msg && <p id="login-status" className="mt-4 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]" role="status" aria-live="polite" aria-atomic="true">{msg}</p>}
-          <button type="button" onClick={start} className="btn-gold mt-6 w-full !text-lg">🚀 Create My Free Account</button>
+          <button type="button" onClick={start} className="btn-gold mt-6 w-full !text-lg">🚀 Create My Study Profile</button>
           <p className="mt-3 text-center text-[.8rem] font-medium text-[var(--color-toffee)]">Free study tools are available without signing in. Your profile and study history are stored locally in this browser; signing in does not currently sync all study activity across devices.</p>
         </div>
 
         <div className="card-gold hero-glow mt-5 p-6">
           <span className="chip">🎁 Free Forever · No Password · 20 Seconds</span>
-          <h2 className="mt-3 font-black text-[var(--color-cocoa)]">🔐 Your Free Apexia ID — why toppers connect their email</h2>
+          <h2 className="mt-3 font-black text-[var(--color-cocoa)]">🔐 Apexia sign-in — account profile access</h2>
           <p className="mt-1 text-[.9rem] font-medium">Request a passwordless sign-in link to access your account profile. Account sign-in does not currently sync browser-local study history or enable the future services listed below.</p>
           <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             {[
