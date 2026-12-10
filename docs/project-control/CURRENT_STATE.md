@@ -4,6 +4,8 @@
 
 **Control branch:** PR #31 OPEN / DRAFT / UNMERGED; branch `senior/control-centre-m5-m6-reset-2026-12-10`; Session 465 started from `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`, stacked on PR #30's observed head `d79ce579bff0ead40410d89149adca146bc1c472`. Refresh the exact resulting branch HEAD after this documentation-only commit. PR #30 remains OPEN / DRAFT / UNMERGED; refresh both PRs before work.
 
+**External Cloudflare status:** GitHub check run `149075839389` (`Cloudflare Pages`) for this documentation-only commit is **IN_PROGRESS — “Building”**; <https://dash.cloudflare.com/?to=/57b2e9329664cf6704da924f0d6eca8c/pages/view/apexiawb/09f8848d-0f5c-4819-b3f6-d263d2386e6a>. Push and pull_request GitHub Actions workflow-run queries returned no workflow runs. The available evidence does not identify whether the Pages target is a preview or production deployment. Do not call it deployed, successful or production-verified; owner/next senior must inspect the Cloudflare project status before making that claim. No direct Cloudflare deploy command was invoked.
+
 **Identifier-integrity correction:** the Session 464 reset decision is now D-PC-027; historical D-PC-001 remains the 2026-11-25 development-base decision. Additional pre-existing decision/work-register collisions are documented in `IDENTIFIER_COLLISIONS.md`; historical entries are preserved and must be referenced by exact heading/title until a cross-reference-safe remap is completed.
 
 **Milestone truth unchanged:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN / NOT SEALED; D-B2G-031/034/035 qualified seals preserved; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No merge, production change or milestone acceptance occurred.

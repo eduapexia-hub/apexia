@@ -5,7 +5,7 @@
 - Corrected Session 464's reuse of D-PC-001: preserved the 2026-11-25 historical branch decision as D-PC-001; reset decision now D-PC-027. Updated the Session 464 report.
 - Audited duplicate decision/work IDs and published `IDENTIFIER_COLLISIONS.md`; preserved historical text/rows and recorded compound-reference rules.
 - Updated CURRENT_STATE, project-control README, DECISIONS, WORK_REGISTER, EVIDENCE_INDEX and archive README; added Session 465 report. One grouped docs-only commit; no app tests run because app/workflow inputs did not change.
-- No app/workflow/canonical data/DB/Auth/RLS/ACL/RPC/secrets/provider/mail/production/deployment/billing/merge/PR-close changes.
+- No app/workflow/canonical data/DB/Auth/RLS/ACL/RPC/secrets/provider/mail/production write or direct deployment command/billing/merge/PR-close action. The push did automatically start external Cloudflare Pages check run 149075839389 (`Building`); preview vs production target remains unverified.
 - B2G-9.3 and B2G-8.3 remain open; M5 not accepted; M6 closed; G-11 deferred; existing qualified seals preserved.
 - Next: bounded F9.3-001…011 disposition matrix, starting with explicit mail-sending scope classification for F9.3-009.
 

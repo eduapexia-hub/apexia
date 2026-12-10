@@ -30,7 +30,7 @@ Work-register collision groups: B2G5-8-248 (seven distinct slices), B2G5-5-248 (
 
 - Library manual fetched back and full-text compared with the repository branch file: PASS, exact match, 148 lines.
 - PR metadata re-fetched before writing: PR #31 remained OPEN / DRAFT / UNMERGED and based on the observed PR #30 head.
-- Changed scope is documentation/control only. No app source, workflow, canonical data, Actions dispatch, database/schema/Auth/RLS/ACL/RPC/secrets, provider, mail send/delete, production, deployment, billing, merge or PR lifecycle action.
+- Changed scope is documentation/control only. No app source, workflow, canonical data, Actions dispatch, database/schema/Auth/RLS/ACL/RPC/secrets, provider, mail send/delete, production write, billing, merge or PR lifecycle action. The push automatically started external Cloudflare Pages check run 149075839389 (`IN_PROGRESS — Building`). The target environment (preview vs production) is not established; no deployed verification is claimed. GitHub Actions workflow-run queries for push and pull_request returned none.
 - Application build/tests were not run because no application/workflow inputs changed; this is an intentional docs-only validation choice, not a test pass.
 
 ## 5. Acceptance and next action
