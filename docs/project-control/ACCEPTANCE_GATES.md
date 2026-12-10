@@ -3050,3 +3050,12 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Admin profile read/export minimization | SOURCE-REMEDIATED / RUNTIME OPEN | signup_city/signup_region removed from Admin Students selection, search, display and CSV; district remains. 8/8 fetched-source meta-check PASS. Run repository Node guard, TS/build and browser/admin CSV verification at exact SHA. Historical values remain untouched/unverified. |
 | Historical location data disposition | NOT INSPECTED / NOT DELETED | This source change does not delete DB columns/rows or provider logs. Any future deletion requires approved scope, test-account dry-run and explicit authorization. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 458 source change closes only the admin read/export exposure path at source level; all runtime/deployed and operational gates remain open. |
+
+
+## B2G-9.3 — Session 460 mail-lifeline delivery-state gate
+
+- **Source remediation:** PASS at candidate `26b0d9d6cc267240a71e39693b1235f36688704a` for pending-before-send, sent/failed finalization, failed-only conditional retry, and per-invocation cap boundary helper. Helper unit tests and package command are committed.
+- **Automated execution:** NOT RUN — Deno lifecycle test command, repository Node guard, TypeScript, full build and regressions have not been executed. Exact-head GitHub Actions returned zero matching runs.
+- **Operational/deployed:** NOT RUN — no Edge Function deployment/invocation or provider email test.
+- **Still required:** adapter-level tests for insert/unique conflict/conditional retry/finalization errors; crash/stale-pending recovery decision; atomic cross-invocation cap design or explicit bounded risk acceptance; historical pre-send sent-row disposition; retention/provider-log/data-rights and account-deletion propagation evidence.
+- No gate is accepted solely from source inspection. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
