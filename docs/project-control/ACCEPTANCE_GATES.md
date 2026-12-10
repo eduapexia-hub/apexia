@@ -2940,3 +2940,8 @@ Owner-supplied `edu.apexia@gmail.com` and owner-confirmed primary monitor are re
 ## Session 450 — B2G-9.3 retention source qualification
 
 The R-018 rate-limit migration's 24-hour cleanup is confined to rate-limit buckets in a migration explicitly marked VALIDATION PROJECT ONLY. It is not a push-subscription or push-log retention policy and does not prove production deployment. No retention duration may be inferred from it. Push retention remains open; no automatic pruning or guessed expiry implemented. Complete writer/deleter and deployed-state evidence remain required.
+
+
+## Session 451 — B2G-9.3 operational contact readiness
+
+Owner confirms associates regularly check the proposed inbox in owner's absence. Record primary monitor and collective backup coverage as owner-confirmed, but not an independently tested mailbox. Remaining acceptance gates: successful mailbox access/delivery test; owner-approved acknowledgement/completion target or explicit no-SLA posture; escalation and secure request SOP; identity verification; complete data map; tested export/deletion fulfilment. Privacy policy remains unchanged until operational readiness is demonstrated. Push retention stays undecided; no auto-pruning.
