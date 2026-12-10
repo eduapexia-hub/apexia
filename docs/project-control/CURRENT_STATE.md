@@ -1,3 +1,9 @@
+## Session 462 final branch verification
+
+Final PR #30 head is `165f021175556d2840549bbc3714fa20cd5849b6`. GitHub compare from tested code/workflow SHA `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f` shows only project-control documentation/report changes. Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846) completed SUCCESS on the exact final HEAD; Node truthfulness guard and Deno lifecycle/mail-log suites passed again. PR #30 remains OPEN/DRAFT/UNMERGED. Full TS/build/regression and deployed/manual acceptance remain open.
+
+---
+
 ## Senior Session 462 — mail-log orchestration tests and expanded CI (2026-12-10)
 
 B2G-9.3 remains **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. Extracted mail-log claim/retry/finalization orchestration into `mail-log.ts`, added fake fluent-client tests and explicit lookup-error logging, and expanded focused CI to run Node 22 repository truthfulness assertions plus Deno 2 lifecycle and mail-log suites. GitHub Actions run [48500203820](https://github.com/eduapexia-hub/apexia/actions/runs/48500203820) completed SUCCESS at exact tested source/workflow SHA `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f`; Node guard reported 61 assertions PASS and Deno suites PASS. Fake-client tests do not prove deployed Supabase query/RLS behavior. Full TypeScript/build/regression, deployed Edge Function/provider/mailbox, global cap concurrency, stale-pending recovery, retention, data-rights/export-delete, browser/device/a11y remain open. PR #30 OPEN/DRAFT/UNMERGED. No DB/production/secrets/deployment/merge action. B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 NOT ELIGIBLE. See Session 462 report.
