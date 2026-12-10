@@ -1,3 +1,13 @@
+## Session 462 exact builder and production schema evidence
+
+- Full exact CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: Node 61 assertions, Deno 19/19 (includes real Supabase JS 2.109.0 query-builder mock), npm ci, TypeScript, production build/static export, adjacent B2G regression suites.
+- Production catalog query: `mail_log` RLS enabled/no policies; unique ref_key; status default sent; anon/auth all table privileges. `mail_sent_today()` SECURITY DEFINER, search_path public, anon/auth/service_role execute.
+- Supabase Edge Function retrieval: deployed `mail-lifeline` ACTIVE v4; source is old pre-send insert/default-sent/failure-not-transition implementation. Current branch source not deployed.
+- Active production migration listing returned []; separate B2F validation project inactive. Staging-only migration file is not production evidence/authorization.
+- No production mutation. Full production and operational blockers remain.
+
+---
+
 ## Session 462 full automated validation evidence
 
 - Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) SUCCESS at exact source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`.
