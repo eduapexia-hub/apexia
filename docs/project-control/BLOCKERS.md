@@ -2826,3 +2826,14 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Operational gates still open: mailbox access/delivery test, approved response targets/escalation, secure intake/identity/case handling, complete data map and tested export/deletion fulfilment. Keep privacy policy unchanged until gates pass.
 - Exact branch source/path inventory reviewed: push-lifeline, shared validation and Deno test source, PushSetup, Step 531, R-018 validation-only migration, Contact/Privacy, account-data inventory and recursive Git tree. No other tracked push/cleanup/cron path names found in bounded search; not proof of absence from deployed/external systems. Deno tests not run.
 - Current-browser push unsubscribe only; no retention/pruning/account-wide cleanup. Push retention remains undecided; Option A not explicitly owner-approved. No code/SQL/schema/RLS/Auth/production/data changes. B2G-9.3 not sealed.
+
+
+## Session 454 — expanded data lifecycle and closure blockers
+
+- **Full lifecycle remains PARTIAL / P1:** local study data is distributed across profile/follows/study-days/test-history/mistakes/lesson-progress versioned and legacy browser keys; no comprehensive app export/erase routine. Account deletion cannot clear other browsers/devices.
+- **Supabase lifecycle PARTIAL:** magic-link auth and limited profile upsert are source-observed; progress tables/RLS in schema do not prove app writer/sync, populated data or deployed policy. Auth/provider logs/backups and delete propagation unverified.
+- **Push registry/log retention OPEN:** endpoint/key/targets/timestamps stored; inspected registry has no auth-user linkage, push_log lifecycle incomplete and no retention rule. R-018 24h rate-limit cleanup is validation-only and unrelated. No auto-pruning or deletion absent owner-approved purpose/period/scope and evidence.
+- **Provider/hosting/browser backup map OPEN:** Supabase Auth/database/backups/logs, hosting logs, email/auth provider, historic IP-derived location, browser/device storage and backup restore/deletion propagation require evidence.
+- **Data-rights operations OPEN:** owner email/associate coverage is owner-confirmed but delivery test, named handler/backup, restricted case register, identity verification, response target/no-SLA, escalation and secure fulfilment remain unverified.
+- **Runtime/deployed acceptance OPEN:** Node guard, TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth and mailbox/export/delete tests NOT RUN.
+- New source map/ledger: `docs/b2g/B2G-9.3_EXTENDED_DATA_LIFECYCLE_MAP_AND_CLOSURE_LEDGER_SESSION454_2026-12-10.md`; Session 454 report indexed. No production/data/security/destructive change.
