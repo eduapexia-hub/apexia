@@ -1,3 +1,9 @@
+## Session 469 — Jobs Data API least-privilege design
+
+Exact PR #32 head 83859da0965493a20e924cbc4a11af2e7669e268 passed Actions [48632752034](https://github.com/eduapexia-hub/apexia/actions/runs/48632752034). Security Advisor maps anon-executable jobs.search to /rest/v1/rpc/search and flags eight SECURITY DEFINER Jobs views. Design recommends keeping operational jobs private and continuing static /jobs/search.json for first-party public discovery. External consumers unknown; migration registry empty; no production changes. F9.3-007/011 remain open. See [design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+---
+
 ## Session 468 — Jobs Data API reachability and least-privilege review
 
 Owner-confirmed Data API settings include the `jobs` schema. Read-only PostgreSQL catalogue/role simulation confirms anon/auth SELECT on all eight owner-privileged Jobs views and anon/auth EXECUTE on SECURITY DEFINER `jobs.search(text)`; a blank anon search returns 40 rows. Direct client DML on the audited 19 base tables/8 views is denied. The view projections include authority contact/notes fields and enabled source/watch configuration. First-party Jobs search inspected here uses static JSON; external consumers are unknown. No HTTP request or production change. F9.3-007/011 remain open; see [Session 468 report](session-reports/SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md).

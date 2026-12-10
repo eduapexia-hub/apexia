@@ -1,3 +1,9 @@
+## New report — 2026-12-11 (Session 469)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md](../JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md) | Senior — Jobs Data API least-privilege design | Object-by-object disposition; Advisor maps anonymous RPC route; recommends private operational schema + static first-party artifacts. Not production-approved; external consumers and migration baseline unresolved. |
+
 ## New report — 2026-12-11 (Session 468)
 
 | Report | Agent / task | Summary |
