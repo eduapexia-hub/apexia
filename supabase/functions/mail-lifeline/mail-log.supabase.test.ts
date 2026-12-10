@@ -110,9 +110,9 @@ Deno.test("daily count uses exact HEAD query over sent, pending and unknown UTC 
   equal(requests[0].method, "HEAD", "count uses HEAD");
   equal(requests[0].url.pathname, "/rest/v1/mail_log", "count endpoint");
   equal(requests[0].url.searchParams.get("status"), "in.(sent,pending,unknown)", "count includes possibly accepted states");
-  equal(requests[0].url.searchParams.get("created_at"), "gte.2026-12-10T00:00:00.000Z", "UTC day lower bound");
-  equal(requests[0].url.searchParams.get("created_at"), "gte.2026-12-10T00:00:00.000Z", "created-at lower bound");
-  equal(requests[0].url.searchParams.getAll("created_at").length, 2, "both day bounds");
+  const bounds = requests[0].url.searchParams.getAll("created_at");
+  equal(bounds[0], "gte.2026-12-10T00:00:00.000Z", "UTC day lower bound");
+  equal(bounds[1], "lt.2026-12-11T00:00:00.000Z", "UTC day upper bound");
 });
 
 Deno.test("missing exact count fails closed", async () => {
