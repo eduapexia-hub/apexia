@@ -96,3 +96,12 @@ The database currently reports timezone UTC. Confirm the provider's daily quota 
 ## 8. Current disposition
 
 Automated source gates pass, but B2G-9.3 is **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. Production remains on version 4 with the ACL/RPC risks above. Daily-cap concurrency, pending reconciliation, retention/data rights, deployment and real-device/manual acceptance remain open. This document is a plan, not an authorization.
+
+## 9. Session 463 — cross-day failed-retry quota undercount (new P1 blocker)
+
+Current source filters reserved mail_log rows by created_at within the current UTC day. A retry of a prior-day failed row changes status from failed to pending but preserves created_at. If that retry is accepted by the provider today, the sending invocation increments its local dailySent variable, but subsequent invocations today still exclude the row because its created_at belongs to the previous day. Production mail_log currently has created_at as its only timestamp; no attempted_at or sent_at column exists. This is a deterministic accounting gap in addition to the concurrent-invocation race described in §4.
+
+Do not change created_at to mean last attempt. Preserve original creation time and add a separately reviewed attempt/reservation timestamp or append-only attempt ledger. The daily reservation operation must be transactional and idempotent, keyed by ref_key and the provider-aligned quota day. Required regression: create a failed row on day D, retry and finalize it on day D+1, then run a separate D+1 count and prove the reservation is included. Also test two concurrent reservations at cap-1 and confirm exactly one can claim the final slot.
+
+Session 463 found this issue through source review plus read-only production catalog inspection. No schema/RPC/production change is authorized by this finding; migration design, isolated validation and explicit approval remain prerequisites.
+

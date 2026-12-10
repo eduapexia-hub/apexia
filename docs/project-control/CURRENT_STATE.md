@@ -1,3 +1,13 @@
+## Senior Session 463 — B2G-9.3 takeover and exact-head validation (2026-12-10)
+
+PR #30 remains OPEN / DRAFT / UNMERGED at audited HEAD `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`. The branch advanced during bootstrap from `da1192cb1d9cf1cb5e2f4e7c531576423c4476bd`; current PR metadata was re-fetched. Exact current-head GitHub Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including repository truthfulness guard, Deno lifecycle/mail-log/Supabase JS builder tests, Edge Function type-check, TypeScript, production build and B2G-8.3–8.6 regression suites. Earlier full CI run 48502085319 also passed at an older candidate; current-head run supersedes it.
+
+Read-only production Supabase inspection: apexia Project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY; deployed mail-lifeline ACTIVE v4 remains old; production migration listing empty; validation project inactive. mail_log has RLS/no policies, unique ref_key, kind check, status default sent/no status check, and only created_at timestamp. anon/auth have all seven listed table privileges; this does not prove direct row access because no RLS policies exist. public.mail_sent_today() remains SECURITY DEFINER with search_path public and EXECUTE for anon/auth/service_role.
+
+**New P1 F9.3-009:** prior-day failed-row retry preserves old created_at while daily quota count filters by current-day created_at. After the retry is accepted today, subsequent invocations still omit it from today's count. This is separate from the non-atomic concurrent-invocation cap. Add an attempt timestamp/ledger and atomic reservation; do not repurpose created_at. No production/schema/RLS/grant/RPC/function/deployment/mail/data mutation. B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately open; B2-F G-11 deferred; M5 not accepted; M6 closed. See Session 463 report.
+
+---
+
 ## Session 462 — Supabase JS builder CI and production security inspection (2026-12-10)
 
 Exact full CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS at candidate `3d5a97846c29b759a33e50bef0651214552b766b`: 61 Node truthfulness assertions PASS; Deno lifecycle/fake-client/real Supabase JS builder tests 19/19; npm ci, TypeScript, production build/static export PASS (1,300/1,300 pages, 2/2 export); B2G-8.3 6/6, B2G-8.4 network 28/28/admin 16/16, B2G-8.5 10/10, B2G-8.6 2/2 PASS.

@@ -2806,3 +2806,13 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
 - Source: `supabase/functions/mail-lifeline/index.ts`; new `lifecycle.ts` and `lifecycle.test.ts`; `package.json` test command.
 - Candidate SHA: `26b0d9d6cc267240a71e39693b1235f36688704a`. Pending-before-send, sent/failed finalization, failed-only conditional retry and per-invocation cap helper committed. Deno test command registered but not run; exact-head Actions zero; Node/TS/build/deployed delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical row reconciliation, retention and data-rights remain open.
+
+## Senior Session 463 — current-head mail lifecycle and production catalog evidence
+
+- Report: docs/project-control/session-reports/SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md.
+- Current PR #30 head at review: 7e21aa8f0d0a158e3362b6c34c8252f67544c8b5; PR remains OPEN/DRAFT/UNMERGED.
+- Exact current-head Actions run 48504464082 completed SUCCESS: mail-lifecycle and web-regression jobs both passed, including repository guard, Deno lifecycle/mail-log/Supabase JS builder tests, Edge Function type-check, TypeScript, production build and B2G-8.3–8.6 regression steps.
+- Earlier full CI run 48502085319 also passed at 3d5a97846c29b759a33e50bef0651214552b766b; current-head run now provides the exact-candidate validation.
+- Read-only Supabase project metadata: apexia Project / grpljrehqhauydoxvgwx ACTIVE_HEALTHY; mail-lifeline ACTIVE v4 with old deployed source; production migration list empty; validation project inactive.
+- Read-only SQL catalog snapshot: mail_log RLS enabled, no policies, unique ref_key, kind check, status default sent/no status check, only created_at timestamp; anon/auth have all seven listed table privileges; mail_sent_today SECURITY DEFINER/search_path public and EXECUTE true for anon/auth/service_role.
+- New source finding F9.3-009: failed retry preserves old created_at while daily count filters by current-day created_at, so later same-day invocations omit a prior-day retry accepted today. Global quota remains non-atomic. No production rows/secrets queried and no mutation.

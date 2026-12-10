@@ -3142,3 +3142,22 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 - **Operational/deployed:** NOT RUN — no Edge Function deployment/invocation or provider email test.
 - **Still required:** adapter-level tests for insert/unique conflict/conditional retry/finalization errors; crash/stale-pending recovery decision; atomic cross-invocation cap design or explicit bounded risk acceptance; historical pre-send sent-row disposition; retention/provider-log/data-rights and account-deletion propagation evidence.
 - No gate is accepted solely from source inspection. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+## Senior Session 463 — current-head CI and cross-day mail-cap acceptance
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Current-head repository truthfulness guard | PASS | Run 48504464082 at 7e21aa8... mail-lifecycle job completed successfully. |
+| Current-head Deno lifecycle / mail-log / Supabase JS builder suite | PASS — CI JOB | Run 48504464082 mail-lifecycle job completed successfully, including Deno test step and Edge Function type-check. |
+| Current-head TypeScript | PASS | Run 48504464082 web-regression TypeScript step completed successfully. |
+| Current-head production build and B2G-8.3–8.6 regression | PASS | Run 48504464082 web-regression job completed successfully, including production build and all adjacent regression steps. |
+| Prior full CI candidate 3d5a978... | PASS — HISTORICAL CANDIDATE | Run 48502085319 passed; current-head run 48504464082 supersedes it with exact-head full validation. |
+| Mail-log adapter live DB/RLS behavior | OPEN | Supabase JS tests use mocked HTTP; no production row/query execution or RLS proof. |
+| Cross-day failed-retry daily-cap accounting (F9.3-009) | OPEN / P1 | Old created_at is retained on retry; subsequent current-day count omits a successful prior-day retry. Add attempt timestamp/ledger and regression. |
+| Global atomic daily reservation | OPEN / P1 | Per-invocation count/local increments are not transactionally atomic across concurrent invocations. |
+| Production mail_log ACL/RLS and mail_sent_today RPC | OPEN / CHANGE NOT APPROVED | RLS/no policies, anon/auth grants, SECURITY DEFINER RPC publicly executable; reconcile migrations and prepare project-specific review. |
+| Deployed mail-lifeline | NOT DEPLOYED / OPEN | Production remains ACTIVE v4 with old lifecycle; corrected branch source is not deployed. |
+| Stale pending/provider reconciliation | OPEN | Define quarantine, operator review, provider identifiers and permitted state transitions; no automatic retry of unknown. |
+| Retention / provider logs / data rights / export-delete | OPEN | Owner-approved purpose/period, full data map, tested operational workflow and deletion propagation required. |
+| Browser/device/accessibility/mailbox/provider end-to-end | NOT RUN / UNVERIFIED | Controlled validation and manual evidence remain outstanding. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | No seal recommendation until all required gates are evidenced or owner-approved qualifications recorded. |

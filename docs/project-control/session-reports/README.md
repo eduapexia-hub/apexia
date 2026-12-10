@@ -2203,3 +2203,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md](SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md) | Sole Senior — B2G-9.3 mail-lifeline delivery-state correction | Instant/digest now claim pending, finalize sent/failed, and conditionally retry failed unique-key rows; adds lifecycle helpers/tests and npm command. Source committed at 26b0d9d. Deno/Node/TS/build/Actions and deployed delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, retention and historical reconciliation remain open; B2G-9.3 not sealed. |
+
+## New report — 2026-12-10 (Session 463)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+

@@ -1,3 +1,9 @@
+## Session 463 — exact-head CI pass; production mail blockers remain
+
+PR #30 current audited HEAD `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5` remains OPEN/DRAFT/UNMERGED. Exact current-head Actions run [48504464082](https://github.com/eduapexia-hub/apexia/actions/runs/48504464082) completed SUCCESS: mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regression suites. Read-only production inspection confirms mail-lifeline v4 is old, mail_log RLS/no policies and broad anon/auth grants, public SECURITY DEFINER mail_sent_today, empty migration listing and inactive validation project. New P1 F9.3-009: prior-day failed retry retains old created_at and is omitted from subsequent current-day quota counts. No production mutation; B2G-9.3 remains open.
+
+---
+
 ## Session 462 — full automated gates pass; production blockers confirmed
 
 Exact CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS: 61 Node assertions, Deno 19/19 including Supabase JS query-builder tests, TypeScript, production build/static export, B2G-8.3 through B2G-8.6 regression suites. Read-only production audit confirms mail-lifeline still deployed v4 with old behavior; mail_log broad anon/auth grants and no RLS policies; mail_sent_today SECURITY DEFINER callable by anon/auth. Production migration list empty; validation project inactive. No production mutation. B2G-9.3 remains not accepted/sealed pending reviewed security, deployment, cap, pending recovery, retention/data-rights/export-delete and manual/device/a11y.

@@ -1,3 +1,12 @@
+## Senior Session 463 — B2G-9.3 takeover and mail quota accounting audit (2026-12-10)
+
+- Re-read Library ApexjobmasterGPT.md v2.0 and recovered Session 462 plus live PR #30. PR remains OPEN/DRAFT/UNMERGED; current audited head 7e21aa8f0d0a158e3362b6c34c8252f67544c8b5.
+- Reconciled CI: exact current-head run 48504464082 completed SUCCESS; mail-lifecycle and web-regression jobs passed, including repository guard, Deno lifecycle/mail-log/Supabase JS builder tests, Edge Function type-check, TypeScript, production build and B2G-8.3–8.6 regression steps.
+- Read-only production Supabase catalog confirms active mail-lifeline v4 is old; mail_log RLS/no policies, anon/auth broad grants, status default sent/no status check, only created_at; mail_sent_today SECURITY DEFINER callable by anon/auth/service_role; production migration list empty; validation project inactive.
+- Reviewed current mail-lifeline orchestration and adapter tests. New P1 F9.3-009: cross-day failed retry is omitted from later daily-cap counts because retry preserves created_at and count filters by current-day created_at. Global atomic reservation remains open.
+- Updated production hardening plan and project-control/archive records. No app-source change, production DB/schema/RLS/ACL/RPC/function/deployment/mail/data deletion, manual Actions dispatch, merge or PR close.
+- Report: session-reports/SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately open; B2-F G-11 deferred; M5 not accepted; M6 closed.
+
 ## Session 462 — exact Supabase JS CI and production catalog review
 
 - Exact full CI run 48502085319 SUCCESS at `3d5a97846c29b759a33e50bef0651214552b766b`: Node truthfulness 61 assertions; Deno lifecycle/fake-client/real Supabase JS builder tests 19/19; npm ci; TypeScript; production build/static export (1,300 pages); B2G-8.3 6/6, B2G-8.4 28/28 and 16/16, B2G-8.5 10/10, B2G-8.6 2/2.
