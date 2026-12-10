@@ -1,6 +1,6 @@
 # Senior Session 467 — B2G-9.3 source remediation and exact-head validation (10 December 2026)
 
-- Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32, exact head `2032052718d0a5e3503beadf8e74b1b731bf36d0`.
+- Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32; latest documentation head `930103e18dedb30566c7e3726587e8ec3ac9ecb7`, last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`.
 - F9.3-005: corrected alert disclosures across push setup, privacy, onboarding, login and dashboard; removed unsupported Never miss / unconditional unsubscribe claims.
 - F9.3-009: prepared mail quota/retry source change preserving `created_at`, adding `last_attempt_at` and advisory-locked UTC daily `reserve_mail_daily_slot`; added RPC contract tests.
 - F9.3-003: added separate push rate-limit table/RPC candidate and CI coverage; push delivery modes remain disabled. F9.3-011: candidate revocations for unnecessary browser-role mail/push registry grants and client execution on `mail_sent_today`.
