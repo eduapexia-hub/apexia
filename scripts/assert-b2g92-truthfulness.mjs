@@ -15,6 +15,8 @@ const adminStudents = readFileSync("components/AdminStudents.tsx", "utf8");
 const mailLog = readFileSync("supabase/functions/mail-lifeline/mail-log.ts", "utf8");
 const mailRuntime = readFileSync("supabase/functions/mail-lifeline/index.ts", "utf8");
 const mailCapacityMigration = readFileSync("supabase/migrations/20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql", "utf8");
+const pushRuntime = readFileSync("supabase/functions/push-lifeline/index.ts", "utf8");
+const pushRateMigration = readFileSync("supabase/migrations/20261210124000_b2g93_push_rate_limit_production_candidate_20261210.sql", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -107,5 +109,14 @@ assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.reserve_m
 assert.match(mailCapacityMigration, /REVOKE ALL ON TABLE public\.mail_log\s+FROM PUBLIC, anon, authenticated/i);
 assert.match(mailCapacityMigration, /REVOKE ALL ON FUNCTION public\.mail_sent_today\(\)\s+FROM PUBLIC, anon, authenticated/i);
 assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.mail_sent_today\(\)\s+TO service_role/i);
+assert.match(pushRuntime, /consume_push_rate_limit/);
+assert.match(pushRuntime, /mode === "unsubscribe"/);
+assert.match(pushRateMigration, /CREATE TABLE public\.push_rate_limits/);
+assert.match(pushRateMigration, /CREATE OR REPLACE FUNCTION public\.consume_push_rate_limit/);
+assert.match(pushRateMigration, /SET search_path TO 'pg_catalog', 'public', 'pg_temp'/);
+assert.match(pushRateMigration, /REVOKE ALL ON TABLE public\.push_rate_limits\s+FROM PUBLIC, anon, authenticated, service_role/i);
+assert.match(pushRateMigration, /GRANT EXECUTE ON FUNCTION public\.consume_push_rate_limit\(text, integer, integer\)\s+TO service_role/i);
+assert.match(pushRateMigration, /REVOKE ALL ON TABLE public\.push_subscriptions\s+FROM PUBLIC, anon, authenticated/i);
+assert.match(pushRateMigration, /REVOKE ALL ON TABLE public\.push_log\s+FROM PUBLIC, anon, authenticated/i);
 
 console.log("B2G-9.2/9.3 truthfulness, mail quota and local-data lifecycle assertions: PASS");
