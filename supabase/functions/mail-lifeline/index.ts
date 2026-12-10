@@ -6,6 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -51,8 +52,45 @@ async function send(to: string, subject: string, htmlContent: string): Promise<b
 }
 
 async function sentToday(): Promise<number> {
-  const { data } = await sb.rpc("mail_sent_today");
+  const { data, error } = await sb.rpc("mail_sent_today");
+  if (error) throw new Error("mail_sent_today failed: " + error.message);
   return typeof data === "number" ? data : 0;
+}
+
+type MailKind = "instant" | "digest";
+async function claimMailLog(kind: MailKind, to: string, subject: string, ref: string): Promise<string | null> {
+  const inserted = await sb.from("mail_log").insert({ kind, to_email: to, subject, ref_key: ref, status: "pending" }).select("id").maybeSingle();
+  if (!inserted.error) return inserted.data?.id ?? null;
+  if (inserted.error.code !== "23505") {
+    console.error("mail_log claim insert failed", inserted.error.code, inserted.error.message);
+    return null;
+  }
+  // Atomic conditional claim: only one concurrent retry can move failed -> pending.
+  const retried = await sb.from("mail_log").update({ status: "pending" }).eq("ref_key", ref).eq("status", "failed").select("id").maybeSingle();
+  if (retried.error) {
+    console.error("mail_log retry claim failed", retried.error.code, retried.error.message);
+    return null;
+  }
+  return retried.data?.id ?? null;
+}
+
+async function finishMailLog(id: string, status: "sent" | "failed"): Promise<boolean> {
+  const { data, error } = await sb.from("mail_log").update({ status }).eq("id", id).eq("status", "pending").select("id").maybeSingle();
+  if (error || !data?.id) {
+    console.error("mail_log finalization failed", error?.code ?? "NO_PENDING_ROW", error?.message ?? "pending row not updated");
+    return false;
+  }
+  return true;
+}
+
+async function deliverWithLog(kind: MailKind, to: string, subject: string, html: string, ref: string): Promise<boolean> {
+  const id = await claimMailLog(kind, to, subject, ref);
+  if (!id) return false;
+  let ok = false;
+  try { ok = await send(to, subject, html); }
+  catch (error) { console.error("mail provider request failed", error instanceof Error ? error.message : "unknown error"); }
+  const finalized = await finishMailLog(id, deliveryStatus(ok));
+  return ok && finalized;
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
@@ -78,7 +116,8 @@ Deno.serve(async (req) => {
     return Response.json({ ok, sent });
   }
 
-  if ((await sentToday()) >= DAILY_CAP) return Response.json({ ok: true, sent: 0, note: "daily cap reached" });
+  let dailySent = await sentToday();
+  if (!hasDailyCapacity(dailySent, DAILY_CAP)) return Response.json({ ok: true, sent: 0, note: "daily cap reached" });
 
   const profs = await recipients();
 
@@ -94,13 +133,12 @@ Deno.serve(async (req) => {
         if (!p.email_alerts || !p.alert_email) { skipped++; continue; }
         const match = (p.target_exams ?? []).some((slug) => slugWords(slug).some((w) => title.toLowerCase().includes(w)));
         if (!match) { skipped++; continue; }
+        if (!hasDailyCapacity(dailySent, DAILY_CAP)) return Response.json({ ok: true, mode, sent, skipped, note: "daily cap reached" });
         const ref = `instant:${it.id}:${p.id}`;
-        const { error } = await sb.from("mail_log").insert({ kind: "instant", to_email: p.alert_email, subject: title, ref_key: ref });
-        if (error) { skipped++; continue; } // already sent (dedup wall)
-        if ((await sentToday()) > DAILY_CAP) break;
         const dl = it.apply_last ? `<p style="font-size:15px"><strong>⏰ Last date to apply: ${String(it.apply_last).slice(0, 10)}</strong></p>` : "";
         const m = gold(`🚨 ${title}`, `<h1 style="font-size:18px;color:#4A2C14">${title}</h1><p style="font-size:15px;line-height:1.55">Apexia's official-source engine just published this for one of YOUR target exams (${String(it.item_type ?? "Notification")}).${dl}</p><p><a href="${it.source_url ?? SITE + "/daily"}" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open official source →</a> &nbsp;<a href="${SITE}/daily" style="color:#92400E;font-weight:bold">Live Board</a></p>`);
-        if (await send(p.alert_email, m.subject, m.htmlContent)) sent++;
+        if (await deliverWithLog("instant", p.alert_email, m.subject, m.htmlContent, ref)) { sent++; dailySent++; }
+        else skipped++;
       }
     }
     return Response.json({ ok: true, mode, sent, skipped });
@@ -117,16 +155,15 @@ Deno.serve(async (req) => {
       arr?.length ? `<ul style="font-size:14px;line-height:1.6;padding-left:18px">${arr.map((x) => `<li>${x.title}${x.apply_last ? ` — <strong>last date ${String(x.apply_last).slice(0, 10)}</strong>` : ""}</li>`).join("")}</ul>` : `<p style="font-size:14px">${empty}</p>`;
     for (const p of profs) {
       if (!p.email_digest || !p.alert_email) { skipped++; continue; }
+      if (!hasDailyCapacity(dailySent, DAILY_CAP)) return Response.json({ ok: true, mode, sent, skipped, note: "daily cap reached" });
       const ref = `digest:${today}:${p.id}`;
-      const { error } = await sb.from("mail_log").insert({ kind: "digest", to_email: p.alert_email, subject: "digest", ref_key: ref });
-      if (error) { skipped++; continue; }
-      if ((await sentToday()) > DAILY_CAP) break;
       const m = gold(`📰 Your Apexia morning — ${today}`,
         `<h1 style="font-size:18px;color:#4A2C14">Namaskar ${p.name?.split(" ")[0] ?? "Aspirant"}! Your 2-minute morning brief ☀️</h1>
          <h3 style="color:#92400E;margin-bottom:4px">🚨 Closing within 7 days</h3>${li(closing, "Nothing closing this week for published items — breathe easy.")}
          <h3 style="color:#92400E;margin-bottom:4px">✨ New in the last 24 hours</h3>${li(fresh, "No new official items since yesterday — your streak day! Use it for revision.")}
          <p><a href="${SITE}/daily" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open today's Live Board →</a></p>`);
-      if (await send(p.alert_email, m.subject, m.htmlContent)) sent++;
+      if (await deliverWithLog("digest", p.alert_email, m.subject, m.htmlContent, ref)) { sent++; dailySent++; }
+      else skipped++;
     }
     return Response.json({ ok: true, mode, sent, skipped });
   }
