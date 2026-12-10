@@ -37,7 +37,27 @@ This is a design recommendation, not a production change. The owner must approve
 | jobs.search(q text) | SECURITY DEFINER; anon/auth EXECUTE; blank query returns 40 mixed results; Advisor maps /rest/v1/rpc/search. | Keep static /jobs/search.json. Future RPC only if needed, SECURITY INVOKER over curated public data, non-empty/minimum-length input, bounded output. | Revoke anon/auth EXECUTE after external consumer review and owner approval. |
 | jobs.bump_live_version() | SECURITY INVOKER trigger routine; default/PUBLIC EXECUTE metadata and mutable search_path. | Trigger-only maintenance function; fix search_path and remove client/PUBLIC execute only after trigger semantics are verified. | No client API purpose; cleanup in reviewed migration. |
 
-## 4. Target architecture
+## 4. Broader SECURITY DEFINER function dependency review
+
+The live Security Advisor reports seven anon-executable SECURITY DEFINER functions across the exposed public/jobs schemas. They must not be treated as one uniform revocation set. Live function definitions, effective role privileges and catalog dependencies were inspected read-only:
+
+| Function | Definition / dependency evidence | Recommended disposition |
+|---|---|---|
+| `jobs.search(q text)` | SECURITY DEFINER; anon/auth EXECUTE; no RLS-policy or trigger dependency; Advisor maps `/rest/v1/rpc/search`. | Candidate to revoke anon/auth after external consumer inventory and owner approval; static search already serves inspected first-party route. |
+| `public.is_owner_admin()` | SECURITY DEFINER; returns whether `auth.uid()` has owner role. Referenced by numerous RLS policies across public tables and Storage objects. | Do NOT blanket-revoke. Preserve execution for roles that evaluate these policies; harden/validate function body and policy role targeting as a separate security review. |
+| `public.apexia_current_profile_role()` | SECURITY DEFINER; returns role only for `auth.uid()`. Referenced by the `profiles` own-profile update policy's WITH CHECK expression. | Do NOT blanket-revoke without replacing/testing the policy dependency; verify anon returns NULL and authenticated users can only resolve their own role. |
+| `public.handle_new_user()` | SECURITY DEFINER trigger function; trigger attached to `auth.users`. | Trigger-only; remove direct client/PUBLIC EXECUTE if safe after trigger creation/operation regression and owner approval. Do not remove trigger. |
+| `public.prevent_profile_role_escalation()` | SECURITY DEFINER trigger function; trigger attached to `public.profiles`. | Trigger-only; preserve trigger and role-escalation guard. Restrict direct client execute only after trigger regression; inspect its current_role trust logic in a dedicated test. |
+| `public.mail_sent_today()` | SECURITY DEFINER; returns daily sent-mail count from mail_log; no catalog policy/trigger dependency found. | Aggregate disclosure. No proven client consumer in this review; inventory UI/worker consumers. If admin-only, move behind trusted server path or enforce explicit owner authorization and revoke anonymous execution. |
+| `public.push_sub_count()` | SECURITY DEFINER; returns count of alert-enabled push subscriptions; no catalog policy/trigger dependency found. | Aggregate disclosure. No proven client consumer in this review; inventory UI/worker consumers. If admin-only, move behind trusted server path or enforce explicit owner authorization and revoke anonymous execution. |
+
+The same catalog review shows `jobs.bump_live_version()` is attached to a trigger on `jobs.job_notices`; it is SECURITY INVOKER and has default/PUBLIC execute metadata plus mutable search_path. Treat it as trigger-only: preserve the trigger, set a fixed safe search_path, and restrict direct execute only after verifying PostgreSQL trigger operation and a regression test.
+
+Two of the public SECURITY DEFINER helpers are part of RLS authorization mechanics. In particular, `is_owner_admin()` is referenced by owner policies on multiple content/admin tables and Storage objects; revoking its EXECUTE could break legitimate owner RLS evaluation. The safe least-privilege outcome is not “revoke every advisor finding”; it is “retain only the helper functions required by verified policy dependencies, while making all trigger-only and unused aggregate/RPC functions non-client-callable.”
+
+These dependency results materially expand F9.3-011 beyond the Jobs views/RPC. No function ACL, trigger, policy or function definition was changed.
+
+## 5. Target architecture
 
 ### Phase A — minimum-risk first-party posture
 1. Retain static Jobs artifacts and generation/validation as the first-party read contract.
@@ -53,7 +73,7 @@ This is a design recommendation, not a production change. The owner must approve
 4. Prevent direct access to operational tables through the Data API. Test schema moves and all app, trigger, function, migration and ingestion dependencies.
 5. Avoid SECURITY DEFINER RPC unless a documented need requires it. Any retained function needs fixed search_path, explicit role allow-list, bounded input/output, reviewed owner and explicit EXECUTE ACL.
 
-## 5. Migration and production safety gate
+## 6. Migration and production safety gate
 
 The production migration registry is empty. This does not mean production has no schema objects; it means the migration ledger cannot establish how the live schema was created or which historical migrations are authoritative.
 
@@ -61,7 +81,7 @@ Before any DDL/ACL change: recover actual deployed schema and object definitions
 
 Do not blanket-revoke, drop views, move schemas, alter Data API exposed schemas, or apply hand-written production migrations as a shortcut. B2F staging SQL remains historical design evidence, not production authority.
 
-## 6. Required tests for a future change
+## 7. Required tests for a future change
 
 - anon/auth positive and negative Data API tests for every approved object;
 - direct table access denied for internal source/watch/configuration relations;
@@ -74,7 +94,7 @@ Do not blanket-revoke, drop views, move schemas, alter Data API exposed schemas,
 - Security Advisor rerun with zero unintended Jobs findings;
 - anon, authenticated and service-role behaviour documented separately.
 
-## 7. Open decisions and exit criteria
+## 8. Open decisions and exit criteria
 
 | Item | Status |
 |---|---|
@@ -90,7 +110,7 @@ Do not blanket-revoke, drop views, move schemas, alter Data API exposed schemas,
 
 This design advances analysis but does not close F9.3-007/011. No production SQL, ACL, RLS, exposed-schema setting, function, deployment or data was changed.
 
-## 8. References
+## 9. References
 - Supabase Views guide: https://supabase.com/docs/guides/database/views
 - Supabase Data API exposure and grants changelog: https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically
 - Live Security Advisor findings queried 11 December 2026.
