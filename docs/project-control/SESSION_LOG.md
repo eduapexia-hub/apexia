@@ -1,3 +1,15 @@
+## Senior Session 453 — B2G-9.3 comprehensive truthfulness remediation and lifecycle reconciliation (2026-12-10)
+
+- Re-fetched PR #30 exact starting HEAD `469e7571eb8cc1c52ec383f4facef0a0b0bdb9f4`; reviewed Sessions 452/451/450/448/445, current controls and recursive exact candidate Git tree.
+- Corrected unsupported account-sync/cross-device/member-vault/first-to-know/guaranteed-deadline claims in `app/login/page.tsx`; made browser-local study profile vs sign-in explicit, changed account-creation CTA to study-profile setup, and disclosed no complete sync/export/delete or alert service.
+- Corrected dashboard setup and target-exam/alert messaging in `app/dashboard/page.tsx`; contact page `app/contact/page.tsx` now clearly says page is informational, no verified monitored contact/help intake, no correction submission route, and warns against sending secrets. No inbox published or SLA invented.
+- Expanded `scripts/assert-b2g92-truthfulness.mjs` to guard login/dashboard/contact wording; script says 57 assertions. Fetched exact branch source and ran 25 focused content meta-checks: 25/25 PASS. Repository Node script itself, TS/build/tests/Actions/browser/device/a11y/live DB/deployed function/mailbox remain NOT RUN.
+- Reconciled push retention: Step 531 has endpoint/subscription key/target/timestamp registry and push_log, no policy. R-018 24h cleanup is validation-only rate-limit bucket behavior; not production evidence or push subscription/log retention. No retention period or auto-pruning chosen. Full push_log writers, external/provider/deployed lifecycle and complete data map remain open.
+- Session 452 SOP remains draft; owner confirms inbox primary and collective associate backup, but mailbox test, named backup, restricted case system, identity verification, SLA/escalation and fulfilment not approved/evidenced. Complete account export/delete remains unsupported/unverified.
+- Documentation/UI-copy/guard only; no SQL/schema/RLS/Auth/Edge Function/secrets/production/deployment/data deletion/merge/PR close. Report: `docs/project-control/session-reports/SESSION-2026-12-10-453-senior-B2G9-3-comprehensive-truthfulness-remediation-and-lifecycle-reconciliation.md`.
+- B2G-9.3 remains OPEN/NOT ACCEPTED/NOT SEALED; PR #30 OPEN/DRAFT/UNMERGED. B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
 ## Senior Session 452 — B2G-9.3 data-rights SOP draft and current-head reconciliation (2026-12-10)
 
 - Re-fetched PR #30: OPEN/DRAFT/UNMERGED, branch `senior/b2g92-truthfulness-audit-2026-12-10`, exact starting head `b84077e9a5d8d716a48402b5da0ad343680c73e2`. Read Session 451/450/448 reports and current state, blockers, gates, evidence, README and roadmap. Governing `ApexJobmasterGPT.md` not resolved under expected filename this session; prior report records its v2.0 Library read and its operating loop was followed.
