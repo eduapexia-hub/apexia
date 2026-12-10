@@ -3676,3 +3676,13 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Clean PG17/concurrency validation remains blocked by no local PostgreSQL/CLI/container and inactive validation project. No paid activation.
 - B2G-9.3 NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`. Next action: obtain authoritative Data API Exposed schemas evidence or trusted no-row REST probe.
 
+
+
+## Senior Session 471 — API exposure configuration access path and live-head verification (2026-12-10)
+
+- Continued from Session 470's single next action; frozen baselines reused, no 9.0–9.2 re-audit.
+- PR #33 OPEN/DRAFT/UNMERGED at `51d3508b3898a1fdd9934395e0ae782c1a69c558`, base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. Current-head mail-lifecycle workflow Actions 48579276220 SUCCESS. Source/web-regression run 48561695321 SUCCESS at `18d8f4342b259476c8e57f8828ea866f53680e74`; eight later commits / 14 paths are docs-only.
+- Production Supabase project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY / PostgreSQL 17.11; migration list empty. Connected project metadata/action surface does not expose the Exposed schemas setting.
+- Verified official read-only Management API route `GET /v1/projects/{ref}/postgrest` and required `rest:read` / `data_api_config_read` permissions. Dashboard custom-schema exposure is separate from SQL grants.
+- F9.3-007 remains OPEN / UNVERIFIED; exact Dashboard Exposed schemas value is required, especially whether `jobs` is listed. No production SQL/grant/RLS/runtime/data/deploy/provider/paid/PR lifecycle action. B2G-9.3 not sealed.
+- Full report: `session-reports/SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md`.

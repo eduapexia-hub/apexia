@@ -2984,3 +2984,14 @@ This refines the earlier cumulative `pg_stat_statements` evidence. The one-per-r
 - supabase_admin default ACLs exist in provider-managed schemas but are expressly excluded from the 28-Nov snapshot; no public/jobs relation owned by that role. Treat as documented snapshot exclusion, not active object drift.
 - Validation: production migration registry absent; migration list empty; no local psql/postgres/initdb/docker/podman/Supabase CLI; validation project inactive. Candidate migrations not clean-PG17 or concurrency validated.
 - No production schema, grant, RLS, data, runtime, deployment or schedule changed. B2G-9.3 remains NOT SEALED. See `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`.
+
+
+## Session 471 — live PR-head CI and Data API configuration retrieval
+
+- PR #33 OPEN / DRAFT / UNMERGED at `51d3508b3898a1fdd9934395e0ae782c1a69c558`, base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`.
+- Actions [48579276220](https://github.com/eduapexia-hub/apexia/actions/runs/48579276220) completed SUCCESS on the exact current documentation head for the B2G-9.3 mail-lifecycle workflow.
+- Actions [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) completed SUCCESS at source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`, including mail and web regression; eight later commits (14 changed paths) to current HEAD are documentation-only.
+- Production ref `grpljrehqhauydoxvgwx`: ACTIVE_HEALTHY / PostgreSQL 17.11; `list_migrations` returned an empty list. Project metadata does not return the Data API Exposed schemas value.
+- Official read endpoint: [GET PostgREST service config](https://supabase.com/docs/reference/api/v1-get-postgrest-service-config), returns `db_schema`; requires OAuth `rest:read` and fine-grained `data_api_config_read`. Connected Supabase actions do not surface this endpoint.
+- [Using Custom Schemas](https://supabase.com/docs/guides/api/using-custom-schemas) confirms Dashboard Exposed schemas inclusion and SQL grants are separate requirements. Existing Jobs grants do not prove exposure; previous no-row HTTP probe failed DNS before request.
+- No production change, paid activation, merge, close or deployment. F9.3-007 remains OPEN / UNVERIFIED. See [Session 471 report](session-reports/SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md).

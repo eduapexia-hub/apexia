@@ -1,3 +1,15 @@
+## Session 471 — API exposure configuration and live-head verification (10 December 2026)
+
+PR #33 remains OPEN / DRAFT / UNMERGED at `51d3508b3898a1fdd9934395e0ae782c1a69c558`; PR #32 base remains `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. Current-head B2G-9.3 mail-lifecycle workflow [48579276220](https://github.com/eduapexia-hub/apexia/actions/runs/48579276220) passed at the exact documentation HEAD. Mail-content/web-regression source workflow [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) passed at source SHA `18d8f4342b259476c8e57f8828ea866f53680e74`; later commits to current HEAD are documentation/control-only. Cloudflare preview is not production.
+
+Session 471 checked the connected Supabase actions and official API retrieval method. Production project `grpljrehqhauydoxvgwx` remains PostgreSQL 17.11 / ACTIVE_HEALTHY with an empty migration list. This connection does not expose the Data API **Exposed schemas** value. The supported read endpoint is `GET /v1/projects/{ref}/postgrest` (OAuth `rest:read`, fine-grained `data_api_config_read`); no such connector action or Management API credential is available in this session. Dashboard schema exposure is separate from SQL grants.
+
+**F9.3-007 remains OPEN / UNVERIFIED.** Existing `jobs` schema/view/function grants do not prove `jobs` is in the Data API allowlist. No successful Jobs HTTP request or data disclosure is claimed. Next: obtain the exact production Dashboard → Integrations → Data API → Settings → Exposed schemas value, especially whether `jobs` appears, then complete view/search disposition. No production changes, paid activation, merge or close.
+
+Full handover: [Session 471 report](session-reports/SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md).
+
+---
+
 ## Session 469 addendum C — API logs
 
 Current rolling 24-hour Supabase edge logs show 48 successful POST calls to `/rest/v1/rpc/mail_sent_today`, all with a secret-key prefix and Deno Edge Runtime client signature, consistent with deployed mail v4. No calls were logged for `push_sub_count`, `jobs.search` or the eight Jobs view paths in that window. Historical anon/auth statement counters are undated and may be audit probes. The custom Jobs schema's actual API exposure remains UNVERIFIED. See Session 469 report.

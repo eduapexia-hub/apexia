@@ -1,4 +1,23 @@
-# Authoritative current state — Session 469 (10 December 2026)
+# Authoritative current state — Session 471 (10 December 2026)
+
+## Session 471 — current continuation checkpoint
+
+**Repository / PR:** `eduapexia-hub/apexia`, branch `senior/b2g93-mail-content-safety-2026-12-10`, PR #33 OPEN / DRAFT / UNMERGED at starting HEAD `51d3508b3898a1fdd9934395e0ae782c1a69c558`; base PR #32 head `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. PRs #30–#33 remain open/draft/unmerged.
+
+**Exact validation:** Actions 48579276220 SUCCESS on exact documentation HEAD `51d3508b3898a1fdd9934395e0ae782c1a69c558` for the B2G-9.3 mail-lifecycle workflow. Actions 48561695321 SUCCESS at source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` for mail/web regression. GitHub compare confirms the eight commits between that tested source and the current head modify 14 project-control/manual/report paths only. Cloudflare result is PR preview only.
+
+**Production config retrieval:** Supabase ref `grpljrehqhauydoxvgwx` remains ACTIVE_HEALTHY / PostgreSQL 17.11; live migration list is empty. Connected `get_project` metadata and available actions do not return the effective Data API Exposed schemas list. The official read-only endpoint is `GET /v1/projects/{ref}/postgrest`, requiring OAuth `rest:read` and fine-grained `data_api_config_read`; no Management API credential was requested or exposed. See Session 471 report.
+
+**F9.3-007:** OPEN / UNVERIFIED. Dashboard Exposed schemas inclusion and SQL grants are separate requirements. Existing `jobs` USAGE/view SELECT/function EXECUTE grants do not prove `jobs` is in the effective exposed-schema list. Earlier no-row HTTP probe failed DNS before request; no HTTP exposure or non-exposure is claimed.
+
+**Continuing baseline:** retain Session 470 object/function dispositions; do not blanket-revoke RLS/trigger helpers. Production remains mail v4 / push v3. Candidate SQL remains unapplied and not clean-PG17/concurrency validated. Validation project remains inactive; no paid activation or production changes.
+
+**Milestone truth:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+**Next action:** obtain the exact production Dashboard → Integrations → Data API → Settings → Exposed schemas value for project `grpljrehqhauydoxvgwx`, especially whether `jobs` is listed. Then freeze Jobs view/search reachability and continue object-by-object disposition. No production change until evidence, validation and specific approval.
+
+---
+
 
 ## Session 469 addendum C — current 24-hour API-gateway logs
 

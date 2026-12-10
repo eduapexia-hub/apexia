@@ -2265,3 +2265,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md](SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md) | Sole Senior — B2G-9.3 object-level security disposition and migration path | Read-only production review of seven SECURITY DEFINER functions, eight Jobs views, registry grants, API exposure and migration path. Preserves RLS/trigger dependencies, refines push_sub_count compatibility and reconciles supabase_admin snapshot exclusion. Jobs Data API exposure and clean PG17 validation remain open; no production mutation; 9.3 not sealed. |
 
+
+
+## New report — 2026-12-10 (Session 471)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md](SESSION-2026-12-10-471-senior-B2G9-3-API-exposure-configuration-access-path-and-live-head-verification.md) | Sole Senior — B2G-9.3 API exposure configuration access path and live-head verification | Confirms current PR #33 mail-lifecycle workflow pass at exact docs HEAD and docs-only ancestry from the mail/web-regression source candidate. Establishes the official read-only Supabase Management API path and required permission, but the connected action surface cannot retrieve the Exposed schemas value. F9.3-007 remains OPEN / UNVERIFIED pending production Dashboard evidence; no production changes. |
