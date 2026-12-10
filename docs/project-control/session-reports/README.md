@@ -2164,3 +2164,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md](SESSION-2026-12-10-458-senior-B2G9-3-admin-students-location-minimization.md) | Sole Senior — B2G-9.3 Admin Students historical-location minimization | Removes legacy IP-derived city/region fields from Admin Students selection/search/display/CSV while preserving optional district and historical stored values. Adds four assertions; fetched-source meta-check 8/8 PASS. Node/TS/build/tests/CI/browser runtime not run; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-10 (Session 460)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md](SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md) | Sole Senior — B2G-9.3 mail-lifeline delivery-state correction | Instant/digest now claim pending, finalize sent/failed, and conditionally retry failed unique-key rows; adds lifecycle helpers/tests and npm command. Source committed at 26b0d9d. Deno/Node/TS/build/Actions and deployed delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, retention and historical reconciliation remain open; B2G-9.3 not sealed. |
