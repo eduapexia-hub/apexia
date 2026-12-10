@@ -1,3 +1,9 @@
+## Session 459 clarification — production vs validation ACL baseline
+
+The B2F staging security migration explicitly states it is only for the isolated validation project and is not approved for production. Its owner-only mail_log policy and SECURITY INVOKER RPC must not be applied to production by assumption. Live production metadata: RLS enabled/no policies; broad anon/auth table grants; SECURITY DEFINER mail_sent_today() with public EXECUTE and aggregate-only result. Direct recipient-row exposure is not established. Production hardening requires separate reviewed and approved scope.
+
+---
+
 ## Session 459 — B2G-9.3 live mail-log and ACL gates (2026-12-10)
 
 | Gate | Status | Evidence / next action |
