@@ -1,5 +1,9 @@
 # Acceptance authority — Session 469 Jobs API least-privilege design delta (11 December 2026)
 
+## Session 469 function-dependency delta — F9.3-011
+
+The seven anon-executable SECURITY DEFINER functions are not a uniform revoke set. Catalog dependencies show `is_owner_admin()` is used by numerous RLS policies, and `apexia_current_profile_role()` is used by the profiles own-update policy. Trigger-only `handle_new_user()` and `prevent_profile_role_escalation()` must retain their triggers while direct execute exposure is reviewed. `mail_sent_today()` and `push_sub_count()` return aggregate counts and have no catalog policy/trigger dependencies found. `jobs.bump_live_version()` is a trigger function on `jobs.job_notices`. Preserve policy/trigger dependencies; inventory UI/worker use of aggregate functions before ACL changes. No function ACL or policy changed.
+
 ## Session 469 delta — F9.3-007 / F9.3-010 / F9.3-011
 
 Security Advisor explicitly maps jobs.search(q text) to anon-executable Data API route /rest/v1/rpc/search; eight Jobs views remain SECURITY DEFINER findings. This is advisor metadata, not a captured HTTP response. Exact PR #32 head 83859da0965493a20e924cbc4a11af2e7669e268 passed Actions 48632752034, both jobs SUCCESS.
