@@ -3253,3 +3253,10 @@ Session 449 report: `docs/project-control/session-reports/SESSION-2026-12-10-449
 Session 450 traced `consume_push_rate_limit` to `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql`. That migration is explicitly **VALIDATION PROJECT ONLY**; its RPC deletes rate-limit buckets with `window_started_at` older than 24 hours when invoked. This is not push-subscription or push-log retention and is not proof of production deployment. The inspected push-lifeline function calls this RPC but does not write/prune push_log; Step 530 contains no push logic; a complete repository/deployed writer/deleter inventory remains open. No live DB queried.
 
 Owner-supplied `edu.apexia@gmail.com` and owner-confirmed primary monitor remain recorded; mailbox test, backup monitor, response targets/escalation and secure fulfilment remain open. Privacy-policy disclosure unchanged; no public operational-channel claim. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 450 report. PR #30 OPEN/DRAFT/UNMERGED; B2G-8.3 separate/open; G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## Current checkpoint — Senior Session 451 (2026-12-10)
+
+Owner confirms associates regularly monitor `edu.apexia@gmail.com` in the owner's absence. Record owner as primary monitor and associates as collective backup coverage; no individual backup named. Mailbox access/delivery test, response targets/escalation and secure request SOP remain open. Privacy policy unchanged until operational verification; no account export/delete capability claimed.
+
+Session 451 expanded exact-branch push lifecycle/path inventory across push-lifeline, shared validation/test source, PushSetup, Step 531, R-018 validation-only migration, Contact/Privacy pages and recursive Git tree. No other tracked push/cleanup/cron path names identified in this bounded tree review, not proof of no external/deployed routines. Deno test source inspected but not run. Current-browser unsubscribe only; no stale registry, log, account-wide or auto-pruning implementation. No live DB/mailbox/provider/production query or changes. B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 451 report.
