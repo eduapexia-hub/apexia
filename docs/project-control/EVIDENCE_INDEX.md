@@ -1,3 +1,12 @@
+## Session 452 — B2G-9.3 data-rights SOP draft and current-head reconciliation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md`.
+- Draft SOP: `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md` (DRAFT FOR OWNER REVIEW; NOT APPROVED/OPERATIONAL).
+- PR #30 re-fetched OPEN/DRAFT/UNMERGED at starting head `b84077e9a5d8d716a48402b5da0ad343680c73e2`; Cloudflare bot comment reports preview deployment successful for commit prefix `b84077e`, which is not runtime/privacy/accessibility/production acceptance evidence.
+- Owner-confirmed inbox coverage preserved with delivery test, named backup, SLA, restricted case handling and fulfilment still open. No full account export/delete capability claimed.
+- Documentation-only; no app/DB/schema/RLS/Auth/Edge Function/secrets/production/deployment/data deletion or runtime validation.
+
+---
 ## Senior Session 448 — B2G-9.3 retention and data-rights proposal
 
 - Live PR #30 exact head: `58b061bf34a73c2030801bb02c755a6bf44b24a9`; branch `senior/b2g92-truthfulness-audit-2026-12-10`; PR OPEN/DRAFT/UNMERGED.
