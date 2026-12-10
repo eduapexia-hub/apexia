@@ -115,3 +115,22 @@ This design advances analysis but does not close F9.3-007/011. No production SQL
 - Supabase Data API exposure and grants changelog: https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically
 - Live Security Advisor findings queried 11 December 2026.
 - Session 468 object-level audit: session-reports/SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md
+
+
+## 10. Session 470 addendum — direct base-table access and HTTP probe status
+
+Session 470 extended this design beyond views/RPCs to the three Jobs base tables already carrying client SELECT grants:
+
+| Relation | Anon role simulation | RLS policy | Additional column-level exposure confirmed |
+|---|---:|---|---|
+| `jobs.job_sources` | 215 rows | `USING (true)` | `watch_urls`, `parser`, `egress`, `diag_conclusion`, `diag_at`, `diag_detail` |
+| `jobs.job_notices` | 7 published rows | `state = 'published'` | `memo`, `payload`, `signature`, `source_file`, `stage` |
+| `jobs.jobs_live_version` | 1 row | `USING (true)` | Public version metadata |
+
+RLS is enabled on all three; FORCE RLS is false. The counts were obtained with an explicit `SET LOCAL ROLE anon` simulation and count-only SELECTs; no row payloads or metadata values were retrieved. All 215 currently visible source rows are enabled, so a stricter `enabled=true` row predicate would not change the present row count; the more important current least-privilege gap is the broad column projection. The published-only notice row predicate is already effective, but the table-level SELECT grant still allows the simulated role to select operational notice fields.
+
+The November 28 B2F validation-only security migration demonstrates a narrower candidate: explicit column grants, enabled-source policy, and curated `security_invoker` public projections. It is explicitly NOT production-approved and must not be replayed. The production migration registry is still empty; establish an authoritative live schema baseline and create/review a reproducible migration before any production ACL/RLS/view/schema changes.
+
+The anonymous HTTP probe is committed at `scripts/security/b2g93-jobs-api-anon-http-probe.mjs`, with a job in the existing `.github/workflows/b2g93-mail-lifecycle.yml`. It uses the existing publishable key solely as an API key, sends no bearer token, limits table checks to HEAD/zero-row projections and uses a unique no-match RPC query. It prints only status/count metadata, never row bodies. Local DNS prevented a direct request; GitHub reported no Actions run/status for current candidate `42b0f3a...`. Accordingly, HTTP is NOT RUN and F9.3-007 remains PARTIAL/OPEN.
+
+Consumer review remains bounded: the inspected first-party Jobs pages and generator use static `/jobs/search.json`; no Jobs-view/RPC consumer was found in those checked paths. External/partner consumers remain UNKNOWN. Retain the earlier recommendation—private operational schema plus static first-party artifacts—as a candidate only until complete consumer inventory, owner approval and migration-baseline recovery. No production changes were made in Session 470.

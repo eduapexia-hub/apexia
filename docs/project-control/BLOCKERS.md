@@ -1,4 +1,4 @@
-# Session 469 — SECURITY DEFINER dependency refinement
+# Session 470 — Jobs API direct anonymous base-table access and HTTP probe status
 
 - **Do not blanket-revoke all seven anon-executable SECURITY DEFINER functions.** is_owner_admin() is referenced by multiple RLS policies including Storage objects; apexia_current_profile_role() is referenced by the profiles own-update policy. Revoking execute without replacing/testing those policy dependencies can break access control.
 - handle_new_user() and prevent_profile_role_escalation() are trigger-only; preserve their triggers while reviewing direct execute. jobs.bump_live_version() is a trigger function on jobs.job_notices and has mutable search_path.
@@ -3025,3 +3025,17 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
 - **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
 - Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.
+
+
+## Session 470 blocker delta
+
+- **F9.3-007:** role-level evidence now includes direct anonymous SELECT on `jobs.job_sources` (215 rows), `jobs.job_notices` (7 published rows) and `jobs.jobs_live_version` (1 row). Table/column metadata shows operational source and notice fields are selectable. This is PostgreSQL role simulation/catalog evidence, not an HTTP response. The anonymous HTTP probe is committed but has no Actions run/status on candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70`; local direct HTTP was blocked by DNS.
+- **F9.3-011:** all three direct base-table grants coexist with the eight SECURITY DEFINER views and anonymous `jobs.search` already recorded. The source/notice tables have broader column visibility than the curated B2F validation-only grant pattern. Do not replay B2F SQL; no production migration baseline or owner-approved exact remediation exists.
+- **First-party consumers:** bounded review reconfirms static `/jobs/search.json` search generation and no direct Jobs view/RPC use in checked Jobs page/build paths. External/partner clients are UNKNOWN; this is not a complete consumer census.
+- **HTTP runner:** the probe and workflow integration are source-committed; no current-candidate workflow run exists in GitHub Actions queries. Do not count HTTP as passed. Workflow execution is the next test dependency.
+- **F9.3-010:** production migration registry remains empty. Any production ACL/DDL/schema action remains blocked pending authoritative baseline recovery and explicit owner approval.
+- **Concurrent stack:** PR #33 is open/draft and based on an older PR #32 SHA; it was not altered. Reconcile before any future merge.
+- No production SQL/ACL/RLS/Data API setting/function/deployment/data mutation occurred. All other F9.3 owner, deployed-runtime, manual accessibility, data-rights and independent-review gates remain open as previously recorded.
+
+---
+

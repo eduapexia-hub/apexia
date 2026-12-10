@@ -1,4 +1,4 @@
-# Acceptance authority — Session 469 Jobs API least-privilege design delta (11 December 2026)
+# Acceptance authority — Session 470 Jobs API anonymous access delta (11 December 2026)
 
 ## Session 469 function-dependency delta — F9.3-011
 
@@ -3254,3 +3254,17 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | mail_log anon/auth ACL least privilege (F9.3-011) | OPEN / P1 | has_table_privilege confirms anon/auth have all seven table privileges including TRUNCATE and REFERENCES. RLS does not apply to TRUNCATE/REFERENCES. Revoke unnecessary privileges in reviewed migration; direct HTTP TRUNCATE path not demonstrated. |
 | Production migration registry (F9.3-010) | BLOCKED / NO REGISTRY | supabase_migrations schema/table absent; do not replay snapshot or validation-only migrations. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Production security correction requires live baseline, isolated validation and explicit approval. |
+
+
+## Session 470 delta — F9.3-007 / F9.3-010 / F9.3-011
+
+| Gate | Session 470 status |
+|---|---|
+| F9.3-007 — deployed API/hostile-path security | **PARTIAL / OPEN.** Owner-confirmed exposed `jobs` schema; Security Advisor maps anon-executable `jobs.search` to `/rest/v1/rpc/search`; eight SECURITY DEFINER views remain. Session 470's anon role simulation confirms direct SELECT on `job_sources`, `job_notices` and `jobs_live_version`, including internal column privileges. First-party static search path reviewed. Actual anonymous HTTP/PostgREST request is **NOT RUN**; new probe code is committed but no run exists on current candidate. External/partner consumers UNKNOWN. |
+| F9.3-010 — authoritative production migration baseline | **OPEN / HARD PREREQUISITE.** Supabase production migration listing remains empty. B2F hardening SQL is validation-only. No production DDL/ACL/schema change may proceed until the live baseline is reconstructed and candidate migrations are CLI/clean-DB validated and separately approved. |
+| F9.3-011 — least privilege | **OPEN.** Session 469 design remains a candidate. Session 470 expands evidence to three directly SELECT-readable Jobs base tables and broad column-level access on source/notice operational fields. No ACL, RLS, view, function or exposed-schema change was made. External consumer inventory and owner approval remain open. |
+
+Session 470 production metadata/role simulation is read-only and selects only aggregate counts/metadata. The 215/7/1 anonymous row counts do not establish an HTTP route response. Existing CI run 48635611405 passed on prior SHA 915dc283... only; no run/status is recorded for new candidate 42b0f3a... . **No gate is closed by this evidence.** B2G-9.3 stays IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+---
+
