@@ -1,3 +1,9 @@
+## Session 462 full repository CI — PASS (2026-12-10)
+
+Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) completed SUCCESS at exact tested source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`. Mail job: Node 22 truthfulness guard 61 assertions PASS; Deno 2 lifecycle/mail-log fake-client tests 16/16 PASS. Web job: `npm ci`, `npx tsc --noEmit`, `npm run build` PASS; Next compiled in 26.9s, generated 1,300/1,300 static pages, exported 2/2; snapshot/numbers/perf/R18/gallery/editable reasoning checks PASS. Adjacent regression suites: B2G-8.3 service worker 6/6; B2G-8.4 network UX 28/28 and admin editors 16/16; B2G-8.5 installability 10/10; B2G-8.6 static audit 2/2. This materially closes automated source/build validation gaps but not deployed Supabase query/RLS/ACL, Brevo/mailbox, global cap concurrency, stale pending/reconciliation, retention/data-rights/export-delete or real browser/device/assistive-tech gates. No production mutation. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. See Session 462 report.
+
+---
+
 ## Session 462 final branch verification
 
 Final PR #30 head is `165f021175556d2840549bbc3714fa20cd5849b6`. GitHub compare from tested code/workflow SHA `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f` shows only project-control documentation/report changes. Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846) completed SUCCESS on the exact final HEAD; Node truthfulness guard and Deno lifecycle/mail-log suites passed again. PR #30 remains OPEN/DRAFT/UNMERGED. Full TS/build/regression and deployed/manual acceptance remain open.
