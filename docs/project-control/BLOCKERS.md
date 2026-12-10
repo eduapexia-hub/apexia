@@ -2890,3 +2890,12 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Added four regression assertions; guard output label 61; package command registered. Fetched-source meta-check 8/8 PASS only; repository Node guard, TS/build/tests/Actions and browser/admin export runtime NOT RUN.
 - Admin Students remains a privileged subset CSV, not complete account export. Deployed profile rows/columns, ACL/RLS and historic values remain unverified. Do not infer deletion or production state.
 - Report/addendum: Session 458. B2G-9.3 remains NOT ACCEPTED / NOT SEALED; mail-log retention/ACL, auth lifecycle, operational data-rights, full export/delete and runtime/deployed gates remain open.
+
+
+## B2G-9.3 — Session 460 mail-lifeline correction
+
+- **F9.3-008 delivery-state source defect — SOURCE CORRECTED:** instant/digest now claim `pending` before provider send, then set `sent` or `failed`; a unique-key collision can retry only a row currently marked failed, using a conditional failed→pending update. Lifecycle helper and Deno tests were added; npm command `test:b2g93-mail-lifecycle` registered.
+- **Validation remains OPEN:** Deno test command not run; Node guard, TypeScript/build, exact-head Actions, broader regression and deployed delivery not run. PR #30 exact-head Actions returned zero records.
+- **Residual correctness risks:** daily-cap count is local to one invocation and is not an atomic cross-invocation reservation; a crash can leave a pending row with no automatic stale-claim recovery; status finalization failure after provider acceptance can leave pending state; historical rows previously pre-marked sent are not automatically classified or retried.
+- **Retention/data-rights remain OPEN:** no retention period, pruning, provider-log policy, historical deletion, account-wide export/delete or push lifecycle change. No production DB/ACL/RLS/function mutation. Do not apply the B2-F staging-only security migration.
+- B2G-9.3 remains IN PROGRESS / NOT SEALED. See Session 460 report.
