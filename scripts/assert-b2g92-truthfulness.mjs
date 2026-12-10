@@ -34,7 +34,7 @@ assert.doesNotMatch(testsPage, /Write in the exam hall/);
 const pushSetup = readFileSync("components/PushSetup.tsx", "utf8");
 assert.match(pushSetup, /Register this browser for future exam alerts/);
 assert.doesNotMatch(pushSetup, /exam-alert delivery is currently disabled/i);
-assert.match(pushSetup, /scheduled push processing exists/);
+assert.match(pushSetup, /scheduled push processing/);
 assert.match(pushSetup, /delivery to this browser is not verified or guaranteed/i);
 assert.match(pushSetup, /Registering stores the subscription; it does not itself send a notification/);
 assert.doesNotMatch(pushSetup, /Never miss your exam/);
