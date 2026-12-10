@@ -2648,3 +2648,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Related sources: `supabase/step531_push.sql`, `supabase/functions/push-lifeline/index.ts`, `supabase/schema.sql`, `supabase/migrations/20261128183255_b2f_schema_only_reconstruction_20261128.sql`, `supabase/step530_autopublish.sql`, `lib/push.ts`.
 - Push-lifeline uses rate-limit RPC and has no push_log writer/pruner in inspected file; Step 530 has no push logic. Complete writer/deleter inventory remains open.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md`. No deployed DB or test validation.
+
+
+## Session 451 — data-rights inbox coverage and push source inventory
+
+- Owner-supplied `edu.apexia@gmail.com`; owner-confirmed primary monitor and associates regularly check in owner's absence (collective backup, no individual named).
+- Mailbox access/delivery test and response targets/escalation/SOP remain open. Privacy policy still truthfully states no verified operational channel or full export/delete controls; keep unchanged until gates pass.
+- Source paths: account-data inventory Session 445; push-lifeline; shared validation and Deno test; PushSetup; Contact/Privacy; Step 531; R-018 validation-only rate-limit migration; recursive exact-branch tree. No other tracked push/cleanup/cron path names found in bounded search; not deployed absence proof. Tests inspected only.
+- Current-browser unsubscribe only; no auto-pruning, stale registry/log or account-wide cleanup. Report: `docs/project-control/session-reports/SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md`.
