@@ -2674,3 +2674,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Mailbox access/delivery test and response targets/escalation/SOP remain open. Privacy policy still truthfully states no verified operational channel or full export/delete controls; keep unchanged until gates pass.
 - Source paths: account-data inventory Session 445; push-lifeline; shared validation and Deno test; PushSetup; Contact/Privacy; Step 531; R-018 validation-only rate-limit migration; recursive exact-branch tree. No other tracked push/cleanup/cron path names found in bounded search; not deployed absence proof. Tests inspected only.
 - Current-browser unsubscribe only; no auto-pruning, stale registry/log or account-wide cleanup. Report: `docs/project-control/session-reports/SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md`.
+
+
+## Session 454 — extended data lifecycle map and closure ledger
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md`.
+- New inventory/acceptance ledger: `docs/b2g/B2G-9.3_EXTENDED_DATA_LIFECYCLE_MAP_AND_CLOSURE_LEDGER_SESSION454_2026-12-10.md`.
+- Source map expands browser-local current/legacy keys, Auth/profile/schema progress lifecycle, minimized IP-location source with historical/deployed state caveat, push registry/log/rate-limit, provider/hosting logs/backups and device/browser deletion scope.
+- No retention period, complete export/delete claim or production deletion selected. Owner email coverage does not equal mailbox-tested operational intake.
+- GitHub source inspection only. Node/TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth, mailbox and export/delete tests NOT RUN. PR #30 remains OPEN/DRAFT/UNMERGED.
