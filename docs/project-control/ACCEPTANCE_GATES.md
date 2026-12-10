@@ -1,3 +1,17 @@
+## Session 461 — B2G-9.3 mail-lifecycle gates (2026-12-10)
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Malformed mail count fail-closed | SOURCE CORRECTED | `parseSentCount` accepts only non-negative safe integers; invalid/null payload throws before sends. |
+| Lifecycle helper tests | AUTHORED / EXECUTION PENDING | Deno tests cover send state, failed-only retry, invalid statuses/counts and cap boundaries. Run on exact PR head. |
+| Focused Deno CI | ADDED / RUN PENDING | Read-only Deno 2 PR workflow; confirm exact-head Actions result. |
+| Cross-invocation daily cap | OPEN / ARCHITECTURE LIMITATION | Per-invocation count is not atomic globally; requires separately reviewed transactional reservation or explicit non-guarantee. |
+| Pending recovery/finalization reconciliation | OPEN | Define lease/stale-pending recovery and accepted-provider/finalization failure handling before implementation. |
+| Retention/provider/account deletion/ACL/RPC | OPEN / OWNER & SECURITY REVIEW | No retention policy, complete propagation map or production ACL authorization. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Exact CI/runtime/manual/deployed and operational gates remain mandatory. |
+
+---
+
 ## Session 459 clarification — production vs validation ACL baseline
 
 The B2F staging security migration explicitly states it is only for the isolated validation project and is not approved for production. Its owner-only mail_log policy and SECURITY INVOKER RPC must not be applied to production by assumption. Live production metadata: RLS enabled/no policies; broad anon/auth table grants; SECURITY DEFINER mail_sent_today() with public EXECUTE and aggregate-only result. Direct recipient-row exposure is not established. Production hardening requires separate reviewed and approved scope.
