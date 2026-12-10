@@ -9,6 +9,7 @@ const privacyPolicy = readFileSync("app/privacy/page.tsx", "utf8");
 const loginPage = readFileSync("app/login/page.tsx", "utf8");
 const dashboardPage = readFileSync("app/dashboard/page.tsx", "utf8");
 const contactPage = readFileSync("app/contact/page.tsx", "utf8");
+const studentStore = readFileSync("lib/student.ts", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -66,5 +67,8 @@ assert.doesNotMatch(dashboardPage, /deadlines, dashboard and email alerts will f
 assert.match(contactPage, /operational contact form and monitored public support channel have not yet been verified/);
 assert.match(contactPage, /in-app Help\/Contact form is not currently available/);
 assert.match(contactPage, /verified public contact route is pending/);
+assert.match(studentStore, /browser-local profile, progress, history and streak/);
+assert.doesNotMatch(studentStore, /merge into Supabase after login/);
+assert.match(studentStore, /apexia-v1-test-history/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (54 assertions)");
+console.log("B2G-9.2/9.3 truthfulness and local-data lifecycle assertions: PASS (57 assertions)");
