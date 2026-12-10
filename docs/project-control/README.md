@@ -1,6 +1,6 @@
-## Session 467 — alert runtime disclosure correction
+## Session 467 — source remediation and exact-head validation
 
-PR #32 corrects alert-related UI and privacy copy to reflect active scheduled processing without promising individual delivery. Browser removal is described as a server-confirmed request. The initial exact-PR workflow failed one over-specific guard assertion; the guard was corrected and follow-up run 48544455783 was in progress at the checkpoint. Production services remain unchanged. B2G-9.3 remains open; see [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
+PR #32 (OPEN/DRAFT/UNMERGED) now includes alert-disclosure correction, mail retry/quota reservation candidate, push unsubscribe/rate-limit candidate, targeted mail/push registry ACL revocations and mail/push CI coverage. Exact-head Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed all steps on `2032052718d0a5e3503beadf8e74b1b731bf36d0`. The two SQL files are hand-authored, unapplied candidates—not CLI-generated or clean-Postgres/concurrency tested. Production services are unchanged and lack their dependencies. B2G-9.3 remains open; see [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
 
 ---
 
@@ -26,7 +26,7 @@ Do not restart from chat history or old branch names. Verify live branch/PR/head
 
 ## Current milestone truth
 
-B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 467's source-disclosure correction and read-only production refresh. PR #32 corrects alert disclosures, but deployed push/mail lifecycle, quota, security, manual accessibility and data-rights gates remain open. B2G-8.3 separately remains OPEN; B2G-8.6 remains owner-sealed with qualifications; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 467's exact-head source/CI work. PR #32 source fixes have full CI success, but candidate SQL migrations are unvalidated/unapplied; deployed push/mail functions, migration baseline, security/API reachability, data-rights, retention decisions, manual accessibility/device checks and independent review remain open. B2G-8.3 separately remains OPEN; B2G-8.6 retains its qualified owner seal; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
 
 ---
 

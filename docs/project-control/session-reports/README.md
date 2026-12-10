@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md](SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md) | Senior — B2G-9.3 scheduled-alert truthfulness correction | Corrects disabled/inactive alert claims despite scheduled production mail/push; removes Never miss and unconditional browser-removal promises; extends source guard. PR #32 draft stacked on PR #31. Initial CI failed one guard phrase check; follow-up pending. 9.3 remains open. |
+| [SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md](SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md) | Senior — B2G-9.3 alert, mail quota, push lifecycle and ACL source remediation | PR #32 corrects alert disclosures; adds mail last_attempt_at/advisory-locked quota candidate; adds push hashed-bucket rate-limit candidate; prepares narrow mail/push registry ACL revocations; extends mail/push CI. Exact-head Actions 48547797519 SUCCESS. SQL candidates are hand-authored/unapplied/not clean-DB tested; production baseline, deployed/manual/data-rights/owner gates remain open. 9.3 not sealed. |
 
 ---
 

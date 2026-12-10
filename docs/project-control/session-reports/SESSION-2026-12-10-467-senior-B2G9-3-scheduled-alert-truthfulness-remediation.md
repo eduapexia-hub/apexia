@@ -16,7 +16,9 @@ The application still described email/push delivery as disabled or not active an
 
 Source commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c corrected seven paths on PR #32: PushSetup; privacy policy; onboarding wizard; login; dashboard; onboarding metadata; and the source truthfulness guard. The new wording acknowledges scheduled processing but does not guarantee individual delivery. It removes the Never miss and unconditional browser-removal promises, and says browser removal remains pending unless the server confirms it.
 
-Initial Actions run 48543867615 failed in the Node repository truthfulness guard because one assertion expected the exact phrase scheduled push processing exists while the UI says Apexia has scheduled push processing. The separate web-regression job passed, including TypeScript, production build and B2G-8.3–8.6 regressions. The guard was corrected in commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5. Follow-up run 48544455783 was IN_PROGRESS at the time of this report; no CI pass is claimed yet.
+Initial Actions run 48543867615 failed on an over-specific guard phrase; web-regression passed. The guard was corrected. Run 48544455783 passed both jobs on SHA bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5. A later mail quota source candidate passed both jobs in 48546542253 on SHA 0f8832bb46f53ff9a51d258b9b1a6e2d5bb68e13. Final expanded exact PR-head run [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed both jobs/all steps on 2032052718d0a5e3503beadf8e74b1b731bf36d0, including the Node guard, mail Deno tests, mail/push Edge Function type-checks, push Deno validation, TS, build and 8.3–8.6 regression.
+
+CI does not execute SQL, prove real PostgreSQL concurrency, deployed services, provider delivery or manual acceptance.
 
 The seven-path source diff was statically reviewed against PR #31 exact base. Thirteen targeted source-copy invariants passed in review. This is not a substitute for the Node guard, full CI, deployed runtime or manual acceptance.
 
@@ -34,15 +36,15 @@ No user/recipient rows or secrets were read. No production database/schema/migra
 |---|---|
 | F9.3-001 | Prior source remediation and historical-scope qualification preserved; no external-log, backup or historical deletion claimed. |
 | F9.3-002 | Source/catalog review remains; real positive/negative owner-route and privileged-write tests remain open. |
-| F9.3-003 | PR #32 corrects the removal promise. Deployed push v3 still lacks unsubscribe; branch source depends on a production-missing rate-limit RPC/table. OPEN. |
+| F9.3-003 | PR #32 includes endpoint/key-matched unsubscribe source plus hashed-bucket rate-limit migration candidate; push type-check/Deno validation pass CI. Production v3 still lacks unsubscribe and the new RPC/table; candidate SQL unapplied/not CLI or clean-DB validated. Push delivery remains disabled; retention/account-link/cleanup require owner decision. OPEN. |
 | F9.3-004 | Inbox monitoring was previously owner-confirmed; mailbox test, case controls, identity verification, escalation/response target and end-to-end fulfilment remain open. |
-| F9.3-005 | UI correction in PR #32; follow-up run 48544455783 was in progress. Scheduled runtime exists; per-user delivery remains unverified and not guaranteed. |
+| F9.3-005 | UI correction in PR #32; final exact-head Actions 48547797519 passed both jobs on 2032052718d0a5e3503beadf8e74b1b731bf36d0. Scheduled runtime exists; individual delivery remains unverified/not guaranteed. |
 | F9.3-006 | Real mobile/browser, keyboard, screen-reader, contrast, 200% zoom, no-JS and Android-device acceptance remains unrun. |
 | F9.3-007 | Role/RLS/source/catalog review partial. API-schema reachability and hostile-path review open; no exploit demonstrated. |
 | F9.3-008 | Deployed mail v4 remains stale compared with branch pending/sent/failed lifecycle source. Provider/deployed tests open. |
-| F9.3-009 | Cross-day retry undercount confirmed because retries preserve prior-day created_at; global cap remains non-atomic. Attempt ledger and atomic reservation tests open. |
-| F9.3-010 | Production migration listing empty; authoritative live baseline required before DDL. |
-| F9.3-011 | Broad grants and SECURITY DEFINER/API review remain open; role grants alone do not prove public HTTP reachability. |
+| F9.3-009 | PR #32 preserves created_at and adds last_attempt_at plus advisory-locked UTC daily reservation RPC and mocked RPC contract tests; exact-head CI passes. Production lacks new column/RPC; SQL hand-authored/not clean-Postgres or concurrency tested. Baseline/CLI/approved rollout open. |
+| F9.3-010 | Production migration listing empty; mail/push candidate RPCs and column/table absent. Reconstruct authoritative baseline before DDL; candidate files not CLI/clean-DB validated. |
+| F9.3-011 | PR #32 proposes targeted revocations on mail_log, push_subscriptions, push_log and client execution on mail_sent_today(); unapplied. Broad jobs SECURITY DEFINER/API reachability and full least-privilege review remain open; no HTTP exploit demonstrated. |
 
 ## Current milestone state and next steps
 
@@ -51,3 +53,29 @@ B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. PR #32 is a draft sourc
 Next: obtain the follow-up Actions result; address push v3 unsubscribe/rate-limit through reviewed source/migration sequencing and specific production approval; design/test mail attempt accounting and atomic daily reservation; reconstruct authoritative migration baseline and finish ACL/SECURITY DEFINER/API review; perform real responsive/accessibility, owner-path and data-rights checks; obtain independent review; then request explicit owner acceptance. Start 9.4 only after 9.3 is accepted.
 
 No paid resources, secrets access, production writes, mail/push sends, deployments, data deletion, billing changes, merges, PR closes, force pushes or branch rewrites were performed.
+
+## Session 467 technical remediation addendum — exact-head source status
+
+### F9.3-009 mail retry and atomic reservation candidate
+
+PR #32 preserves `mail_log.created_at` and introduces `last_attempt_at` for daily attempt accounting. Mail sender now claims a pending log row, calls service-role-only `reserve_mail_daily_slot(uuid,integer)` before provider send, and fails closed without sending when reservation is unavailable. The candidate SQL uses a UTC-day advisory transaction lock, rechecks UTC date after lock acquisition, counts pending/sent/unknown attempts and creates a partial index. Deno mock-client tests cover reserved/capped/malformed responses and `last_attempt_at` query bounds. They do not prove real PostgreSQL locking/concurrency. Production has no column or RPC.
+
+### F9.3-003 push unsubscribe/rate-limit candidate
+
+Branch push-lifeline supports endpoint/key-matched unsubscribe. PR #32 adds a separate candidate migration for hashed rate-limit buckets, atomic upsert counters, service-role-only RPC execution, safe SECURITY DEFINER search_path and 24-hour expiry of throttle buckets. It removes browser-role grants from server-owned `push_subscriptions` and `push_log`. The 24-hour TTL applies only to hashed throttle buckets, not subscription or push-log retention. Production lacks the table/RPC. News/reengage/test delivery modes remain disabled (503); no push delivery is claimed.
+
+### F9.3-011 targeted least-privilege candidate
+
+Read-only metadata shows RLS/no policies on mail_log, push_subscriptions and push_log, broad anon/auth table grants and client execution on `mail_sent_today()`. Candidate migrations revoke unnecessary client/PUBLIC table privileges and client execution on the helper while retaining service-role use. This is not a full jobs-schema/API or least-privilege audit. No direct HTTP exploit was demonstrated.
+
+### Migration creation and validation boundary
+
+Both candidate SQL files were hand-authored directly via GitHub APIs because no local repository checkout or Supabase CLI was available. They have not been recreated through the normal Supabase CLI workflow, parsed/executed against clean PostgreSQL, migration-baseline reconciled, tested under real concurrent transactions or independently reviewed. Production migration listing is empty and production lacks the proposed mail/push schema/RPCs. Do not apply/deploy until the authoritative baseline is reconstructed, candidates are CLI-reviewed and clean-DB tested, independent review is complete and owner approves exact production action.
+
+### Exact-head CI
+
+[Actions 48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed both jobs/all steps on exact SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`: Node guard, mail Deno tests, mail/push Edge Function checks, push validation tests, TypeScript, production build and B2G-8.3/8.4/8.5/8.6 regression. CI does not execute SQL or prove deployed/provider/manual acceptance.
+
+### Remaining acceptance state
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-001 historic/external data scope; F9.3-002 real owner-route tests; F9.3-003 production migration/live unsubscribe and retention/account cleanup decision; F9.3-004 tested data-rights workflow; F9.3-006 real accessibility/device checks; F9.3-007 API/hostile-path review; F9.3-008 deployed mail v4/provider reconciliation; F9.3-009 clean-Postgres/concurrency and approved rollout; F9.3-010 authoritative migration baseline; F9.3-011 complete least-privilege/API review; independent review and explicit owner acceptance remain open. B2G-9.4 has not started.

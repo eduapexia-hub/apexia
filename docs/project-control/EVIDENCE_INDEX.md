@@ -1,4 +1,19 @@
-# Session 467 — alert disclosure correction and refreshed production metadata
+# Session 467 — exact-head CI, mail quota, push lifecycle and production metadata
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #30/#31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED, base PR #31, head `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Preserves #30 → #31 → #32; no merge/branch rewrite. |
+| Final exact-head CI | [Actions 48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) SUCCESS at `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Both jobs/all steps passed: Node guard; mail Deno tests; mail/push function checks; push validation tests; TS/build; B2G-8.3–8.6. No SQL execution, real DB concurrency, provider or manual testing. |
+| F9.3-005 | Alert disclosure correction in PR #32 | False disabled/inactive and unconditional unsubscribe claims removed; individual delivery remains unverified/not guaranteed. |
+| F9.3-009 | `last_attempt_at`, advisory-locked UTC daily `reserve_mail_daily_slot`, mocked RPC tests | Source candidate only. Production lacks column/RPC; CI does not prove real PostgreSQL concurrency. |
+| F9.3-003 | Endpoint/key-matched unsubscribe and `push_rate_limits`/`consume_push_rate_limit` candidate | Push type-check/tests pass; production v3 lacks endpoint/RPC/table; news/reengage/test modes remain disabled. |
+| F9.3-011 | Candidate revocations of browser-role mail/push registry grants and client `mail_sent_today()` execution | Read-only broad grants found; revocations unapplied. Broader jobs SECURITY DEFINER/API review open. |
+| Mail migration | `20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql` | Hand-authored via GitHub API; not CLI-generated, clean-DB parsed/executed, concurrency tested or independently reviewed. |
+| Push migration | `20261210124000_b2g93_push_rate_limit_production_candidate_20261210.sql` | Hashed bucket throttle table/RPC; 24h TTL only for rate-limit buckets, not subscription/log retention. Hand-authored/not DB-validated. |
+| Production state | mail v4, push v3 active; proposed mail column/RPC and push rate-limit table/RPC absent; migration listing empty | No migration/deploy applied; reconstruct authoritative baseline before DDL. |
+| Least privilege/API | mail_log/push_subscriptions/push_log RLS/no policies; broad anon/auth grants; mail_sent_today client-executable; eight SECURITY DEFINER jobs views | Catalog metadata only; PostgREST exposure unverified; no direct HTTP exploit shown. |
+
+---reshed production metadata
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|

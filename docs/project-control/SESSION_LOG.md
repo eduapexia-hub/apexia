@@ -1,4 +1,16 @@
-# Senior Session 467 — B2G-9.3 scheduled-alert truthfulness remediation (10 December 2026)
+# Senior Session 467 — B2G-9.3 source remediation and exact-head validation (10 December 2026)
+
+- Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32, exact head `2032052718d0a5e3503beadf8e74b1b731bf36d0`.
+- F9.3-005: corrected alert disclosures across push setup, privacy, onboarding, login and dashboard; removed unsupported Never miss / unconditional unsubscribe claims.
+- F9.3-009: prepared mail quota/retry source change preserving `created_at`, adding `last_attempt_at` and advisory-locked UTC daily `reserve_mail_daily_slot`; added RPC contract tests.
+- F9.3-003: added separate push rate-limit table/RPC candidate and CI coverage; push delivery modes remain disabled. F9.3-011: candidate revocations for unnecessary browser-role mail/push registry grants and client execution on `mail_sent_today`.
+- Exact-head Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) SUCCESS at `2032052718d0a5e3503beadf8e74b1b731bf36d0`: both jobs/all steps passed, including Node guard, Deno mail and push tests, mail/push type-checks, TypeScript/build and B2G-8.3–8.6 regression.
+- SQL candidates were hand-authored through GitHub APIs because no local checkout/Supabase CLI was available; not CLI-generated, clean-Postgres executed, concurrency tested, migration-baseline reconciled or independently reviewed. Production lacks the new mail column/RPC or push rate-limit table/RPC. No migration was applied.
+- Read-only production: ACTIVE_HEALTHY; mail v4/push v3 active; migration listing empty. RLS/no policies and broad client grants on mail_log/push_subscriptions/push_log; `mail_sent_today` remains SECURITY DEFINER/client-executable. Jobs schema/API exposure remains partial.
+- No production SQL/DB/ACL/RLS/RPC/Auth/function/Cron/deploy/provider/send/delete/secret/billing action; no mailbox or browser/device/screen-reader test.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-001/002/004/006/007/008/010/011, production baseline, real DB validation, deployed/provider validation, manual/owner gates, independent review and explicit acceptance remain open. B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED; B2G-8.3 OPEN; B2G-8.6 qualified owner-sealed.
+
+----9.3 scheduled-alert truthfulness remediation (10 December 2026)
 
 - Re-read Library ApexjobmasterGPT.md v3.0; followed Session 466 and verified live PR #30/#31 heads before writing.
 - Created PR #32 as a separate draft stacked on PR #31. Source commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c corrects alert disclosures and extends the truthfulness guard; guard wording fix commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5.

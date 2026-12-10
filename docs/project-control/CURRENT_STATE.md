@@ -2,6 +2,25 @@
 
 ## Session 467 — current verified checkpoint
 
+**Live PR stack:** PR #30 OPEN/DRAFT/UNMERGED; PR #31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, stacked on exact PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`. Final PR #32 head: `2032052718d0a5e3503beadf8e74b1b731bf36d0`. No PR was merged or closed.
+
+**Exact-head CI:** Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) SUCCESS on exact PR head `2032052718d0a5e3503beadf8e74b1b731bf36d0`. Both jobs/all steps passed: Node guard, mail Deno tests, mail/push Edge Function type-checks, push Deno validation tests, TypeScript, production build and B2G-8.3/8.4/8.5/8.6 regressions. This does not execute SQL or prove real PostgreSQL concurrency, provider delivery, deployment, device/accessibility or owner-operational acceptance.
+
+**Source work:** F9.3-005 alert disclosure fix; F9.3-009 mail retry/quota candidate with immutable `created_at`, `last_attempt_at` and UTC-day advisory-locked `reserve_mail_daily_slot`; F9.3-003 push endpoint/key-matched unsubscribe and hashed-bucket `push_rate_limits`/`consume_push_rate_limit` candidate; narrow F9.3-011 mail/push registry ACL revocations. Push delivery modes news/re-engage/test remain disabled.
+
+**Migration boundary:** candidates `20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql` and `20261210124000_b2g93_push_rate_limit_production_candidate_20261210.sql` are unapplied. Hand-authored through GitHub APIs because no checkout/Supabase CLI was available; not CLI-generated, clean-Postgres parsed/executed, concurrency tested, baseline reconciled or independently reviewed. Recreate/review with normal Supabase CLI after reconstructing authoritative production migration baseline. Do not deploy as-is.
+
+**Read-only production:** project ACTIVE_HEALTHY; mail-lifeline ACTIVE v4; push-lifeline ACTIVE v3; migration listing empty. Production lacks `mail_log.last_attempt_at`, `reserve_mail_daily_slot`, `push_rate_limits` and `consume_push_rate_limit`. mail_log/push_subscriptions/push_log have RLS enabled/no policies with broad anon/auth grants; mail_sent_today() remains SECURITY DEFINER and client-executable. Candidate revocations are unapplied. Eight SECURITY DEFINER jobs views, function execution warnings and PostgREST reachability review remain open; no HTTP exploit proven.
+
+**Remaining 9.3 gates:** F9.3-001 historic/external data scope; F9.3-002 actual owner-route/write tests; F9.3-003 reviewed/approved production migration, live unsubscribe tests and owner retention/account-link/cleanup decision; F9.3-004 mailbox and data-rights case handling/secure fulfilment; F9.3-006 real responsive, keyboard, screen-reader, contrast, 200% zoom, no-JS and device checks; F9.3-007 API-schema/hostile-path review; F9.3-008 deployed mail v4/provider tests; F9.3-009 clean-DB/real concurrency validation, baseline and separately approved rollout; F9.3-010 authoritative baseline; F9.3-011 full least-privilege/API review; independent review and explicit owner acceptance. Passing CI does not close these gates.
+
+**Other milestone truth:** B2G-8.3 OPEN / NOT SEALED; B2G-8.6 owner-sealed with qualifications under D-B2G-030; D-B2G-031/034/035 seals preserved; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-9.4 NOT STARTED; wait for explicit 9.3 acceptance.
+
+Full detail: [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
+
+---
+## Session 467 — current verified checkpoint
+
 Live PR stack: PR #30 OPEN/DRAFT/UNMERGED at d79ce579bff0ead40410d89149adca146bc1c472; PR #31 OPEN/DRAFT/UNMERGED at b4f50c6ab5716a1365645298347e6cc46e63145b; PR #32 OPEN/DRAFT/UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10. Source commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c; guard-fix commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5. Refresh PR #32 HEAD before the next write. No PR is merged or closed.
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 467 corrected disabled/inactive alert-delivery claims and unsupported Never miss / unconditional browser-removal wording across five app-facing surfaces, onboarding metadata and the source guard. Initial run 48543867615 failed at one over-specific assertion; web-regression passed. The guard wording was corrected and follow-up run 48544455783 was IN_PROGRESS at checkpoint. No CI pass is claimed.
