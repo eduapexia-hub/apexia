@@ -43,6 +43,8 @@ jobs:
           node-version: 22
       - name: Run repository truthfulness guard
         run: npm run check:b2g92-truthfulness
+      - name: Install locked dependencies for Supabase JS adapter tests
+        run: npm ci
       - name: Set up Deno
         uses: denoland/setup-deno@v2
         with:
