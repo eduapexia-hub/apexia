@@ -104,5 +104,8 @@ assert.match(mailCapacityMigration, /id <> p_mail_log_id/);
 assert.match(mailCapacityMigration, /status IN \('pending', 'sent', 'unknown'\)/i);
 assert.match(mailCapacityMigration, /REVOKE ALL ON FUNCTION public\.reserve_mail_daily_slot\(uuid, integer\)\s+FROM PUBLIC, anon, authenticated/i);
 assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.reserve_mail_daily_slot\(uuid, integer\)\s+TO service_role/i);
+assert.match(mailCapacityMigration, /REVOKE ALL ON TABLE public\.mail_log\s+FROM PUBLIC, anon, authenticated/i);
+assert.match(mailCapacityMigration, /REVOKE ALL ON FUNCTION public\.mail_sent_today\(\)\s+FROM PUBLIC, anon, authenticated/i);
+assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.mail_sent_today\(\)\s+TO service_role/i);
 
 console.log("B2G-9.2/9.3 truthfulness, mail quota and local-data lifecycle assertions: PASS");
