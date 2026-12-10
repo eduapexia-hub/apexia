@@ -87,6 +87,39 @@ export interface MailCountClient {
   from(table: string): MailCountQuery;
 }
 
+interface MailRpcResult {
+  data: unknown;
+  error: { code?: string; message?: string } | null;
+}
+
+export interface MailReservationClient {
+  rpc(
+    functionName: "reserve_mail_daily_slot",
+    args: { p_mail_log_id: string; p_daily_cap: number },
+  ): PromiseLike<MailRpcResult>;
+}
+
+export async function reserveMailDailySlot(
+  db: MailReservationClient,
+  mailLogId: string,
+  dailyCap: number,
+  log: MailLogLogger = () => {},
+): Promise<"reserved" | "capped" | "not_pending"> {
+  const { data, error } = await db.rpc("reserve_mail_daily_slot", {
+    p_mail_log_id: mailLogId,
+    p_daily_cap: dailyCap,
+  });
+  if (error) {
+    const detail = error.code ?? error.message ?? "unknown";
+    log("mail daily slot reservation failed", detail);
+    throw new Error("mail daily slot reservation failed: " + detail);
+  }
+  if (data !== "reserved" && data !== "capped" && data !== "not_pending") {
+    throw new Error("reserve_mail_daily_slot returned an invalid result");
+  }
+  return data;
+}
+
 export async function countReservedMailSlots(
   db: MailCountClient,
   dayStart: string,
@@ -95,8 +128,8 @@ export async function countReservedMailSlots(
   const { count, error } = await db.from("mail_log")
     .select("id", { count: "exact", head: true })
     .in("status", ["sent", "pending", "unknown"])
-    .gte("created_at", dayStart)
-    .lt("created_at", dayEnd);
+    .gte("last_attempt_at", dayStart)
+    .lt("last_attempt_at", dayEnd);
 
   if (error) throw new Error("mail_log daily count failed: " + (error.code ?? error.message ?? "unknown"));
   return parseSentCount(count);

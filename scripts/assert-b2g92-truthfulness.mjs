@@ -12,6 +12,9 @@ const onboardingPage = readFileSync("app/onboarding/page.tsx", "utf8");
 const contactPage = readFileSync("app/contact/page.tsx", "utf8");
 const studentStore = readFileSync("lib/student.ts", "utf8");
 const adminStudents = readFileSync("components/AdminStudents.tsx", "utf8");
+const mailLog = readFileSync("supabase/functions/mail-lifeline/mail-log.ts", "utf8");
+const mailRuntime = readFileSync("supabase/functions/mail-lifeline/index.ts", "utf8");
+const mailCapacityMigration = readFileSync("supabase/migrations/20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -91,4 +94,15 @@ assert.match(adminStudents, /Historical IP-derived city\/region fields are not s
 assert.match(adminStudents, /district,joined,last_seen/);
 assert.doesNotMatch(adminStudents, /district,city,region,joined,last_seen/);
 
-console.log("B2G-9.2/9.3 truthfulness and local-data lifecycle assertions: PASS");
+assert.match(mailLog, /reserve_mail_daily_slot/);
+assert.match(mailLog, /last_attempt_at/);
+assert.match(mailRuntime, /reserveMailDailySlot/);
+assert.doesNotMatch(mailRuntime, /sentToday\(/);
+assert.match(mailCapacityMigration, /ADD COLUMN IF NOT EXISTS last_attempt_at/i);
+assert.match(mailCapacityMigration, /pg_advisory_xact_lock/);
+assert.match(mailCapacityMigration, /id <> p_mail_log_id/);
+assert.match(mailCapacityMigration, /status IN \('pending', 'sent', 'unknown'\)/i);
+assert.match(mailCapacityMigration, /REVOKE ALL ON FUNCTION public\.reserve_mail_daily_slot\(uuid, integer\) FROM PUBLIC, anon, authenticated/i);
+assert.match(mailCapacityMigration, /GRANT EXECUTE ON FUNCTION public\.reserve_mail_daily_slot\(uuid, integer\) TO service_role/i);
+
+console.log("B2G-9.2/9.3 truthfulness, mail quota and local-data lifecycle assertions: PASS");
