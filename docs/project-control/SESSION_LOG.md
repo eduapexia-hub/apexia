@@ -1,3 +1,10 @@
+## Session 461 exact CI result
+
+- Focused workflow run 48499107776 completed SUCCESS at exact PR head `acdd1501f239435e774f5bb074c5f6f3ad11ebca`; Deno 2 setup, checkout and lifecycle test step passed. Run: https://github.com/eduapexia-hub/apexia/actions/runs/48499107776.
+- Scope is pure lifecycle helper tests only; adapter/runtime/provider, concurrency, retention, deployed ACL/RLS and full B2G-9.3 acceptance remain open.
+
+---
+
 ## Session 461 verification addendum
 
 - Added branch-push trigger to the focused Deno workflow for mail-lifecycle paths; workflow commit `eb30c5f309142b403598abfa9ca569bb23587935`.
