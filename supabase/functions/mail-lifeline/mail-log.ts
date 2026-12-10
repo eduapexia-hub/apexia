@@ -38,7 +38,11 @@ export async function claimMailLog(
   }
 
   const existing = await db.from("mail_log").select("status").eq("ref_key", ref).maybeSingle();
-  if (existing.error || !existing.data || !canClaimExistingStatus(existing.data.status)) return null;
+  if (existing.error) {
+    log("mail_log existing-state lookup failed", existing.error.code ?? existing.error.message ?? "unknown");
+    return null;
+  }
+  if (!existing.data || !canClaimExistingStatus(existing.data.status)) return null;
 
   // The status predicate makes the failed -> pending transition a single-winner claim.
   const retried = await db.from("mail_log").update({ status: "pending" })
