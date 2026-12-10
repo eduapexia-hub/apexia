@@ -1,3 +1,11 @@
+## Session 462 final-head verification
+
+- Final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; compare from tested source SHA `5eb86c6` is documentation/report-only.
+- Exact final-head PR Actions run 48500453846 SUCCESS; Node truthfulness guard and Deno lifecycle/mail-log fake-client suites passed. Run: https://github.com/eduapexia-hub/apexia/actions/runs/48500453846.
+- PR remains OPEN/DRAFT/UNMERGED. Full TS/build/regression/deployed/manual gates open.
+
+---
+
 ## Senior Session 462 — mail-log orchestration tests and expanded CI (2026-12-10)
 
 - Re-read Library master protocol v2.0, archive index and Sessions 460/461; re-fetched PR #30, current source, roadmap and controls. Starting HEAD `a19a1cde15737ba4258e1d91466beb8f63a9926a`.
