@@ -1,3 +1,10 @@
+## New report — 2026-12-10 (Session 452)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md](SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md) | Sole Senior — B2G-9.3 data-rights SOP draft and current-head reconciliation | Reconciles PR #30 exact starting head `b84077e9a5d8d716a48402b5da0ad343680c73e2`, records Cloudflare preview deployment as provider-reported only, and drafts a non-operational owner-review intake SOP. Inbox test, named backup, SLA, complete data map/export/delete and all runtime/device/deployed gates remain open. Documentation-only; no production/data/security changes. |
+
+---
 ## New report — 2026-12-10 (Session 448)
 
 | Report | Agent / task | Summary |
