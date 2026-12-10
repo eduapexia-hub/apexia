@@ -1386,3 +1386,8 @@ Owner supplied a proposed privacy/data-rights inbox and confirmed primary monito
 ## Session 450 — B2G-9.3 retention evidence refinement
 
 The 24-hour cleanup found in the R-018 `consume_push_rate_limit` migration applies only to rate-limit bucket rows and the migration is explicitly VALIDATION PROJECT ONLY. It must not be generalized to push-subscription/push-log retention or treated as production deployment. Keep retention policy undecided; no auto-pruning. Finish full repository and separately authorized deployed-state writer/deleter inventory before proposing implementation. Owner contact operational-readiness gates remain open.
+
+
+## Session 451 — B2G-9.3 data-rights contact coverage gate
+
+Owner confirms primary monitoring and collective associate backup coverage for proposed inbox `edu.apexia@gmail.com`. This closes the owner input on coverage, not mailbox verification or SOP acceptance. Still require mailbox access/delivery test, approved response targets/escalation, secure intake/identity/case procedure, full data map and tested export/deletion. Keep policy unchanged until these gates pass. No account-wide export/delete claims.
