@@ -1,3 +1,12 @@
+## Session 453 — comprehensive B2G-9.3 truthfulness remediation and lifecycle reconciliation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-453-senior-B2G9-3-comprehensive-truthfulness-remediation-and-lifecycle-reconciliation.md`.
+- Source changes: login account-sync/service overclaim removal and local profile vs sign-in distinction; dashboard target/alert messaging correction; contact page no-verified-channel disclosure; expanded `scripts/assert-b2g92-truthfulness.mjs` guards. Exact fetched source meta-check 25/25 PASS. Repository Node script itself, TS/build/test/CI and runtime NOT RUN.
+- Exact tree/source confirms Step 531 subscription/log schemas; R-018 migration is explicitly validation-project-only. Its 24h cleanup applies rate-limit buckets, not push retention and not proof of deployed production behavior.
+- SOP Session 452 remains draft. Owner-confirmed inbox monitor + associate coverage; mailbox test, named backup, secure case system, identity verification, SLA/escalation and fulfilment remain open. Full account export/delete unsupported/unverified.
+- No SQL/schema/RLS/Auth/Edge Function/secrets/production/deployment/data deletion/merge/PR-close changes. PR #30 remains OPEN/DRAFT/UNMERGED; B2G-9.3 not sealed.
+
+---
 ## Session 452 — B2G-9.3 data-rights SOP draft and current-head reconciliation
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md`.
