@@ -1,5 +1,17 @@
 # Senior Session 470 — B2G-9.3 Jobs API anonymous access and probe preparation (11 December 2026)
 
+- Continued from Sessions 468–469 and re-fetched PR #32 live head before the next write.
+- Read-only production PostgreSQL role simulation found anonymous SELECT visibility counts of 215 `job_sources`, 7 published `job_notices` and 1 `jobs_live_version`; no row contents were retrieved.
+- Confirmed the source-register policy is `USING(true)`, notice policy is published-only, and live-version policy is public read. Metadata confirms anon column SELECT on source watch/parser/egress/diagnostic columns and notice memo/payload/signature/source-file/stage columns. All current 215 source rows are enabled.
+- Bounded source consumer review reconfirmed Jobs search is static `/jobs/search.json`; checked Jobs pages/build paths do not call Jobs views/RPC. Generic Auth/feed Supabase usage is on Auth/public-schema paths. External consumers remain UNKNOWN.
+- Reviewed B2F validation-only hardening migration: narrow column grants and curated invoker views are useful design evidence only; do not replay.
+- Added the row-safe anonymous HTTP probe and integrated its job into the existing mail-lifecycle workflow. Probe script has no bearer Authorization header, makes HEAD/zero-row projection checks and a unique no-match RPC, and does not print response bodies/rows. Local DNS prevented direct requests.
+- Exact current candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70` has no Actions run or commit status in the queried GitHub records. Prior run 48635611405 passed only on previous candidate `915dc283...`.
+- Observed open draft PR #33 based on an older PR #32 base SHA `3ed71f8...`; no action taken.
+- F9.3-007 PARTIAL/OPEN; F9.3-010 OPEN; F9.3-011 OPEN. No production data/SQL/ACL/RLS/Data API setting/function/deployment change; no merge/PR lifecycle change. B2G-9.3 not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+
+---
+
 - Expanded F9.3-011 review beyond the Jobs views/RPC after reading the full Supabase Security Advisor function findings.
 - Read-only catalog inspection covered all seven anon-executable SECURITY DEFINER functions and Jobs trigger function dependencies.
 - Confirmed is_owner_admin() is used by multiple RLS policies across public tables and Storage; apexia_current_profile_role() is used by the profiles own-update WITH CHECK policy. Do not blanket-revoke these helpers.
@@ -3671,15 +3683,4 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Report: `session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
 
 
-- Continued from Sessions 468–469 and re-fetched PR #32 live head before the next write.
-- Read-only production PostgreSQL role simulation found anonymous SELECT visibility counts of 215 `job_sources`, 7 published `job_notices` and 1 `jobs_live_version`; no row contents were retrieved.
-- Confirmed the source-register policy is `USING(true)`, notice policy is published-only, and live-version policy is public read. Metadata confirms anon column SELECT on source watch/parser/egress/diagnostic columns and notice memo/payload/signature/source-file/stage columns. All current 215 source rows are enabled.
-- Bounded source consumer review reconfirmed Jobs search is static `/jobs/search.json`; checked Jobs pages/build paths do not call Jobs views/RPC. Generic Auth/feed Supabase usage is on Auth/public-schema paths. External consumers remain UNKNOWN.
-- Reviewed B2F validation-only hardening migration: narrow column grants and curated invoker views are useful design evidence only; do not replay.
-- Added the row-safe anonymous HTTP probe and integrated its job into the existing mail-lifecycle workflow. Probe script has no bearer Authorization header, makes HEAD/zero-row projection checks and a unique no-match RPC, and does not print response bodies/rows. Local DNS prevented direct requests.
-- Exact current candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70` has no Actions run or commit status in the queried GitHub records. Prior run 48635611405 passed only on previous candidate `915dc283...`.
-- Observed open draft PR #33 based on an older PR #32 base SHA `3ed71f8...`; no action taken.
-- F9.3-007 PARTIAL/OPEN; F9.3-010 OPEN; F9.3-011 OPEN. No production data/SQL/ACL/RLS/Data API setting/function/deployment change; no merge/PR lifecycle change. B2G-9.3 not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
-
----
 

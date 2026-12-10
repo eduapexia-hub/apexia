@@ -2,6 +2,12 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
+| [SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md](SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md) | Senior — Jobs API anonymous access and HTTP probe preparation | Finds direct anon role visibility on three Jobs base tables and broad operational column privileges; bounded source review confirms static first-party search; probe committed but no Actions run, so live HTTP remains untested. No production changes. |
+
+---
+
+| Report | Agent / task | Summary |
+|---|---|---|
 | [JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md](../JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md) | Senior — Jobs Data API least-privilege design | Object-by-object disposition; Advisor maps anonymous RPC route; recommends private operational schema + static first-party artifacts. Not production-approved; external consumers and migration baseline unresolved. |
 
 ## New report — 2026-12-11 (Session 468)
@@ -2257,10 +2263,4 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
 
 
-
-| Report | Agent / task | Summary |
-|---|---|---|
-| [SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md](SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md) | Senior — Jobs API anonymous access and HTTP probe preparation | Finds direct anon role visibility on three Jobs base tables and broad operational column privileges; bounded source review confirms static first-party search; probe committed but no Actions run, so live HTTP remains untested. No production changes. |
-
----
 

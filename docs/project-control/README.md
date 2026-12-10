@@ -1,5 +1,9 @@
 ## Session 470 — Jobs API anonymous access and probe preparation
 
+PR #32 remains OPEN/DRAFT/UNMERGED at source/workflow candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70`. Session 470 extends the Jobs API review: anonymous PostgreSQL role simulation sees 215 source rows, 7 published notices and 1 live-version row; source and notice table grants include operational column access beyond the curated public projections. First-party search remains static `/jobs/search.json`; external consumers remain unknown. A row-safe HTTP probe is committed but no run/status exists for this candidate, so HTTP remains NOT RUN. Production migration registry remains empty; no database/production change. F9.3-007 PARTIAL/OPEN, F9.3-011 OPEN, F9.3-010 OPEN. See [Session 470 report](session-reports/SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md).
+
+---
+
 Exact PR #32 head 83859da0965493a20e924cbc4a11af2e7669e268 passed Actions [48632752034](https://github.com/eduapexia-hub/apexia/actions/runs/48632752034). Security Advisor maps anon-executable jobs.search to /rest/v1/rpc/search and flags eight SECURITY DEFINER Jobs views. Design recommends keeping operational jobs private and continuing static /jobs/search.json for first-party public discovery. External consumers unknown; migration registry empty; no production changes. F9.3-007/011 remain open. See [design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
 
 ---
@@ -940,7 +944,4 @@ The active production database has no supabase_migrations schema or schema_migra
 has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.
 
 
-PR #32 remains OPEN/DRAFT/UNMERGED at source/workflow candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70`. Session 470 extends the Jobs API review: anonymous PostgreSQL role simulation sees 215 source rows, 7 published notices and 1 live-version row; source and notice table grants include operational column access beyond the curated public projections. First-party search remains static `/jobs/search.json`; external consumers remain unknown. A row-safe HTTP probe is committed but no run/status exists for this candidate, so HTTP remains NOT RUN. Production migration registry remains empty; no database/production change. F9.3-007 PARTIAL/OPEN, F9.3-011 OPEN, F9.3-010 OPEN. See [Session 470 report](session-reports/SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md).
-
----
 
