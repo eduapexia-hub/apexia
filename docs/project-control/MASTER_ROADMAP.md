@@ -1,3 +1,9 @@
+## Session 462 final-head CI confirmation
+
+Final PR #30 HEAD `165f021175556d2840549bbc3714fa20cd5849b6` passed focused Node + Deno CI in Actions run 48500453846. The exact final-head run includes repository truthfulness guard and both Deno lifecycle/mail-log fake-client suites; compare from source-tested SHA `5eb86c6` confirms only control/report documentation followed. Continue with full TS/build/regression, deployed Supabase/security and unresolved lifecycle/privacy/data-rights gates; no 9.3 seal.
+
+---
+
 ## Session 462 — B2G-9.3 mail-log lifecycle validation continuation (2026-12-10)
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Mail-log claim/retry/finalization orchestration is extracted and covered by a deterministic fake fluent-client test suite; focused CI now runs Node 22 truthfulness assertions and Deno 2 lifecycle/adapter tests. Exact Actions run 48500203820 passed at `5eb86c6`. This is not deployed Supabase or provider proof. Next dependency order: (1) exact candidate TypeScript/full build and broader regression; (2) read-only verification of deployed unique constraint/query/RLS/ACL and function source; (3) design stale-pending and provider-finalization reconciliation; (4) separately reviewed atomic global daily-cap reservation; (5) retention and provider/log data propagation decision; (6) operational data-rights channel and complete export/delete; (7) browser/device/accessibility/privacy/manual acceptance. No production mutation or M5/M6 progression by activity alone.
