@@ -5,7 +5,7 @@ Work ID: B2G9-3-JOBS-API-468 (continuation)
 Branch: senior/b2g93-alert-runtime-truthfulness-2026-12-10  
 PR #32 starting HEAD: 83859da0965493a20e924cbc4a11af2e7669e268  
 Design commit: 94fb07c8d739a886688ef8676937777e4b75ef0b  
-Final documentation HEAD: fd32557d242062d0d517f3e0b840b8b4fe3c4e4f (no CI run created for docs-only changes).
+Last recorded predecessor checkpoint: fd32557d242062d0d517f3e0b840b8b4fe3c4e4f. This report is in a later docs-only descendant; re-fetch live PR #32 HEAD before next write. No CI run was created for docs-only changes.
 
 ## Continuity and validation
 
