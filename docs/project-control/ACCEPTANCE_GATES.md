@@ -2998,3 +2998,14 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Exact checkout Node/TS/build/tests/CI | NOT RUN | Run with exact candidate checkout and record commands, outputs and commit SHA. |
 | Browser/device/a11y/deployed validation | NOT RUN / UNVERIFIED | Responsive, keyboard, screen reader, contrast, zoom, no-JS, device, deployed Auth/RLS/function/mailbox and export/delete tests outstanding. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 454 lifecycle map is planning/evidence only; operational and runtime gates open. |
+
+
+## Session 456 — additional B2G-9.3 data lifecycle gates
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Additional local activity stores | SOURCE-MAPPED / ERASE OPEN | Ranking pilot/application answer records and last-visit timestamp identified; no export/erase UI found in inspected components. Add to per-device data inventory and test future local erase instructions. |
+| Admin Students profile CSV | SUBSET EXPORT SOURCE-OBSERVED / HANDLING UNVERIFIED | CSV includes selected profile fields and historical signup_city/signup_region columns; not a complete account export. Verify least privilege, operational handling and historical-data scope without exposing live records. |
+| Mail recipient log | WRITER SOURCE-OBSERVED / RETENTION OPEN | mail-lifeline writes recipient addresses to mail_log; inspect all writers, SQL/RPC and retention/deletion jobs; verify deployed/provider behavior separately. |
+| Supabase Auth/client storage | NOT YET RECONCILED | Inspect client auth persistence/storage configuration and exact local token/session footprint; do not infer from magic-link flow alone. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 456 expands source map only; operational, deployed, runtime and manual acceptance gates remain open. |
