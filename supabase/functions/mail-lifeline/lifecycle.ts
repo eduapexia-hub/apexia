@@ -30,3 +30,10 @@ export function parseSentCount(value: unknown): number {
 export function hasDailyCapacity(sentToday: number, dailyCap: number): boolean {
   return Number.isFinite(sentToday) && Number.isFinite(dailyCap) && sentToday >= 0 && dailyCap > 0 && sentToday < dailyCap;
 }
+
+export function finalDeliveryStatus(
+  providerStatus: "sent" | "failed" | "unknown",
+  finalized: boolean,
+): "sent" | "failed" | "unknown" {
+  return finalized ? providerStatus : "unknown";
+}
