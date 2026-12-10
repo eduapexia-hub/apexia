@@ -1,3 +1,10 @@
+## Session 462 final-head CI evidence
+
+- Final PR #30 head `165f021175556d2840549bbc3714fa20cd5849b6` verified by Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846): SUCCESS; Node 22 repository truthfulness guard and Deno 2 lifecycle/mail-log fake-client tests passed.
+- GitHub compare from source/workflow-tested SHA `5eb86c6` confirms later commits are documentation/report-only. This is final-branch focused CI evidence, not full build or deployed/manual acceptance.
+
+---
+
 ## Senior Session 462 — B2G-9.3 mail-log orchestration and CI evidence
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md`.
