@@ -3663,3 +3663,16 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Custom jobs schema API exposure remains UNVERIFIED; lack of logs in one rolling 24h interval is not proof of non-exposure. Candidate mail revocation of client/Public remains appropriate after clean validation; retain server access until v4 replacement. push_sub_count() requires an explicit least-privilege decision.
 - No production grant, deployment or object change. B2G-9.3 NOT SEALED.
 
+
+
+## Senior Session 470 — production object-level security disposition (2026-12-10)
+
+- PR #33 OPEN/DRAFT/UNMERGED at starting HEAD `17aedb428cabb6f10208e06417ddd57a8d1537df`; PR #32 parent unchanged. PR33 source CI at 18d8f434... remains valid; no code change or CI rerun.
+- Production ACTIVE_HEALTHY / PostgreSQL 17.11; migration list empty and schema_migrations absent; mail v4 / push v3 remain deployed. No production mutation.
+- Classified all seven flagged SECURITY DEFINER functions individually. Preserve is_owner_admin, apexia_current_profile_role, handle_new_user and prevent_profile_role_escalation dependencies. mail_sent_today remains needed by mail v4. push_sub_count has no current app/Edge/cron/catalog dependency found, but external/offline use remains unverified.
+- All eight Jobs views are security_invoker=false with anon/auth SELECT; jobs.search is client-executable SECURITY DEFINER. Some projections include authority contact/notes and parser/watch metadata. No rows read.
+- Jobs Data API Exposed schemas value unavailable through connected metadata/SQL; no-row HTTP probe failed DNS before request. HTTP exposure remains UNVERIFIED.
+- supabase_admin defaults are explicitly excluded by the 28-Nov snapshot header; no public/jobs relation owned by that role. This is not active object drift.
+- Clean PG17/concurrency validation remains blocked by no local PostgreSQL/CLI/container and inactive validation project. No paid activation.
+- B2G-9.3 NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`. Next action: obtain authoritative Data API Exposed schemas evidence or trusted no-row REST probe.
+

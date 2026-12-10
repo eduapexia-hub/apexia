@@ -178,6 +178,17 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Custom jobs schema API exposure remains UNVERIFIED; absence of a request in one 24-hour log window is not proof of non-exposure. Maintain the candidate mail client/Public revocation after compatibility validation, keep server access until mail v4 replacement, and explicitly disposition push_sub_count().
 - No production grant, function, policy, deployment or schedule changed. B2G-9.3 remains NOT SEALED.
 
+### Senior Session 470 — object-level security disposition (2026-12-10)
+
+- Starting branch `senior/b2g93-mail-content-safety-2026-12-10`, PR #33 OPEN/DRAFT/UNMERGED at `17aedb428cabb6f10208e06417ddd57a8d1537df`; PR #32 parent OPEN/DRAFT/UNMERGED at `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`.
+- Production `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY / PostgreSQL 17.11; migration list empty and schema_migrations absent; deployed mail v4 / push v3. No production write/deploy/merge.
+- Preserve `is_owner_admin()` (RLS), `apexia_current_profile_role()` (profile UPDATE policy), `handle_new_user()` (Auth trigger), `prevent_profile_role_escalation()` (profile trigger). Keep mail_sent_today server access while mail v4 depends on it. push_sub_count has no current app/Edge/cron/catalog dependency found; external/offline use remains to be excluded before client/Public revoke.
+- All eight `jobs` views have `security_invoker=false` and anon/auth SELECT; `jobs.search` is SECURITY DEFINER/client-executable; `jobs` schema has client USAGE. Some projections include authority contact/notes and watcher/parser fields. Actual Dashboard API Exposed schemas value remains UNVERIFIED; no-row HTTP probe failed DNS before request.
+- `supabase_admin` defaults are explicitly excluded by the 28-Nov snapshot header; no public/jobs relation owned by that role. Not active object drift.
+- No local PostgreSQL/CLI/container and validation project inactive; clean PG17/concurrency validation not run. No paid activation. Candidate SQL remains unvalidated.
+- B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`. Next action: obtain Data API Exposed schemas evidence or a trusted no-row HTTP probe, then disposition views/search.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

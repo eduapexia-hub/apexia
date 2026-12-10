@@ -3541,3 +3541,12 @@ Further read-only reconciliation confirmed that the production database has no s
 ### Session 463 addendum — mail_log table-level ACL nuance
 
 Further read-only has_table_privilege checks confirm anon and authenticated have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS with no policies default-denies normal row operations, but PostgreSQL documents that TRUNCATE and REFERENCES are not subject to RLS. No direct HTTP/PostgREST TRUNCATE path was demonstrated. Record P1 F9.3-011 and remove these unnecessary grants through a reviewed migration; no production ACL change was made.
+
+
+## Current checkpoint — Senior Session 470 (2026-12-10)
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. PR #33 is OPEN/DRAFT/UNMERGED at starting HEAD `17aedb428cabb6f10208e06417ddd57a8d1537df`, stacked on open PR #32. PR33's tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` passed Actions `48561695321`; source remains undeployed. Production `grpljrehqhauydoxvgwx` is ACTIVE_HEALTHY / PostgreSQL 17.11; migration ledger absent, migration list empty, and deployed mail v4 / push v3 remain active.
+
+Session 470 classified all seven advisor-flagged SECURITY DEFINER functions individually; preserved RLS/trigger dependencies; confirmed all eight Jobs views are owner-executed (`security_invoker=false`) with anon/auth SELECT and `jobs.search` has client EXECUTE. Several projections include authority contact/notes and watcher/parser metadata; no rows were read. Jobs schema Data API exposure remains UNVERIFIED: the Dashboard Exposed schemas setting is unavailable via connected tools and a no-row HTTP probe failed DNS before request. push_sub_count has no current app/Edge/cron/catalog dependency found, but external/offline use remains unverified. supabase_admin defaults are explicitly excluded by the 28-Nov snapshot; no public/jobs relation is owned by that role. Candidate SQL has not been validated on clean PG17 or under real concurrency; local PG/CLI/container unavailable and validation project inactive. No production mutation or paid activation. See `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`.
+
+B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next action: obtain authoritative production Data API Exposed schemas evidence (or trusted network-capable no-row Jobs REST probe), then disposition views/search.

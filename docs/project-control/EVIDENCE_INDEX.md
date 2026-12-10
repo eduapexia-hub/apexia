@@ -2973,3 +2973,14 @@ This refines the earlier cumulative `pg_stat_statements` evidence. The one-per-r
 
 **Disposition:** keep `mail_sent_today()` available to the deployed server runtime until that runtime is replaced and verified, but retain the candidate's planned client/Public revocation after clean-DB and runtime validation. `push_sub_count()` remains undispositioned and has no observed last-24h call; check any offline/operator dependency before removing client execution. No Jobs-view route appeared in the query, but absence from a 24-hour window does not establish that `jobs` is not in the exposed-schema configuration. Actual Jobs custom-schema API exposure remains UNVERIFIED. No grant, object, function or deployment was changed.
 
+
+
+## Session 470 — object-level security and migration evidence
+
+- Production PostgreSQL 17.11 catalogue: jobs schema USAGE for anon/auth; eight views postgres-owned, security_invoker=false, anon/auth SELECT; jobs.search SECURITY DEFINER, anon/auth EXECUTE. Projections include contact/notes and parser/watch operation metadata; no rows read.
+- Function map: is_owner_admin (multiple RLS policies); apexia_current_profile_role (own-profile UPDATE policy); handle_new_user (auth.users trigger); prevent_profile_role_escalation (profiles trigger); mail_sent_today (deployed mail v4 runtime); push_sub_count (no current in-repo/Edge/cron/pg_catalog dependency found, external/offline use unverified); jobs.search (current UI source uses static search JSON).
+- Latest 24-hour sample from Session469: 48 successful mail_sent_today RPCs with sb_secret_ key class and Supabase Deno Edge Runtime signature; no routes for push_sub_count/jobs.search/eight views. Cumulative anon/auth push_sub_count counters are undated.
+- API exposure: current_setting('pgrst.db_schemas',true) NULL; authenticator role config has only preload/timeouts. Supabase custom-schema docs require Dashboard API Settings → Exposed schemas. No-row probe failed DNS before request; actual jobs schema exposure remains UNVERIFIED.
+- supabase_admin default ACLs exist in provider-managed schemas but are expressly excluded from the 28-Nov snapshot; no public/jobs relation owned by that role. Treat as documented snapshot exclusion, not active object drift.
+- Validation: production migration registry absent; migration list empty; no local psql/postgres/initdb/docker/podman/Supabase CLI; validation project inactive. Candidate migrations not clean-PG17 or concurrency validated.
+- No production schema, grant, RLS, data, runtime, deployment or schedule changed. B2G-9.3 remains NOT SEALED. See `docs/project-control/session-reports/SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md`.

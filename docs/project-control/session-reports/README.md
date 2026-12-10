@@ -2257,3 +2257,11 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
 
+
+
+## New report — 2026-12-10 (Session 470)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md](SESSION-2026-12-10-470-senior-B2G9-3-object-level-security-disposition-and-migration-path.md) | Sole Senior — B2G-9.3 object-level security disposition and migration path | Read-only production review of seven SECURITY DEFINER functions, eight Jobs views, registry grants, API exposure and migration path. Preserves RLS/trigger dependencies, refines push_sub_count compatibility and reconciles supabase_admin snapshot exclusion. Jobs Data API exposure and clean PG17 validation remain open; no production mutation; 9.3 not sealed. |
+
