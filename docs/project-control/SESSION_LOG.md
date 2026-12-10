@@ -1,3 +1,13 @@
+## Senior Session 452 — B2G-9.3 data-rights SOP draft and current-head reconciliation (2026-12-10)
+
+- Re-fetched PR #30: OPEN/DRAFT/UNMERGED, branch `senior/b2g92-truthfulness-audit-2026-12-10`, exact starting head `b84077e9a5d8d716a48402b5da0ad343680c73e2`. Read Session 451/450/448 reports and current state, blockers, gates, evidence, README and roadmap. Governing `ApexJobmasterGPT.md` not resolved under expected filename this session; prior report records its v2.0 Library read and its operating loop was followed.
+- Drafted `docs/b2g/B2G-9.3_DATA_RIGHTS_REQUEST_HANDLING_SOP_DRAFT_SESSION452_2026-12-10.md`: proposed intake, restricted case notes, account-control verification, scope distinctions, and owner decisions. Clearly DRAFT / NOT APPROVED / NOT OPERATIONAL; no SLA, complete export/delete or verified inbox claim.
+- PR conversation includes Cloudflare bot success for `b84077e` preview deployment; this is not app/runtime/privacy/accessibility/production validation.
+- Documentation-only. No app/SQL/DB/schema/RLS/Auth/Edge Function/secrets/production/deployment config/data deletion/merge/PR-close changes. No Node/TS/build/tests/Actions/browser/device/a11y/live DB/mailbox tests run.
+- B2G-9.3 remains OPEN / NOT ACCEPTED / NOT SEALED; PR #30 remains OPEN/DRAFT/UNMERGED. B2G-8.3 separately OPEN, PR #29 preserved; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-452-senior-B2G9-3-data-rights-SOP-draft-and-current-head-reconciliation.md`.
+
+---
 ## Senior Session 448 — B2G-9.3 retention and data-rights proposal (2026-12-10)
 
 - Bootstrap: read ApexJobMasterGPT.md v2.0, current project-control records, latest Session 447 report and B2G-9.3 account-data inventory; verified canonical private repo and PR #30.
