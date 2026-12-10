@@ -3009,3 +3009,14 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Mail recipient log | WRITER SOURCE-OBSERVED / RETENTION OPEN | mail-lifeline writes recipient addresses to mail_log; inspect all writers, SQL/RPC and retention/deletion jobs; verify deployed/provider behavior separately. |
 | Supabase Auth/client storage | NOT YET RECONCILED | Inspect client auth persistence/storage configuration and exact local token/session footprint; do not infer from magic-link flow alone. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 456 expands source map only; operational, deployed, runtime and manual acceptance gates remain open. |
+
+
+## Session 457 — Auth and mail-log acceptance gates
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Supabase client auth persistence | SOURCE CONFIG REVIEWED / RUNTIME OPEN | No explicit storage/persistSession/storageKey override in client factory. Confirm SDK version/defaults and browser behavior in controlled test; do not publish token details. |
+| Account deletion orchestration | NOT EVIDENCED / DESIGN OPEN | ownerSignOut is sign-out only; generic dbDelete is row-level content CRUD. Map Auth, profile, dependent rows, logs, push, providers/backups and local device stores before any test-account deletion design. |
+| mail_log lifecycle | WRITER SOURCE-OBSERVED / RETENTION OPEN | Step 527 schema and mail-lifeline writers identified; no prune/delete in inspected function. Trace all writers, jobs, provider logs and deployed retention. |
+| mail_log ACL/RLS | SOURCE ARTIFACT DISCREPANCY / DEPLOYED UNVERIFIED | Step 527 documents RLS/no policies/service_role-only; schema-only reconstruction includes broad anon/authenticated table grants with RLS enabled. Reconcile against authoritative deployed grants/policies read-only. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Auth, retention, deployed security and operational data-rights gates remain open. |
