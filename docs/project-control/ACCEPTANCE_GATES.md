@@ -1,4 +1,4 @@
-# Acceptance authority and 9.3 scope freeze — Session 464
+# Acceptance authority and 9.3 scope freeze — Session 466 (historical chronology retained)
 
 ## Gate governance (effective immediately)
 
