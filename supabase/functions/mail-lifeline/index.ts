@@ -6,7 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { deliveryStatus, hasDailyCapacity, type ProviderOutcome } from "./lifecycle.ts";
+import { deliveryStatus, finalDeliveryStatus, hasDailyCapacity, type ProviderOutcome } from "./lifecycle.ts";
 import { claimMailLog, countReservedMailSlots, finishMailLog, type MailCountClient, type MailLogClient } from "./mail-log.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
@@ -80,7 +80,7 @@ async function deliverWithLog(
   const status = deliveryStatus(outcome);
   const finalized = await finishMailLog(sb as unknown as MailLogClient, id, status, (message, detail) => console.error(message, detail));
   // A failed finalization leaves the row pending; count it as potentially accepted.
-  return finalized ? status : "unknown";
+  return finalDeliveryStatus(status, finalized);
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
