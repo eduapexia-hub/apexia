@@ -2121,3 +2121,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md](SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md) | Sole Senior — B2G-9.3 inbox coverage and push lifecycle inventory | Owner confirms associates regularly check owner-supplied edu.apexia@gmail.com during owner's absence. No named backup; mailbox test/response targets/secure SOP remain open. Expanded exact-branch push path inventory; Deno tests inspected but not run. Current-browser unsubscribe only; no retention/deletion implementation. Privacy copy unchanged; no production changes. |
+
+
+## New report — 2026-12-10 (Session 454)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md](SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md) | Sole Senior — B2G-9.3 extended data lifecycle map and closure ledger | Expands source inventory across localStorage current/legacy study stores, Supabase Auth/profile/schema progress tables, minimized IP location with historical/deployed caveat, push registry/log/rate-limit, providers/hosting logs/backups and browser/device data. Defines owner, operational, export/delete and runtime/deployed closure gates. No retention duration or production deletion; source inspection only; Node/TS/build/tests/CI, device/a11y, deployed and mailbox checks not run. B2G-9.3 remains open. |
