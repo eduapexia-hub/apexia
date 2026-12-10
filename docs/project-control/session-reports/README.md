@@ -1,3 +1,11 @@
+## New report — 2026-12-11 (Session 468)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md](SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md) | Senior — B2G-9.3 Jobs Data API object-level reachability and least-privilege review | Confirms owner-configured `jobs` schema exposure; all eight owner-privileged views SELECT-accessible to anon/auth; anon can execute SECURITY DEFINER `jobs.search('')` (40 rows). Direct DML on the audited Jobs tables/views denied. First-party Jobs search is static JSON in checked code; external consumers unknown. No HTTP request or production change; F9.3-007/011 remain open. |
+
+---
+
 ## New report — 2026-12-10 (Session 467)
 
 | Report | Agent / task | Summary |

@@ -1,4 +1,25 @@
-# Session 467 — exact-head CI, mail quota, push lifecycle and production metadata
+# Session 468 — Jobs Data API object-level reachability and least-privilege audit
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack at takeover | PR #30 OPEN/DRAFT at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN/DRAFT at `b4f50c6ab5716a1365645298347e6cc46e63145b`; PR #32 OPEN/DRAFT at starting HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, based on PR #31 | Three-PR stack was re-fetched; all unmerged. Session 468 changes control docs only. |
+| Owner Data API setting | Owner confirms `jobs` is in Exposed schemas; screen reported 25/54 tables and 7/9 functions selected | Confirms the Jobs schema configuration. The screen-wide counts do not match the Jobs-only catalogue denominator and are not yet reconciled. |
+| Jobs catalogue | 19 base tables, 8 views, 2 functions; all eight views owned by postgres and `security_invoker=false` | Live production catalogue; no data writes. |
+| Eight view grants | anon/authenticated effective SELECT on all eight views; owner-role SQL simulation reads all eight | Permission-layer public read path. No HTTP/PostgREST request was run. |
+| View payload scope | authority view includes `contact` and `notes`; source view includes watch URLs/parser; watch view includes parser/transport configuration | Column definitions and aggregate counts only; no field values or individual contacts inspected. |
+| Anonymous search | `jobs.search(text)` SECURITY DEFINER with anon/auth EXECUTE; `jobs.search('')` as anon returns 40 rows | Function is executable under database role simulation; no authenticated HTTP/RPC route test. |
+| Underlying tables | Client SELECT only on job_notices, job_sources, jobs_live_version; all three have RLS/public SELECT policies. Other 16 Jobs base tables deny direct SELECT. | View owner privileges bypass the underlying client-table grants/RLS boundary; no direct DML on 27 audited relations was found. |
+| Function edge | `bump_live_version()` SECURITY INVOKER trigger routine, default/PUBLIC EXECUTE metadata, no explicit search_path | No direct invocation/HTTP trigger path demonstrated; separate cleanup review only. |
+| First-party consumer check | Jobs search uses static `/jobs/search.json`; checked Jobs page/build files did not call the eight views or `jobs.search` | Targeted first-party source review; does not exclude external/partner consumers. |
+| Historical SQL artifact | `20261128184501_b2f_staging_security_remediation_20261128.sql` declares isolated validation only / not production-approved | Do not replay or treat as production baseline. |
+| Production migration registry | Supabase migration listing remains empty | Reconstruct authoritative live baseline before DDL/ACL/RPC work. |
+| Non-actions | No DDL/DML, grants, revokes, RLS/policies, function deployment, HTTP test, app build/CI or production mutation | This report is a read-only catalogue/source review; F9.3-007/011 stay open. |
+
+---
+
+## Historical evidence — Session 467
+
+
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|

@@ -1,3 +1,20 @@
+# Senior Session 468 — B2G-9.3 Jobs Data API object-level security audit (11 December 2026)
+
+- Re-read the canonical ApexJobMasterGPT v3.0 operating manual, current project-control records and Session 467 report; refreshed PR #30/#31/#32. All remain OPEN/DRAFT/UNMERGED; PR #32 takeover HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, stacked on PR #31.
+- Owner confirmed `jobs` is included in Supabase Data API Exposed schemas. The dashboard's 25/54 table and 7/9 function figures remain unreconciled to the Jobs-only object catalogue.
+- Read-only catalogue: Jobs has 19 base tables, 8 SECURITY DEFINER views (all owner postgres, security_invoker=false; anon/auth SELECT), and 2 functions. The effective anon role successfully read all eight views and executed `jobs.search('')` (40 rows).
+- Confirmed view projections include authority contact/notes keys and enabled source/watch configuration. Only field names and row/key counts were read; no contact values, personal rows, endpoints, messages or secrets were queried.
+- Direct anon/auth SELECT on base tables is limited to job_notices, job_sources and jobs_live_version, all with RLS/public SELECT policies. No anon/auth INSERT/UPDATE/DELETE/TRUNCATE privilege was found on the 19 tables or 8 views.
+- `jobs.search(q text)` is SECURITY DEFINER and anon/auth executable. `jobs.bump_live_version()` is an invoker trigger routine; default execute/search-path hygiene remains a separate bounded review.
+- Targeted first-party Jobs source review found static `/jobs/search.json` search and no matching view/RPC call in the checked Jobs pages/build files. External/partner consumers are unknown; this is not an exhaustive global consumer attestation.
+- Historical B2F staging security migration is explicitly validation-only / not approved for production. Production migration listing empty; no DDL or ACL changes.
+- F9.3-007: permission-layer reachability confirmed, live HTTPS/PostgREST and hostile-path proof remain open. F9.3-011: owner-privileged public read surface confirmed, public-field/consumer decision and least-privilege design remain open. No exploit/breach or anonymous write path demonstrated.
+- No SQL DDL/DML, grants/revokes, RLS/policy/Auth, function/Cron/deploy/provider, user-data read, deletion, CI run, merge, PR lifecycle change, paid resource or branch rewrite. Control-doc commit only.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; B2G-8.3 separately OPEN; qualified seals preserved; B2-F G-11 deferred; M5 not accepted; M6 closed/not eligible.
+- Next: build an object-by-object least-privilege proposal from an authoritative production baseline and confirm whether any external client relies on the legacy views/RPC.
+
+---
+
 # Senior Session 467 — B2G-9.3 source remediation and exact-head validation (10 December 2026)
 
 - Re-read Library `ApexjobmasterGPT.md` v3.0 and Session 466 controls; refreshed PR #30/#31 before opening PR #32. PR #32 remains OPEN/DRAFT/UNMERGED, stacked #30 → #31 → #32; latest documentation-only descendants follow the last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`.

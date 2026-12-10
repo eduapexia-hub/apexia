@@ -1,4 +1,27 @@
-# Acceptance authority and 9.3 scope freeze — Session 467 (historical chronology retained)
+# Acceptance authority and 9.3 scope freeze — Session 468 delta (11 December 2026; prior chronology retained)
+
+## Session 468 delta — Jobs Data API reachability (F9.3-007 / F9.3-011)
+
+This delta supersedes only Session 467's statement that the owner-configured Jobs schema exposure was not established. The owner confirms `jobs` is selected in Data API → Exposed schemas. Dashboard figures 25/54 tables and 7/9 functions are recorded as owner-provided and remain unreconciled to the Jobs-only PostgreSQL catalogue (19 base tables, 8 views, 2 functions).
+
+- **Eight SECURITY DEFINER views:** `authority_public`, `exam_public`, `notice_public`, `post_public`, `register_public`, `source_public`, `vacancy_public`, `watch_public`. Each is owned by postgres, has `security_invoker=false`, and has effective SELECT for anon and authenticated. An effective `SET LOCAL ROLE anon` read-only simulation successfully queried all eight.
+- **Field scope:** the authority view projects `contact` JSON and `notes`; the enabled source view projects `watch_urls` and `parser`; the watch view projects parser family, methods, TLS profile, deep links and district path. Only field names and aggregate row/key counts were inspected; no contact values or personal records were read.
+- **Function:** `jobs.search(q text)` is SECURITY DEFINER with anon/authenticated EXECUTE and no auth/minimum-query gate. Calling it as anon with an empty string returned 40 rows. `jobs.bump_live_version()` is a SECURITY INVOKER trigger function with default/PUBLIC EXECUTE metadata and no explicit search_path; no direct client trigger/RPC path was demonstrated.
+- **Direct table path:** only `job_notices`, `job_sources` and `jobs_live_version` grant client SELECT, each with RLS and a public SELECT policy. Other 16 Jobs base tables deny direct SELECT. No anon/auth INSERT, UPDATE, DELETE or TRUNCATE privilege was found on the 19 base tables or 8 views.
+- **Consumer review:** the inspected first-party Jobs search client loads static `/jobs/search.json`; checked Jobs page/build files do not reference these views or `jobs.search`. This is targeted source evidence only; external consumers remain unknown.
+- **Limit:** PostgreSQL anon-role simulation and owner-confirmed exposed-schema configuration establish the permission-layer path; an unauthenticated HTTPS/PostgREST request was not run. No exploit, breach or anonymous write path is claimed.
+- **Migration boundary:** the older B2F security SQL is explicitly isolated-validation-only / not production-approved. The production migration listing remains empty. It is not a production baseline and must not be replayed.
+
+| Finding | Updated Session 468 status |
+|---|---|
+| F9.3-007 — API/hostile-path security | PARTIAL / OPEN. Exposed schema and effective anon view/RPC permissions confirmed; live HTTP/hostile-path test and public-field/consumer contract review remain open. |
+| F9.3-011 — least privilege | OPEN. Owner-privileged public views and SECURITY DEFINER search path are confirmed. Direct client DML on audited Jobs relations is denied. Prepare an object-by-object least-privilege design; no production grant/view/policy/RPC changes made. |
+
+The object-level security review is materially advanced but is **not a seal**. Resolve the intended public API contract and migration baseline before proposing an actionable production change. All other F9.3 dispositions from Session 467 remain unchanged.
+
+---
+
+## Historical Session 467 disposition — prior checkpoint
 
 ## Gate governance (effective immediately)
 

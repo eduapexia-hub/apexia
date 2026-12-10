@@ -1,3 +1,9 @@
+## Session 468 — Jobs Data API reachability and least-privilege review
+
+Owner-confirmed Data API settings include the `jobs` schema. Read-only PostgreSQL catalogue/role simulation confirms anon/auth SELECT on all eight owner-privileged Jobs views and anon/auth EXECUTE on SECURITY DEFINER `jobs.search(text)`; a blank anon search returns 40 rows. Direct client DML on the audited 19 base tables/8 views is denied. The view projections include authority contact/notes fields and enabled source/watch configuration. First-party Jobs search inspected here uses static JSON; external consumers are unknown. No HTTP request or production change. F9.3-007/011 remain open; see [Session 468 report](session-reports/SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md).
+
+---
+
 ## Session 467 — source remediation and exact-head validation
 
 PR #32 (OPEN/DRAFT/UNMERGED) now includes alert-disclosure correction, mail retry/quota reservation candidate, push unsubscribe/rate-limit candidate, targeted mail/push registry ACL revocations and mail/push CI coverage. Exact-head Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed all steps on `2032052718d0a5e3503beadf8e74b1b731bf36d0`. The two SQL files are hand-authored, unapplied candidates—not CLI-generated or clean-Postgres/concurrency tested. Production services are unchanged and lack their dependencies. B2G-9.3 remains open; see [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md).
@@ -26,7 +32,7 @@ Do not restart from chat history or old branch names. Verify live branch/PR/head
 
 ## Current milestone truth
 
-B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 467's exact-head source/CI work. PR #32 source fixes have full CI success, but candidate SQL migrations are unvalidated/unapplied; deployed push/mail functions, migration baseline, security/API reachability, data-rights, retention decisions, manual accessibility/device checks and independent review remain open. B2G-8.3 separately remains OPEN; B2G-8.6 retains its qualified owner seal; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 468's object-level Jobs API review. PR #32 source fixes retain exact-head CI success at the recorded code SHA; candidate SQL migrations are unvalidated/unapplied. Owner-confirmed Jobs-schema exposure and the eight anon-readable SECURITY DEFINER views plus client-executable `jobs.search` are now mapped at the PostgreSQL role layer; HTTP/hostile-path testing, public-field/consumer disposition and a least-privilege plan remain open. Deployed push/mail functions, migration baseline, data-rights, retention decisions, manual accessibility/device checks and independent review also remain open. B2G-8.3 separately remains OPEN; B2G-8.6 retains its qualified owner seal; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
 
 ---
 

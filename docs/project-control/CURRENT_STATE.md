@@ -1,6 +1,28 @@
-# Authoritative current state — Session 467 (10 December 2026)
+# Authoritative current state — Session 468 (11 December 2026)
 
-## Session 467 — current verified checkpoint
+## Session 468 — current verified checkpoint
+
+**Live PR stack:** PR #30 OPEN/DRAFT/UNMERGED at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN/DRAFT/UNMERGED at `b4f50c6ab5716a1365645298347e6cc46e63145b`; PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on exact PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`. Session 468 starts at PR #32 HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. This session adds control documentation only; no app/workflow code changes. Last application/workflow candidate remains `2032052718d0a5e3503beadf8e74b1b731bf36d0`, with Actions 48547797519 SUCCESS. Do not mislabel that CI as running on the later docs head.
+
+**F9.3-007 / F9.3-011 Jobs API delta:** the owner confirms `jobs` is included in Data API Exposed Schemas. The Jobs catalogue contains 19 base tables, 8 owner-privileged SECURITY DEFINER views and 2 functions. `anon` and `authenticated` have schema USAGE and SELECT on all eight views; the effective `anon` role successfully read all eight views and invoked `jobs.search('')` (40 result rows). The views expose authority contact/notes fields and enabled source/watch configuration. Direct client INSERT/UPDATE/DELETE/TRUNCATE was not found on the 27 audited Jobs relations; only three base tables provide direct client SELECT, with their RLS policies. The actual unauthenticated HTTPS/PostgREST request was NOT RUN; no exploit/breach/write path is claimed.
+
+**First-party dependency check:** inspected Jobs search loads static `/jobs/search.json`; the checked Jobs pages/build and public assets do not call these views or `jobs.search`. This is a targeted source check, not proof that no external/partner consumer exists. Owner dashboard figures 25/54 tables and 7/9 functions remain unreconciled to Jobs-only catalog counts (19 tables, 8 views, 2 routines).
+
+**Migration safety:** production migration list remains empty. `20261128184501_b2f_staging_security_remediation_20261128.sql` explicitly says isolated validation only / not production-approved; it is not replayed or treated as a production baseline. F9.3-010 therefore remains an independent prerequisite for any DDL/ACL/RPC change.
+
+**Other 9.3 gates unchanged:** F9.3-001 historical/external location scope; F9.3-002 manual owner-route/write tests; F9.3-003 production unsubscribe/rate-limit migration, live tests and retention/account-link/cleanup decision; F9.3-004 data-rights fulfilment; F9.3-005 provider delivery not guaranteed; F9.3-006 manual responsive/accessibility/device checks; F9.3-008 deployed mail v4/provider tests; F9.3-009 real DB/concurrency, baseline and approved rollout; F9.3-010 authoritative migration baseline; F9.3-007/011 API/least-privilege remediation. Independent review and explicit owner acceptance remain required.
+
+**Acceptance truth:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED. B2G-8.3 separately OPEN; B2G-8.6 retains D-B2G-030 qualified owner seal; D-B2G-031/034/035 unchanged; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production change, merge, release or milestone acceptance.
+
+**Next action:** design the least-privilege Jobs API disposition from a verified production baseline, with explicit public fields and consumer dependencies. Keep it as a reviewed candidate until separate production-change approval and validation.
+
+Full detail: [Session 468 report](session-reports/SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md).
+
+---
+
+## Historical checkpoint — Session 467 (10 December 2026)
+
+### Session 467 — current verified checkpoint
 
 **Live PR stack:** PR #30 OPEN/DRAFT/UNMERGED; PR #31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, stacked on exact PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`. Latest PR #32 head is a documentation-only descendant of the last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0`. No executable source changed after the successful workflow; fetch live PR metadata for the current documentation head. No PR was merged or closed.
 
