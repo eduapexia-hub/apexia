@@ -1,3 +1,9 @@
+## Session 462 — full automated gates pass; production blockers confirmed
+
+Exact CI run [48502085319](https://github.com/eduapexia-hub/apexia/actions/runs/48502085319) SUCCESS: 61 Node assertions, Deno 19/19 including Supabase JS query-builder tests, TypeScript, production build/static export, B2G-8.3 through B2G-8.6 regression suites. Read-only production audit confirms mail-lifeline still deployed v4 with old behavior; mail_log broad anon/auth grants and no RLS policies; mail_sent_today SECURITY DEFINER callable by anon/auth. Production migration list empty; validation project inactive. No production mutation. B2G-9.3 remains not accepted/sealed pending reviewed security, deployment, cap, pending recovery, retention/data-rights/export-delete and manual/device/a11y.
+
+---
+
 ## Session 462 — expanded automated validation passed
 
 Actions [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) SUCCESS at exact source/workflow SHA `aead21f`: Node truthfulness guard 61 assertions; Deno mail lifecycle/fake-client 16/16; npm ci, TypeScript and production build/static export (1,300 pages); B2G-8.3/8.4/8.5/8.6 regression suites all passed. Remaining blockers are deployed Supabase/provider/security, global cap concurrency, stale pending/reconciliation, retention/data-rights/export-delete and real browser/device/assistive-tech. B2G-9.3 remains open/not sealed.
