@@ -1,3 +1,16 @@
+## Session 455 — B2G-9.3 lifecycle reconciliation gates (2026-12-10)
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Browser-local key inventory | PARTIAL / SOURCE EXPANDED | Added `apexia-progress-legacy-backup-*`; documented 400-day, 30/20-test-record and 100-mistake write caps. Continue repository-wide writer/reader/deleter inventory; caps are not a complete retention policy. |
+| Profile upsert vs schema artifacts | PARTIAL / DEPLOYED UNKNOWN | Current upsert fields compared with older `schema.sql` and B2F schema-only reconstruction; source artifacts differ. Verify actual deployed migration/RLS only through approved read-only provider access. |
+| Local study-store sync claim | SOURCE COMMENT REMEDIATED | `lib/student.ts` comment corrected; three assertions added to registered guard. Repository Node guard NOT RUN. |
+| Push retention / request operations | OPEN | No retention period; no mailbox delivery test, named backup, approved restricted case system, identity verification or SLA/escalation. |
+| Complete export/delete | BLOCKED | No complete app/provider/deployed/local-device map or test-account dry run. No production deletion. |
+| Exact candidate automation/runtime | NOT RUN | No Node guard, TypeScript, build, regression, Actions, browser/device/a11y or deployed service validation. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Exact final-head evidence and owner acceptance remain mandatory. |
+
+---
 ## Session 453 — B2G-9.3 truthfulness/lifecycle status
 
 | Gate | Status | Evidence / next action |
