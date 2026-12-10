@@ -6,6 +6,9 @@ const onboarding = readFileSync("components/OnboardingWizard.tsx", "utf8");
 const testsPage = readFileSync("app/tests/page.tsx", "utf8");
 const adminPage = readFileSync("app/admin/page.tsx", "utf8");
 const privacyPolicy = readFileSync("app/privacy/page.tsx", "utf8");
+const loginPage = readFileSync("app/login/page.tsx", "utf8");
+const dashboardPage = readFileSync("app/dashboard/page.tsx", "utf8");
+const contactPage = readFileSync("app/contact/page.tsx", "utf8");
 
 assert.match(testPlayer, /Answers are held in this test session only/);
 assert.match(testPlayer, /They are not saved to device storage/);
@@ -48,5 +51,15 @@ assert.match(privacyPolicy, /not automatically synced to your account by the cur
 assert.doesNotMatch(privacyPolicy, /bookmarks/);
 assert.match(privacyPolicy, /does not yet have a verified, monitored data-rights request channel/);
 assert.doesNotMatch(privacyPolicy, /You may view, correct, export or delete your account data at any time/);
+assert.match(loginPage, /does not currently sync all study activity across devices/);
+assert.match(loginPage, /saved in this browser only/);
+assert.match(loginPage, /Email and push alert delivery is not active/);
+assert.match(loginPage, /does not currently provide full progress sync, export, or account deletion/);
+assert.doesNotMatch(loginPage, /Every mock score .*kept safe|safe even if you change phones|reach members first|never miss one/i);
+assert.match(dashboardPage, /Email alert delivery is not active/);
+assert.doesNotMatch(dashboardPage, /deadlines, dashboard and email alerts will follow only YOUR exams/);
+assert.match(contactPage, /operational contact form and monitored public support channel have not yet been verified/);
+assert.match(contactPage, /in-app Help\/Contact form is not currently available/);
+assert.match(contactPage, /verified public contact route is pending/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (39 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (52 assertions)");
