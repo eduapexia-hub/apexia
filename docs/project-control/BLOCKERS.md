@@ -2864,3 +2864,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Mail-log retention — OPEN:** Step 527 stores recipient email, subject, ref, status and timestamp; mail-lifeline writes test/instant/digest rows; no prune/delete path visible in inspected function.
 - **ACL reconciliation — P1 REVIEW:** Step 527 documents RLS/no policies/service_role-only, while the schema-only reconstruction grants broad table privileges to anon/authenticated for mail_log and other tables with RLS enabled. Reconcile source artifacts with authoritative migrations and deployed ACL/RLS via approved read-only review; do not infer production state or replay reconstruction.
 - No live data, tokens, secrets, deployed ACL/RLS, provider logs or retention jobs queried. Runtime, build, CI, browser/device/a11y and data-rights operational gates remain open. See Session 457 report/addendum.
+
+
+## Session 458 — Admin Students location minimization disposition
+
+- **SOURCE-MINIMIZED:** Admin Students no longer selects/searches/displays/exports historical `signup_city` / `signup_region`; optional user-selected district remains. Historical stored values were not deleted or inspected.
+- Added four regression assertions; guard output label 61; package command registered. Fetched-source meta-check 8/8 PASS only; repository Node guard, TS/build/tests/Actions and browser/admin export runtime NOT RUN.
+- Admin Students remains a privileged subset CSV, not complete account export. Deployed profile rows/columns, ACL/RLS and historic values remain unverified. Do not infer deletion or production state.
+- Report/addendum: Session 458. B2G-9.3 remains NOT ACCEPTED / NOT SEALED; mail-log retention/ACL, auth lifecycle, operational data-rights, full export/delete and runtime/deployed gates remain open.
