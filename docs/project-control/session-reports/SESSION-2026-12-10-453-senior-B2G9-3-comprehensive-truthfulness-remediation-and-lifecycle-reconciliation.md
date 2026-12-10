@@ -28,7 +28,7 @@ No data-rights inbox was published as operational and no response SLA invented.
 
 ## 3. Regression guard update and exact-source meta-check
 
-Updated `scripts/assert-b2g92-truthfulness.mjs` to guard login/dashboard/contact claims, local-profile versus account-signup wording, local-only test-history, inactive alert delivery, and pending support-channel status. Assertion count is now stated as 57 in the script.
+Updated `scripts/assert-b2g92-truthfulness.mjs` to guard login/dashboard/contact claims, local-profile versus account-signup wording, local-only test-history, inactive alert delivery, and pending support-channel status. Assertion count was reconciled to 54 actual `assert.match` / `assert.doesNotMatch` checks in the script.
 
 Fetched the exact current branch versions of 12 source/control artifacts and evaluated 25 focused exact-source content assertions; **25/25 PASS**. This is a model-run source-content meta-check, not execution of the repository Node assertion script. Node script, TypeScript, build, app tests, CI/Actions, browser/device/accessibility, deployed function, mailbox and live DB checks remain NOT RUN.
 
