@@ -1,3 +1,13 @@
+## Session 459 — live mail-log lifecycle and ACL blockers
+
+- **F9.3-008 / P1 — mail-log retention and delivery-state correctness OPEN.** Live `mail_log` has RLS enabled/no policies, while anon/authenticated retain broad table grants. This is a least-privilege hardening concern; no direct row exposure was proven. Deployed `mail-lifeline` v4 inserts instant/digest log rows before provider send; default status is `sent`; failure path does not update status, and unique ref keys can suppress retries. Define pending/sent/failed semantics and retry/idempotency tests on the PR branch only.
+- **Retention decision remains OPEN.** No approved purpose/period/scope, pruning or deletion path; no provider-log/backup retention evidence. Do not auto-prune or infer a period.
+- **Data-rights and complete deletion remain OPEN.** mail_log has no user foreign key in inspected schema; no account-wide cascade can be assumed. Operational mailbox test, restricted case register, identity verification, SLA/no-SLA, escalation and tested fulfilment remain outstanding.
+- **Deployed ACL qualification:** RLS enabled and no mail_log policies were observed. Broad grants do not by themselves establish row access under RLS. Require a reviewed least-privilege proposal and approved security validation; do not mutate production grants.
+- Exact-head Node/TS/build/regressions/Actions/browser/device/a11y/mail delivery/provider/mailbox/export-delete checks remain NOT RUN or unverified.
+
+---
+
 ## Session 455 — additional lifecycle and validation blockers
 
 - **Local data inventory expanded:** `lib/learnProgress.ts` writes `apexia-progress-legacy-backup-*` copies before replacing existing canonical progress. This key family must be included in any future export/erase scope. Test-history display slicing (30) is not storage deletion; study-day and mistake caps are application write limits, not an approved retention policy.
