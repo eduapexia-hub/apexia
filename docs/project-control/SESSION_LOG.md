@@ -3429,3 +3429,12 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Created report `docs/project-control/session-reports/SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md`.
 - Source/GitHub inspection only; no local checkout, Node guard, TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth, mailbox or export/delete tests. No SQL/schema/RLS/Auth/Edge Function/secrets/production/deployment/mailbox/merge/PR-close change.
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; PR #30 OPEN/DRAFT/UNMERGED. B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## Senior Session 456 — B2G-9.3 additional data lifecycle and admin export inventory (2026-12-10)
+
+- Expanded exact-head source review beyond the Session 454/455 store inventory. Identified two additional local learning records (ranking pilot and ranking application answer/timestamp stores), last-visit timestamp, site settings, Admin PIN/session unlock, PWA/push dismissal preferences and public LiveBoard session cache.
+- Identified Admin Students client-generated subset CSV of profile data, including historical signup_city/signup_region columns despite current onboarding no longer writing them. Historical rows/deployed state not inspected; this is not a complete account export.
+- Identified mail-lifeline writer storing recipient addresses in mail_log for test/instant/digest; retention/deletion and provider log lifecycle unverified. Distinguished content-editor CRUD and feed-fetcher operational writes from student-account deletion.
+- Added lifecycle addendum and Session 456 report; updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and EVIDENCE_INDEX.
+- Source-only review. No Node/TS/build/tests/Actions/browser/device/a11y, live DB/provider/mailbox, deployed Auth/RLS, or export/delete dry-run. No data/security/SQL/production/deployment/mailbox/merge/PR-close action. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; PR #30 OPEN/DRAFT/UNMERGED.
