@@ -14,6 +14,7 @@ class FakeMailLogClient implements MailLogClient {
   nextId = 1;
   failInsert: { code: string; message: string } | null = null;
   failUpdate: { code: string; message: string } | null = null;
+  failSelect: { code: string; message: string } | null = null;
 
   from(_table: string): Query {
     let operation: "insert" | "update" | "select" = "select";
@@ -40,6 +41,7 @@ class FakeMailLogClient implements MailLogClient {
           return { data: { id: this.row.id }, error: null };
         }
         if (operation === "update" && this.failUpdate) return { data: null, error: this.failUpdate };
+        if (operation === "select" && this.failSelect) return { data: null, error: this.failSelect };
         if (!this.row || Object.entries(filters).some(([key, value]) => String(this.row?.[key as keyof Row]) !== value)) {
           return { data: null, error: null };
         }
@@ -82,6 +84,26 @@ Deno.test("unique collision does not retry a pending row", async () => {
   const id = await claimMailLog(db, ...args);
   equal(id, null, "pending row must not be claimed");
   equal(db.row?.status, "pending", "pending state remains unchanged");
+});
+
+Deno.test("duplicate-state lookup errors fail closed and are logged", async () => {
+  const db = fixture("failed");
+  db.failSelect = { code: "08006", message: "connection lost" };
+  const messages: string[] = [];
+  const id = await claimMailLog(db, ...args, (_message, detail) => messages.push(detail));
+  equal(id, null, "lookup error must not claim row");
+  equal(db.row?.status, "failed", "failed state remains unchanged");
+  equal(messages.length, 1, "lookup error is logged");
+});
+
+Deno.test("conditional retry update errors fail closed", async () => {
+  const db = fixture("failed");
+  db.failUpdate = { code: "42501", message: "permission denied" };
+  const messages: string[] = [];
+  const id = await claimMailLog(db, ...args, (_message, detail) => messages.push(detail));
+  equal(id, null, "retry update error returns no claim");
+  equal(db.row?.status, "failed", "row remains failed after failed claim");
+  equal(messages.length, 1, "retry update error is logged");
 });
 
 Deno.test("failed row can be conditionally claimed and moved to pending", async () => {
