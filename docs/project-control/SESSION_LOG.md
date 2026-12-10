@@ -9,7 +9,7 @@
 - Targeted first-party Jobs source review found static `/jobs/search.json` search and no matching view/RPC call in the checked Jobs pages/build files. External/partner consumers are unknown; this is not an exhaustive global consumer attestation.
 - Historical B2F staging security migration is explicitly validation-only / not approved for production. Production migration listing empty; no DDL or ACL changes.
 - F9.3-007: permission-layer reachability confirmed, live HTTPS/PostgREST and hostile-path proof remain open. F9.3-011: owner-privileged public read surface confirmed, public-field/consumer decision and least-privilege design remain open. No exploit/breach or anonymous write path demonstrated.
-- No SQL DDL/DML, grants/revokes, RLS/policy/Auth, function/Cron/deploy/provider, user-data read, deletion, CI run, merge, PR lifecycle change, paid resource or branch rewrite. Control-doc commit only.
+- No SQL DDL/DML, grants/revokes, RLS/policy/Auth, function/Cron/deploy/provider, deletion, CI run, merge, PR lifecycle change, paid resource or branch rewrite. Only catalogue/function metadata and aggregate row counts were queried; no individual user/recipient/contact values were read. Control-doc commit only.
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; B2G-8.3 separately OPEN; qualified seals preserved; B2-F G-11 deferred; M5 not accepted; M6 closed/not eligible.
 - Next: build an object-by-object least-privilege proposal from an authoritative production baseline and confirm whether any external client relies on the legacy views/RPC.
 

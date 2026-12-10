@@ -8,6 +8,7 @@ Branch: `senior/b2g93-alert-runtime-truthfulness-2026-12-10`
 PR: [#32](https://github.com/eduapexia-hub/apexia/pull/32) — OPEN / DRAFT / UNMERGED  
 Parent/base: PR #31 branch `senior/control-centre-m5-m6-reset-2026-12-10`, base SHA `b4f50c6ab5716a1365645298347e6cc46e63145b`  
 Starting PR #32 HEAD: `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`  
+Session 468 audit-record commit: `0e5f4c3f6c28d64bfac6f8831ac43e09fd6f8854` (the final control-doc wording correction is a documentation-only descendant; re-fetch PR #32 HEAD before further work).  
 Last application/workflow SHA with exact-head CI evidence: `2032052718d0a5e3503beadf8e74b1b731bf36d0` (Actions run 48547797519 SUCCESS). This session changed no application or workflow source.
 
 ## 1. Takeover and frozen scope
@@ -100,7 +101,7 @@ No production changes are authorized by this read-only audit. Any production gra
 - **READ-ONLY CATALOG AUDIT:** relation owner/options/privileges, function security/ACL/definition, schema grants, RLS flags and `pg_policies`.
 - **READ-ONLY ROLE SIMULATION:** effective `anon` view counts and blank search call; all succeeded.
 - **NOT RUN:** unauthenticated HTTPS/PostgREST request, authenticated-role HTTP test, hostile input/rate-limit exercise, browser/manual accessibility/device checks, application tests or CI in this session.
-- No SQL DDL/DML, grant, revoke, RLS/policy, Auth, function deployment, Cron, secret/provider, mail/push, production data read, deletion, deployment, paid resource, PR merge/close/ready-for-review or branch rewrite.
+- No SQL DDL/DML, grant, revoke, RLS/policy, Auth, function deployment, Cron, secret/provider, mail/push or deletion occurred. Only schema/function metadata and aggregate row counts were queried; no individual production/user/recipient/contact values were read. No deployment, paid resource, PR merge/close/ready-for-review or branch rewrite.
 - No source baseline population or syllabus audit repeated; no app/workflow file changed. The previous exact-head CI result remains valid only for its recorded code SHA.
 
 ## 8. End state and next action
