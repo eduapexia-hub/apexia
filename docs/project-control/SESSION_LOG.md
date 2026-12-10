@@ -1,3 +1,17 @@
+# Senior Session 466 — B2G-9.3 production runtime and scheduled-lifecycle reconciliation (2026-12-10)
+
+- Re-read Library `/ApexjobmasterGPT.md` v3.0 and the canonical repository control-centre/acceptance records; resumed from PR #30 HEAD `d79ce579bff0ead40410d89149adca146bc1c472` and PR #31 HEAD `05a54c3e1596042d1f3324fe18e61609b2b46a95`. Both remain OPEN/DRAFT/UNMERGED.
+- Exact source CI run 48504464082 SUCCESS at `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`; later PR changes are documentation-only. No new source change or redundant CI run.
+- Read-only Supabase inspection found active production mail-lifeline v4 and push-lifeline v3, plus four active Cron jobs targeting those functions. Retained scheduler histories show successful invocations (30 mail digest, 1,436 mail instant, 1,435 push news, 30 push reengage). Twelve matched retained instant-mail and twelve push-news responses were HTTP 200 and reported zero sends. One profile has no alert email; push subscriptions=0; mail_log=1 with no pending/failed row. These are bounded current-state samples, not proof of no historical/provider delivery.
+- Confirmed production push v3 lacks unsubscribe, while current UI expects it. Branch push source calls a rate-limit RPC/table absent in production; R-018 migration is validation-only. Branch mail lifecycle has pending/sent/failed states but remains undeployed; cross-day quota accounting bug and global atomic-cap race remain.
+- Read-only RLS/grant/security review: owner role/RLS controls are present; anon/auth broad grants; no row policies on mail_log/push_subscriptions/push_log; eight SECURITY DEFINER views in `jobs` have anon/auth database grants. No direct HTTP TRUNCATE or anonymous jobs API exploit was demonstrated; API schema reachability remains unverified.
+- Added Session 466 report and updated CURRENT_STATE, project README, ACCEPTANCE_GATES, BLOCKERS, EVIDENCE_INDEX, SESSION_LOG, WORK_REGISTER, archive README and master execution plan on PR #31 through documentation-only commits.
+- No app/workflow/canonical data/DB/schema/migration/ACL/RLS/RPC/Auth/function/Cron/secret/provider/mail/push/deployment/billing/merge/PR lifecycle action. No individual user/recipient rows or secret-bearing Cron commands/headers/bodies read.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-8.3 separately OPEN; B2G-8.6 D-B2G-030 qualified seal preserved; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- 9.4 is not started. Next: resolve schedule/copy truth; fix mail attempt/cap and push unsubscribe/rate-limit dependency; review grants/views/API reachability; complete manual accessibility/data-rights and independent review; then obtain explicit 9.3 owner acceptance. See Session 466 report.
+
+---
+
 # Senior Session 465 — manual mirror and identifier-integrity audit (2026-12-10)
 
 - Re-fetched PR #30/#31; PR #31 remained OPEN/DRAFT/UNMERGED, stacked on the observed PR #30 head. Starting branch HEAD: `1a9c5b8d5dbd8c5266bfa1497fea55334c6ae1d2`.
