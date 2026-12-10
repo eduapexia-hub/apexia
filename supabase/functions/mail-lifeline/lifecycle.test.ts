@@ -1,8 +1,9 @@
+import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
+
 function equal(actual: unknown, expected: unknown): void {
   if (actual !== expected) throw new Error("expected " + expected + ", received " + actual);
 }
 
-import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
 
 Deno.test("successful provider response is recorded as sent", () => {
   equal(deliveryStatus(true), "sent");
