@@ -1,3 +1,14 @@
+## Senior Session 459 — live mail-log ACL and delivery lifecycle
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md`.
+- Addendum: `docs/b2g/B2G-9.3_SESSION459_LIVE_MAIL_LOG_ACL_AND_DELIVERY_RECONCILIATION_2026-12-10.md`.
+- Live Supabase project metadata: apexia Project ACTIVE_HEALTHY, PostgreSQL 17.11. Catalog-only evidence: public.mail_log RLS enabled; pg_policies returned no policies; has_table_privilege true for anon/authenticated SELECT/INSERT/UPDATE/DELETE; no personal rows read.
+- mail_sent_today(): SECURITY DEFINER, postgres owner, EXECUTE to PUBLIC/anon/authenticated/service_role; inspected aggregate count only. Supabase migration-list operation returned empty; migration provenance remains unavailable, not proof no migrations ran.
+- Deployed Edge Function mail-lifeline v4 ACTIVE, verify_jwt=false with custom x-apexia-key guard. No secret read or invocation. Instant/digest pre-send insert + default sent + no failure-state update confirms send-state/retry defect; test mode inserts after success.
+- New F9.3-008 open. No database/function/ACL/data/production mutation. Exact PR-head Actions/status results empty; repository Node/TS/build/tests/browser/device/a11y/mailbox/provider/export-delete NOT RUN.
+
+---
+
 ## Session 455 — B2G-9.3 source lifecycle reconciliation
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-455-senior-B2G9-3-source-lifecycle-reconciliation.md`.
