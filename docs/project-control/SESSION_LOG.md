@@ -1,3 +1,17 @@
+# Senior Session 464 — control-centre reset (2026-12-10)
+
+- Owner authorized a full control-centre, operating-manual and M5/M6 roadmap reset.
+- Retrieved Library `ApexJobMasterGPT.md` v2.0 and checked current repository control records; historical branch anchors are no longer treated as live defaults.
+- Added repository-root `ApexJobMasterGPT.md` v3.0 and `M5_M6_MASTER_EXECUTION_PLAN.md`.
+- Updated project-control README, CURRENT_STATE, MASTER_ROADMAP, ACCEPTANCE_GATES, BLOCKERS, DECISIONS, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG and archive README. Historical chronology and owner decisions are retained.
+- Reused PR #30 observed head `d79ce579bff0ead40410d89149adca146bc1c472`; tested source/workflow candidate `7e21aa8f0d0a158e3362b6c34c8252f67544c8b5`, Actions 48504464082 SUCCESS. No redundant CI run for docs-only work.
+- Classified F9.3-009 as confirmed retry-quota defect; F9.3-010 as production DDL safety prerequisite; F9.3-011 as least-privilege risk, not a demonstrated remote exploit.
+- No app source, workflow, canonical data, production DB/schema/Auth/RLS/ACL/RPC, secrets, mail sends/deletion, deployment, billing, merge, PR close or branch rewrite.
+- B2G-9.3 remains open/not accepted/not sealed; B2G-8.3 separately open; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred.
+- Report: `session-reports/SESSION-2026-12-10-464-senior-control-centre-reset-m5-m6-relay-system.md`.
+
+---
+
 ## Senior Session 463 addendum — mail_log table-level ACL exposure (2026-12-10)
 
 - Read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log.
