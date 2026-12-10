@@ -78,8 +78,9 @@ async function deliverWithLog(
   if (!id) return "skipped";
   const outcome = await send(to, subject, html);
   const status = deliveryStatus(outcome);
-  await finishMailLog(sb as unknown as MailLogClient, id, status, (message, detail) => console.error(message, detail));
-  return status;
+  const finalized = await finishMailLog(sb as unknown as MailLogClient, id, status, (message, detail) => console.error(message, detail));
+  // A failed finalization leaves the row pending; count it as potentially accepted.
+  return finalized ? status : "unknown";
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
