@@ -3020,3 +3020,12 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | mail_log lifecycle | WRITER SOURCE-OBSERVED / RETENTION OPEN | Step 527 schema and mail-lifeline writers identified; no prune/delete in inspected function. Trace all writers, jobs, provider logs and deployed retention. |
 | mail_log ACL/RLS | SOURCE ARTIFACT DISCREPANCY / DEPLOYED UNVERIFIED | Step 527 documents RLS/no policies/service_role-only; schema-only reconstruction includes broad anon/authenticated table grants with RLS enabled. Reconcile against authoritative deployed grants/policies read-only. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Auth, retention, deployed security and operational data-rights gates remain open. |
+
+
+## Session 458 — Admin Students historical-location minimization
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Admin profile read/export minimization | SOURCE-REMEDIATED / RUNTIME OPEN | signup_city/signup_region removed from Admin Students selection, search, display and CSV; district remains. 8/8 fetched-source meta-check PASS. Run repository Node guard, TS/build and browser/admin CSV verification at exact SHA. Historical values remain untouched/unverified. |
+| Historical location data disposition | NOT INSPECTED / NOT DELETED | This source change does not delete DB columns/rows or provider logs. Any future deletion requires approved scope, test-account dry-run and explicit authorization. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Session 458 source change closes only the admin read/export exposure path at source level; all runtime/deployed and operational gates remain open. |
