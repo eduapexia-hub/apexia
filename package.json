@@ -22,7 +22,7 @@
     "audit:b2g86-static": "node scripts/b2g86-static-artifact-audit.mjs",
     "test:b2g86-audit": "node --test tests/b2g86/static-artifact-audit.test.mjs",
     "check:b2g92-truthfulness": "node scripts/assert-b2g92-truthfulness.mjs",
-    "test:b2g93-mail-lifecycle": "deno test supabase/functions/mail-lifeline/lifecycle.test.ts"
+    "test:b2g93-mail-lifecycle": "deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",
