@@ -1,3 +1,9 @@
+## Session 459 ACL provenance clarification
+
+The restrictive B2F ACL migration is explicitly validation-project-only and not approved for production; it is not a production baseline. Live mail_log RLS/no policies, broad anon/auth grants and publicly executable SECURITY DEFINER aggregate RPC are recorded as a bounded least-privilege review, not proof of recipient-row exposure. No production change was made.
+
+---
+
 ## Current project checkpoint — Senior Session 459 (2026-12-10)
 
 - **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 459 performed bounded read-only live mail-log ACL/RLS inspection and retrieved deployed mail-lifeline v4 source. RLS is enabled with no mail_log policies, but anon/authenticated have broad table grants; this is not proof of direct row exposure. Deployed instant/digest source marks pre-send log inserts as sent by default and does not update failures, creating retry/daily-cap correctness risk. New F9.3-008 remains open. See Session 459 addendum and report.
