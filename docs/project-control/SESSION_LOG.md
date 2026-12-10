@@ -1,3 +1,11 @@
+## Session 462 — exact Supabase JS CI and production catalog review
+
+- Exact full CI run 48502085319 SUCCESS at `3d5a97846c29b759a33e50bef0651214552b766b`: Node truthfulness 61 assertions; Deno lifecycle/fake-client/real Supabase JS builder tests 19/19; npm ci; TypeScript; production build/static export (1,300 pages); B2G-8.3 6/6, B2G-8.4 28/28 and 16/16, B2G-8.5 10/10, B2G-8.6 2/2.
+- Read-only production inspection: active mail-lifeline v4 is stale; mail_log RLS/no policy, unique ref_key, status default sent, broad anon/auth table privileges; mail_sent_today SECURITY DEFINER callable by anon/auth. Production migration list empty; validation project inactive. No DB/security/function/data/deploy changes.
+- B2G-9.3 remains open/not sealed; production ACL/RLS/RPC, function deployment, cap concurrency, pending/provider reconciliation, retention/data-rights/export-delete and manual/device/a11y remain gates.
+
+---
+
 ## Session 462 full build/regression validation
 
 - Expanded CI run 48500854617 completed SUCCESS at exact source/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`.
