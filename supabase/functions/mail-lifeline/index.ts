@@ -6,7 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { deliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
+import { deliveryStatus, hasDailyCapacity, parseSentCount, type ProviderOutcome } from "./lifecycle.ts";
 import { claimMailLog, finishMailLog, type MailLogClient } from "./mail-log.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
@@ -42,14 +42,21 @@ function gold(subject: string, inner: string): { subject: string; htmlContent: s
   };
 }
 
-async function send(to: string, subject: string, htmlContent: string): Promise<boolean> {
-  const r = await fetch("https://api.brevo.com/v3/smtp/email", {
-    method: "POST",
-    headers: { "api-key": BREVO, "Content-Type": "application/json", accept: "application/json" },
-    body: JSON.stringify({ sender: { name: "Apexia", email: "edu.apexia@gmail.com" }, to: [{ email: to }], subject, htmlContent }),
-  });
-  if (!r.ok) console.error("brevo", r.status, (await r.text()).slice(0, 200));
-  return r.ok;
+async function send(to: string, subject: string, htmlContent: string): Promise<ProviderOutcome> {
+  try {
+    const r = await fetch("https://api.brevo.com/v3/smtp/email", {
+      method: "POST",
+      headers: { "api-key": BREVO, "Content-Type": "application/json", accept: "application/json" },
+      body: JSON.stringify({ sender: { name: "Apexia", email: "edu.apexia@gmail.com" }, to: [{ email: to }], subject, htmlContent }),
+    });
+    if (!r.ok) console.error("brevo", r.status, (await r.text()).slice(0, 200));
+    return { kind: "response", ok: r.ok, status: r.status };
+  } catch (error) {
+    // The provider may have accepted the request before the connection failed.
+    // Quarantine the outcome instead of marking it retryable.
+    console.error("brevo transport outcome unknown", error instanceof Error ? error.message : "unknown error");
+    return { kind: "transport_error" };
+  }
 }
 
 async function sentToday(): Promise<number> {
@@ -62,11 +69,9 @@ type MailKind = "instant" | "digest";
 async function deliverWithLog(kind: MailKind, to: string, subject: string, html: string, ref: string): Promise<boolean> {
   const id = await claimMailLog(sb as unknown as MailLogClient, kind, to, subject, ref, (message, detail) => console.error(message, detail));
   if (!id) return false;
-  let ok = false;
-  try { ok = await send(to, subject, html); }
-  catch (error) { console.error("mail provider request failed", error instanceof Error ? error.message : "unknown error"); }
-  await finishMailLog(sb as unknown as MailLogClient, id, deliveryStatus(ok), (message, detail) => console.error(message, detail));
-  return ok;
+  const outcome = await send(to, subject, html);
+  await finishMailLog(sb as unknown as MailLogClient, id, deliveryStatus(outcome), (message, detail) => console.error(message, detail));
+  return outcome.kind === "response" && outcome.ok;
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
@@ -87,7 +92,8 @@ Deno.serve(async (req) => {
     const to = String(body.to ?? "");
     if (!to.includes("@")) return new Response("bad to", { status: 400 });
     const m = gold("✅ Apexia Email Lifeline is LIVE", `<h1 style="font-size:19px;color:#4A2C14">Your exam-alert lifeline is switched on 🎉</h1><p style="font-size:15px;line-height:1.55">This test email proves Apexia can now reach students the moment a notification, admit card, result or deadline drops for their target exams — plus one calm morning digest. Built for West Bengal aspirants, free.</p><p><a href="${SITE}/daily" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">See today's Live Board →</a></p>`);
-    const ok = await send(to, m.subject, m.htmlContent);
+    const outcome = await send(to, m.subject, m.htmlContent);
+    const ok = outcome.kind === "response" && outcome.ok;
     if (ok) { await sb.from("mail_log").insert({ kind: "test", to_email: to, subject: m.subject, ref_key: "test:" + Date.now() }); sent = 1; }
     return Response.json({ ok, sent });
   }
