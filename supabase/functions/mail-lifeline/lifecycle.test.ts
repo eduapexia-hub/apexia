@@ -11,14 +11,22 @@ function throws(action: () => unknown): void {
 }
 
 Deno.test("successful provider response is recorded as sent", () => {
-  equal(deliveryStatus(true), "sent");
+  equal(deliveryStatus({ kind: "response", ok: true, status: 201 }), "sent");
 });
 
-Deno.test("provider rejection or transport failure is recorded as failed", () => {
-  equal(deliveryStatus(false), "failed");
+Deno.test("definitive provider 4xx rejection is recorded as failed", () => {
+  equal(deliveryStatus({ kind: "response", ok: false, status: 400 }), "failed");
+  equal(deliveryStatus({ kind: "response", ok: false, status: 429 }), "failed");
 });
 
-Deno.test("only failed rows are eligible for a retry claim", () => {
+Deno.test("ambiguous HTTP outcomes are quarantined and not retryable", () => {
+  for (const status of [408, 409, 425, 500, 502, 503]) {
+    equal(deliveryStatus({ kind: "response", ok: false, status }), "unknown");
+  }
+  equal(deliveryStatus({ kind: "transport_error" }), "unknown");
+});
+
+Deno.test("only definitively failed rows are eligible for a retry claim", () => {
   equal(canClaimExistingStatus("failed"), true);
   equal(canClaimExistingStatus("sent"), false);
   equal(canClaimExistingStatus("pending"), false);
