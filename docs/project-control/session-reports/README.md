@@ -1,3 +1,9 @@
+## Session 462 full repository validation addendum
+
+Actions run [48500854617](https://github.com/eduapexia-hub/apexia/actions/runs/48500854617) completed SUCCESS at exact application/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a`. Node 22 truthfulness guard (61 assertions) and Deno 2 lifecycle/mail-log tests (16/16) passed. Web regression job passed `npm ci`, `npx tsc --noEmit`, `npm run build` (1,300 static pages; 2/2 export), B2G-8.3 service-worker (6/6), B2G-8.4 network UX (28/28) and admin editor (16/16), B2G-8.5 installability (10/10), and B2G-8.6 static audit (2/2). This is automated repo/build evidence, not deployed Supabase/provider or real-device/assistive-tech proof. See complete Session 462 report.
+
+---
+
 ## Session 462 final-head verification addendum
 
 The complete Session 462 report and project-control documentation were committed after the source candidate. PR #30 final HEAD `165f021175556d2840549bbc3714fa20cd5849b6` was revalidated by Actions run [48500453846](https://github.com/eduapexia-hub/apexia/actions/runs/48500453846), SUCCESS. Compare confirms only project-control/report documentation changed after tested code/workflow SHA `5eb86c6`. The final-head run repeats Node truthfulness and Deno lifecycle/mail-log fake-client suites. Full build/deployed/manual gates remain open.
