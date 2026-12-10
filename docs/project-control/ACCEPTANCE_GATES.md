@@ -1,3 +1,17 @@
+# Acceptance authority — Session 469 delta (10 December 2026)
+
+## Current F9.3 updates
+
+| Finding | Session 469 evidence | Disposition |
+|---|---|---|
+| F9.3-007 — jobs API/security | Eight jobs views and seven flagged SECURITY DEFINER functions were compared against the 28-Nov snapshot. Supabase security advisor reports eight critical SECURITY DEFINER views and seven client-executable SECURITY DEFINER functions for each client role. Jobs schema exposure could not be verified: no API-settings result or HTTP response; probe blocked by DNS before request. | PARTIAL / SECURITY-ADVISOR FINDINGS CONFIRMED; ACTUAL DATA API EXPOSURE AND HOSTILE-PATH TEST OPEN. No exploit proven. |
+| F9.3-010 — production migration baseline | Expanded read-only comparison covers three registry tables, profiles, profile policies/triggers, eight jobs views, seven flagged functions and represented PostgreSQL-owner default ACLs. Production migration list/registry remain absent; eleven migration records are validation-only; snapshot is not history; supabase_admin public default ACLs are not represented. | OPEN / EXPANDED CATALOGUE BASELINE ONLY; AUTHORITATIVE MIGRATION HISTORY, DEFAULT-ACL PROVENANCE AND CLEAN-DB VALIDATION REQUIRED BEFORE DDL. |
+| F9.3-011 — least privilege | Three registry tables retain broad anon/auth grants and RLS/no policies; eight SECURITY DEFINER views and seven client-executable functions remain. Candidate revocations remain unapplied; function-level public intent is not yet dispositioned object by object. | PARTIAL / ADVISOR AND CATALOG FINDINGS REQUIRE OBJECT-BY-OBJECT REVIEW, API-REACHABILITY PROOF AND VALIDATED MIGRATION. No exploit proven. |
+
+The Session 468 F9.3-007a mail content/link candidate and its exact-source CI evidence remain unchanged. All other F9.3-001…011 dispositions remain in force unless explicitly updated above. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED.
+
+---
+
 # Acceptance authority — Session 468 delta (10 December 2026)
 
 ## Current F9.3 updates

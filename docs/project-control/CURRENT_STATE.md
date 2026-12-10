@@ -1,3 +1,27 @@
+# Authoritative current state — Session 469 (10 December 2026)
+
+## Session 469 — current verified checkpoint
+
+**Live PR stack:** PRs #30, #31, #32 and #33 remain OPEN / DRAFT / UNMERGED. PR #33 remains on senior/b2g93-mail-content-safety-2026-12-10, child of PR #32. Audit-start HEAD was 057228f0418ba2e6c6bc30525f72b8045cc5d456; tested application/workflow SHA remains 18d8f4342b259476c8e57f8828ea866f53680e74 with Actions 48561695321 SUCCESS. The compare from tested SHA to audit-start HEAD contains documentation-only descendants; no executable source changed after the successful run. Re-fetch live PR metadata before further writes.
+
+**Read-only production project:** apexia Project / grpljrehqhauydoxvgwx, ACTIVE_HEALTHY, PostgreSQL 17.11. Migration list empty and supabase_migrations.schema_migrations absent. Eleven recovered migration entries are validation-project history only; the 28-Nov schema-only snapshot is not a historical migration chain. Candidate mail/push column/table/RPC objects remain absent.
+
+**Expanded F9.3-010 catalogue delta:** current mail_log, push_subscriptions and push_log structures, constraints and indexes match the snapshot; RLS is enabled with no policies. Current profiles definition, five policies and two Auth/profile triggers match the snapshot. All eight jobs view definitions/ACLs and seven flagged SECURITY DEFINER function definitions were inspected against the snapshot; client grants remain. PostgreSQL-owner public/job default ACLs represented by the snapshot match live state. Extra supabase_admin default ACL entries exist in public but are not represented in the snapshot; no current public/jobs relation is owned by supabase_admin. This is a provenance/coverage question, not confirmed active object drift.
+
+**F9.3-007 / 011 security:** current Supabase security advisor reports 8 critical SECURITY DEFINER view findings and 7 SECURITY DEFINER functions executable by anon and authenticated. The eight jobs views have anon/auth SELECT grants; the seven flagged functions have client EXECUTE. API exposure of the jobs schema remains UNVERIFIED: project metadata did not expose the dashboard setting, pgrst.db_schemas returned NULL, and the no-row HTTP probe could not resolve the project hostname before any request. No exploit or successful HTTP exposure is claimed.
+
+**F9.3 status:** F9.3-007/011 remain PARTIAL / OPEN pending API-schema/hostile-path and object-by-object least-privilege disposition. F9.3-010 remains OPEN: the expanded catalogue is not a production migration history, the registry is absent, supabase_admin default ACL provenance is unresolved and clean-DB candidate validation has not occurred. The PR #32 mail/push SQL candidates are not CLI-generated or clean-PostgreSQL-17/concurrency tested.
+
+**Other required gates remain open:** F9.3-001 historical/external log and backup scope; F9.3-002 actual owner-route/write tests; F9.3-003 production unsubscribe/rate-limit/retention/account cleanup; F9.3-004 mailbox/data-rights fulfilment; F9.3-006 responsive/accessibility/assistive-technology checks; F9.3-008 deployed mail v4/provider tests; F9.3-009 clean-DB and concurrency validation/approved rollout; manual acceptance; independent review; explicit owner acceptance.
+
+**Milestone truth:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-8.3 remains OPEN / NOT SEALED; D-B2G-031/034/035 and qualified B2G-8.6 seal remain unchanged; B2-F G-11 remains DEFERRED.
+
+**Next action:** establish the actual jobs Data API exposure and complete an object-by-object F9.3-007/011 least-privilege disposition. Then reconcile supabase_admin default ACL provenance and validate the candidate migrations in a clean PostgreSQL 17 database. No production change before specific migration approval and backup/restore/rollback evidence.
+
+Full evidence: [Session 469 report](session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md).
+
+---
+
 # Authoritative current state — Session 468 (10 December 2026)
 
 ## Session 468 — current verified checkpoint

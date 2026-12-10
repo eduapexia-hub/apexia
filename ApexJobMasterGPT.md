@@ -151,6 +151,17 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production DDL/deployment/provider send/merge/close occurred.
 - **First next action:** continue read-only F9.3-010 catalog-versus-28-Nov-snapshot delta for all 9.3-touched tables, constraints, indexes, triggers, functions, views, policies and grants. Stop before DDL until an authoritative production-specific migration plan, backup/restore/rollback proof and specific owner approval exist. Complete remaining manual, deployed, data-rights and independent-review gates before owner acceptance.
 
+### Session 469 continuation checkpoint — 10 December 2026
+
+- Owner explicitly authorised continued senior development. Session 469 performed repository/control-document work and read-only production inspection only; no production mutation is authorised by this general continuation statement.
+- At audit start PR #33 remained OPEN / DRAFT / UNMERGED on senior/b2g93-mail-content-safety-2026-12-10, child of PR #32. Audit-start HEAD 057228f0418ba2e6c6bc30525f72b8045cc5d456; tested source SHA 18d8f4342b259476c8e57f8828ea866f53680e74; Actions 48561695321 SUCCESS. Compare shows only documentation-only descendants after the tested source. Re-fetch live PR metadata before any write.
+- Expanded F9.3-010 comparison: mail_log, push_subscriptions, push_log, profiles, profile policies/triggers, eight jobs views, seven flagged SECURITY DEFINER functions and PostgreSQL-owner default ACLs compare to the 28-Nov schema-only snapshot. The production migration registry remains absent; eleven archive records are validation-project history, not production history. Candidate mail/push DDL remains absent and unvalidated.
+- Supabase security advisor reports eight critical SECURITY DEFINER views and seven functions executable by anon and authenticated. Jobs schema USAGE and view SELECT grants exist; actual Data API exposed-schema/HTTP reachability remains UNVERIFIED because project metadata did not expose that setting and workspace DNS prevented a no-row HTTP probe.
+- PostgreSQL-owner default ACLs represented by the snapshot match live catalogue. Separate supabase_admin public default ACLs are not represented by the snapshot; no current public/jobs relation is owned by supabase_admin. Treat as provenance/coverage question, not proven active drift.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production SQL, DDL, migration, grant, RLS, deployment, provider send, merge or close occurred.
+- **First next action:** obtain authoritative jobs Data API exposure or a network-capable no-row probe; then disposition all eight views and seven functions object by object. Reconcile supabase_admin default ACL provenance and validate candidate migrations on clean PostgreSQL 17 before any production-specific approval. Complete manual/deployed/operational/independent gates before asking for 9.3 acceptance.
+- Full handover: docs/project-control/session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

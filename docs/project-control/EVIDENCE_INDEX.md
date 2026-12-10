@@ -1,3 +1,22 @@
+# Session 469 — expanded production catalogue and security-advisor evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR/source lineage | PR #33 OPEN/DRAFT/UNMERGED; audit-start HEAD 057228f0418ba2e6c6bc30525f72b8045cc5d456; tested source SHA 18d8f4342b259476c8e57f8828ea866f53680e74; compare shows two documentation-only commits after tested source | CI evidence remains applicable to unchanged application/workflow source. Re-fetch the live branch HEAD before edits. |
+| Exact-head Actions | [48561695321](https://github.com/eduapexia-hub/apexia/actions/runs/48561695321) SUCCESS at 18d8f4342b259476c8e57f8828ea866f53680e74 | 32 mail tests, four push validation tests, repository guard, Edge Function checks, TS/build and B2G-8.3–8.6 regressions passed. No SQL, Postgres concurrency, deployment or manual tests. |
+| Production migration registry | list_migrations empty; supabase_migrations.schema_migrations absent | No authoritative migration history; validation-project archive must not be treated as production history. |
+| Registry structures | mail_log, push_subscriptions, push_log columns/defaults/constraints/indexes match 28-Nov snapshot; RLS on/no policies | Catalogue evidence only; anon/auth table grants remain broad. No rows inspected. |
+| Profile lifecycle | profiles schema/policies and Auth/profile triggers match 28-Nov snapshot | Historical signup_city/signup_region columns remain; no row access/deletion or owner-write tests. |
+| Jobs views | Eight definitions match snapshot; default owner-security semantics; anon/auth SELECT and jobs USAGE | Projections include operational fields; actual Data API exposure not confirmed. |
+| Flagged functions | Seven SECURITY DEFINER functions present with anon/auth EXECUTE; definitions/search_path inspected | Different functions have different intended roles; no blanket revoke or direct route-response test. |
+| Supabase security advisor | 8 critical SECURITY DEFINER view findings; 7 anon-executable and 7 authenticated-executable SECURITY DEFINER function findings | Advisor evidence, not independent proof of an HTTP exploit or data disclosure. |
+| PostgreSQL-owner default ACLs | public broad table/function/sequence defaults and jobs service_role defaults match the snapshot | MAINTAIN is represented in snapshot defaults; not a newly identified drift. |
+| supabase_admin default ACLs | Additional public table/function/sequence defaults exist, absent from 28-Nov snapshot; no current public/jobs relation owned by supabase_admin | Snapshot/default-creation provenance remains open; no current in-scope object impact proven. |
+| API probe | Supabase project URL/key retrieved for read-only probe; workspace DNS resolution failed before HTTP request | No HTTP status or endpoint response. Actual jobs schema exposure remains UNVERIFIED. Key not recorded in this report. |
+| Milestone disposition | B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 not accepted; M6 closed | Manual/deployed/operational/independent owner gates remain open. |
+
+---
+
 # Session 468 — exact-candidate mail content safety and migration-baseline evidence
 
 | Evidence | Exact result | What it proves / limitation |

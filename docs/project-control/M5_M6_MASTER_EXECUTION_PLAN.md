@@ -1,3 +1,13 @@
+## Session 469 addendum — expanded production catalog and security findings (10 December 2026)
+
+- F9.3-010 read-only delta now covers mail_log, push_subscriptions, push_log, profiles, profile policies/triggers, all eight jobs views, seven flagged functions and snapshot-represented default ACLs. PostgreSQL-owner public/job defaults match the 28-Nov snapshot; additional supabase_admin public defaults are not represented and have no current public/jobs owned relation.
+- Production migration list/schema_migrations remain absent; the eleven recovered records are validation-only and the 28-Nov reconstruction remains a schema snapshot, not historical migration chain. Proposed mail/push objects remain absent and SQL candidates are not CLI/clean-PostgreSQL-17/concurrency validated.
+- Supabase security advisor reports eight critical SECURITY DEFINER views and seven SECURITY DEFINER functions executable by anon and authenticated. Jobs schema grants exist, but actual Data API exposed-schema/HTTP reachability remains UNVERIFIED (no-row probe blocked by workspace DNS before HTTP).
+- F9.3-007/010/011 remain PARTIAL/OPEN. No production mutation, deploy, send, merge or manual/owner acceptance occurred. Continue API exposure and object-by-object least-privilege disposition before any migration plan or 9.3 acceptance.
+- Report: [Session 469](session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md).
+
+---
+
 # M5 Completion and M6 Start — Master Execution Plan
 
 **Version:** 1.0 · **Date:** 10 December 2026 · **Repository:** `eduapexia-hub/apexia`  
