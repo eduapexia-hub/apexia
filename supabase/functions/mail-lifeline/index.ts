@@ -6,7 +6,7 @@
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity } from "./lifecycle.ts";
+import { canClaimExistingStatus, deliveryStatus, hasDailyCapacity, parseSentCount } from "./lifecycle.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -54,7 +54,7 @@ async function send(to: string, subject: string, htmlContent: string): Promise<b
 async function sentToday(): Promise<number> {
   const { data, error } = await sb.rpc("mail_sent_today");
   if (error) throw new Error("mail_sent_today failed: " + error.message);
-  return typeof data === "number" ? data : 0;
+  return parseSentCount(data);
 }
 
 type MailKind = "instant" | "digest";
