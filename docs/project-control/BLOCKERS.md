@@ -2855,3 +2855,12 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **Further source work:** inspect Supabase client/auth storage configuration, all mail_log writers and SQL/RPC/retention jobs, and reconcile admin export least-privilege/handling.
 - **No operational or runtime closure:** mailbox/delivery, named handler/backup, restricted case system, identity verification, export/delete dry-run, deployed provider/Auth/DB/RLS, Node/TS/build/tests/CI and browser/device/a11y remain open or NOT RUN. No live rows or secrets queried; no data deletion or production action.
 - Report/addendum: Session 456 report and `docs/b2g/B2G-9.3_SESSION456_ADDITIONAL_DATA_LIFECYCLE_AND_ADMIN_EXPORT_INVENTORY_2026-12-10.md`. B2G-9.3 remains NOT ACCEPTED / NOT SEALED.
+
+
+## Session 457 — Auth and mail-log lifecycle blockers
+
+- **Auth persistence — UNVERIFIED:** Supabase client has no explicit auth storage/persistence/storageKey override. Confirm installed SDK version and actual browser persistence/sign-out behavior in a controlled test without exposing tokens.
+- **No account deletion workflow evidenced:** ownerSignOut is sign-out only; generic dbDelete is row-level content/admin CRUD. No Auth admin delete-user or orchestrated account deletion identified in inspected paths. Continue complete dependency map before design.
+- **Mail-log retention — OPEN:** Step 527 stores recipient email, subject, ref, status and timestamp; mail-lifeline writes test/instant/digest rows; no prune/delete path visible in inspected function.
+- **ACL reconciliation — P1 REVIEW:** Step 527 documents RLS/no policies/service_role-only, while the schema-only reconstruction grants broad table privileges to anon/authenticated for mail_log and other tables with RLS enabled. Reconcile source artifacts with authoritative migrations and deployed ACL/RLS via approved read-only review; do not infer production state or replay reconstruction.
+- No live data, tokens, secrets, deployed ACL/RLS, provider logs or retention jobs queried. Runtime, build, CI, browser/device/a11y and data-rights operational gates remain open. See Session 457 report/addendum.
