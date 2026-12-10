@@ -67,4 +67,4 @@ assert.match(contactPage, /operational contact form and monitored public support
 assert.match(contactPage, /in-app Help\/Contact form is not currently available/);
 assert.match(contactPage, /verified public contact route is pending/);
 
-console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (57 assertions)");
+console.log("B2G-9.2/9.3 truthfulness copy assertions: PASS (54 assertions)");
