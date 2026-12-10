@@ -1,4 +1,4 @@
-# Blocker classification and action boundaries — Session 464
+# Blocker classification and action boundaries — Session 466 (historical chronology retained)
 
 Do not treat every open item as a blocker for every milestone. Record the exact action blocked and the frozen criterion failed. Older P0/P1 labels are provisional until impact, reachability and active-scope mapping are revalidated.
 
