@@ -84,3 +84,22 @@ A further exact-source check of `supabase/migrations/20261128184501_b2f_staging_
 
 The live production project remains as observed: mail_log RLS enabled/no policies; broad role table grants; mail_sent_today SECURITY DEFINER with `search_path=public` and public EXECUTE. Because RLS has no policies, the grants alone do not establish anon/authenticated row access. The RPC's aggregate count is publicly executable in the inspected ACL; this is a limited aggregate disclosure/abuse-surface consideration, not recipient-row exposure. Any production hardening requires its own security review, exact scope and explicit approval; do not apply the staging migration.
 
+
+
+## Fetched-source meta-check and publication record
+
+A separate V8 meta-check evaluated eight exact-branch source conditions: instant and digest pre-send ordering; absence of failed-status updates; Step 527 default status and RLS; staging-only migration production exclusion; owner-only staging policy; and SECURITY INVOKER staging RPC. **8/8 PASS.** This is a source meta-check only, not execution of the repository Node guard, Deno tests, TypeScript, build, Actions or live email delivery.
+
+Documentation publication commits (same PR branch):
+- Session 459 addendum initial: `c6802e78d95df67e5ebd9ccd64fbfb4c96005985`; clarification: `a9baa71f4c27bba44becdeb515f5515931199a15`.
+- Session 459 report initial: `624768d475d2b6662b0c5af47238251cd1aa2371`; clarification: `c02bd197ddb0b394f32127d2835cc962500e858b`.
+- Report index: `719df9d5db1c40b0162a7400a8d4b3181f777fcd`.
+- Current state: `439bd15c9c9fdc341670c75044a9bc680f103de2`; staging-boundary clarification: `67f72ebe3645e20cc50949b256e35850a7aeb17f`.
+- Blockers: `29f2486aeff06fd9dc16c291022773692213bf5b`; clarification: `2ad8f1387a1025694c837e8d167c7c7ea5320007`.
+- Evidence index: `4338038d3c1de829b13510cf6b722ad841ece8fe`; clarification: `a998b671053674ef4f87fcd3f4e81fc9165d7b80`.
+- Acceptance gates: `d44de2429806fd0b767c32ce0966cc921d0b591d`; clarification: `a8a6f5b8cbe15eef1997df9e480cbf8f89dcf604`.
+- Session log: `3f30efba6e1a99a82890b1fa9d45aa2a789670e4`; clarification: `8bebc0c6dd3c03f76ef1ca83bf0ed2921c8e6f6b`.
+- Project README: `3208d42a062720e22a606bd3924d9bf829620870`; clarification: `f343133e46109a06a8d66bb8a79262be0e09f81f`.
+- Work register F9.3-008 row: `374ebf83dfe3b7e888c5f969c0859f492f23df9a`; staging-boundary qualification: `517f26b8794d4ff4b66c6873cf7e00331b8a1b67`.
+
+The last verified PR head before this report-finalization update was `517f26b8794d4ff4b66c6873cf7e00331b8a1b67`. This report update is the final session publication commit; re-fetch PR metadata after it to establish the resulting exact head. No application/runtime or production mutation occurred.
