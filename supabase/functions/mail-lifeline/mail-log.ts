@@ -58,7 +58,7 @@ export async function claimMailLog(
 export async function finishMailLog(
   db: MailLogClient,
   id: string,
-  status: "sent" | "failed",
+  status: "sent" | "failed" | "unknown",
   log: MailLogLogger = () => {},
 ): Promise<boolean> {
   const result = await db.from("mail_log").update({ status })
