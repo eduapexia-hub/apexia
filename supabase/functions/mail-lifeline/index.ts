@@ -91,7 +91,7 @@ async function deliverWithLog(kind: MailKind, to: string, subject: string, html:
   let ok = false;
   try { ok = await send(to, subject, html); }
   catch (error) { console.error("mail provider request failed", error instanceof Error ? error.message : "unknown error"); }
-  const finalized = await finishMailLog(id, deliveryStatus(ok));
+  await finishMailLog(id, deliveryStatus(ok));
   return ok;
 }
 
