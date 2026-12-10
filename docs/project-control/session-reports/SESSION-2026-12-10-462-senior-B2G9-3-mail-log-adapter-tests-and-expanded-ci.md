@@ -91,3 +91,28 @@ No production mutation occurred.
 ## Final-head reconciliation and CI confirmation
 
 After the Session 462 report and control-centre records were committed, PR #30 was re-fetched at final branch HEAD `165f021175556d2840549bbc3714fa20cd5849b6`. GitHub compare from tested source/workflow SHA `5eb86c61488821dfecafe3b869a7a1e1c32cfd5f` reports 10 commits ahead / 0 behind, and the complete intervening diff contains only project-control documentation and the Session 462 report (no application/source/workflow changes). A second PR-triggered Actions run **48500453846** completed **SUCCESS** on the exact final HEAD `165f021175556d2840549bbc3714fa20cd5849b6`; Node truthfulness guard, Deno setup and both Deno test suites passed. Final PR #30 remains OPEN / DRAFT / UNMERGED. This final-head pass supersedes the need to rely only on the earlier tested code SHA for the current branch. It still does not establish full TypeScript/build/regression or deployed/manual acceptance.
+
+
+## Full repository and adjacent regression CI result — PASS
+
+Added a second `web-regression` job to the focused workflow. Exact Actions run **48500854617** completed **SUCCESS** on exact candidate/workflow SHA `aead21fd1a34138f0ba5926e7025ba307936638a` (https://github.com/eduapexia-hub/apexia/actions/runs/48500854617). Both jobs passed:
+
+**Mail lifecycle job**
+- Node 22 truthfulness/local-data guard: PASS, 61 assertions.
+- Deno 2 lifecycle + mail-log fake-client tests: PASS, 16 passed / 0 failed.
+
+**Web regression job**
+- `npm ci`: PASS using the committed lockfile.
+- `npx tsc --noEmit`: PASS.
+- `npm run build`: PASS. Next compiled successfully (26.9s), generated 1,300/1,300 static pages and exported 2/2; B2G-1 snapshot manifest, 138-number/11-identity consistency check, performance guard, R18 (60 typed counts / 728 Jobs pages), gallery exclusion and editable-reasoning export (88/88 URLs; 85 deep lessons field-verified and 3 legacy/baseline routes parity-checked) all passed.
+- B2G-8.3 service-worker regression: 6/6 passed.
+- B2G-8.4 network UX regression: 28/28 passed.
+- B2G-8.4 admin editor regression: 16/16 passed.
+- B2G-8.5 installability/accessibility source regression: 10/10 passed.
+- B2G-8.6 static artifact audit regression: 2/2 passed.
+
+These are repository build/source regression gates. They do not establish real-browser/device or assistive-technology behaviour, deployed Supabase query/RLS/ACL posture, provider delivery, global daily-cap concurrency, stale-pending recovery, retention or complete export/delete. The build job emitted Node action deprecation warnings from actions/checkout@v4 and actions/setup-node@v4; no test/build failure resulted. No production deployment or data mutation occurred.
+
+## Final source/workflow position
+
+The exact code/workflow SHA tested above is `aead21fd1a34138f0ba5926e7025ba307936638a`. Final branch/PR head after project-control report/index synchronization is tracked in GitHub and remains PR #30 OPEN / DRAFT / UNMERGED. Any later report/control-only commits do not alter the tested application source; do not claim a different SHA was built unless another run proves it.
