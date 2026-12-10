@@ -1,3 +1,11 @@
+## New report — 2026-12-10 (Session 462)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md](SESSION-2026-12-10-462-senior-B2G9-3-mail-log-adapter-tests-and-expanded-ci.md) | Senior — B2G-9.3 mail-log adapter extraction and expanded CI | Extracts claim/retry/finalization orchestration into a testable module; fake-client tests cover insert, duplicate states, failed-only retry, concurrent single-winner claim, lookup/update errors and finalization. Expanded Node 22 truthfulness + Deno 2 CI PASS at exact SHA `5eb86c6` (Actions 48500203820). Fake client does not prove deployed Supabase query/RLS behavior; full build/runtime/privacy/retention/data-rights gates remain open. B2G-9.3 not sealed. |
+
+---
+
 ## New report — 2026-12-10 (Session 461)
 
 | Report | Agent / task | Summary |
