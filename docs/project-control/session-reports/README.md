@@ -2100,3 +2100,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md](SESSION-2026-12-10-450-senior-B2G9-3-rate-limit-retention-source-trace.md) | Sole Senior — B2G-9.3 rate-limit retention source trace | Traces `consume_push_rate_limit` to an explicitly VALIDATION PROJECT ONLY migration; its 24-hour cleanup applies to rate-limit rows in that migration, not push subscriptions/logs and is not production evidence. Rechecks push SQL/function/library paths. Owner inbox remains owner-supplied; mailbox/backup/SLA gates open. No deployed or destructive changes. |
+
+
+## New report — 2026-12-10 (Session 451)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md](SESSION-2026-12-10-451-senior-B2G9-3-inbox-coverage-and-push-lifecycle-inventory.md) | Sole Senior — B2G-9.3 inbox coverage and push lifecycle inventory | Owner confirms associates regularly check owner-supplied edu.apexia@gmail.com during owner's absence. No named backup; mailbox test/response targets/secure SOP remain open. Expanded exact-branch push path inventory; Deno tests inspected but not run. Current-browser unsubscribe only; no retention/deletion implementation. Privacy copy unchanged; no production changes. |
