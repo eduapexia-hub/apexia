@@ -1,3 +1,12 @@
+## Current project checkpoint — Senior Session 459 (2026-12-10)
+
+- **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 459 performed bounded read-only live mail-log ACL/RLS inspection and retrieved deployed mail-lifeline v4 source. RLS is enabled with no mail_log policies, but anon/authenticated have broad table grants; this is not proof of direct row exposure. Deployed instant/digest source marks pre-send log inserts as sent by default and does not update failures, creating retry/daily-cap correctness risk. New F9.3-008 remains open. See Session 459 addendum and report.
+- **PR #30:** OPEN / DRAFT / UNMERGED at starting head `d36968f3d5b011ec3d8563aa81b259a52dbc6279`; session documentation commits follow.
+- **Validation:** exact-head Actions/status results empty; Node/TS/build/tests/browser/device/a11y/mailbox/provider/export-delete remain NOT RUN. No database/function/ACL/production mutation.
+- **B2G-8:** PR #29/B2G-8.3 remains separate and open. **B2-F G-11:** DEFERRED. **M5:** NOT ACCEPTED. **M6:** CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Current project checkpoint — Senior Session 455 (2026-12-10)
 
 - **B2G-9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. Session 455 refined local-data lifecycle and profile-schema provenance, corrected a stale local-store sync comment and extended the guard. See `docs/b2g/B2G-9.3_SESSION455_SOURCE_LIFECYCLE_RECONCILIATION_2026-12-10.md` and Session 455 report.
