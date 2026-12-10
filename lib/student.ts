@@ -1,5 +1,5 @@
-/* Student device store — single source for profile, progress, history, streak.
-   Keys are versioned (apexia-v1-*) and merge into Supabase after login (Step: Auth sync). */
+/* Student device store — browser-local profile, progress, history and streak.
+   Keys are versioned (apexia-v1-*). This module does not sync these stores to Supabase. */
 export type Profile = {
   name: string; targetExam: string; qualification: string; lang: "en" | "bn" | "hi";
   // Sprint S5 onboarding (all optional — older profiles keep working):
