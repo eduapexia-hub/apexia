@@ -49,3 +49,31 @@ jobs:
           deno-version: v2.x
       - name: Run mail delivery lifecycle unit tests
         run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts
+
+  web-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run TypeScript check
+        run: npx tsc --noEmit
+      - name: Run production build and repository assertions
+        run: npm run build
+      - name: Run B2G-8.3 service-worker regression
+        run: npm run test:b2g83-sw
+      - name: Run B2G-8.4 network UX regression
+        run: npm run test:b2g84-network-ux
+      - name: Run B2G-8.4 admin editor regression
+        run: npm run test:b2g84-admin-editors
+      - name: Run B2G-8.5 installability regression
+        run: npm run test:b2g85-installability
+      - name: Run B2G-8.6 static audit regression
+        run: npm run test:b2g86-audit
