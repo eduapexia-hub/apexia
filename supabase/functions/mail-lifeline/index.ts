@@ -7,7 +7,7 @@
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { deliveryStatus, hasDailyCapacity, parseSentCount, type ProviderOutcome } from "./lifecycle.ts";
-import { claimMailLog, finishMailLog, type MailLogClient } from "./mail-log.ts";
+import { claimMailLog, countReservedMailSlots, finishMailLog, type MailCountClient, type MailLogClient } from "./mail-log.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -60,18 +60,26 @@ async function send(to: string, subject: string, htmlContent: string): Promise<P
 }
 
 async function sentToday(): Promise<number> {
-  const { data, error } = await sb.rpc("mail_sent_today");
-  if (error) throw new Error("mail_sent_today failed: " + error.message);
-  return parseSentCount(data);
+  const now = new Date();
+  const dayStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const dayEnd = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1)).toISOString();
+  return countReservedMailSlots(sb as unknown as MailCountClient, dayStart, dayEnd);
 }
 
-type MailKind = "instant" | "digest";
-async function deliverWithLog(kind: MailKind, to: string, subject: string, html: string, ref: string): Promise<boolean> {
+type MailKind = "instant" | "digest" | "test";
+async function deliverWithLog(
+  kind: MailKind,
+  to: string,
+  subject: string,
+  html: string,
+  ref: string,
+): Promise<"sent" | "failed" | "unknown" | "skipped"> {
   const id = await claimMailLog(sb as unknown as MailLogClient, kind, to, subject, ref, (message, detail) => console.error(message, detail));
-  if (!id) return false;
+  if (!id) return "skipped";
   const outcome = await send(to, subject, html);
-  await finishMailLog(sb as unknown as MailLogClient, id, deliveryStatus(outcome), (message, detail) => console.error(message, detail));
-  return outcome.kind === "response" && outcome.ok;
+  const status = deliveryStatus(outcome);
+  await finishMailLog(sb as unknown as MailLogClient, id, status, (message, detail) => console.error(message, detail));
+  return status;
 }
 
 interface Prof { id: string; name: string | null; alert_email: string; target_exams: string[] | null; email_alerts: boolean; email_digest: boolean }
@@ -92,10 +100,13 @@ Deno.serve(async (req) => {
     const to = String(body.to ?? "");
     if (!to.includes("@")) return new Response("bad to", { status: 400 });
     const m = gold("✅ Apexia Email Lifeline is LIVE", `<h1 style="font-size:19px;color:#4A2C14">Your exam-alert lifeline is switched on 🎉</h1><p style="font-size:15px;line-height:1.55">This test email proves Apexia can now reach students the moment a notification, admit card, result or deadline drops for their target exams — plus one calm morning digest. Built for West Bengal aspirants, free.</p><p><a href="${SITE}/daily" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">See today's Live Board →</a></p>`);
-    const outcome = await send(to, m.subject, m.htmlContent);
-    const ok = outcome.kind === "response" && outcome.ok;
-    if (ok) { await sb.from("mail_log").insert({ kind: "test", to_email: to, subject: m.subject, ref_key: "test:" + Date.now() }); sent = 1; }
-    return Response.json({ ok, sent });
+    const testCount = await sentToday();
+    if (!hasDailyCapacity(testCount, DAILY_CAP)) {
+      return Response.json({ ok: false, sent: 0, note: "daily cap reached" });
+    }
+    const result = await deliverWithLog("test", to, m.subject, m.htmlContent, "test:" + crypto.randomUUID());
+    const ok = result === "sent";
+    return Response.json({ ok, sent: ok ? 1 : 0, status: result });
   }
 
   let dailySent = await sentToday();
@@ -119,8 +130,10 @@ Deno.serve(async (req) => {
         const ref = `instant:${it.id}:${p.id}`;
         const dl = it.apply_last ? `<p style="font-size:15px"><strong>⏰ Last date to apply: ${String(it.apply_last).slice(0, 10)}</strong></p>` : "";
         const m = gold(`🚨 ${title}`, `<h1 style="font-size:18px;color:#4A2C14">${title}</h1><p style="font-size:15px;line-height:1.55">Apexia's official-source engine just published this for one of YOUR target exams (${String(it.item_type ?? "Notification")}).${dl}</p><p><a href="${it.source_url ?? SITE + "/daily"}" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open official source →</a> &nbsp;<a href="${SITE}/daily" style="color:#92400E;font-weight:bold">Live Board</a></p>`);
-        if (await deliverWithLog("instant", p.alert_email, m.subject, m.htmlContent, ref)) { sent++; dailySent++; }
+        const result = await deliverWithLog("instant", p.alert_email, m.subject, m.htmlContent, ref);
+        if (result === "sent") sent++;
         else skipped++;
+        if (result === "sent" || result === "unknown") dailySent++;
       }
     }
     return Response.json({ ok: true, mode, sent, skipped });
@@ -144,8 +157,10 @@ Deno.serve(async (req) => {
          <h3 style="color:#92400E;margin-bottom:4px">🚨 Closing within 7 days</h3>${li(closing, "Nothing closing this week for published items — breathe easy.")}
          <h3 style="color:#92400E;margin-bottom:4px">✨ New in the last 24 hours</h3>${li(fresh, "No new official items since yesterday — your streak day! Use it for revision.")}
          <p><a href="${SITE}/daily" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open today's Live Board →</a></p>`);
-      if (await deliverWithLog("digest", p.alert_email, m.subject, m.htmlContent, ref)) { sent++; dailySent++; }
+      const result = await deliverWithLog("digest", p.alert_email, m.subject, m.htmlContent, ref);
+      if (result === "sent") sent++;
       else skipped++;
+      if (result === "sent" || result === "unknown") dailySent++;
     }
     return Response.json({ ok: true, mode, sent, skipped });
   }
