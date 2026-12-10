@@ -171,6 +171,13 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Candidate/runtime mismatch remains: production mail v4 still calls `mail_sent_today()`; branch mail candidate calls `reserve_mail_daily_slot`. Production push v3 lacks the branch candidate's rate-limit RPC and endpoint/key-matched unsubscribe. `push_sub_count()` needs explicit least-privilege disposition in candidate plan.
 - No grant or production change occurred. See the updated Session 469 report. The security review remains open.
 
+### Session 469 addendum C — current API logs and route classification
+
+- Current rolling 24-hour Supabase edge logs show 48 POST /rest/v1/rpc/mail_sent_today requests, all HTTP 200, with an sb_secret_ key prefix and Supabase Edge Runtime Deno client signature. This aligns with deployed mail-lifeline v4. No 24-hour log entries appeared for push_sub_count, jobs.search or the eight Jobs view paths.
+- Historical pg_stat_statements counters since 7-Nov contain one anon and one authenticated PostgREST-shaped call each for mail_sent_today and push_sub_count; exact call times/caller identities are absent, so those may be prior audit/test probes. Do not call them current public-user traffic.
+- Custom jobs schema API exposure remains UNVERIFIED; absence of a request in one 24-hour log window is not proof of non-exposure. Maintain the candidate mail client/Public revocation after compatibility validation, keep server access until mail v4 replacement, and explicitly disposition push_sub_count().
+- No production grant, function, policy, deployment or schedule changed. B2G-9.3 remains NOT SEALED.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

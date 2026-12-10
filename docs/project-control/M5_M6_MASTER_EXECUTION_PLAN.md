@@ -1,3 +1,12 @@
+## Session 469 addendum C — current API request logs (10 December 2026)
+
+- The current rolling 24-hour Supabase edge log query found 48 HTTP 200 POST requests to /rest/v1/rpc/mail_sent_today. All used an sb_secret_ key prefix and Deno Supabase Edge Runtime client signature, consistent with deployed mail v4 server use.
+- No edge-log requests appeared for push_sub_count, jobs.search or the eight Jobs view paths. Do not treat a 24h absence as proof that the custom jobs schema is not exposed.
+- Historical Postgres statement counters have one anon and one authenticated PostgREST-shaped statement each for mail_sent_today and push_sub_count since 7-Nov, but calls are undated and may be audit/test probes. Latest 24h data do not show client-key use of these RPC routes.
+- Keep mail v4 service access until replacement, retain candidate client/Public revocation subject to validation, and explicitly disposition push_sub_count(). No production change. 9.3 remains open.
+
+---
+
 ## Session 469 addendum B — API and dependency classification (10 December 2026)
 
 - Cumulative Postgres statement stats since 2026-11-07T07:53:33Z show PostgREST-generated calls to public.mail_sent_today() and public.push_sub_count() under anon and authenticated (one each); mail_sent_today() has 1,474 service_role calls, consistent with deployed v4. No caller identity or HTTP status was retained; this is not an attribution of live user traffic.

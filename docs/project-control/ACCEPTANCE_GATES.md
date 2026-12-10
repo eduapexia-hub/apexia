@@ -1,3 +1,14 @@
+## Session 469 addendum C — current 24-hour API-gateway logs (10 December 2026)
+
+| Finding | Current-window evidence | Disposition |
+|---|---|---|
+| F9.3-007 — API exposure | 48 POST /rest/v1/rpc/mail_sent_today requests returned HTTP 200 in the rolling 24-hour edge-log window. All used an `sb_secret_` key prefix and Deno Supabase Edge Runtime client signature. No logged calls appeared for push_sub_count, jobs.search or the eight Jobs views. | Observed mail RPC traffic is consistent with deployed server-side mail v4, not anon/auth traffic. Custom `jobs` schema exposure remains UNVERIFIED; absence from one 24h window is not proof of non-exposure. |
+| F9.3-011 — least privilege | The 48 calls require the live service path to remain intact until deployment changes; the candidate mail migration revokes client/Public execution while retaining server execution. Historical one-per-role anon/auth RPC statement counters have no timestamp and may be audit probes. | Preserve server compatibility; keep the candidate client revocation after validation. `push_sub_count()` still needs explicit object-by-object disposition. |
+
+No production grant or deployment was changed. B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+---
+
 # Acceptance authority — Session 469 call-site / PostgREST evidence delta (10 December 2026)
 
 | Finding | New evidence | Disposition |

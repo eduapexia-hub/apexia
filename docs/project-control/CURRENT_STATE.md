@@ -1,5 +1,20 @@
 # Authoritative current state — Session 469 (10 December 2026)
 
+## Session 469 addendum C — current 24-hour API-gateway logs
+
+## Addendum C — current 24-hour API-gateway log verification
+
+A read-only query of the Supabase unified `edge_logs` stream (default rolling 24-hour window at audit time) filtered the target RPCs and all eight Jobs view paths:
+- `POST /rest/v1/rpc/mail_sent_today`: 48 requests, all HTTP 200.
+- Every matching row used the `sb_secret_` API-key prefix class and `supabase-js/2.119.0; runtime=deno; runtime-version=supabase-edge-runtime-1.79.1` client signature. This is consistent with the deployed mail-lifeline v4 Edge Function using its server-held secret/service credential.
+- The same filtered query returned no edge-log rows for `push_sub_count`, `jobs.search` or any of the eight named Jobs views during this 24-hour window.
+
+This refines the earlier cumulative `pg_stat_statements` evidence. The one-per-role anon/auth PostgREST-shaped calls for `mail_sent_today()` and `push_sub_count()` are cumulative since 7-Nov and have no per-call timestamp; they may be prior audit/test probes. They are not evidence of anonymous or authenticated traffic in the latest 24-hour window. The 48 observed mail RPC calls are server-secret Edge Function traffic, not evidence of an anonymous call.
+
+**Disposition:** keep `mail_sent_today()` available to the deployed server runtime until that runtime is replaced and verified, but retain the candidate's planned client/Public revocation after clean-DB and runtime validation. `push_sub_count()` remains undispositioned and has no observed last-24h call; check any offline/operator dependency before removing client execution. No Jobs-view route appeared in the query, but absence from a 24-hour window does not establish that `jobs` is not in the exposed-schema configuration. Actual Jobs custom-schema API exposure remains UNVERIFIED. No grant, object, function or deployment was changed.
+
+
+
 ## Session 469 addendum — application call-sites and PostgREST invocation evidence
 
 PostgreSQL statement statistics reset at `2026-11-07T07:53:33.599935Z` (cumulative since reset; `track_functions=none`). PostgREST-generated scalar-RPC statements for `public.mail_sent_today()` and `public.push_sub_count()` are recorded under both `anon` and `authenticated` roles, one per role/function. This shows both public RPCs were invoked through PostgREST in the cumulative period; the counters retain neither external caller identity nor HTTP status/response. `mail_sent_today()` has 1,474 service_role calls, consistent with deployed mail v4.

@@ -1,3 +1,9 @@
+## Session 469 addendum C — API logs
+
+Current rolling 24-hour Supabase edge logs show 48 successful POST calls to `/rest/v1/rpc/mail_sent_today`, all with a secret-key prefix and Deno Edge Runtime client signature, consistent with deployed mail v4. No calls were logged for `push_sub_count`, `jobs.search` or the eight Jobs view paths in that window. Historical anon/auth statement counters are undated and may be audit probes. The custom Jobs schema's actual API exposure remains UNVERIFIED. See Session 469 report.
+
+---
+
 ## Session 469 addendum — PostgREST invocation evidence
 
 PostgreSQL cumulative statement statistics show PostgREST-generated anon/auth calls to both public aggregate RPCs `mail_sent_today()` and `push_sub_count()` (one per role each since the 7-Nov reset). The mail RPC has 1,474 service_role calls, consistent with deployed mail v4. `is_owner_admin()` remains a dependency of multiple RLS policies; profile-role and trigger helpers also have internal dependencies. The current Jobs search UI uses static `/jobs/search.json`; custom `jobs` schema HTTP exposure remains unverified. See the [Session 469 report](session-reports/SESSION-2026-12-10-469-senior-B2G9-3-full-production-catalog-delta.md). B2G-9.3 remains open.

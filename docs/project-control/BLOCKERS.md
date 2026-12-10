@@ -1,3 +1,13 @@
+## Session 469 addendum C — current 24-hour API-gateway check
+
+- Read-only Supabase `edge_logs` query over its default rolling 24-hour window found 48 `POST /rest/v1/rpc/mail_sent_today` requests, all HTTP 200, with an `sb_secret_` key prefix and Deno Supabase Edge Runtime `supabase-js/2.119.0` signature. This aligns with the still-deployed mail-lifeline v4 server path.
+- The same query found no log rows for `push_sub_count`, `jobs.search` or the eight Jobs view routes in this 24-hour window. Absence during this window does not prove those custom schemas/functions are not exposed.
+- Earlier cumulative statement stats since 7-Nov contain one anon and one authenticated PostgREST-shaped call for mail_sent_today and push_sub_count, but without per-call timestamps. They may be previous audit/test probes; do not treat them as current anonymous user activity.
+- Keep `mail_sent_today()` server access until mail v4 is replaced and verified. The candidate client/Public revocation remains appropriate to validate. Explicitly disposition `push_sub_count()` after checking offline/operator consumers.
+- No production grant, function, table, policy, deployment, cron, email or push change. F9.3-007/011 remain open; custom Jobs schema exposure remains UNVERIFIED.
+
+---
+
 ## Session 469 addendum B — call-site and PostgREST route evidence
 
 - **PostgREST aggregate RPC invocations observed:** since `pg_stat_statements` reset on 2026-11-07T07:53:33Z, both `public.mail_sent_today()` and `public.push_sub_count()` have PostgREST-generated scalar-RPC SQL entries under `anon` and `authenticated` (one per role for each function). This shows those public RPC paths were invoked in the cumulative period, but does not retain external caller identity or HTTP response status and may include prior audit/testing. Do not represent it as proof of ongoing end-user traffic.

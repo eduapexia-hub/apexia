@@ -3656,3 +3656,10 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Production mail v4/push v3 remain different from the PR source candidates: mail v4 calls mail_sent_today(); candidate branch uses reserve_mail_daily_slot. Push v3 lacks consume_push_rate_limit/unsubscribe; candidate uses the rate-limit RPC and endpoint/key-matched unsubscribe. push_sub_count() remains to be explicitly dispositioned.
 - No production grant or schema change, deployment, send, merge or close. B2G-9.3 NOT SEALED.
 
+## Senior Session 469 — current API log and route classification addendum (2026-12-10)
+
+- Current rolling 24-hour Supabase edge logs show 48 HTTP 200 POST requests to /rest/v1/rpc/mail_sent_today, all with an sb_secret_ key prefix and a Deno Supabase Edge Runtime client signature, consistent with deployed mail v4. No calls in the same log query for push_sub_count, jobs.search or any of the eight Jobs views.
+- Earlier cumulative pg_stat_statements contains one anon and one authenticated PostgREST-shaped statement each for mail_sent_today and push_sub_count, but no per-call timestamps/caller identity. These may be previous audit/testing, not current user traffic.
+- Custom jobs schema API exposure remains UNVERIFIED; lack of logs in one rolling 24h interval is not proof of non-exposure. Candidate mail revocation of client/Public remains appropriate after clean validation; retain server access until v4 replacement. push_sub_count() requires an explicit least-privilege decision.
+- No production grant, deployment or object change. B2G-9.3 NOT SEALED.
+
