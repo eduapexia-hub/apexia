@@ -1,3 +1,30 @@
+# Acceptance authority and 9.3 scope freeze — Session 464
+
+## Gate governance (effective immediately)
+
+Close gates only against frozen package criteria and exact evidence. Classify findings as mandatory exit blocker, in-scope defect, cross-package safety prerequisite, bounded risk, deferred/owner decision, or closed/qualified. An old P0/P1 label alone does not establish active-gate relevance. Full re-audits require a changed source/data/contract, failed invariant, new primary-source contradiction, changed consumer/security boundary, or final M5 matrix gap. See root `ApexJobMasterGPT.md` §§3–9 and `M5_M6_MASTER_EXECUTION_PLAN.md`.
+
+## B2G-9.3 consolidated disposition
+
+| Finding | Evidence-backed state | 9.3 treatment |
+|---|---|---|
+| F9.3-001 IP location | IPAPI city/region fetch/write removed from current source; Admin Students historical location selection/display/CSV removed; historical DB values and deployed/alternate paths not fully verified | Source remediation; targeted check and historical-data limitation. No destructive deletion. |
+| F9.3-002 Admin PIN | Copy says browser-local convenience PIN; plaintext localStorage remains; not an auth boundary | Verify no privileged action trusts it. Keep server role checks independent; no redesign absent demonstrated defect. |
+| F9.3-003 push lifecycle | Current-browser unsubscribe/re-register source exists; account linkage, retention and deployed lifecycle unverified | Separate browser removal from account-wide deletion. No guessed retention or auto-pruning. |
+| F9.3-004 data rights | Unsupported sync/export/delete copy corrected; owner and associates confirmed inbox monitoring; mailbox test, case controls, escalation, response target and fulfilment remain unverified | Keep disclosure truthful; do not ask owner to reconfirm monitoring coverage. |
+| F9.3-005 push claims | Copy separates subscription from disabled delivery | Targeted runtime check; no broad 9.2 reopen. |
+| F9.3-006/007 responsive/a11y and deployed security | Manual browser/device/AT/no-JS and deployed Auth/RLS/function checks remain NOT RUN / UNVERIFIED | Explicit 9.3 QA gates; execute safely or carry precise qualification. |
+| F9.3-008 mail lifecycle | Branch source updated to pending/sent/failed/retry; fake-client/SDK builder suites passed. Production v4 remained old in last read-only inspection | Source pass is not deployed pass. Deployment separate and approval-gated. |
+| F9.3-009 cross-day quota | Confirmed defect: prior-day failed retry preserves old `created_at`, so later current-day count omits it; concurrent reservation race also remains | Fix before accepting the mail-send capability if it is in frozen 9.3 scope; otherwise track as separate mail-service blocker. Test cross-day retry, a second same-day call and concurrency. Never repurpose `created_at`. |
+| F9.3-010 migration registry | Production migration listing empty; `supabase_migrations.schema_migrations` absent in read-only inspection | Safety prerequisite before production DDL; not automatically an app or 9.3 blocker when no DDL is in scope. |
+| F9.3-011 table ACL | anon/auth have broad privileges incl. TRUNCATE/REFERENCES; RLS on/no policies; no direct PostgREST/HTTP TRUNCATE path demonstrated | Bounded threat-path/RPC analysis; not a proven remote exploit. Reassess old P1 label from reachability/impact. |
+
+**Other mail operational risks:** non-atomic global cap, stale pending recovery, provider-accepted/finalization-failed reconciliation, historical sent rows and provider-log retention. These block safely enabling production sends as applicable; they do not justify repeating 9.0–9.2 audits.
+
+**Overall 9.3:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. The matrix is classification, not acceptance. Complete targeted tests and real manual/device checks, independent review and owner acceptance. 9.4 owns broad integration/regression; 9.5 owns independent review/defect closure; 9.6 owns B2G disposition.
+
+---
+
 ## Session 462 Supabase JS and production security update
 
 | Gate | Status | Evidence / next action |
