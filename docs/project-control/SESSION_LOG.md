@@ -3472,3 +3472,11 @@ Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.co
 - Removed historical `signup_city` / `signup_region` from Admin Students profile selection, search, display and CSV. Optional user-selected district remains. UI explicitly says this does not delete previously stored values.
 - Added four guard assertions and updated guard output label to 61. Package command remains registered. Fetched-source meta-check 8/8 PASS; repository Node guard, TS/build/tests/Actions and browser/admin export runtime NOT RUN.
 - No historical DB rows/columns, live provider, SQL/schema/RLS/Auth, production, deployment or mailbox touched. Admin CSV remains a subset export, not full account export. B2G-9.3 remains open/not accepted/not sealed.
+
+
+## Senior Session 460 — 2026-12-10
+
+- Corrected mail-lifeline instant/digest lifecycle on PR #30 branch: pending-before-send, sent/failed finalization, failed-only conditional retry claim and per-invocation daily-cap boundary accounting.
+- Added lifecycle helper and Deno tests; registered `test:b2g93-mail-lifecycle`. Application candidate: `26b0d9d6cc267240a71e39693b1235f36688704a`; session report and index subsequently committed.
+- Exact-head Actions returned zero runs; Deno/Node/TS/build/regression and deployed mail delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical state, retention and data-rights remain open. No production/DB/ACL/RLS/deployment changes.
+- Report: `session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
