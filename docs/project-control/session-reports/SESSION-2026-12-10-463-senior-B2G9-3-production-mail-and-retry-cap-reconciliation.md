@@ -79,3 +79,14 @@ This session made no application-source change. It updates the project-control r
 
 **Ending audited HEAD:** 7e21aa8f0d0a158e3362b6c34c8252f67544c8b5 (documentation commit follows).
 **Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+## Session 463 addendum — production migration-history reconciliation
+
+Further read-only reconciliation after the main audit confirmed:
+
+- The production database has no supabase_migrations schema and no supabase_migrations.schema_migrations table; to_regclass returned NULL and Supabase list_migrations returned an empty array.
+- The current repository tree contains 13 SQL files under supabase/migrations.
+- The 2026-11-28 B2F schema-only reconstruction explicitly says it is a current schema snapshot, NOT a reconstructed historical migration chain. Its mail_log definition uses status default 'sent', RLS is enabled, and it grants all table privileges to anon/authenticated/service_role. Matching the live catalog does not prove it was applied.
+- The 2026-11-28 B2F security remediation explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log grants, creates an owner-only policy and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. It must not be replayed against production.
+
+**New P1 F9.3-010:** no authoritative production migration ledger exists to establish which repository SQL files were applied. The next safe step is to build a live schema/ACL/function baseline and reconcile each migration's target and intent before any production DDL. No migration or production change occurred.

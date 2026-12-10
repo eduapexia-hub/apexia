@@ -2816,3 +2816,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Read-only Supabase project metadata: apexia Project / grpljrehqhauydoxvgwx ACTIVE_HEALTHY; mail-lifeline ACTIVE v4 with old deployed source; production migration list empty; validation project inactive.
 - Read-only SQL catalog snapshot: mail_log RLS enabled, no policies, unique ref_key, kind check, status default sent/no status check, only created_at timestamp; anon/auth have all seven listed table privileges; mail_sent_today SECURITY DEFINER/search_path public and EXECUTE true for anon/auth/service_role.
 - New source finding F9.3-009: failed retry preserves old created_at while daily count filters by current-day created_at, so later same-day invocations omit a prior-day retry accepted today. Global quota remains non-atomic. No production rows/secrets queried and no mutation.
+
+## Session 463 addendum — migration-history and staging-only security evidence
+
+- Read-only catalog query: to_regclass('supabase_migrations.schema_migrations') returned NULL; supabase_migrations schema does not exist; information_schema contained no migration tables. Supabase list_migrations returned an empty array.
+- Repository recursive tree at source/test candidate 7e21aa8... contains 13 SQL files under supabase/migrations.
+- 2026-11-28 B2F schema-only reconstruction header states it is a current schema snapshot, NOT a reconstructed historical migration chain. Its mail_log definition has status default 'sent'; it enables RLS and grants all table privileges to anon/authenticated/service_role.
+- 2026-11-28 B2F staging security remediation header explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log privileges, grants narrow owner-only status/created_at read, creates an owner-only policy and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. Do not replay it to production.
+- New P1 F9.3-010: absent production migration registry prevents determining which repository migrations, if any, were applied. Build an authoritative live schema/ACL/function baseline before any production DDL.

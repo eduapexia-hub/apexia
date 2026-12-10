@@ -2960,3 +2960,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Current exact-head run 48504464082 at 7e21aa8... completed SUCCESS: both mail-lifecycle and web-regression jobs passed, including TypeScript, production build and B2G-8.3–8.6 regressions. Earlier run 48502085319 also passed at an older candidate.
 - Production read-only snapshot: mail_log RLS enabled/no policies; anon/auth broad table grants; status default sent/no status check; only created_at; mail_sent_today SECURITY DEFINER EXECUTE true for anon/auth/service_role; migration list empty; deployed mail-lifeline v4 remains old. No production mutation.
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No schema/RPC/ACL/deployment change until migration history, project-specific design, isolated validation and explicit approval.
+
+## B2G-9.3 — Session 463 migration-history reconciliation blocker
+
+- **F9.3-010 — P1 / OPEN:** the active production project has no supabase_migrations schema or schema_migrations table (to_regclass returns NULL; the schema itself is absent), and list_migrations returns an empty array. The repository contains 13 SQL migration files, but no production migration ledger exists to establish which, if any, were applied.
+- The repository's 2026-11-28 schema-only reconstruction explicitly says it is a current schema snapshot, NOT a reconstructed historical migration chain. It creates mail_log with status default sent, enables RLS, and grants all table privileges to anon/authenticated/service_role; this resembles the live catalog but does not prove the file was applied to production.
+- The 2026-11-28 B2F staging security remediation explicitly says apply only to isolated validation and NOT approved for production. It revokes anon/auth mail_log grants, grants a narrow owner-only read policy, and changes mail_sent_today to SECURITY INVOKER/revokes anon execute. Do not apply or replay it against production.
+- **Required correction:** produce an authoritative live schema/ACL/function baseline, map each repository migration's intent and target, then create a reviewed production migration plan from that baseline. Do not invent migration history or replay reconstruction/staging files.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No migration, schema, grant, policy, RPC or deployment change was made.

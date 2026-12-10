@@ -105,3 +105,14 @@ Do not change created_at to mean last attempt. Preserve original creation time a
 
 Session 463 found this issue through source review plus read-only production catalog inspection. No schema/RPC/production change is authorized by this finding; migration design, isolated validation and explicit approval remain prerequisites.
 
+
+## 10. Session 463 — production migration registry absent (new P1 blocker)
+
+Read-only inspection found that the production database has no supabase_migrations schema and no supabase_migrations.schema_migrations table; Supabase list_migrations returns an empty array. The repository currently contains 13 SQL files under supabase/migrations, but there is no production migration ledger to establish which files, if any, were applied.
+
+Two repository files require especially careful handling:
+
+- 20261128183255_b2f_schema_only_reconstruction_20261128.sql labels itself a current schema snapshot and explicitly says it is NOT a reconstructed historical migration chain. Its mail_log definition uses status default 'sent', enables RLS and grants all table privileges to anon/authenticated/service_role. Similarity to the live catalog does not prove this file was applied.
+- 20261128184501_b2f_staging_security_remediation_20261128.sql explicitly says isolated validation only and NOT approved for production. It revokes anon/auth mail_log privileges, creates an owner-only read policy, and changes mail_sent_today to SECURITY INVOKER/revokes anon execution. Do not replay this staging migration in production.
+
+F9.3-010 remains OPEN / P1. Before any production DDL, capture an authoritative live schema/ACL/function baseline, map each repository migration to its intended target and disposition, and prepare a project-specific reviewed migration sequence with rollback and validation evidence. Do not invent migration history or apply the schema-only reconstruction/staging security files. No migration was applied in Session 463.

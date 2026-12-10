@@ -3161,3 +3161,12 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Retention / provider logs / data rights / export-delete | OPEN | Owner-approved purpose/period, full data map, tested operational workflow and deletion propagation required. |
 | Browser/device/accessibility/mailbox/provider end-to-end | NOT RUN / UNVERIFIED | Controlled validation and manual evidence remain outstanding. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | No seal recommendation until all required gates are evidenced or owner-approved qualifications recorded. |
+
+## Session 463 — production migration history and cross-day quota blockers
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Production migration registry | BLOCKED / NO REGISTRY | Read-only SQL: supabase_migrations schema absent and schema_migrations table absent; list_migrations empty. Create an authoritative live baseline; do not infer migration application from repository files. |
+| Repository migration intent reconciliation | OPEN / P1 | 13 SQL files exist. 2026-11-28 schema-only reconstruction states it is not a historical chain; B2F security remediation is explicitly validation-only/not approved for production. |
+| Cross-day failed-retry daily-cap accounting (F9.3-009) | OPEN / P1 | Prior-day created_at persists through retry; subsequent current-day quota count omits the accepted retry. |
+| Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | No production DDL or security changes until baseline, project-specific review, isolated validation and explicit approval. |

@@ -880,3 +880,7 @@ B2G-8.5 Actions run [48155821333](https://github.com/eduapexia-hub/apexia/action
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Instant/digest mail-lifeline now logs pending before provider send, finalizes sent/failed, and conditionally retries only failed rows. Added lifecycle helper/tests and npm test command; candidate source SHA 26b0d9d.
 - Deno test command, Node/TS/build, Actions and deployed email delivery NOT RUN. Cross-invocation cap reservation, stale pending recovery, historical sent-row reconciliation, retention and data-rights remain open. No production/DB/ACL/RLS/deployment changes.
 - Report: `session-reports/SESSION-2026-12-10-460-senior-B2G9-3-mail-lifeline-delivery-state-correction.md`.
+
+## Session 463 addendum — migration-history blocker
+
+The active production database has no supabase_migrations schema or schema_migrations table; list_migrations is empty. The repository contains 13 SQL files, but the B2F schema-only reconstruction is expressly not a historical migration chain and the B2F security remediation is explicitly validation-only/not approved for production. New P1 F9.3-010: establish an authoritative live schema/ACL/function baseline before any production DDL. No migration was applied.
