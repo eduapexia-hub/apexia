@@ -1,3 +1,16 @@
+# Senior Session 469 — function dependency refinement (11 December 2026)
+
+- Expanded F9.3-011 review beyond the Jobs views/RPC after reading the full Supabase Security Advisor function findings.
+- Read-only catalog inspection covered all seven anon-executable SECURITY DEFINER functions and Jobs trigger function dependencies.
+- Confirmed is_owner_admin() is used by multiple RLS policies across public tables and Storage; apexia_current_profile_role() is used by the profiles own-update WITH CHECK policy. Do not blanket-revoke these helpers.
+- Confirmed handle_new_user() trigger on auth.users and prevent_profile_role_escalation() trigger on public.profiles; preserve triggers and test before restricting direct execute.
+- mail_sent_today() and push_sub_count() return aggregate counts and had no catalog policy/trigger dependencies found; UI/worker consumer inventory is still required.
+- jobs.bump_live_version() is attached to jobs.job_notices trigger; mutable search_path/default execute needs separate trigger-preserving cleanup design.
+- Updated JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md, CURRENT_STATE, ACCEPTANCE_GATES and EVIDENCE_INDEX. No production ACL, policy, function, trigger or data changes.
+- F9.3-011 remains OPEN; the new dependency matrix prevents unsafe blanket revocation. External consumers and migration baseline remain unresolved.
+
+---
+
 # Senior Session 469 — B2G-9.3 Jobs Data API least-privilege design (11 December 2026)
 
 - Read Library master protocol v84173 and current project-control records; re-fetched PR #30/#31/#32. PR #32 OPEN/DRAFT/UNMERGED at starting head 83859da0965493a20e924cbc4a11af2e7669e268.

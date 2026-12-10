@@ -1,3 +1,12 @@
+# Session 469 — SECURITY DEFINER dependency refinement
+
+- **Do not blanket-revoke all seven anon-executable SECURITY DEFINER functions.** is_owner_admin() is referenced by multiple RLS policies including Storage objects; apexia_current_profile_role() is referenced by the profiles own-update policy. Revoking execute without replacing/testing those policy dependencies can break access control.
+- handle_new_user() and prevent_profile_role_escalation() are trigger-only; preserve their triggers while reviewing direct execute. jobs.bump_live_version() is a trigger function on jobs.job_notices and has mutable search_path.
+- mail_sent_today() and push_sub_count() are aggregate count functions with no catalog policy/trigger dependencies found; inspect UI/worker consumers before restricting.
+- F9.3-011 remains OPEN pending consumer inventory, baseline, owner-approved least-privilege implementation and tests.
+
+---
+
 # Session 469 blocker delta — Jobs Data API
 
 - **F9.3-007:** Security Advisor explicitly identifies jobs.search(q text) as anon-callable through /rest/v1/rpc/search; eight Jobs views remain SECURITY DEFINER findings. Advisor route mapping is not a captured anonymous HTTP request. External consumers unknown. Gate PARTIAL/OPEN.

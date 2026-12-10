@@ -26,6 +26,10 @@ Created docs/project-control/JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md. Recommenda
 
 Do not blindly set security_invoker=true: caller privileges and underlying RLS then apply, while current anon/auth roles lack SELECT on most underlying tables. Broad grants just to make invoker views work could expose base tables. Any future API requires a separate explicit field/publication contract, least-privilege column grants/RLS and direct-table protections.
 
+## Broader SECURITY DEFINER dependency review
+
+Advisor reports seven anon-executable SECURITY DEFINER functions. Catalog dependencies identify two RLS helper functions that must not be blanket-revoked: is_owner_admin() is referenced by multiple public-table and Storage policies; apexia_current_profile_role() is referenced by the profiles own-update policy. handle_new_user() and prevent_profile_role_escalation() are trigger-only; mail_sent_today() and push_sub_count() return aggregate counts with no policy/trigger dependencies found; jobs.bump_live_version() is a trigger on jobs.job_notices. No function ACL, trigger or policy was changed. See JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md for the detailed matrix.
+
 ## Gate disposition
 
 - F9.3-007: PARTIAL / OPEN — advisor confirms RPC route mapping; actual anonymous HTTP request, external consumer inventory and hostile-path tests remain.
