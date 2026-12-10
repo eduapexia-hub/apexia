@@ -1,3 +1,11 @@
+## Session 459 ACL provenance clarification
+
+- `supabase/migrations/20261128184501_b2f_staging_security_remediation_20261128.sql` explicitly labels itself isolated validation-project-only and not approved for production. Its mail_log revokes/owner-only policy and SECURITY INVOKER RPC are not the production baseline.
+- Live production `mail_sent_today()` exact catalog definition: SECURITY DEFINER, owner postgres, search_path public, public EXECUTE; returns count of rows with status='sent' since current day. Aggregate only; no recipient rows queried.
+- Live `mail_log`: RLS enabled/no policies and broad anon/auth table grants. No direct row access/exposure claim. Do not apply staging-only ACL migration to production.
+
+---
+
 ## Senior Session 459 — live mail-log ACL and delivery lifecycle
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-10-459-senior-B2G9-3-live-mail-log-ACL-and-delivery-lifecycle-reconciliation.md`.
