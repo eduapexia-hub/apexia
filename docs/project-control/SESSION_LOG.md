@@ -3410,3 +3410,13 @@ Traced rate-limit RPC to R-018 migration; migration is explicitly validation-pro
 ## Senior Session 451 — 2026-12-10
 
 Owner confirmed associates regularly monitor owner-supplied `edu.apexia@gmail.com` in owner's absence. Record primary owner monitor plus collective unnamed backup coverage. Mailbox test, response targets/escalation and secure data-rights SOP remain open. Expanded exact-branch push path/source inventory; no other tracked push/cleanup/cron path names found in bounded recursive tree, not deployed/external absence proof. Deno tests inspected, not run. Current-browser unsubscribe only; no retention/deletion. Session 451 report and proposal addendum committed. No policy, production, DB/schema/RLS/Auth/Edge Function/data change, tests, Actions or build. B2G-9.3 remains open.
+
+
+## Senior Session 454 — B2G-9.3 extended data lifecycle map and closure ledger (2026-12-10)
+
+- Reconciled PR #30 metadata and current candidate source; branch `senior/b2g92-truthfulness-audit-2026-12-10`, OPEN/DRAFT/UNMERGED. PR conversation reports Cloudflare preview deployment for `712ab61`; provider preview only, not privacy/data-rights, DB, accessibility or production acceptance.
+- Extended source-observed data lifecycle map: browser-local profile/follows/study-day/test/mistake/lesson keys and legacy stores; magic-link Auth, limited Supabase profile upsert and schema-only progress tables; IP-location minimization with historical/deployed records unverified; push endpoint/key/targets/timestamps, push_log and validation-only rate-limit state; provider/hosting logs/backups and browser/device storage gaps.
+- Created `docs/b2g/B2G-9.3_EXTENDED_DATA_LIFECYCLE_MAP_AND_CLOSURE_LEDGER_SESSION454_2026-12-10.md` with lifecycle matrix, owner decisions and acceptance checklist. No retention period inferred; no data deletion or production action.
+- Created report `docs/project-control/session-reports/SESSION-2026-12-10-454-senior-B2G9-3-extended-data-lifecycle-map-and-closure-ledger.md`.
+- Source/GitHub inspection only; no local checkout, Node guard, TS/build/tests/CI, browser/device/a11y, deployed DB/RLS/function/Auth, mailbox or export/delete tests. No SQL/schema/RLS/Auth/Edge Function/secrets/production/deployment/mailbox/merge/PR-close change.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; PR #30 OPEN/DRAFT/UNMERGED. B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
