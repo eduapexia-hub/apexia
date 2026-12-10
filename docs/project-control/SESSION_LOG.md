@@ -1,3 +1,11 @@
+## Senior Session 459 clarification — staging-only ACL artifact (2026-12-10)
+
+- Reviewed B2F staging security remediation migration header and relevant statements. It explicitly applies only to isolated validation project and is not approved for production.
+- Corrected interpretation: live production ACL is not deemed migration drift from that staging-only candidate. Live mail_log RLS/no-policy + broad grants and public SECURITY DEFINER aggregate RPC remain a scoped hardening review, not confirmed recipient-row exposure.
+- No production hardening or migration applied.
+
+---
+
 ## Senior Session 459 — B2G-9.3 live mail-log ACL and delivery lifecycle (2026-12-10)
 
 - Recovered ApexJobMasterGPT.md v2.0, PR #30 exact branch/head, project controls and Sessions 455–458.
