@@ -1,3 +1,9 @@
+## Senior Session 461 — B2G-9.3 mail-cap fail-closed correction and focused CI (2026-12-10)
+
+**B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Session 461 found that Session 460's RPC-error handling still converted a successful but malformed/null `mail_sent_today()` payload to zero, which could fail open. Added strict non-negative safe-integer parsing; invalid values throw before sends. Expanded Deno unit cases and added a read-only Deno 2 PR workflow limited to lifecycle tests. Source commits: `72b07d7`, `71ee59d`, `44304c8`; workflow commit `c165053`. Exact SHA `44304c8` has zero pull_request/push workflow runs and no status records; workflow commit run pending verification. Deno/Node/TS/build/regression, browser/device/a11y, live ACL/RLS, deployed function/provider/mailbox, retention and export/delete remain NOT RUN / UNVERIFIED. No production/DB/secrets/data/merge action. See Session 461 report. PR #30 OPEN/DRAFT/UNMERGED; B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
 ## Session 459 clarification — staging-only ACL remediation boundary
 
 The B2F staging security remediation migration explicitly says “Apply only to the isolated validation project; not approved for production.” Its restrictive mail_log grants/owner-only policy and SECURITY INVOKER aggregate RPC are not a production-approved baseline. Do not characterize live production as having failed to apply that staging migration. Live production remains RLS enabled/no policies, broad anon/auth table grants, and SECURITY DEFINER `mail_sent_today()` with public EXECUTE returning only an aggregate count. No recipient-row exposure is proven. Any production hardening requires separate review and approval; do not apply the staging migration.
