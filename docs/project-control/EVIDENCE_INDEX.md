@@ -1,3 +1,13 @@
+## Senior Session 461 — B2G-9.3 mail-cap fail-closed correction and focused CI
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-10-461-senior-B2G9-3-fail-closed-mail-cap-and-focused-ci.md`.
+- Commits: helper `72b07d7c17c2c2d92ec7193ccde43894938e908e`; tests `71ee59df26c839c179bf293615318db97ce5bf07`; mail-lifeline integration `44304c84e9cdb05e5eeeba5bd8d57471b7c95d01`; Deno workflow `c16505313484996e34d3709b0dff92651add4ef7`.
+- `parseSentCount` rejects null/string/negative/fraction/NaN/unsafe integer. Focused Deno tests cover invalid values. Workflow is read-only and runs only Deno lifecycle tests.
+- Exact SHA `44304c8`: pull_request/push runs zero; commit status empty. Workflow commit run not yet verified. No Deno/Node/TS/build/regression/runtime/deployed/mailbox/provider/retention/export-delete evidence.
+- No DB/schema/RLS/ACL/secrets/data/production/deployment/merge changes. Cross-invocation cap, stale pending recovery, provider finalization reconciliation and retention/data-rights remain open.
+
+---
+
 ## Session 459 ACL provenance clarification
 
 - `supabase/migrations/20261128184501_b2f_staging_security_remediation_20261128.sql` explicitly labels itself isolated validation-project-only and not approved for production. Its mail_log revokes/owner-only policy and SECURITY INVOKER RPC are not the production baseline.
