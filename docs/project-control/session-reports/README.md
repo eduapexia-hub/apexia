@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 477)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 477 — Frozen F9.3 finding matrix and mail-content safety integration](SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md) | Senior / `B2G9-3-FINDING-MATRIX-MAIL-SAFETY-477` | Consolidates F9.3-001…011, reapplies mail content safeguards onto current PR #32 without rewriting PR #33, and records exact candidate Actions PASS plus remaining deployed/manual/owner/schema blockers. No production changes. |
+
 ## New report — 12 December 2026 (Session 476)
 
 | Report | Agent / task | Summary |
