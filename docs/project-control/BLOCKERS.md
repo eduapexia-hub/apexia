@@ -1,4 +1,12 @@
-# Session 479 — current B2G-9.3 release blockers and 9.4 progression (12 December 2026)
+## Session 480 — 9.4 complete; next is 9.5 independent review
+
+B2G-9.3 is owner-accepted/sealed with qualifications for development progression under D-B2G-036. B2G-9.4 exact-SHA integrated CI completed SUCCESS at `0e2e94ed49c92b41ae6fcd3894a05116edacc236` (Actions 48974218163, six of six jobs). No further 9.3 loop/re-audit is justified absent a demonstrable regression or changed invariant.
+
+**Next work:** B2G-9.5 genuine independent review, then B2G-9.6 product disposition and R10/M5 cross-package acceptance. The same implementation session cannot self-certify as independent reviewer.
+
+**Release blockers remain, but do not reverse the development seal:** F9.3-010 blocks production DDL/SQL/migration/ACL/RPC until the authoritative production schema-only baseline and provenance are produced. Production mail v4/push v3, Jobs API hostile-path and owner contract, complete least-privilege/default-ACL, retention/data-rights and deployed/provider checks remain release gates. Owner-approved manual/device/accessibility checks are deferred to the final M5 audit and remain NOT RUN/UNVERIFIED. M5 remains NOT ACCEPTED; M6 not eligible. No production changes.
+
+# Session 480 — current progression and remaining release blockers (12 December 2026)
 
 - **F9.3-010 — HARD BLOCKER for production DDL/ACL/RPC changes.** Production migration list is empty and no authoritative migration history exists. The current execution runtime still has no local repo checkout, Supabase CLI, psql, pg_dump, PostgreSQL server or Docker/Podman. Session 478 executed the candidate SQL on a clean synthetic PostgreSQL 17 fixture, but that does not establish the production schema baseline or migration provenance. Obtain an authorised CLI-enabled environment and create/reconcile a fresh read-only production schema-only baseline before any production DDL.
 - **F9.3-011 — OPEN.** Session 478's synthetic PostgreSQL 17 contract confirms the narrow candidate mail/push registry revokes and service-role-only RPC boundaries in the fixture. The 104 non-owner MAINTAIN tuples, broad postgres-owned defaults for future public objects, complete Jobs API ACL/exposure and owner API architecture decision remain unresolved. No production grants/default ACLs changed.

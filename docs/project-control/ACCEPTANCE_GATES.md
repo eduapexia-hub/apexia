@@ -1,4 +1,30 @@
-# Acceptance authority — Session 479 owner-approved qualified seal (12 December 2026)
+## Session 480 — B2G-9.4 completion evidence
+
+B2G-9.3 remains **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 is **COMPLETED — exact-candidate integrated CI PASS** at `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs passed.
+
+| Integrated scope | Result |
+|---|---:|
+| TypeScript + production export build | PASS |
+| B2G-1 snapshot/source checks | PASS — 10 artifact hashes match; 24 checks, 6 warnings, 0 failures |
+| B2G-1 / B2G-9.1 cycle/legacy validators | PASS |
+| B2G-2 component/layout/domain/accessibility tests | 12 / 6 / 8 / 9 passed |
+| M2B role compatibility | PASS |
+| M3 Life Engine | 189 passed |
+| M4 feeds/vacancy | 31 passed |
+| M4 route reconciliation | 688 expected / 688 generated / 688 in sitemap |
+| B2G-7.3 network-disabled synthetic compatibility | 74 passed; no network routes; five CSV projections byte-identical |
+| M5 Python offline/readers suite | 287 passed |
+| Mail lifecycle/content | 32 passed |
+| Push validation | 4 passed |
+| PostgreSQL 17 candidate SQL/concurrency fixture | PASS (synthetic fixture only) |
+| B2G-8.3 / 8.4 network / 8.4 editors / 8.5 / 8.6 | 6 / 28 / 16 / 10 / 2 passed |
+| Anonymous Jobs API probe | PASS — nine row-free HTTP 200; restricted negative control HTTP 401 |
+
+This is exact-candidate automated integration, not production-readiness acceptance. Manual/device/accessibility, deployed mail/push, operational data-rights, production schema baseline, hostile-path Jobs API and full least-privilege reviews remain release/final-audit gates. Independent review is 9.5 and must be genuinely separate. M5 remains NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 deferred; M6 not eligible.
+
+---
+
+# Acceptance authority — Session 480 exact-head 9.4 completion (12 December 2026)
 
 ## Session 479 — D-B2G-036 owner-approved qualified seal
 

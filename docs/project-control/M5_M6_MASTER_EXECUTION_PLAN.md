@@ -1,3 +1,15 @@
+## Session 480 — B2G-9.4 exact-SHA integrated regression completed (12 December 2026)
+
+Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed GitHub Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163), all 6 jobs: web/build/cross-package regression; mail/push Edge Function tests; synthetic PostgreSQL 17 candidate contract; B2G-7.3 network-disabled suite; M5 Python readers; row-free Jobs API probe. B2G-7.3 74/74; M5 Python 287; mail 32; push 4; M3 189; M4 31; B2G-2 12/6/8/9; B2G-8.3–8.6 6/28/16/10/2; route/sitemap 688/688/688.
+
+Two stale pre-9.1 assumptions were fixed in tests only: B2G-7.3 now verifies exact pre-9.1 legacy relation arrays plus approved 27 cycle/27 cycle-role/2 alias additions; B2G-2 verifies exam-family role wording remains distinct from cycle-specific role evidence. No canonical inputs or product runtime changed.
+
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036. Manual/deployed/operational/security qualifications are preserved for final audit/release readiness; F9.3-010 blocks production DDL only. Next is 9.5 real independent review, 9.6 product disposition and R10/M5 acceptance. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+The integrated workflow is the existing `.github/workflows/b2g93-mail-lifecycle.yml` (branch display name “B2G-9.4 integrated M5 regression”) to preserve the repository's active PR trigger. The temporary separate B2G-9.4 workflow file was removed.
+
+---
+
 ## Session 479 — D-B2G-036 qualified 9.3 seal and 9.4 release
 
 B2G-9.3 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 exact-SHA integrated regression is **START AUTHORIZED**. This supersedes the earlier blanket instruction that no 9.4 work could begin until every manual/deployed/production gate had closed.

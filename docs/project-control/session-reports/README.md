@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 480)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 480 — B2G-9.4 exact-SHA integrated regression completed](SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md) | Senior / `B2G9-4-INTEGRATED-REGRESSION-479` | Exact PR #32 candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed all six integrated jobs. Includes stale pre-9.1 test corrections, M5 Python 287, B2G-7.3 74, mail/push, PostgreSQL17, build and cross-package regressions. No production changes. |
+
 ## New report — 12 December 2026 (Session 479)
 
 | Report | Owner / work ID | Summary |

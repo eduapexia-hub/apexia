@@ -60,7 +60,7 @@ No untested or deployed state is being represented as complete. These gates must
 
 ## 5. B2G-9.4 start
 
-Added workflow .github/workflows/b2g94-integrated-regression.yml (blob 06ae5b10d41cb019aceafe88ef727dc3194ae68d), a read-only, exact-SHA workflow for the current PR #32 branch. It covers:
+An initial standalone workflow file was created then removed because GitHub did not activate its PR trigger from the base workflow catalogue. The 9.4 jobs were integrated into the existing active `.github/workflows/b2g93-mail-lifecycle.yml`, whose display name on this branch is `B2G-9.4 integrated M5 regression`. It covers:
 
 - Node 22 TypeScript, production build/export, bundle and route checks.
 - B2G-1 snapshot/source bundle; B2G-2 tokens/components/layout/domain/accessibility.
@@ -87,7 +87,7 @@ The workflow uses only repository checkout, existing dependencies and an ephemer
 ## 7. Current state and next stop
 
 - B2G-9.3: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY.
-- B2G-9.4: START AUTHORIZED / IN PROGRESS; exact-SHA integrated workflow now added. Await its exact-candidate result before calling 9.4 complete.
+- B2G-9.4: completed in Session 480; exact tested SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, all six integrated jobs passed. See Session 480 report.
 - B2G-9.5: planned independent review; not started.
 - B2G-9.6: planned product-track disposition; not started.
 - M5: NOT ACCEPTED; B2G-8.3 remains separately OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
@@ -95,4 +95,4 @@ The workflow uses only repository checkout, existing dependencies and an ephemer
 
 No production migration, ACL/RLS/API/Auth write, deployment, Cron/schedule change, provider request, email/push send, deletion, secret change, billing, PR merge/close, branch rebase/retarget or force-push was performed.
 
-**Next action:** run the newly added B2G-9.4 exact-SHA integrated regression on PR #32 and address only concrete failures.
+**Next action (superseded by Session 480):** exact-SHA 9.4 regression subsequently completed successfully; proceed to 9.5 independent review.

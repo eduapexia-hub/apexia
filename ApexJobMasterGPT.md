@@ -151,6 +151,15 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
 
+### Session 480 continuation checkpoint — 12 December 2026
+
+- D-B2G-036 remains the owner decision: B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY. Manual/owner checks are deferred to final M5 audit and remain NOT RUN/UNVERIFIED.
+- B2G-9.4 **COMPLETED** on exact source/workflow SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs passed.
+- Counts: B2G-7.3 74/74; M5 Python 287; mail/content 32/32; push validation 4/4; M3 189/189; M4 31/31; B2G-2 core/layout/domain/a11y 12/6/8/9; B2G-8 regressions 6/28/16/10/2; route reconciliation 688/688/688. B2G-1 validator 24 checks, 6 warnings, 0 failures.
+- Two pre-9.1 stale tests were corrected: B2G-7.3 now deep-compares legacy relation arrays with pre-9.1 fixture and asserts additive cycle layer; B2G-2 preserves family-level semantics while separately testing the 27-cycle/27-cycle-role layer. No runtime/canonical data change.
+- Active workflow is `.github/workflows/b2g93-mail-lifecycle.yml` (branch display name “B2G-9.4 integrated M5 regression”). The temporary separate 9.4 workflow file was removed because its PR trigger was not active from the base workflow catalogue.
+- Next: B2G-9.5 genuine independent review, then 9.6 product disposition and M5 R10. M5 remains NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M6 CLOSED/NOT ELIGIBLE. F9.3-010 remains a hard production DDL blocker only, not a source-level development blocker.
+
 ### Session 479 continuation checkpoint — 12 December 2026
 
 - D-B2G-036 is the latest owner decision: B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY; B2G-9.4 START AUTHORIZED.

@@ -1,3 +1,17 @@
+# Senior Session 480 — B2G-9.4 exact-SHA integrated regression completed (12 December 2026)
+
+- Continued from Session 479 and D-B2G-036; B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS for development progression only. No renewed 9.3 investigation.
+- Exact tested source/workflow SHA: `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs: web-regression, mail-lifecycle, clean PostgreSQL 17 contract, B2G-7.3 isolated synthetic, M5 Python readers, row-free Jobs API.
+- Counts: mail/content 32/32; push validation 4/4; M5 Python 287/287; B2G-7.3 74/74; M3 Life 189/189; M4 feed/vacancy 31/31; B2G-2 component/layout/domain/accessibility 12/6/8/9; B2G-8.3–8.6 6/28/16/10/2; routes expected/generated/sitemap 688/688/688. B2G-1 source validator 24 checks, 6 warnings, 0 failures.
+- Two stale tests were corrected only: B2G-7.3 old relation whole-file hash/zero-cycle expectations now preserve pre-9.1 legacy arrays exactly and test the approved additive cycle layer; B2G-2 no longer expects zero cycles and keeps family-level claims distinct from cycle-scoped verified roles. No canonical data or product runtime changed.
+- Current active workflow path: `.github/workflows/b2g93-mail-lifecycle.yml`, renamed in the PR branch display name to “B2G-9.4 integrated M5 regression” so GitHub's active PR workflow triggers. Temporary standalone B2G-9.4 workflow file was removed.
+- B2G-9.3 remains development-sealed under D-B2G-036. Manual/user-path/device/a11y/data-rights checks remain NOT RUN/UNVERIFIED and deferred to final M5 audit. F9.3-010 blocks production DDL/SQL/migration/ACL/RPC only; full production API/ACL, deployed mail v4/push v3, retention/data-rights/provider checks remain release gates.
+- PR #32 OPEN/DRAFT/UNMERGED; PR #33 untouched. M5 NOT ACCEPTED; B2G-8.3 separately open; B2-F G-11 deferred; M6 closed/not eligible.
+- Next: B2G-9.5 genuinely independent review; then 9.6 product disposition and R10/M5 acceptance crosswalk. Do not repeat 9.4 suites absent source change/failure.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md`.
+
+---
+
 # Senior Session 479 — owner-approved qualified B2G-9.3 seal and B2G-9.4 start (12 December 2026)
 
 - **Process diagnosis:** F9.3-010 is a real blocker for production DDL, but the previous handoff had incorrectly treated it and all pending manual/deployed checks as blockers to unrelated source/build progression. Sessions 475–478 repeatedly stated the same environment limitation without obtaining an owner disposition to carry qualifications. The problem was ambiguous separation of development progression vs production release readiness, not absent owner approval.

@@ -1,4 +1,20 @@
-# Authoritative current state — Session 479 (12 December 2026)
+# Authoritative current state — Session 480 (12 December 2026)
+
+## Session 480 — B2G-9.4 integrated exact-candidate regression complete (12 December 2026)
+
+**Current disposition:** B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036. B2G-9.4 is **COMPLETED — EXACT-CANDIDATE INTEGRATED CI PASS** on `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. B2G-9.5 independent review is next.
+
+Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) completed SUCCESS, all six jobs: web/build/cross-package regression; mail/push Edge Function contracts; synthetic PostgreSQL 17 migration contract; B2G-7.3 network-disabled synthetic tests; M5 Python readers; row-free Jobs API probe. Key totals: B2G-7.3 74/74, Python 287, mail 32, push 4, M3 189, M4 31, B2G-2 component/layout/domain/accessibility 12/6/8/9, B2G-8.3–8.6 regressions 6/28/16/10/2; expected/generated/sitemap routes 688/688/688. B2G-1 artifact validator reported 24 checks, 6 warnings and zero failures.
+
+Two stale tests were updated to reflect the accepted B2G-9.1 additive cycle-authority contract while preserving exact legacy-array compatibility. No app runtime or canonical source data was changed.
+
+Owner-approved manual and operational checks remain unrun/unverified and deferred to final M5 audit. F9.3-010 remains a hard block for production DDL/SQL/migration/ACL/RPC only. Production mail v4/push v3, full Jobs API/security/least-privilege, data-rights and deployed verification remain release gates. No production action occurred.
+
+PR #32 remains OPEN/DRAFT/UNMERGED; exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; subsequent Session 480 updates are documentation-only. M5 NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 deferred; M6 CLOSED/NOT ELIGIBLE.
+
+**Next:** 9.5 genuine independent review, then 9.6 product disposition and R10/M5 cross-package acceptance.
+
+---
 
 ## Session 479 — owner-approved qualified 9.3 seal; 9.4 progression authorised (12 December 2026)
 
