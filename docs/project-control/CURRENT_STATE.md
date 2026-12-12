@@ -1,6 +1,6 @@
 # Authoritative current state — Session 483 (12 December 2026)
 
-## Session 483 — R10 crosswalk v0.1 and safe Supabase configuration gate
+## Session 483 — R10 crosswalk v0.2 and safe Supabase configuration gate
 
 **B2G-9.5:** OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS (D-B2G-038 / Session 482). Sole-owner review under D-B2G-037; not independent.
 
