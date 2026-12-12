@@ -1,3 +1,16 @@
+## Session 483 — R10 G-01…G-13 recovery (12 December 2026)
+
+The current R10 working matrix revision 0.2 now carries forward the full legacy G-01…G-13 table (original definitions and statuses) from this file's 23-Nov acceptance section. Summary of the evidence-backed position:
+- G-01 PARTIAL / FAIL FOR COMPLETENESS CLAIM; G-02 FAIL; G-03 FAIL; G-04 PARTIAL; G-05 PARTIAL / FAIL FOR GLOBAL COMPLETENESS; G-06 FAIL; G-07 FAIL; G-08 FAIL.
+- G-09 PASS — validation scope only; G-10 PASS — historical B2F candidate regression/build scope only, not current PR #32 final candidate.
+- G-11 DEFERRED / OPEN / NOT SEALED under owner decision D-B2F-G11-014; the earlier technical state was PARTIAL / OPEN / BLOCKED.
+- G-12 PARTIAL; do not equate owner-only review under D-B2G-037 with independent review/certification.
+- G-13 NOT ACCEPTED; 9.5 and 9.6 B2G dispositions do not accept M5.
+ 
+The 23-Nov per-letter A–P definition source remains unrecovered. It is still required in R10; no replacement titles are invented. Matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`. M5 remains NOT ACCEPTED.
+
+---
+
 ## Session 483 — current exact-candidate validation and configuration state
 
 The historical B2G-9.4 result remains a true 6/6 pass on exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236` (Actions 48974218163). The current PR #32 descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` is a different source candidate. Its Actions run [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) passed 5/6 jobs: web/build, mail, M5 Python, B2G-7.3 and synthetic PostgreSQL 17. The anonymous Jobs API probe exited before sending any request because required GitHub Actions Variables were missing. Current-candidate R9 evidence is therefore PARTIAL / CONFIGURATION BLOCKED, not 6/6.
