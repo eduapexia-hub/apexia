@@ -57,7 +57,7 @@ jobs:
       - name: Type-check the mail Edge Function entrypoint
         run: deno check supabase/functions/mail-lifeline/index.ts
       - name: Run mail delivery lifecycle unit tests
-        run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts
+        run: deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts supabase/functions/mail-lifeline/mail-content.test.ts
       - name: Type-check the push subscription Edge Function entrypoint
         run: deno check supabase/functions/push-lifeline/index.ts
       - name: Run push subscription validation tests
