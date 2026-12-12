@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 482)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 482 — B2G-9.5 owner acceptance and B2G-9.6 product disposition](SESSION-2026-12-12-482-senior-B2G9-5-owner-acceptance-and-B2G9-6-product-disposition.md) | Project owner / `B2G9-5-OWNER-REVIEW-481`; Senior / `B2G9-6-PRODUCT-DISPOSITION-482` | Records 9.5 owner acceptance with qualifications, confirms Brevo/275/day/yellow-gold source settings, records credential-cleanup PR #34 and completes the 9.6 product disposition. M5 remains unaccepted. |
+
 ## New report — 12 December 2026 (Session 481)
 
 | Report | Owner / work ID | Summary |
