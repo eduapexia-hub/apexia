@@ -1,3 +1,16 @@
+# Acceptance authority — Session 474
+
+| Gate | Session 474 status | Acceptance boundary |
+|---|---|---|
+| F9.3-010 production migration baseline | **OPEN — HARD DDL BLOCKER** | Snapshot's 777 direct relation ACL tuples, 7 schema ACL tuples, 29 function EXECUTE tuples and 47 Postgres-owned default ACL tuples match. Live additionally has 104 MAINTAIN relation ACL tuples and provider/default ACL entries; historical migration registry absent. |
+| F9.3-011 least privilege | **OPEN — ADDITIONAL MAINTAIN ACL FINDING** | anon/authenticated have MAINTAIN on 25 RLS-enabled public tables; service_role has MAINTAIN on 27 Jobs and 27 public relations. No HTTP maintenance path tested. Existing Jobs API reachability and mail/push ACL findings remain open. |
+| F9.3-007 API security | **ANONYMOUS ROUTE REACHABILITY CONFIRMED; ACCEPTANCE OPEN** | Session 471 row-free probe remains applicable. Full hostile-path review and maintenance-operation API testing not performed. |
+| Other F9.3 gates | **UNCHANGED / OPEN** | Deployed mail/push, concurrency, data-rights, manual accessibility/device validation, independent review and owner acceptance remain open. |
+
+**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Acceptance authority — Session 473 (12 December 2026)
 
 | Gate | Session 473 status | Acceptance boundary |

@@ -1,3 +1,17 @@
+# Session 474 — ACL/default-privilege evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| Direct relation ACLs | Snapshot expands to 777 table/sequence privilege tuples; all are present live. Live adds 104 MAINTAIN tuples: service_role on 27 Jobs relations and 27 public relations; anon/authenticated each on 25 public tables. | Database-level ACL evidence; no direct SQL maintenance or HTTP operation was attempted. |
+| Public MAINTAIN scope | The 25 anon/auth public tables are RLS-enabled and include mail_log, push_log and push_subscriptions. | MAINTAIN is separate from row visibility; HTTP callability is unverified. |
+| Schema/function ACLs | Seven schema privilege tuples and 29 function EXECUTE tuples match the 28-Nov snapshot. | Does not prove every role-membership/inheritance path outside this comparison. |
+| Default privileges | All 47 snapshot Postgres-owned default-privilege tuples exist live. Live additionally has 12 Postgres-grantee tuples and 48 supabase_admin tuples. | Snapshot expressly excludes provider-managed supabase_admin defaults; exact provenance requires fresh CLI/catalogue review. |
+| PostgreSQL privilege semantics | PostgreSQL 17 MAINTAIN includes VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE. | No operation attempted; this is not evidence of public HTTP exploitability. |
+
+See [Session 474 report](session-reports/SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md), [Session 473 baseline manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md) and [PostgreSQL 17 privilege documentation](https://www.postgresql.org/docs/17/ddl-priv.html).
+
+---
+
 # Session 473 — production migration-baseline structural evidence
 
 | Evidence | Exact observation | Limitation |

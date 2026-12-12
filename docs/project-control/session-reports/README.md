@@ -1,3 +1,11 @@
+## New report — 12 December 2026 (Session 474)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 474 — ACL and default-privilege reconciliation](SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md) | Senior / `B2G9-3-ACL-BASELINE-474` | Compared snapshot grants with live ACLs; all expected tuples present, 104 additional MAINTAIN privileges recorded, Postgres defaults compared and provider-managed supabase_admin defaults kept separate. No production change. |
+
+---
+
 ## New report — 12 December 2026 (Session 473)
 
 | Report | Agent / task | Summary |

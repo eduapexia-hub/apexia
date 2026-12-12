@@ -101,3 +101,27 @@ The SQL file contains 220 GRANT statements and 2 REVOKE statements. Their curren
 **F9.3-010 remains OPEN.** Structural parity is improved, but production migration history remains absent and the full semantic/ACL/provider baseline has not been reconciled. Production DDL, ACL, RLS, function, schema exposure or migration-history stamping remains blocked.
 
 B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 is NOT STARTED. M5 is NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+
+## Session 474 addendum — direct ACL and default-privilege reconciliation (12 December 2026)
+
+This read-only addendum extends the Session 473 structural manifest.
+
+### Results
+
+- The snapshot's direct table/sequence GRANT statements expand to 777 role/privilege tuples for anon, authenticated, service_role and PUBLIC. All 777 are present in the live catalogue.
+- The live relation ACLs contain 104 additional `MAINTAIN` tuples not enumerated in the snapshot's per-object GRANT section:
+  - Jobs: `service_role` has MAINTAIN on 27 Jobs relations (19 base tables + 8 views).
+  - Public: `service_role` has MAINTAIN on 27 public tables; `anon` and `authenticated` each have MAINTAIN on 25 public tables.
+- The 25 public tables with anon/authenticated MAINTAIN are: `attempts`, `audit_logs`, `chapters`, `current_affairs`, `email_jobs`, `exam_families`, `exams`, `feed_items`, `follows`, `lesson_progress`, `lessons`, `mail_log`, `notifications_posts`, `plans`, `profiles`, `push_log`, `push_subscriptions`, `questions`, `resources`, `site_settings`, `sources`, `subjects`, `syllabus_map`, `test_questions`, `tests`. All 25 have RLS enabled. The two remaining public MAINTAIN entries are service_role only.
+- PostgreSQL 17 documents MAINTAIN as permitting VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE ([official docs](https://www.postgresql.org/docs/17/ddl-priv.html)). This is a database privilege, not an observed row-read result. No maintenance operation or HTTP invocation was attempted.
+- Snapshot schema ACL tuples (7) match live. Snapshot function EXECUTE ACL tuples (29) match live.
+- All 47 snapshot Postgres-owned default-privilege tuples are present live. The current catalogue also contains 12 additional Postgres-grantee default-ACL tuples and 48 `supabase_admin` default-ACL tuples; the snapshot explicitly excludes provider-managed `supabase_admin` defaults.
+
+### Interpretation and acceptance
+
+The 104 additional MAINTAIN tuples are not represented in the snapshot's per-object GRANT statements even though MAINTAIN appears in the snapshot's future-object default-privilege declarations. Their exact provenance/timing is not established here. A fresh CLI-generated schema-only pull/dump must capture and explain this difference; the 28-Nov snapshot must not be replayed or stamped as a production baseline.
+
+F9.3-010 remains OPEN / production DDL blocked. F9.3-011 remains OPEN. No production ACL, SQL, migration, RLS, schema, function, data, deployment or settings change occurred.
+
+---

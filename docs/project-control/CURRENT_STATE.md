@@ -1,3 +1,20 @@
+# Authoritative current state — Session 474 (12 December 2026)
+
+## Session 474 — B2G-9.3 ACL and default-privilege reconciliation
+
+**Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-010 remains OPEN / production DDL blocked. F9.3-011 remains OPEN, with a confirmed additional database ACL finding: anon/authenticated have PostgreSQL MAINTAIN privileges on 25 public tables.
+
+- PR #32 started this session at `25b7ec21a540ed7d19f9163de86e46c436fd7186`; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base PR #31 `b4f50c6ab5716a1365645298347e6cc46e63145b`. Fetch the live branch pointer before any next write.
+- Snapshot comparison: all 777 direct table/sequence privilege tuples, 7 schema ACL tuples, 29 function EXECUTE tuples and 47 Postgres-owned default-privilege tuples expected from the 28-Nov snapshot are present live.
+- Live relation ACLs contain 104 additional MAINTAIN tuples: service_role on 27 Jobs relations and 27 public tables; anon and authenticated each on 25 public tables. The 25 public tables have RLS enabled. The anon/auth list includes mail_log, push_log and push_subscriptions.
+- Live also contains 12 additional Postgres-grantee default ACL tuples and 48 supabase_admin default-ACL tuples explicitly excluded by the snapshot. Do not blanket-rewrite provider-managed defaults.
+- MAINTAIN is a separate relation-maintenance privilege, not evidence of row read or DML; no maintenance SQL or HTTP operation was attempted. API-callability is untested.
+- No production ACL/SQL/RLS/policy/function/migration/settings/data/deployment change occurred. No migration history was stamped. B2G-9.4 NOT STARTED.
+
+**Next action:** include MAINTAIN and provider-default ACLs in the fresh CLI-generated schema-only baseline; complete object-level privilege review and prepare least-privilege / rollback candidates. See [Session 474 report](session-reports/SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md) and [Session 473 baseline manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md).
+
+---
+
 # Authoritative current state — Session 473 (12 December 2026)
 
 ## Session 473 — production migration-baseline structural reconciliation

@@ -1,3 +1,16 @@
+## Session 474 addendum — MAINTAIN ACL exposure (12 December 2026)
+
+The live production catalogue confirms 104 relation-level PostgreSQL `MAINTAIN` ACL tuples beyond the snapshot's explicit per-object GRANT statements:
+- `service_role`: 27 Jobs relations and 27 public tables.
+- `anon` and `authenticated`: 25 public tables each. These 25 public tables are RLS-enabled and include `mail_log`, `push_log` and `push_subscriptions`.
+
+PostgreSQL 17 defines MAINTAIN as allowing VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE ([official documentation](https://www.postgresql.org/docs/17/ddl-priv.html)). No direct maintenance SQL or HTTP request was made in this session. The finding is role-level database privilege exposure, not proof of API callability or a breach.
+
+The snapshot's 777 direct table/sequence grant tuples, seven schema ACL tuples, 29 function EXECUTE tuples and 47 Postgres-owned default-privilege tuples are all present live. The current live catalogue also has 12 additional Postgres-grantee default-ACL tuples and 48 provider-managed `supabase_admin` default-ACL tuples excluded from the snapshot. The exact provenance of the 104 object-level MAINTAIN tuples requires the fresh CLI-generated baseline comparison.
+
+F9.3-011 remains OPEN; F9.3-010 remains OPEN and blocks production DDL. No ACL or production change was made.
+
+---
 ## Session 472 addendum — consumer and baseline reconciliation (12 December 2026)
 
 **Status:** DESIGN DECISION OPEN — NOT APPROVED FOR PRODUCTION EXECUTION.

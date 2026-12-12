@@ -1,3 +1,12 @@
+# Session 474 — ACL/default-privilege baseline delta
+
+- **F9.3-011 — OPEN; additional database maintenance grants found.** The 28-Nov snapshot's 777 direct table/sequence privilege tuples are all present live. Live adds 104 MAINTAIN tuples: service_role on 27 Jobs relations and 27 public tables; anon and authenticated each on 25 public tables. Those 25 public tables are RLS-enabled and include mail_log, push_log and push_subscriptions.
+- **F9.3-010 — OPEN / production DDL blocked.** Seven schema ACL tuples, 29 function EXECUTE tuples and all 47 snapshot Postgres-owned default-privilege tuples match. Live also has 12 additional Postgres-grantee default-ACL tuples and 48 supabase_admin default-ACL tuples excluded by the snapshot. MAINTAIN appears in future-object defaults, but 104 current object-level MAINTAIN tuples are not represented in the snapshot's per-object GRANT section. Provenance/timing remains unverified.
+- PostgreSQL 17 defines MAINTAIN as permitting maintenance operations such as VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE. No direct maintenance statement or HTTP operation was attempted; do not claim API exploitability or misuse.
+- Preserve provider-managed defaults; do not stamp/replay the snapshot. See Session 474 report and Session 473 baseline manifest addendum. No production change occurred.
+
+---
+
 # Session 473 — production migration-baseline structural reconciliation
 
 - **F9.3-010 — OPEN / production DDL blocked.** The 28-Nov schema-only reconstruction has strong bounded public/Jobs structural parity with the current live catalog: 46 tables, 8 views, 7 sequences, 46 matching table column-name sets/counts, 9 function signatures, 45 policy identities, 161 constraint names and 17 explicit snapshot indexes all present; RLS-enabled table identities match (46); all four app triggers in snapshot were observed live.

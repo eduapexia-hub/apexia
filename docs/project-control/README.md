@@ -1,3 +1,9 @@
+## Session 474 — ACL/default-privilege reconciliation (12 December 2026)
+
+Session 474 compared the 28-Nov snapshot's direct grants and default privileges to live PostgreSQL 17 ACLs. All 777 snapshot table/sequence privilege tuples, 7 schema ACL tuples, 29 function EXECUTE tuples and 47 Postgres-owned default-privilege tuples exist live. There are 104 additional MAINTAIN tuples: service_role on 27 Jobs relations and 27 public tables; anon/authenticated each on 25 public tables (all RLS-enabled and including mail_log, push_log and push_subscriptions). The snapshot also excludes 48 supabase_admin default ACL tuples. No production change. F9.3-010/011 remain open. See [Session 474 report](session-reports/SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md) and Session 473 baseline manifest.
+
+---
+
 ## Session 473 — production migration-baseline structural reconciliation (12 December 2026)
 
 Session 473 compared the 28-Nov production-catalogue snapshot with the current live public/Jobs catalogue. Bounded structural parity: 46 tables, 8 views, 7 sequences (61 relations); all 46 table column-name sets/counts; 9 function identity signatures; 45 policy identities; 161 constraint names; 17 explicit indexes; 46 RLS-enabled table identities; and four application triggers match. The snapshot is not a historical migration chain; it explicitly excludes provider-managed extension objects and `supabase_admin` default ACLs. Its 220 GRANT statements / 2 REVOKEs were not ACL-reconciled. Production migration registry remains absent; no production mutation. F9.3-010 remains open. See [Session 473 report](session-reports/SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md) and [baseline recovery manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md).

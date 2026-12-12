@@ -1,3 +1,14 @@
+# Senior Session 474 — B2G-9.3 ACL and default-privilege reconciliation (12 December 2026)
+
+- Continued Session 473's read-only baseline comparison; Work ID `B2G9-3-ACL-BASELINE-474`; starting PR #32 HEAD `25b7ec21a540ed7d19f9163de86e46c436fd7186`.
+- The snapshot's 777 direct table/sequence privilege tuples are all present live. Live relation ACLs contain 104 extra MAINTAIN tuples: service_role on 27 Jobs and 27 public relations; anon and authenticated each on 25 public tables. The 25 public tables have RLS enabled and include mail_log, push_log and push_subscriptions.
+- Seven schema ACL tuples, 29 function EXECUTE tuples and all 47 snapshot Postgres-owned default-privilege tuples match. Live also contains 12 additional Postgres-grantee default-ACL tuples and 48 supabase_admin tuples excluded by the snapshot.
+- PostgreSQL 17 docs define MAINTAIN as allowing VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE. No direct maintenance SQL or HTTP request was made; no exploit or API reachability claim.
+- Session 474 report and addendum to Session 473 baseline manifest prepared; least-privilege design and control centre updated. No production changes.
+- F9.3-010 and F9.3-011 remain OPEN. Next: include MAINTAIN and provider-default ACL boundaries in fresh CLI-generated baseline, then prepare least-privilege migration and rollback package.
+
+---
+
 # Senior Session 473 — B2G-9.3 production baseline structural reconciliation (12 December 2026)
 
 - Continued Session 472's next action; work ID `B2G9-3-MIGRATION-BASELINE-473`; started from live PR #32 HEAD `443e09e13ea614856651daf9b3cde96cff47cf11`.
