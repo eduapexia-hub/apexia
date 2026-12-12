@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { saveProfile, type Profile } from "@/lib/student";
-import { getSupabase } from "@/lib/supabase";
+import { getSupabase, supabaseConfigured } from "@/lib/supabase";
 import { exams } from "@/lib/exams";
 
 export default function LoginPage() {
@@ -13,7 +13,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState(""); const [msg, setMsg] = useState("");
   const [emailBusy, setEmailBusy] = useState(false);
   const emailSubmitting = useRef(false);
-  const supabaseReady = true; // Supabase project is live; publishable key ships in the client bundle by design (RLS secures data)
+  const supabaseReady = supabaseConfigured();
 
   const start = () => {
     if (!form.name.trim()) { setMsg("Please write your name — we will greet you by it every day 😊"); return; }
