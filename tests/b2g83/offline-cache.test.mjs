@@ -28,10 +28,12 @@ function makeFixture({ mismatchBankSampler = false, mismatchSamplerResource = fa
   });
   const about = "<!doctype html><html><head></head><body>About Apexia</body></html>";
   const js = "globalThis.apexiaOfflineTest = true;";
+  const js2 = "globalThis.apexiaOfflineSecondAsset = true;";
   const digest = (value) => crypto.createHash("sha256").update(value).digest("hex");
   const resources = [
     { path: "/about", kind: "legal-page", bytes: Buffer.byteLength(about), sha256: digest(about), freshMs: 7 * DAY, staleMs: 30 * DAY },
     { path: "/_next/static/chunks/app-abcdef123456.js", kind: "immutable-asset", bytes: Buffer.byteLength(js), sha256: digest(js) },
+    { path: "/_next/static/chunks/other-fedcba987654.js", kind: "immutable-asset", bytes: Buffer.byteLength(js2), sha256: digest(js2) },
     { path: "/bank/manifest.json", kind: "bank-manifest", bytes: Buffer.byteLength(bankManifest), sha256: digest(bankManifest), freshMs: 12 * 60 * 60 * 1000, staleMs: 72 * 60 * 60 * 1000 },
     { path: "/bank/s0.json", kind: "bank-shard", subject: "Mathematics", count: 2, bankVersion: "bank-v1", schemaVersion: 1, bytes: Buffer.byteLength(shard), sha256: digest(shard) },
     { path: "/bank/sampler.json", kind: "seed-test-data", count: 1, bankVersion: "bank-v1", schemaVersion: 1, freshMs: DAY, staleMs: 7 * DAY, bytes: Buffer.byteLength(sampler), sha256: digest(sampler) },
@@ -42,7 +44,10 @@ function makeFixture({ mismatchBankSampler = false, mismatchSamplerResource = fa
   if (mismatchSamplerResource) samplerEntry.count = 99;
   const unsigned = {
     schemaVersion: 1, buildId: "b2g83-test-build", generatedAt: "2026-12-09T00:00:00.000Z",
-    resources, measured: { totalBytes: resources.reduce((sum, entry) => sum + entry.bytes, 0) },
+    resources, measured: {
+      totalBytes: resources.reduce((sum, entry) => sum + entry.bytes, 0),
+      maxOwnedCacheBytes: resources.reduce((sum, entry) => sum + entry.bytes, 0),
+    },
     bank: {
       version: "bank-v1", total: 2, totalRaw: 2, manifestPath: "/bank/manifest.json",
       manifestSha256: bankManifestEntry.sha256,
@@ -55,18 +60,29 @@ function makeFixture({ mismatchBankSampler = false, mismatchSamplerResource = fa
   const publicKey = pair.publicKey.export({ format: "der", type: "spki" }).subarray(-32).toString("base64");
   const privateKey = pair.privateKey.export({ format: "pem", type: "pkcs8" }).toString();
   const signed = signOfflineManifest(unsigned, privateKey, publicKey);
-  return { signed, publicKey, about, js, shard, sampler, bankManifest, pair };
+  return { signed, publicKey, about, js, js2, shard, sampler, bankManifest, pair };
 }
 
 function harness({ fixture = makeFixture(), withKey = true } = {}) {
   let now = Date.parse("2026-12-09T00:00:00Z");
   let quota = 50 * 1024 * 1024;
-  let usage = 0;
+  let baseUsage = 0;
+  let corruptCacheReadbackPath = null;
+  let failReleaseStateWrite = false;
   const store = new Map();
   const opened = [];
   const messages = [];
   const listeners = {};
   const network = { offline: false, corruptAsset: false, corruptBankManifest: false, calls: [] };
+  async function estimateUsage() {
+    let total = baseUsage;
+    for (const entries of store.values()) {
+      for (const value of entries.values()) {
+        total += (await value.clone().arrayBuffer()).byteLength;
+      }
+    }
+    return total;
+  }
   const caches = {
     async open(name) {
       opened.push(name);
@@ -74,7 +90,20 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
       const entries = store.get(name);
       return {
         async match(request) { const value = entries.get(typeof request === "string" ? request : request.url); return value ? value.clone() : undefined; },
-        async put(request, value) { entries.set(typeof request === "string" ? request : request.url, value.clone()); },
+        async put(request, value) {
+          const key = typeof request === "string" ? request : request.url;
+          const pathname = new URL(key).pathname;
+          if (name === "apexia-offline-v1-meta" && pathname === "/__apexia_offline_meta__/release-state-v1" && failReleaseStateWrite) {
+            throw new Error("injected release state write failure");
+          }
+          if (name !== "apexia-offline-v1-meta" && pathname === corruptCacheReadbackPath) {
+            entries.set(key, new Response("corrupt cache read-back", {
+              headers: { "Content-Type": value.headers.get("Content-Type") || "application/octet-stream" },
+            }));
+          } else {
+            entries.set(key, value.clone());
+          }
+        },
         async delete(request) { return entries.delete(typeof request === "string" ? request : request.url); },
         async keys() { return [...entries.keys()].map((url) => new Request(url)); },
       };
@@ -96,6 +125,9 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
     if (pathname === "/_next/static/chunks/app-abcdef123456.js") {
       return response(network.corruptAsset ? fixture.js + "tampered" : fixture.js, url, "text/javascript");
     }
+    if (pathname === "/_next/static/chunks/other-fedcba987654.js") {
+      return response(fixture.js2, url, "text/javascript");
+    }
     if (pathname === "/bank/manifest.json") return response(network.corruptBankManifest ? fixture.bankManifest + "tampered" : fixture.bankManifest, url, "application/json");
     if (pathname === "/bank/s0.json") return response(fixture.shard, url, "application/json");
     if (pathname === "/bank/sampler.json") return response(fixture.sampler, url, "application/json");
@@ -103,7 +135,7 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
   };
   const self = {
     location: { origin: ORIGIN },
-    navigator: { storage: { estimate: async () => ({ quota, usage }) } },
+    navigator: { storage: { estimate: async () => ({ quota, usage: await estimateUsage() }) } },
     addEventListener(type, callback) { listeners[type] = callback; },
     clients: {
       async get() { return { postMessage(value) { messages.push(value); } }; },
@@ -146,7 +178,10 @@ function harness({ fixture = makeFixture(), withKey = true } = {}) {
     setOffline(value) { network.offline = value; },
     setCorruptAsset(value) { network.corruptAsset = value; },
     setCorruptBankManifest(value) { network.corruptBankManifest = value; },
-    setQuota(value, used = 0) { quota = value; usage = used; },
+    setQuota(value, used = 0) { quota = value; baseUsage = used; },
+    async currentUsage() { return await estimateUsage(); },
+    setCorruptCacheReadback(path) { corruptCacheReadbackPath = path; },
+    setFailReleaseStateWrite(value) { failReleaseStateWrite = value; },
     advance(ms) { now += ms; },
   };
 }
@@ -293,4 +328,74 @@ test("worker keeps browser-controlled activation and does not claim clients or s
   assert.match(workerSource, /await caches\.delete\(LEGACY_CACHE\)/);
   assert.match(workerSource, /CACHE_PREFIX/);
   assert.doesNotMatch(workerSource, /caches\.addAll\s*\(/);
+});
+
+
+test("release pointer is stored as one read-back-verified metadata record", async () => {
+  const h = harness();
+  await h.activate();
+  const meta = h.store.get("apexia-offline-v1-meta");
+  assert.ok(meta?.has(ORIGIN + "/__apexia_offline_meta__/release-state-v1"));
+  assert.equal(meta?.has(ORIGIN + "/__apexia_offline_meta__/active-release") || false, false);
+  assert.equal(meta?.has(ORIGIN + "/__apexia_offline_meta__/previous-release") || false, false);
+  const state = await meta.get(ORIGIN + "/__apexia_offline_meta__/release-state-v1").clone().json();
+  assert.equal(state.schemaVersion, 1);
+  assert.equal(state.active.manifest.buildId, h.fixture.signed.buildId);
+  assert.equal(state.previous, null);
+});
+
+test("release pointer write failure leaves no split active/previous state", async () => {
+  const h = harness();
+  h.setFailReleaseStateWrite(true);
+  await assert.rejects(h.activate(), /injected release state write failure/);
+  const meta = h.store.get("apexia-offline-v1-meta");
+  assert.equal(meta?.has(ORIGIN + "/__apexia_offline_meta__/active-release") || false, false);
+  assert.equal(meta?.has(ORIGIN + "/__apexia_offline_meta__/previous-release") || false, false);
+  assert.equal(meta?.has(ORIGIN + "/__apexia_offline_meta__/release-state-v1") || false, false);
+  assert.equal(h.store.has("apexia-offline-v1-b2g83-test-build"), false);
+});
+
+test("a cached body is read back and verified before its metadata commit marker", async () => {
+  const h = harness();
+  await h.activate();
+  h.setCorruptCacheReadback("/about");
+  const result = await h.dispatch(h.pageRequest("/about"));
+  assert.equal(await result.text(), h.fixture.about);
+  const resourceCache = h.store.get("apexia-offline-v1-b2g83-test-build");
+  assert.equal(resourceCache?.has(ORIGIN + "/about") || false, false);
+  const meta = h.store.get("apexia-offline-v1-meta");
+  const markers = [...(meta?.keys() || [])].filter((key) => key.includes("/__apexia_offline_meta__/resource/"));
+  assert.equal(markers.some((key) => key.includes(encodeURIComponent("/about"))), false);
+});
+
+test("bounded LRU eviction reclaims only Apexia-owned resources and preserves the recently used asset", async () => {
+  const h = harness();
+  await h.activate();
+  h.store.set("unrelated-app-cache", new Map());
+  h.store.set("apexia-offline-v1-foreign-build", new Map());
+
+  await h.dispatch(h.pageRequest("/about"));
+  h.advance(60 * 1000);
+  const firstAsset = "/_next/static/chunks/app-abcdef123456.js";
+  await h.dispatch(h.fetchRequest(firstAsset));
+  h.advance(60 * 1000);
+  await h.dispatch(h.fetchRequest(firstAsset)); // refresh its LRU timestamp
+
+  const targetAsset = "/_next/static/chunks/other-fedcba987654.js";
+  const requiredBytes = h.fixture.js2.length;
+  const currentUsage = await h.currentUsage();
+  h.setQuota(currentUsage + requiredBytes + 512 - 1);
+  const target = await h.dispatch(h.fetchRequest(targetAsset));
+  assert.equal(await target.text(), h.fixture.js2);
+
+  const owned = h.store.get("apexia-offline-v1-b2g83-test-build");
+  assert.equal(owned?.has(ORIGIN + "/about") || false, false);
+  assert.equal(owned?.has(ORIGIN + firstAsset), true);
+  assert.equal(owned?.has(ORIGIN + targetAsset), true);
+  assert.equal(h.store.has("unrelated-app-cache"), true);
+  assert.equal(h.store.has("apexia-offline-v1-foreign-build"), true);
+
+  h.setOffline(true);
+  const retained = await h.dispatch(h.fetchRequest(firstAsset));
+  assert.equal(await retained.text(), h.fixture.js);
 });
