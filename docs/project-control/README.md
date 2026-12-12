@@ -1,3 +1,17 @@
+## Session 485 — R10 A–P first-pass evidence joins (12 December 2026)
+
+R10 working matrix advanced to revision 0.3. Companion `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` provides first-pass artifact/blob-SHA/validation/residual joins for all A–P categories. This is traceability completion only, not criteria acceptance. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open; O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13.
+
+The current 62-row M5 host assignment denominator remains reconstructed: 58/62 PROFILE_OPEN, four VERIFIED_HTML_PROFILE but assignment-reconciliation-open, and 50/62 NOT_ASSESSED. P4 remains 145 checked = 62 LIST-PARSEABLE + 83 non-parseable. Five custom-host captures remain mixed outcomes, not completed readers.
+
+PR #29 / B2G-8.3 refreshed to live head `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions `48986698214` SUCCESS at that exact head. Session 484 advanced read-back-verified release pointer, per-resource body/marker integrity and bounded owned-cache LRU. B2G-8.3 remains OPEN / NOT SEALED: UNSIGNED_NETWORK_ONLY, snapshot consistency NOT_PROVEN_NON_ATOMIC, production signing, supported-device validation and deployment open.
+
+PR #32 remains OPEN / DRAFT / UNMERGED at docs head `afc22b9178674cff190d099964c5794a5bee8a0e`. Latest tested application candidate remains `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` passed 5/6 jobs, including M5 Python 287/287. The anonymous Jobs API job failed closed before HTTP because the required GitHub Variables were absent; no request was sent.
+
+9.5 remains owner-accepted with explicit qualifications (D-B2G-038); 9.6 technical complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. See [Session 485 report](session-reports/SESSION-2026-12-12-485-senior-M5-R10-A-P-evidence-joins-and-B2G8-3-current-head-reconcile.md) and the [A–P evidence-join ledger](M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md).
+
+---
+
 ## Session 481 — sole-owner review policy; 9.5 ready for owner (12 December 2026)
 
 D-B2G-037 records the owner's instruction that they alone are the final reviewer/acceptance authority. No second reviewer is to be requested or required; owner review is not labelled independent. B2G-9.5 is re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION and remains pending the owner's explicit outcome. See `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Exact 9.4 tested candidate remains `0e2e94ed49c92b41ae6fcd3894a05116edacc236`, Actions 48974218163 SUCCESS. Production/manual qualifications remain open; M5 not accepted, M6 not eligible.

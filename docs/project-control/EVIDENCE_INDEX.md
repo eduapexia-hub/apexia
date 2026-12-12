@@ -1,4 +1,13 @@
-## Session 483 — 12 December 2026
+# Senior Session 485 — M5 R10 A–P first-pass evidence joins and latest B2G-8.3 reconciliation (12 December 2026)
+
+- Created `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` with first-pass exact artifact/blob-SHA/validation/residual joins for all 16 A–P categories; updated R10 working matrix to v0.3.
+- A–P join count 16/16 is **traceability only**, not pass/acceptance. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13.
+- Preserved P4 and M5 source denominators: 145 hosts checked = 62 LIST-PARSEABLE + 83 non-parseable. Current 62-row assignment CSV has 58 PROFILE_OPEN, four verified reader profiles but assignment reconciliation open, and 50 NOT_ASSESSED.
+- Refreshed separate PR #29: live B2G-8.3 head `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions `48986698214` SUCCESS on exact head. Session 484 adds read-back-verifiable release pointer, per-resource body/marker integrity and bounded owned-cache LRU. B2G-8.3 remains OPEN/NOT SEALED; UNSIGNED_NETWORK_ONLY and snapshot NOT_PROVEN_NON_ATOMIC; no production key, device validation or deployment.
+- PR #32 current docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; latest tested source candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`. Actions `48984222318` 5/6 pass; M5 Python suite 287/287. Anonymous API probe failed closed before HTTP because repository Variables were absent; no request was sent.
+- 9.5 owner-accepted with explicit qualifications (D-B2G-038); 9.6 technical complete with qualifications; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No application source, canonical data, tests, database/schema/ACL/RPC, secrets/variables, provider, mail/push send, deployment, paid resource, PR lifecycle or Git history was changed. No production request or migration.
+- Next: continue R10 row-level joins for R0–R9, B0–B8, B2G-5…9 and G-01…G-13 using existing work-register items, decisions and reports. Do not repeat source research without a concrete reopen trigger.## Session 483 — 12 December 2026
 
 - R10 matrix v0.2: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`; maps R0–R11, B0–B8, B2G-5…9, all legacy G-01…G-13 definitions/statuses and carry-forwards. The original A–P per-letter definition source and row-level evidence joins remain incomplete; matrix not complete.
 - Current PR #32 candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`: Actions [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) 5/6 jobs PASS; API job failed closed before HTTP due missing GitHub Variables. Mail, web/build, Python, B2G-7.3 and synthetic PG17 passed.

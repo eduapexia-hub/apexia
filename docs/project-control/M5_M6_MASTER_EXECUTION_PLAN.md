@@ -1,3 +1,15 @@
+## Session 485 addendum — R10 A–P first-pass evidence joins and B2G-8.3 live-head refresh (12 December 2026)
+
+The R10 working matrix is revision 0.3. Companion `docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` joins all 16 A–P definitions to exact repository artifacts/blob SHAs, available validation and residuals. This closes the initial **traceability join** only; it does not pass or accept those criteria. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13.
+
+Denominators remain unchanged: P4 145 checked hosts = 62 LIST-PARSEABLE + 83 non-parseable. The current 62-row M5 assignment register has 58 reconstructed/profile-open rows, four verified HTML profiles whose assignment reconciliation remains open, and 50 NOT_ASSESSED. Do not equate profile or capture verification with reader coverage.
+
+**B2G-8.3 refresh:** PR #29 live head `dce3809140a7c990ffa41402282fbc29d9b529a1`, Actions `48986698214` SUCCESS on exact head. Session 484 added read-back-verified active/previous release pointer, per-resource body/marker read-back and bounded owned-cache LRU. B2G-8.3 remains OPEN/NOT SEALED: build is `UNSIGNED_NETWORK_ONLY` (1,327 eligible resources / 81,678,878 decoded bytes); snapshot consistency `NOT_PROVEN_NON_ATOMIC`; production key custody, supported-device quota/rollback/offline tests, release-wide all-resource transaction, production activation and deployment remain open. Preserve 8.4–8.6 seals.
+
+**PR #32:** current docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; tested application candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 PASS (M5 Python 287/287). The public Jobs API probe failed closed before HTTP due missing repository Variables; no request was sent. No new API result is claimed.
+
+M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
 ## Session 483 addendum — R10 crosswalk v0.1 and current Supabase config gate (12 December 2026)
 
 R10 work has started in `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md` revision 0.1. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11 dispositions and specific carry-forward items. Legacy A–P and G-03…G-10/G-12/G-13 definitions remain unreconciled and are explicitly not inferred. The matrix is not complete or an M5 seal.

@@ -226,6 +226,16 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - PR #32 source comment corrected from 250/day to 275/day. Actions 48974218163 remains evidence only for `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; comment descendant requires its own exact-candidate CI.
 - B2G-8.3 remains OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; R10 is next; M6 CLOSED / NOT ELIGIBLE.
 
+## 12.1 Current continuation checkpoint — Senior Session 485 (12 December 2026)
+
+- B2G-9.5 remains OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS under D-B2G-038; sole-owner review under D-B2G-037 is not independent. B2G-9.6 remains TECHNICAL COMPLETE WITH QUALIFICATIONS. Do not repeat either package absent a specific regression or changed evidence.
+- M5 R10 matrix revision 0.3 is active. `docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` records first-pass exact artifact/blob-SHA/validation/residual joins for A–P (16/16 traceability joins only). R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level evidence joins remain open. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13; do not infer approval from general permission to continue.
+- P4 baseline remains 145 checked hosts: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The 62-row assignment CSV has 58 RECONSTRUCTED_PROFILE_OPEN, four VERIFIED_HTML_PROFILE but assignment reconciliation remains open, and 50 NOT_ASSESSED. Captured/verified profiles are not complete host coverage.
+- PR #29 B2G-8.3 is separately OPEN/DRAFT/UNMERGED at live head `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions `48986698214` SUCCESS on that exact head. B2G-8.3 remains OPEN/NOT SEALED: `UNSIGNED_NETWORK_ONLY`, snapshot consistency `NOT_PROVEN_NON_ATOMIC`, production signing-key custody, supported-device quota/rollback/offline tests and production activation/deployment remain open. Preserve 8.4–8.6 qualified seals.
+- PR #32 remains OPEN/DRAFT/UNMERGED. Current docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; latest tested application candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`. Actions `48984222318` passed 5/6 jobs; M5 Python 287/287. Anonymous Jobs API probe failed closed before HTTP because required GitHub Variables were absent; no request was sent. Do not claim a new HTTP result or 6/6 pass.
+- Owner reports old Supabase keys revoked. Keep them revoked. Modern public publishable key and URL configuration remains absent from GitHub Variables/Cloudflare; server-only credentials belong only in their secure provider stores. Do not request or put secrets in chat/Git.
+- M5 remains NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. No merge, production mutation, provider send, paid resource, M5 acceptance or M6 kickoff.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

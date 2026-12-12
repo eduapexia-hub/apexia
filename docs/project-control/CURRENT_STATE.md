@@ -1,3 +1,29 @@
+# Authoritative current state — Session 485 (12 December 2026)
+
+## Session 485 — M5 R10 first-pass A–P evidence joins and latest B2G-8.3 reconciliation
+
+**B2G-9.5:** OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS (D-B2G-038 / Session 482). Sole-owner review under D-B2G-037; not independent.
+
+**B2G-9.6:** TECHNICAL COMPLETE WITH QUALIFICATIONS; product-track report remains reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md.
+
+**M5 R10:** IN PROGRESS. Matrix revision 0.3 and companion M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md now provide first-pass artifact/blob-SHA/validation/residual joins for A–P. This closes only the initial traceability mapping for those baseline rows. Exact cross-package joins for R0–R9, B0–B8 and B2G work-register rows remain incomplete. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. No M5 acceptance.
+
+**PR #32:** OPEN / DRAFT / UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10. Current documentation head afc22b9178674cff190d099964c5794a5bee8a0e. The latest tested application candidate remains 8722e9f050851005c2b1db7ea7c75d58338e0393; compare confirms later PR #32 commits are documentation-only. Actions 48984222318 completed 5/6 jobs: M5 Python suite 287/287, web/build, mail, B2G-7.3 and synthetic PostgreSQL 17 passed. The anonymous Jobs API probe failed closed before HTTP because required GitHub Variables were absent; no request was sent. No 6/6 claim or current HTTP result.
+
+**PR #29 / B2G-8.3:** OPEN / DRAFT / UNMERGED, live head dce3809140a7c990ffa41402282fbc29d9b529a1. Actions 48986698214 SUCCESS on that exact head; Session 484 evidence covers release-pointer read-back, per-resource body/marker read-back, bounded owned-cache LRU and regression/build checks. B2G-8.3 remains NOT SEALED: build UNSIGNED_NETWORK_ONLY (1,327 resources / 81,678,878 decoded bytes), snapshot consistency NOT_PROVEN_NON_ATOMIC, no production signing key, real supported-device quota/rollback checks or deployment.
+
+**M5 source/reader evidence:** P4 denominator remains 145 checked hosts: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. Current 62-row assignment register has 4 verified WordPress reader profiles but all 4 assignment reconciliations remain open; 58/62 are RECONSTRUCTED_PROFILE_OPEN and 50 are NOT_ASSESSED. The remaining WP/custom/NIC and fixture/classifier/persistence gaps are recorded in the A–P join ledger and carry-forward register; no denominator has been reinterpreted as completion.
+
+**Supabase configuration:** owner reports old keys deleted/revoked. PR #32 browser client requires modern sb_publishable_ configuration and fails closed without it. GitHub repository Variables for NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY remain unavailable to Actions. Owner configuration is still required; do not use revoked keys, request secrets in chat, or claim database-backed features are live.
+
+**Credential cleanup:** PR #34 OPEN / DRAFT / UNMERGED; .env.example placeholders only; historical Git objects not rewritten. Brevo / 275 per-day cap / gold template source facts remain recorded; production mail v4/push v3 unchanged; no provider send or Outlook rendering test.
+
+**Still open:** CF-M5-07, CF-M5-08, CF-M5-10…13, CF-M5-15, CF-M5-20…22; WP-M5.2…5 reader/host evidence residuals, WP-M5.6 persistence production gate, WP-M5.7/.8 acceptance; G-01…G-13 statuses as shown in R10; B2G-8.3; B2-F G-11; production migration/API/security/manual privacy/accessibility/data-rights checks. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+**Next:** continue cross-package evidence joins for R0–R9, B0–B8, B2G-5…9 and the thirteen G gates using existing reports, work-register rows and decisions. Do not repeat source research or re-run unrelated tests. Revisit the Supabase API workflow only after the owner securely configures the required public Variables. No production SQL, secret write, deployment, provider send, paid resource, merge or milestone acceptance.
+
+---
+
 # Authoritative current state — Session 483 (12 December 2026)
 
 ## Session 483 — R10 crosswalk v0.2 and safe Supabase configuration gate

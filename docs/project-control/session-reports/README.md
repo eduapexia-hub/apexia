@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 485)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 485 — M5 R10 A–P first-pass evidence joins and latest B2G-8.3 reconciliation](SESSION-2026-12-12-485-senior-M5-R10-A-P-evidence-joins-and-B2G8-3-current-head-reconcile.md) | Senior / `M5-R10-EVIDENCE-JOIN-485`, `M5-R10-CROSSWALK-482` | Adds first-pass SHA-pinned artifact/evidence/validation/residual joins for all A–P rows; advances R10 matrix to v0.3; refreshes PR #29 B2G-8.3 exact-head evidence. R10 remains open and M5 is not accepted. |
+
 ## New report — 12 December 2026 (Session 483)
 
 | Report | Owner / work ID | Summary |

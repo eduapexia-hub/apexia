@@ -1,13 +1,13 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.2
+# M5 R10 — cross-package acceptance matrix, working revision 0.3
 
-**Status:** IN PROGRESS — R0–R11 / B0–B8 / B2G / G-01…G-13 CROSSWALK ENTERED; A–P PER-LETTER MAPPING AND ROW-LEVEL EVIDENCE JOINS INCOMPLETE; NOT OWNER-ACCEPTED.  
-**Session:** 483 — 12 December 2026.  
+**Status:** IN PROGRESS — R0–R11 / B0–B8 / B2G / G-01…G-13 CROSSWALK ENTERED; A–P NOW HAVE A FIRST-PASS ARTIFACT/BLOB/VALIDATION JOIN IN THE SESSION 485 LEDGER; R0–R9 / B0–B8 / B2G ROW-LEVEL JOINS AND O1–O7 OWNER CONFIRMATION REMAIN OPEN; NOT OWNER-ACCEPTED.  
+**Session:** 485 — 12 December 2026. (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
 **Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
 **Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
 **Latest changed-candidate integrated run:** [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318), **5/6 jobs PASS** at `8722e9f050851005c2b1db7ea7c75d58338e0393`; the anonymous Jobs API probe failed closed before sending any request because required GitHub repository Variables were absent. The other five jobs passed. This does not replace the prior 9.4 exact-candidate result or constitute full current-head acceptance.
 
-This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are now transcribed with their evidence-backed dispositions. The 23-Nov A–P per-letter definitions remain unrecovered, and every mapped row still needs its exact artifact/SHA/date join. It is not the final audit. A row is not considered closed merely because a related package or test passed.
+This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are transcribed with evidence-backed dispositions. The authoritative A–P definitions are in docs/m5/M5_BASELINE.md and each now has a first-pass artifact/blob-SHA/test-or-residual join in docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md. This is a traceability improvement, not a claim that the criteria passed. R0–R9, B0–B8 and B2G row-level evidence joins, plus O1–O7 owner confirmation, remain open. A row is not considered closed merely because a related package or test passed.
 
 ## 1. Disposition vocabulary
 
@@ -175,3 +175,24 @@ The baseline explicitly labels O1–O7 as engineering proposals pending owner co
 ## 10. Not authorised by R10
 
 No production schema/SQL/ACL/RPC/Auth/data write, Edge Function deployment, Cron/scheduling/cache activation, email or push send, provider call, deletion/retention mutation, secret change, paid resource, PR merge/close, branch rewrite, default-branch update, M5 acceptance or M6 kickoff is authorised by this working matrix.
+
+
+## 11. Session 485 evidence-join and live cross-branch delta — 12 December 2026
+
+### 11.1 A–P first-pass evidence joins
+
+The new companion ledger, docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md, maps all sixteen A–P baseline categories to exact repository artifacts, Git blob SHAs, available validation and still-open residuals. This closes the *traceability gap* for A–P at first-pass level; it does not mark A–P criteria as passed or accepted.
+
+The current assignment denominator is preserved exactly: P4 readiness has 145 checked hosts (62 LIST-PARSEABLE; 46 NO-ANSWER-HERE; 21 LIST-NOT-FOUND; 16 NEEDS-BROWSER). The 62-row assignment CSV contains four VERIFIED_HTML_PROFILE rows but all four remain PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN; 58/62 rows remain RECONSTRUCTED_PROFILE_OPEN. Fifty rows are NOT_ASSESSED. Three WP dispositions are explicit non-reader/blocked states; five custom candidates also remain mixed (content mismatch, partial pagination, historical-only, cross-origin robots block, robots timeout). These are not 62 completed readers.
+
+### 11.2 B2G-8.3 live PR #29 refresh — supersedes the older R10 pointer only
+
+PR #29 remains OPEN / DRAFT / UNMERGED. Its live head is now dce3809140a7c990ffa41402282fbc29d9b529a1, not the older e098ad2… candidate cited in earlier R10 rows. GitHub Actions 48986698214 completed SUCCESS on exact PR head dce3809140a7c990ffa41402282fbc29d9b529a1. The job passed offline-cache/service-worker integration, inherited worker safety, TypeScript, production static build, route/bank/bundle/artifact checks and inherited B2G-8.4/8.5 regressions. The Session 484 report records 21/21 integration and 7/7 worker-safety tests; source changes include one read-back-verified release-state pointer, persisted-body/marker read-back, and bounded owned-cache LRU eviction/retry.
+
+The result does not seal 8.3. The build remains UNSIGNED_NETWORK_ONLY (1,327 eligible resources / 81,678,878 decoded bytes); no owner-controlled production signing key, supported-device/browser quota or rollback test, release-wide all-resource transaction, production cache activation or deployment exists. Snapshot consistency remains NOT_PROVEN_NON_ATOMIC. Do not reopen the 8.4–8.6 qualified seals.
+
+### 11.3 PR #32 current candidate and acceptance truth
+
+PR #32 current documentation head remains afc22b9178674cff190d099964c5794a5bee8a0e. Compare from the tested application candidate 8722e9f050851005c2b1db7ea7c75d58338e0393 shows only control-document changes; therefore its source test evidence remains associated with 8722e9f, not a new execution at afc22b9. Actions 48984222318 passed five jobs, including 287/287 M5 Python tests and the web/build, mail, B2G-7.3 and synthetic PostgreSQL jobs. The anonymous API configuration gate failed closed before HTTP because the required repository Variables were absent; no HTTP request was sent. Do not report six-of-six or a live API/security result.
+
+B2G-9.5 remains owner-accepted with explicit qualifications (D-B2G-038); B2G-9.6 remains technical complete with qualifications. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
