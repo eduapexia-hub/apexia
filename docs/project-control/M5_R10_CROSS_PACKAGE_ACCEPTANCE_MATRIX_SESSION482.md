@@ -1,13 +1,13 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.1
+# M5 R10 — cross-package acceptance matrix, working revision 0.2
 
-**Status:** IN PROGRESS — EVIDENCE CROSSWALK STARTED; NOT COMPLETE; NOT OWNER-ACCEPTED.  
+**Status:** IN PROGRESS — R0–R11 / B0–B8 / B2G / G-01…G-13 CROSSWALK ENTERED; A–P PER-LETTER MAPPING AND ROW-LEVEL EVIDENCE JOINS INCOMPLETE; NOT OWNER-ACCEPTED.  
 **Session:** 483 — 12 December 2026.  
 **Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
-**Current source/control head:** `8722e9f050851005c2b1db7ea7c75d58338e0393`.  
+**Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
 **Latest changed-candidate integrated run:** [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318), **5/6 jobs PASS** at `8722e9f050851005c2b1db7ea7c75d58338e0393`; the anonymous Jobs API probe failed closed before sending any request because required GitHub repository Variables were absent. The other five jobs passed. This does not replace the prior 9.4 exact-candidate result or constitute full current-head acceptance.
 
-This revision is a structured starting crosswalk based on the current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index, and the latest sessions. It is not the final audit. Old evidence is reused where exact source/scope still matches. A row is not considered closed merely because a related package or test passed.
+This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are now transcribed with their evidence-backed dispositions. The 23-Nov A–P per-letter definitions remain unrecovered, and every mapped row still needs its exact artifact/SHA/date join. It is not the final audit. A row is not considered closed merely because a related package or test passed.
 
 ## 1. Disposition vocabulary
 
@@ -152,7 +152,7 @@ The 16 legacy A–P obligations remain mandatory inputs to R10. The current mast
 
 ## 9. R10 completion rules and next actions
 
-1. Recover the authoritative definition source for legacy A–P and G-01…G-13. Record exact text, provenance and version; do not invent missing titles.
+1. Recover the authoritative per-letter definition source for legacy A–P. G-01…G-13 criteria/statuses are now transcribed from the acceptance-gates table; verify each definition/version against the 23-Nov directive if it is later recovered. Do not invent missing A–P titles.
 2. Join every B0–B8 and R0–R9 work-register item to its controlling decision, report, artifact, denominator, exact tested SHA and residual.
 3. Resolve contradictions using the latest explicit owner decision; preserve historic status as history, not current fact.
 4. Reuse frozen baselines; reopen only for source/denominator/contract changes, failed invariants, changed security boundaries, stale evidence or a specific missing exit criterion.
