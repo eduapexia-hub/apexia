@@ -1,3 +1,16 @@
+# Senior Session 482 — B2G-9.5 owner acceptance and B2G-9.6 product disposition (12 December 2026)
+
+- Owner reviewed 9.5 packet, Session 480 and prior repository review links and approved the work. D-B2G-038 records OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS. Sole-owner review is not independent.
+- B2G-9.6 product-track technical disposition is complete with qualifications; see `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`.
+- Read-only source / deployed function inspection confirms Brevo, 275/day cap and yellow/gold Apexia template. Production mail v4 remains active; candidate atomic reservation is not deployed. Real delivery and Outlook rendering not tested.
+- Owner reports Supabase keys deleted/revoked. Public `.env.example` had a secret-shaped value; draft PR #34 replaces values with placeholders. History not rewritten. Fresh credentials are needed before runtime verification.
+- Corrected stale 250/day comment to 275/day on PR #32 source branch. The existing integrated workflow triggered on the new exact head.
+- No production DB/schema/ACL/RPC/secret write, provider call, mail/push send, Edge Function deployment, paid service, merge, history rewrite or M6 action.
+- M5 NOT ACCEPTED; R10 matrix IN PROGRESS; B2G-8.3 OPEN; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+- Next: bounded R10 matrix from existing registers, accepted decisions and reports; preserve every unresolved state.
+
+---
+
 # Senior Session 481 — D-B2G-037 sole-owner review policy and relay checkpoint (12 December 2026)
 
 - **Owner instruction recorded:** the project owner is the sole final reviewer/acceptance authority; no second reviewer, outside senior or GitHub reviewer is to be requested or made a prerequisite. D-B2G-037 supersedes prior B2G-9.5 second-person review wording and establishes the forward-looking policy. Owner review must never be labelled independent peer review.
