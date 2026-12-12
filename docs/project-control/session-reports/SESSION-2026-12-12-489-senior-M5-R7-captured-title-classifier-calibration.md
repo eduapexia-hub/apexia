@@ -73,3 +73,26 @@ The API job in run `48996409602` failed closed before HTTP: it reported missing 
 No canonical application data, authority/family assignment, Stage 1/Stage 2 schema, Supabase relation, migration, production/validation DB, grants, RLS, policies, Auth, secrets, deployment, provider configuration, paid resource, scheduled job, PR lifecycle or branch stack changed. No new source acquisition or second reviewer was used; the owner remains the sole reviewer.
 
 **Publication verification and final exact-candidate CI result:** recorded in the follow-up Session489 verification addendum.
+
+
+---
+
+## Session 489 verification addendum — exact-candidate fetch-back and Actions
+
+**Implementation commit:** `d10399b925d945111ac7536a4794c29f3b57ba99`.  
+**Exact Actions push run:** [48996545912](https://github.com/eduapexia-hub/apexia/actions/runs/48996545912), head SHA `d10399b925d945111ac7536a4794c29f3b57ba99`, completed with overall conclusion **FAILURE (5/6 jobs)**.
+
+Five jobs passed:
+- M5 Python readers/offline contracts: **292 tests, 292 passed**, raw log ended `OK`.
+- Web regression: PASS.
+- Mail lifecycle: PASS.
+- Clean PostgreSQL 17 migration/concurrency contract: PASS (disposable service, not production DB).
+- B2G-7.3 network-disabled synthetic adapter tests: PASS.
+
+The one failed job was `read-only-anonymous-Data-API`. Its log explicitly states: `BLOCKED: Configure NEXT_PUBLIC_SUPABASE_URL and a current sb_publishable_ key as GitHub Actions repository Variables; no request sent.` This is a configuration precondition, not a failed HTTP security assertion. No request was sent. No old/revoked key was reused and no secret or repository variable was modified.
+
+Initial code run `48996409602` at `43298d70a9f6bcde6d53e4664729fb9c92eead0d` failed three M5 assertions (two existing generic-cancellation compatibility tests and one WBCSC scope-word assertion). The raw job log was inspected. Commit `d10399b…` restored generic Cancellation behavior and corrected the WBCSC source limitation. The replacement M5 suite passed 292/292.
+
+Fetch-back verified the Session489 CSV (71 rows), test, classifier source, report, carry-forward, decision record, row-ledger addendum, work-register entry and control-centre references. The 71/71 figure is fixed-sample regression agreement only—not representative population accuracy or an inter-rater result.
+
+**Final Session489 disposition:** implementation/regression work published; M5 Python gate PASS; integrated CI 5/6, not all-green; anonymous API probe remains BLOCKED before HTTP pending owner-configured modern public Variables; R7/CF-M5-12 PARTIAL / OPEN; M5 NOT ACCEPTED.

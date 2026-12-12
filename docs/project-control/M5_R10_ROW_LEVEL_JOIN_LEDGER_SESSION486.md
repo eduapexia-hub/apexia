@@ -137,3 +137,8 @@ The repository migration 20261129125309_m5_stage1_stage2_persistence.sql is expl
 Added `app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv` (71 rows, six existing source hosts, four provisional P4 labels), `app/jobs/_tests/m5/test_classifier_ground_truth.py`, and source-backed rule refinements in `app/jobs/_watch/contract.py`.
 
 The provisional single-pass label distribution is Application 24, Cancellation 2, Corrigendum 2, Panel 2, Result 15 and Unclassified 26; the fixed regression matched 71/71 after preserving the pre-existing generic cancellation behavior. There are zero real Admit card titles. This is not representative accuracy or inter-rater agreement. P4 identity remains reconstructed under CF-M5-07; WBCSC is a partial one-page capture, and SHG-WBSCL is historical-only. R7/B7/G-06/CF-M5-12 therefore remain PARTIAL / OPEN. No new source retrieval or canonical/production changes.
+
+
+## Session489 verification — exact candidate CI
+
+Implementation `d10399b925d945111ac7536a4794c29f3b57ba99`; run `48996545912`: five jobs pass including M5 Python 292/292, web, mail, disposable PG17 fixture and B2G-7.3 synthetic. Anonymous API job fails closed before HTTP due missing current public Variables and logs “no request sent”. Overall workflow 5/6, not green. R7 remains PARTIAL / OPEN.
