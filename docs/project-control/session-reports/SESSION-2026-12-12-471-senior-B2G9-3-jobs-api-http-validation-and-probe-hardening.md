@@ -8,7 +8,7 @@
 **PR #32:** OPEN / DRAFT / UNMERGED  
 **Starting head:** `9a95980a49138644a47687439c28b3f70eff67bb`  
 **Ending source head:** `57337afe570dbbb036b3dd84ecc20cf457a06170`  
-**Final documentation-only PR #32 head:** `cbe8e91b7e5949d2d66066a6ea267b2a40058497`  
+**Project-control publication:** grouped docs commit `cbe8e91b7e5949d2d66066a6ea267b2a40058497`, followed by metadata correction commit `20bf989fa0e62f7046e6d61b0514093152eed1f0`; fetch current branch head before next write  
 **Base:** PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`.
 
 ## 1. Scope and continuity
