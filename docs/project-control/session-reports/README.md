@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 484)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 484 — B2G-8.3 atomic release pointer, read-back and bounded LRU](SESSION-2026-12-12-484-senior-B2G8-3-atomic-release-lru-and-readback-hardening.md) | Senior / `B2G8-3-CACHE-435` | Adds a single read-back-verified active/previous release pointer, persisted-body integrity checks before per-resource commit, bounded LRU eviction restricted to Apexia-owned caches, and four new tests. Exact PR/push CI passed; production signing/device/cache-activation gates remain open. |
+ 
 ## New report — 2026-12-09 (Session 436)
 
 | Report | Agent / task | Summary |
