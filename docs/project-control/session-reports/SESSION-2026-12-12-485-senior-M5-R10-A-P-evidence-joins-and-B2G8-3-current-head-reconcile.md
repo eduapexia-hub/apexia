@@ -5,6 +5,7 @@
 **Repository:** eduapexia-hub/apexia  
 **PR #32:** OPEN / DRAFT / UNMERGED; branch senior/b2g93-alert-runtime-truthfulness-2026-12-10  
 **PR #32 starting documentation head:** afc22b9178674cff190d099964c5794a5bee8a0e  
+**Session 485 grouped evidence/control commit:** `b011e1e25023c298186f6f8f916e7f09e9499c27`  
 **Latest tested application candidate:** 8722e9f050851005c2b1db7ea7c75d58338e0393  
 **Result:** A–P first-pass evidence joins recorded; R10 remains IN PROGRESS / NOT OWNER-ACCEPTED.
 

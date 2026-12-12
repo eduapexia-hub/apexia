@@ -4,7 +4,7 @@
 - R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13.
 - P4 denominator unchanged: 145 checked, 62 LIST-PARSEABLE and 83 non-parseable. Current 62-row assignment CSV has 58 PROFILE_OPEN, four profile-verified but assignment-open, and 50 NOT_ASSESSED.
 - PR #29 live head `dce3809140a7c990ffa41402282fbc29d9b529a1` passed Actions `48986698214` on the exact head. B2G-8.3 remains OPEN/NOT SEALED: unsigned network-only, non-atomic snapshot, no production key/device/deployment.
-- PR #32 docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; latest tested code candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 pass, M5 Python 287/287; API probe failed closed before HTTP due missing Variables.
+- PR #32 bootstrap docs head for Session 485 `afc22b9178674cff190d099964c5794a5bee8a0e`; grouped evidence/control update commit `b011e1e25023c298186f6f8f916e7f09e9499c27`; latest tested code candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 pass, M5 Python 287/287; API probe failed closed before HTTP due missing Variables.
 - 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED.
 - Report: `session-reports/SESSION-2026-12-12-485-senior-M5-R10-A-P-evidence-joins-and-B2G8-3-current-head-reconcile.md`.
 

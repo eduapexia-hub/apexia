@@ -6,7 +6,7 @@ Denominators remain unchanged: P4 145 checked hosts = 62 LIST-PARSEABLE + 83 non
 
 **B2G-8.3 refresh:** PR #29 live head `dce3809140a7c990ffa41402282fbc29d9b529a1`, Actions `48986698214` SUCCESS on exact head. Session 484 added read-back-verified active/previous release pointer, per-resource body/marker read-back and bounded owned-cache LRU. B2G-8.3 remains OPEN/NOT SEALED: build is `UNSIGNED_NETWORK_ONLY` (1,327 eligible resources / 81,678,878 decoded bytes); snapshot consistency `NOT_PROVEN_NON_ATOMIC`; production key custody, supported-device quota/rollback/offline tests, release-wide all-resource transaction, production activation and deployment remain open. Preserve 8.4–8.6 seals.
 
-**PR #32:** current docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; tested application candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 PASS (M5 Python 287/287). The public Jobs API probe failed closed before HTTP due missing repository Variables; no request was sent. No new API result is claimed.
+**PR #32:** Session 485 bootstrap docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; grouped evidence/control update commit `b011e1e25023c298186f6f8f916e7f09e9499c27`; tested application candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 PASS (M5 Python 287/287). The public Jobs API probe failed closed before HTTP due missing repository Variables; no request was sent. No new API result is claimed.
 
 M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
 

@@ -3,7 +3,8 @@
 **Date:** 12 December 2026  
 **Repository:** eduapexia-hub/apexia  
 **Branch:** senior/b2g93-alert-runtime-truthfulness-2026-12-10  
-**PR #32 current documentation head:** afc22b9178674cff190d099964c5794a5bee8a0e  
+**PR #32 Session 485 bootstrap documentation head:** afc22b9178674cff190d099964c5794a5bee8a0e  
+**Grouped evidence/control update commit:** `b011e1e25023c298186f6f8f916e7f09e9499c27`  
 **Latest changed application candidate:** 8722e9f050851005c2b1db7ea7c75d58338e0393  
 **Purpose:** first-pass, row-by-row traceability for the M5 baseline A–P. This is an evidence index, not acceptance of the requirements.
 
