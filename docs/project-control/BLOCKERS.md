@@ -1,4 +1,4 @@
-# Session 478 — current B2G-9.3 blockers (12 December 2026)
+# Session 479 — current B2G-9.3 release blockers and 9.4 progression (12 December 2026)
 
 - **F9.3-010 — HARD BLOCKER for production DDL/ACL/RPC changes.** Production migration list is empty and no authoritative migration history exists. The current execution runtime still has no local repo checkout, Supabase CLI, psql, pg_dump, PostgreSQL server or Docker/Podman. Session 478 executed the candidate SQL on a clean synthetic PostgreSQL 17 fixture, but that does not establish the production schema baseline or migration provenance. Obtain an authorised CLI-enabled environment and create/reconcile a fresh read-only production schema-only baseline before any production DDL.
 - **F9.3-011 — OPEN.** Session 478's synthetic PostgreSQL 17 contract confirms the narrow candidate mail/push registry revokes and service-role-only RPC boundaries in the fixture. The 104 non-owner MAINTAIN tuples, broad postgres-owned defaults for future public objects, complete Jobs API ACL/exposure and owner API architecture decision remain unresolved. No production grants/default ACLs changed.

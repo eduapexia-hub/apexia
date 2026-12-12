@@ -151,6 +151,14 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
 
+### Session 479 continuation checkpoint — 12 December 2026
+
+- D-B2G-036 is the latest owner decision: B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY; B2G-9.4 START AUTHORIZED.
+- Owner approved deferring remaining owner-side/manual checks to the final M5 audit. They remain NOT RUN/UNVERIFIED; never call them PASS. Do not ask the owner to repeat this approval.
+- Production-readiness gates remain distinct and open: F9.3-003/004/005/006/007/008/009/010/011. F9.3-010 is a hard block only for production DDL/SQL/migration/ACL/RPC, not source-level 9.4 work.
+- Exact Session 478 technical basis: source `9e1039e11c04a2d5aa34d840398f995df5101828`; Actions 48971269926 all 4/4; mail 32/32; push 4/4; full web regression; row-free API; synthetic PG17 migration/concurrency contract. Full Session 479 decision/report is in project-control.
+- PR #32 branch remains open/draft/unmerged; do not merge/deploy. M5 remains not accepted; B2G-8.3 remains separately open; B2-F G-11 remains deferred; M6 closed/not eligible.
+
 ### Session 478 continuation checkpoint — 12 December 2026
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md`.

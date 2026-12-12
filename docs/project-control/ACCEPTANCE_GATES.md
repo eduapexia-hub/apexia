@@ -1,4 +1,28 @@
-# Acceptance authority — Session 478 exact candidate and frozen F9.3 matrix (12 December 2026)
+# Acceptance authority — Session 479 owner-approved qualified seal (12 December 2026)
+
+## Session 479 — D-B2G-036 owner-approved qualified seal
+
+**B2G-9.3: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY. B2G-9.4: START AUTHORIZED.**
+
+The owner has approved deferring outstanding owner-side/manual checks to the final M5 audit. They remain **NOT RUN / UNVERIFIED**, not passes. Independent review remains assigned to 9.5. The exact Session 478 candidate evidence is unchanged; source/test pass does not establish production readiness.
+
+| Finding | Current disposition after owner decision |
+|---|---|
+| F9.3-001 | Source remediation accepted with historical/provider/backup/alternate-copy qualification; no deletion claimed. |
+| F9.3-002 | Source/server-role boundary reviewed; manual owner positive/negative checks deferred to final audit. |
+| F9.3-003 | Source + synthetic PG17 contract pass; deployed push v3, subscription retention/cleanup and rollout remain production release gates. |
+| F9.3-004 | Owner inbox coverage known; data-rights case/identity/escalation/fulfilment SOP unverified; final operational audit gate. |
+| F9.3-005 | Source copy correction; deployed schedules/runtime/user-path checks remain release gates. |
+| F9.3-006 | Manual browser/device/assistive-technology/no-JS/contrast/zoom/responsive checks deferred to final audit; NOT PASSED. |
+| F9.3-007 | Nine anonymous route/projections are reachable without row values; hostile-path/security review and external-consumer/API-contract decision remain release blockers. |
+| F9.3-008 | Source + exact CI pass; deployed mail v4/provider verification remains a release gate. |
+| F9.3-009 | Source + synthetic PG17 SQL/concurrency contract pass; full production schema compatibility, provider/finalization and rollout remain release gates. |
+| F9.3-010 | **HARD BLOCKER for production DDL/SQL/migration/ACL/RPC only.** Authoritative read-only production schema-only baseline/provenance remains absent. It does not block source-level 9.4 regression. |
+| F9.3-011 | Narrow mail/push candidate ACL checks pass on synthetic fixture; full Jobs API, MAINTAIN and future-object default ACL disposition remain release blockers. |
+
+These are qualifications for development progression, not security clearance or deployment approval. No production migration, ACL, RLS, API setting, deployment, schedule, provider or data operation is authorised. M5 remains NOT ACCEPTED; B2G-8.3 remains separately open; M6 remains ineligible.
+
+---
 
 ## Session 478 evidence update
 
@@ -20,7 +44,7 @@ This is an automated synthetic PostgreSQL contract, not full production-schema c
 | F9.3-010 migration baseline | Production migration list empty; no authoritative CLI schema-only baseline/provenance. Synthetic PG17 fixture is not a production baseline. | **OPEN — HARD PRODUCTION DDL/ACL BLOCKER.** |
 | F9.3-011 least privilege | Narrow mail/push registry ACL candidate passed synthetic PG17 role-grant checks. Full Jobs API exposure, MAINTAIN and future default-ACL scope remain. | **PARTIAL SOURCE + SYNTHETIC PG17 CONTRACT PASS; FULL LEAST-PRIVILEGE ACCEPTANCE OPEN.** |
 
-**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. B2-F G-11 DEFERRED / OPEN / NOT SEALED. See Session 477 disposition matrix for full evidence and residuals.
+**Overall:** B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY (D-B2G-036). B2G-9.4 START AUTHORIZED. Production/release qualifications remain open. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. B2-F G-11 DEFERRED / OPEN / NOT SEALED. See Session 477 disposition matrix for full evidence and residuals.
 
 ---
 

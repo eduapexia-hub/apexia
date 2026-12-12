@@ -1,4 +1,16 @@
-# Authoritative current state — Session 478 (12 December 2026)
+# Authoritative current state — Session 479 (12 December 2026)
+
+## Session 479 — owner-approved qualified 9.3 seal; 9.4 progression authorised (12 December 2026)
+
+**Current disposition:** B2G-9.3 **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 **START AUTHORIZED**. This separates development progression from production release readiness.
+
+The owner expressly approved deferring remaining owner-side/manual checks to the final M5 audit and directed progression through 9.4 onward. The deferral is not a claim that manual tests passed. Independent review remains assigned to 9.5. The Session 478 exact-candidate evidence remains the technical basis: Actions 48971269926 SUCCESS on source candidate `9e1039e11c04a2d5aa34d840398f995df5101828`, all four jobs passed; mail 32/32, push 4/4; full web regression; row-free API probe; synthetic PostgreSQL 17 candidate-migration contract passed.
+
+**Hard release/production gates remain:** F9.3-003/004/005/006/007/008/009/010/011 residuals, including deployed mail v4/push v3, operational data-rights fulfilment, complete Jobs API/least-privilege review, manual accessibility/owner checks, and authoritative production schema-only baseline/provenance. F9.3-010 blocks production DDL/ACL/RPC, not source-level 9.4. No production changes are authorised.
+
+PR #32 remains OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; PR #33 untouched. M5 remains NOT ACCEPTED; B2G-8.3 remains separately open; B2-F G-11 remains deferred; M6 remains CLOSED / NOT ELIGIBLE.
+
+---
 
 ## Session 478 — PostgreSQL 17 candidate-migration contract and exact-head validation
 

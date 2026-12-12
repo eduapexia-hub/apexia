@@ -1,3 +1,31 @@
+## D-B2G-036 — Owner-approved qualified B2G-9.3 seal and B2G-9.4 progression (12 December 2026)
+
+**Approver:** Project owner, explicit instruction in the 2026-12-12 ChatGPT conversation. The owner confirmed that any remaining owner-side/manual approval needed to progress is approved, requested that unresolved manual checks be carried into the final project audit, and directed the team to complete the remaining sub-milestones, proceed through 9.4 onward, finish M5, and then move to M6.
+
+**Decision:** B2G-9.3 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY**. B2G-9.4 exact-SHA integrated regression is **START AUTHORIZED**. This is a bounded development-stage seal, not a production-readiness, security certification, deployment or M5 acceptance.
+
+**Basis:** Frozen F9.3-001…011 disposition in Sessions 477–478; exact PR #32 candidate source `9e1039e11c04a2d5aa34d840398f995df5101828`; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS, all four jobs; mail lifecycle/content tests 32/32; push validation 4/4; full web regression; row-free Jobs API probe; and exact candidate SQL executed against a disposable synthetic PostgreSQL 17 fixture with DDL/selected ACL/UTC reservation/rate-window/concurrency assertions. The PG17 fixture is not the complete production schema baseline.
+
+**Owner-approved qualifications / carry-forward — NOT PASSES:**
+- Manual owner-route positive/negative checks, actual browser/device/no-JS/keyboard/screen-reader/contrast/200% zoom/accessibility checks, and rendered responsive/device checks are deferred to the final M5 audit. Do not claim they were performed.
+- The data-rights mailbox/case/identity/escalation/fulfilment SOP remains unverified and is deferred to final operational/privacy audit. Inbox coverage is not represented as proof of fulfilment or an SLA.
+- Historical/provider/backup/alternate copies associated with F9.3-001 are not claimed deleted.
+- F9.3-003 and F9.3-008 are source/CI candidates only; production push v3 and mail v4 remain unchanged. Retention/account cleanup, provider and deployed lifecycle checks remain release gates.
+- F9.3-005 source wording is corrected; deployed schedules, runtime and actual user-path claims remain to be verified before release.
+- F9.3-007 anonymous route reachability is confirmed, but complete hostile-path/security review remains open. External/partner consumers remain UNKNOWN. The owner API contract choice (private/static-only versus a deliberately curated public API) is not inferred or silently selected.
+- F9.3-009 passed a synthetic PostgreSQL 17 contract and CI; full production-schema compatibility, migration provenance, provider finalization and rollout remain open.
+- **F9.3-010 remains a hard blocker for every production DDL/SQL/migration/ACL/RPC change.** The production migration list is empty and the authoritative read-only production schema-only baseline/provenance reconciliation is still absent.
+- F9.3-011 narrow mail/push candidate ACL checks passed on the synthetic fixture; the complete Jobs API exposure, 104 MAINTAIN tuples, broad future-object defaults and provider-owned default-ACL boundary remain unresolved.
+- Independent review remains assigned to B2G-9.5; it is not waived or misrepresented as complete.
+
+**Progression boundary:** These qualifications do not block source-level B2G-9.4 integration/build/regression. They continue to block the affected production feature claims, production migrations/ACL changes, deployment/release and final M5 acceptance until verified or separately dispositioned. Keep all non-passes visible in the final M5/R10 risk matrix.
+
+**Not authorised by this decision:** production schema/data/ACL/RLS/Auth/API-setting writes; production migration-history stamping; Edge Function deployment; Cron/schedule changes; email/push sends; provider calls; deletion/retention actions; secret changes; paid services; PR merge/close/retarget/rebase/force-push; M5 acceptance; or M6 kickoff. The existing specific-approval rules remain in force for those actions.
+
+**Affected records:** `ApexJobMasterGPT.md`, CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, DECISIONS, WORK_REGISTER.csv, EVIDENCE_INDEX, SESSION_LOG, M5_M6_MASTER_EXECUTION_PLAN, report index, Session 479 report, and PR #32 description.
+
+---
+
 ## D-B2G-035 — Owner-approved qualified B2G-9.2 closure and B2G-9.3 release (2026-12-10)
 
 **Approver:** Project owner, explicit instruction in current conversation: “Plz seal off 9.2 so that we can proceed to the next sub milestone.”
