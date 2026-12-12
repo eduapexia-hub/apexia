@@ -1,6 +1,7 @@
 // Read-only B2G-9.3 anonymous Jobs Data API probe.
-// Sends no Authorization bearer token (anon role only), returns no table rows,
-// and never prints response bodies or the public API key.
+// Sends the publishable key only as an API key; no Authorization bearer token.
+// Every successful GET is constrained to limit=0 and must return an empty array.
+// No table row bodies or response values are requested, printed, or retained.
 import { readFileSync } from "node:fs";
 
 const supabaseSource = readFileSync(new URL("../../lib/supabase.ts", import.meta.url), "utf8");
@@ -8,7 +9,7 @@ const readStringConstant = (name) => {
   const match = supabaseSource.match(new RegExp(`const ${name} = "([^"]+)";`));
   return match?.[1] ?? "";
 };
-const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\/+$/, "");
+const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\\/+$/, "");
 const publishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || readStringConstant("KEY_FALLBACK");
 
 if (!baseUrl || !publishableKey) {
@@ -20,10 +21,11 @@ const anonHeaders = {
   apikey: publishableKey,
   "Accept-Profile": "jobs",
   Accept: "application/json",
+  "Cache-Control": "no-store",
 };
 
 const results = [];
-async function probe({ name, method = "HEAD", path, headers = {}, body, expectStatus = [200], requireEmptyArray = false, reportCount = false }) {
+async function probe({ name, path, method = "GET", headers = {}, body, expectStatus = [200], requireEmptyArray = true }) {
   let response;
   try {
     response = await fetch(new URL(path, baseUrl), {
@@ -46,50 +48,38 @@ async function probe({ name, method = "HEAD", path, headers = {}, body, expectSt
   if (requireEmptyArray) {
     let payload;
     try { payload = await response.json(); } catch {
-      results.push({ name, status: "UNEXPECTED", http: response.status, detail: "non-JSON response" });
+      results.push({ name, status: "UNEXPECTED", http: response.status, detail: "non-JSON or empty response" });
       return;
     }
     if (!Array.isArray(payload) || payload.length !== 0) {
-      results.push({ name, status: "UNEXPECTED", http: response.status, detail: "expected an empty result; response values withheld" });
+      // Never log returned values. This assertion fails closed if a route returns rows.
+      results.push({ name, status: "UNEXPECTED", http: response.status, detail: "expected an empty array; response values withheld" });
       return;
     }
   }
 
-  let count;
-  if (reportCount) {
-    const range = response.headers.get("content-range") || "";
-    const match = range.match(/\/(\d+|\*)$/);
-    if (match && match[1] !== "*") count = Number(match[1]);
-  }
-  results.push({ name, status: "OBSERVED", http: response.status, ...(count === undefined ? {} : { visibleRowCount: count }) });
+  results.push({ name, status: "OBSERVED", http: response.status });
 }
 
-const countHeaders = { Prefer: "count=exact", Range: "0-0" };
 await probe({
-  name: "jobs.job_sources — anonymous base-table row reachability",
-  path: "/rest/v1/job_sources?select=host",
-  headers: countHeaders,
-  reportCount: true,
+  name: "jobs.job_sources — anonymous table privilege (zero rows)",
+  path: "/rest/v1/job_sources?select=host&limit=0",
 });
 await probe({
   name: "jobs.job_sources — operational-column projection (zero rows)",
   path: "/rest/v1/job_sources?select=watch_urls,parser,egress,diag_conclusion,diag_at,diag_detail&limit=0",
 });
 await probe({
-  name: "jobs.job_notices — published-row reachability",
-  path: "/rest/v1/job_notices?select=host",
-  headers: countHeaders,
-  reportCount: true,
+  name: "jobs.job_notices — published-notice table privilege (zero rows)",
+  path: "/rest/v1/job_notices?select=host&limit=0",
 });
 await probe({
   name: "jobs.job_notices — payload/signature projection (zero rows)",
   path: "/rest/v1/job_notices?select=memo,payload,signature,source_file,stage&limit=0",
 });
 await probe({
-  name: "jobs.jobs_live_version — anonymous base-table reachability",
-  path: "/rest/v1/jobs_live_version?select=version",
-  headers: countHeaders,
-  reportCount: true,
+  name: "jobs.jobs_live_version — anonymous table privilege (zero rows)",
+  path: "/rest/v1/jobs_live_version?select=version&limit=0",
 });
 await probe({
   name: "jobs.authority_public — contact/notes projection (zero rows)",
@@ -104,31 +94,30 @@ await probe({
   path: "/rest/v1/notice_public?select=memo&limit=0",
 });
 await probe({
-  name: "jobs.search — anonymous RPC invocation (unique no-match query)",
+  name: "jobs.search — anonymous RPC reachability (unique no-match query)",
   method: "POST",
   path: "/rest/v1/rpc/search",
   headers: { "Content-Profile": "jobs", "Content-Type": "application/json" },
-  body: JSON.stringify({ q: "__apexia_b2g93_session470_no_match_7f3e91c4__" }),
-  requireEmptyArray: true,
+  body: JSON.stringify({ q: "__apexia_b2g93_session471_zero_result_3c82f1a9__" }),
 });
 await probe({
   name: "jobs.watch_config — negative control (should deny anon SELECT)",
   path: "/rest/v1/watch_config?select=authority_slug&limit=0",
   expectStatus: [401, 403],
+  requireEmptyArray: false,
 });
 
 for (const item of results) {
-  const suffix = item.visibleRowCount === undefined ? "" : `; visible rows reported by PostgREST: ${item.visibleRowCount}`;
   const detail = item.detail ? `; ${item.detail}` : "";
-  console.log(`${item.status}: ${item.name}${item.http ? ` (HTTP ${item.http})` : ""}${suffix}${detail}`);
+  console.log(`${item.status}: ${item.name}${item.http ? ` (HTTP ${item.http})` : ""}${detail}`);
 }
 
 const blocked = results.filter((x) => x.status === "BLOCKED");
 const unexpected = results.filter((x) => x.status === "UNEXPECTED");
 if (blocked.length || unexpected.length) {
-  console.error(`Probe incomplete: ${blocked.length} network-blocked and ${unexpected.length} unexpected result(s). No response rows were printed.`);
+  console.error(`Probe incomplete: ${blocked.length} network-blocked and ${unexpected.length} unexpected result(s). No response values were printed.`);
   process.exitCode = 1;
 } else {
   const observedExposure = results.filter((x) => x.status === "OBSERVED" && x.http === 200).length;
-  console.log(`Probe completed: ${observedExposure} anonymous routes/field projections returned HTTP 200; the negative control was denied. This records exposure; it is not a security pass.`);
+  console.log(`Probe completed: ${observedExposure} anonymous routes/projections returned HTTP 200 with zero rows; the negative control was denied. This records reachability, not a security pass.`);
 }
