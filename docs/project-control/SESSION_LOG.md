@@ -1,3 +1,17 @@
+# Senior Session 484 — B2G-8.3 atomic release pointer and bounded owned-cache recovery (12 December 2026)
+
+- Continued on existing PR #29 branch `senior/b2g8-relay-recovery-2026-12-09`; exact changed candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a`.
+- Added single read-back-verified release-state metadata pointer (active + previous), retaining old two-key metadata only as read-only compatibility source.
+- Resource body writes now read back and revalidate digest/MIME/length before marker commit; marker read-back is verified too.
+- Added manifest `maxOwnedCacheBytes` validation, finite-quota admission, bounded LRU eviction limited to resources with valid Apexia-owned markers, previous-release-first eviction, one retry and fail-closed unknown quota. Read accesses update LRU timestamp on a five-minute cadence; freshness timestamp stays immutable.
+- Actions 48986265778 (push) and 48986272018 (PR) SUCCESS on exact candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a`: offline-cache suite 21/21; worker safety 7/7; B2G-8.4 network UX 28/28; AdminEditors 16/16; B2G-8.5 source contracts 10/10; TypeScript/build/routes/bank/artifact checks pass.
+- Build inventory: 1,327 resources / 81,678,878 decoded bytes; trust remains UNSIGNED_NETWORK_ONLY because no production signing key is configured.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED. Per-resource commit remains separate from release pointer; no release-wide download transaction. Signing key custody, physical Android/browser/storage/manual offline/update/rollback validation and production cache activation remain NOT RUN / blocked.
+- No signing key/secret read/write, DB/Auth/RLS/schema change, provider call, production deployment, cache activation, paid service, merge/close or device test.
+- Next: continue exact-scope B2G-8.3 supported-device/trust evidence and update R10; preserve every unperformed production/device gate.
+
+---
+
 ## Senior Session 436 — B2G-8.3 offline-cache implementation and validation (2026-12-09)
 
 - Starting branch head: `6bd9265b072ea9e754d46943b5655c0ac39405e2`; branch `senior/b2g8-relay-recovery-2026-12-09`; tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
