@@ -1,3 +1,15 @@
+# Senior Session 483 — M5 R10 crosswalk and Supabase configuration recovery (12 December 2026)
+
+- Expanded R10 working matrix to v0.1. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11 statuses, key CF-M5 residuals, exact-candidate validation and unknown legacy A–P/G definitions. Not complete and not M5 acceptance.
+- At PR #32 source head `8722e9f050851005c2b1db7ea7c75d58338e0393`, integrated Actions 48984222318 completed 5/6 jobs PASS. Web/build, mail lifecycle, Python readers, B2G-7.3 and synthetic PostgreSQL 17 passed. Anonymous Jobs API job failed closed before HTTP because GitHub Variables were absent; log explicitly says no request was sent. Actions 48984222267 isolated B2G-7.3 SUCCESS.
+- Removed stale committed Supabase URL/key fallback from `lib/supabase.ts`; require modern `sb_publishable_` key and HTTPS project URL, and changed login status to actual client configuration. Local study profiles remain local.
+- Owner reports previous Supabase keys deleted/revoked. PR #34's `.env.example` placeholders fetched back with no secret-key format; historical git object not rewritten; old credential must stay revoked.
+- Owner must add modern URL/publishable key to GitHub Actions Variables and Cloudflare Pages environment, and server-only keys to Supabase Edge Function Secrets. No credential values accessed or exposed.
+- No production DB/schema/ACL/RPC operation, provider request, mail/push send, secret write, deployment, paid service, merge, history rewrite, M5 acceptance or M6 kickoff.
+- Next: secure configuration owner task, then API probe/integrated validation; continue A–P and G gate definition recovery and evidence joins for R10.
+
+---
+
 # Senior Session 482 — B2G-9.5 owner acceptance and B2G-9.6 product disposition (12 December 2026)
 
 - Owner reviewed 9.5 packet, Session 480 and prior repository review links and approved the work. D-B2G-038 records OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS. Sole-owner review is not independent.
