@@ -98,28 +98,32 @@ The authoritative legacy gate definitions and historic dispositions are transcri
 
 **Important:** Later B2G work adds evidence to legacy gates but does not silently rewrite the legacy gate's denominator or original requirement. G-09/G-10 PASS statements above are bounded to their cited validation/candidate scope. G-13 remains NOT ACCEPTED until M5 itself is explicitly accepted.
 
-## 6. Legacy 23-Nov A–P obligations
+## 6. Legacy M5 A–P baseline crosswalk
 
-The 16 legacy A–P obligations remain mandatory inputs to R10. The current master execution plan specifies their inclusion but this revision has not yet recovered a single authoritative per-letter A–P definition table. No letter is silently marked complete.
+**Authoritative definition source:** `docs/m5/M5_BASELINE.md`, sections A–P. The baseline labels each item [BLUEPRINT], [ENG] or [OPEN]. This A–P crosswalk is distinct from the G-01…G-13 gate table.
 
-| Legacy obligation | R10 status |
-|---|---|
-| A | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| B | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| C | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| D | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| E | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| F | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| G | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| H | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| I | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| J | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| K | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| L | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| M | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| N | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| O | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
-| P | DEFINITION / EVIDENCE MAPPING NOT YET RECORDED |
+| Letter | Original meaning | Current evidence / disposition | R10 action |
+|---|---|---|---|
+| A | M5 objective: readers for West Bengal government recruitment sites, supplying real, sourced notices to Jobs. | Reader/discovery/classification code and captures exist, but source/family/host coverage remains partial. | PARTIAL. Map each in-scope site, reader, data outcome and source evidence. |
+| B | Authoritative scope: S3WaaS 25, WordPress 7, custom HTML/ASP 28, NIC 2; discovery; extraction; verbatim-first two-stage publish; six kinds; archive reader for server-unreachable hosts. Older Worker/Cron/15-minute v1 scope is superseded. | 62 host assignments reconstructed; CF-M5-07 has 13 family + 2 listing disputes; 4/7 WP HTML profiles verified; custom and NIC coverage incomplete; Stage 1/2 persistence and archive reader incomplete. | PARTIAL. Reconcile family counts and host assignments; keep superseded v1 runtime out of M5. |
+| C | Functional F1–F7: all 62 parseable-host readers; listing/page discovery; title/description/dates/attachment/source extraction; Stage 1 before Stage 2; six kinds; archive reader; explicit EMPTY/UNRECOGNISED/unreachable states. | Reader and discovery code exists; 287 M5 Python tests passed on the prior exact candidate. Full real-family/host coverage is not proved; DB-backed Stage 1/2 absent; archive work open. | PARTIAL. Map each F requirement to code, fixture, denominator and current status. Do not equate unit tests with coverage. |
+| D | Candidate journeys: publisher title/dates and official link; meaningful kind; unreadable-site copy must not claim “no notices”. | Truthfulness source/CI reviewed; manual route/device testing remains unverified. | PARTIAL. Map each journey state/copy to M2/M4 consumers and preserve NOT RUN manual checks. |
+| E | Data contract: Stage 1 notice fields, lifecycle states and host route states; source corpus/readiness inputs. | SQL has notifications_posts, sources and feed_items; no job_notices DDL found; deployed schema and approved persistence contract unverified. | OPEN / WP-M5.6 BLOCKED. Do not invent a table or repurpose feed_items.raw. |
+| F | Architecture: Next.js static export, Node Jobs generation, Python standard-library readers emitting JSON; no third-party parser. No schedule/Worker/Cron/paid service in M5. | Reader architecture and offline tests exist; provider/host availability and data persistence remain separate dependencies. | PARTIAL. Preserve Python/Node boundary and $0/no-runtime limit. |
+| G | Provenance: verbatim title/description/date strings; strict dates with raw fallback; listing/source and attachment URL; news is reported, never official. | Parser tests exercise verbatim and raw-date handling; real family fixtures and source denominators are thin. | PARTIAL. Require hash-pinned real fixtures per family; never infer unsupported values. |
+| H | UX: M5 adds no screen; use existing M2/M4 card; no colour-only status, invented count or broken-looking empty state. | Existing M2/M4 components and automated contracts passed; no new M5 screen. Real-device rendering remains unverified. | SOURCE/AUTOMATED EVIDENCE; MANUAL OPEN. Avoid new M5 UI scope. |
+| I | Accessibility: no new M5 interface; M8 holds formal accessibility certification. | B2G-2 automated contracts passed; physical Android/browser, keyboard, screen reader, contrast, zoom/reflow and no-JS checks remain NOT RUN where no evidence exists. | AUTOMATED PARTIAL; MANUAL NOT RUN. Do not claim accessibility certification. |
+| J | Performance: [OPEN] in blueprint; linear parsing/short tests are [ENG] proposals. Cadence and quotas belong to M6. | B2G-8.6 has qualified performance/integrity regression; no owner-approved M5 reader SLA or cadence found. | OPEN. Do not invent an M5 performance budget; keep cadence in later runtime work. |
+| K | Offline/local data: offline-first applies to the reading interface, not the readers; readers run outside browser and write to data store. | Offline/UI work has 8.4–8.6 qualified seals; B2G-8.3 remains OPEN; persistent M5 Stage 1/2 storage remains unverified. | PARTIAL. Keep offline UI, reader ingestion and database persistence distinct. |
+| L | Security/privacy: no personal data, no login, no government-ID/card account; no credentials in repo; readers request public pages only. | Reader boundary is public-source/offline. Supabase credentials were rotated/deleted; PR #34 replaces tracked .env values; Jobs API and complete least privilege/data-rights remain open. | PARTIAL. Keep public-only capture, credential hygiene and API/data-rights gates explicit. |
+| M | WP-M5.1–M5.8 sequence: initial reader; discovery; WordPress; custom HTML/ASP; NIC; two-stage persistence; archive reader; final acceptance. | WP-M5.1 historical DONE; M5 Python 287 tests; WP-M5.2 partial discrepancies; WP-M5.3 4/7 WP profiles; WP-M5.4 partial; WP-M5.5 NIC uninspected; WP-M5.6 blocked; WP-M5.7 and WP-M5.8 incomplete. | IN PROGRESS. Reconcile current work register over stale original Next/Planned labels. |
+| N | Testing: hash-pinned fixtures; independently sourced expected values; break-it tests; offline/no-network test execution; dated live probes; reconciled counts. | M5 Python 287/287 and B2G-7.3 74/74 passed on prior candidate; latest changed candidate 5/6 (API job stopped before HTTP due missing vars). Host-family denominator remains partial. | PARTIAL. Join each test to fixture hash, host, date, SHA and denominator. |
+| O | O1–O7 acceptance tests: family ITEMS/EMPTY/UNRECOGNISED fixtures; verbatim data/source URL; explainable classifier/unclassified; explicit states for 62 + 83 hosts; Stage 1 before Stage 2; archive coverage/decision; all tests pass on final SHA with NOT RUN recorded. | Baseline marks O1–O7 **[ENG] proposed, pending owner confirmation**; CF-M5-13 says owner confirmation not located. Session 482 approved 9.5 progression, not M5 exit criteria or M5 acceptance. Evidence is partial across the seven tests. | PROPOSED / NOT CONFIRMED. Keep CF-M5-13 open; obtain a precise owner decision if O1–O7 are to become formal M5 exit tests. Do not mark passed or waived. |
+| P | Exclusions: scheduling/cadence/state machine/dedupe/parent links/correction propagation to M6; monitoring/egress/route fallback/incident log to M7; voice/accessibility certification/CI budgets/launch/analytics to M8; specified deferred/future work; superseded v1 runtime; no paid service or extra M4 feature. | Zero-cost and no Worker/Cron/paid-service boundary preserved; M6 closed; CF-11/12/13 remain separately dispositioned. | EXCLUSIONS PRESERVED. Do not import these items into M5 without an explicit owner scope change. |
+
+### O1–O7 approval and completion remain separate
+
+The baseline explicitly labels O1–O7 as engineering proposals pending owner confirmation. Session 482 accepted the 9.5 review with qualifications and authorised progression; it did not expressly approve O1–O7 as formal M5 exit tests and did not accept M5. CF-M5-13 therefore remains open. Even after criteria are confirmed, each evidence requirement must still pass or be explicitly owner-dispositioned.
 
 ## 7. Specific carry-forward / blocker register
 
