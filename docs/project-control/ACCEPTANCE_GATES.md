@@ -7,7 +7,7 @@ The current R10 working matrix revision 0.2 now carries forward the full legacy 
 - G-12 PARTIAL; do not equate owner-only review under D-B2G-037 with independent review/certification.
 - G-13 NOT ACCEPTED; 9.5 and 9.6 B2G dispositions do not accept M5.
  
-The 23-Nov per-letter A–P definition source remains unrecovered. It is still required in R10; no replacement titles are invented. Matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`. M5 remains NOT ACCEPTED.
+The A–P definitions are transcribed from `docs/m5/M5_BASELINE.md` and mapped in R10 v0.2. Their row-level evidence joins remain incomplete. O1–O7 are labelled [ENG] proposals pending owner confirmation; CF-M5-13 remains open. No replacement criteria are invented. Matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`. M5 remains NOT ACCEPTED.
 
 ---
 
