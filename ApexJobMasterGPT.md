@@ -151,6 +151,17 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
 
+### Session 477 continuation checkpoint — 12 December 2026
+
+- Latest frozen finding matrix and report: `docs/project-control/session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md`.
+- PR #32 branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10` remains OPEN/DRAFT/UNMERGED. Exact current source candidate: `9e69680e12ca2aba62f20d63b5ceb2c417de7155`; later Session 477 relay records are docs-only. Re-fetch the live PR head before the next write.
+- Reapplied mail-content helper/tests from stale PR #33 onto #32: dynamic HTML escaped; HTTPS source URL validation and safe fallback; subject control-character/length guard. Actions `48960394976` SUCCESS on the exact candidate: web-regression, mail-lifecycle and row-free Jobs API probe all passed. Standalone probe `48960399356` SUCCESS.
+- PR #33 remains OPEN/DRAFT/UNMERGED/non-mergeable with stale base; not rebased, retargeted, closed or merged. Its content-safety source was reapplied to #32.
+- F9.3-007 route reachability is confirmed but security acceptance remains open; F9.3-010 remains the hard DDL blocker; F9.3-011 remediation remains open. The full F9.3-001…011 matrix is in the Session 477 report.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Preserve B2G-8.3 separately OPEN and existing qualified seals.
+- Next action: obtain an authorised checkout with Supabase CLI and PostgreSQL 17 tools for a fresh read-only production schema-only baseline. Do not apply DDL/ACL/RLS/Auth/API or deploy mail/push without separate explicit approval and baseline validation.
+
+
 ### Session 476 continuation checkpoint — 12 December 2026
 
 - PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10` at current documentation HEAD `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9`, based on PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. The exact tested application-source SHA is `c94a2bd72fea91879faa2845c549384d12e493fc`; Actions `48956124042` passed the anonymous Jobs probe, web regression and mail lifecycle jobs. Session 476's grouped control/report commit `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9` is documentation-only.
