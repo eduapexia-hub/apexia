@@ -1,7 +1,7 @@
 # M5 R10 — cross-package acceptance matrix, working revision 0.5
 
 **Status:** IN PROGRESS — A–P 16/16 FIRST-PASS JOINS (SESSION 485); R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 PARENT ROWS AND G-01…G-13 13/13 FIRST-PASS ROW-LEVEL TRACEABILITY JOINS (SESSION 486); O1–O7 EVIDENCE DETAIL ADDED (SESSION 487); CRITERIA REMAIN [ENG] PROPOSALS PENDING OWNER CONFIRMATION; NOT OWNER-ACCEPTED.
-**Session:** 486 — 12 December 2026 (Session485 A–P ledger retained). (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
+**Session:** 487 — 12 December 2026 (Session485 A–P and Session486 R/B/B2G/G ledgers retained). (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
 **Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
 **Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  

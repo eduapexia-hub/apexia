@@ -12,7 +12,7 @@
 
 **Published artifacts:** map blob 39011f414c0bb8c8f9281232d583935f15c02c78; report blob 47c941d7f2b2cac92debf97481788367b3e45d82; grouped commit 057ba57f273464c03eccf095f465e13a4f280d65 (fetched back).\n\n**Validation:** Session487 changed documentation/evidence only; no tests were run. Compare from 8722e9f… to starting HEAD c5c94a6… contained only control and session-report documentation; the 287/287 M5 Python result remains bound to exact SHA 8722e9f….
 
-**Next:** obtain the owner's explicit confirm/amend/decline decision on O1–O7 under CF-M5-13. The R9 API job separately requires a fresh public Supabase URL and modern publishable key configured by the owner in GitHub Actions repository Variables. No secrets in chat or Git. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+**R0 register hygiene:** WORK_REGISTER.csv has 243 populated data rows and all parse to 11 columns. Four older repeated Work IDs remain documented in docs/project-control/IDENTIFIER_COLLISIONS.md (blob 30ec1f4faf02870c7f5bbcbdf1a09d94e1e6ba17); Session487 preserved those historical rows and checked the new Work ID M5-R10-O1-O7-MAP-487 as unique. No historical ID was rewritten or deleted.\n\n**Next:** obtain the owner's explicit confirm/amend/decline decision on O1–O7 under CF-M5-13. The R9 API job separately requires a fresh public Supabase URL and modern publishable key configured by the owner in GitHub Actions repository Variables. No secrets in chat or Git. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
 
 ---
 
