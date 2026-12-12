@@ -52,6 +52,13 @@ This revision is an evidence-backed working crosswalk based on the active accept
 
 ## 4. B2G-5 through B2G-9 crosswalk
 
+### Session 484 B2G-8.3 implementation delta (12 December 2026)
+
+On separate implementation PR [#29](https://github.com/eduapexia-hub/apexia/pull/29), branch `senior/b2g8-relay-recovery-2026-12-09`, exact candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a` passed push Actions [48986265778](https://github.com/eduapexia-hub/apexia/actions/runs/48986265778) and PR Actions [48986272018](https://github.com/eduapexia-hub/apexia/actions/runs/48986272018). Source progress: atomic single-record active/previous release pointer with read-back; persisted resource body revalidation before marker commit; bounded quota-aware LRU eviction restricted to verified Apexia-owned resources; unknown quota fails closed. Suites: offline-cache 21/21, worker safety 7/7, B2G-8.4 network 28/28, AdminEditors 16/16, B2G-8.5 10/10; TypeScript/build/routes/artifact assertions passed.
+
+**B2G-8.3 remains OPEN / NOT SEALED.** Build output is UNSIGNED_NETWORK_ONLY (1,327 eligible resources / 81,678,878 decoded bytes). Per-resource commits remain separate; this is not a release-wide all-resource transaction. Production signing/key custody, real supported-device/browser Cache Storage quota/eviction/rollback tests, manual offline/update/multi-tab behavior and production cache activation/deployment remain NOT RUN / blocked. No production signing key/secret, deployment or Cache Storage activation occurred. See Session 484 report on PR #29.
+
+
 | Package | Current recorded position | R10 treatment |
 |---|---|---|
 | B2G-5 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — OFFLINE ONLY (D-B2G-019) | Reuse accepted offline contracts and tests. Preserve no live transport, durable DB atomicity/recovery, authenticated durable review/publication and account-headroom qualifications. |
