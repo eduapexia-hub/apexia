@@ -1,3 +1,9 @@
+## Session 478 — PostgreSQL 17 candidate-migration contract (12 December 2026)
+
+Added a disposable PostgreSQL 17 CI job for the existing PR #32 mail/push migration candidates. Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all four jobs: full web regression, mail lifecycle/content (32/32), push validation (4/4), row-free Jobs API probe, and synthetic PostgreSQL 17 DDL/ACL/UTC reservation/rollover/concurrency contract. The synthetic fixture is not an authoritative production schema baseline, migration provenance or rollout approval. Production migration list remains empty; mail v4/push v3 unchanged. F9.3-010 remains hard blocker; B2G-9.3 not accepted/sealed. See [Session 478 report](session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md).
+
+---
+
 ## Session 477 — frozen 9.3 matrix and current-head mail-content safety (12 December 2026)
 
 Session 477 consolidated the frozen F9.3-001…011 disposition and reapplied the mail-content safeguards from stale PR #33 onto current PR #32 without rewriting either PR branch. Exact source candidate `9e69680e12ca2aba62f20d63b5ceb2c417de7155` passed Actions run [48960394976](https://github.com/eduapexia-hub/apexia/actions/runs/48960394976): full web regression, mail lifecycle/content tests and row-free Jobs API probe. Source changes are not deployed. F9.3-010 remains the hard production DDL blocker; F9.3-007 route reachability is confirmed but security acceptance remains open; F9.3-011 remediation is still open. See [Session 477 finding matrix and report](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md).

@@ -1,3 +1,10 @@
+## Session 478 — 12 December 2026
+
+- [Session 478 PostgreSQL 17 candidate migration-contract report](session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md) — new disposable PostgreSQL 17 fixture applies the exact mail/push candidates; DDL, ACL/RPC, UTC reservation, throttle rollover and concurrency assertions pass. Synthetic fixture only; not production baseline.
+- Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828`; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS, all four jobs passed. Mail tests 32/32; push tests 4/4; full web regression and row-free Jobs API probe passed. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) also SUCCESS.
+- PR #32 OPEN/DRAFT/UNMERGED; PR #33 untouched. Production migration list remains empty; deployed mail v4/push v3 unchanged; no production operation.
+- F9.3-003/009 gained synthetic PG17 execution/concurrency evidence; F9.3-011 narrow ACL contract passed; F9.3-007 reachability confirmed/security open; F9.3-010 remains hard production-baseline blocker. B2G-9.3 not accepted/sealed.
+
 ## Session 477 — 12 December 2026
 
 - [Session 477 frozen F9.3-001…011 finding matrix and mail-content safety integration](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md) — consolidated scope, evidence, classification and remaining acceptance criteria for all eleven 9.3 findings; current PR #32 mail-content source integration; hard baseline and owner/manual/deployed gates.

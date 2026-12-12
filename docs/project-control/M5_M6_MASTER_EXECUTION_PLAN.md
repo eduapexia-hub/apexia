@@ -1,3 +1,13 @@
+## Session 478 addendum — disposable PostgreSQL 17 candidate contract (12 December 2026)
+
+Exact PR #32 candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all four jobs. A new disposable PostgreSQL 17 service job applied the exact existing mail/push candidate SQL files to a clean synthetic fixture and passed DDL, selected ACL/RPC, mail UTC reservation, push throttle rollover and concurrent-cap assertions. Mail lifecycle/content tests passed 32/32, push validation 4/4, full web regression and row-free Jobs API probe also passed. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) SUCCESS.
+
+The new validation is **synthetic fixture only**. It is not a production schema-only baseline, migration provenance, full schema compatibility or rollout approval. Production migration list remains empty; deployed mail v4/push v3 unchanged. F9.3-003/009 gained candidate test evidence; F9.3-011's narrow registry ACL contract passed; F9.3-007 remains reachability-confirmed/security-open; F9.3-010 remains hard blocker. No production changes. B2G-9.3 remains open/not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+
+**Next prerequisite:** obtain an authorised Supabase CLI/PostgreSQL 17 repo environment and generate/reconcile the read-only production schema-only baseline. Do not apply production SQL before baseline, review and separate approval.
+
+---
+
 ## Session 477 addendum — current F9.3 disposition matrix (12 December 2026)
 
 The frozen finding scope in §5.1 is consolidated with the Sessions 443–476 evidence in [Session 477's F9.3-001…011 disposition matrix](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md). This addendum updates statuses and current candidate evidence; it does not change the original acceptance criteria or any prior owner decision/seal.

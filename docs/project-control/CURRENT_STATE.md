@@ -1,4 +1,18 @@
-# Authoritative current state — Session 477 (12 December 2026)
+# Authoritative current state — Session 478 (12 December 2026)
+
+## Session 478 — PostgreSQL 17 candidate-migration contract and exact-head validation
+
+**Status:** B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. The existing mail and push SQL candidates now execute successfully against a clean synthetic PostgreSQL 17 fixture with ACL, quota, throttle-rollover and concurrent-cap assertions. This does not replace the authoritative production schema-only baseline; F9.3-010 remains the hard blocker.
+
+- PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, at exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828` (parent `df64188ba671cd36a575c2a49f882bea28ac73fe`). PR #33 remains untouched.
+- Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS on this exact SHA: all four jobs passed (web regression, mail lifecycle, row-free Jobs API and clean PostgreSQL 17 migration contract). Mail lifecycle/content: 32/32; push validation: 4/4. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) also passed.
+- The new PG17 job applies both existing SQL candidates to a minimal synthetic fixture and verifies DDL, selected role grants, mail UTC reservation, push rate-limit rollover and concurrent caps. It is not a production schema dump, full schema compatibility proof, migration-history reconstruction or rollout approval.
+- Read-only Supabase state: project ACTIVE_HEALTHY on PostgreSQL 17.11; production migration list empty; deployed mail-lifeline v4 and push-lifeline v3 remain unchanged.
+- F9.3-003/009 gained synthetic PG17 execution/concurrency evidence; F9.3-011 narrow mail/push ACL candidate checks passed. F9.3-007 reachability is reconfirmed but security acceptance remains open. F9.3-010 remains the production DDL blocker. F9.3-001/002/004/005/006/008 and owner/manual/deployed gates retain Session 477 qualifications.
+- No production SQL/DDL/ACL/RLS/API/Auth/provider/deployment/data action, secret access, billing, mail/push send or PR lifecycle change occurred.
+- **Next:** obtain an authorised CLI-enabled repo environment and create/reconcile the fresh read-only production schema-only baseline. Do not apply production migrations or start 9.4 until the frozen 9.3 gates and owner acceptance are met.
+
+---
 
 ## Session 477 — consolidated F9.3 disposition and current-head mail-content safety
 

@@ -1,18 +1,24 @@
-# Acceptance authority — Session 477 exact candidate and frozen F9.3 matrix (12 December 2026)
+# Acceptance authority — Session 478 exact candidate and frozen F9.3 matrix (12 December 2026)
 
-| Gate | Session 477 evidence | Acceptance boundary |
+## Session 478 evidence update
+
+Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all 4/4 jobs. The new clean PostgreSQL 17 job executed the two existing mail/push candidate SQL files against a clean **synthetic fixture** and passed DDL, selected ACL/RPC, UTC reservation, throttle rollover and concurrent-cap assertions. The same run passed full web regression, mail lifecycle (32/32 mail tests; 4/4 push validation tests) and the row-free Jobs API probe. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) also passed.
+
+This is an automated synthetic PostgreSQL contract, not full production-schema compatibility, a CLI-generated migration, an authoritative production schema-only baseline, migration provenance, deployment or owner acceptance. Production migration list remains empty; production mail v4/push v3 remain unchanged. F9.3-010 remains hard blocker; overall B2G-9.3 is not sealed.
+
+| Gate | Current evidence (Session 478 update) | Acceptance boundary |
 |---|---|---|
 | F9.3-001 location minimisation | IPAPI city/region and legacy Admin Students location source paths removed; narrow live sample checked. | **SOURCE-REMEDIATED / QUALIFIED.** No historic, provider, backup or alternate-path deletion claimed. |
 | F9.3-002 owner privilege | OwnerGate server-side authenticated identity/role boundary and live owner RLS previously reviewed. | **SOURCE/CATALOGUE REVIEWED; MANUAL POSITIVE/NEGATIVE OWNER-ROUTE AND WRITE TESTS OPEN.** |
-| F9.3-003 push lifecycle | PR #32 unsubscribe/rate-limit source candidate; production push v3 still lacks unsubscribe/RPC/table. | **SOURCE CANDIDATE ONLY; DEPLOYED/RETENTION/ACCOUNT-LIFECYCLE ACCEPTANCE OPEN.** |
+| F9.3-003 push lifecycle | PR #32 push unsubscribe/rate-limit candidate executes and passes synthetic PostgreSQL 17 DDL/ACL/rollover/concurrency checks in run 48971269926; deployed push v3 remains unchanged. | **SOURCE + SYNTHETIC PG17 CONTRACT PASS; DEPLOYED/RETENTION/ACCOUNT-LIFECYCLE ACCEPTANCE OPEN.** |
 | F9.3-004 data rights | Owner inbox and associate coverage confirmed by owner. SOP is draft/non-operational. | **QUALIFIED OPERATIONAL GATE OPEN:** mailbox test, case controls, identity verification, response/escalation and fulfilment unverified. |
 | F9.3-005 alert truthfulness | PR #32 copy correction and source guard included; active production schedules/functions remain. | **SOURCE CORRECTION; DEPLOYED RUNTIME AND USER-PATH VERIFICATION OPEN.** |
 | F9.3-006 accessibility | No real browser/device, keyboard, screen-reader, contrast, 200% zoom or no-JS acceptance recorded. | **MANUAL QA OPEN.** CI is not manual accessibility evidence. |
-| F9.3-007 Jobs API security | Exact-candidate row-free probe run `48960394976` passed: nine anonymous routes/projections 200; negative control 401; no row values read. | **REACHABILITY CONFIRMED; SECURITY ACCEPTANCE OPEN.** External consumers unknown; API architecture decision and hostile-path review remain. |
-| F9.3-008 mail lifecycle/content | Current PR #32 source contains mail lifecycle + content guards. Exact candidate run `48960394976` passed all three jobs, including mail Deno content tests and full web regression. | **SOURCE + AUTOMATED CI PASS; DEPLOYED MAIL v4 / PROVIDER VERIFICATION OPEN.** |
-| F9.3-009 quota/retry accounting | `last_attempt_at` and atomic UTC-day reservation source candidate retained; CI mocks pass. | **SOURCE CANDIDATE ONLY; CLEAN POSTGRESQL 17 / CONCURRENCY / ROLLOUT OPEN.** |
-| F9.3-010 migration baseline | Production migration list empty; no authoritative CLI schema-only baseline/provenance; no CLI or PostgreSQL tools in current runtime. | **OPEN — HARD PRODUCTION DDL/ACL BLOCKER.** |
-| F9.3-011 least privilege | Direct MAINTAIN and future-public-object defaults enumerated in Sessions 474–475. No ACL/default-ACL change or clean test. | **OPEN — REMEDIATION NOT IMPLEMENTED / CLEAN-TESTED.** |
+| F9.3-007 Jobs API security | Exact candidate run 48971269926 and standalone 48971269923 reconfirm nine anonymous routes/projections HTTP 200 and negative control 401; no row values read. | **REACHABILITY CONFIRMED; SECURITY ACCEPTANCE OPEN.** External consumers unknown; API architecture decision and hostile-path review remain. |
+| F9.3-008 mail lifecycle/content | Exact candidate run 48971269926 passed all four jobs; mail suite 32/32 including content guards and full web regression. | **SOURCE + AUTOMATED CI PASS; DEPLOYED MAIL v4 / PROVIDER VERIFICATION OPEN.** |
+| F9.3-009 quota/retry accounting | Exact candidate mail SQL passed synthetic PostgreSQL 17 DDL, UTC reservation, cap, selected ACL and concurrent one-slot checks; mail Deno suite 32/32. | **SOURCE + SYNTHETIC PG17 / CONCURRENCY CONTRACT PASS; PRODUCTION-BASELINE / ROLLOUT / PROVIDER GATES OPEN.** |
+| F9.3-010 migration baseline | Production migration list empty; no authoritative CLI schema-only baseline/provenance. Synthetic PG17 fixture is not a production baseline. | **OPEN — HARD PRODUCTION DDL/ACL BLOCKER.** |
+| F9.3-011 least privilege | Narrow mail/push registry ACL candidate passed synthetic PG17 role-grant checks. Full Jobs API exposure, MAINTAIN and future default-ACL scope remain. | **PARTIAL SOURCE + SYNTHETIC PG17 CONTRACT PASS; FULL LEAST-PRIVILEGE ACCEPTANCE OPEN.** |
 
 **Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. B2-F G-11 DEFERRED / OPEN / NOT SEALED. See Session 477 disposition matrix for full evidence and residuals.
 

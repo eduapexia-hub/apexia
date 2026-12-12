@@ -1,3 +1,17 @@
+# Senior Session 478 — PostgreSQL 17 candidate-migration contract validation (12 December 2026)
+
+- Continued from Session 477 and reused the frozen F9.3-001…011 matrix; no broad earlier audit was repeated. Work ID `B2G9-3-PG17-MIGRATION-CONTRACT-478`.
+- Added a GitHub Actions job using a disposable `postgres:17` service, fixture/assertion SQL and a shell harness. It applies the exact existing mail and push candidate migrations and asserts DDL, selected mail/push ACL/RPC boundaries, UTC mail reservation, push validation/window rollover and concurrent mail/push cap behavior.
+- Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828`; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS, all 4/4 jobs: full web regression; mail lifecycle/content 32/32 plus push validation 4/4; row-free Jobs API probe; clean PostgreSQL 17 migration contract. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) SUCCESS.
+- The PostgreSQL job explicitly records its limit: clean **synthetic fixture only**, not the authoritative production schema baseline or rollout approval. Candidate SQL has still not been generated/recreated through the Supabase CLI.
+- Read-only Supabase state: ACTIVE_HEALTHY PostgreSQL 17.11; production migration list empty; deployed mail-lifeline v4 and push-lifeline v3 unchanged. No production DDL/SQL/ACL/RLS/API/Auth/deployment/provider/data write, secret access, mail/push send, paid resource or PR lifecycle action.
+- F9.3-003/009 gained synthetic PostgreSQL 17 execution/concurrency evidence; F9.3-011's narrow mail/push ACL candidate passed synthetic role-grant checks. F9.3-007 remains reachability-confirmed/security-open. F9.3-010 remains the hard production baseline blocker. Other Session 477 manual, operational, owner and deployed gates remain open.
+- PR #32 remains OPEN/DRAFT/UNMERGED; PR #33 untouched. B2G-9.3 not accepted/sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred/open/not sealed.
+- Next: obtain an authorised CLI-enabled repo environment and generate/reconcile a fresh read-only production schema-only baseline. Do not apply production SQL or start 9.4.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md`.
+
+---
+
 # Senior Session 477 — frozen 9.3 finding matrix and current-head mail-content safety integration (12 December 2026)
 
 - Continued from Sessions 475–476 and reused the frozen F9.3-001…011 acceptance scope; no broad 9.0–9.2, syllabus, authority, offline-cache or previously completed ACL source audit was repeated.

@@ -151,6 +151,16 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
 
+### Session 478 continuation checkpoint — 12 December 2026
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md`.
+- PR #32 remains OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828`, parent `df64188ba671cd36a575c2a49f882bea28ac73fe`. PR #33 untouched.
+- Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS on the exact candidate: web regression, mail lifecycle, row-free Jobs API probe and clean PostgreSQL 17 migration-contract jobs all passed. Mail Deno 32/32; push validation 4/4.
+- The PostgreSQL 17 job applied the exact mail and push SQL candidates to a clean **synthetic fixture** and verified DDL, selected ACL/RPC boundaries, UTC reservation, rate-window rollover and concurrent caps. This is not the authoritative production schema baseline, complete production-schema compatibility, CLI-generated migration or rollout approval.
+- Read-only production remains PostgreSQL 17.11 ACTIVE_HEALTHY; migration list empty; deployed mail-lifeline v4 and push-lifeline v3 unchanged. No production DB, deployment, provider or data operation occurred.
+- F9.3-003/009 gained synthetic PG17 test evidence; F9.3-011's narrow candidate ACL contract passed. F9.3-007 remains reachability-confirmed/security-open. **F9.3-010 remains the hard blocker:** obtain an authorised CLI-enabled checkout and generate/reconcile a read-only production schema-only baseline.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Do not start 9.4 or apply production SQL.
+
 ### Session 477 continuation checkpoint — 12 December 2026
 
 - Latest frozen finding matrix and report: `docs/project-control/session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md`.

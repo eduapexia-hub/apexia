@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 478)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 478 — PostgreSQL 17 candidate-migration contract validation](SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md) | Senior / `B2G9-3-PG17-MIGRATION-CONTRACT-478` | Adds disposable PostgreSQL 17 execution/ACL/concurrency coverage for the existing mail/push candidate SQL. Exact PR #32 candidate CI passed all four jobs. Synthetic fixture only; F9.3-010 production baseline blocker remains. No production changes. |
+
 ## New report — 12 December 2026 (Session 477)
 
 | Report | Owner / work ID | Summary |
