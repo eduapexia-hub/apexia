@@ -73,7 +73,7 @@ A later bounded read of `docs/project-control/ACCEPTANCE_GATES.md` lines 2290–
 - G-11 DEFERRED / OPEN / NOT SEALED under D-B2F-G11-014, retaining earlier PARTIAL / OPEN / BLOCKED technical evidence and every backup/restore criterion.
 - G-12 PARTIAL; owner-only policy D-B2G-037 is not independent certification. G-13 NOT ACCEPTED; B2G-9.5/9.6 decisions do not constitute M5 acceptance.
 
-The 23-Nov A–P individual definition source was not found in this pass. It remains explicitly unreconciled; the matrix does not invent letter titles. R10 remains IN PROGRESS.
+The A–P definitions were recovered from `docs/m5/M5_BASELINE.md` and mapped into R10 matrix v0.2; exact row-level evidence joins remain incomplete. O1–O7 are still [ENG] proposals pending owner confirmation under CF-M5-13. R10 remains IN PROGRESS.
 
 
 ## Session 483 addendum — A–P and G gate definitions recovered
