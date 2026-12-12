@@ -3,7 +3,7 @@
 - **R7 / B7 / G-06 / CF-M5-12: PARTIAL / OPEN.** A 71-row provisional manual captured-title regression was added from six existing hosts/four reconstructed P4 labels; the fixed sample matched 71/71 after rule refinement.
 - This is a curated, unbalanced, single-pass title-level regression—not representative accuracy, per-family metrics, or inter-rater agreement. It contains no real Admit card positive and only two cases each for Panel/Cancellation/Corrigendum.
 - All family identity remains `RECONSTRUCTED_CF_M5_07_OPEN`; WBCSC pagination and SHG historical-only limitations remain.
-- Implementation SHA: `d10399b925d945111ac7536a4794c29f3b57ba99`; push CI run `48996545912` is separately verified in the Session489 addendum.
+- Exact push run `48996545912` at code SHA `d10399b925d945111ac7536a4794c29f3b57ba99`: M5 Python 292/292 PASS and four other jobs PASS; anonymous Data API preflight BLOCKED before HTTP (missing modern public Variables; no request sent). Overall 5/6, not a green workflow. See Session489 report.
 - **M5 remains NOT ACCEPTED.** O1–O7 remain unadopted [ENG] proposals pending CF-M5-13 owner disposition. R8/R9 and production/manual gates remain unchanged.
 
 ---

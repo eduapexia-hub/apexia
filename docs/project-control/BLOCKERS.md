@@ -1,3 +1,9 @@
+## Session 489 final exact-CI disposition (12 December 2026)
+
+Implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`; push run `48996545912`: **5/6 jobs pass, overall workflow FAILURE**. M5 Python 292/292 PASS. The anonymous Jobs API job failed closed before HTTP because the current public URL/publishable-key GitHub Variables are absent; the job log states no request was sent. No secret was reused or changed. This does not constitute a successful API probe.
+
+---
+
 ## Session 489 — R7 / classifier evidence update (12 December 2026)
 
 CF-M5-12 is advanced but NOT closed. A 71-row provisional single-pass manual sample from six existing capture hosts/four reconstructed P4 labels matches its fixed regression 71/71. It is not representative accuracy or inter-rater evidence; no real Admit card positive exists, and Panel/Cancellation/Corrigendum each have only two examples. CF-M5-07 family/authority identity remains reconstructed. Next: wider non-cherry-picked holdout, real Admit card example, wider approved family coverage; new retrieval requires separate authority. No new requests were made in Session489.
