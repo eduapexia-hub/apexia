@@ -3114,3 +3114,5 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 
 
 
+
+- Session 483 addendum: A–P definitions recovered from `docs/m5/M5_BASELINE.md` and mapped in R10 v0.2; exact evidence joins remain open. CF-M5-13 keeps O1–O7 owner confirmation pending.
