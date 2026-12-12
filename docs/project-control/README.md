@@ -1,3 +1,9 @@
+## Session 472 — Jobs API consumer and migration-baseline reconciliation (12 December 2026)
+
+PR #32 remains OPEN/DRAFT/UNMERGED at `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`; PR #33 remains OPEN/DRAFT/UNMERGED with stale base and was not modified. Session 472 reused Session 471's exact row-free anonymous HTTP proof, completed the next bounded first-party consumer and read-only catalogue/migration-history delta, and reconciled the earlier curated-v2 vs private/static-only design conflict. First-party Jobs search uses generated static JSON; external/partner API consumers remain UNKNOWN. Production has 54 public/jobs relations, 9 functions and 45 policies; the Jobs schema has 19 tables and 8 legacy views, with anon/auth SELECT on three tables and all eight views. Production migration registry remains absent; no production change. B2G-9.3 remains open. See [Session 472 report](session-reports/SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md).
+
+---
+
 ## Session 471 — Jobs API anonymous HTTP confirmation and probe hardening (12 December 2026)
 
 PR #32 remains OPEN/DRAFT/UNMERGED; the tested source candidate was `57337afe570dbbb036b3dd84ecc20cf457a06170`. Session 471 confirmed anonymous Jobs Data API reachability with Actions `48646292140`; it also corrected an earlier probe that had returned one projected sample row from three relations. The new HEAD/limit=0 probe passed exact-SHA Actions `48949985733`: nine anonymous route/field/RPC checks HTTP 200, negative control HTTP 401, no relation rows returned. This confirms exposure, not a breach or security pass. F9.3-007 and F9.3-011 remain open; production migration baseline F9.3-010 remains open and blocks DDL. PR #33 remains open/draft with stale base; no production or PR lifecycle mutation. See [Session 471 report](session-reports/SESSION-2026-12-12-471-senior-B2G9-3-jobs-api-http-validation-and-probe-hardening.md).

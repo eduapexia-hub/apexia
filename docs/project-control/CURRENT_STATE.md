@@ -1,3 +1,22 @@
+# Authoritative current state — Session 472 (12 December 2026)
+
+## Session 472 — B2G-9.3 Jobs API consumer and migration-baseline reconciliation
+
+**Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-007 anonymous Jobs API reachability remains CONFIRMED; F9.3-010 migration baseline remains OPEN and blocks production DDL; F9.3-011 least privilege remains OPEN.
+
+- PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10` at `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`; base is PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`.
+- PR #33 remains OPEN / DRAFT / UNMERGED, stale base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; it is not mergeable and was not changed.
+- Session 471 corrected row-free probe remains applicable: Actions `48949985733` SUCCESS at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`. Four subsequent commits to current PR #32 HEAD changed documentation only; no app/test/workflow/build input changed.
+- First-party Jobs search uses generated static `/jobs/search.json` and `/jobs/search-terms.json`. External/partner API consumers remain UNKNOWN; GitHub code-search index availability is false for the two visible organisation repositories.
+- Read-only production catalogue: 54 public/jobs relations, 9 functions, 45 policies; Jobs contains 19 base tables and 8 legacy views. Anon/auth SELECT is present on 3 Jobs base tables and all 8 views. `jobs.search` is SECURITY DEFINER and client-executable. Public mail/push registry tables have RLS/no policies but broad client table grants; no write exploit is claimed.
+- Production migration list is empty and `supabase_migrations.schema_migrations` is absent. The 28-Nov schema snapshot is not a historical chain; 11 archived B2F migrations are validation-only evidence; the two 10-Dec mail/push migrations are unapplied source candidates.
+- An unresolved architecture choice exists between the older B2F curated `security_invoker` v2 API plan and Session 469's private/static-only plan. No Jobs API choice exists in the owner decision register; do not treat either proposal as production approval.
+- No production database/settings/function/ACL/RLS/deployment/PR-lifecycle change was made. No 9.4 work started.
+
+**Next action:** finish owner-facing API-contract disposition and authoritative baseline recovery manifest; then generate and clean-PostgreSQL-validate only the selected production-specific migration/rollback package. See [Session 472 report](docs/project-control/session-reports/SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md) and the updated [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+---
+
 # Authoritative current state — Session 471 (12 December 2026)
 
 ## Session 471 — B2G-9.3 Jobs API HTTP confirmation and probe hardening

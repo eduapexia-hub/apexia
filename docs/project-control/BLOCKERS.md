@@ -1,3 +1,13 @@
+# Session 472 — Jobs API consumer and production baseline blocker delta
+
+- **F9.3-007 — CONFIRMED anonymous HTTP reachability; security acceptance OPEN.** The row-free Actions `48949985733` remains exact evidence; nine anonymous route/projection checks returned HTTP 200 and the restricted `jobs.watch_config` negative control returned HTTP 401. Hostile-write, authenticated, abuse/rate-limit and full API-surface assessment remain open.
+- **F9.3-010 — OPEN / production DDL blocked.** Live migration list is empty and the production `supabase_migrations.schema_migrations` table is absent. The 28-Nov production-catalog snapshot is not a historical migration chain. The B2F recovered SQL chain is validation-only; the 10-Dec mail/push SQL files are unapplied candidates. Do not replay, stamp or apply.
+- **F9.3-011 — OPEN.** Anonymous/authenticated SELECT remains on three Jobs base tables and eight owner-privileged legacy views; `jobs.search` remains SECURITY DEFINER/client-executable. Trigger-function direct EXECUTE and `public.mail_log`/`push_log`/`push_subscriptions` grants require object-specific review; preserve helper-policy and trigger dependencies.
+- **Consumer contract remains unresolved.** First-party Jobs browser search uses static generated JSON; external/partner consumers remain UNKNOWN. The older B2F curated-v2 design and newer Session 469 private/static-only design are both proposals, neither an owner-approved production choice.
+- No SQL, schema, grants, RLS, Data API settings, functions, deployments, providers, data or PR lifecycle changes occurred. See Session 472 report.
+
+---
+
 # Session 471 — Jobs API HTTP confirmation and safe-probe correction
 
 ## Blocker delta

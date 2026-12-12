@@ -1,3 +1,29 @@
+## Session 472 addendum — consumer and baseline reconciliation (12 December 2026)
+
+**Status:** DESIGN DECISION OPEN — NOT APPROVED FOR PRODUCTION EXECUTION.
+
+### Updated evidence
+
+- The Session 471 row-free HTTP probe confirms anonymous reachability for the tested three Jobs base relations, selected operational field projections, four public view projections and `jobs.search`; the restricted `jobs.watch_config` control remains HTTP 401.
+- The current first-party browser search consumes generated static `/jobs/search.json` and `/jobs/search-terms.json`; it does not call the Jobs Data API.
+- External/partner consumers remain UNKNOWN. The organisation's visible `agent-toolkit` repository is developer tooling, and private GitHub code-search indexing is unavailable.
+- Production catalogue still exposes 3 Jobs base tables and 8 legacy views to anon/authenticated SELECT, and `jobs.search` is SECURITY DEFINER. The public mail/push operational tables also retain broad client grants while RLS is enabled and no policies exist.
+- Production migration-history table is absent and the Supabase migration list is empty. The 28-Nov schema reconstruction is explicitly a snapshot, not an applied historical chain. The B2F SQL archive is validation-only; B2G mail/push SQL is source-candidate only.
+
+### Reconciliation of the two earlier designs
+
+The Session 34 B2F compatibility plan proposes a curated `security_invoker` v2 view contract and a bounded invoker `jobs.search` where compatibility/public API need exists. Session 469 proposes a private `jobs` schema and static-only first-party discovery unless an external consumer is evidenced. These recommendations are alternatives, not conflicting production approvals. The owner decision register contains no specific Jobs API contract decision.
+
+### Current decision gate
+
+1. **Private/static-only target** is appropriate only after the owner confirms there is no supported external consumer and no public database API requirement. It should remove `jobs` from exposed Data API schemas and deny anon/auth access to its relations/functions.
+2. **Curated public API target** is appropriate if a genuine external consumer or explicit product API requirement is confirmed. It should expose only versioned `security_invoker` projections, safe columns and explicit publication policies; legacy owner-privileged views and source/watch operations remain unavailable; any retained search RPC must be bounded and invoker-based.
+3. Both choices require an authoritative baseline, consumer/dependency mapping, clean-PostgreSQL validation, rollback/recovery plan and specific owner approval before production DDL, ACL or Data API settings changes.
+
+No default has been silently selected. Preserve both as design candidates until the owner/product contract is resolved. Do not use the validation migration chain as a production baseline or replay candidate.
+
+---
+
 # Jobs Data API least-privilege disposition — Session 469
 
 Date: 11 December 2026

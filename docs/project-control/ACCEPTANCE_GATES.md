@@ -1,3 +1,17 @@
+# Acceptance authority — Session 472 (12 December 2026)
+
+| Gate | Session 472 status | Acceptance boundary |
+|---|---|---|
+| F9.3-007 API / hostile-path security | **ANONYMOUS REACHABILITY CONFIRMED; ACCEPTANCE OPEN** | Exact row-free HTTP probe proves tested route/field reachability only; hostile-write, authenticated and abuse paths remain untested. |
+| F9.3-010 production migration baseline | **OPEN — HARD DDL BLOCKER** | Production migration list empty; registry table absent; no safe baseline stamping or migration application. |
+| F9.3-011 least privilege | **OPEN** | Three Jobs base-table SELECT grants, eight legacy view SELECT grants, client-executable `jobs.search`, trigger function ACLs and public mail/push registry grants remain for object-specific disposition. |
+| Jobs API consumer contract | **UNRESOLVED** | Static first-party consumer confirmed; external/partner consumers unknown; owner choice between private/static-only and curated public API not recorded. |
+| Other F9.3 gates | **UNCHANGED / OPEN** | Deployed mail/push, retry/concurrency, data-rights, manual accessibility/device validation and owner/independent acceptance remain open. |
+
+**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Acceptance authority — Session 471 Jobs API HTTP confirmation (12 December 2026)
 
 | Gate | Session 471 status |

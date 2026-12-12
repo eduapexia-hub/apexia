@@ -1,3 +1,11 @@
+## New report — 12 December 2026 (Session 472)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 472 — Jobs API consumer and migration-baseline reconciliation](SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md) | Senior / `B2G9-3-JOBS-API-472` | Bounded first-party consumer inventory, organisation repository disposition, read-only production catalogue/trigger/ACL refresh, migration registry confirmation and reconciliation of the curated-v2 vs private/static-only API proposals. No production changes; 9.3 remains open. |
+
+---
+
 ## New report — 2026-12-12 (Session 471)
 
 | Report | Agent / task | Summary |
