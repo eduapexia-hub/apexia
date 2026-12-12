@@ -156,7 +156,7 @@ The baseline explicitly labels O1–O7 as engineering proposals pending owner co
 
 ## 9. R10 completion rules and next actions
 
-1. Recover the authoritative per-letter definition source for legacy A–P. G-01…G-13 criteria/statuses are now transcribed from the acceptance-gates table; verify each definition/version against the 23-Nov directive if it is later recovered. Do not invent missing A–P titles.
+1. Join each recovered A–P baseline definition to its exact artifact, denominator, decision, SHA/date, validation and residual. `docs/m5/M5_BASELINE.md` is the current definition source. O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13; G-01…G-13 are transcribed from the acceptance-gates table.
 2. Join every B0–B8 and R0–R9 work-register item to its controlling decision, report, artifact, denominator, exact tested SHA and residual.
 3. Resolve contradictions using the latest explicit owner decision; preserve historic status as history, not current fact.
 4. Reuse frozen baselines; reopen only for source/denominator/contract changes, failed invariants, changed security boundaries, stale evidence or a specific missing exit criterion.
