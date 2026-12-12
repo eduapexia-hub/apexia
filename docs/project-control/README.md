@@ -8,7 +8,7 @@ Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed [Actions 48974
 
 Under D-B2G-036, the owner accepted B2G-9.3 with explicit qualifications for development progression and authorized B2G-9.4. Outstanding manual/owner-side checks are deferred to the final M5 audit and remain NOT RUN/UNVERIFIED, not passes. Independent review remains assigned to 9.5. Production release gates remain open, including F9.3-010 (hard blocker for production DDL only); this does not block source-level 9.4.
 
-Added .github/workflows/b2g94-integrated-regression.yml for exact-SHA cross-package Node/Python/Deno, build, route, feed, M2B/M3/M4, B2G-1/2/7/8/9, mail/push, synthetic PG17 and row-free API checks. No production credentials, deployments or provider sends. See Session 479 report and D-B2G-036.
+The initially-created standalone .github/workflows/b2g94-integrated-regression.yml was removed because its PR trigger was not active from the base workflow catalogue; its jobs were moved into active .github/workflows/b2g93-mail-lifecycle.yml (display name B2G-9.4 integrated M5 regression) for exact-SHA cross-package Node/Python/Deno, build, route, feed, M2B/M3/M4, B2G-1/2/7/8/9, mail/push, synthetic PG17 and row-free API checks. No production credentials, deployments or provider sends. See Session 479 report and D-B2G-036.
 
 ---
 
