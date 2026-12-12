@@ -1,3 +1,18 @@
+# Session 475 — object-level ACL/default-privilege evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| Direct MAINTAIN ACLs | 104 non-owner tuples: service_role on 27 Jobs +27 public relations; anon/authenticated each on the same 25 public tables; owner/grantor postgres, no grant option. | Catalogue ACL evidence only; no direct MAINTAIN SQL or HTTP operation. |
+| Public anon/authenticated list | attempts, audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, follows, lesson_progress, lessons, mail_log, notifications_posts, plans, profiles, push_log, push_subscriptions, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions, tests. | RLS enabled on all 25; RLS does not remove object-level privileges. |
+| Postgres-owned defaults | 47 snapshot tuples remain; live has 59 in public/jobs, with 12 additional postgres self-grantee defaults in public (function 1, sequence 3, table 8). | Origin/timing of extra self-grants unresolved. |
+| Future public-object client defaults | postgres owner defaults give anon/authenticated eight table privileges, three sequence privileges and function EXECUTE. | Existing policy, not part of 12-tuple delta; needs consumer review and future-object tests. |
+| Provider defaults | 48 supabase_admin default tuples in public; additional provider-managed schemas excluded from application package. | Preserve; no provider ACL changes. |
+| Tool boundary | Supabase migration list returned empty; CLI and local repository checkout unavailable in this runtime. | No CLI schema-only dump or clean-PostgreSQL validation. |
+
+See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) and [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+---
+
 # Session 474 — ACL/default-privilege evidence
 
 | Evidence | Exact observation | Limitation |

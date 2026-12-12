@@ -1,3 +1,16 @@
+# Acceptance authority — Session 475 (12 December 2026)
+
+| Gate | Session 475 update | Acceptance boundary |
+|---|---|---|
+| F9.3-010 production migration baseline | Direct MAINTAIN ACL and target-schema default ACL detail now enumerated by read-only pg_catalog query. | **OPEN — HARD DDL BLOCKER.** Migration registry/list remains empty; no CLI-generated full schema-only baseline, semantic equivalence or migration provenance. |
+| F9.3-011 least privilege | 104 non-owner direct MAINTAIN tuples confirmed; existing public future-object defaults grant anon/authenticated all table privileges, sequence rights and function EXECUTE. Object-level targets documented. | **OPEN.** Design only; no ACL/default changed; clean PostgreSQL test, consumer mapping and specific owner approval outstanding. |
+| F9.3-007 API security | Earlier row-free Jobs HTTP reachability proof reused; no MAINTAIN HTTP operation tested. Jobs consumer decision unresolved. | **REACHABILITY CONFIRMED; ACCEPTANCE OPEN.** Full hostile-path/API review remains. |
+| Other F9.3 gates | No new deployed/manual/provider evidence from this package. | **UNCHANGED / OPEN.** |
+
+**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Acceptance authority — Session 474
 
 | Gate | Session 474 status | Acceptance boundary |

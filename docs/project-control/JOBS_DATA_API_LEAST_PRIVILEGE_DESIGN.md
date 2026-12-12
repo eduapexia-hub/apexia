@@ -1,3 +1,12 @@
+## Session 475 addendum — exact MAINTAIN and default-ACL object disposition (12 December 2026)
+
+A read-only Supabase pg_catalog query enumerated 104 non-owner direct MAINTAIN ACL tuples in public/jobs. All are owned by postgres, granted by postgres and have no grant option: service_role on 27 Jobs relations (19 tables + 8 views), service_role on 27 public tables, anon on 25 public tables and authenticated on the same 25 public tables. No anon/auth Jobs MAINTAIN tuple was found. The 25 public relations are attempts, audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, follows, lesson_progress, lessons, mail_log, notifications_posts, plans, profiles, push_log, push_subscriptions, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions and tests. See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) for full service-role object lists and limits.
+
+Default ACL results distinguish the snapshot delta from the existing public future-object policy. All 47 snapshot Postgres-owned tuples remain present; live has 59 Postgres-owned tuples in public/jobs, with 12 additional explicit public defaults to grantee postgres (function 1, sequence 3, table 8). The 48 supabase_admin public defaults are provider-owned and must be preserved. Other provider schemas remain out of application scope.
+
+The existing postgres-owned public defaults grant anon/authenticated all eight table privileges for future public tables, sequence SELECT/UPDATE/USAGE and function EXECUTE. This broad policy is separate from the 12 self-grantee delta and should be replaced by no blanket client defaults plus explicit grants after migration/consumer review. RLS does not replace object privilege minimization and does not row-filter TRUNCATE or MAINTAIN. No MAINTAIN SQL/HTTP operation was attempted.
+
+Object-by-object dispositions and a migration/rollback runbook are recorded in Session 475. No production grants, defaults, RLS, functions, schema, API setting or deployment were changed. F9.3-007/010/011 remain OPEN.
 ## Session 474 addendum — MAINTAIN ACL exposure (12 December 2026)
 
 The live production catalogue confirms 104 relation-level PostgreSQL `MAINTAIN` ACL tuples beyond the snapshot's explicit per-object GRANT statements:

@@ -1,3 +1,9 @@
+## Session 475 — object-level least-privilege disposition (12 December 2026)
+
+Read-only Supabase pg_catalog review enumerated 104 non-owner MAINTAIN ACL tuples across public/jobs and the exact anon/authenticated public objects affected. It separated 12 additional postgres self-grantee defaults from 48 provider-owned supabase_admin public defaults, and identified the existing broad anon/authenticated defaults for future public objects. Object-level dispositions and an approval-gated migration/rollback runbook are recorded. No production changes; F9.3-007/010/011 remain open. See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md).
+
+---
+
 ## Session 474 — ACL/default-privilege reconciliation (12 December 2026)
 
 Session 474 compared the 28-Nov snapshot's direct grants and default privileges to live PostgreSQL 17 ACLs. All 777 snapshot table/sequence privilege tuples, 7 schema ACL tuples, 29 function EXECUTE tuples and 47 Postgres-owned default-privilege tuples exist live. There are 104 additional MAINTAIN tuples: service_role on 27 Jobs relations and 27 public tables; anon/authenticated each on 25 public tables (all RLS-enabled and including mail_log, push_log and push_subscriptions). The snapshot also excludes 48 supabase_admin default ACL tuples. No production change. F9.3-010/011 remain open. See [Session 474 report](session-reports/SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md) and Session 473 baseline manifest.

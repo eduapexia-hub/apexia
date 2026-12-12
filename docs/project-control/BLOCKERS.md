@@ -1,3 +1,12 @@
+# Session 475 — object-level least-privilege and default-ACL delta (12 December 2026)
+
+- **F9.3-011 — OPEN.** Read-only live catalogue query confirms 104 non-owner direct MAINTAIN tuples: service_role on 27 Jobs +27 public relations; anon and authenticated on the same 25 public tables. All tuples are granted by postgres, have no grant option; the 25 public tables have RLS enabled. No maintenance SQL or HTTP operation was attempted.
+- **F9.3-011 — future-object defaults.** postgres-owned public defaults grant anon/authenticated all eight table privileges, sequence SELECT/UPDATE/USAGE and function EXECUTE for future public objects. This is an existing baseline policy, distinct from the 12 extra postgres self-grantee default tuples. Narrow only after migration/consumer review and disposable future-object tests.
+- **F9.3-010 — OPEN / production DDL blocked.** All 47 snapshot Postgres-owned default tuples remain; 12 extra public postgres self-default entries are enumerated (function 1, sequence 3, table 8). 48 supabase_admin public defaults are provider-managed and must be preserved. CLI schema-only baseline and migration provenance remain absent.
+- No production SQL, ACL/default-ACL, RLS, function, schema, API setting, maintenance operation, deployment or PR lifecycle change occurred. See Session 475 report.
+
+---
+
 # Session 474 — ACL/default-privilege baseline delta
 
 - **F9.3-011 — OPEN; additional database maintenance grants found.** The 28-Nov snapshot's 777 direct table/sequence privilege tuples are all present live. Live adds 104 MAINTAIN tuples: service_role on 27 Jobs relations and 27 public tables; anon and authenticated each on 25 public tables. Those 25 public tables are RLS-enabled and include mail_log, push_log and push_subscriptions.

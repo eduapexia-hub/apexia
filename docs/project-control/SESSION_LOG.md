@@ -1,3 +1,15 @@
+# Senior Session 475 — B2G-9.3 object-level least-privilege disposition (12 December 2026)
+
+- Continued from Session 474 at PR #32 HEAD df1c7c3dc729e2ddffcabdd772911178b76fdb32; Work ID B2G9-3-ACL-OBJECT-DISPOSITION-475. Reused Sessions 468–474; no broad re-audit.
+- Read-only pg_catalog query identified 104 non-owner MAINTAIN tuples: service_role on 27 Jobs +27 public relations; anon/authenticated each on the same 25 public tables. All owner/grantor postgres, no grant option. No maintenance statement or HTTP request.
+- Target-schema default ACLs: 47 snapshot Postgres-owned tuples remain; live has 59 Postgres-owned tuples in public/jobs (12 additional postgres self-grantee defaults in public: function 1, sequence 3, table 8) and 48 provider-owned supabase_admin defaults in public. Existing postgres-owned public defaults still grant anon/authenticated all table privileges, sequence rights and function EXECUTE for future objects.
+- Added object-level disposition and approval-gated migration/rollback runbook. No executable SQL candidate: authoritative CLI schema-only baseline and clean PostgreSQL validation remain missing. Supabase migration list empty; CLI/local checkout unavailable in this runtime.
+- No production SQL, ACL/default-ACL/RLS/function/schema/API setting/deployment/data change; no PR lifecycle/stack change. No Actions run because only docs changed.
+- F9.3-007/010/011 remain OPEN; B2G-9.3 not accepted/sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred.
+- Next: obtain CLI schema-only baseline in a local repo environment, reconcile semantic definitions and consumer decisions, then prepare exact clean-Postgres-tested candidate and inverse package for separate approval.
+
+---
+
 # Senior Session 474 — B2G-9.3 ACL and default-privilege reconciliation (12 December 2026)
 
 - Continued Session 473's read-only baseline comparison; Work ID `B2G9-3-ACL-BASELINE-474`; starting PR #32 HEAD `25b7ec21a540ed7d19f9163de86e46c436fd7186`.

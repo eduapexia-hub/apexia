@@ -142,6 +142,14 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Production mail-lifeline remained v4 in last read-only inspection. B2G-8.3 separately OPEN. Qualified seals D-B2G-031/034/035 remain unchanged. B2-F G-11 deferred; M5 not accepted; M6 closed.
 - **First next action:** consolidate F9.3-001…011 into one disposition matrix against frozen 9.3 scope. Then fix only confirmed in-scope defects and complete specific QA. Do not restart 9.0–9.2 or unrelated source/semantics work absent a trigger.
 
+### Session 475 continuation checkpoint — 12 December 2026
+
+- Active B2G-9.3 continuation is on PR #32 branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; re-fetch PR metadata and exact head before any next write.
+- Session 475 added read-only direct MAINTAIN ACL and target default-ACL evidence plus object-level dispositions. See CURRENT_STATE, SESSION_LOG, EVIDENCE_INDEX and the Session 475 report.
+- F9.3-007/010/011 remain open. Production migration list is empty; Supabase CLI and local repo checkout were unavailable in this runtime; no production write or migration validation was done.
+- Next: obtain a current CLI schema-only baseline in a local repository environment, reconcile semantic definitions and owner/API decisions, then prepare only a clean-tested and specifically approved migration/rollback package.
+- Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

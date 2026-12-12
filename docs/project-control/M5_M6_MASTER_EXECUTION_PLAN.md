@@ -187,3 +187,8 @@ B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-001/002/004/006/00
 ## 9. Update rules
 
 A milestone changes only when its frozen criteria and owner gates are met. Qualified seal preserves non-passes; deferred is not complete; blocked names the exact action it blocks; not run is never pass. Any scope, denominator, exception or acceptance change requires a decision record before execution.
+
+
+## Session 475 addendum — B2G-9.3 least-privilege evidence (12 December 2026)
+
+F9.3-011 now has exact read-only object-level evidence for 104 non-owner MAINTAIN tuples plus target-schema default ACL groupings. Existing postgres-owned public defaults grant client privileges for future public objects and require a tested least-privilege redesign. Provider-owned defaults are kept outside application writes. See Session 475 report and updated Jobs Data API design. F9.3-010 remains a hard production-DDL blocker because the CLI-generated schema-only baseline and migration provenance are still absent. No production changes; B2G-9.3 remains open and 9.4 remains unstarted.

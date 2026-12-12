@@ -1,3 +1,11 @@
+## New report — 12 December 2026 (Session 475)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 475 — Object-level least-privilege disposition](SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) | Senior / B2G9-3-ACL-OBJECT-DISPOSITION-475 | Exact read-only MAINTAIN ACL inventory, future-object defaults and provider-managed exclusions; object-level dispositions and approval-gated migration/rollback runbook. No production change. |
+
+---
+
 ## New report — 12 December 2026 (Session 474)
 
 | Report | Agent / task | Summary |

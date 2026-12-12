@@ -125,3 +125,33 @@ The 104 additional MAINTAIN tuples are not represented in the snapshot's per-obj
 F9.3-010 remains OPEN / production DDL blocked. F9.3-011 remains OPEN. No production ACL, SQL, migration, RLS, schema, function, data, deployment or settings change occurred.
 
 ---
+
+
+## Session 475 addendum — exact relation and default ACL disposition (12 December 2026)
+
+This read-only catalogue delta extends Session 474. It did not write to the database.
+
+### Direct MAINTAIN ACL tuples
+
+The public/jobs catalogue query returned 158 MAINTAIN rows, including 54 postgres owner self-ACL rows. The 104 non-owner tuples are owner postgres, grantor postgres, with no grant option:
+- service_role on 27 Jobs relations (19 base tables + 8 views);
+- service_role on 27 public tables;
+- anon on 25 public tables;
+- authenticated on the same 25 public tables.
+
+The 25 public relations with anon/authenticated MAINTAIN are: attempts, audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, follows, lesson_progress, lessons, mail_log, notifications_posts, plans, profiles, push_log, push_subscriptions, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions and tests. All have RLS enabled. The 27 public service_role relations are these 25 plus apexia_editorial_blueprint_upload_chunks and apexia_editorial_blueprint_versions. The Jobs service_role list is: authority, authority_post, authority_public, department, exam, exam_authority, exam_post, exam_public, job_notices, job_sources, jobs_audit, jobs_live_version, notice_public, notice_vacancy, post, post_department, post_public, register, register_member, register_public, source_public, vacancy, vacancy_post, vacancy_public, vacancy_supersedes, watch_config and watch_public.
+
+No maintenance SQL or HTTP operation was attempted. This is not evidence of row disclosure, DML, route callability or breach.
+
+### Default ACL groups
+
+Target schema live counts:
+- postgres owner / jobs: 3 sequence + 8 table tuples = 11; service_role only.
+- postgres owner / public: 4 function + 12 sequence + 32 table tuples = 48.
+- supabase_admin owner / public: 4 function + 12 sequence + 32 table tuples = 48; provider-managed.
+
+The 47 Postgres-owned defaults enumerated by the snapshot remain present. The 12 additional Postgres-owned entries are public self-grantee defaults to postgres: EXECUTE on future functions ×1, SELECT/UPDATE/USAGE on future sequences ×3, and eight table privileges on future tables ×1. Origin/timing is unresolved. The provider-owned supabase_admin public defaults are excluded from application migration writes. Defaults in cron, extensions, graphql/graphql_public, realtime, auth and storage are provider/system scope and were not changed.
+
+The existing postgres-owned public defaults continue to grant anon/authenticated all eight table privileges (including MAINTAIN, TRUNCATE, REFERENCES and TRIGGER), sequence SELECT/UPDATE/USAGE and function EXECUTE for future objects created by postgres. This is an existing baseline risk, not the 12-tuple delta. It must be tested and narrowed through a separate approved default-privilege design. No provider default ACL is to be blanket-rewritten.
+
+See Session 475 report and Jobs Data API least-privilege design for the object matrix, preconditions and rollback runbook. F9.3-010 remains open and blocks production DDL; F9.3-011 remains open.
