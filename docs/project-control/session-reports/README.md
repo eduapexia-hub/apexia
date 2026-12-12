@@ -1,3 +1,11 @@
+## New report — 12 December 2026 (Session 473)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 473 — Production baseline structural reconciliation](SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md) | Senior / `B2G9-3-MIGRATION-BASELINE-473` | Bounded comparison of the 28-Nov production catalogue snapshot with live public/Jobs object names, columns, function signatures, policy identities, constraint names, indexes, RLS state and application triggers. Strong structural parity; ACL/definition/managed-object and historical-chain qualifications remain. |
+
+---
+
 ## New report — 12 December 2026 (Session 472)
 
 | Report | Agent / task | Summary |

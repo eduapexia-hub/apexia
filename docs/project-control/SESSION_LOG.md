@@ -1,3 +1,15 @@
+# Senior Session 473 — B2G-9.3 production baseline structural reconciliation (12 December 2026)
+
+- Continued Session 472's next action; work ID `B2G9-3-MIGRATION-BASELINE-473`; started from live PR #32 HEAD `443e09e13ea614856651daf9b3cde96cff47cf11`.
+- Compared the archived 28-Nov production catalogue snapshot to the current live public/Jobs catalogue. Exact relation identity/type set: 46 tables, 8 views, 7 sequences (61 total). Column-name sets/counts match for all 46 tables. Nine function identity signatures and 45 policy identities match. 161 constraint names match. All 17 explicit snapshot indexes are present. The 46-table RLS-enabled set matches. Four application triggers in the snapshot were observed live.
+- Live has 13 additional non-internal triggers in cron/realtime/storage-managed schemas, excluded from the app snapshot. Snapshot excludes provider-managed extension objects and `supabase_admin` default ACLs.
+- Snapshot contains 220 GRANT statements / 2 REVOKEs. Current grant/default-privilege equivalence, all semantic DDL definitions, function/view bodies and extension/provider state are not yet reconciled.
+- Production migration list empty; `supabase_migrations.schema_migrations` absent. Snapshot is not historical migration chain. No baseline stamp or production change.
+- Created manifest `PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md` and Session 473 report. No application/SQL/test/workflow/production changes.
+- F9.3-010 remains OPEN / hard production-DDL blocker. Next: bounded semantic/ACL/default-privilege compare, then CLI-generated fresh schema-only pull/dump after specific approval for any production migration-history write.
+
+---
+
 # Senior Session 472 — B2G-9.3 Jobs API consumer and production baseline reconciliation (12 December 2026)
 
 - Continued from Session 471; no broad 9.0–9.2/source/syllabus audit repeated. Work ID `B2G9-3-JOBS-API-472`.

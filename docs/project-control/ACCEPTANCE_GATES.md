@@ -1,3 +1,16 @@
+# Acceptance authority — Session 473 (12 December 2026)
+
+| Gate | Session 473 status | Acceptance boundary |
+|---|---|---|
+| F9.3-010 production migration baseline | **OPEN — HARD DDL BLOCKER; STRUCTURAL SNAPSHOT PARITY IMPROVED** | Public/Jobs relation names/types, 46 table column-name sets/counts, function identity signatures, policy identities, constraint-name sets, RLS-enabled table set and four app triggers match the 28-Nov snapshot at the bounded level checked. ACL/default privileges and full semantic definitions remain unverified; migration history absent. |
+| F9.3-011 least privilege | **OPEN** | No grants/ACL/RLS/function changes; Session 472 object-level exposure and external consumer uncertainty remain. |
+| F9.3-007 API security | **ANONYMOUS ROUTE REACHABILITY CONFIRMED; ACCEPTANCE OPEN** | Session 471 row-free HTTP probe remains applicable; hostile-path and full security assessment not completed. |
+| Other F9.3 gates | **UNCHANGED / OPEN** | Deployed mail/push, concurrency, data-rights, manual accessibility/device validation and owner/independent acceptance remain open. |
+
+**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Acceptance authority — Session 472 (12 December 2026)
 
 | Gate | Session 472 status | Acceptance boundary |

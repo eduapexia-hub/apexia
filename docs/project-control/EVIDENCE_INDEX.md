@@ -1,3 +1,19 @@
+# Session 473 — production migration-baseline structural evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| 28-Nov schema snapshot | Blob `b5cf29aae63cc21d15372d62198e318718a2d7b0`; declares 46 tables, 8 views, 7 sequences, 9 functions, 45 policies, 4 triggers, 17 explicit indexes, 161 constraints; 220 GRANT statements and 2 REVOKEs. | Snapshot header says current state, not historical migration chain; excludes provider-managed extension objects and `supabase_admin` default ACLs. |
+| Live public/Jobs relation parity | 61 identities/types match: 46 tables, 8 views, 7 sequences. | Names/schema/type set only; not full definitions or provider-managed schemas. |
+| Column names | All 46 tables have matching column-name sets and counts. | Types, defaults, nullability, collation, identity/generated expressions, comments and order not compared. |
+| Functions and policies | Nine function identity signatures and 45 schema/table/policy-name identities match. | Function bodies/ACLs and policy expressions/roles were not compared in this manifest pass. |
+| Constraints / indexes | 161 constraint names match; 17 explicit snapshot index names present live. | Constraint relation/definition and index definitions not compared; live has 87 total indexes including constraint-backed indexes. |
+| RLS / triggers | RLS-enabled set matches across 46 tables; all four application triggers in snapshot observed live. | Live has 13 additional non-internal triggers in cron/realtime/storage provider schemas. No trigger tests run. |
+| Production migration history | Migration listing empty; `to_regclass('supabase_migrations.schema_migrations')` false. | No migration-history record created or stamped; full baseline remains open. |
+
+See [Session 473 baseline recovery manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md) and [Session 473 report](session-reports/SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md).
+
+---
+
 # Session 472 — Jobs API consumer and migration-baseline evidence
 
 | Evidence | Exact observation | Limitation |

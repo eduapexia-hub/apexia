@@ -1,3 +1,20 @@
+# Authoritative current state — Session 473 (12 December 2026)
+
+## Session 473 — production migration-baseline structural reconciliation
+
+**Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-010 remains OPEN / production DDL and ACL changes BLOCKED. The 28-Nov production-catalogue snapshot now has strong bounded structural parity with the live public/Jobs catalogue, but it is not a historical migration chain or full semantic/ACL baseline.
+
+- PR #32 started this session at `443e09e13ea614856651daf9b3cde96cff47cf11`; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base PR #31 `b4f50c6ab5716a1365645298347e6cc46e63145b`. Fetch live branch head before any next write.
+- Compared snapshot blob `b5cf29aae63cc21d15372d62198e318718a2d7b0` with current live public/Jobs catalogue: 46 tables, 8 views, 7 sequences; 61 relation identities match. All 46 tables have matching column-name sets/counts. Nine function identity signatures and 45 policy identities match; 161 constraint names match; 17 explicit snapshot indexes exist live; RLS-enabled table set matches (46); four app triggers are present live.
+- Live also contains 13 additional non-internal triggers in cron/realtime/storage-managed schemas. The archived snapshot explicitly excludes provider-managed objects and `supabase_admin` default ACLs.
+- The snapshot carries 220 GRANT statements and 2 REVOKE statements; current ACL/default-privilege equivalence has not yet been compared. Constraint/index definitions, function bodies/ACLs, view definitions/options and provider-managed object semantics remain open.
+- Production migration list remains empty and `supabase_migrations.schema_migrations` is absent. The snapshot header expressly says it is not a reconstructed historical migration chain.
+- No production schema/migration/ACL/RLS/policy/function/setting/data/deployment change occurred. No migration baseline was stamped. B2G-9.4 NOT STARTED.
+
+**Next action:** finish the bounded semantic/ACL/default-privilege comparison; then prepare a CLI-generated fresh schema-only pull/dump and compare it to the [Session 473 baseline recovery manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md). Any production migration-history write requires specific owner approval and applicable backup/rollback prerequisites. See [Session 473 report](session-reports/SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md).
+
+---
+
 # Authoritative current state — Session 472 (12 December 2026)
 
 ## Session 472 — B2G-9.3 Jobs API consumer and migration-baseline reconciliation

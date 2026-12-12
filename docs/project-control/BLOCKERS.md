@@ -1,3 +1,12 @@
+# Session 473 — production migration-baseline structural reconciliation
+
+- **F9.3-010 — OPEN / production DDL blocked.** The 28-Nov schema-only reconstruction has strong bounded public/Jobs structural parity with the current live catalog: 46 tables, 8 views, 7 sequences, 46 matching table column-name sets/counts, 9 function signatures, 45 policy identities, 161 constraint names and 17 explicit snapshot indexes all present; RLS-enabled table identities match (46); all four app triggers in snapshot were observed live.
+- **Qualification:** this is structural identity/name parity only. It does not prove constraint/column/index/view/function definitions, ACL/default-privilege equivalence, historical migration order, extension/provider objects or sequence/data state. Snapshot expressly excludes provider-managed extension objects and `supabase_admin` default ACLs. It contains 220 GRANT statements / 2 REVOKEs whose current semantic equivalence has not been compared.
+- **Production migration history remains absent:** `list_migrations` returns []; `supabase_migrations.schema_migrations` absent. Do not stamp or apply the 28-Nov snapshot, B2F validation archive or 10-Dec candidates.
+- See `PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md` and Session 473 report. No production change occurred.
+
+---
+
 # Session 472 — Jobs API consumer and production baseline blocker delta
 
 - **F9.3-007 — CONFIRMED anonymous HTTP reachability; security acceptance OPEN.** The row-free Actions `48949985733` remains exact evidence; nine anonymous route/projection checks returned HTTP 200 and the restricted `jobs.watch_config` negative control returned HTTP 401. Hostile-write, authenticated, abuse/rate-limit and full API-surface assessment remain open.
