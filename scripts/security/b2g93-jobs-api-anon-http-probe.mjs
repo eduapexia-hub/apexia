@@ -2,18 +2,21 @@
 // Sends the publishable key only as an API key; no Authorization bearer token.
 // Relation checks use HEAD + limit=0: they validate reachability without returning row bodies.
 // The search RPC uses a unique no-match value; its response must be an empty array.
-import { readFileSync } from "node:fs";
+// Do not fall back to source-committed credentials: the owner rotated/deleted the previous key.
+// The probe must use explicit GitHub repository Variables so a stale key cannot masquerade as configured.
+const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/\/+$/, "");
+const publishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? "";
 
-const supabaseSource = readFileSync(new URL("../../lib/supabase.ts", import.meta.url), "utf8");
-const readStringConstant = (name) => {
-  const match = supabaseSource.match(new RegExp('const ' + name + ' = "([^"]+)";'));
-  return match?.[1] ?? "";
-};
-const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\/+$/, "");
-const publishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || readStringConstant("KEY_FALLBACK");
+let validBaseUrl = false;
+try {
+  const parsed = new URL(baseUrl);
+  validBaseUrl = parsed.protocol === "https:" && parsed.hostname.endsWith(".supabase.co");
+} catch {
+  validBaseUrl = false;
+}
 
-if (!baseUrl || !publishableKey) {
-  console.error("BLOCKED: Supabase URL/publishable key configuration was not found; no request sent.");
+if (!validBaseUrl || !publishableKey.startsWith("sb_publishable_")) {
+  console.error("BLOCKED: Configure NEXT_PUBLIC_SUPABASE_URL and a current sb_publishable_ key as GitHub Actions repository Variables; no request sent.");
   process.exit(2);
 }
 
