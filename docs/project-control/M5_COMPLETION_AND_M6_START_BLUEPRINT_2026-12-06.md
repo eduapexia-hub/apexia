@@ -1,3 +1,11 @@
+## Session 481 governance update — D-B2G-037
+
+The project owner is the sole final reviewer and acceptance authority for Apexia milestone/sub-milestone reviews and M5 acceptance. No second human reviewer, external senior or GitHub reviewer is to be requested or made a prerequisite unless the owner explicitly changes this policy. This supersedes earlier second-person/independent-review wording in this forward plan. Owner-only review is not independent peer review and must not be labelled as such.
+
+This changes reviewer multiplicity only. It does not waive evidence, test, security/privacy, manual verification, production safety, denominator, residual-risk or explicit owner-acceptance requirements. For any future gate in this blueprint, record the owner's review outcome and qualifications. B2G-9.5 is owner-only technical review and finding disposition under D-B2G-037.
+
+---
+
 ## Session 270 addendum — B2G-6 documentary package and B2G-7 readiness (2026-12-06)
 
 This addendum supersedes the older checkpoint above for B2G-6 status only. B2G-6.1–6.8 are COMPLETE WITH QUALIFICATIONS at documented scope. B2G-6 overall is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY; no independent senior review was available and owner design acceptance is pending. The complete B2G-6.8 audit/handoff is `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`. B2G-7 readiness 7.0 remains BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register verification/disposition, syllabus coverage denominator/schema, detailed B2G-7 plan and separate owner acquisition-scope approval. No syllabus collection or runtime activity is authorized. M5 remains NOT ACCEPTED; separate M6 remains CLOSED / NOT ELIGIBLE.
@@ -141,7 +149,7 @@ This section preserves the established R0–R11/M5 work register. The current se
 - For every verified org/route, classify as direct competitive exam conductor, direct non-exam recruiter, notice publisher, application/exam vendor, shared route, historical/closed or unresolved.
 - Identify actual conducting/selecting body and linked exam/post/cycle; avoid inferred roles from name, notices, membership or vendor.
 - Complete cycle-specific role taxonomy and exact edge diff; preserve current 59 conducting edges as historical state until approved changes.
-- **Exit:** role labels/edges have first-party evidence, cycle scope and independent review; owner approves canonical change where required.
+- **Exit:** role labels/edges have first-party evidence, cycle scope and owner review under D-B2G-037; owner approves canonical change where required.
 
 ### R4 — Competitive exam inventory, source and cycle content
 - Complete 35-exam semantic review and exam/route/cycle denominator; resolve F03 high findings, including PSC-linked cycle/title/scope and MVI Technical 18/2024 where actual scheme/occurrence remains unverified.
