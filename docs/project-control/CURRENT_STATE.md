@@ -1,3 +1,27 @@
+# Authoritative current state — Session 483 (12 December 2026)
+
+## Session 483 — R10 crosswalk v0.1 and safe Supabase configuration gate
+
+**B2G-9.5:** OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS (D-B2G-038 / Session 482). Sole-owner review under D-B2G-037; not independent.
+
+**B2G-9.6:** TECHNICAL COMPLETE WITH QUALIFICATIONS; product report remains `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`.
+
+**M5 R10:** IN PROGRESS. Working crosswalk v0.1: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11, carry-forward items and a validation ledger. Legacy A–P and G-03…G-10/G-12/G-13 exact definitions still need authoritative recovery and row-by-row evidence joins. This is not final acceptance.
+
+**Current PR #32 branch source head:** `8722e9f050851005c2b1db7ea7c75d58338e0393` at Session 483 start; Session 483 docs descendants follow it. PR remains OPEN / DRAFT / UNMERGED. Current candidate Actions [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) ended **5/6 jobs PASS**: mail lifecycle, web regression/build, M5 Python, B2G-7.3 and synthetic PostgreSQL 17 passed. The anonymous Jobs API probe failed closed **before any HTTP request** because GitHub Variables `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` are absent. Actions [48984222267](https://github.com/eduapexia-hub/apexia/actions/runs/48984222267) isolated B2G-7.3 suite SUCCESS. Do not claim current branch head has 6/6 pass.
+
+**Supabase configuration:** owner reports the exposed old keys were deleted/revoked. PR #32 removes the source-committed URL/key fallback from `lib/supabase.ts`, requires a modern `sb_publishable_` browser key, and makes login report the actual configuration state. The API-probe workflow/script uses only explicit GitHub repository Variables and fails closed if missing. The current Supabase modern publishable-key configuration is not available to the workflow. Local study profiles remain local; database-backed features are unavailable pending secure configuration.
+
+**Public credential cleanup:** PR #34 (`security/remove-exposed-env-example-key-2026-12-12`) OPEN / DRAFT / UNMERGED; current head `d2ed3decfb0a641965b7f97b96179ab4cc585620`. Fetched-back `.env.example` contains placeholders only and no `sb_secret_` format. The historical Git object remains; the old key must stay revoked. No history rewrite or PR merge occurred.
+
+**Email:** Brevo / 275/day owner cap / yellow-gold Apexia template confirmed in production v4 and branch source. Production mail v4 and push v3 remain deployed; atomic reservation candidate is not deployed. No mail send/provider request; actual Outlook rendering and delivery remain unverified.
+
+**Still open:** B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; G-01 NOT PASSED; G-02 FAIL / OPEN; B2/B3/B4/B5/B6/B7/B8 and R1–R8 remain at the dispositions shown in R10 v0.1; F9.3-010 blocks production DDL/SQL/migration/ACL/RPC; Jobs API security/consumer/API contract/full least-privilege, data-rights/retention, manual device/accessibility and production service verification remain open or unverified. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+**Next:** owner creates a new modern publishable key and configures the safe GitHub Actions / Cloudflare public variables and server-only Supabase Edge Function secrets in their respective provider consoles. Then run the exact-head anonymous API probe and current-candidate integrated suite. In parallel, continue R10 by recovering A–P and G definitions and joining existing evidence. No secret values in chat or Git.
+
+---
+
 # Authoritative current state — Session 482 (12 December 2026)
 
 ## Session 482 — B2G-9.5 owner acceptance; B2G-9.6 product disposition
