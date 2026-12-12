@@ -1,3 +1,17 @@
+## Session 482 addendum — 9.5 owner acceptance, 9.6 product disposition, R10 next (12 December 2026)
+
+B2G-9.5 is **OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS** under D-B2G-038. The owner reviewed the packet, Session 480 and prior review materials and approved progression. Owner-only review is not independent peer review.
+
+B2G-9.6 is **TECHNICAL COMPLETE WITH QUALIFICATIONS**; see `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`. Not M5 acceptance.
+
+Email settings confirmed from source: Brevo SMTP API, `BREVO_API_KEY`, `APEXIA_FEED_KEY`, owner cap 275/day, and Apexia yellow/gold HTML. Production mail-lifeline v4 remains active with these settings. Candidate atomic reservation/retry changes are not deployed. Actual delivery, Outlook rendering and fresh secrets after owner-reported key deletion remain unverified. No live provider call occurred. Stale 250/day comment corrected to 275/day on PR #32 source candidate.
+
+Public `.env.example` contained a secret-shaped value; the owner reports the key deleted/revoked. Draft security cleanup PR #34 replaces tracked values with placeholders. No history rewrite.
+
+**Next:** M5 R10 cross-package matrix is active. Map A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9 and all held/unknown/qualification/deferral states to exact evidence. B2G-8.3 remains OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 481 — D-B2G-037 sole-owner review policy; 9.5 owner review pending (12 December 2026)
 
 The owner has explicitly directed that they alone will review and approve project milestone/sub-milestone outcomes. No second reviewer is to be requested, added or made a prerequisite. D-B2G-037 supersedes any prior requirement for a second-person review for B2G-9.5 and establishes the forward-looking owner-only review policy. Do not call owner review an independent peer review.
