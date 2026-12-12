@@ -1,3 +1,11 @@
+## Session 479 — owner-approved qualified 9.3 seal and 9.4 progression (12 December 2026)
+
+Under D-B2G-036, the owner accepted B2G-9.3 with explicit qualifications for development progression and authorized B2G-9.4. Outstanding manual/owner-side checks are deferred to the final M5 audit and remain NOT RUN/UNVERIFIED, not passes. Independent review remains assigned to 9.5. Production release gates remain open, including F9.3-010 (hard blocker for production DDL only); this does not block source-level 9.4.
+
+Added .github/workflows/b2g94-integrated-regression.yml for exact-SHA cross-package Node/Python/Deno, build, route, feed, M2B/M3/M4, B2G-1/2/7/8/9, mail/push, synthetic PG17 and row-free API checks. No production credentials, deployments or provider sends. See Session 479 report and D-B2G-036.
+
+---
+
 ## Session 478 — PostgreSQL 17 candidate-migration contract (12 December 2026)
 
 Added a disposable PostgreSQL 17 CI job for the existing PR #32 mail/push migration candidates. Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all four jobs: full web regression, mail lifecycle/content (32/32), push validation (4/4), row-free Jobs API probe, and synthetic PostgreSQL 17 DDL/ACL/UTC reservation/rollover/concurrency contract. The synthetic fixture is not an authoritative production schema baseline, migration provenance or rollout approval. Production migration list remains empty; mail v4/push v3 unchanged. F9.3-010 remains hard blocker; B2G-9.3 not accepted/sealed. See [Session 478 report](session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md).

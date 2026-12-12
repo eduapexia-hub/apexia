@@ -1,3 +1,14 @@
+## Session 479 — D-B2G-036 qualified 9.3 seal and 9.4 release
+
+B2G-9.3 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 exact-SHA integrated regression is **START AUTHORIZED**. This supersedes the earlier blanket instruction that no 9.4 work could begin until every manual/deployed/production gate had closed.
+
+The owner approved deferring outstanding manual/owner-side checks to the final M5 audit. They remain NOT RUN/UNVERIFIED, not passes. Independent review remains assigned to 9.5. F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC, but no longer blocks source-level 9.4 regression. All deployed/security/data-rights/least-privilege residuals remain release blockers and must remain visible through R10; M5 is not accepted and M6 remains closed.
+
+The exact-SHA workflow .github/workflows/b2g94-integrated-regression.yml covers Node/TypeScript/build/bundle/routes, B2G-1/2, M2B/M3/M4, B2G-7.3 isolated tests, B2G-8.3–8.6 regressions, M5 Python readers, mail/push Deno tests, synthetic PostgreSQL 17 migration contract and row-free Jobs API probe. It has contents:read and no production credentials/deployment/provider operations.
+
+**Stop rule:** reuse Sessions 477–478; run one exact-head 9.4 suite; fix concrete failures only. Do not reopen 9.3 without a changed source/configuration, failed invariant or missing frozen criterion. See D-B2G-036 and Session 479 report.
+
+---
 ## Session 478 addendum — disposable PostgreSQL 17 candidate contract (12 December 2026)
 
 Exact PR #32 candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all four jobs. A new disposable PostgreSQL 17 service job applied the exact existing mail/push candidate SQL files to a clean synthetic fixture and passed DDL, selected ACL/RPC, mail UTC reservation, push throttle rollover and concurrent-cap assertions. Mail lifecycle/content tests passed 32/32, push validation 4/4, full web regression and row-free Jobs API probe also passed. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) SUCCESS.
@@ -167,7 +178,7 @@ Other mail risks remain: non-atomic global cap, stale pending recovery, provider
 
 1. **B2G-7:** reconcile the latest 7.2/7.3 decision state; finish 7.4 denominator/gap matrix, 7.5 handoff, 7.6 adversarial/independent QA, 7.7 qualified close.
 2. **B2G-8.3:** complete the only known open offline-cache feature package under D-B2G-033, including trust, atomicity, quota/eviction/retry, read-back, rollback and supported-device evidence. B2G-8 overall remains open until 8.3 accepted.
-3. **B2G-9.3:** close through §5.1. Then **9.4** exact integrated regression; **9.5** independent review/defect closure; **9.6** B2G disposition.
+3. **B2G-9.3:** owner-accepted qualified seal under D-B2G-036 for development progression only; production/manual residuals remain release gates. **9.4** exact integrated regression is authorized; **9.5** independent review/defect closure; **9.6** B2G disposition.
 4. **R1–R8 crosswalk:** map every existing contract/artifact/status/denominator/test/residual to its R row. Reuse accepted evidence; reopen only changed/stale/failed invariants or missing criteria.
 5. **R9:** one final clean exact-candidate build and regression for all applicable product tracks and M2B/M3/M4 consumers. Record generated-output/protected-input hashes and manual/device/deployed evidence or qualifications.
 6. **R10:** one matrix covering legacy A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9, owner qualifications and B2-F G-11 deferral. Every row needs requirement, denominator, source contract, exact evidence/SHA, test result, reviewer, residual, risk and owner disposition. Explicit owner acceptance is required.

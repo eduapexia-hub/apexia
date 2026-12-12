@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 479)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 479 — owner-approved qualified B2G-9.3 seal and B2G-9.4 start](SESSION-2026-12-12-479-senior-B2G9-3-owner-approved-qualified-seal-and-b2g9-4-start.md) | Senior / B2G9-3-QUALIFIED-SEAL-479 + B2G9-4-INTEGRATED-REGRESSION-479 | Records owner decision D-B2G-036, closes 9.3 with explicit development-progression qualifications, and starts exact-SHA 9.4 integrated regression. Manual checks remain unrun and deferred; production security/schema gates remain hard release blockers. |
+
 ## New report — 12 December 2026 (Session 478)
 
 | Report | Owner / work ID | Summary |

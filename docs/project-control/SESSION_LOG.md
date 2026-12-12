@@ -1,3 +1,17 @@
+# Senior Session 479 — owner-approved qualified B2G-9.3 seal and B2G-9.4 start (12 December 2026)
+
+- **Process diagnosis:** F9.3-010 is a real blocker for production DDL, but the previous handoff had incorrectly treated it and all pending manual/deployed checks as blockers to unrelated source/build progression. Sessions 475–478 repeatedly stated the same environment limitation without obtaining an owner disposition to carry qualifications. The problem was ambiguous separation of development progression vs production release readiness, not absent owner approval.
+- **Owner decision D-B2G-036:** B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY. The owner authorized deferring remaining owner-side/manual checks to the final M5 audit and directed progression through 9.4 onward. B2G-9.4 START AUTHORIZED. No manual pass is invented; 9.5 independent review remains planned.
+- Reused exact Session 478 source candidate 9e1039e11c04a2d5aa34d840398f995df5101828; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) all 4/4 pass; mail 32/32; push 4/4; full web regression; row-free API; synthetic PostgreSQL 17 SQL/concurrency contract. The PG17 fixture is synthetic, not production baseline.
+- Production/deployed residuals remain strict release gates: push v3/mail v4, data-rights fulfilment, deployed user-path and accessibility/manual checks, complete Jobs API security/owner contract, full least privilege, and F9.3-010 authoritative production schema-only baseline/provenance. F9.3-010 blocks production DDL/ACL/RPC only, not source-level 9.4.
+- Added workflow .github/workflows/b2g94-integrated-regression.yml (blob 06ae5b10d41cb019aceafe88ef727dc3194ae68d) for exact-SHA Node/TypeScript/build/bundle/routes, B2G-1/2, M2B/M3/M4, B2G-7.3 isolated tests, B2G-8.3–8.6, M5 Python readers, mail/push Deno, synthetic PG17 and row-free API checks. contents:read; no production credentials, deployment or provider operations.
+- Added report docs/project-control/session-reports/SESSION-2026-12-12-479-senior-B2G9-3-owner-approved-qualified-seal-and-b2g9-4-start.md; updated M5 plan and active Work Register. M5 NOT ACCEPTED; B2G-8.3 separately open; B2-F G-11 deferred; M6 closed/not eligible.
+- **Stop rule:** one exact-SHA 9.4 integrated run; repair only concrete failures; no 9.3 re-open without a demonstrable regression/changed invariant. Manual/deployed residuals stay in final audit/release risk ledger.
+- No production writes/deployment/provider sends/secrets/billing, no merge/close/rebase/retarget/force-push.
+- Next: run the B2G-9.4 integrated workflow on the exact PR #32 candidate and handle concrete failures only.
+
+---
+
 # Senior Session 478 — PostgreSQL 17 candidate-migration contract validation (12 December 2026)
 
 - Continued from Session 477 and reused the frozen F9.3-001…011 matrix; no broad earlier audit was repeated. Work ID `B2G9-3-PG17-MIGRATION-CONTRACT-478`.

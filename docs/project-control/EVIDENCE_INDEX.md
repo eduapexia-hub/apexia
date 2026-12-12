@@ -1,3 +1,11 @@
+## Session 479 — 12 December 2026
+
+- Owner decision D-B2G-036 (DECISIONS.md): B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS for development progression only; B2G-9.4 START AUTHORIZED. Manual/owner checks deferred to final M5 audit, not marked pass; independent review remains 9.5.
+- Session 479 report: session-reports/SESSION-2026-12-12-479-senior-B2G9-3-owner-approved-qualified-seal-and-b2g9-4-start.md.
+- Reused exact Session 478 evidence: source 9e1039e11c04a2d5aa34d840398f995df5101828; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS all four jobs; mail 32/32; push 4/4; full web regression; row-free API and synthetic PostgreSQL 17 candidate SQL/concurrency contract.
+- Added read-only exact-SHA B2G-9.4 integration workflow .github/workflows/b2g94-integrated-regression.yml. Run pending at Session 479 creation. It covers Node/Python/Deno, B2G-1/2/7/8/9, M2B/M3/M4, build, routes/links, static and SQL fixture checks; no production credentials/actions.
+- Production release gates remain open; F9.3-010 blocks production DDL only and no longer blocks 9.4 source regression. M5 not accepted; M6 closed/not eligible.
+
 ## Session 478 — 12 December 2026
 
 - [Session 478 PostgreSQL 17 candidate migration-contract report](session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md) — new disposable PostgreSQL 17 fixture applies the exact mail/push candidates; DDL, ACL/RPC, UTC reservation, throttle rollover and concurrency assertions pass. Synthetic fixture only; not production baseline.
