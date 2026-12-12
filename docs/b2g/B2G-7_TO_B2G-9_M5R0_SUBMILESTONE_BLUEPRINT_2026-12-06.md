@@ -1,3 +1,11 @@
+## Session 481 governance supersession — D-B2G-037 (12 December 2026)
+
+For current and future acceptance gates in this blueprint, the project owner is the sole reviewer and final acceptance authority. No second reviewer is required or to be requested. Owner review is not independent peer review. D-B2G-037 supersedes earlier proposed 9.5 language requiring another senior/reviewer. Historical review statements remain historical records; they do not create a new second-person prerequisite. This policy does not waive any source evidence, technical test, manual check, privacy/security safeguard or production gate.
+
+The current 9.5 review target is tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236` with Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS; see Session 480 and the owner-only review packet at `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Owner outcome remains pending.
+
+---
+
 # B2G-7 through B2G-9 and M5R0 — Detailed Submilestone Blueprint
 
 **Prepared:** 2026-12-06 · **Owner-authorized planning scope:** Session 274  
@@ -67,7 +75,7 @@ B2G-7 + B2G-8 + existing B2G-2..6 contracts
   -> B2G-9.2 truthfulness and state audit
   -> B2G-9.3 responsive/accessibility/security QA
   -> B2G-9.4 exact-SHA integration/regression
-  -> B2G-9.5 independent review/defect closure
+  -> B2G-9.5 owner-only technical review/defect disposition (D-B2G-037)
   -> B2G-9.6 B2G product-track disposition
 
 M5 R0.1..R0.7 control/reproducibility runs continuously and gates R1..R9 evidence.
@@ -88,7 +96,7 @@ B2G product-track completion and M5 evidence acceptance are related but not inte
 3. Resolve the 16 review-required recruitment candidates and 9 unverified leads. Record source authority, provenance, exact cycle, employer, recruiting/conducting body, post, grade/class/branch/district, notice lineage, status and unresolved reason.
 4. Resolve shared source URLs, bundled advertisements, aliases and supersession. Keep recruitment notice, syllabus/scheme, corrigendum, result and framework as separate source roles.
 5. Compare the 35 family records to candidate and historical-source coverage; actively identify missing cycles rather than treating one candidate per family as completeness.
-6. Propose explicit cycle denominator and exclusions with counts by route, evidence grade and family; independent review before freeze.
+6. Propose explicit cycle denominator and exclusions with counts by route, evidence grade and family; owner review before freeze.
 7. Derive stage/paper/component/subject/topic denominator only after cycle population is approved and source-to-cycle links are adequate.
 **Qualified exit under D-B2G-022:** the readiness/triage phase is closed to stop routine research loops. The 69-row B4C register remains a candidate/lead inventory, not a frozen cycle denominator. Cycle and stage/paper/component/subject/topic denominators remain NOT FROZEN; B4/R4 PARTIAL; B5/R5 OPEN; 14 family review outcomes partial/blocked; source-byte custody incomplete; independent review outstanding. These are explicit carry-forward qualifications, not waived gates. Routine residual leads move to 7.1 source-register/custody work; reopen 7.0 only for a material contradiction or broken invariant. Bulk extraction remains gated by a reviewable denominator and separate source authorization.
 
@@ -117,9 +125,9 @@ For each in-scope cycle, record whether scheme exists, topic detail exists, byte
 Map official topic IDs to editorial learning nodes only where a reviewed semantic relationship exists. Maintain separate official vs editorial labels, source citations, language and revision lineage. Audit current consumers and avoid breaking legacy family routes. Specify search, browse, lesson, practice and progress surfaces only to the extent the source contract supports them. Do not invent PYQs, answer keys, mastery, coverage or eligibility.
 **Gate:** consumer mappings are reversible, versioned, tested on fixtures and preserve uncertainty; canonical data change separately approved.
 
-### 7.6 — Adversarial data QA and independent review
+### 7.6 — Adversarial data QA and owner review
 **Outputs:** duplicate/version/supersession fixtures; malformed evidence cases; audit report.  
-Test same URL/different cycle, one PDF/multiple advertisements, same exam/different year, superseded/cancelled source, conflicting issuer notice, third-party mirror, missing bytes, malformed PDF/text, multilingual headings, repeated topics, empty/unpublished syllabus, partial extraction and source-URL mismatch. Validate referential integrity and provenance survival. Senior reviewer independently spot-checks source evidence and candidate classifications; independent reviewer availability must be stated honestly.
+Test same URL/different cycle, one PDF/multiple advertisements, same exam/different year, superseded/cancelled source, conflicting issuer notice, third-party mirror, missing bytes, malformed PDF/text, multilingual headings, repeated topics, empty/unpublished syllabus, partial extraction and source-URL mismatch. Validate referential integrity and provenance survival. The project owner is the sole final reviewer and performs the recorded source-evidence/candidate-classification spot-check; no second reviewer is required or requested. Do not describe owner review as independent.
 **Gate:** no unresolved high-severity defect in populated official syllabus claims; all residuals are dispositioned and linked; exact-candidate tests are reproducible.
 
 ### 7.7 — Final syllabus package and qualified handoff
@@ -183,12 +191,12 @@ Audit phone-first layouts, navigation, forms, keyboard, screen-reader, contrast,
 Run approved GitHub Actions only within existing owner-approved free allowance and trigger boundaries; stop on quota/billing prompts. Exact clean-checkout SHA; relevant Node/Python suites, B2G-2..8, M2B/M3/M4, Jobs/Life generators, routes/search/sitemap/internal links, frozen snapshot hashes, data contracts, cache/offline tests and protected-input diff. Record command/workflow/run IDs, test counts, artifacts, generated-output commit and failures. Do not dispatch Actions for B2G-6 Tier 2 or unapproved workflows.
 **Gate:** exact candidate reproducible; no unexplained generated changes, broken links/routes or frozen-input drift.
 
-### 9.5 — Independent review and defect disposition
-A reviewer other than the implementing senior inspects full diff, evidence provenance, test design/results, security, accessibility, consumer compatibility and residual qualifications. Track each finding with severity, owner, evidence, remediation and retest. If independent reviewer unavailable, record NOT AVAILABLE; do not relabel self-review.
+### 9.5 — Owner-only technical review and finding disposition
+The project owner alone inspects the exact candidate diff, evidence provenance, test design/results, security, accessibility, consumer compatibility and residual qualifications using the owner review packet. Track each finding with severity, evidence, remediation and retest. No second reviewer is required. Owner review is not independent peer review and must never be labelled as such.
 **Gate:** all P0/P1 defects resolved or formally owner-dispositioned; no silent waiver.
 
 ### 9.6 — B2G product-track completion report
-Publish product matrix, exact candidate SHA, route/surface denominator, automated/manual results, limitations, known issues, security/privacy and performance findings, generated outputs, independent review status and next work. Crosswalk to M5 R0–R9, explicitly state that this is not M5 acceptance.
+Publish product matrix, exact candidate SHA, route/surface denominator, automated/manual results, limitations, known issues, security/privacy and performance findings, generated outputs, owner review status and next work. Crosswalk to M5 R0–R9, explicitly state that this is not M5 acceptance.
 **Exit:** B2G-9 is accepted only under its own explicit gate; no M5/M6 status inference.
 
 ## 7. M5 R0 — Project controls and reproducibility
@@ -220,8 +228,8 @@ Link primary evidence, source roles, capture dates, exact file/page/line, tests,
 **Gate:** every material status/claim has a traceable evidence or explicit unknown; decisions and blockers are not silently overwritten.
 
 ### R0.7 — Final M5 reproducibility dossier
-Before R10, assemble a clean, indexed dossier containing final candidate and generated-output SHAs, complete source/evidence manifest, test/workflow manifest, frozen artifact hashes, exact diffs, acceptance matrix, review record, qualifications and rollback/recovery notes. Ensure another senior can reproduce the final review from repository records.
-**Exit:** dossier independently replayable/reviewable; unresolved items remain visible; R10 still requires explicit owner decision.
+Before R10, assemble a clean, indexed dossier containing final candidate and generated-output SHAs, complete source/evidence manifest, test/workflow manifest, frozen artifact hashes, exact diffs, acceptance matrix, review record, qualifications and rollback/recovery notes. Ensure the project owner can reproduce the review from the exact repository records and evidence.
+**Exit:** dossier reproducible/reviewable by the owner; unresolved items remain visible; R10 still requires explicit owner decision.
 
 ## 8. Cross-workstream acceptance matrix and stop conditions
 
@@ -232,7 +240,7 @@ Before R10, assemble a clean, indexed dossier containing final candidate and gen
 | B2G-9 | product surface matrix, identity/route reconciliation, truthfulness/accessibility/security QA, exact-SHA regression and review | no unverified relations/claims; no PR merge/deploy; no M5 acceptance inference |
 | M5 R0 | durable controls, reports, exact-SHA evidence, chronology and reproducible dossier | no missing report/index; no unsupported test/PR/acceptance claim |
 | M5 R1–R9 | existing M5 blueprint gates, with B2G evidence crosswalk | no activity-based closure or dropped historical criteria |
-| M5 R10 | complete A–P/B0–B8/R0–R9/G-01..G-13/B2F G-11 matrix and owner decision | senior cannot self-accept M5 |
+| M5 R10 | complete A–P/B0–B8/R0–R9/G-01..G-13/B2F G-11 matrix and owner decision | implementation agent cannot self-accept M5; only the project owner may accept M5 |
 | M5 R11 | separate M6 scope/cost/safety proposal after M5 accepted | M6 stays closed until explicit owner approval |
 
 **Approval checkpoints:** external source acquisition/network access; canonical data/schema/contract changes; DB/auth/RLS/secret/production changes; new runtime/Worker/Cron; Actions outside existing approval; deployment/Cloudflare control changes; billing/paid resources; PR merge/closure; M5 acceptance; M6 kickoff. Ask only when a real owner decision is needed; otherwise continue safe documentary/read-only work.

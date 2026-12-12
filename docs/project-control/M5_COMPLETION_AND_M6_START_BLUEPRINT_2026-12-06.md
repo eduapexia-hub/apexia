@@ -189,7 +189,7 @@ This section preserves the established R0–R11/M5 work register. The current se
 
 ### R10 — M5 gate-by-gate acceptance and explicit owner decision
 - Assemble a single M5 acceptance matrix mapping every legacy 23-Nov A–P obligation, B0–B8/R0–R9 deliverable, M5 G-01…G-13, B2F G-11 and all qualified B2G outcomes to evidence.
-- For each gate: scope, denominator, criteria, exact source/candidate, evidence link, test result, independent review, residual limitation, severity, risk, disposition and required owner decision.
+- For each gate: scope, denominator, criteria, exact source/candidate, evidence link, test result, sole-owner review outcome under D-B2G-037, residual limitation, severity, risk, disposition and required owner decision.
 - Verify no hidden criteria dropped; no denominator substitution; no “complete” from a documentation-only/offline prototype.
 - Present final acceptance report with explicit PASS/PARTIAL/FAIL/NOT APPLICABLE and why; preserve all non-waived blockers and qualifications.
 - Obtain explicit owner acceptance of M5; record decision in DECISIONS, acceptance gates, current state, roadmap, work register, session log and report.
@@ -212,7 +212,7 @@ No agent should promise literal perfection. Aim for evidence-backed high quality
 - Data correctness: stable IDs, canonical schemas, immutable capture provenance, additive enrichment, idempotency, no destructive overwrite, approved corrections and rollback.
 - Security/privacy: least privilege, RLS/roles, no secret exposure, SSRF/DNS/redirect/hostile content controls, safe source links and no public/private data leakage.
 - UX: phone-first, fast search, clear actions, accessibility, no-JS fallback, truthful stale/offline/live/persistence status, bilingual support only when verified and quality-reviewed.
-- Engineering: reuse-first, exact-head clean build, reproducible tests, route/sitemap/link parity, frozen artifact protection, independent review and documented known limitations.
+- Engineering: reuse-first, exact-head clean build, reproducible tests, route/sitemap/link parity, frozen artifact protection, owner-only review under D-B2G-037 and documented known limitations.
 - Operations: workload/account limits proven for actual account before runtime; failure/monitoring/recovery and retention are designed; no paid or hidden-charge path.
 
 ## 6. Immediate next-session task list (B2G-6 only)
