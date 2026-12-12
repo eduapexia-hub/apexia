@@ -1,3 +1,10 @@
+## Session 477 — 12 December 2026
+
+- [Session 477 frozen F9.3-001…011 finding matrix and mail-content safety integration](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md) — consolidated scope, evidence, classification and remaining acceptance criteria for all eleven 9.3 findings; current PR #32 mail-content source integration; hard baseline and owner/manual/deployed gates.
+- Exact candidate source `9e69680e12ca2aba62f20d63b5ceb2c417de7155`; Actions [48960394976](https://github.com/eduapexia-hub/apexia/actions/runs/48960394976) SUCCESS (web-regression, mail-lifecycle, read-only anonymous Jobs API probe); standalone probe [48960399356](https://github.com/eduapexia-hub/apexia/actions/runs/48960399356) SUCCESS.
+- PR #32 remains OPEN/DRAFT/UNMERGED. PR #33 remains OPEN/DRAFT/non-mergeable on stale base; source content-safety changes were reapplied to #32, with no PR lifecycle action.
+- B2G-9.3 remains not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+
 # Session 476 — exact-head Jobs Data API reachability evidence
 
 | Evidence | Exact observation | Limitation |
