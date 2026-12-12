@@ -107,3 +107,12 @@ R8 therefore remains **BLOCKED / NOT ACCEPTED**. Session 488 closes only the cur
 Keep WP-M5.6/R8 blocked. The owner must separately approve a production persistence contract and scope before any production migration is prepared for execution. Before that, recover and validate the authoritative production schema/migration baseline, preserve the existing Jobs API and legacy notice/feed models, define the immutable Stage 1 / append-only Stage 2 security and failure/recovery behavior, and complete the required backup/restore/rollback plan. The validation-only migration must not be replayed into production.
 
 M5 remains NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE.
+
+
+## 9. Publication and fetch-back
+
+- Grouped Session488 documentation commit: 5031e68965dd7c8fc710c4e79aa08f6eae5db3c5.
+- This report was fetched back from the published PR #32 branch; report blob at that publication: 030ba54bb9bc2de77ab1c1a6d19bde3d0cc16f4b.
+- The project-control current state, M5 schema reconciliation addendum, Session486 R10 ledger addendum, blockers, WORK_REGISTER.csv, Session log and report archive index were also fetched back.
+- WORK_REGISTER.csv fetch-back parsed all 244 populated data rows to 11 columns. Four historical duplicate Work IDs remain preserved and catalogued in IDENTIFIER_COLLISIONS.md; the new Session488 work ID is unique.
+- Subsequent documentation-only navigation commit 9585e34d581ebaddcd6c8a6a1f499eb4f67ea7ad added Session487/488 entries to EVIDENCE_INDEX.md, ACCEPTANCE_GATES.md and README.md; all three files were fetched back and checked for both session entries.
