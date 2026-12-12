@@ -1,3 +1,16 @@
+## Session 483 — current candidate API configuration blocker; R10 v0.1 underway
+
+- The latest PR #32 integrated run at `8722e9f050851005c2b1db7ea7c75d58338e0393` completed 5/6 jobs PASS. The anonymous Jobs API probe exited before requests because the required GitHub Actions repository Variables `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` were not configured. Its log explicitly reports **no request sent**. Do not treat this as route-level HTTP evidence or security pass.
+- `lib/supabase.ts` no longer uses source-committed URL/key fallbacks. It requires explicit HTTPS project URL and modern `sb_publishable_` browser key; login reports actual configuration. DB-backed features stay unavailable until configured; local study profile stays local.
+- Owner reports old Supabase keys deleted/revoked. PR #34 contains placeholders in tracked `.env.example`; the old historical Git object still exists and must remain revoked. PR #34 is open/draft/unmerged; no history rewrite or merge.
+- To clear the API configuration gate, owner must create a modern Publishable key in Supabase and set URL/key in GitHub Actions Variables and Cloudflare Pages public environment values. Server-only `SUPABASE_SERVICE_ROLE_KEY`, `APEXIA_FEED_KEY`, `BREVO_API_KEY` belong in Supabase Edge Function Secrets only. Never paste values into chat, commit them or use `NEXT_PUBLIC_` for server secrets.
+- M5 R10 working crosswalk v0.1 is published at `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`; not complete. Legacy A–P and G-03…G-10/G-12/G-13 definitions still need canonical recovery. M5 remains NOT ACCEPTED.
+- Brevo/275/day/yellow-gold source configuration confirmed; production mail v4/push v3 unchanged; no provider send. B2G-8.3 remains open, B2-F G-11 deferred and F9.3-010 blocks production DB/ACL/RPC.
+
+**Next:** secure configuration by owner, then exact-head API probe and integrated CI; continue R10 evidence joins. No production DB, deployment, provider, merge or M6 operation.
+
+---
+
 ## Session 482 — 9.5 accepted; 9.6 recorded; R10 next
 
 - Pending-owner-review blocker for B2G-9.5 is closed by D-B2G-038: OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS. Sole-owner review is not independent.
