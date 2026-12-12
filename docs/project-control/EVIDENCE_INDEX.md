@@ -1,3 +1,15 @@
+## Session 483 — 12 December 2026
+
+- R10 matrix v0.1: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`; maps R0–R11, B0–B8, B2G-5…9, known G gates and carry-forward items. A–P and G-03…G-10/G-12/G-13 remain unreconciled; matrix not complete.
+- Current PR #32 candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`: Actions [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) 5/6 jobs PASS; API job failed closed before HTTP due missing GitHub Variables. Mail, web/build, Python, B2G-7.3 and synthetic PG17 passed.
+- Actions [48984222267](https://github.com/eduapexia-hub/apexia/actions/runs/48984222267) isolated B2G-7.3 SUCCESS. Current API job failure is config BLOCKED, not route result.
+- `lib/supabase.ts` source fallback removed; modern publishable key and HTTPS project URL required. Login state tied to `supabaseConfigured()`. Local study profile remains local.
+- Supabase owner reports old keys deleted/revoked. PR #34 .env placeholder cleanup fetched back; no `sb_secret_` format remains in latest file; historical git objects remain.
+- Email source: Brevo, 275/day, gold/yellow; production mail v4/push v3 unchanged; real provider/Outlook tests not run.
+- M5 remains NOT ACCEPTED; B2G-8.3 OPEN; B2-F G-11 deferred; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 482 — 12 December 2026
 
 - D-B2G-038: owner accepts B2G-9.5 with explicit qualifications; sole-owner review, not independent peer review.
