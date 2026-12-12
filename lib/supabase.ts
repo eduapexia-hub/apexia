@@ -1,18 +1,32 @@
-/* Apexia × Supabase client.
-   NEXT_PUBLIC_* values are browser-safe BY DESIGN (Supabase Publishable key);
-   all real security is enforced by Postgres Row-Level Security (schema.sql).
-   The SECRET key is NEVER present in this file or any browser code. */
+/* Apexia × Supabase browser client.
+   The only browser credential accepted here is the modern Supabase Publishable key.
+   Never put a Supabase Secret key or service_role key in this file or any NEXT_PUBLIC_* variable.
+   When configuration is absent, database-backed features fail closed while local study tools remain available. */
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
-const URL_FALLBACK = "https://grpljrehqhauydoxvgwx.supabase.co";
-const KEY_FALLBACK = "sb_publishable_EG0F5204d1wKZrw-hka1DA_u6Qf0p1T"; // publishable (anon) — safe to ship in browser
+const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim() ?? "";
+const SUPABASE_PUBLISHABLE_KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY?.trim() ?? "";
 
+function hasValidBrowserConfig(): boolean {
+  if (!SUPABASE_PUBLISHABLE_KEY.startsWith("sb_publishable_")) return false;
+  try {
+    const parsed = new URL(SUPABASE_URL);
+    return parsed.protocol === "https:" &&
+      parsed.hostname.endsWith(".supabase.co") &&
+      parsed.username === "" &&
+      parsed.password === "";
+  } catch {
+    return false;
+  }
+}
+
+const configured = hasValidBrowserConfig();
 let client: SupabaseClient | null = null;
+
 export function getSupabase(): SupabaseClient | null {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL || URL_FALLBACK;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || KEY_FALLBACK;
-  if (!url || !key) return null;
-  if (!client) client = createClient(url, key);
+  if (!configured) return null;
+  if (!client) client = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
   return client;
 }
-export const supabaseConfigured = () => true;
+
+export const supabaseConfigured = (): boolean => configured;
