@@ -4,6 +4,8 @@
 
 **PR #32:** OPEN / DRAFT / UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10. Session486 began from live HEAD 789125cb02cfe965c92ef0582d6b59f4d53c345d; the grouped control/evidence publication must be fetched back and the live PR ref rechecked before any next write.
 
+**R0 register hygiene:** Two pre-existing WORK_REGISTER.csv acceptance-field quote/comma boundaries were malformed and split two rows into extra columns. The two records were repaired without changing their intended status/evidence text; every populated CSV record now parses to the expected 11 columns.
+
 **R10:** Matrix advanced from v0.3 to v0.4. Session485 A–P remains 16/16 first-pass traceability. Session486 adds R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows with substage status, and G-01…G-13 13/13 first-pass row-level joins. The companion ledger records exact artifacts/blob SHAs, existing validation and residuals. These are traceability joins only; no criterion is promoted to PASS by linkage. R10 remains IN PROGRESS and M5 NOT ACCEPTED.
 
 **Owner criteria and review:** O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. D-B2G-037 makes the project owner the sole reviewer; owner review is not independent. D-B2G-038 accepts B2G-9.5 with qualifications, not M5.

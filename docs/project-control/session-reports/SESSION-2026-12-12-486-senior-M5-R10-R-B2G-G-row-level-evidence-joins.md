@@ -17,7 +17,7 @@ Frozen scope: control/evidence documentation only. No application code, tests, f
 
 ## 2. Work completed
 
-Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md and advanced the R10 working matrix to revision 0.4.
+Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md, advanced the R10 working matrix to revision 0.4, and corrected two pre-existing WORK_REGISTER.csv quote-boundary defects under R0.
 
 First-pass row-level joins recorded:
 - R0–R9: 10/10 parent rows;
@@ -54,6 +54,8 @@ Do not call the later PR #32 documentation head a new app-test run, and do not d
 - New: docs/project-control/M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md
 - New: docs/project-control/session-reports/SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md
 - Updated: matrix, CURRENT_STATE, README, EVIDENCE_INDEX, SESSION_LOG, session-report index and WORK_REGISTER.csv.
+
+R0 control-record hygiene: two pre-existing WORK_REGISTER.csv rows had malformed quote/comma boundaries that split intended acceptance text into extra columns. The two rows were repaired by restoring the intended punctuation within the existing acceptance field; all populated CSV records now parse to the expected 11 columns. No work status or evidence value was changed.
 
 All edits are control/evidence documentation only. The Library mirror is not changed; repository control files remain authoritative.
 

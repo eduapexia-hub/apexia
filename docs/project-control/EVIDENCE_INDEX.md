@@ -1,5 +1,6 @@
 # Senior Session 486 — M5 R10 row-level evidence joins (12 December 2026)
 
+- R0 hygiene: repaired two historical WORK_REGISTER.csv quote-boundary defects; a structural parse now confirms 11 columns for every populated row.
 - Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md; first-pass joins: R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows (substages disclosed), G-01…G-13 13/13.
 - Matrix revision 0.4 links the ledger. Session485 A–P 16/16 remains unchanged. All counts are traceability only, not criteria passes or acceptance.
 - Exact artifact/blob SHAs, prior CI runs and residuals are in the ledger. Inherited run evidence is not relabelled as Session486 testing.

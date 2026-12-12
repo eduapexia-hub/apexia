@@ -2,6 +2,7 @@
 
 - Continued from Session485 without repeating A–P or restarting source/semantic/syllabus work.
 - Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md and advanced the R10 working matrix to revision 0.4.
+- R0 control-record hygiene: repaired two pre-existing WORK_REGISTER.csv quote/comma boundary defects; all populated records now structurally parse to 11 columns.
 - First-pass traceability joins: R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows with substages; G-01…G-13 13/13. Combined with Session485 A–P 16/16, these are traceability only, not acceptance.
 - Preserved all denominators and residuals: 495 B1 observations/13 gaps; distinct 214 historic, 268 authority, 145 P4 and 62 assignment populations; 83 non-parseable P4 hosts; family/identity disputes; 21 syllabus leads; incomplete real classifier ground truth; B8 production persistence block.
 - B2G-5 offline-only qualified seal; B2G-6 strategy only; B2G-7.4–7.7 incomplete; B2G-8.3 OPEN/NOT SEALED; 8.4–8.6 qualified owner seals; 9.3 development-progression seal; 9.4 exact-SHA 6/6; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications.
