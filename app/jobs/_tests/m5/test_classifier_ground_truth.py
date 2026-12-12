@@ -27,9 +27,9 @@ class CapturedTitleGroundTruth(unittest.TestCase):
         cls.rows = load_corpus()
 
     def test_corpus_size_and_provisional_host_coverage(self):
-        self.assertEqual(71, len(self.rows))
-        self.assertEqual(71, len({row["case_id"] for row in self.rows}))
-        self.assertEqual(6, len({row["source_host"] for row in self.rows}))
+        self.assertEqual(139, len(self.rows))
+        self.assertEqual(139, len({row["case_id"] for row in self.rows}))
+        self.assertEqual(7, len({row["source_host"] for row in self.rows}))
         self.assertEqual(
             {"s3waas", "wordpress", "custom-asp-jsp", "custom-html"},
             {row["p4_family_label"] for row in self.rows},
@@ -72,11 +72,47 @@ class CapturedTitleGroundTruth(unittest.TestCase):
             f"predicted={dict(predicted_counts)}; mismatches={mismatches}",
         )
 
-    def test_real_capture_sample_does_not_claim_admit_card_coverage(self):
+    def test_provisional_manual_label_distribution_is_frozen(self):
         counts = Counter(row["adjudicated_kind"] for row in self.rows)
-        self.assertEqual(0, counts.get("admit_card", 0))
+        self.assertEqual(
+            {
+                "application": 54,
+                "cancellation": 3,
+                "corrigendum": 4,
+                "panel": 2,
+                "admit_card": 9,
+                "result": 28,
+                "unclassified": 39,
+            },
+            dict(counts),
+        )
         self.assertIn("admit_card", KIND_LABELS)
         self.assertEqual("unclassified", UNCLASSIFIED)
+
+    def test_wbmsc_capture_has_real_call_letter_titles_and_row_provenance(self):
+        wbmsc = [row for row in self.rows if row["source_host"] == "wbmsc.gov.in"]
+        self.assertEqual(68, len(wbmsc))
+        self.assertEqual(
+            {"admit_card": 9, "application": 30, "result": 13, "corrigendum": 2,
+             "cancellation": 1, "unclassified": 13},
+            dict(Counter(row["adjudicated_kind"] for row in wbmsc)),
+        )
+        self.assertEqual(set(str(i) for i in range(1, 69)), {row["source_row_number"] for row in wbmsc})
+        for row in wbmsc:
+            with self.subTest(case_id=row["case_id"]):
+                self.assertRegex(row["source_capture_sha256"], r"^[0-9a-f]{64}$")
+                self.assertRegex(row["source_robots_capture_sha256"], r"^[0-9a-f]{64}$")
+                self.assertRegex(row["source_manifest_blob_sha1"], r"^[0-9a-f]{40}$")
+                self.assertEqual(
+                    "docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html",
+                    row["repository_evidence_path"],
+                )
+                self.assertTrue(row["source_attachment_href"].startswith("./recruitment/"))
+                self.assertTrue(row["source_display_date"])
+                self.assertTrue(row["source_recruitment_number"])
+                self.assertIn("attachments not fetched", row["source_scope"].lower())
+        self.assertTrue(all(row["p4_family_label"] == "custom-asp-jsp" for row in wbmsc))
+        self.assertTrue(all(row["family_adjudication_state"] == "RECONSTRUCTED_CF_M5_07_OPEN" for row in wbmsc))
 
     def test_partial_and_historical_sources_remain_disclosed(self):
         wbcsc = [r for r in self.rows if r["source_host"] == "wbcsc.org.in"]
