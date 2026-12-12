@@ -1,3 +1,13 @@
+## Session 483 — current exact-candidate validation and configuration state
+
+The historical B2G-9.4 result remains a true 6/6 pass on exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236` (Actions 48974218163). The current PR #32 descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` is a different source candidate. Its Actions run [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) passed 5/6 jobs: web/build, mail, M5 Python, B2G-7.3 and synthetic PostgreSQL 17. The anonymous Jobs API probe exited before sending any request because required GitHub Actions Variables were missing. Current-candidate R9 evidence is therefore PARTIAL / CONFIGURATION BLOCKED, not 6/6.
+
+PR #32 now removes stale source-committed Supabase browser-key fallback. The client requires a valid HTTPS project URL and modern `sb_publishable_` value; login displays actual configuration state. After owner adds the safe public configuration to GitHub Actions Variables and Cloudflare Pages, rerun the probe and applicable integrated candidate workflow. Server-only secrets belong in Supabase Edge Function Secrets only.
+
+R10 matrix v0.1 is published at `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`; it is not complete. M5 NOT ACCEPTED. B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 482 — B2G-9.5 owner acceptance; 9.6 product disposition
 
 | Gate | Current status | Acceptance rule |
