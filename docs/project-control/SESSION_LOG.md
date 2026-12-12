@@ -1,3 +1,12 @@
+## Session 489 final verified checkpoint — 12 December 2026
+
+- Exact tested implementation `d10399b925d945111ac7536a4794c29f3b57ba99`; Actions run `48996545912`, completed **5/6 jobs** (overall workflow FAILURE).
+- M5 Python suite **292/292 PASS**; web, mail, disposable PostgreSQL 17 and B2G-7.3 synthetic jobs PASS.
+- Anonymous API job failed closed before HTTP: modern public GitHub Variables absent; log says no request sent. No secret changed or revoked credential reused.
+- Final docs/report/control-centre branch HEAD: `af0c6f9a8cf1ddaa6ea192ce6d716a5568fc3f48`. Report includes verification addendum and precise blockers. R7/CF-M5-12 PARTIAL / OPEN; M5 NOT ACCEPTED.
+
+---
+
 ## Session 489 — 12 December 2026 — M5 R7 captured-title classifier calibration
 
 - Work ID `M5-R7-CLASSIFIER-CALIBRATION-489`; starting HEAD `d57d46868d117a623a7ff9a2701df0a79545579f`.

@@ -96,3 +96,6 @@ Initial code run `48996409602` at `43298d70a9f6bcde6d53e4664729fb9c92eead0d` fai
 Fetch-back verified the Session489 CSV (71 rows), test, classifier source, report, carry-forward, decision record, row-ledger addendum, work-register entry and control-centre references. The 71/71 figure is fixed-sample regression agreement only—not representative population accuracy or an inter-rater result.
 
 **Final Session489 disposition:** implementation/regression work published; M5 Python gate PASS; integrated CI 5/6, not all-green; anonymous API probe remains BLOCKED before HTTP pending owner-configured modern public Variables; R7/CF-M5-12 PARTIAL / OPEN; M5 NOT ACCEPTED.
+
+
+**Final relay refetch:** report, work register, row-level ledger, carry-forward, decision record, evidence index, acceptance gates, blockers and session log were fetched back. Final PR #32 branch HEAD is `af0c6f9a8cf1ddaa6ea192ce6d716a5568fc3f48`. The Session489 Work Register entry is unique; the 245 populated rows parse to exactly 11 columns each. Session489 evidence files and 71 CSV rows were fetched back at their recorded blob SHAs.

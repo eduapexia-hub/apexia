@@ -1,3 +1,12 @@
+## Session 489 verified test and CI evidence
+
+- Implementation SHA: `d10399b925d945111ac7536a4794c29f3b57ba99`; Actions push run [48996545912](https://github.com/eduapexia-hub/apexia/actions/runs/48996545912) completed 5/6 jobs (overall FAILURE).
+- M5 Python readers/offline suite **292/292 PASS**; web regression, mail lifecycle, disposable PostgreSQL 17 contract and B2G-7.3 isolated synthetic tests PASS.
+- Anonymous Jobs API probe **BLOCKED before HTTP** because current public Supabase URL and publishable-key GitHub Variables were absent. Raw job log explicitly states **no request sent**. This is not an HTTP reachability pass.
+- Final PR #32 branch HEAD after Session489 report/control-centre fetch-back: `af0c6f9a8cf1ddaa6ea192ce6d716a5568fc3f48`. R7/CF-M5-12 remains PARTIAL / OPEN; M5 NOT ACCEPTED.
+
+---
+
 ## Session 489 evidence — M5 R7 captured-title classifier calibration
 
 - Evidence note: `docs/m5/M5_R7_CAPTURED_TITLE_CLASSIFIER_CALIBRATION_SESSION489.md`
