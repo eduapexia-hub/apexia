@@ -1,12 +1,12 @@
 # Senior Session 472 — B2G-9.3 Jobs API consumer and production baseline reconciliation (12 December 2026)
 
 - Continued from Session 471; no broad 9.0–9.2/source/syllabus audit repeated. Work ID `B2G9-3-JOBS-API-472`.
-- Reused exact row-free probe Actions `48949985733` at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`; compare to current PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d` shows four docs-only commits and no executable input changes.
+- Reused exact row-free probe Actions `48949985733` at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`; compare to pre-session PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d` showed four docs-only commits and no executable input changes; grouped Session 472 docs commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07` was then published with no executable input changes.
 - Reconciled first-party consumer: `app/jobs/pages/search.js` loads generated static JSON; `app/jobs/_gen/build.mjs` creates it. Visible organisation repositories are `apexia` and developer-tooling `agent-toolkit`; code-search indexing unavailable. External/partner consumers UNKNOWN.
 - Re-read production catalog: 54 public/jobs relations, 9 functions, 45 policies; 19 Jobs base tables + 8 views; anon/auth SELECT on 3 base relations + all 8 legacy views; `jobs.search` SECURITY DEFINER/client-executable. Trigger dependencies and public operational table grants recorded.
 - Confirmed production migration list empty and migration-history relation absent. 28-Nov schema snapshot is not a historical chain; 11 B2F archived files belong to validation recovery, 2 B2G files remain unapplied candidates.
 - Found/reconciled historic design conflict: Session 34 B2F plan favors curated invoker v2; Session 469 favors private/static-only. No owner decision selects either.
-- Control-centre and report documents updated only. No app/source/test/workflow/SQL file changed; no production write, settings change, deployment, secret, billing or PR lifecycle action.
+- Grouped documentation commit: `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`. Live PR #32 HEAD fetched back at this SHA. No app/source/test/workflow/SQL file changed; no production write, settings change, deployment, secret, billing or PR lifecycle action.
 - B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 not started; M5 not accepted; M6 closed / not eligible. Next: owner-facing API contract disposition plus baseline recovery manifest.
 
 ---

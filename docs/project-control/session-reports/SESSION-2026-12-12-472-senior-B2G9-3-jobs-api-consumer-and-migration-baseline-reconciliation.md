@@ -6,13 +6,14 @@
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`  
 **PR #32:** OPEN / DRAFT / UNMERGED  
-**Starting / ending documentation parent:** `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`  
+**Starting PR #32 HEAD:** `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`  
+**Ending documentation commit / current PR #32 HEAD:** `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`  
 **PR #32 base:** `b4f50c6ab5716a1365645298347e6cc46e63145b`  
 **PR #33:** OPEN / DRAFT / UNMERGED; old base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; not changed.
 
 ## 1. Continuity and frozen scope
 
-Continued from Session 471 without repeating its successful HTTP probe or earlier product/semantic work. Reused the exact candidate probe evidence at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`, Actions run `48949985733`, and compared that source SHA with current PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`. The four intervening commits touched only project-control/report documentation (10 documentation files in the compare result); no application, test, fixture, workflow or build input changed. The passing probe remains applicable to current PR #32 HEAD. No second probe run was needed.
+Continued from Session 471 without repeating its successful HTTP probe or earlier product/semantic work. Reused the exact candidate probe evidence at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`, Actions run `48949985733`, and compared that source SHA with pre-session PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`. Four intervening commits touched only project-control/report documentation (10 files); no application, test, fixture, workflow or build input changed. Session 472 then published grouped docs commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; compare `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`...`1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07` confirms one docs-only commit and no executable input change. The passing probe remains applicable to current PR #32 HEAD. No second probe run was needed.
 
 Frozen work: complete a bounded Jobs API consumer/dependency disposition; reconcile current production catalogue and migration-history evidence; update the least-privilege decision package. No broad semantic, syllabus, authority or route audit was reopened.
 
