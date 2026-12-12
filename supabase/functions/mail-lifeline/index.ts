@@ -1,7 +1,7 @@
 // Apexia Email Lifeline (Sprint S6) — Brevo-powered alerts.
 // Modes (POST JSON): {"mode":"test","to":"..."} | {"mode":"instant"} | {"mode":"digest"}
 // Guard: header x-apexia-key must equal secret APEXIA_FEED_KEY.
-// Free-tier law: Brevo cap 300/day — we self-cap at 250 sends/day, deadline
+// Free-tier law: Brevo cap 300/day — Apexia's owner-approved hard cap is 275 sends/day, with deadline
 // (instant) mail always ahead of digest mail. Dedup via mail_log.ref_key.
 // Recipients: profiles rows with alert_email + consent toggles from onboarding.
 
