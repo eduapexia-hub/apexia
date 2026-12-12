@@ -1,3 +1,17 @@
+# Senior Session 477 — frozen 9.3 finding matrix and current-head mail-content safety integration (12 December 2026)
+
+- Continued from Sessions 475–476 and reused the frozen F9.3-001…011 acceptance scope; no broad 9.0–9.2, syllabus, authority, offline-cache or previously completed ACL source audit was repeated.
+- Created the consolidated finding-disposition matrix and Session 477 report: `session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md`.
+- Reapplied PR #33's focused mail-content safety source to the current PR #32 head without rebasing, retargeting, rewriting or closing PR #33. Added HTML escaping, safe HTTPS URL validation, bounded subject sanitation, Deno tests and workflow inclusion. Exact source candidate: `9e69680e12ca2aba62f20d63b5ceb2c417de7155`.
+- Exact candidate Actions push run `48960394976` SUCCESS: `web-regression`, `mail-lifecycle` and `read-only-anonymous-Data-API` all passed. TypeScript, production build, B2G-8.3/8.4/8.5/8.6 regressions, repository truthfulness, mail lifecycle/content tests, mail/push type-checks, push validation and row-free Jobs probe passed. Standalone probe run `48960399356` also SUCCESS. Duplicate PR-event web-regression was cancelled during overlap and is not counted as evidence.
+- PR #32 remains OPEN/DRAFT/UNMERGED; PR #33 remains OPEN/DRAFT/UNMERGED/non-mergeable on stale base and was not modified. Production mail v4 and push v3 remain unchanged.
+- F9.3-001 source-remediated/qualified; 002 manual owner tests open; 003 candidate only / production lifecycle open; 004 operational data-rights fulfilment open; 005 source copy corrected / deployed verification open; 006 manual accessibility/device QA open; 007 anonymous route reachability confirmed / security acceptance open; 008 source and exact-candidate CI pass / deployed provider validation open; 009 candidate only / real PG concurrency open; 010 authoritative baseline hard blocker; 011 least-privilege remediation open. Full matrix is in the Session 477 report.
+- No production DDL/ACL/RLS/Auth/API settings/Edge Function/Cron/provider/data changes, secret access, mail/push sends, data deletion, paid resource, merge/close, rebase/retarget/force-push or branch rewrite occurred.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. B2G-8.3 remains separately OPEN; existing qualified seals remain preserved.
+- **Next:** obtain an authorised local checkout with Supabase CLI and PostgreSQL 17 tools; create and reconcile a read-only production schema-only baseline before any production DDL/ACL/SQL work.
+
+---
+
 # Senior Session 476 — B2G-9.3 current-head Jobs API reachability and relay verification (12 December 2026)
 
 - Continued from Session 475 without repeating the ACL inventory. Work ID `B2G9-3-JOBS-API-LIVE-REACHABILITY-476`; PR #32 start/application-source SHA `c94a2bd72fea91879faa2845c549384d12e493fc`. The grouped Session 476 control/report commit is `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9` (parent `c94a2bd72fea91879faa2845c549384d12e493fc`); the branch is now at that documentation-only head.
