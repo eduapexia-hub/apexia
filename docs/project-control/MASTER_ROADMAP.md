@@ -1,8 +1,8 @@
-## Session 483 — R10 crosswalk v0.1 and Supabase config gate (12 December 2026)
+## Session 483 — R10 crosswalk v0.2 and Supabase config gate (12 December 2026)
 
 B2G-9.5 is owner-accepted with explicit qualifications (D-B2G-038); 9.6 product disposition is technically complete with qualifications. The next M5 closure activity is R10 cross-package reconciliation, not M6.
 
-Current R10 working matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`, revision 0.1. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11 dispositions and carry-forward gates. Legacy A–P and remaining G-03…G-10/G-12/G-13 authoritative definitions and evidence joins remain incomplete. Matrix is not an M5 seal.
+Current R10 working matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`, revision 0.2. It maps R0–R11, B0–B8, B2G-5…9, all G-01…G-13 definitions/statuses and carry-forward gates. The original A–P per-letter definitions and row-level evidence joins remain incomplete. Matrix is not an M5 seal.
 
 Current PR #32 descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` has Actions 48984222318 5/6 jobs PASS; API probe fails closed before HTTP because GitHub Variables are absent. Historical 9.4 6/6 PASS remains attached to exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. New modern publishable key and secure runtime configuration are required after owner-reported key deletion. PR #34 public `.env.example` placeholder cleanup remains draft/unmerged.
 
