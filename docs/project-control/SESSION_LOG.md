@@ -1,3 +1,39 @@
+# Senior Session 484 — B2G-8.3 atomic release pointer and bounded owned-cache recovery (12 December 2026)
+
+- Continued on existing PR #29 branch `senior/b2g8-relay-recovery-2026-12-09`; exact changed candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a`.
+- Added single read-back-verified release-state metadata pointer (active + previous), retaining old two-key metadata only as read-only compatibility source.
+- Resource body writes now read back and revalidate digest/MIME/length before marker commit; marker read-back is verified too.
+- Added manifest `maxOwnedCacheBytes` validation, finite-quota admission, bounded LRU eviction limited to resources with valid Apexia-owned markers, previous-release-first eviction, one retry and fail-closed unknown quota. Read accesses update LRU timestamp on a five-minute cadence; freshness timestamp stays immutable.
+- Actions 48986265778 (push) and 48986272018 (PR) SUCCESS on exact candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a`: offline-cache suite 21/21; worker safety 7/7; B2G-8.4 network UX 28/28; AdminEditors 16/16; B2G-8.5 source contracts 10/10; TypeScript/build/routes/bank/artifact checks pass.
+- Build inventory: 1,327 resources / 81,678,878 decoded bytes; trust remains UNSIGNED_NETWORK_ONLY because no production signing key is configured.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED. Per-resource commit remains separate from release pointer; no release-wide download transaction. Signing key custody, physical Android/browser/storage/manual offline/update/rollback validation and production cache activation remain NOT RUN / blocked.
+- No signing key/secret read/write, DB/Auth/RLS/schema change, provider call, production deployment, cache activation, paid service, merge/close or device test.
+- Next: continue exact-scope B2G-8.3 supported-device/trust evidence and update R10; preserve every unperformed production/device gate.
+
+---
+
+## Senior Session 436 — B2G-8.3 offline-cache implementation and validation (2026-12-09)
+
+- Starting branch head: `6bd9265b072ea9e754d46943b5655c0ac39405e2`; branch `senior/b2g8-relay-recovery-2026-12-09`; tested code candidate `68f777ae3408251a1d2126993bf301fa3c16569e`.
+- Recorded owner implementation authorization D-B2G-033; no production keys/secrets, deployment, DB/auth/RLS, billing or merge authorized/performed.
+- Implemented signed manifest/allowlist validation, per-resource integrity and commit markers, current/previous manifest pointers, quota estimate admission, offline disclosure, bank-client credential omission and fail-closed bank manifest/shard/sampler mismatch handling.
+- Added regression coverage for signed sampler metadata mismatch, bank-manifest membership mismatch and no unverified network fallback. Updated 8.4 network UX and 8.5 offline disclosure source assertions only; no sealed 8.4/8.5/8.6 implementation code changed.
+- Exact push run 48375001284 and PR run 48375020039 both SUCCESS. Offline integration 17/17; service-worker safety 7/7; 8.4 network UX 28/28; AdminEditors 16/16; 8.5 source regression 10/10; TypeScript/build/route-bank/bundle/artifact PASS.
+- Manifest inventory: 1,327 resources / 81,678,878 decoded bytes; build unsigned network-only because no production signing key; static artifact audit 2,024 HTML routes / zero missing local assets; sitemap 732 URLs.
+- No deployment, secrets, billing, database/schema/auth/RLS, production data or PR merge.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED: release-wide snapshot atomicity, bounded quota eviction/retry, read-back verification, compressed-size/device storage measurements and physical Android/browser validation remain open. B2G-8.4/8.5/8.6 remain sealed; B2-F G-11 deferred; M5 not accepted; M6 not started.
+
+---
+
+## Senior Session 435 — B2G-8 relay recovery and closeout gate (2026-12-09)
+
+- Recovered Library operating prompt and exact B2G-8 PR/control records. Verified PR #24–#26 state, exact tested SHAs, Actions run 48237461428 and documentation-only post-test comparisons.
+- Reconciled 8.0–8.6 dispositions; identified B2G-8.3 offline-cache delivery as the sole unresolved feature-level closeout gate. Corrected stale work-register statuses and added 8.6 acceptance and 8.3 continuation records.
+- Created isolated relay branch from f7618aaa23b173eaeb0aae66649598f7d5bea96c. No app/test/workflow/canonical data/runtime/DB/deployment changes. No cache enabling, Actions dispatch or local tests.
+- Next: obtain explicit owner decision on full 8.3 cache implementation vs network-only scope disposition; preserve no-cache safety until then.
+
+---
+
 ## Senior Session 386 — B2G-8.6 owner-qualified seal and B2G-9.0 kickoff (2026-12-09)
 
 - Owner decision D-B2G-030: B2G-8.6 SEALED WITH QUALIFICATIONS; B2G-9.0 START AUTHORIZED.

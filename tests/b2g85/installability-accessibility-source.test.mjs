@@ -51,10 +51,12 @@ test("reduced-motion preference disables the existing decorative motion", () => 
   assert.match(css, /\.ticker-track, \.mega-throb, \.mega-pulse-card, \.mega-float, \.mega-dot \{ animation: none; \}/);
 });
 
-test("PWA offline state remains truthful and does not claim cached content", () => {
+test("PWA offline state limits claims to previously saved integrity-checked content", () => {
   const pwa = read("../../components/PwaSetup.tsx");
   assert.match(pwa, /role="status" aria-live="polite" aria-atomic="true"/);
-  assert.match(pwa, /no offline content is guaranteed/i);
+  assert.match(pwa, /Previously saved, integrity-checked public pages, lessons and seed mocks may be available/i);
+  assert.match(pwa, /live services and unsaved content need a connection/i);
+  assert.doesNotMatch(pwa, /everything works offline|all content is available offline/i);
   assert.doesNotMatch(pwa, /caches\.open|caches\.match|cache\.put/);
 });
 

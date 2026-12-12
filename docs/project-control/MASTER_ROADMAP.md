@@ -1,3 +1,11 @@
+## B2G-8 closeout checkpoint — Session 435 (2026-12-09)
+
+- **B2G-8 overall remains NOT SEALED.** 8.0/8.1 are qualified complete, 8.2 is a qualified design baseline, 8.4–8.6 are owner-accepted qualified seals, and 8.3 is accepted only as a network-only safety interlock. Offline-cache product delivery remains incomplete.
+- The next B2G-8 closeout work is not a new 8.7 milestone: it is the remaining 8.3 trust-root/resource-budget/manifest-validation/staged-commit/rollback/browser-Android implementation gate, subject to a separate owner security/scope decision.
+- B2G-9.0/9.1 work is a separate product-track sequence and must not be mixed into this B2G-8 closeout branch.
+
+---
+
 ## Current execution checkpoint — Senior Session 386 (2026-12-09)
 
 - B2G-8.6: **SEALED WITH QUALIFICATIONS — OWNER ACCEPTED** under D-B2G-030; exact Actions 48237461428 SUCCESS (14/14 steps, 62/62 tests), static export 2,024 HTML / 67 JS / 1 CSS / 0 missing refs. Admin JS warning retained.

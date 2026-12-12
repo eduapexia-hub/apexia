@@ -1,3 +1,29 @@
+## Senior Session 436 — current B2G-8.3 blockers (2026-12-09)
+
+- **Production trust configuration OPEN:** CI production build is correctly `UNSIGNED_NETWORK_ONLY`; no production private key/pinned public key or Cloudflare secret has been created or configured. No deployment was performed.
+- **Physical device/runtime OPEN:** no Android browser install, standalone launch, online-to-offline transition, real offline page/lesson/bank use, worker update/rollback, multi-tab, push/deep-link or device quota test.
+- **Storage measurement OPEN:** 1,327 allowlisted resources total 81,678,878 decoded bytes. This is the eligible pool, not the per-device cache size. Allowlist-specific compressed transfer and supported-device quota/storage behavior remain unmeasured.
+- **Atomicity qualification:** body-plus-marker commit is per resource and current/previous release pointers exist. Release-wide complete-snapshot marker/atomic switch is not proven; no whole-site offline guarantee.
+- **Quota recovery OPEN:** storage-estimate admission and graceful online fallback exist; bounded owned-cache eviction/retry under quota pressure is not implemented/proven.
+- **Read-back OPEN:** body/marker read-back verification after commit is not implemented/proven.
+- **Lazy offline scope:** resources are cached as visited. The UI correctly promises only previously saved, integrity-checked public resources; it does not claim all content works offline.
+- **Production security/device acceptance:** key rotation, production runtime, browser/device lifecycle and manual validation remain open.
+- **Regression boundaries:** B2G-8.4, 8.5 and 8.6 implementation remains sealed and unchanged. Only inherited test expectations were aligned with the new offline disclosure.
+- **Overall:** B2G-8.3 IN PROGRESS / NOT SEALED; PR #29 OPEN / DRAFT / UNMERGED. B2-F G-11 DEFERRED; M5 NOT ACCEPTED; M6 not started.
+
+D-B2G-033 authorizes implementation only. It does not authorize production keys/secrets, deployment, billing, DB/auth changes or PR merge. Session 436 report: `docs/project-control/session-reports/SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md`.
+
+---
+
+## Session 435 — B2G-8.3 offline-cache delivery remains the overall closeout blocker
+
+- **B2G-8.3 offline-cache product delivery remains OPEN / NOT SEALED.** D-B2G-027 closes only the fail-closed network-only safety interlock. No Cache Storage content reads/writes or resource admission is authorized by that decision.
+- Required before implementation: zero-cost trusted release-manifest/authenticity and key-custody decision; deterministic build/release manifest binding; exact resource allowlist; measured compressed/decoded/device budgets; per-resource identity/schema/freshness/digest validation; staged commit/active pointer; quota/interruption recovery and previous-known-good rollback; positive/negative exact-SHA tests; browser/Android offline/update/multi-tab validation; independent review and owner acceptance.
+- The 8.4/8.5/8.6 source/CI gates are owner-accepted with qualifications under D-B2G-028/029/030. Their manual/device/browser/accessibility/network/storage/push/no-JS qualifications remain NOT RUN; they do not resolve 8.3 offline-cache delivery.
+- No B2G-8 overall seal until the 8.3 feature is completed or the owner explicitly approves a network-only scope disposition. No silent waiver or product claim change.
+
+---
+
 ## Session 386 disposition — B2G-8.6 accepted qualifications and B2G-9.0 entry (2026-12-09)
 
 - **Closed for 8.6 acceptance:** exact automated CI and static artifact audit; run 48237461428 passed all 14 steps and 62/62 explicit tests.

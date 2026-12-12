@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import vm from "node:vm";
+import { TextEncoder, TextDecoder } from "node:util";
 
 const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
 const workerUrl = new URL("../../public/sw.js", import.meta.url);
@@ -49,16 +50,35 @@ async function loadWorker({ deleteFailure = null } = {}) {
       throw new Error("Cache reads must remain disabled");
     },
   };
-  vm.runInNewContext(source, { self, caches, console });
+  vm.runInNewContext(source, { self, caches, TextEncoder, TextDecoder, console });
   return { source, listeners, deletedCaches, notifications, openedWindows };
 }
 
-test("worker does not intercept requests or access cache contents", async () => {
+test("worker intercepts only signed-manifest exact resources and has no generic cache strategy", async () => {
   const { source, listeners } = await loadWorker();
-  assert.equal(listeners.has("fetch"), false, "no fetch handler means all requests remain network/browser controlled");
-  assert.doesNotMatch(source, /caches\.(?:open|match|keys)\s*\(/);
-  assert.doesNotMatch(source, /\.put\s*\(/);
+  assert.equal(listeners.has("fetch"), true, "B2G-8.3 exact-resource fetch handler is installed");
+  assert.match(source, /PINNED_RELEASE_PUBLIC_KEY/);
+  assert.match(source, /verifySignedManifest/);
+  assert.match(source, /Exact allowlist only/);
+  assert.match(source, /request\.method !== "GET"/);
+  assert.match(source, /url\.search \|\| url\.hash/);
+  assert.doesNotMatch(source, /caches\.addAll\s*\(/);
   assert.doesNotMatch(source, /skipWaiting\s*\(|clients\.claim\s*\(/);
+  assert.match(source, /await caches\.delete\(LEGACY_CACHE\)/);
+});
+
+test("bank cache admission has no unverified network fallback after membership mismatch", async () => {
+  const source = await readFile(workerUrl, "utf8");
+  const start = source.indexOf("async function handleBankResource");
+  const end = source.indexOf("async function handleFetch", start);
+  assert.ok(start >= 0 && end > start);
+  const handler = source.slice(start, end);
+  assert.equal((handler.match(/return fetch\(request\)/g) || []).length, 1,
+    "only credentialed requests may intentionally bypass the signed bank cache");
+  assert.match(handler, /request\.credentials !== "omit"/);
+  assert.match(handler, /bank_resource_membership_mismatch/);
+  assert.match(handler, /bank_sampler_membership_mismatch/);
+  assert.match(source, /samplerEntries\.length !== 1/);
 });
 
 test("activation deletes only the exact known legacy broad-cache namespace", async () => {
@@ -109,8 +129,11 @@ test("notification click keeps the supplied deep link", async () => {
   assert.deepEqual(openedWindows, ["/daily"]);
 });
 
-test("offline notice no longer promises saved pages or lessons work", async () => {
+test("offline notice limits claims to previously saved integrity-checked content", async () => {
   const source = await readFile(pwaSetupUrl, "utf8");
-  assert.match(source, /Your browser reports that you’re offline\. Live requests may fail; no offline content is guaranteed\./);
-  assert.doesNotMatch(source, /saved Apexia pages & lessons still work/i);
+  assert.match(source, /Previously saved, integrity-checked public pages, lessons and seed mocks may be available on this device/);
+  assert.match(source, /live services and unsaved content need a connection/);
+  assert.match(source, /Stale saved content/);
+  assert.match(source, /Last checked/);
+  assert.doesNotMatch(source, /all pages work offline/i);
 });

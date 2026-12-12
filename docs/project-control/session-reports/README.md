@@ -1,3 +1,23 @@
+## New report — 12 December 2026 (Session 484)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 484 — B2G-8.3 atomic release pointer, read-back and bounded LRU](SESSION-2026-12-12-484-senior-B2G8-3-atomic-release-lru-and-readback-hardening.md) | Senior / `B2G8-3-CACHE-435` | Adds a single read-back-verified active/previous release pointer, persisted-body integrity checks before per-resource commit, bounded LRU eviction restricted to Apexia-owned caches, and four new tests. Exact PR/push CI passed; production signing/device/cache-activation gates remain open. |
+ 
+## New report — 2026-12-09 (Session 436)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md](SESSION-2026-12-09-436-senior-B2G8-3-offline-cache-implementation-and-validation.md) | Sole Senior — B2G-8.3 offline-cache implementation | Owner-authorized signed offline-cache implementation; fail-closed bank/sampler integrity hardening; push and PR CI both pass (17 integration, 7 worker safety, 28 8.4 network UX, 16 AdminEditors, 10 8.5 source regressions). Production signing, device, storage and release-wide atomicity gates remain open; 8.3 not sealed. |
+
+## New report — 2026-12-09 (Session 435)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-09-435-senior-B2G8-relay-recovery-and-closeout-gate.md](SESSION-2026-12-09-435-senior-B2G8-relay-recovery-and-closeout-gate.md) | Sole Senior — B2G-8 relay recovery and overall closeout gate | Reconciles PR #24–#26 exact candidates and owner-accepted 8.4–8.6 seals. Identifies B2G-8.3 offline-cache delivery as the remaining overall gate; safety-only D-B2G-027 does not authorize Cache Storage reads/writes. No code/cache/DB/deployment changes; owner scope/security decision required before cache enabling.
+
+---
+
 ## New report — 2026-12-09 (Session 386)
 
 | Report | Agent / task | Summary |

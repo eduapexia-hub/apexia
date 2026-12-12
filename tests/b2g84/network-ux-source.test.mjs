@@ -4,11 +4,12 @@ import { readFileSync } from "node:fs";
 
 const source = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
 
-test("PWA offline notice is announced and avoids claiming offline content", () => {
+test("PWA offline notice is announced and accurately scopes signed saved content", () => {
   const pwa = source("../../components/PwaSetup.tsx");
   assert.match(pwa, /role="status" aria-live="polite" aria-atomic="true"/);
-  assert.match(pwa, /browser reports that you’re offline/i);
-  assert.match(pwa, /no offline content is guaranteed/i);
+  assert.match(pwa, /You’re offline/i);
+  assert.match(pwa, /Previously saved, integrity-checked public pages, lessons and seed mocks may be available/i);
+  assert.match(pwa, /live services and unsaved content need a connection/i);
 });
 
 test("PWA lifecycle UX is driven by browser-confirmed worker states without forced activation", () => {
@@ -259,10 +260,15 @@ test("practice completion is duplicate-guarded and preserves answers if local sa
   assert.match(practice, /Your answers are still on this page/i);
   assert.match(practice, /role="alert"/);
 });
-test("question bank loader makes no service-worker cache or offline guarantee", () => {
+test("question-bank loader uses credential-free requests eligible for the signed worker cache", () => {
   const bank = source("../../lib/bankClient.ts");
-  assert.match(bank, /network-only service worker provides no[\s\S]*Cache Storage or offline-availability guarantee/i);
-  assert.doesNotMatch(bank, /runtime-cached by the service worker/i);
+  const worker = source("../../public/sw.js");
+  assert.equal((bank.match(/credentials: "omit"/g) || []).length, 3);
+  assert.match(bank, /signed, integrity-checked offline cache/i);
+  assert.match(worker, /request\.credentials !== "omit"/);
+  assert.match(worker, /validateQuestionRows/);
+  assert.match(worker, /bank_manifest_unavailable_or_invalid/);
+  assert.doesNotMatch(bank, /caches\.(?:open|put|delete)/);
 });
 
 test("admin question-bank count reports unavailable and offers a same-operation retry", () => {

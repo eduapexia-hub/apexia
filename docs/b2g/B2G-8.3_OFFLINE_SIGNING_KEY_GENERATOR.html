@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apexia offline signing key generator</title>
+<style>
+:root{color-scheme:light;font-family:system-ui,sans-serif;background:#fffaf0;color:#49351e}
+body{max-width:760px;margin:24px auto;padding:0 16px;line-height:1.5}
+h1{font-size:1.45rem}section{background:#fff;border:1px solid #d8c69b;border-radius:14px;padding:16px;margin:16px 0}
+button{border:1px solid #956c19;border-radius:999px;background:#ffe08a;color:#49351e;padding:10px 16px;font-weight:800}
+textarea{display:block;width:100%;min-height:110px;box-sizing:border-box;margin:8px 0 14px;padding:10px;border:1px solid #cbb98e;border-radius:8px;font:12px ui-monospace,monospace;overflow-wrap:anywhere}
+.warning{color:#8a2c16;font-weight:800}.muted{color:#6c5c42;font-size:.92rem}
+</style>
+</head>
+<body>
+<h1>Apexia — offline release signing key generator</h1>
+<p>This page generates an Ed25519 key pair locally in this browser. It makes no network requests and does not upload or transmit either key.</p>
+<section>
+<p class="warning">Keep the private key secret. Never paste it into ChatGPT, commit it to GitHub, or send it in a message.</p>
+<p class="muted">Use a trusted personal device. Generate once. Store the private key only in the Cloudflare Pages Production environment secret and in a separately protected offline backup. Do not add these variables to Preview deployments.</p>
+<button id="generate" type="button">Generate a new signing key pair</button>
+<p id="status" role="status" aria-live="polite" class="muted">No key has been generated.</p>
+</section>
+<section>
+<h2>Public key — safe to store as a Cloudflare variable</h2>
+<p class="muted">Variable name: <code>APEXIA_OFFLINE_SIGNING_PUBLIC_KEY</code></p>
+<textarea id="public" readonly spellcheck="false" placeholder="Generated public key appears here"></textarea>
+</section>
+<section>
+<h2>Private key — secret; do not share</h2>
+<p class="muted">Secret name: <code>APEXIA_OFFLINE_SIGNING_PRIVATE_KEY</code></p>
+<textarea id="private" readonly spellcheck="false" placeholder="Generated private key appears here"></textarea>
+<button id="clear" type="button">Clear key material from this page</button>
+</section>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+function base64(bytes) {
+  let binary = "";
+  for (const byte of new Uint8Array(bytes)) binary += String.fromCharCode(byte);
+  return btoa(binary);
+}
+function pem(bytes) {
+  const b64 = base64(bytes);
+  const lines = b64.match(/.{1,64}/g) || [];
+  return "-----BEGIN PRIVATE KEY-----\n" + lines.join("\n") + "\n-----END PRIVATE KEY-----";
+}
+$("generate").addEventListener("click", async () => {
+  $("public").value = "";
+  $("private").value = "";
+  $("status").textContent = "Generating locally…";
+  try {
+    if (!globalThis.crypto?.subtle) throw new Error("WebCrypto is unavailable. Open this file in a modern secure browser context.");
+    const pair = await crypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"]);
+    const publicBytes = await crypto.subtle.exportKey("raw", pair.publicKey);
+    const privateBytes = await crypto.subtle.exportKey("pkcs8", pair.privateKey);
+    $("public").value = base64(publicBytes);
+    $("private").value = pem(privateBytes);
+    $("status").textContent = "Key pair generated locally. No network request was made. Save the private key securely before clearing this page.";
+  } catch (error) {
+    $("status").textContent = "Key generation failed: " + String(error?.message || error);
+  }
+});
+$("clear").addEventListener("click", () => {
+  $("public").value = "";
+  $("private").value = "";
+  $("status").textContent = "Key material cleared from this page.";
+});
+</script>
+</body>
+</html>

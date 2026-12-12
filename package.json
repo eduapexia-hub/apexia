@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3000",
-    "build": "npm run check:b2g1-snapshot && node app/jobs/_tests/assert-numbers.mjs && node app/jobs/_tests/assert-perf.mjs && node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && node scripts/render-jobs-skeleton.mjs && next build && node scripts/assert-r18.mjs && node scripts/assert-editable-reasoning-export.mjs && npm run check:b2g1-snapshot",
+    "build": "npm run check:b2g1-snapshot && node app/jobs/_tests/assert-numbers.mjs && node app/jobs/_tests/assert-perf.mjs && node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && node scripts/render-jobs-skeleton.mjs && next build && node scripts/build-offline-release.mjs && node scripts/assert-r18.mjs && node scripts/assert-editable-reasoning-export.mjs && npm run check:b2g1-snapshot",
     "start": "next start -H 0.0.0.0 -p 3000",
     "check:bundle": "node scripts/check-bundle.mjs",
     "check:routes": "node scripts/check-routes.mjs",
@@ -20,7 +20,8 @@
     "test:b2g84-admin-editors": "node --test tests/b2g84/admin-editors-safety.test.mjs",
     "test:b2g85-installability": "node --test tests/b2g85/installability-accessibility-source.test.mjs",
     "audit:b2g86-static": "node scripts/b2g86-static-artifact-audit.mjs",
-    "test:b2g86-audit": "node --test tests/b2g86/static-artifact-audit.test.mjs"
+    "test:b2g86-audit": "node --test tests/b2g86/static-artifact-audit.test.mjs",
+    "test:b2g83-offline": "node --test tests/b2g83/offline-release.test.mjs tests/b2g83/offline-cache.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",
