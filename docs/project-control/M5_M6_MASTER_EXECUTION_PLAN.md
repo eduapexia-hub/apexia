@@ -1,3 +1,15 @@
+## Session 483 addendum — R10 crosswalk v0.1 and current Supabase config gate (12 December 2026)
+
+R10 work has started in `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md` revision 0.1. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11 dispositions and specific carry-forward items. Legacy A–P and G-03…G-10/G-12/G-13 definitions remain unreconciled and are explicitly not inferred. The matrix is not complete or an M5 seal.
+
+Current PR #32 candidate `8722e9f050851005c2b1db7ea7c75d58338e0393` passed 5/6 jobs in Actions 48984222318. Web/build, mail lifecycle, M5 Python, B2G-7.3 and synthetic PostgreSQL 17 passed. The anonymous Jobs API probe failed closed before requests because the current GitHub Actions Variables were absent. The previous 9.4 6/6 historical evidence remains attached only to exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`.
+
+The source client no longer falls back to a committed Supabase key; modern `sb_publishable_` browser configuration is required. Owner reports old Supabase keys revoked. PR #34 replaces tracked `.env.example` values with placeholders; history remains unchanged. Owner must create current public publishable key and set GitHub Actions / Cloudflare Pages public environment values; server-only credentials belong in Supabase Edge Function Secrets. No key or secret values are requested in chat.
+
+**Next:** clear safe browser configuration and rerun current-head anonymous API probe; meanwhile complete the legacy A–P/G-gate definition recovery and evidence joins. M5 NOT ACCEPTED; B2G-8.3 OPEN; B2-F G-11 deferred; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 482 addendum — 9.5 owner acceptance, 9.6 product disposition, R10 next (12 December 2026)
 
 B2G-9.5 is **OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS** under D-B2G-038. The owner reviewed the packet, Session 480 and prior review materials and approved progression. Owner-only review is not independent peer review.
