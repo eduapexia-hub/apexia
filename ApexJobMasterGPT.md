@@ -207,6 +207,15 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Production project remains PostgreSQL 17.11 ACTIVE_HEALTHY; migration list is empty. Current runtime has no local checkout, Supabase CLI or PostgreSQL/Docker tools, so no CLI schema-only baseline or clean PostgreSQL test was generated.
 - **Next:** obtain an authorized CLI-enabled repository environment and generate/reconcile a fresh read-only production schema-only baseline. Do not stamp migration history or apply DDL; preserve B2-F G-11 deferral; do not start 9.4 before 9.3 acceptance.
 
+### Session 482 continuation checkpoint — 12 December 2026
+
+- D-B2G-038 records owner acceptance of B2G-9.5 as **ACCEPT WITH EXPLICIT QUALIFICATIONS** after review of the packet, Session 480 and preceding repository reviews. Sole-owner review is not independent peer review.
+- B2G-9.6 product-track technical disposition is complete with qualifications; see `docs/project-control/reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`.
+- Email source facts confirmed: Brevo SMTP API; `BREVO_API_KEY`, `APEXIA_FEED_KEY`; 275/day owner cap; yellow/gold Apexia template. Production mail v4 remains active; candidate atomic reservation not deployed. Real delivery, Outlook rendering and fresh credential setup remain unverified.
+- Owner reports Supabase keys deleted/revoked. Draft PR #34 replaces tracked public `.env.example` values with placeholders. Do not rewrite history; revoked keys must remain revoked. Fresh credentials must be stored only in proper secure stores.
+- PR #32 source comment corrected from 250/day to 275/day. Actions 48974218163 remains evidence only for `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; comment descendant requires its own exact-candidate CI.
+- B2G-8.3 remains OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; R10 is next; M6 CLOSED / NOT ELIGIBLE.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.
