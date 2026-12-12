@@ -1,3 +1,28 @@
+## D-B2G-037 — Sole-owner review policy; no second reviewer required (12 December 2026)
+
+**Approver:** Project owner, explicit instruction in the 2026-12-12 conversation: “I would not like to add a second reviewer. It will be me only always.”
+
+**Decision:** The project owner is the **sole final reviewer and acceptance authority** for Apexia milestone/sub-milestone reviews and M5 final acceptance. No second human reviewer, external senior reviewer or GitHub reviewer is to be requested, added or made a prerequisite unless the owner explicitly changes this policy. This policy applies to B2G-9.5 and subsequent owner-led milestone acceptance by default.
+
+**B2G-9.5 disposition:** Re-scope B2G-9.5 from “independent review” to **OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION**. The owner reviews the exact tested candidate, the Session 480 evidence, the complete 9.3 carry-forward qualifications, and the finite 9.4 test/code delta using the owner review packet. The owner then records one of: ACCEPT; ACCEPT WITH EXPLICIT QUALIFICATIONS; RETURN FOR SPECIFIC CORRECTION; or DEFER. Until the owner performs and communicates that review, 9.5 remains READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED.
+
+**Terminology:** Owner-only review is an owner review, not an independent peer review, external audit, second-person verification or GitHub APPROVE review. Project records must not use the phrase “independent review passed” for this process. No reviewer identity other than the project owner is expected.
+
+**Scope and safeguards:**
+- This decision waives the *second-reviewer prerequisite only*. It does not waive any technical test, security control, evidence requirement, manual check, data-rights obligation, production migration baseline, deployment approval or final M5 criterion.
+- The owner may accept an item with explicit residual risks or return it for a concrete correction. A disposition does not turn NOT RUN / UNVERIFIED into PASS.
+- F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC until the authoritative production schema-only baseline and provenance are reconciled. No production write or deployment is authorised by D-B2G-037.
+- Existing milestone-specific owner waivers/seals remain limited to their recorded scopes; this decision establishes the forward-looking sole-owner review policy and expressly re-scopes B2G-9.5.
+- If a future platform, law or contract is shown to require external independent assurance, record that requirement as a distinct compliance constraint and bring it to the owner. Do not silently nominate/request a reviewer or claim the requirement is met by owner review.
+
+**Exact 9.5 review target:** tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs; current PR #32 branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`. The current PR/control-document HEAD may be later than the tested source SHA because subsequent commits are documentation-only. Review both the exact tested diff and the relevant recorded qualifications; do not mislabel the later docs-only head as a separately tested source SHA.
+
+**Review record:** `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. The sole-owner review is pending; no owner approval of 9.5 is inferred from this decision alone.
+
+**Affected records:** ApexJobMasterGPT.md, DECISIONS.md, CURRENT_STATE.md, ACCEPTANCE_GATES.md, BLOCKERS.md, M5_M6_MASTER_EXECUTION_PLAN.md, WORK_REGISTER.csv, SESSION_LOG.md, EVIDENCE_INDEX.md, project-control README, report index, Session 480 report and PR #32 description.
+
+---
+
 ## D-B2G-036 — Owner-approved qualified B2G-9.3 seal and B2G-9.4 progression (12 December 2026)
 
 **Approver:** Project owner, explicit instruction in the 2026-12-12 ChatGPT conversation. The owner confirmed that any remaining owner-side/manual approval needed to progress is approved, requested that unresolved manual checks be carried into the final project audit, and directed the team to complete the remaining sub-milestones, proceed through 9.4 onward, finish M5, and then move to M6.
@@ -16,7 +41,7 @@
 - F9.3-009 passed a synthetic PostgreSQL 17 contract and CI; full production-schema compatibility, migration provenance, provider finalization and rollout remain open.
 - **F9.3-010 remains a hard blocker for every production DDL/SQL/migration/ACL/RPC change.** The production migration list is empty and the authoritative read-only production schema-only baseline/provenance reconciliation is still absent.
 - F9.3-011 narrow mail/push candidate ACL checks passed on the synthetic fixture; the complete Jobs API exposure, 104 MAINTAIN tuples, broad future-object defaults and provider-owned default-ACL boundary remain unresolved.
-- Independent review remains assigned to B2G-9.5; it is not waived or misrepresented as complete.
+- B2G-9.5 review disposition was subsequently superseded by D-B2G-037: the owner is the sole reviewer; no second reviewer is required. The owner-only review is pending and must not be called independent.
 
 **Progression boundary:** These qualifications do not block source-level B2G-9.4 integration/build/regression. They continue to block the affected production feature claims, production migrations/ACL changes, deployment/release and final M5 acceptance until verified or separately dispositioned. Keep all non-passes visible in the final M5/R10 risk matrix.
 

@@ -1,3 +1,23 @@
+# Authoritative current state — Session 481 (12 December 2026)
+
+## Session 481 — sole-owner review policy recorded; B2G-9.5 ready for owner (12 December 2026)
+
+**Latest owner decision:** D-B2G-037. The project owner is the sole final reviewer and acceptance authority. No second reviewer, external senior or GitHub reviewer is to be requested or made a prerequisite. This is a forward-looking project policy; owner review must never be described as independent peer review.
+
+**B2G-9.3:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036.
+
+**B2G-9.4:** COMPLETED — exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs passed. Session 480 report is the authoritative integrated test summary. The current branch head is later because only control/handoff updates have followed the tested source candidate.
+
+**B2G-9.5:** re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION. Status **READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED**. No second reviewer is sought. Review packet: `reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. The owner must inspect and explicitly record ACCEPT, ACCEPT WITH EXPLICIT QUALIFICATIONS, RETURN FOR SPECIFIC CORRECTION, or DEFER. This D-B2G-037 decision establishes reviewer policy; it does not imply the owner has already completed the 9.5 review.
+
+**Next sequence:** owner review/disposition of 9.5 → 9.6 product-track disposition → R10 cross-package M5 acceptance matrix → explicit owner M5 acceptance → separate M6 scope/kickoff approval.
+
+**Unchanged release and audit qualifications:** manual/user-route/device/accessibility/data-rights tasks remain NOT RUN / UNVERIFIED for final M5 audit; deployed production mail v4 and push v3 unchanged; Jobs API hostile-path/external-consumer/owner-contract review and complete least privilege remain open; F9.3-010 remains a hard production DDL/SQL/migration/ACL/RPC blocker pending authoritative read-only schema baseline/provenance. Synthetic PostgreSQL 17 does not replace this baseline. B2G-8.3 remains separately OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production operations are authorised.
+
+**Relay instruction:** next session must read D-B2G-037 and this Session 481 checkpoint first, then use the owner review packet. Do not re-investigate 9.3/9.4 or ask the owner to nominate a second reviewer. Continue forward from this exact point.
+
+---
+
 # Authoritative current state — Session 480 (12 December 2026)
 
 ## Session 480 — B2G-9.4 integrated exact-candidate regression complete (12 December 2026)

@@ -125,7 +125,7 @@ The owner has already confirmed monitoring of `edu.apexia@gmail.com` with associ
 
 Use `docs/project-control/M5_M6_MASTER_EXECUTION_PLAN.md` as the current R0–R11 and B2G-7/8/9 crosswalk. Historical plans remain source contracts/evidence, not competing status dashboards.
 
-M5 remains NOT ACCEPTED until all mandatory R0–R9 and approved B2G criteria map to evidence on a final candidate; denominators/unknowns/exclusions/qualifications remain visible; exact integrated QA and security/privacy checks are complete; independent review is genuine or a scoped owner waiver is recorded as a waiver; findings are closed or owner-dispositioned; R10 maps legacy A–P, B0–B8, G-01…G-13, B2G-5…9 and all deferrals; and the owner explicitly accepts M5 with the exact SHA and qualifications.
+M5 remains NOT ACCEPTED until all mandatory R0–R9 and approved B2G criteria map to evidence on a final candidate; denominators/unknowns/exclusions/qualifications remain visible; exact integrated QA and security/privacy checks are complete; the project owner has completed and recorded the sole-owner review under D-B2G-037 (a second reviewer is not required and no owner review may be labelled independent); findings are closed or explicitly owner-dispositioned; R10 maps legacy A–P, B0–B8, G-01…G-13, B2G-5…9 and all deferrals; and the owner explicitly accepts M5 with the exact SHA and qualifications.
 
 **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.** Keep every criterion visible in R10. Do not quietly complete it or silently absorb it into another package. Its effect on M5 acceptance must be explicitly owner-dispositioned if still deferred.
 
@@ -151,14 +151,23 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
 
-### Session 480 continuation checkpoint — 12 December 2026
+### Session 481 continuation checkpoint — 12 December 2026
+
+- D-B2G-037 is the latest owner decision: the project owner is the sole final reviewer/acceptance authority; no second person, external reviewer or GitHub reviewer is to be requested or made a milestone prerequisite unless the owner changes this policy. Owner-only review is never labelled independent.
+- B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036.
+- B2G-9.4 COMPLETED at tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, 6/6 jobs; Session 480 report. Later commits on PR #32 are control/docs-only unless a future checkpoint records otherwise.
+- B2G-9.5 is re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION. Status: READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED. Use `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`; review exact tested SHA, CI and residuals; obtain the owner's explicit outcome. Do not ask for, add or wait for a second reviewer.
+- The owner-only policy does not waive test evidence, manual/device/privacy checks, F9.3-010 production baseline, deployed mail v4/push v3, Jobs API/least-privilege review, or any other release/M5 criterion. Unverified stays unverified.
+- After 9.5 owner disposition, proceed to 9.6, then R10 cross-package M5 acceptance. M5 remains NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+
+### Session 480 continuation checkpoint
 
 - D-B2G-036 remains the owner decision: B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY. Manual/owner checks are deferred to final M5 audit and remain NOT RUN/UNVERIFIED.
 - B2G-9.4 **COMPLETED** on exact source/workflow SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs passed.
 - Counts: B2G-7.3 74/74; M5 Python 287; mail/content 32/32; push validation 4/4; M3 189/189; M4 31/31; B2G-2 core/layout/domain/a11y 12/6/8/9; B2G-8 regressions 6/28/16/10/2; route reconciliation 688/688/688. B2G-1 validator 24 checks, 6 warnings, 0 failures.
 - Two pre-9.1 stale tests were corrected: B2G-7.3 now deep-compares legacy relation arrays with pre-9.1 fixture and asserts additive cycle layer; B2G-2 preserves family-level semantics while separately testing the 27-cycle/27-cycle-role layer. No runtime/canonical data change.
 - Active workflow is `.github/workflows/b2g93-mail-lifecycle.yml` (branch display name “B2G-9.4 integrated M5 regression”). The temporary separate 9.4 workflow file was removed because its PR trigger was not active from the base workflow catalogue.
-- Next: B2G-9.5 genuine independent review, then 9.6 product disposition and M5 R10. M5 remains NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M6 CLOSED/NOT ELIGIBLE. F9.3-010 remains a hard production DDL blocker only, not a source-level development blocker.
+- Next: B2G-9.5 sole-owner technical review under D-B2G-037 (no second reviewer requested or required), then 9.6 product disposition and M5 R10. M5 remains NOT ACCEPTED; B2G-8.3 separately OPEN; B2-F G-11 DEFERRED; M6 CLOSED/NOT ELIGIBLE. F9.3-010 remains a hard production DDL blocker only, not a source-level development blocker.
 
 ### Session 479 continuation checkpoint — 12 December 2026
 

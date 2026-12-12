@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 481)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 481 — sole-owner review policy and relay checkpoint](SESSION-2026-12-12-481-senior-B2G9-5-owner-only-review-and-handoff.md) | Senior / `B2G9-5-OWNER-REVIEW-481` | Records D-B2G-037: the project owner alone reviews and accepts milestones; no second reviewer is required. Re-scopes 9.5 and prepares owner review packet; 9.5 remains pending owner decision. |
+
 ## New report — 12 December 2026 (Session 480)
 
 | Report | Owner / work ID | Summary |

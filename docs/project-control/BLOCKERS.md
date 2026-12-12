@@ -1,3 +1,11 @@
+## Session 481 — no second-reviewer blocker; owner review is the 9.5 gate
+
+D-B2G-037 sets the project owner as the sole final reviewer and acceptance authority. The prior requirement for a genuine second-person reviewer at B2G-9.5 is superseded. No external reviewer nomination, GitHub review request or second-person approval is required or to be sought.
+
+**B2G-9.5 is READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED.** Use `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Obtain the owner's explicit disposition; do not mark it complete merely because D-B2G-037 exists.
+
+This policy changes reviewer count only. It does not waive technical evidence, manual testing, deployed verification, security/privacy requirements or production safeguards. F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
 ## Session 480 — 9.4 complete; next is 9.5 independent review
 
 B2G-9.3 is owner-accepted/sealed with qualifications for development progression under D-B2G-036. B2G-9.4 exact-SHA integrated CI completed SUCCESS at `0e2e94ed49c92b41ae6fcd3894a05116edacc236` (Actions 48974218163, six of six jobs). No further 9.3 loop/re-audit is justified absent a demonstrable regression or changed invariant.

@@ -65,7 +65,7 @@ The disposable PostgreSQL 17 fixture is a real database execution but a syntheti
 
 - B2G-9.3: **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** (D-B2G-036).
 - B2G-9.4: **COMPLETED — exact-candidate integrated CI pass** at `0e2e94ed49c92b41ae6fcd3894a05116edacc236`.
-- B2G-9.5: **NEXT — independent review and defect disposition**. A genuinely separate reviewer is still required; the implementation session must not mark itself independent.
+- B2G-9.5: **NEXT — independent review and defect disposition**. The project owner is the sole reviewer under D-B2G-037; no second reviewer is required. Owner review is not an independent peer review and remains pending until the owner records an explicit outcome.
 - B2G-9.6: product-track disposition after 9.5.
 - M5: **NOT ACCEPTED**. R10 must reconcile all R0–R9/B2G/legacy packages, residuals and deferrals, then the owner must explicitly accept the exact final candidate.
 - B2G-8.3 remains separately OPEN. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
@@ -79,4 +79,9 @@ No production database/schema/migration/ACL/RLS/API/Auth write, deployment, Edge
 
 ## 6. Next action
 
-Proceed to **B2G-9.5 independent review** using exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` and this report. Reuse Sessions 477–480. Review only the frozen 9.3 qualifications, exact 9.4 code/test delta and concrete risks. Do not repeat completed regressions without a source change or a specific reviewer finding. Then proceed to 9.6 and the M5 R10 cross-package acceptance matrix.
+Proceed to **B2G-9.5 owner-only technical review** under the subsequently-recorded D-B2G-037 using exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` and this report. Reuse Sessions 477–480. Review only the frozen 9.3 qualifications, exact 9.4 code/test delta and concrete risks. Do not repeat completed regressions without a source change or a specific reviewer finding. Then proceed to 9.6 and the M5 R10 cross-package acceptance matrix.
+
+
+## Session 481 governance addendum — D-B2G-037
+
+After this report, the project owner explicitly decided that they alone will serve as final reviewer and acceptance authority; no second reviewer is to be added or required. B2G-9.5 is therefore re-scoped from independent review to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION. The owner review packet is `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Status remains READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED until the owner supplies an explicit outcome. This does not alter any test result or waive manual, deployed, security/privacy or production safeguards. Owner review must not be called independent peer review.

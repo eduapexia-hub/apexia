@@ -1,3 +1,9 @@
+## Session 481 — sole-owner review policy; 9.5 ready for owner (12 December 2026)
+
+D-B2G-037 records the owner's instruction that they alone are the final reviewer/acceptance authority. No second reviewer is to be requested or required; owner review is not labelled independent. B2G-9.5 is re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION and remains pending the owner's explicit outcome. See `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Exact 9.4 tested candidate remains `0e2e94ed49c92b41ae6fcd3894a05116edacc236`, Actions 48974218163 SUCCESS. Production/manual qualifications remain open; M5 not accepted, M6 not eligible.
+
+---
+
 ## Session 480 — B2G-9.4 exact-SHA integrated regression complete (12 December 2026)
 
 Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed [Actions 48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163), all six integrated jobs: web/build/cross-package regressions, mail/push Edge Function tests, disposable PostgreSQL17 contract, B2G-7.3 network-disabled suite, M5 Python readers and row-free Jobs API. Test totals: mail 32, push 4, Python 287, B2G-7.3 74, M3 189, M4 31, B2G-2 component/layout/domain/a11y 12/6/8/9, B2G-8 regressions 6/28/16/10/2; route/sitemap 688/688/688. Two stale pre-9.1 test assumptions were fixed without changing runtime or canonical data. B2G-9.3 remains qualified-sealed for development progression only under D-B2G-036; 9.5 independent review is next. Production release gates and F9.3-010 remain unchanged. See [Session 480 report](session-reports/SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md).

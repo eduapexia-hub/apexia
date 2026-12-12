@@ -1,3 +1,10 @@
+## Session 481 — 12 December 2026
+
+- Owner decision D-B2G-037: project owner alone is the final reviewer/acceptance authority; do not request/add a second reviewer. Owner review is not independent peer review.
+- B2G-9.5 re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION; READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED. Review packet: `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`.
+- Exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS all 6 jobs; see Session 480 report. D-B2G-036 qualified 9.3 progression seal remains unchanged.
+- D-B2G-037 waives reviewer multiplicity only, not tests, manual/deployed/privacy/security evidence or F9.3-010 production DDL protection. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Session 480 — 12 December 2026
 
 - [Session 480 — B2G-9.4 exact-SHA integrated regression completed](session-reports/SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md).

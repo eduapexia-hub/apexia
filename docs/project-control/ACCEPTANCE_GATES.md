@@ -1,3 +1,22 @@
+## Session 481 — owner-only review policy and B2G-9.5 gate
+
+D-B2G-037 supersedes all prior B2G-9.5 references to mandatory independent/second-person review. The project owner is the sole final reviewer/acceptance authority. Do not request, add or wait for another reviewer. Do not claim an independent peer review has occurred.
+
+| Gate | Current status | Acceptance rule |
+|---|---|---|
+| B2G-9.3 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY | D-B2G-036; all carry-forward qualifications remain visible. |
+| B2G-9.4 | COMPLETED — exact-candidate integrated CI pass | Tested SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, 6/6 jobs; Session 480 report. |
+| B2G-9.5 | READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED | Sole project owner reviews the exact candidate and review packet; records ACCEPT, ACCEPT WITH EXPLICIT QUALIFICATIONS, RETURN FOR SPECIFIC CORRECTION, or DEFER. No second reviewer prerequisite. |
+| B2G-9.6 | NOT STARTED | Product-track disposition after the owner records 9.5 outcome. |
+| M5 R10 | NOT STARTED | Complete cross-package evidence/denominator/qualification matrix, then exact-candidate explicit owner acceptance. No inferred acceptance. |
+| M6 | CLOSED / NOT ELIGIBLE | Requires M5 owner acceptance and separate M6 scope/kickoff approval. |
+
+Owner-only review is not independent peer review or external certification. It does not convert NOT RUN/UNVERIFIED items into passes, waive release controls, or remove production blockers. F9.3-010 continues to block production DDL/SQL/migration/ACL/RPC. Manual/accessibility/device/data-rights, deployed mail/push, Jobs API/ACL and other residuals remain in final audit/release gates.
+
+Review packet: `reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`.
+
+---
+
 ## Session 480 — B2G-9.4 completion evidence
 
 B2G-9.3 remains **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 is **COMPLETED — exact-candidate integrated CI PASS** at `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs passed.

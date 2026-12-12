@@ -1,10 +1,20 @@
+## Session 481 — D-B2G-037 sole-owner review policy; 9.5 owner review pending (12 December 2026)
+
+The owner has explicitly directed that they alone will review and approve project milestone/sub-milestone outcomes. No second reviewer is to be requested, added or made a prerequisite. D-B2G-037 supersedes any prior requirement for a second-person review for B2G-9.5 and establishes the forward-looking owner-only review policy. Do not call owner review an independent peer review.
+
+B2G-9.5 is now **OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION**. Status is READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED. Use `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`; exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS (6/6 jobs). The owner must explicitly choose ACCEPT, ACCEPT WITH EXPLICIT QUALIFICATIONS, RETURN FOR SPECIFIC CORRECTION or DEFER. D-B2G-037 records review authority only and does not imply that owner review has already happened.
+
+The owner-only policy does not waive evidence, security/privacy, manual/device/accessibility/data-rights checks, deployed-service gates, or production safety constraints. F9.3-010 remains a hard production DDL/SQL/migration/ACL/RPC blocker pending the authoritative production schema-only baseline and provenance. M5 remains NOT ACCEPTED. After 9.5 owner disposition, proceed to 9.6, then R10 cross-package M5 acceptance. M6 remains closed pending M5 and separate kickoff approval.
+
+---
+
 ## Session 480 — B2G-9.4 exact-SHA integrated regression completed (12 December 2026)
 
 Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed GitHub Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163), all 6 jobs: web/build/cross-package regression; mail/push Edge Function tests; synthetic PostgreSQL 17 candidate contract; B2G-7.3 network-disabled suite; M5 Python readers; row-free Jobs API probe. B2G-7.3 74/74; M5 Python 287; mail 32; push 4; M3 189; M4 31; B2G-2 12/6/8/9; B2G-8.3–8.6 6/28/16/10/2; route/sitemap 688/688/688.
 
 Two stale pre-9.1 assumptions were fixed in tests only: B2G-7.3 now verifies exact pre-9.1 legacy relation arrays plus approved 27 cycle/27 cycle-role/2 alias additions; B2G-2 verifies exam-family role wording remains distinct from cycle-specific role evidence. No canonical inputs or product runtime changed.
 
-B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036. Manual/deployed/operational/security qualifications are preserved for final audit/release readiness; F9.3-010 blocks production DDL only. Next is 9.5 real independent review, 9.6 product disposition and R10/M5 acceptance. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036. Manual/deployed/operational/security qualifications are preserved for final audit/release readiness; F9.3-010 blocks production DDL only. Next is 9.5 sole-owner review under D-B2G-037, then 9.6 product disposition and R10/M5 acceptance. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
 The integrated workflow is the existing `.github/workflows/b2g93-mail-lifecycle.yml` (branch display name “B2G-9.4 integrated M5 regression”) to preserve the repository's active PR trigger. The temporary separate B2G-9.4 workflow file was removed.
 
@@ -14,7 +24,7 @@ The integrated workflow is the existing `.github/workflows/b2g93-mail-lifecycle.
 
 B2G-9.3 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 exact-SHA integrated regression is **START AUTHORIZED**. This supersedes the earlier blanket instruction that no 9.4 work could begin until every manual/deployed/production gate had closed.
 
-The owner approved deferring outstanding manual/owner-side checks to the final M5 audit. They remain NOT RUN/UNVERIFIED, not passes. Independent review remains assigned to 9.5. F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC, but no longer blocks source-level 9.4 regression. All deployed/security/data-rights/least-privilege residuals remain release blockers and must remain visible through R10; M5 is not accepted and M6 remains closed.
+The owner approved deferring outstanding manual/owner-side checks to the final M5 audit. They remain NOT RUN/UNVERIFIED, not passes. Owner-only review remains assigned to 9.5 under D-B2G-037; no second reviewer is required. F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC, but no longer blocks source-level 9.4 regression. All deployed/security/data-rights/least-privilege residuals remain release blockers and must remain visible through R10; M5 is not accepted and M6 remains closed.
 
 The initially-created standalone .github/workflows/b2g94-integrated-regression.yml was removed because its PR trigger was not active from the base workflow catalogue; its integrated jobs were moved into the active .github/workflows/b2g93-mail-lifecycle.yml (display name B2G-9.4 integrated M5 regression), which covers Node/TypeScript/build/bundle/routes, B2G-1/2, M2B/M3/M4, B2G-7.3 isolated tests, B2G-8.3–8.6 regressions, M5 Python readers, mail/push Deno tests, synthetic PostgreSQL 17 migration contract and row-free Jobs API probe. It has contents:read and no production credentials/deployment/provider operations.
 
@@ -78,7 +88,7 @@ This plan consolidates the legacy M5 R0–R11 roadmap, B2G-7/8/9 blueprints, cur
 | B2G-9.1 | Owner-accepted qualified seal D-B2G-034 | Preserve held/evidence-open cycle edges and independent-review waiver |
 | B2G-9.2 | Owner-accepted qualified seal D-B2G-035 | Bounded truthfulness scope; reopen only for concrete defect/regression |
 | B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Active package; findings classified below |
-| B2G-9.4–9.6 | Planned / not closed | Integration, independent review, product disposition |
+| B2G-9.4–9.6 | 9.4 complete; 9.5 owner review pending; 9.6 not started | Integrated regression, sole-owner review/disposition, product-track disposition |
 
 Where a latest decision conflicts with an older report, the latest explicit owner decision controls only its stated scope. Re-fetch the current register and gate file before making status changes.
 
@@ -162,7 +172,7 @@ Only 8.3 is the known outstanding feature package. Resume under D-B2G-033. No pr
 | 9.2 | User-visible truthfulness and state claims | D-B2G-035 owner-qualified seal; narrow reopen only for concrete defect |
 | 9.3 | Responsive, accessibility, privacy, security and user-path QA | In-scope findings fixed or explicitly escalated; manual/automated/deployed evidence distinguished |
 | 9.4 | Exact-SHA integrated build/regression | Clean checkout; applicable Node/Python/Deno, B2G-2…8, M2B/M3/M4, route/search/feed/sitemap/internal links, snapshots/cache/offline/frozen hashes |
-| 9.5 | Independent review and defect closure | Real second-person review; critical defects fixed or owner-dispositioned; waiver never mislabelled |
+| 9.5 | Owner-only technical review and finding disposition | Sole project owner reviews exact candidate and records outcome; no second reviewer required; owner review is never labelled independent |
 | 9.6 | B2G product-track disposition | Single evidence report, exact candidate and qualified residuals; not M5 acceptance |
 
 ### 5.1 F9.3-001…011 consolidated disposition — Session 466
@@ -190,7 +200,7 @@ Other mail risks remain: non-atomic global cap, stale pending recovery, provider
 
 1. **B2G-7:** reconcile the latest 7.2/7.3 decision state; finish 7.4 denominator/gap matrix, 7.5 handoff, 7.6 adversarial/independent QA, 7.7 qualified close.
 2. **B2G-8.3:** complete the only known open offline-cache feature package under D-B2G-033, including trust, atomicity, quota/eviction/retry, read-back, rollback and supported-device evidence. B2G-8 overall remains open until 8.3 accepted.
-3. **B2G-9.3:** owner-accepted qualified seal under D-B2G-036 for development progression only; production/manual residuals remain release gates. **9.4** exact integrated regression is authorized; **9.5** independent review/defect closure; **9.6** B2G disposition.
+3. **B2G-9.3:** owner-accepted qualified seal under D-B2G-036 for development progression only; production/manual residuals remain release gates. **9.4** exact integrated regression is authorized; **9.5** owner-only technical review/defect disposition under D-B2G-037; **9.6** B2G disposition.
 4. **R1–R8 crosswalk:** map every existing contract/artifact/status/denominator/test/residual to its R row. Reuse accepted evidence; reopen only changed/stale/failed invariants or missing criteria.
 5. **R9:** one final clean exact-candidate build and regression for all applicable product tracks and M2B/M3/M4 consumers. Record generated-output/protected-input hashes and manual/device/deployed evidence or qualifications.
 6. **R10:** one matrix covering legacy A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9, owner qualifications and B2-F G-11 deferral. Every row needs requirement, denominator, source contract, exact evidence/SHA, test result, reviewer, residual, risk and owner disposition. Explicit owner acceptance is required.
@@ -225,7 +235,7 @@ Before M5 acceptance, complete or explicitly qualify whatever is needed to claim
 2. Read Session 463 and this §5.1. Build/refresh the compact finding matrix from existing evidence; do not repeat discovery.
 3. Decide whether mail send is in the frozen 9.3 user-facing scope; classify F9.3-009 accordingly and fix the confirmed defect before accepting that capability.
 4. Complete bounded F9.3-011 reachability assessment and any required manual/device/a11y checks.
-5. Close 9.3 via independent review and owner request; then 9.4, 9.5 and 9.6.
+5. Historical sequencing note superseded by D-B2G-036/D-B2G-037: 9.3 is qualified-sealed, 9.4 is complete, 9.5 is owner-only review, and 9.6 follows owner disposition.
 6. Crosswalk existing R1–R8 artifacts; close B2G-7 and B2G-8.3 residuals without reopening accepted predecessor work.
 7. Do not start M6 or alter production.
 
