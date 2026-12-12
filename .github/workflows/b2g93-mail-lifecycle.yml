@@ -1,4 +1,4 @@
-name: B2G-9.3 mail lifecycle tests
+name: B2G-9.4 integrated M5 regression
 
 on:
   push:
@@ -15,6 +15,12 @@ on:
       - "scripts/security/b2g93-postgres-migration-contract.sh"
       - "components/**"
       - "app/**"
+      - "app/jobs/_tests/**"
+      - "app/jobs/life/**"
+      - "docs/NUMBERS.json"
+      - "docs/m3/rules/**"
+      - "docs/f1/syllabus_completeness.csv"
+      - "tests/b2g73/**"
       - "lib/**"
       - ".github/workflows/b2g93-mail-lifecycle.yml"
   pull_request:
@@ -36,7 +42,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: b2g93-mail-lifecycle-${{ github.ref }}
+  group: b2g94-integrated-regression-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -69,7 +75,7 @@ jobs:
 
   web-regression:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - name: Check out exact candidate
         uses: actions/checkout@v4
@@ -84,6 +90,53 @@ jobs:
         run: npx tsc --noEmit
       - name: Run production build and repository assertions
         run: npm run build
+      - name: Run client bundle and static route checks
+        run: |
+          npm run check:bundle
+          npm run check:routes
+      - name: Verify B2G-1 snapshot and source bundle
+        run: |
+          npm run test:b2g1-source-bundle
+          npm run check:b2g1-snapshot
+      - name: Run B2G-2 tokens, components, layout, domain and accessibility contracts
+        run: |
+          npm run check:b2g2-tokens
+          npm run test:b2g2-components
+          npm run test:b2g2-layout
+          npm run test:b2g2-domain
+          npm run test:b2g2-accessibility
+      - name: Run M2B role compatibility
+        run: node app/jobs/_tests/m2b/roles_regression.mjs
+      - name: Run M3 Life Engine regressions
+        run: node --test app/jobs/life/_tests/*.test.mjs
+      - name: Run M4 feed and vacancy detail regressions
+        run: node --test app/jobs/_tests/m4/feeds.test.mjs app/jobs/_tests/m4/vacancy_detail.test.mjs
+      - name: Set up Python 3.12 for M4 link and route checks
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run M4 internal-link and route/sitemap reconciliation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python app/jobs/_tests/m4/links_check.py public
+          python app/jobs/_tests/m4/route_reconcile.py https://offline.invalid public b2g94-route-audit.json --no-fetch
+          python - <<'PY'
+          import json
+          p = json.load(open("b2g94-route-audit.json", encoding="utf-8"))
+          keys = ["notice_fragments_missing_anchor", "expected_missing_from_generated", "generated_not_expected", "expected_not_in_sitemap"]
+          bad = {k: p[k] for k in keys if p[k]}
+          print(json.dumps({k: p[k] for k in ("expected_routes", "generated_routes", "sitemap_jobs_routes", "notice_fragments_checked")}, indent=2))
+          if bad:
+              raise SystemExit("Route reconciliation failed: " + json.dumps(bad, ensure_ascii=False))
+          if p["expected_routes"] != p["generated_routes"]:
+              raise SystemExit("Expected/generated route counts differ")
+          PY
+      - name: Reconfirm protected canonical data and snapshot
+        run: |
+          git diff --exit-code -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv
+          npm run check:b2g1-snapshot
+          git diff --check
       - name: Run B2G-8.3 service-worker regression
         run: npm run test:b2g83-sw
       - name: Run B2G-8.4 network UX regression
@@ -132,3 +185,48 @@ jobs:
         env:
           PG_CONTAINER_ID: ${{ job.services.postgres.id }}
         run: bash scripts/security/b2g93-postgres-migration-contract.sh
+
+  b2g73-isolated-synthetic:
+    name: B2G-7.3 network-disabled synthetic adapter tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Pull pinned Node 22 test image
+        run: docker pull node:22.23.5-bookworm-slim
+      - name: Run isolated suite with no network and read-only repository
+        shell: bash
+        run: |
+          docker run --rm --network=none --read-only \
+            --tmpfs /tmp:rw,nosuid,nodev,size=256m \
+            --volume "$GITHUB_WORKSPACE:/workspace:ro" \
+            --workdir /workspace \
+            node:22.23.5-bookworm-slim sh -ec '
+              test "$(node --version)" = "v22.23.5"
+              node --test tests/b2g73/*.test.mjs
+              node app/jobs/_gen/static-csv.mjs --check
+            '
+
+  m5-python-readers:
+    name: M5 Python readers and offline contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Compile M5 reader and test modules
+        run: python -m compileall -q app/jobs/_watch app/jobs/_tests/m5
+      - name: Run complete offline M5 reader suite
+        run: python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v
+
