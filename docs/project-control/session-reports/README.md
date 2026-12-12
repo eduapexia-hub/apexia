@@ -2,8 +2,7 @@
 
 | Report | Owner / work ID | Summary |
 |---|---|---|
-| [Session 483 — M5 R10 crosswalk and Supabase configuration gate](SESSION-2026-12-12-483-senior-M5-R10-crosswalk-and-supabase-config-gate.md) | Senior / `M5-R10-CROSSWALK-482`, `M5-SUPABASE-RECONFIG-483` | Publishes R10 matrix v0.1, records the current 5/6 candidate CI outcome, documents the fail-closed API probe/configuration blocker and safe Supabase key recovery steps. M5 remains unaccepted. |
-
+| [Session 483 — M5 R10 crosswalk and Supabase configuration gate](SESSION-2026-12-12-483-senior-M5-R10-crosswalk-and-supabase-config-gate.md) | Senior / `M5-R10-CROSSWALK-482`, `M5-SUPABASE-RECONFIG-483` | Publishes R10 crosswalk v0.2 with all G-01…G-13 legacy gate dispositions, preserves A–P unknown definitions, records the 5/6 exact-candidate CI and the fail-closed Supabase configuration prerequisite. M5 remains unaccepted. |
 ## New report — 12 December 2026 (Session 482)
 
 | Report | Owner / work ID | Summary |
