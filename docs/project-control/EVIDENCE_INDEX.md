@@ -1,3 +1,13 @@
+# Senior Session 486 — M5 R10 row-level evidence joins (12 December 2026)
+
+- Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md; first-pass joins: R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows (substages disclosed), G-01…G-13 13/13.
+- Matrix revision 0.4 links the ledger. Session485 A–P 16/16 remains unchanged. All counts are traceability only, not criteria passes or acceptance.
+- Exact artifact/blob SHAs, prior CI runs and residuals are in the ledger. Inherited run evidence is not relabelled as Session486 testing.
+- O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED.
+- Session report: session-reports/SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md.
+
+---
+
 # Senior Session 485 — M5 R10 A–P first-pass evidence joins and latest B2G-8.3 reconciliation (12 December 2026)
 
 - Created `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` with first-pass exact artifact/blob-SHA/validation/residual joins for all 16 A–P categories; updated R10 working matrix to v0.3.

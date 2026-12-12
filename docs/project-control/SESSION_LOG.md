@@ -1,3 +1,17 @@
+# Senior Session 486 — M5 R10 row-level cross-package evidence joins (12 December 2026)
+
+- Continued from Session485 without repeating A–P or restarting source/semantic/syllabus work.
+- Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md and advanced the R10 working matrix to revision 0.4.
+- First-pass traceability joins: R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows with substages; G-01…G-13 13/13. Combined with Session485 A–P 16/16, these are traceability only, not acceptance.
+- Preserved all denominators and residuals: 495 B1 observations/13 gaps; distinct 214 historic, 268 authority, 145 P4 and 62 assignment populations; 83 non-parseable P4 hosts; family/identity disputes; 21 syllabus leads; incomplete real classifier ground truth; B8 production persistence block.
+- B2G-5 offline-only qualified seal; B2G-6 strategy only; B2G-7.4–7.7 incomplete; B2G-8.3 OPEN/NOT SEALED; 8.4–8.6 qualified owner seals; 9.3 development-progression seal; 9.4 exact-SHA 6/6; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications.
+- G-01…08 retain their stated partial/fail/open dispositions; G-09 validation scope only; G-10 historical exact candidate only; G-11 DEFERRED/OPEN/NOT SEALED; G-12 PARTIAL; G-13 NOT ACCEPTED. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13.
+- Reused exact validation only: 9.4 SHA 0e2e94e… / Actions 48974218163 6/6; changed code SHA 8722e9f… / Actions 48984222318 5/6 with API step blocked before HTTP by missing Variables; PR #29 head dce3809… / Actions 48986698214 pass. No new test run because this session changed control docs only.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 deferred. Sole-owner policy D-B2G-037 preserved; no independent review claimed.
+- Report: session-reports/SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md.
+
+---
+
 # Senior Session 485 — M5 R10 A–P first-pass evidence joins (12 December 2026)
 
 - R10 matrix advanced to revision 0.3; companion `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` provides first-pass artifact/blob-SHA/validation/residual joins for A–P (16/16 traceability joins). This is not criteria acceptance.

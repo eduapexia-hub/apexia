@@ -1,7 +1,7 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.3
+# M5 R10 — cross-package acceptance matrix, working revision 0.4
 
-**Status:** IN PROGRESS — R0–R11 / B0–B8 / B2G / G-01…G-13 CROSSWALK ENTERED; A–P NOW HAVE A FIRST-PASS ARTIFACT/BLOB/VALIDATION JOIN IN THE SESSION 485 LEDGER; R0–R9 / B0–B8 / B2G ROW-LEVEL JOINS AND O1–O7 OWNER CONFIRMATION REMAIN OPEN; NOT OWNER-ACCEPTED.  
-**Session:** 485 — 12 December 2026. (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
+**Status:** IN PROGRESS — A–P 16/16 FIRST-PASS JOINS (SESSION 485); R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 PARENT ROWS AND G-01…G-13 13/13 FIRST-PASS ROW-LEVEL TRACEABILITY JOINS (SESSION 486); CRITERIA ACCEPTANCE AND O1–O7 OWNER CONFIRMATION REMAIN OPEN; NOT OWNER-ACCEPTED.
+**Session:** 486 — 12 December 2026 (Session485 A–P ledger retained). (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
 **Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
 **Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
@@ -196,3 +196,11 @@ The result does not seal 8.3. The build remains UNSIGNED_NETWORK_ONLY (1,327 eli
 PR #32 bootstrap documentation head for Session 485 was afc22b9178674cff190d099964c5794a5bee8a0e; grouped evidence/control update commit is `b011e1e25023c298186f6f8f916e7f09e9499c27`. Re-fetch live branch metadata before any next write. Compare from the tested application candidate 8722e9f050851005c2b1db7ea7c75d58338e0393 shows only control-document changes; therefore its source test evidence remains associated with 8722e9f, not a new execution at afc22b9. Actions 48984222318 passed five jobs, including 287/287 M5 Python tests and the web/build, mail, B2G-7.3 and synthetic PostgreSQL jobs. The anonymous API configuration gate failed closed before HTTP because the required repository Variables were absent; no HTTP request was sent. Do not report six-of-six or a live API/security result.
 
 B2G-9.5 remains owner-accepted with explicit qualifications (D-B2G-038); B2G-9.6 remains technical complete with qualifications. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+## 12. Session 486 — R0–R9, B0–B8, B2G and G-gate row-level joins (12 December 2026)
+
+The companion ledger docs/project-control/M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md provides first-pass joins for every remaining top-level R10 row: R0–R9 (10/10), B0–B8 (9/9), B2G-5…9 (5/5 parent packages with substage dispositions), and G-01…G-13 (13/13). Combined with Session485's A–P ledger (16/16), all 53 listed top-level rows now have traceability pointers to controlling artifacts, blob SHAs, existing validation and residuals.
+
+**No acceptance status changes.** B2/B3/B4/B5/B6/B7/B8 and relevant R/G gates retain their OPEN/PARTIAL/FAIL/BLOCKED/DEFERRED statuses. B2G-8.3 remains OPEN / NOT SEALED; B2G-7.4–7.7 remain incomplete; G-11 remains DEFERRED / OPEN / NOT SEALED. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. G-09 is validation-scope only; G-10's 6/6 result is bound to its historical exact SHA; current changed candidate 8722e9f… remains 5/6 because the API job failed closed before HTTP.
+
+The matrix is now working revision 0.4. This is traceability only. R10 remains IN PROGRESS; M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.

@@ -1,3 +1,9 @@
+## New report — 12 December 2026 (Session 486)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 486 — M5 R10 R/B2G/G row-level evidence joins](SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md) | Senior / M5-R10-ROW-JOINS-486 | Adds first-pass artifact/blob-SHA/validation/residual joins for R0–R9, B0–B8, B2G-5…9 and G-01…G-13; advances the working matrix to v0.4. Traceability only; M5 remains unaccepted. |
+
 ## New report — 12 December 2026 (Session 485)
 
 | Report | Owner / work ID | Summary |

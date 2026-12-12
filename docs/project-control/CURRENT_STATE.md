@@ -1,3 +1,23 @@
+# Authoritative current state — Session 486 (12 December 2026)
+
+## Session 486 — M5 R10 row-level cross-package evidence joins
+
+**PR #32:** OPEN / DRAFT / UNMERGED on senior/b2g93-alert-runtime-truthfulness-2026-12-10. Session486 began from live HEAD 789125cb02cfe965c92ef0582d6b59f4d53c345d; the grouped control/evidence publication must be fetched back and the live PR ref rechecked before any next write.
+
+**R10:** Matrix advanced from v0.3 to v0.4. Session485 A–P remains 16/16 first-pass traceability. Session486 adds R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows with substage status, and G-01…G-13 13/13 first-pass row-level joins. The companion ledger records exact artifacts/blob SHAs, existing validation and residuals. These are traceability joins only; no criterion is promoted to PASS by linkage. R10 remains IN PROGRESS and M5 NOT ACCEPTED.
+
+**Owner criteria and review:** O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. D-B2G-037 makes the project owner the sole reviewer; owner review is not independent. D-B2G-038 accepts B2G-9.5 with qualifications, not M5.
+
+**Cross-package status:** B0 completed with qualifications; B1 complete with qualifications; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 IN PROGRESS / production compatibility blocked. B2G-5 offline-only qualified seal; B2G-6 documentary strategy only; B2G-7.4–7.7 incomplete; B2G-8.3 OPEN / NOT SEALED; B2G-8.4–8.6 qualified owner seals; B2G-9.3 development-progression seal; 9.4 exact-SHA complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications.
+
+**G gates:** G-01–G-08 retain existing partial/fail/open dispositions; G-09 is validation-scope only; G-10 PASS is bound to its historical exact SHA; G-11 DEFERRED / OPEN / NOT SEALED under D-B2F-G11-014; G-12 PARTIAL; G-13 NOT ACCEPTED. No G gate was passed or waived by this traceability session.
+
+**Exact validation reused, not rerun:** 9.4 candidate 0e2e94ed49c92b41ae6fcd3894a05116edacc236 / Actions 48974218163 SUCCESS 6/6. Latest changed code/config candidate 8722e9f050851005c2b1db7ea7c75d58338e0393 / Actions 48984222318 5/6; the API job failed closed before HTTP because required GitHub Variables were absent. No request was sent. PR #29 B2G-8.3 head dce3809140a7c990ffa41402282fbc29d9b529a1 / Actions 48986698214 SUCCESS; 8.3 remains open due unsigned/network-only build, non-atomic snapshot and device/production gates.
+
+**Safety / next:** old Supabase keys remain revoked; never use or request them. The API workflow stays fail-closed until modern public URL/publishable configuration is securely provisioned by the owner. No secrets in chat/repository. Continue only against a specific residual in M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md and the Session485 A–P ledger. Do not repeat prior research or rerun unrelated tests. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Authoritative current state — Session 485 (12 December 2026)
 
 ## Session 485 — M5 R10 first-pass A–P evidence joins and latest B2G-8.3 reconciliation

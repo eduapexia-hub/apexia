@@ -1,3 +1,15 @@
+## Session 486 — M5 R10 row-level cross-package evidence joins (12 December 2026)
+
+R10 matrix advanced to revision 0.4. Session485 A–P first-pass traceability remains 16/16. New companion ledger M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md adds row-level joins for R0–R9 (10/10), B0–B8 (9/9), B2G-5…9 (5/5 parent rows with substage status), and G-01…G-13 (13/13). This is traceability only, not criteria acceptance. M5 remains NOT ACCEPTED.
+
+The ledger preserves the distinct 214 historic / 268 authority / 145 P4 / 62 assignment populations, 83 non-parseable host states, 13 family + 2 listing disputes, 19 parser/family differences, seven public-label differences, M5-FA-023, incomplete syllabus/reader/classifier work, B8 production persistence gate, B2G-8.3 OPEN/NOT SEALED and every G-gate residual. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+PR #32 remains OPEN/DRAFT/UNMERGED on the existing senior branch. Latest changed code candidate 8722e9f050851005c2b1db7ea7c75d58338e0393 has Actions 48984222318 at 5/6; the API job failed closed before HTTP due missing GitHub Variables. The 9.4 6/6 pass on 0e2e94e… / Actions 48974218163 is historical evidence for that exact candidate only. No source/test/production change or new test run was made in Session486.
+
+See [Session 486 report](session-reports/SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md) and [row-level ledger](M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md).
+
+---
+
 ## Session 485 — R10 A–P first-pass evidence joins (12 December 2026)
 
 R10 working matrix advanced to revision 0.3. Companion `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` provides first-pass artifact/blob-SHA/validation/residual joins for all A–P categories. This is traceability completion only, not criteria acceptance. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open; O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13.
