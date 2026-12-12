@@ -4,7 +4,7 @@
 
 **Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-011 remains OPEN with exact direct MAINTAIN ACLs and public future-object default ACLs enumerated. F9.3-010 remains OPEN and blocks production DDL/ACL changes.
 
-- PR #32 remains OPEN/DRAFT/UNMERGED at df1c7c3dc729e2ddffcabdd772911178b76fdb32, based on PR #31 at b4f50c6ab5716a1365645298347e6cc46e63145b. PR #33 remains OPEN/DRAFT/UNMERGED with mergeable=false at the last refreshed state; no stack/lifecycle change.
+- PR #32 was OPEN/DRAFT/UNMERGED at session start SHA df1c7c3dc729e2ddffcabdd772911178b76fdb32, based on PR #31 at b4f50c6ab5716a1365645298347e6cc46e63145b. Session 475's grouped documentation commit is a4f7d5b5749395b028ac281ff2ea4e9f73c56136; re-fetch the branch pointer on takeover. PR #33 remains OPEN/DRAFT/UNMERGED with mergeable=false at the last refreshed state; no stack/lifecycle change.
 - Read-only pg_catalog evidence: 104 non-owner direct MAINTAIN tuples, all owner/grantor postgres and no grant option: service_role on 27 Jobs +27 public relations; anon/authenticated each on the same 25 public tables. No anon/auth Jobs MAINTAIN tuple.
 - All 47 snapshot Postgres-owned default ACL tuples remain. Live target schemas have 59 Postgres-owned tuples (12 additional postgres self-grantee entries in public: function 1, sequence 3, table 8) and 48 provider-owned supabase_admin public defaults.
 - Existing postgres-owned public defaults still grant anon/authenticated all eight table privileges, sequence access and function EXECUTE for future public objects. This is distinct from the 12 self-grant difference and is an F9.3-011 policy risk requiring an owner-approved default-privilege redesign.

@@ -1,5 +1,7 @@
 # Senior Session 475 — B2G-9.3 object-level least-privilege disposition (12 December 2026)
 
+- Published the Session 475 report and control-centre updates as grouped documentation commit a4f7d5b5749395b028ac281ff2ea4e9f73c56136, parent df1c7c3dc729e2ddffcabdd772911178b76fdb32. PR #32 remained open/draft/unmerged; no source/runtime or production change.
+
 - Continued from Session 474 at PR #32 HEAD df1c7c3dc729e2ddffcabdd772911178b76fdb32; Work ID B2G9-3-ACL-OBJECT-DISPOSITION-475. Reused Sessions 468–474; no broad re-audit.
 - Read-only pg_catalog query identified 104 non-owner MAINTAIN tuples: service_role on 27 Jobs +27 public relations; anon/authenticated each on the same 25 public tables. All owner/grantor postgres, no grant option. No maintenance statement or HTTP request.
 - Target-schema default ACLs: 47 snapshot Postgres-owned tuples remain; live has 59 Postgres-owned tuples in public/jobs (12 additional postgres self-grantee defaults in public: function 1, sequence 3, table 8) and 48 provider-owned supabase_admin defaults in public. Existing postgres-owned public defaults still grant anon/authenticated all table privileges, sequence rights and function EXECUTE for future objects.
