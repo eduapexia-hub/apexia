@@ -3,7 +3,7 @@
 | Evidence | Exact observation | Limitation |
 |---|---|---|
 | Actions `48949985733` | SUCCESS at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`; nine anonymous Jobs routes/projections HTTP 200; `jobs.watch_config` negative control HTTP 401. | HEAD + `limit=0` relations and unique no-match RPC; no relation rows returned; not a security pass or breach proof. |
-| PR #32 source-to-head compare | Six commits ahead from tested source SHA to the fetched Session 472 checkpoint `79e732bc851fdb7d616e7bfd3e6deaac368eec28`; all changed paths are documentation/report files only. The main Session 472 grouped control/report commit is `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; one later checkpoint-alignment commit is also documentation-only. Re-fetch the live branch pointer before any new write. | Reuses the existing exact-SHA probe; no rerun was needed. |
+| PR #32 source-to-head compare | Seven commits ahead from tested source SHA to the fetched Session 472 relay checkpoint `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5`; all changed paths are documentation/report files only. Main Session 472 grouped control/report commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; subsequent relay-alignment commits `79e732bc851fdb7d616e7bfd3e6deaac368eec28` and `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5` are also documentation-only. Re-fetch the live branch pointer before any new write. | Reuses the existing exact-SHA probe; no rerun was needed. |
 | First-party search files | `app/jobs/pages/search.js` loads static `/jobs/search.json` and `/jobs/search-terms.json`; `app/jobs/_gen/build.mjs` generates them from committed static data. | Bounded first-party source review only; no external-consumer absence claim. |
 | Organisation repositories | Two visible repositories: `apexia` and developer-tooling `agent-toolkit`; the latter README describes a tooling environment, not a Jobs REST client. | GitHub code-search index reports false for both private repositories. External/partner consumers remain UNKNOWN. |
 | Production catalogue | 54 public/jobs relations, 9 application functions, 45 policies; Jobs = 19 base tables + 8 views; client SELECT on 3 base tables + 8 views. | Catalogue metadata only; no application row contents retrieved. |
@@ -11,7 +11,7 @@
 | Production migration registry | `list_migrations` returned []; `to_regclass('supabase_migrations.schema_migrations')` false. | No migration registry was created or stamped. |
 | Candidate migration absence | `last_attempt_at`, `reserve_mail_daily_slot`, `push_rate_limits`, `consume_push_rate_limit` absent by current catalog-name/presence checks. | The exact production schema remains unreconciled with the archived snapshot/CLI migration chain. |
 
-See [Session 472 report](docs/project-control/session-reports/SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md), [B2F migration recovery archive](../../supabase/migrations/README-B2F-RECOVERY.md), [B2F production security compatibility plan](B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md) and [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+See [Session 472 report](session-reports/SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md), [B2F migration recovery archive](../../supabase/migrations/README-B2F-RECOVERY.md), [B2F production security compatibility plan](B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md) and [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
 
 ---
 

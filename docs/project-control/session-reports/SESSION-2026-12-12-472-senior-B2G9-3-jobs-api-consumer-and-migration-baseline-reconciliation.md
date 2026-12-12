@@ -8,14 +8,14 @@
 **PR #32:** OPEN / DRAFT / UNMERGED  
 **Starting PR #32 HEAD:** `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`  
 **Main report/control commit:** `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`  
-**Checkpoint-alignment commit:** `79e732bc851fdb7d616e7bfd3e6deaac368eec28`  
+**Checkpoint-alignment commits:** `79e732bc851fdb7d616e7bfd3e6deaac368eec28`, `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5`  
 **Handover:** re-fetch live PR #32 HEAD before any subsequent write.  
 **PR #32 base:** `b4f50c6ab5716a1365645298347e6cc46e63145b`  
 **PR #33:** OPEN / DRAFT / UNMERGED; old base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`; not changed.
 
 ## 1. Continuity and frozen scope
 
-Continued from Session 471 without repeating its successful HTTP probe or earlier product/semantic work. Reused the exact candidate probe evidence at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`, Actions run `48949985733`, and compared that source SHA with pre-session PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`. Four intervening commits touched only project-control/report documentation (10 files); no application, test, fixture, workflow or build input changed. Session 472 then published grouped docs commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; compare `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`...`1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07` confirms one docs-only commit and no executable input change. A later checkpoint-alignment commit `79e732bc851fdb7d616e7bfd3e6deaac368eec28` is also documentation-only; compare from tested source SHA to that checkpoint lists six documentation/report commits and no executable paths. The passing probe remains applicable. No second probe run was needed.
+Continued from Session 471 without repeating its successful HTTP probe or earlier product/semantic work. Reused the exact candidate probe evidence at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`, Actions run `48949985733`, and compared that source SHA with pre-session PR #32 HEAD `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`. Four intervening commits touched only project-control/report documentation (10 files); no application, test, fixture, workflow or build input changed. Session 472 then published grouped docs commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; compare `0eca60ea4db8ad2d30570bb61f3da74bf42e7f1d`...`1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07` confirms one docs-only commit and no executable input change. Two later checkpoint/relay alignment commits `79e732bc851fdb7d616e7bfd3e6deaac368eec28` and `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5` are documentation-only; compare from tested source SHA to relay checkpoint `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5` lists seven documentation/report commits and no executable paths. The passing probe remains applicable. No second probe run was needed.
 
 Frozen work: complete a bounded Jobs API consumer/dependency disposition; reconcile current production catalogue and migration-history evidence; update the least-privilege decision package. No broad semantic, syllabus, authority or route audit was reopened.
 
