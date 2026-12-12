@@ -108,16 +108,16 @@ await probe({
 });
 
 for (const item of results) {
-  const detail = item.detail ? \`; \${item.detail}\` : "";
-  console.log(\`\${item.status}: \${item.name}\${item.http ? \` (HTTP \${item.http})\` : ""}\${detail}\`);
+  const detail = item.detail ? "; " + item.detail : "";
+  console.log(item.status + ": " + item.name + (item.http ? " (HTTP " + item.http + ")" : "") + detail);
 }
 
 const blocked = results.filter((x) => x.status === "BLOCKED");
 const unexpected = results.filter((x) => x.status === "UNEXPECTED");
 if (blocked.length || unexpected.length) {
-  console.error(\`Probe incomplete: \${blocked.length} network-blocked and \${unexpected.length} unexpected result(s). No response values were printed.\`);
+  console.error("Probe incomplete: " + blocked.length + " network-blocked and " + unexpected.length + " unexpected result(s). No response values were printed.");
   process.exitCode = 1;
 } else {
   const observedExposure = results.filter((x) => x.status === "OBSERVED" && x.http === 200).length;
-  console.log(\`Probe completed: \${observedExposure} anonymous routes/projections returned HTTP 200 without returning relation rows; the negative control was denied. This records reachability, not a security pass.\`);
+  console.log("Probe completed: " + observedExposure + " anonymous routes/projections returned HTTP 200 without returning relation rows; the negative control was denied. This records reachability, not a security pass.");
 }
