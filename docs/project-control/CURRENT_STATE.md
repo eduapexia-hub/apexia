@@ -1,3 +1,21 @@
+# Authoritative current state — Session 477 (12 December 2026)
+
+## Session 477 — consolidated F9.3 disposition and current-head mail-content safety
+
+**Status:** B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. The frozen F9.3-001…011 matrix is consolidated in [Session 477 report](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md). F9.3-007 anonymous route reachability is confirmed but security acceptance is open; F9.3-010 remains the hard production DDL blocker; F9.3-011 least-privilege remediation remains open.
+
+- PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, stacked on PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. The exact source candidate is `9e69680e12ca2aba62f20d63b5ceb2c417de7155`; later Session 477 relay commits are documentation-only. Re-fetch the live branch pointer before the next write.
+- The PR #32 current-head source includes mail content safety re-applied from stale PR #33: dynamic instant/digest HTML escaping, HTTPS-only source URL validation with credential/control/non-standard-port rejection and Live Board fallback, safe subject sanitation, and Deno unit tests added to the existing lifecycle workflow.
+- Exact candidate Actions push run `48960394976` completed SUCCESS: `web-regression`, `mail-lifecycle`, and `read-only-anonymous-Data-API` all passed. The run covered TypeScript, production build, B2G-8.3 service-worker, B2G-8.4 network/editor, B2G-8.5 installability and B2G-8.6 static audit regressions; truthfulness guard; mail lifecycle/content Deno tests; mail/push Edge Function checks; push validation; and the row-free Jobs API probe. Standalone probe run `48960399356` also passed. The overlapping PR-event run's duplicate web job was cancelled; it is not counted as a pass.
+- PR #33 remains OPEN / DRAFT / UNMERGED / non-mergeable at `738d500dd2c900205d1e7b150b57208a5aa8316d`, based on stale PR #32 SHA `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. No rebase, retarget, merge or close was performed. Its relevant mail-content source changes were reapplied to PR #32; PR #33 itself was left untouched.
+- F9.3-001 is source-remediated / qualified; historical/alternate/provider/backup copies are not claimed deleted. F9.3-002 server-side owner boundary is source/catalogue reviewed; manual owner-route/write tests remain open. F9.3-003 push unsubscribe/rate-limit candidate is not deployed and retention/account cleanup decisions remain open. F9.3-004 owner/associate inbox monitoring is confirmed; mailbox/case/identity/escalation/fulfilment evidence remains open. F9.3-005 copy corrections are in source; deployed runtime/user-path/provider verification remains open. F9.3-006 manual responsive/accessibility/device checks remain unrun. F9.3-007 reachability is confirmed; API contract, hostile-path review and remediation remain open. F9.3-008 source lifecycle/content safeguards now pass exact candidate CI; deployed mail v4/provider verification remains open. F9.3-009 source accounting/reservation candidate exists; clean-Postgres concurrency proof and rollout remain open. F9.3-010 baseline reconstruction remains a hard blocker. F9.3-011 least-privilege changes remain unimplemented/clean-test open.
+- Production mail v4 and push v3 remain unchanged. No production SQL/DDL/migration/ACL/RLS/Auth/API-setting/function/Cron/provider/data operation occurred. Existing D-B2G-030/031/034/035 qualifications/seals are preserved; B2G-8.3 remains separately OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+**Next:** obtain an authorised local repository environment with Supabase CLI and PostgreSQL 17 tooling; generate and reconcile a fresh read-only production schema-only baseline. Do not apply production DDL/ACL changes or start 9.4 until the required gates and explicit owner acceptance are complete.
+
+---
+
 # Authoritative current state — Session 476 (12 December 2026)
 
 ## Session 476 — current-head Jobs API reachability and relay verification
