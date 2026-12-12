@@ -9,8 +9,10 @@ on:
       - "supabase/functions/mail-lifeline/**"
       - "supabase/functions/push-lifeline/**"
       - "supabase/migrations/**"
+      - "supabase/tests/**"
       - "package.json"
       - "scripts/assert-b2g92-truthfulness.mjs"
+      - "scripts/security/b2g93-postgres-migration-contract.sh"
       - "components/**"
       - "app/**"
       - "lib/**"
@@ -20,8 +22,10 @@ on:
       - "supabase/functions/mail-lifeline/**"
       - "supabase/functions/push-lifeline/**"
       - "supabase/migrations/**"
+      - "supabase/tests/**"
       - "package.json"
       - "scripts/assert-b2g92-truthfulness.mjs"
+      - "scripts/security/b2g93-postgres-migration-contract.sh"
       - "components/**"
       - "app/**"
       - "lib/**"
@@ -104,3 +108,27 @@ jobs:
           node-version: 22
       - name: Probe anonymous Data API without reading row contents
         run: node scripts/security/b2g93-jobs-api-anon-http-probe.mjs
+
+  postgres-migration-contract:
+    name: clean-PostgreSQL-17-migration-contract
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: apexia_test
+        options: >-
+          --health-cmd "pg_isready -U postgres -d apexia_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - name: Check out exact candidate
+        uses: actions/checkout@v4
+      - name: Execute migration and concurrency contracts on disposable PostgreSQL 17
+        env:
+          PG_CONTAINER_ID: ${{ job.services.postgres.id }}
+        run: bash scripts/security/b2g93-postgres-migration-contract.sh
