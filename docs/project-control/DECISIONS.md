@@ -1,3 +1,23 @@
+## D-B2G-038 — Owner accepts B2G-9.5 with explicit qualifications and authorizes 9.6/R10 progression (12 December 2026)
+
+**Approver:** Project owner, explicit instruction after review of the B2G-9.5 packet, Session 480 and prior repository reviews.
+
+**Decision:** B2G-9.5 is **OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS**. The owner approves the reviewed work and authorizes progression through 9.6 and the remaining M5 work. This is the sole-owner review under D-B2G-037, not independent peer review or external certification. No second reviewer is required.
+
+**Reviewed evidence:** exact tested source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS (6/6); Sessions 477–481; owner review packet `reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`.
+
+**Email requirement:** preserve Brevo, owner-set cap 275/day (25 below Brevo Free's published 300/day), and Apexia yellow/gold HTML template. Source inspection confirms these settings in deployed mail-lifeline v4 and PR #32 candidate. The stale 250/day comment is corrected on the candidate. No real delivery or Outlook-rendering test is claimed.
+
+**Qualifications not waived:** production mail v4/push v3 remain deployed; candidate atomic reservation SQL is synthetic-tested only and not deployed; F9.3-010 remains a hard production DDL/SQL/migration/ACL/RPC blocker; Jobs API security/consumer/API contract and complete least privilege remain open; retention/data-rights/provider checks remain open; device/browser/accessibility checks remain NOT RUN / UNVERIFIED; B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED; R10 required. M5 not accepted; M6 not eligible.
+
+**Credential handling:** owner reports exposed Supabase key deleted/revoked. Draft PR #34 replaces public `.env.example` values with placeholders; history is not rewritten. New keys/secrets must be provisioned securely before runtime verification. No credential value may enter source or reports.
+
+**Authorization boundary:** source/control-doc development and R10 preparation only. No production DB/schema/ACL/RPC writes, secret changes, Edge Function deployment, Cron, email/push send, paid resources, PR merge/close, history rewrite, M5 acceptance or M6 kickoff.
+
+**Affected records:** Session 482 report, 9.5 packet, 9.6 disposition, CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, M5/M6 plan and master manual.
+
+---
+
 ## D-B2G-037 — Sole-owner review policy; no second reviewer required (12 December 2026)
 
 **Approver:** Project owner, explicit instruction in the 2026-12-12 conversation: “I would not like to add a second reviewer. It will be me only always.”
