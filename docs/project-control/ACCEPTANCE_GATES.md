@@ -1,3 +1,18 @@
+## Session 482 — B2G-9.5 owner acceptance; 9.6 product disposition
+
+| Gate | Current status | Acceptance rule |
+|---|---|---|
+| B2G-9.3 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY | D-B2G-036; residuals remain open. |
+| B2G-9.4 | COMPLETED — exact-candidate integrated CI pass | Tested SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, 6/6. |
+| B2G-9.5 | OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS | D-B2G-038 / Session 482; sole-owner review, not independent. |
+| B2G-9.6 | TECHNICAL COMPLETE WITH QUALIFICATIONS | Product report `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`; not M5 acceptance. |
+| M5 R10 | IN PROGRESS / NOT COMPLETE | Full A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9 and explicit-deferral crosswalk plus owner decision. |
+| M6 | CLOSED / NOT ELIGIBLE | Requires M5 owner acceptance and separate M6 kickoff approval. |
+
+Email source facts: Brevo integration, owner cap 275/day and yellow/gold Apexia HTML. Production mail v4 remains active; branch atomic reservation candidate is not deployed. Actual provider delivery, Outlook rendering and fresh credential setup remain UNVERIFIED. F9.3-010 blocks production DDL/SQL/RPC. B2G-8.3 remains OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+---
+
 ## Session 481 — owner-only review policy and B2G-9.5 gate
 
 D-B2G-037 supersedes all prior B2G-9.5 references to mandatory independent/second-person review. The project owner is the sole final reviewer/acceptance authority. Do not request, add or wait for another reviewer. Do not claim an independent peer review has occurred.
