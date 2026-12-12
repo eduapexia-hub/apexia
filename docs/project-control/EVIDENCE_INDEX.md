@@ -1,3 +1,14 @@
+## Session 482 — 12 December 2026
+
+- D-B2G-038: owner accepts B2G-9.5 with explicit qualifications; sole-owner review, not independent peer review.
+- B2G-9.6 technical product-track disposition complete with qualifications: `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`; Session 482 report.
+- Email source facts: Brevo SMTP API, `BREVO_API_KEY`, `APEXIA_FEED_KEY`, owner cap 275/day and Apexia yellow/gold template. Production mail v4 remains active; candidate atomic reservation not deployed. No real provider send or Outlook render test.
+- Public `.env.example` placeholder correction in draft PR #34; owner reports exposed Supabase key deleted/revoked; history not rewritten.
+- Exact 9.4 source remains `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, 6/6. Current source comment descendant requires new CI.
+- M5 remains NOT ACCEPTED; R10 cross-package matrix IN PROGRESS; B2G-8.3 OPEN; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 481 — 12 December 2026
 
 - Owner decision D-B2G-037: project owner alone is the final reviewer/acceptance authority; do not request/add a second reviewer. Owner review is not independent peer review.
