@@ -1,3 +1,9 @@
+## Latest development — Session 489 (12 December 2026)
+
+M5 R7 captured-title calibration: 71 provisional manually labelled title/subject cells from six existing issuer captures/four reconstructed P4 labels, source provenance CSV and offline regression test, plus source-backed classifier refinements. Fixed sample match 71/71 after preserving existing cancellation behavior. It is not population accuracy or inter-rater evidence and has no real Admit card positive. CF-M5-12/R7 remains PARTIAL / OPEN; CF-M5-07 remains unresolved. No new source acquisition or production change. See Session489 report.
+
+---
+
 ## Session 488 — R8 production persistence catalogue recheck (12 December 2026)
 
 PR #32 remains OPEN / DRAFT / UNMERGED. A read-only production catalogue recheck found no dedicated m5_stage1_cards or m5_stage2_enrichments table, and the Supabase migration-list interface returned an empty list. Existing public.notifications_posts, public.feed_items, public.sources and jobs.job_notices are distinct legacy/Jobs contracts, not M5 persistence substitutes. The 29-Nov persistence migration remains validation-only. R8/WP-M5.6 remains BLOCKED / NOT ACCEPTED; no production or validation mutation occurred. See [Session 488 report](session-reports/SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md).

@@ -1,3 +1,11 @@
+## New report — 2026-12-12 (Session 489)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md](SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md) | Senior / `M5-R7-CLASSIFIER-CALIBRATION-489` | Adds a 71-row provisional manual title regression from six existing issuer captures/four reconstructed P4 labels; refines Result/Application precedence and conservative Unclassified cases. Fixed sample match 71/71 after correcting two prior-contract regressions. CF-M5-12/R7 remains PARTIAL / OPEN; no new retrieval or production change. |
+
+---
+
 ## New report — 2026-12-12 (Session 488)
 
 | Report | Agent / task | Summary |

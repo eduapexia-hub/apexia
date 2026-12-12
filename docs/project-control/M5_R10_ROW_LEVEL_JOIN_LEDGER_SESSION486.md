@@ -128,3 +128,12 @@ Read-only production catalogue at project grpljrehqhauydoxvgwx (ACTIVE_HEALTHY, 
 The repository migration 20261129125309_m5_stage1_stage2_persistence.sql is explicitly validation-only. Historical Session31 records successful application and SQL-level tests in the separate validation project under owner approval limited to validation; the validation DB could not be freshly queried in Session488. No production mutation occurred.
 
 **R8 remains BLOCKED / NOT ACCEPTED.** The live schema absence is now confirmed; the authoritative migration baseline, production contract approval, backup/restore/rollback, secure deployed writer and real DB read-back remain open. See Session488 report and M5_STAGE2_SCHEMA_RECONCILIATION.md addendum.
+
+
+---
+
+## Session 489 addendum — R7 / CF-M5-12 captured-title classifier calibration
+
+Added `app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv` (71 rows, six existing source hosts, four provisional P4 labels), `app/jobs/_tests/m5/test_classifier_ground_truth.py`, and source-backed rule refinements in `app/jobs/_watch/contract.py`.
+
+The provisional single-pass label distribution is Application 24, Cancellation 2, Corrigendum 2, Panel 2, Result 15 and Unclassified 26; the fixed regression matched 71/71 after preserving the pre-existing generic cancellation behavior. There are zero real Admit card titles. This is not representative accuracy or inter-rater agreement. P4 identity remains reconstructed under CF-M5-07; WBCSC is a partial one-page capture, and SHG-WBSCL is historical-only. R7/B7/G-06/CF-M5-12 therefore remain PARTIAL / OPEN. No new source retrieval or canonical/production changes.
