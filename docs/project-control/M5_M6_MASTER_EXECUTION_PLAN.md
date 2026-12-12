@@ -1,3 +1,15 @@
+## Session 477 addendum — current F9.3 disposition matrix (12 December 2026)
+
+The frozen finding scope in §5.1 is consolidated with the Sessions 443–476 evidence in [Session 477's F9.3-001…011 disposition matrix](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md). This addendum updates statuses and current candidate evidence; it does not change the original acceptance criteria or any prior owner decision/seal.
+
+PR #32's exact source candidate `9e69680e12ca2aba62f20d63b5ceb2c417de7155` integrates PR #33's mail-content escaping, HTTPS URL validation, safe subject handling and Deno tests. Actions [48960394976](https://github.com/eduapexia-hub/apexia/actions/runs/48960394976) passed all three jobs, including web regression, mail lifecycle/content and the row-free Jobs API probe. Production mail v4/push v3 remain unchanged.
+
+F9.3-007 remains reachability-confirmed/security-open; F9.3-010 remains a hard production DDL prerequisite; F9.3-011 remains open. F9.3-001…006 and 008–009 retain the precise qualified/source/manual/deployed statuses in the matrix. B2G-9.3 remains not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred/open/not sealed.
+
+**Next bounded prerequisite:** obtain an authorised local repository checkout with Supabase CLI and PostgreSQL 17 tools; generate and reconcile a read-only current production schema-only baseline. No production mutation is authorised by the source/CI pass.
+
+---
+
 # M5 Completion and M6 Start — Master Execution Plan
 
 ## Session 476 addendum — Jobs API reachability and current blocker (12 December 2026)
