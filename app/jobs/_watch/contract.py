@@ -72,9 +72,6 @@ def classify_kind(title):
         return {"kind": UNCLASSIFIED, "rule": "requisition notice, not an evidenced candidate-facing application"}
     if re.search(r"\binterview\s+schedule\b", t):
         return {"kind": UNCLASSIFIED, "rule": "interview schedule process update, outside the six notice kinds"}
-    if re.search(r"\bcancel", t) and not re.search(r"recruit|advertis|selection|appointment|candidate|post|examination|application", t):
-        return {"kind": UNCLASSIFIED, "rule": "cancellation title lacks recruitment/selection context"}
-
     tender = bool(TENDER_RE.search(t))
     for kind, pattern, why in RULES:
         if re.search(pattern, t):
