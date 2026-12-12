@@ -47,10 +47,18 @@ test("authority cards link only to a supplied source URL", () => {
   assert.doesNotMatch(render(withoutUrl), /target="_blank"/);
 });
 
-test("exam rows say verified conducting bodies, not unqualified bodies", () => {
-  assert.equal(relations.exam_cycles.length, 0);
-  assert.equal(relations.exam_cycle_authority.length, 0);
-  assert.ok(relations.exam_authority.length > 0, "legacy compatibility edges remain separate");
+test("exam family rows keep legacy authority associations separate from cycle-scoped roles", () => {
+  assert.equal(relations.exam_cycles.length, 27);
+  assert.equal(relations.exam_cycle_authority.length, 27);
+  assert.equal(relations.exam_authority.length, 59, "legacy exam-family compatibility edges remain unchanged");
+  assert.ok(relations.exam_cycles.every((cycle) => exams.some((exam) => exam.slug === cycle.exam_slug)),
+    "every additive cycle remains attached to a known exam family");
+  assert.ok(relations.exam_cycle_authority.every((edge) =>
+    relations.exam_cycles.some((cycle) => cycle.cycle_id === edge.cycle_id) &&
+    authorities.some((authority) => authority.slug === edge.authority_slug)),
+    "cycle-role endpoints remain valid and separate from legacy family edges");
+  assert.ok(relations.exam_cycle_authority.some((edge) => edge.verification_status === "verified"),
+    "the additive cycle layer contains verified cycle-scoped role evidence");
   assert.ok(exams.every((e) => !e.source_url), "no exam-level first-party source URL is present");
   for (const e of exams) {
     const html = C.examRow({ slug: e.slug, name: e.name, bodies: 0 });
