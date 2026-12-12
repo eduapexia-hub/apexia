@@ -1,3 +1,17 @@
+## Session 482 — 9.5 accepted; 9.6 recorded; R10 next
+
+- Pending-owner-review blocker for B2G-9.5 is closed by D-B2G-038: OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS. Sole-owner review is not independent.
+- B2G-9.6 product-track disposition is technically complete with qualifications; see `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`.
+- M5-R10 remains IN PROGRESS / NOT COMPLETE. One crosswalk must reconcile legacy A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9, unknowns and deferrals.
+- Brevo / 275/day cap / yellow-gold source configuration confirmed. Production mail v4 remains deployed; atomic reservation candidate is not deployed. Fresh credentials and live provider delivery remain unverified after owner-reported key deletion.
+- PR #34 is the draft `.env.example` placeholder cleanup. Old exposed credential remains revoked; history is not rewritten.
+- F9.3-010, Jobs API hostile-path/consumer/API contract/full least-privilege, retention/data-rights/provider, device/accessibility, B2G-8.3 and B2-F G-11 remain open/deferred as recorded.
+- No production DB, deployment, secret, provider, mail/push, paid-service, merge or M6 operation occurred.
+
+**Next:** complete bounded R10 crosswalk using existing evidence; do not reopen 9.3/9.4 absent a concrete trigger.
+
+---
+
 ## Session 481 — no second-reviewer blocker; owner review is the 9.5 gate
 
 D-B2G-037 sets the project owner as the sole final reviewer and acceptance authority. The prior requirement for a genuine second-person reviewer at B2G-9.5 is superseded. No external reviewer nomination, GitHub review request or second-person approval is required or to be sought.
