@@ -7,7 +7,8 @@
 **Branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`  
 **PR #32:** OPEN / DRAFT / UNMERGED  
 **Starting head:** `9a95980a49138644a47687439c28b3f70eff67bb`  
-**Ending head:** `57337afe570dbbb036b3dd84ecc20cf457a06170`  
+**Ending source head:** `57337afe570dbbb036b3dd84ecc20cf457a06170`  
+**Final documentation-only PR #32 head:** `cbe8e91b7e5949d2d66066a6ea267b2a40058497`  
 **Base:** PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`.
 
 ## 1. Scope and continuity
