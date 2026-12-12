@@ -8,6 +8,7 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { deliveryStatus, finalDeliveryStatus, type ProviderOutcome } from "./lifecycle.ts";
 import { claimMailLog, finishMailLog, reserveMailDailySlot, type MailLogClient, type MailReservationClient } from "./mail-log.ts";
+import { escapeHtml, safeHttpsUrl, safeMailSubject } from "./mail-content.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
@@ -31,7 +32,7 @@ function slugWords(slug: string): string[] {
 
 function gold(subject: string, inner: string): { subject: string; htmlContent: string } {
   return {
-    subject,
+    subject: safeMailSubject(subject),
     htmlContent: `<div style="margin:0;padding:24px;background:#FFF7D6;font-family:Arial,Helvetica,sans-serif;color:#4A2C14">
   <div style="max-width:560px;margin:0 auto;background:#FFFDF5;border:2px solid #FFC400;border-radius:18px;padding:26px">
     <p style="margin:0;font-size:22px;font-weight:900;color:#92400E">Apexia <span style="color:#B45309">· Our efforts, your achievements</span></p>
@@ -139,8 +140,16 @@ Deno.serve(async (req) => {
         const match = (p.target_exams ?? []).some((slug) => slugWords(slug).some((w) => title.toLowerCase().includes(w)));
         if (!match) { skipped++; continue; }
         const ref = `instant:${it.id}:${p.id}`;
-        const dl = it.apply_last ? `<p style="font-size:15px"><strong>⏰ Last date to apply: ${String(it.apply_last).slice(0, 10)}</strong></p>` : "";
-        const m = gold(`🚨 ${title}`, `<h1 style="font-size:18px;color:#4A2C14">${title}</h1><p style="font-size:15px;line-height:1.55">Apexia's official-source engine just published this for one of YOUR target exams (${String(it.item_type ?? "Notification")}).${dl}</p><p><a href="${it.source_url ?? SITE + "/daily"}" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open official source →</a> &nbsp;<a href="${SITE}/daily" style="color:#92400E;font-weight:bold">Live Board</a></p>`);
+        const safeTitle = escapeHtml(title);
+        const safeItemType = escapeHtml(it.item_type ?? "Notification");
+        const safeSourceHref = escapeHtml(safeHttpsUrl(it.source_url, SITE + "/daily"));
+        const dl = it.apply_last
+          ? `<p style="font-size:15px"><strong>⏰ Last date to apply: ${escapeHtml(String(it.apply_last).slice(0, 10))}</strong></p>`
+          : "";
+        const m = gold(
+          `🚨 ${title}`,
+          `<h1 style="font-size:18px;color:#4A2C14">${safeTitle}</h1><p style="font-size:15px;line-height:1.55">Apexia's official-source engine just published this for one of YOUR target exams (${safeItemType}).${dl}</p><p><a href="${safeSourceHref}" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open source notice →</a> &nbsp;<a href="${SITE}/daily" style="color:#92400E;font-weight:bold">Live Board</a></p>`,
+        );
         const result = await deliverWithLog("instant", p.alert_email, m.subject, m.htmlContent, ref);
         if (result === "capped") return Response.json({ ok: true, mode, sent, skipped, note: "daily cap reached" });
         if (result === "blocked") return Response.json({ ok: false, mode, sent, skipped, note: "mail reservation unavailable" }, { status: 503 });
@@ -159,12 +168,15 @@ Deno.serve(async (req) => {
       .eq("status", "published").not("apply_last", "is", null)
       .gte("apply_last", today).lte("apply_last", new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10)).limit(10);
     const li = (arr: { title: string; apply_last?: string }[] | null, empty: string) =>
-      arr?.length ? `<ul style="font-size:14px;line-height:1.6;padding-left:18px">${arr.map((x) => `<li>${x.title}${x.apply_last ? ` — <strong>last date ${String(x.apply_last).slice(0, 10)}</strong>` : ""}</li>`).join("")}</ul>` : `<p style="font-size:14px">${empty}</p>`;
+      arr?.length
+        ? `<ul style="font-size:14px;line-height:1.6;padding-left:18px">${arr.map((x) => `<li>${escapeHtml(x.title)}${x.apply_last ? ` — <strong>last date ${escapeHtml(String(x.apply_last).slice(0, 10))}</strong>` : ""}</li>`).join("")}</ul>`
+        : `<p style="font-size:14px">${escapeHtml(empty)}</p>`;
     for (const p of profs) {
       if (!p.email_digest || !p.alert_email) { skipped++; continue; }
       const ref = `digest:${today}:${p.id}`;
+      const greetingName = escapeHtml(p.name?.split(" ")[0] ?? "Aspirant");
       const m = gold(`📰 Your Apexia morning — ${today}`,
-        `<h1 style="font-size:18px;color:#4A2C14">Namaskar ${p.name?.split(" ")[0] ?? "Aspirant"}! Your 2-minute morning brief ☀️</h1>
+        `<h1 style="font-size:18px;color:#4A2C14">Namaskar ${greetingName}! Your 2-minute morning brief ☀️</h1>
          <h3 style="color:#92400E;margin-bottom:4px">🚨 Closing within 7 days</h3>${li(closing, "Nothing closing this week for published items — breathe easy.")}
          <h3 style="color:#92400E;margin-bottom:4px">✨ New in the last 24 hours</h3>${li(fresh, "No new official items since yesterday — your streak day! Use it for revision.")}
          <p><a href="${SITE}/daily" style="background:#FFC400;color:#4A2C14;font-weight:900;padding:12px 20px;border-radius:12px;text-decoration:none">Open today's Live Board →</a></p>`);
