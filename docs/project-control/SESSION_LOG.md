@@ -1,3 +1,14 @@
+## Session 489 — 12 December 2026 — M5 R7 captured-title classifier calibration
+
+- Work ID `M5-R7-CLASSIFIER-CALIBRATION-489`; starting HEAD `d57d46868d117a623a7ff9a2701df0a79545579f`.
+- Added source-linked CSV with 71 provisional manually labelled exact title/subject cells across six already-captured hosts/four reconstructed P4 labels; added five-case offline suite and refined shared classifier.
+- Initial exact CI run `48996409602` identified two pre-existing cancellation compatibility failures and one WBCSC scope-word test failure. Inspected raw job log; preserved generic cancellation behavior and clarified source limitation string. Corrected implementation commit `d10399b925d945111ac7536a4794c29f3b57ba99`.
+- Fixed regression match 71/71; no real Admit card example, not representative accuracy or inter-rater result. CF-M5-12/R7/B7/G-06 remains PARTIAL / OPEN; CF-M5-07 remains reconstructed.
+- API probe in the initial run failed closed before HTTP due missing modern public Variables; log says no request sent. No revoked key reused.
+- No external retrieval, canonical/production DB, schema, secret, deployment, provider, billing or PR lifecycle changes. Session report records the scope and limits.
+
+---
+
 # Senior Session 488 — M5 R8 production persistence catalogue recheck (12 December 2026)
 
 - Continued from Session487 on PR #32; starting HEAD 62631687c1fc43a321ca19a956969e1b8112035b; no branch or PR lifecycle change.

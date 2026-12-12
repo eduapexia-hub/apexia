@@ -1,3 +1,11 @@
+## Session 489 evidence — M5 R7 captured-title classifier calibration
+
+- Evidence note: `docs/m5/M5_R7_CAPTURED_TITLE_CLASSIFIER_CALIBRATION_SESSION489.md`
+- Provisional manual-label CSV: `app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv` (71 rows / six hosts / four reconstructed P4 labels).
+- Offline test: `app/jobs/_tests/m5/test_classifier_ground_truth.py`; classifier: `app/jobs/_watch/contract.py`.
+- Session report: `session-reports/SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md`.
+- Implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`; fixed sample regression 71/71. Zero real Admit card examples; not representative/inter-rater evidence. R7 remains PARTIAL / OPEN.
+
 # Session 488 — M5 R8 production persistence catalogue evidence (12 December 2026)
 
 | Evidence | Exact result | Limitation / disposition |

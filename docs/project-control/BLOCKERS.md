@@ -1,3 +1,7 @@
+## Session 489 — R7 / classifier evidence update (12 December 2026)
+
+CF-M5-12 is advanced but NOT closed. A 71-row provisional single-pass manual sample from six existing capture hosts/four reconstructed P4 labels matches its fixed regression 71/71. It is not representative accuracy or inter-rater evidence; no real Admit card positive exists, and Panel/Cancellation/Corrigendum each have only two examples. CF-M5-07 family/authority identity remains reconstructed. Next: wider non-cherry-picked holdout, real Admit card example, wider approved family coverage; new retrieval requires separate authority. No new requests were made in Session489.
+
 # Session 488 — M5 R8 production persistence schema mismatch
 
 ## Blocker delta

@@ -1,3 +1,23 @@
+# Authoritative current state — Session 489 (12 December 2026)
+
+## Session 489 — M5 R7 captured-title classifier calibration
+
+**PR #32:** OPEN / DRAFT / UNMERGED; current HEAD `d10399b925d945111ac7536a4794c29f3b57ba99` for implementation; docs-only relay commit follows; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base `b4f50c6ab5716a1365645298347e6cc46e63145b`. PR #33 remains OPEN / DRAFT / UNMERGED and untouched.
+
+**R7 / CF-M5-12:** added a 71-row provisional single-pass manual title/subject regression sample from six existing captured issuer hosts and four P4 family labels. Labels: Application 24, Cancellation 2, Corrigendum 2, Panel 2, Result 15, Unclassified 26. The fixed-sample regression matches 71/71 at implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`. This is not representative population accuracy, per-family performance or inter-rater evidence. There are zero real Admit card titles.
+
+**Source/identity limits:** all P4 family/authority states remain `RECONSTRUCTED_CF_M5_07_OPEN`; the sample does not resolve CF-M5-07. WBCSC remains a one-page partial capture with incomplete pagination and zero Stage 1 cards. SHG-WBSCL is a historical 2015–2020 archive, not a current recruitment feed. Session276 source approval was not extended; only existing committed captures were used.
+
+**Classifier changes:** Result list/appointment patterns precede broad recruitment matching; clear recruitment/contractual/walk-in invitations are Application; requisition/vacancy-status feedback or list/interview schedule titles fail closed to Unclassified; "revised" alone no longer yields Corrigendum. Existing generic Cancellation behavior, tender exclusions, category-only guard, Panel/Pannel handling and six-kind contract are preserved. The initial CI exposed two generic-cancellation compatibility regressions plus a scope-assertion wording mismatch; these were inspected and corrected before the implementation SHA above.
+
+**Exact-candidate CI:** push run `48996545912` targets implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`; status at this control update is checked separately in the Session489 verification addendum. Prior run `48996409602` failed the first M5 attempt (2 pre-existing cancellation tests plus one WBCSC scope-assertion test); the anonymous API job separately failed closed before HTTP because the required modern public Variables were absent and no request was sent. Do not reuse revoked keys.
+
+**Next:** finish/check exact-run CI; expand with a wider non-cherry-picked holdout including a real Admit card example and wider family coverage, only under separately authorized acquisition scope. Keep CF-M5-07 independent and O1–O7 pending explicit owner decision under CF-M5-13.
+
+**Milestone truth:** M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+---
+
 # Authoritative current state — Session 488 (12 December 2026)
 
 ## Session 488 — M5 R8 production persistence catalogue recheck
