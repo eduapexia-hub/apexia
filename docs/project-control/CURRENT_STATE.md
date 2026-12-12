@@ -4,10 +4,10 @@
 
 **Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-007 reachability is now confirmed at exact current PR #32 HEAD; F9.3-010 remains OPEN and blocks production DDL/ACL changes; F9.3-011 remains OPEN.
 
-- PR #32 is OPEN/DRAFT/UNMERGED at `c94a2bd72fea91879faa2845c549384d12e493fc`, branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`.
+- PR #32 is OPEN/DRAFT/UNMERGED at current documentation HEAD `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9`, branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Its exact tested application-source SHA remains `c94a2bd72fea91879faa2845c549384d12e493fc`; Session 476's control/report commit `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9` is docs-only.
 - Actions `48956124042` SUCCESS on exact PR #32 HEAD; `read-only-anonymous-Data-API`, `web-regression` and `mail-lifecycle` passed.
 - The exact-head row-free HTTP probe observed nine anonymous Jobs route/projection responses HTTP 200 and a negative-control `jobs.watch_config` response HTTP 401. Relation tests used HEAD/limit=0 and the RPC used a unique no-match query; no row contents were returned or inspected. Reachability is confirmed, not security acceptance or proof of data disclosure.
-- PR #33 remains OPEN/DRAFT/UNMERGED/non-mergeable at `738d500dd2c900205d1e7b150b57208a5aa8316d`; its recorded base SHA is `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, while the PR #32 target branch now resolves to `c94a2bd72fea91879faa2845c549384d12e493fc`. Exact-head Actions `48591652171` passed. No PR stack/lifecycle operation was attempted.
+- PR #33 remains OPEN/DRAFT/UNMERGED/non-mergeable at `738d500dd2c900205d1e7b150b57208a5aa8316d`; its recorded base SHA is `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, while the PR #32 target branch now resolves to `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9`. Exact-head Actions `48591652171` passed. No PR stack/lifecycle operation was attempted.
 - Mail content-safety source review confirms dynamic HTML escaping, HTTPS/credential/control/port checks, bounded subject handling and the `email_alerts` opt-out check on both parent and child source. PR #33 remains source-only; production mail v4 is unchanged.
 - Bounded GitHub visibility: two owner repositories are accessible; both lack code-search indexing. External/partner Jobs API consumers remain UNKNOWN.
 - Production project `grpljrehqhauydoxvgwx` is ACTIVE_HEALTHY / PostgreSQL 17.11; read-only migration list again returned empty.

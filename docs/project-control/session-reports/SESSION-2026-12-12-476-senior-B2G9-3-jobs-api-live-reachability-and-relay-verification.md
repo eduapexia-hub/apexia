@@ -5,7 +5,8 @@
 **Repository:** `eduapexia-hub/apexia`  
 **Branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`  
 **PR #32 start / ending application-source SHA:** `c94a2bd72fea91879faa2845c549384d12e493fc`  
-**PR #32 base:** `senior/control-centre-m5-m6-reset-2026-12-10` at `b4f50c6ab5716a1365645298347e6cc46e63145b`
+**PR #32 base:** `senior/control-centre-m5-m6-reset-2026-12-10` at `b4f50c6ab5716a1365645298347e6cc46e63145b`  
+**Grouped Session 476 control/report commit:** `e7fe248842250d1cbcef3a2dc56b2ba8868e83b9` (parent: `c94a2bd72fea91879faa2845c549384d12e493fc`; documentation-only).
 
 ## 1. Scope and continuity
 
