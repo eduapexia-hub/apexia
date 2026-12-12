@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 
 const supabaseSource = readFileSync(new URL("../../lib/supabase.ts", import.meta.url), "utf8");
 const readStringConstant = (name) => {
-  const match = supabaseSource.match(new RegExp(\`const \${name} = "([^"]+)";\`));
+  const match = supabaseSource.match(new RegExp('const ' + name + ' = "([^"]+)";'));
   return match?.[1] ?? "";
 };
 const baseUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL || readStringConstant("URL_FALLBACK")).replace(/\/+$/, "");
