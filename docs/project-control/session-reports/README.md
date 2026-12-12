@@ -1,3 +1,11 @@
+## New report — 2026-12-12 (Session 488)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md](SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md) | Senior — M5 R8 production persistence catalogue recheck | Read-only production catalogue finds no dedicated M5 Stage 1/Stage 2 tables; existing Jobs/legacy notice tables are different contracts. Historical Stage 1/Stage 2 migration is validation-only. R8 remains blocked; no production or validation mutation. |
+
+---
+
 ## New report — 2026-12-12 (Session 487)
 
 | Report | Agent / task | Summary |

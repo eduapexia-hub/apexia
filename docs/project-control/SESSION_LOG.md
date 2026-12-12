@@ -1,3 +1,18 @@
+# Senior Session 488 — M5 R8 production persistence catalogue recheck (12 December 2026)
+
+- Continued from Session487 on PR #32; starting HEAD 62631687c1fc43a321ca19a956969e1b8112035b; no branch or PR lifecycle change.
+- Re-read the historical M5 persistence reconciliation, validation migration and Session31 report. Confirmed migration 20261129125309_m5_stage1_stage2_persistence.sql is explicitly validation-only; the 29-Nov owner decision authorized validation implementation only.
+- Read-only production metadata: project grpljrehqhauydoxvgwx ACTIVE_HEALTHY PostgreSQL 17.11; migration-list interface returned empty list; full non-system table inventory and targeted catalogue query did not find m5_stage1_cards or m5_stage2_enrichments in any schema.
+- Confirmed different production tables exist: public.notifications_posts, public.sources, public.feed_items and jobs.job_notices. Their models/columns are not the approved M5 Stage 1 / Stage 2 contract; do not repurpose them.
+- Target metadata query inspected only relation names/columns/constraints, RLS/force-RLS flags, owners and anon/auth SELECT privilege; no table rows or payload values were read.
+- Read-only validation-project DB query returned “Database is possibly not accessible at the moment”; it was not retried. Session31 remains historical validation evidence only.
+- R8/WP-M5.6 remains BLOCKED / NOT ACCEPTED pending production-specific owner approval, authoritative migration baseline, backup/restore/rollback, trusted server writer and real DB read-back tests.
+- No production/validation SQL DDL/DML, grant/revoke, RLS/policy, migration apply, project setting, credential, deployment, service, user data, billing or PR lifecycle change.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Next: keep production unchanged; await separate owner-approved production persistence contract and required recovery/validation prerequisites.
+
+---
+
 # Senior Session 487 — M5 R10 O1–O7 proposed-criteria evidence map (12 December 2026)
 
 - Continued from live PR #32 HEAD c5c94a6ecc4225013d0b197e8b76167a37015f85; no branch or PR lifecycle change.

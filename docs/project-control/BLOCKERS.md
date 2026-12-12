@@ -1,3 +1,14 @@
+# Session 488 — M5 R8 production persistence schema mismatch
+
+## Blocker delta
+
+- **R8 / WP-M5.6 — CONFIRMED PRODUCTION SCHEMA GAP; ACCEPTANCE BLOCKED.** Read-only full-schema table inventory and pg_catalog check found no m5_stage1_cards or m5_stage2_enrichments table in production project grpljrehqhauydoxvgwx (ACTIVE_HEALTHY, PostgreSQL 17.11).
+- **Migration history — OPEN.** Supabase production migration-list interface returned an empty list. Do not infer that no manual objects exist; reconcile the actual production catalogue and authoritative migration history before any DDL.
+- **Existing tables are not substitutes.** Production has public.notifications_posts (published display model), public.feed_items (legacy intake inbox with raw JSONB), public.sources (source registry) and jobs.job_notices (separate Jobs operational/API object). Do not repurpose or alter them for M5 Stage 1/Stage 2.
+- **Validation migration boundary — STRICT.** Migration 20261129125309_m5_stage1_stage2_persistence.sql is explicitly validation-only. Session31 records owner approval and execution only on apexia-b2f-validation. A current validation DB recheck returned “possibly not accessible”; no retry was made. Historical validation is not production approval.
+- **Required before production persistence:** explicit production-specific owner approval; authoritative schema/migration baseline; backup/restore/rollback proof; a reviewed immutable Stage 1 / append-only Stage 2 contract; clean PostgreSQL validation; a trusted server-side runtime and secret boundary; actual DB/PostgREST read-back and failure/retry tests.
+- No SQL/DDL/DML, grants/revokes, RLS/policy, migration apply, deployment, credentials, user data or production setting changes occurred. No row values were read.
+
 ## Session 483 — current candidate API configuration blocker; R10 v0.1 underway
 
 - The latest PR #32 integrated run at `8722e9f050851005c2b1db7ea7c75d58338e0393` completed 5/6 jobs PASS. The anonymous Jobs API probe exited before requests because the required GitHub Actions repository Variables `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` were not configured. Its log explicitly reports **no request sent**. Do not treat this as route-level HTTP evidence or security pass.

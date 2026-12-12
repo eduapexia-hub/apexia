@@ -117,3 +117,14 @@ Session487 adds a detailed evidence map at **M5_R10_O1_O7_PROPOSED_CRITERIA_EVID
 O1/O2/O5 remain PARTIAL; O3 has bounded implementation/test-contract evidence but no representative ground truth; O4 has bounded metadata coverage only; O6 is not implemented; O7 remains open/not met. This does not change any criteria status.
 
 O1–O7 remain [ENG] proposals pending the explicit owner decision under CF-M5-13. Session487 did not run tests or change application code. The latest M5 Python result remains 287/287 at exact application SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; integrated run 48984222318 remains 5/6 because the API job stopped before HTTP due absent public Variables.
+
+
+---
+
+## Session 488 addendum — R8 / WP-M5.6 production persistence catalogue
+
+Read-only production catalogue at project grpljrehqhauydoxvgwx (ACTIVE_HEALTHY, PostgreSQL 17.11) did not find m5_stage1_cards or m5_stage2_enrichments in any non-system schema. Supabase migration-list interface returned an empty list. Production does contain distinct public.notifications_posts, public.sources, public.feed_items and jobs.job_notices relations; none is an approved substitute for the immutable M5 Stage 1 / append-only Stage 2 contract.
+
+The repository migration 20261129125309_m5_stage1_stage2_persistence.sql is explicitly validation-only. Historical Session31 records successful application and SQL-level tests in the separate validation project under owner approval limited to validation; the validation DB could not be freshly queried in Session488. No production mutation occurred.
+
+**R8 remains BLOCKED / NOT ACCEPTED.** The live schema absence is now confirmed; the authoritative migration baseline, production contract approval, backup/restore/rollback, secure deployed writer and real DB read-back remain open. See Session488 report and M5_STAGE2_SCHEMA_RECONCILIATION.md addendum.

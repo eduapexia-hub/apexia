@@ -1,3 +1,21 @@
+# Authoritative current state — Session 488 (12 December 2026)
+
+## Session 488 — M5 R8 production persistence catalogue recheck
+
+**PR #32:** OPEN / DRAFT / UNMERGED; starting live HEAD 62631687c1fc43a321ca19a956969e1b8112035b; branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; base PR #31 head b4f50c6ab5716a1365645298347e6cc46e63145b. Fetch live PR/branch metadata before any next write.
+
+**R8 / WP-M5.6:** production catalogue uncertainty narrowed by a read-only Supabase check. Project grpljrehqhauydoxvgwx is ACTIVE_HEALTHY on PostgreSQL 17.11. The production migration-list interface returned no tracked migrations. Full non-system table inventory and targeted catalog query did not find m5_stage1_cards or m5_stage2_enrichments in any schema. Existing jobs.job_notices, public.notifications_posts, public.feed_items and public.sources are different contracts and must not be repurposed.
+
+**Validation/production separation:** the 20261129125309_m5_stage1_stage2_persistence migration is explicitly validation-only. Session31 records owner approval and application to separate validation project pvrkpqtajiitmogvorwz, with SQL role/constraint/immutability tests and test-row cleanup. A fresh read-only validation-project query on 12-Dec returned “Database is possibly not accessible at the moment”; no retry or mutation occurred. Historical Session31 evidence is not a current validation-project check and is not production authority.
+
+**Disposition:** R8 remains BLOCKED / NOT ACCEPTED. Production M5 tables are absent; migration list is empty; no approved production schema contract/migration, live writer/read-back or backup/restore/rollback evidence exists. No production DDL/DML, migration, grant, RLS, configuration, deployment, credential or provider change occurred. No table row data was read.
+
+**R10 O1–O7:** Session487 evidence map remains published. O1/O2/O5 partial; O3 bounded rule/test evidence but representative accuracy unproven; O4 bounded metadata state coverage; O6 archive reader not implemented; O7 5/6 with API probe blocked before HTTP. All O1–O7 remain [ENG] proposals pending CF-M5-13 owner decision.
+
+**Next:** keep R8/WP-M5.6 blocked pending separate owner-approved production contract and recovery prerequisites. Continue no writes to production. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+---
+
 # Authoritative current state — Session 487 (12 December 2026)
 
 ## Session 487 — M5 R10 O1–O7 proposed-criteria evidence map

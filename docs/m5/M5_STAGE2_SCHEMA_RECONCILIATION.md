@@ -91,3 +91,38 @@ The required Stage 1 keys are \`schema_version\`, \`authority_slug\`, \`host\`, 
 5. Add migration and integration tests against a disposable/local database before any production migration. No production data write is authorised by this inventory.
 
 **Current instruction:** keep WP-M5.6 blocked. Do not create \`job_notices\`, repurpose \`feed_items.raw\`, write live Supabase data, or change the existing Edge Function on the strength of this note alone.
+
+
+---
+
+## Session 488 — live production persistence catalogue addendum (12 December 2026)
+
+This section adds live read-only production metadata to the historical 25-Nov repository-only reconciliation above. It does not rewrite the earlier assessment or authorize a production change.
+
+**Production project:** grpljrehqhauydoxvgwx, ACTIVE_HEALTHY, PostgreSQL 17.11.0.018.  
+**Migration-list interface:** returned an empty list. An empty migration-list response is not proof that no manually created or historically applied objects exist.
+
+### Live catalogue result
+
+The full non-system schema table inventory and targeted pg_catalog metadata query found **no m5_stage1_cards or m5_stage2_enrichments relation** in production.
+
+The following relations do exist, but their contracts differ from M5 Stage 1 / Stage 2:
+
+| Relation | Live metadata |
+|---|---|
+| public.notifications_posts | Published/display card model; title/body, vacancy/date fields, source_url, notification_no, published_date, last_verified_at, status and display-ranking fields. RLS enabled. |
+| public.sources | Legacy source registry: URL/type/exam scope/polling/enabled/last-check/hash/status. RLS enabled. |
+| public.feed_items | Legacy intake inbox with normalized notice fields, dedup_key and raw JSONB. RLS enabled. |
+| jobs.job_notices | Separate Jobs schema object with title/memo/href/state/stage/payload/signature/source_file/source_url/snapshot and authority/parent metadata. RLS enabled, FORCE RLS false, owner postgres; anon/authenticated have SELECT privilege. |
+
+No row payloads were selected. The metadata query reports RLS flags, privileges and object definitions only. Do not repurpose public.feed_items.raw or alter notifications_posts/jobs.job_notices as an inferred M5 persistence store. The Jobs table remains within the separate F9.3-007/F9.3-011 API/security boundary.
+
+### Validation-only migration evidence
+
+The repository migration supabase/migrations/20261129125309_m5_stage1_stage2_persistence.sql (blob fcb513e5ca4c039d5091a82a0fd04db031dbedaf) explicitly says validation project only. Historical Session31 (blob aceaf3ffa04fdb5a6708dabc9355811c5e7073a0) records that it was applied to apexia-b2f-validation / pvrkpqtajiitmogvorwz under the 29-Nov owner approval limited to validation. Session31 recorded service-role SQL-context tests, client-role denial, checksum/FK/immutability checks and cleanup of all synthetic rows. Production was explicitly untouched.
+
+A 12-Dec read-only attempt to query the validation project's database returned “Database is possibly not accessible at the moment”; no retry or write occurred. Treat Session31 as historical validation evidence only; validation project's present live state is NOT RECHECKED.
+
+### R8 disposition
+
+The live production catalogue confirms that the current Python adapter's target tables are absent. The adapter is not production-compatible today. R8/WP-M5.6 remains BLOCKED / NOT ACCEPTED pending authoritative production migration baseline, explicit production-specific owner approval, backup/restore/rollback, secure server runtime and actual DB read-back/failure tests. Do not apply the validation-only migration to production.
