@@ -1,3 +1,23 @@
+# Authoritative current state — Session 471 (12 December 2026)
+
+## Session 471 — B2G-9.3 Jobs API HTTP confirmation and probe hardening
+
+**Status:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Anonymous Jobs Data API reachability is CONFIRMED by production HTTP; the corrected row-free probe passes at the exact current source SHA. This is exposure evidence, not a security pass or a breach finding.
+
+- PR #32 OPEN / DRAFT / UNMERGED; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; exact head `57337afe570dbbb036b3dd84ecc20cf457a06170`; base PR #31 head `b4f50c6ab5716a1365645298347e6cc46e63145b`.
+- PR #33 OPEN / DRAFT / UNMERGED at `738d500dd2c900205d1e7b150b57208a5aa8316d`; stale base `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`. Do not rebase/retarget/merge without approval.
+- Session 471 changed only `scripts/security/b2g93-jobs-api-anon-http-probe.mjs`; ending blob `fcc3f37e1b43a1dd73c426ae65c08a317806a256`.
+- Actions `48949985733` SUCCESS at exact source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`: nine anonymous routes/projections HTTP 200 without returning relation rows; negative control HTTP 401.
+- Earlier Actions `48646292140` SUCCESS at `9a95980...` confirmed reachability but three Range 0-0 base-table requests returned one projected row each to the runner. The latest probe fixes this; do not describe the earlier run as row-free.
+- F9.3-007 confirmed anonymous API reachability; hostile-path/security disposition remains OPEN. F9.3-011 least privilege OPEN. F9.3-010 production migration baseline OPEN and blocks DDL.
+- Production Supabase migration list empty. Candidate SQL migrations remain unapplied and lack CLI/clean-PostgreSQL validation. No production changes.
+- Production mail v4 and push v3 remain unchanged. F9.3-003/005/009 source candidates not deployed; F9.3-004 data-rights fulfilment and F9.3-006 manual accessibility/device QA remain open; F9.3-008 deployed mail lifecycle/provider verification remains open.
+- No broad source/semantics/syllabus/exam/authority re-audit; accepted/qualified baselines and D-B2G-031/034/035 remain unchanged. B2G-8.3 separately OPEN.
+- **Next action:** complete external/partner consumer disposition and reconstruct authoritative production schema/migration baseline; prepare least-privilege proposal for owner review. No production write or 9.4 start.
+---
+
+## Preserved historical records
+
 # Authoritative current state — Session 470 (11 December 2026)
 
 ## Session 470 — B2G-9.3 Jobs API anonymous access review and probe preparation (11 December 2026)

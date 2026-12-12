@@ -1,3 +1,17 @@
+# Session 471 — Jobs API HTTP confirmation and safe-probe correction
+
+## Blocker delta
+
+- **F9.3-007 — CONFIRMED ANONYMOUS HTTP REACHABILITY; security acceptance OPEN.** Production HTTP checks using the anonymous publishable key and no bearer token returned HTTP 200 for Jobs base relation/field probes, public views and `jobs.search`; restricted `jobs.watch_config` returned HTTP 401. Exact row-free confirmation: Actions `48949985733` at SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`.
+- **Probe-method correction:** earlier success `48646292140` used Range 0-0 on three base-table GET requests, returning one projected sample row to the runner. It did not log values, but it was not row-free. Session 471 changed relations to HEAD + limit=0. Intermediate syntax-failure runs `48949681977`, `48949726888`, `48949872976` were corrected before the passing run.
+- **F9.3-011 — OPEN.** Three Jobs base relations, eight owner-privileged SECURITY DEFINER views and anon/auth `jobs.search` remain selectable/executable. Do not blanket-revoke policy/trigger-dependent public functions.
+- **F9.3-010 — OPEN / production DDL blocked.** Production migration listing empty. Do not replay B2F validation SQL or hand-author production migrations. Reconstruct live schema baseline, validate CLI-generated migrations on clean PostgreSQL 17, prepare rollback and get specific owner approval.
+- **PR stack:** PR #33 remains OPEN/DRAFT/UNMERGED with a base SHA older than current PR #32 head. No rebase/retarget/merge/close action.
+- No production schema, grants, RLS, Data API Exposed Schemas, function, deployment, Cron, provider, data or secret mutation. Other F9.3 owner, deployed-runtime, manual accessibility, data-rights and independent-review gates remain open.
+---
+
+## Preserved historical records
+
 # Session 470 — Jobs API direct anonymous base-table access and HTTP probe status
 
 ## Session 470 blocker delta

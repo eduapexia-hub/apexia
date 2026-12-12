@@ -134,3 +134,19 @@ The November 28 B2F validation-only security migration demonstrates a narrower c
 The anonymous HTTP probe is committed at `scripts/security/b2g93-jobs-api-anon-http-probe.mjs`, with a job in the existing `.github/workflows/b2g93-mail-lifecycle.yml`. It uses the existing publishable key solely as an API key, sends no bearer token, limits table checks to HEAD/zero-row projections and uses a unique no-match RPC query. It prints only status/count metadata, never row bodies. Local DNS prevented a direct request; GitHub reported no Actions run/status for current candidate `42b0f3a...`. Accordingly, HTTP is NOT RUN and F9.3-007 remains PARTIAL/OPEN.
 
 Consumer review remains bounded: the inspected first-party Jobs pages and generator use static `/jobs/search.json`; no Jobs-view/RPC consumer was found in those checked paths. External/partner consumers remain UNKNOWN. Retain the earlier recommendation—private operational schema plus static first-party artifacts—as a candidate only until complete consumer inventory, owner approval and migration-baseline recovery. No production changes were made in Session 470.
+
+
+## Session 471 addendum — confirmed HTTP reachability and zero-row probe correction (12 December 2026)
+
+Actions run `48646292140` completed successfully on PR #32 source SHA `9a95980a49138644a47687439c28b3f70eff67bb`. It confirmed HTTP 200 anonymous reachability for `job_sources`, `job_notices`, `jobs_live_version`, selected operational-column projections, public Jobs views and `jobs.search`; `jobs.watch_config` was denied with HTTP 401. This upgrades the earlier “HTTP not run” status to confirmed route reachability. It is not evidence of a breach, exfiltration or successful hostile write.
+
+**Probe-method correction:** the earlier script used `Range: 0-0` on three base-table GET requests. Although the response values were not logged, those requests returned one projected sample row to the hosted runner. The prior Session 470 phrase “HEAD/zero-row” was inaccurate for those checks. Session 471 corrected the script to use HEAD plus `limit=0` for every relation and field projection; the search RPC uses a unique no-match query and verifies an empty array.
+
+Corrected probe Actions run `48949985733` completed SUCCESS at exact PR #32 source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`. The log shows nine anonymous route/projection checks HTTP 200 and the restricted negative control HTTP 401, with no relation rows returned. The exact file is `scripts/security/b2g93-jobs-api-anon-http-probe.mjs` (blob `fcc3f37e1b43a1dd73c426ae65c08a317806a256`).
+
+Updated dispositions:
+- F9.3-007: anonymous Jobs HTTP reachability CONFIRMED; hostile-path/security acceptance remains OPEN.
+- F9.3-011: least-privilege gap remains OPEN; three base relations, eight SECURITY DEFINER Jobs views and `jobs.search` are within the confirmed anonymous read surface.
+- F9.3-010: production migration baseline remains OPEN and blocks any production DDL/ACL/schema change.
+
+External/partner consumers remain UNKNOWN. First-party Jobs search inspected in Sessions 468–470 uses static `/jobs/search.json`; do not infer the absence of other external consumers. No production SQL, ACL, RLS, Data API Exposed Schemas, function, migration, deployment, schedule, provider or data mutation occurred. The eight-view design remains candidate only pending external consumer disposition, authoritative live migration baseline, exact migration validation, rollback plan and specific owner approval.

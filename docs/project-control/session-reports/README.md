@@ -1,3 +1,10 @@
+## New report — 2026-12-12 (Session 471)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-471-senior-B2G9-3-jobs-api-http-validation-and-probe-hardening.md](SESSION-2026-12-12-471-senior-B2G9-3-jobs-api-http-validation-and-probe-hardening.md) | Senior — B2G-9.3 Jobs API HTTP validation and probe hardening | Confirms anonymous HTTP reachability through production Jobs Data API; corrects earlier one-row probe design to HEAD/limit=0 and records exact-SHA success. F9.3-007/011 remain open; empty production migration registry blocks DDL; no production change. |
+
+---
 ## New report — 2026-12-11 (Session 470)
 
 | Report | Agent / task | Summary |

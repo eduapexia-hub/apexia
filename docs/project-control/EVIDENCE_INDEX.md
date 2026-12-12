@@ -1,3 +1,17 @@
+# Session 471 — Jobs API HTTP confirmation evidence
+
+| Evidence | Exact result | Limitation |
+|---|---|---|
+| PR #32 | OPEN/DRAFT/UNMERGED at `57337afe570dbbb036b3dd84ecc20cf457a06170` | Source change limited to probe; no merge/deploy. |
+| Earlier HTTP result | Actions `48646292140` SUCCESS at `9a95980...`; Jobs base relations/views/RPC HTTP 200; negative control 401 | Three base relation Range 0-0 checks returned one projected sample row each to runner. |
+| Corrected HTTP result | Actions `48949985733` SUCCESS at exact source `57337afe570dbbb036b3dd84ecc20cf457a06170`; nine anonymous relation/field/RPC routes HTTP 200; negative control HTTP 401 | Relations use HEAD + limit=0; no rows returned. Reachability only, not security pass. |
+| Supabase metadata | ACTIVE_HEALTHY PostgreSQL 17.11; migration list empty; eight Jobs SECURITY DEFINER views and seven public/jobs SECURITY DEFINER function warnings | Read-only metadata; migration baseline unreconciled. |
+| PR #33 | OPEN/DRAFT/UNMERGED at `738d500dd2c900205d1e7b150b57208a5aa8316d` | Base SHA `3ed71f8...` stale; leave unchanged pending stack reconciliation. |
+| Production boundary | No DDL/DML/grants/RLS/Exposed Schemas/deploy/Cron/provider/data/secrets changes | Baseline and explicit owner approval required. |
+---
+
+## Preserved historical records
+
 # Session 470 — Jobs API anonymous access and probe evidence
 
 | Evidence | Exact result | Limitation |

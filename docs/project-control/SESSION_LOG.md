@@ -1,3 +1,15 @@
+# Senior Session 471 — B2G-9.3 Jobs API HTTP confirmation and probe hardening (12 December 2026)
+
+- Continued Sessions 468–470 on live PR #32; starting head `9a95980a49138644a47687439c28b3f70eff67bb`, ending source head `57337afe570dbbb036b3dd84ecc20cf457a06170`.
+- Recovered successful HTTP run `48646292140`: anonymous publishable-key requests without bearer authorization reached Jobs base relations, views and `jobs.search`; restricted `jobs.watch_config` returned HTTP 401. Clarified that three earlier Range 0-0 relation GETs returned one projected row each to the runner.
+- Corrected `scripts/security/b2g93-jobs-api-anon-http-probe.mjs` to use HEAD/limit=0 for relation/column checks, a unique no-match RPC with empty-array verification and a denied negative control. Intermediate syntax failures were fixed and fetched back.
+- Exact corrected run `48949985733` SUCCESS at exact SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`; all nine anonymous routes/projections HTTP 200 without relation rows; negative control HTTP 401.
+- Refreshed Supabase metadata: ACTIVE_HEALTHY PostgreSQL 17.11; empty production migration list; eight SECURITY DEFINER Jobs views and seven public/jobs SECURITY DEFINER function warnings remain.
+- F9.3-007 confirmed reachability but remains open pending security/consumer disposition; F9.3-011 least privilege remains open; F9.3-010 production baseline remains a hard prerequisite to DDL. F9.3-003/004/005/006/008/009 retain their previously recorded qualifications.
+- PR #33 remains OPEN/DRAFT/UNMERGED with stale base `3ed71f8...`; no rebase/merge/close action. No production mutation, deployment, paid service, data deletion or secret access.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED; B2G-9.4 NOT STARTED.
+---
+
 # Senior Session 470 — B2G-9.3 Jobs API anonymous access and probe preparation (11 December 2026)
 
 - Continued from Sessions 468–469 and re-fetched PR #32 live head before the next write.

@@ -1,3 +1,18 @@
+# Acceptance authority — Session 471 Jobs API HTTP confirmation (12 December 2026)
+
+| Gate | Session 471 status |
+|---|---|
+| F9.3-007 — deployed API/hostile-path security | **CONFIRMED ANONYMOUS HTTP REACHABILITY; ACCEPTANCE OPEN.** Actions `48949985733` passed nine row-free relation/field/RPC checks (HTTP 200) and one negative control (HTTP 401) at exact PR #32 SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`. This confirms reachability only; hostile-path and security disposition remain incomplete. |
+| F9.3-010 — production migration baseline | **OPEN / HARD PREREQUISITE FOR PRODUCTION DDL.** Live migration registry empty; B2F SQL validation-only; candidate migrations not CLI/clean-DB validated. |
+| F9.3-011 — least privilege | **OPEN.** Confirmed anonymous access covers three Jobs base relations, eight SECURITY DEFINER views and `jobs.search`. External consumer inventory, object contract, approved remediation and retest remain open. |
+
+The earlier run `48646292140` proved reachability, but its three Range 0-0 table GETs returned one projected row each to the runner. Session 471 corrected this to HEAD/limit=0; the exact latest run confirms no relation rows returned. No security gate is marked PASS merely because positive reachability testing succeeds.
+
+**B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** All other 9.3 dispositions remain unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+---
+
+## Preserved historical records
+
 # Acceptance authority — Session 470 Jobs API anonymous access delta (11 December 2026)
 
 ## Session 470 delta — F9.3-007 / F9.3-010 / F9.3-011
