@@ -1,3 +1,18 @@
+# Session 476 — exact-head Jobs Data API reachability evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| PR #32 exact-head workflow | Actions 48956124042 SUCCESS at `c94a2bd72fea91879faa2845c549384d12e493fc`; probe, web-regression and mail-lifecycle jobs passed. | CI/source verification, not production security acceptance. |
+| Anonymous Jobs API routes | Nine named relation/projection/RPC requests returned HTTP 200; `jobs.watch_config` negative control returned HTTP 401. | Relation requests used HEAD/limit=0 and search RPC a unique no-match query; no row content was read. Confirms route reachability only. |
+| Probe implementation | Blob `fcc3f37e1b43a1dd73c426ae65c08a317806a256`; output withholds values and fails closed on blocked/unexpected results. | No MAINTAIN/maintenance HTTP operation attempted. |
+| PR #33 exact-head workflow | Actions 48591652171 SUCCESS at `738d500dd2c900205d1e7b150b57208a5aa8316d`; mail-lifecycle and web-regression passed. | Source candidate only; PR #33 remains non-mergeable/unmerged and production mail v4 unchanged. |
+| Mail content safety | Dynamic HTML fields escaped; HTTPS link and subject guards/tests present; `email_alerts` opt-out preserved in parent and child branches. | SOURCE REVIEWED/AUTOMATED PASS only; not deployed/provider verification. |
+| Production migration registry | Current Supabase migration list returned empty; project remains PostgreSQL 17.11 ACTIVE_HEALTHY. | CLI schema-only baseline/clean PostgreSQL 17 tests remain unavailable. |
+
+See [Session 476 report](session-reports/SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md).
+
+---
+
 # Session 475 — object-level ACL/default-privilege evidence
 
 | Evidence | Exact observation | Limitation |

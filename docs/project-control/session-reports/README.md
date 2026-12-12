@@ -1,3 +1,11 @@
+## New report — 12 December 2026 (Session 476)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 476 — Current-head Jobs API reachability and relay verification](SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md) | Senior / `B2G9-3-JOBS-API-LIVE-REACHABILITY-476` | Exact PR #32 head confirms nine anonymous Jobs API routes/projections; negative control denied. PR #33 content-safety exact-head checks reused and stack blocker recorded. CLI/PostgreSQL baseline remains blocked; no production changes. |
+
+---
+
 ## New report — 12 December 2026 (Session 475)
 
 | Report | Agent / task | Summary |

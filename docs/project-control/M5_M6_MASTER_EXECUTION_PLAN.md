@@ -1,5 +1,14 @@
 # M5 Completion and M6 Start — Master Execution Plan
 
+## Session 476 addendum — Jobs API reachability and current blocker (12 December 2026)
+
+Exact current PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc` passed Actions 48956124042. Nine anonymous Jobs Data API routes/projections returned HTTP 200 under HEAD/limit=0 or a unique no-match RPC; the negative-control `jobs.watch_config` route returned HTTP 401. No row values were read. Update the F9.3-007 interpretation to **reachability confirmed, security acceptance open**. F9.3-011 remains open because ACL remediation is not implemented or clean-tested.
+
+PR #33 exact HEAD `738d500dd2c900205d1e7b150b57208a5aa8316d` passed Actions 48591652171, but remains non-mergeable on a stale base. Mail-content source safeguards are reviewed, not deployed. External/partner Jobs API consumers remain unknown. F9.3-010 remains a hard DDL blocker: migration list empty and no local CLI/PostgreSQL tools to generate the required authoritative schema-only baseline.
+
+---
+
+
 **Version:** 1.0 · **Date:** 10 December 2026 · **Repository:** `eduapexia-hub/apexia`  
 **Status:** authoritative planning crosswalk only; it does not accept M5 or authorize M6.
 

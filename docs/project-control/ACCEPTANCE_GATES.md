@@ -1,3 +1,17 @@
+# Acceptance authority — Session 476 current-head Jobs API proof (12 December 2026)
+
+| Gate | Session 476 evidence | Acceptance boundary |
+|---|---|---|
+| F9.3-007 API security | Exact PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc`, Actions 48956124042: nine anonymous Jobs routes/projections returned HTTP 200; negative control returned HTTP 401. All relation checks were HEAD/limit=0; search RPC used a unique no-match input. | **REACHABILITY CONFIRMED; ACCEPTANCE OPEN.** No row values were read. Complete hostile-path/API review, consumer contract disposition and remediation remain outstanding. |
+| F9.3-008 mail/content | PR #33 exact HEAD `738d500dd2c900205d1e7b150b57208a5aa8316d`, Actions 48591652171 SUCCESS. Focused review confirms dynamic mail HTML escaping, HTTPS link guard and subject sanitation. | **SOURCE CANDIDATE PASS; DEPLOYED/PROVIDER VERIFICATION OPEN.** PR #33 remains non-mergeable and unmerged. |
+| F9.3-010 production migration baseline | Current Supabase migration list again empty; project PostgreSQL 17.11 active. Runtime has no CLI/pg_dump/psql/local repository checkout. | **OPEN — HARD DDL BLOCKER.** No fresh CLI schema-only baseline, full semantic reconciliation or migration provenance. |
+| F9.3-011 least privilege | HTTP reachability corroborates already documented anon/auth object grants; exact MAINTAIN and default ACL findings remain unchanged. | **OPEN.** No ACL/default-ACL change, clean PostgreSQL test or approved rollout. |
+| Other F9.3 gates | No new manual, device, retention, data-rights, deployed mail/push or independent-review evidence. | **UNCHANGED / OPEN.** |
+
+**Overall:** B2G-9.3 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-9.4 NOT STARTED. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+---
+
 # Acceptance authority — Session 475 (12 December 2026)
 
 | Gate | Session 475 update | Acceptance boundary |

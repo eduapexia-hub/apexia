@@ -1,3 +1,13 @@
+## Session 476 addendum — exact-head anonymous Jobs API reachability (12 December 2026)
+
+Actions `48956124042` passed on exact current PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc`. Its read-only probe confirmed nine anonymous Jobs Data API routes/projections return HTTP 200: `jobs.job_sources`, operational-column projection, `jobs.job_notices`, payload/signature projection, `jobs.jobs_live_version`, `jobs.authority_public` contact/notes projection, `jobs.source_public` watch/parser projection, `jobs.notice_public` memo projection and `jobs.search` with a unique no-match query. A negative-control request to `jobs.watch_config` returned HTTP 401.
+
+Relation checks used HEAD and `limit=0`; the RPC probe required an empty array. No row values were returned or inspected. This is route/projection reachability evidence, not proof of row disclosure, exploitability or breach. It resolves the prior uncertainty about whether the tested Jobs schema routes are accepted by the production Data API, but does not close F9.3-007's hostile-path/security review or F9.3-011's least-privilege disposition.
+
+External/partner consumers remain UNKNOWN. The current first-party Jobs search uses generated static JSON; the connected GitHub account exposes only `apexia` and `agent-toolkit`, with code-search indexing unavailable for both. The owner must still select private/static-only versus a deliberately curated public API contract. No production API setting, ACL, view, function or schema was changed.
+
+---
+
 ## Session 475 addendum — exact MAINTAIN and default-ACL object disposition (12 December 2026)
 
 A read-only Supabase pg_catalog query enumerated 104 non-owner direct MAINTAIN ACL tuples in public/jobs. All are owned by postgres, granted by postgres and have no grant option: service_role on 27 Jobs relations (19 tables + 8 views), service_role on 27 public tables, anon on 25 public tables and authenticated on the same 25 public tables. No anon/auth Jobs MAINTAIN tuple was found. The 25 public relations are attempts, audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, follows, lesson_progress, lessons, mail_log, notifications_posts, plans, profiles, push_log, push_subscriptions, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions and tests. See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) for full service-role object lists and limits.

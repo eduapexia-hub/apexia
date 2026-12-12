@@ -150,6 +150,16 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 - Next: obtain a current CLI schema-only baseline in a local repository environment, reconcile semantic definitions and owner/API decisions, then prepare only a clean-tested and specifically approved migration/rollback package.
 - Do not repeat Sessions 468–475 absent a concrete reopen trigger; preserve B2-F G-11 deferral and do not begin 9.4 before 9.3 acceptance.
 
+
+### Session 476 continuation checkpoint — 12 December 2026
+
+- PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10` at current HEAD `c94a2bd72fea91879faa2845c549384d12e493fc`, based on PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Exact-head Actions `48956124042` passed the anonymous Jobs probe, web regression and mail lifecycle jobs.
+- The row-free probe confirms nine anonymous Jobs Data API routes/projections return HTTP 200 (HEAD/limit=0 or unique no-match RPC); the negative-control `jobs.watch_config` route returns HTTP 401. Reachability is confirmed; row disclosure and security acceptance are not inferred. See Session 476 report.
+- PR #33 remains OPEN / DRAFT / UNMERGED / non-mergeable at `738d500dd2c900205d1e7b150b57208a5aa8316d`; its recorded base SHA `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d` is stale relative to current PR #32 target branch. Exact-head Actions `48591652171` passed. No rebase/retarget/merge/close.
+- Mail content-safety source review confirms dynamic HTML escaping, HTTPS/credential/control/port checks, bounded subject handling and preserved `email_alerts` opt-out guard. PR #33 remains source-only; production mail v4 unchanged. External/partner Jobs API consumers remain UNKNOWN.
+- Production project remains PostgreSQL 17.11 ACTIVE_HEALTHY; migration list is empty. Current runtime has no local checkout, Supabase CLI or PostgreSQL/Docker tools, so no CLI schema-only baseline or clean PostgreSQL test was generated.
+- **Next:** obtain an authorized CLI-enabled repository environment and generate/reconcile a fresh read-only production schema-only baseline. Do not stamp migration history or apply DDL; preserve B2-F G-11 deferral; do not start 9.4 before 9.3 acceptance.
+
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.

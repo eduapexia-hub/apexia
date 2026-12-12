@@ -1,3 +1,17 @@
+# Senior Session 476 — B2G-9.3 current-head Jobs API reachability and relay verification (12 December 2026)
+
+- Continued from Session 475 without repeating the ACL inventory. Work ID `B2G9-3-JOBS-API-LIVE-REACHABILITY-476`; PR #32 start/application-source SHA `c94a2bd72fea91879faa2845c549384d12e493fc`.
+- Exact PR #32 head Actions run `48956124042` SUCCESS: `read-only-anonymous-Data-API`, `web-regression`, `mail-lifecycle` all passed. The probe log recorded nine anonymous Jobs route/projection HTTP 200 responses and one negative-control HTTP 401. Relation requests used HEAD/limit=0; the unique no-match RPC returned an empty array; no row values were read. F9.3-007 reachability is CONFIRMED; full security acceptance remains OPEN.
+- PR #33 exact head `738d500dd2c900205d1e7b150b57208a5aa8316d` passed Actions `48591652171`. Later commits after tested source SHA `18d8f4342b259476c8e57f8828ea866f53680e74` are documentation-only. Reviewed HTML escaping, HTTPS/source-link validation, bounded subjects and preserved email-alert opt-out. PR #33 remains non-mergeable on a stale base; no rebase/retarget/merge/close.
+- Only two owner repositories are visible and both are not code-search indexed; external/partner Jobs API consumers remain UNKNOWN.
+- Project remains PostgreSQL 17.11 ACTIVE_HEALTHY; Supabase migration list again empty. Current execution environment lacks local checkout, Supabase CLI and PostgreSQL/Docker tools. F9.3-010 remains OPEN and hard-blocks production DDL.
+- No app/workflow/test inputs changed and no Actions run was triggered in this session. No production SQL/ACL/RLS/API-setting/deployment/data/provider/billing or PR lifecycle action.
+- B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; 9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred.
+- Next: obtain authorized CLI-enabled checkout/environment, generate and reconcile a fresh read-only production schema-only baseline, then complete the owner Jobs API contract decision. Do not stamp history or apply DDL.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md`.
+
+---
+
 # Senior Session 475 — B2G-9.3 object-level least-privilege disposition (12 December 2026)
 
 - Published the Session 475 report and control-centre updates as grouped documentation commit a4f7d5b5749395b028ac281ff2ea4e9f73c56136, parent df1c7c3dc729e2ddffcabdd772911178b76fdb32. PR #32 remained open/draft/unmerged; no source/runtime or production change.

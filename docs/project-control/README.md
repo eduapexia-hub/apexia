@@ -1,3 +1,9 @@
+## Session 476 — current-head Jobs Data API reachability and relay verification (12 December 2026)
+
+The exact current PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc` passed Actions `48956124042`. The row-free anonymous probe confirmed nine Jobs Data API routes/projections return HTTP 200 and a negative-control route returns HTTP 401. Relation checks used HEAD/limit=0; the RPC query was unique/no-match; no row values were read. This confirms reachability but not security acceptance. PR #33's exact current head also passed Actions `48591652171`; its mail-content source controls were reviewed, but the PR remains non-mergeable on a stale base. External/partner consumers remain unknown. The migration list is empty and the current runtime lacks CLI/PostgreSQL tooling for the authoritative schema-only baseline. No production changes. See [Session 476 report](session-reports/SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md).
+
+---
+
 ## Session 475 — object-level least-privilege disposition (12 December 2026)
 
 Read-only Supabase pg_catalog review enumerated 104 non-owner MAINTAIN ACL tuples across public/jobs and the exact anon/authenticated public objects affected. It separated 12 additional postgres self-grantee defaults from 48 provider-owned supabase_admin public defaults, and identified the existing broad anon/authenticated defaults for future public objects. Object-level dispositions and an approval-gated migration/rollback runbook are recorded. No production changes; F9.3-007/010/011 remain open. See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md).

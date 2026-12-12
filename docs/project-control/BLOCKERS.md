@@ -1,3 +1,14 @@
+# Session 476 — Jobs API reachability confirmed; baseline and remediation remain blocked
+
+- **F9.3-007 — REACHABILITY CONFIRMED / ACCEPTANCE OPEN.** Exact PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc`, Actions 48956124042, returned HTTP 200 for nine anonymous Jobs Data API routes/projections; the `jobs.watch_config` negative control returned HTTP 401. The probe used HEAD/limit=0 for relations and a unique no-match search RPC. No row bodies were returned or inspected. This establishes route-level reachability, not exploitability, data disclosure, a breach or security acceptance.
+- **F9.3-011 — OPEN.** HTTP evidence confirms the anonymous Data API accepts the tested Jobs routes/projections, consistent with existing catalogue/role ACL evidence. No grants, views, functions or schema settings were changed. External/partner consumers remain UNKNOWN; private/static-only versus curated-public API remains an owner contract decision.
+- **F9.3-008 — SOURCE CANDIDATE PASS / DEPLOYED OPEN.** Exact PR #33 HEAD workflow passed; content-safety source controls were reviewed. PR #33 remains non-mergeable and production mail v4 remains deployed.
+- **F9.3-010 — OPEN / HARD PRODUCTION DDL BLOCKER.** Migration listing remains empty. Current runtime has no local checkout, Supabase CLI, `psql`, `pg_dump`, PostgreSQL server or Docker/Podman. A CLI-generated full schema-only baseline and clean PostgreSQL 17 validation were not produced.
+- PR #33 still records base SHA `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d` while the target PR #32 branch resolves to `c94a2bd72fea91879faa2845c549384d12e493fc`; GitHub reports mergeable=false. No rebase/retarget/merge/close.
+- No production, deployment, ACL, migration, data, provider, billing or PR lifecycle change occurred. See Session 476 report.
+
+---
+
 # Session 475 — object-level least-privilege and default-ACL delta (12 December 2026)
 
 - **F9.3-011 — OPEN.** Read-only live catalogue query confirms 104 non-owner direct MAINTAIN tuples: service_role on 27 Jobs +27 public relations; anon and authenticated on the same 25 public tables. All tuples are granted by postgres, have no grant option; the 25 public tables have RLS enabled. No maintenance SQL or HTTP operation was attempted.
