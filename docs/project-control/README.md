@@ -1,3 +1,15 @@
+## Session 488 — R8 production persistence catalogue recheck (12 December 2026)
+
+PR #32 remains OPEN / DRAFT / UNMERGED. A read-only production catalogue recheck found no dedicated m5_stage1_cards or m5_stage2_enrichments table, and the Supabase migration-list interface returned an empty list. Existing public.notifications_posts, public.feed_items, public.sources and jobs.job_notices are distinct legacy/Jobs contracts, not M5 persistence substitutes. The 29-Nov persistence migration remains validation-only. R8/WP-M5.6 remains BLOCKED / NOT ACCEPTED; no production or validation mutation occurred. See [Session 488 report](session-reports/SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md).
+
+---
+
+## Session 487 — R10 O1–O7 proposed-criteria evidence map (12 December 2026)
+
+Session487 mapped each proposed O1–O7 exit test to its source, fixture, mocked-test and exact-CI evidence. The proposals remain [ENG] pending owner confirmation under CF-M5-13. O1/O2/O5 partial; O3 bounded classifier contract evidence but representative accuracy open; O4 host-state metadata only; O6 archive reader absent; O7 latest integrated run 5/6. See [O1–O7 evidence map](M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md) and [Session 487 report](session-reports/SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md).
+
+---
+
 ## Session 486 — M5 R10 row-level cross-package evidence joins (12 December 2026)
 
 R10 matrix advanced to revision 0.4. Session485 A–P first-pass traceability remains 16/16. New companion ledger M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md adds row-level joins for R0–R9 (10/10), B0–B8 (9/9), B2G-5…9 (5/5 parent rows with substage status), and G-01…G-13 (13/13). This is traceability only, not criteria acceptance. M5 remains NOT ACCEPTED.

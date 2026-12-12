@@ -1,3 +1,32 @@
+# Session 488 — M5 R8 production persistence catalogue disposition (12 December 2026)
+
+| Acceptance item | Current disposition |
+|---|---|
+| Production M5 Stage 1 / Stage 2 schema | **NOT PRESENT.** No m5_stage1_cards or m5_stage2_enrichments relation found in any non-system production schema. |
+| Production migration baseline | **OPEN / BLOCKED.** Migration-list interface empty; historical/manual object origins remain unreconciled. |
+| Validation-only persistence migration | **VALIDATION ONLY.** The 29-Nov owner approval applied to apexia-b2f-validation, not production. |
+| Existing production table reuse | **NOT APPROVED.** notifications_posts, feed_items, sources and jobs.job_notices are distinct contracts. |
+| Production write/read-back | **NOT RUN.** No production write or credential use. |
+| R8 / WP-M5.6 | **BLOCKED / NOT ACCEPTED.** Requires production-specific owner approval, authoritative baseline, backup/restore/rollback, trusted server writer and database-backed tests. |
+
+Session488's read-only metadata evidence is recorded in M5_STAGE2_SCHEMA_RECONCILIATION.md and the Session488 report. It narrows the uncertainty by confirming the dedicated M5 tables are absent; it does not authorize or apply a migration.
+
+---
+
+## Session 487 — R10 O1–O7 proposal evidence (12 December 2026)
+
+The seven O1–O7 exit tests in M5_BASELINE.md remain [ENG] proposals under CF-M5-13. Session487 maps evidence and residuals without adopting the proposals as owner-approved criteria or marking them PASS.
+
+- O1/O2/O5: PARTIAL.
+- O3: bounded explainable-rule and unclassified fallback evidence; representative ground truth remains open.
+- O4: bounded host-state metadata evidence, not reader completion.
+- O6: archive reader not implemented; browser-only decision unresolved.
+- O7: latest integrated candidate 5/6; API job blocked before HTTP because safe public variables are absent.
+
+See M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md. The 53/53 top-level joins remain traceability only; M5 remains NOT ACCEPTED.
+
+---
+
 ## Session 483 — R10 G-01…G-13 recovery (12 December 2026)
 
 The current R10 working matrix revision 0.2 now carries forward the full legacy G-01…G-13 table (original definitions and statuses) from this file's 23-Nov acceptance section. Summary of the evidence-backed position:

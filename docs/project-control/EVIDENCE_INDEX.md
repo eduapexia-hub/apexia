@@ -1,3 +1,30 @@
+# Session 488 — M5 R8 production persistence catalogue evidence (12 December 2026)
+
+| Evidence | Exact result | Limitation / disposition |
+|---|---|---|
+| Production project | ACTIVE_HEALTHY; PostgreSQL 17.11.0.018; project grpljrehqhauydoxvgwx | Read-only project metadata. |
+| Production migration list | Supabase list_migrations returned an empty list | Does not prove no manually created/applied objects; live catalog queried separately. |
+| M5 target tables | Neither public.m5_stage1_cards nor public.m5_stage2_enrichments found in any non-system schema | Confirms R8 production persistence schema mismatch; no production write made. |
+| Existing tables | public.notifications_posts, public.sources, public.feed_items, jobs.job_notices present | Distinct legacy/Jobs contracts; not approved M5 Stage 1/Stage 2 substitutes. |
+| Jobs table ACL/RLS metadata | jobs.job_notices: RLS enabled, FORCE RLS false, anon/auth SELECT true; no row contents fetched | Remains separately covered by F9.3-007/F9.3-011. |
+| Validation migration | 20261129125309_m5_stage1_stage2_persistence.sql; blob fcb513e5ca4c039d5091a82a0fd04db031dbedaf | Header says validation project only; Session31 is historical evidence, not production approval. |
+| Validation project current state | Read-only connector returned “Database is possibly not accessible at the moment” | No retry; current live validation schema NOT RECHECKED. |
+| R8 gate | BLOCKED / NOT ACCEPTED | Production contract approval, migration baseline, backup/restore/rollback, trusted writer and actual DB read-back remain open. |
+| Session 488 report | [Session 488 report](session-reports/SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md) | No DDL/DML, migration, grant, deployment or credential changes. |
+
+---
+
+## Session 487 — M5 R10 O1–O7 proposed-criteria evidence map (12 December 2026)
+
+| Evidence | Exact result | Limitation / disposition |
+|---|---|---|
+| O1–O7 evidence map | M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md; blob 39011f414c0bb8c8f9281232d583935f15c02c78 | O1/O2/O5 partial; O3 bounded rule/test evidence, no representative real ground truth; O4 bounded host-state metadata; O6 no archive reader; O7 open. |
+| M5 exact test evidence | Actions 48984222318 at source SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; M5 Python 287/287 | Overall run 5/6; anonymous API job blocked before HTTP because required GitHub Variables were absent. |
+| Owner decision | CF-M5-13 | O1–O7 remain [ENG] proposals; no owner confirmation or amendment inferred. |
+| Session 487 report | [Session 487 report](session-reports/SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md) | Documentation/evidence map only; no tests or application changes. |
+
+---
+
 # Senior Session 486 — M5 R10 row-level evidence joins (12 December 2026)
 
 - R0 hygiene: repaired two historical WORK_REGISTER.csv quote-boundary defects; a structural parse now confirms 11 columns for every populated row.
