@@ -1,6 +1,6 @@
 # Senior Session 483 — M5 R10 crosswalk and Supabase configuration recovery (12 December 2026)
 
-- Expanded R10 working matrix to v0.2. It maps R0–R11, B0–B8, B2G-5…9, all thirteen legacy G-gate definitions/statuses, key CF-M5 residuals and exact-candidate validation. The original A–P per-letter definition source and exact evidence joins remain incomplete. Not complete and not M5 acceptance.
+- Expanded R10 working matrix to v0.2. It maps R0–R11, B0–B8, B2G-5…9, all thirteen legacy G-gate definitions/statuses, key CF-M5 residuals and exact-candidate validation. A–P definitions are now transcribed from `docs/m5/M5_BASELINE.md`; row-level evidence joins remain incomplete, and O1–O7 remain [ENG] proposals pending owner confirmation (CF-M5-13). Not complete and not M5 acceptance.
 - At PR #32 source head `8722e9f050851005c2b1db7ea7c75d58338e0393`, integrated Actions 48984222318 completed 5/6 jobs PASS. Web/build, mail lifecycle, Python readers, B2G-7.3 and synthetic PostgreSQL 17 passed. Anonymous Jobs API job failed closed before HTTP because GitHub Variables were absent; log explicitly says no request was sent. Actions 48984222267 isolated B2G-7.3 SUCCESS.
 - Removed stale committed Supabase URL/key fallback from `lib/supabase.ts`; require modern `sb_publishable_` key and HTTPS project URL, and changed login status to actual client configuration. Local study profiles remain local.
 - Owner reports previous Supabase keys deleted/revoked. PR #34's `.env.example` placeholders fetched back with no secret-key format; historical git object not rewritten; old credential must stay revoked.
@@ -35,3 +35,8 @@
 
 ---
 
+
+
+## Session 483 addendum — A–P baseline definition recovery
+
+The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md` and transcribed into R10 matrix v0.2. The 16 categories now have a current evidence/disposition/action row. The source labels O1–O7 as [ENG] proposals pending owner confirmation; no explicit owner confirmation has yet been located. Exact row-level evidence joins and O1–O7 status remain open. This does not accept M5.
