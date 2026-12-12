@@ -62,4 +62,15 @@ Read-only source and deployed-function inspections continue to confirm Brevo, `B
 
 No production DB/schema/ACL/RPC write, Edge Function deployment, Cron change, provider request, mail/push send, key creation, secret write, paid resource, data deletion, PR merge/close, branch rewrite, M5 acceptance or M6 kickoff occurred.
 
-**Next:** owner creates the modern publishable key and adds the required GitHub Actions / Cloudflare public configuration. Then re-run the read-only API probe and the exact-candidate integrated workflow. Meanwhile continue R10 by recovering the authoritative legacy A–P and G-01…G-13 definitions, then join each to its exact evidence and residual. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+**Next:** owner creates the modern publishable key and adds the required GitHub Actions / Cloudflare public configuration. Then re-run the read-only API probe and the exact-candidate integrated workflow. Meanwhile continue R10 by recovering the authoritative per-letter A–P definitions, then join each to its exact evidence and residual. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+
+## Session 483 addendum — G-01…G-13 legacy gate reconciliation
+
+A later bounded read of `docs/project-control/ACCEPTANCE_GATES.md` lines 2290–2345 recovered the full legacy gate table. Matrix revision 0.2 now records the original definitions and scope-limited status for all thirteen gates:
+- G-01 PARTIAL / FAIL FOR COMPLETENESS CLAIM; G-02 FAIL / OPEN; G-03 FAIL; G-04 PARTIAL; G-05 PARTIAL / FAIL FOR GLOBAL COMPLETENESS; G-06 FAIL; G-07 and G-08 FAIL (legacy snapshot denominator).
+- G-09 PASS — validation scope only; G-10 PASS — older B2F candidate regression/build scope only. Neither is a current production or current PR #32 final-candidate pass.
+- G-11 DEFERRED / OPEN / NOT SEALED under D-B2F-G11-014, retaining earlier PARTIAL / OPEN / BLOCKED technical evidence and every backup/restore criterion.
+- G-12 PARTIAL; owner-only policy D-B2G-037 is not independent certification. G-13 NOT ACCEPTED; B2G-9.5/9.6 decisions do not constitute M5 acceptance.
+
+The 23-Nov A–P individual definition source was not found in this pass. It remains explicitly unreconciled; the matrix does not invent letter titles. R10 remains IN PROGRESS.
