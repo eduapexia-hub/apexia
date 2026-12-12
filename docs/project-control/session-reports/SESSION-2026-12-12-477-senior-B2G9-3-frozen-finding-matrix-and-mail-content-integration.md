@@ -53,9 +53,9 @@ PR #33's mail-content safety code was source-reviewed but its branch was 36 comm
 3. Updated the current PR #32 mail entrypoint to escape dynamic instant/digest titles, item types, dates and profile greeting; validate and escape the source-link attribute; and sanitize the outer subject.
 4. Added `mail-content.test.ts` to the existing current PR #32 mail-lifecycle Deno test command without removing the Jobs API probe job or other workflow steps.
 
-The source and workflow files were fetched back from the repository after the writes. Current candidate head is `9e69680e12ca2aba62f20d63b5ceb2c417de7155`. The current-head Actions runs were started for the PR candidate and push events. Their final outcomes must be recorded after completion; at report preparation they were still in progress (see follow-up update).
+The source and workflow files were fetched back from the repository after the writes. Current candidate source head is `9e69680e12ca2aba62f20d63b5ceb2c417de7155`. Exact candidate Actions push run `48960394976` completed SUCCESS with all three jobs successful: `web-regression`, `mail-lifecycle` and `read-only-anonymous-Data-API`. The run executed TypeScript, production build, B2G-8.3 service-worker regression, B2G-8.4 network UX and admin-editor regressions, B2G-8.5 installability, B2G-8.6 static audit, repository truthfulness guard, mail Deno lifecycle/content tests, mail/push Edge Function type-checks and push validation tests. The row-free Jobs API probe also passed on the same candidate without returning row values. A duplicate pull-request event run `48960399330` passed mail lifecycle and the API probe but its duplicate web-regression job was cancelled during overlapping runs; the completed push run above is the full passing evidence. Standalone probe run `48960399356` also completed SUCCESS.
 
-This is SOURCE IMPLEMENTED pending exact-head automated validation; it is not deployed verification. The URL guard is an injection/scheme guard, **not** an official-domain allowlist.
+This is SOURCE IMPLEMENTED + exact-candidate automated validation PASS; it is not deployed verification. CI does not exercise live provider delivery, production DDL/ACL changes, manual accessibility or data-rights fulfilment. The URL guard is an injection/scheme guard, **not** an official-domain allowlist.
 
 ## 4. Repository and production safety
 
@@ -74,7 +74,7 @@ PR #32 remains OPEN / DRAFT / UNMERGED. PR #33 remains OPEN / DRAFT / UNMERGED a
 | F9.3-005 | UI copy correction in PR #32; deployed runtime/user-path/provider verification open. |
 | F9.3-006 | Manual responsive/accessibility/device evidence not run. |
 | F9.3-007 | Nine anonymous routes/projections reachable without reading row values; security acceptance and Jobs API owner decision open. |
-| F9.3-008 | Mail lifecycle/content source advanced; current-head CI result pending at report time; production mail v4/provider verification open. |
+| F9.3-008 | Mail lifecycle/content source advanced; current exact-candidate Actions 48960394976 PASS; production mail v4/provider verification open. |
 | F9.3-009 | Candidate retry/accounting/reservation source exists; clean PostgreSQL/concurrency and rollout validation open. |
 | F9.3-010 | **OPEN — HARD PRODUCTION DDL BLOCKER.** |
 | F9.3-011 | **OPEN — least-privilege remediation not implemented or clean-tested.** |
