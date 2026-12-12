@@ -20,6 +20,10 @@ jobs:
   anon-http-probe:
     name: read-only-anonymous-Data-API
     runs-on: ubuntu-latest
+    # Public Supabase configuration comes from repository Variables, not stale source fallbacks.
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
     timeout-minutes: 3
     steps:
       - name: Check out exact PR candidate
