@@ -16,12 +16,16 @@ const RELEASE_MANIFEST_URL = "/offline-release/manifest.json";
 const META_CACHE = "apexia-offline-v1-meta";
 const CACHE_PREFIX = "apexia-offline-v1-";
 const LEGACY_CACHE = "apexia-v253-2026-11-06-wave36-editorial";
-const ACTIVE_KEY = "/__apexia_offline_meta__/active-release";
-const PREVIOUS_KEY = "/__apexia_offline_meta__/previous-release";
+const ACTIVE_KEY = "/__apexia_offline_meta__/active-release"; // legacy read-only migration source
+const PREVIOUS_KEY = "/__apexia_offline_meta__/previous-release"; // legacy read-only migration source
+const RELEASE_STATE_KEY = "/__apexia_offline_meta__/release-state-v1";
+const RESOURCE_META_PREFIX = "/__apexia_offline_meta__/resource/";
+const META_ENTRY_OVERHEAD_BYTES = 512;
 const DAY = 24 * 60 * 60 * 1000;
 const encoder = new TextEncoder();
 let manifestMemo = null;
 let manifestMemoAt = 0;
+let releaseStateWriteQueue = Promise.resolve();
 
 function absolute(path) { return new URL(path, self.location.origin).href; }
 function isSafePath(path) {
@@ -49,13 +53,65 @@ async function readMeta(path) {
 }
 async function writeMeta(path, value) {
   const cache = await caches.open(META_CACHE);
-  await cache.put(metaRequest(path), new Response(JSON.stringify(value), {
+  const serialized = JSON.stringify(value);
+  const request = metaRequest(path);
+  await cache.put(request, new Response(serialized, {
     headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
   }));
+  const readBack = await cache.match(request);
+  if (!readBack || (await readBack.text()) !== serialized) {
+    throw new Error("offline metadata read-back verification failed");
+  }
+  return true;
 }
 async function deleteMeta(path) {
   const cache = await caches.open(META_CACHE);
   await cache.delete(metaRequest(path));
+}
+
+function validReleaseRecord(record) {
+  return !!record && record.manifest && Number.isFinite(record.verifiedAt) &&
+    typeof record.manifest.buildId === "string" &&
+    /^[a-zA-Z0-9_-]{1,64}$/.test(record.manifest.buildId);
+}
+
+async function readReleaseState() {
+  const stored = await readMeta(RELEASE_STATE_KEY);
+  if (stored?.schemaVersion === 1 &&
+      (stored.active == null || validReleaseRecord(stored.active)) &&
+      (stored.previous == null || validReleaseRecord(stored.previous))) {
+    return { schemaVersion: 1, active: stored.active || null, previous: stored.previous || null };
+  }
+
+  // One-way compatibility read for installations written by the earlier two-key pointer.
+  const [active, previous] = await Promise.all([
+    readMeta(ACTIVE_KEY),
+    readMeta(PREVIOUS_KEY),
+  ]);
+  return {
+    schemaVersion: 1,
+    active: validReleaseRecord(active) ? active : null,
+    previous: validReleaseRecord(previous) ? previous : null,
+  };
+}
+
+async function persistActiveManifest(manifest) {
+  const operation = releaseStateWriteQueue.then(async () => {
+    const current = await readReleaseState();
+    const active = { manifest, verifiedAt: Date.now() };
+    const previous = current.active?.manifest?.buildId &&
+      current.active.manifest.buildId !== manifest.buildId
+      ? current.active
+      : current.previous;
+    const next = { schemaVersion: 1, active, previous: previous || null };
+
+    // A single metadata entry is the release pointer. Cache.put is atomic for this key;
+    // writeMeta verifies read-back before callers treat the new release as active.
+    await writeMeta(RELEASE_STATE_KEY, next);
+    return next;
+  });
+  releaseStateWriteQueue = operation.catch(() => null);
+  return await operation;
 }
 
 function validateManifestShape(manifest) {
@@ -67,7 +123,9 @@ function validateManifestShape(manifest) {
       manifest.bank.sampler.file !== "sampler.json" || !Number.isInteger(manifest.bank.sampler.count) ||
       !/^[a-f0-9]{64}$/.test(manifest.bank.sampler.sha256 || "") ||
       !Number.isInteger(manifest.bank.sampler.bytes) || manifest.bank.sampler.bytes < 0 ||
-      !Number.isInteger(manifest.measured?.totalBytes) || manifest.measured.totalBytes < 0) return false;
+      !Number.isSafeInteger(manifest.measured?.totalBytes) || manifest.measured.totalBytes < 0 ||
+      !Number.isSafeInteger(manifest.measured?.maxOwnedCacheBytes) ||
+      manifest.measured.maxOwnedCacheBytes < manifest.measured.totalBytes) return false;
   const seen = new Set();
   for (const entry of manifest.resources) {
     if (!entry || !isSafePath(entry.path) || seen.has(entry.path) ||
@@ -134,14 +192,6 @@ async function fetchSignedManifest() {
   return manifest;
 }
 
-async function persistActiveManifest(manifest) {
-  const active = await readMeta(ACTIVE_KEY);
-  if (active?.manifest?.buildId && active.manifest.buildId !== manifest.buildId) {
-    await writeMeta(PREVIOUS_KEY, active);
-  }
-  await writeMeta(ACTIVE_KEY, { manifest, verifiedAt: Date.now() });
-}
-
 async function getReleaseManifests() {
   if (!PINNED_RELEASE_PUBLIC_KEY || PINNED_RELEASE_PUBLIC_KEY === "__APEXIA_OFFLINE_PUBLIC_KEY__") return [];
   if (manifestMemo && Date.now() - manifestMemoAt < 30_000) return manifestMemo;
@@ -156,16 +206,15 @@ async function getReleaseManifests() {
     if (String(error?.message || "").includes("signature or schema rejected")) return [];
     networkFailed = true;
   }
+  const releaseState = await readReleaseState();
   if (networkFailed) {
-    const active = await readMeta(ACTIVE_KEY);
-    const previous = await readMeta(PREVIOUS_KEY);
-    for (const saved of [active, previous]) {
+    for (const saved of [releaseState.active, releaseState.previous]) {
       if (!saved?.manifest || !Number.isFinite(saved.verifiedAt) ||
           Date.now() < saved.verifiedAt) continue;
       if (validateManifestShape(saved.manifest) && await verifySignedManifest(saved.manifest)) manifests.push(saved.manifest);
     }
   } else {
-    const previous = await readMeta(PREVIOUS_KEY);
+    const previous = releaseState.previous;
     if (previous?.manifest && validateManifestShape(previous.manifest) &&
         await verifySignedManifest(previous.manifest)) manifests.push(previous.manifest);
   }
@@ -257,27 +306,129 @@ function validateQuestionRows(rows, entry) {
 function resourceMetaKey(buildId, path) {
   return "/__apexia_offline_meta__/resource/" + buildId + "/" + encodeURIComponent(path);
 }
-async function canStore(bytes) {
+async function storageEstimate() {
   try {
     const estimate = await self.navigator.storage.estimate();
-    if (!Number.isFinite(estimate.quota) || !Number.isFinite(estimate.usage)) return false;
-    return estimate.usage + bytes <= estimate.quota;
+    if (!Number.isFinite(estimate.quota) || !Number.isFinite(estimate.usage) ||
+        estimate.quota <= 0 || estimate.usage < 0) return null;
+    return estimate;
   } catch {
-    // Unknown quota means no new persistent cache writes.
-    return false;
+    // Unknown quota means no new persistent cache writes or eviction guesses.
+    return null;
   }
 }
+
+async function listOwnedResourceEntries() {
+  const metaCache = await caches.open(META_CACHE);
+  const requests = await metaCache.keys();
+  const entries = [];
+  for (const request of requests) {
+    let url;
+    try { url = new URL(request.url); } catch { continue; }
+    if (url.origin !== self.location.origin || !url.pathname.startsWith(RESOURCE_META_PREFIX)) continue;
+
+    let marker;
+    try {
+      const response = await metaCache.match(request);
+      if (!response) continue;
+      marker = await response.json();
+    } catch { continue; }
+
+    if (!marker || typeof marker.buildId !== "string" ||
+        !/^[a-zA-Z0-9_-]{1,64}$/.test(marker.buildId) ||
+        !isSafePath(marker.path) || !Number.isSafeInteger(marker.bytes) || marker.bytes < 0 ||
+        resourceMetaKey(marker.buildId, marker.path) !== url.pathname) continue;
+
+    const name = cacheName(marker.buildId);
+    if (!name.startsWith(CACHE_PREFIX)) continue;
+    const cache = await caches.open(name);
+    const bodyRequest = new Request(absolute(marker.path), { method: "GET", credentials: "omit" });
+    const body = await cache.match(bodyRequest);
+    if (!body) {
+      await metaCache.delete(request);
+      continue;
+    }
+    entries.push({
+      buildId: marker.buildId,
+      path: marker.path,
+      bytes: marker.bytes,
+      lastAccessedAt: Number.isFinite(marker.lastAccessedAt) ? marker.lastAccessedAt :
+        Number.isFinite(marker.checkedAt) ? marker.checkedAt : 0,
+      markerKey: url.pathname,
+      cache,
+      bodyRequest,
+    });
+  }
+  return entries;
+}
+
+async function ensureCacheCapacity(manifest, entry) {
+  const maxOwnedCacheBytes = manifest.measured?.maxOwnedCacheBytes;
+  if (!Number.isSafeInteger(maxOwnedCacheBytes) ||
+      maxOwnedCacheBytes < manifest.measured.totalBytes ||
+      !Number.isSafeInteger(entry.bytes) || entry.bytes < 0) return false;
+
+  const target = { buildId: manifest.buildId, path: entry.path };
+  const releaseState = await readReleaseState();
+  const previousBuildId = releaseState.previous?.manifest?.buildId || null;
+
+  async function fits() {
+    const estimate = await storageEstimate();
+    if (!estimate) return false;
+    const owned = await listOwnedResourceEntries();
+    const replacing = owned.find((item) => item.buildId === target.buildId && item.path === target.path);
+    const ownedWithoutTarget = owned.reduce((sum, item) => sum + item.bytes, 0) - (replacing?.bytes || 0);
+    const additionalBytes = Math.max(0, entry.bytes - (replacing?.bytes || 0));
+    return ownedWithoutTarget + entry.bytes <= maxOwnedCacheBytes &&
+      estimate.usage + additionalBytes + META_ENTRY_OVERHEAD_BYTES <= estimate.quota;
+  }
+
+  if (await fits()) return true;
+
+  const candidates = await listOwnedResourceEntries();
+  candidates.sort((left, right) => {
+    // Prefer reclaiming the previous release namespace before current-release items.
+    const leftPriority = left.buildId === previousBuildId ? 0 :
+      left.buildId === target.buildId ? 1 : 2;
+    const rightPriority = right.buildId === previousBuildId ? 0 :
+      right.buildId === target.buildId ? 1 : 2;
+    return leftPriority - rightPriority || left.lastAccessedAt - right.lastAccessedAt ||
+      left.path.localeCompare(right.path);
+  });
+
+  for (const candidate of candidates) {
+    if (candidate.buildId === target.buildId && candidate.path === target.path) continue;
+    // Only an entry with a verified Apexia resource marker and CACHE_PREFIX namespace is eligible.
+    await candidate.cache.delete(candidate.bodyRequest);
+    await deleteMeta(candidate.markerKey);
+    if (await fits()) return true;
+  }
+  return false;
+}
+
 async function storeValidated(request, response, manifest, entry, checkedAt = Date.now()) {
   const name = cacheName(manifest.buildId);
   const cache = await caches.open(name);
   const marker = resourceMetaKey(manifest.buildId, entry.path);
   try {
-    if (!(await canStore(entry.bytes))) return false;
-    // Per-resource staging: bytes first; the marker is the commit record written last.
+    if (!(await ensureCacheCapacity(manifest, entry))) return false;
+
+    // Stage 1: put the body. Stage 2: read the persisted body back and re-check its
+    // signed-manifest digest and byte length before the metadata marker can be committed.
     await cache.put(request, response.clone());
+    const persisted = await cache.match(request);
+    if (!persisted) throw new Error("offline body missing after cache write");
+    const validationEntry = entry.kind === "bank-manifest" ? { ...entry, __bank: manifest.bank } : entry;
+    const persistedResult = await validateResponse(persisted, validationEntry, request.url);
+    if (!persistedResult || persistedResult.bytes !== entry.bytes) {
+      throw new Error("offline body read-back integrity verification failed");
+    }
+
+    // The metadata marker is the per-resource commit record and is verified by writeMeta.
     await writeMeta(marker, {
       buildId: manifest.buildId, path: entry.path, sha256: entry.sha256,
-      bytes: entry.bytes, checkedAt, kind: entry.kind, bankVersion: entry.bankVersion || null,
+      bytes: entry.bytes, checkedAt, lastAccessedAt: checkedAt,
+      kind: entry.kind, bankVersion: entry.bankVersion || null,
     });
     return true;
   } catch {
@@ -302,6 +453,15 @@ async function readValidated(request, manifest, entry, bank = null) {
     await cache.delete(request);
     await deleteMeta(resourceMetaKey(manifest.buildId, entry.path));
     return null;
+  }
+  const lastAccessedAt = Date.now();
+  if (!Number.isFinite(marker.lastAccessedAt) || lastAccessedAt - marker.lastAccessedAt >= 5 * 60 * 1000) {
+    try {
+      await writeMeta(resourceMetaKey(manifest.buildId, entry.path), { ...marker, lastAccessedAt });
+      marker.lastAccessedAt = lastAccessedAt;
+    } catch {
+      // Content is already integrity-verified; a recency bookkeeping failure does not invalidate it.
+    }
   }
   return { response, marker };
 }
@@ -471,11 +631,13 @@ self.addEventListener("activate", (event) => {
     await caches.delete(LEGACY_CACHE);
     if (!PINNED_RELEASE_PUBLIC_KEY || PINNED_RELEASE_PUBLIC_KEY === "__APEXIA_OFFLINE_PUBLIC_KEY__") return;
     const current = await fetchSignedManifest();
-    const active = await readMeta(ACTIVE_KEY);
-    if (active?.manifest?.buildId && active.manifest.buildId !== current.buildId) await writeMeta(PREVIOUS_KEY, active);
-    await writeMeta(ACTIVE_KEY, { manifest: current, verifiedAt: Date.now() });
-    const previous = await readMeta(PREVIOUS_KEY);
-    const keep = new Set([current.buildId, previous?.manifest?.buildId].filter(Boolean));
+    await persistActiveManifest(current);
+    const releaseState = await readReleaseState();
+    if (releaseState.active?.manifest?.buildId !== current.buildId) {
+      throw new Error("verified release pointer read-back failed");
+    }
+    const previous = releaseState.previous;
+    const keep = new Set([releaseState.active?.manifest?.buildId, previous?.manifest?.buildId].filter(Boolean));
     for (const name of await caches.keys()) {
       if (name.startsWith(CACHE_PREFIX) && name !== META_CACHE &&
           ![...keep].some((buildId) => name === cacheName(buildId))) await caches.delete(name);
