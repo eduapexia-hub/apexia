@@ -1,3 +1,21 @@
+# Authoritative current state — Session 487 (12 December 2026)
+
+## Session 487 — M5 R10 O1–O7 proposed-criteria evidence map
+
+**PR #32:** OPEN / DRAFT / UNMERGED; starting live HEAD c5c94a6ecc4225013d0b197e8b76167a37015f85; branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; base PR #31 head b4f50c6ab5716a1365645298347e6cc46e63145b.
+
+**R10:** Session485/486 53/53 top-level evidence joins remain traceability only. Session487 maps the remaining O1–O7 criteria to their actual source, fixture, mocked-test and exact-CI evidence. O1–O7 are still [ENG] proposals pending explicit owner confirmation under CF-M5-13. No criterion was accepted or passed by this session.
+
+**O1–O7 evidence position:** O1 PARTIAL (real S3WaaS ITEMS/EMPTY, selected real WordPress ITEMS, but no real EMPTY proof across all adopted families; custom/NIC gaps); O2 PARTIAL (selected real source-field tests, 50/62 parseable assignment rows NOT_ASSESSED); O3 bounded rule-based/unclassified code/test evidence but no representative real ground truth (CF-M5-12/B7 open); O4 bounded metadata states for 145 P4 rows and 62 assignments, not reader completion; O5 source order and fake/in-memory tests, but sequential partial-write window and no DB-backed validation (CF-M5-15/WP-M5.6 blocked); O6 archive reader not implemented; O7 remains 5/6 on exact current changed code candidate.
+
+**R9 exact candidate:** application/config SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; Actions 48984222318 completed 5/6 jobs. Web, mail, M5 Python (287/287), B2G-7.3 and disposable PostgreSQL 17 passed. API job failed closed before HTTP because GitHub repository Variables NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY are absent. Its log explicitly says no request was sent. Do not reuse old revoked keys or bypass the guard.
+
+**Validation:** Session487 changed documentation/evidence only; no tests were run. Compare from 8722e9f… to starting HEAD c5c94a6… contained only control and session-report documentation; the 287/287 M5 Python result remains bound to exact SHA 8722e9f….
+
+**Next:** obtain the owner's explicit confirm/amend/decline decision on O1–O7 under CF-M5-13. The R9 API job separately requires a fresh public Supabase URL and modern publishable key configured by the owner in GitHub Actions repository Variables. No secrets in chat or Git. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+---
+
 # Authoritative current state — Session 486 (12 December 2026)
 
 ## Session 486 — M5 R10 row-level cross-package evidence joins

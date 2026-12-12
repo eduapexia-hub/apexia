@@ -106,3 +106,14 @@ This is not an acceptance percentage. It does not convert OPEN, PARTIAL, FAIL, B
 Continue from this ledger and Session485's A–P ledger. Resolve only a specific row mismatch, stale artifact, evidence contradiction or missing frozen criterion. Do not restart syllabus/source/semantic/site research or rerun unrelated tests. The current Supabase/API workflow stays fail-closed until the owner securely provisions modern public configuration through account settings; no credential belongs in chat or repository.
 
 M5 remains NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE.
+
+
+---
+
+## Session 487 addendum — O1–O7 evidence map
+
+Session487 adds a detailed evidence map at **M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md**. It distinguishes source-captured ITEMS/EMPTY evidence from synthetic fixtures, source-bound host profiles from unresolved assignments, rule-contract tests from real classifier accuracy, explicit state labels from reader completion, fake persistence from database verification, archive dispositions from an archive reader, and the latest 5/6 integrated run from historical exact-SHA 6/6 evidence.
+
+O1/O2/O5 remain PARTIAL; O3 has bounded implementation/test-contract evidence but no representative ground truth; O4 has bounded metadata coverage only; O6 is not implemented; O7 remains open/not met. This does not change any criteria status.
+
+O1–O7 remain [ENG] proposals pending the explicit owner decision under CF-M5-13. Session487 did not run tests or change application code. The latest M5 Python result remains 287/287 at exact application SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; integrated run 48984222318 remains 5/6 because the API job stopped before HTTP due absent public Variables.

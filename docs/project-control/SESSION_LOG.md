@@ -1,3 +1,18 @@
+# Senior Session 487 — M5 R10 O1–O7 proposed-criteria evidence map (12 December 2026)
+
+- Continued from live PR #32 HEAD c5c94a6ecc4225013d0b197e8b76167a37015f85; no branch or PR lifecycle change.
+- Reused the Session485/486 53/53 row-level traceability joins; did not repeat the A–P/R/B/B2G/G mapping.
+- Added a per-criterion evidence map for O1–O7 using M5_BASELINE, CF-M5-13, reader source, exact fixture/test blobs, host-disposition records and Actions 48984222318.
+- O1/O2/O5 remain PARTIAL; O3 has bounded implementation/test-contract evidence but not representative real classifier accuracy; O4 has bounded source metadata state evidence; O6 has no archive reader implementation; O7 remains open because the latest integrated candidate is 5/6.
+- Confirmed API job 150663879962 / Actions 48984222318 stopped before HTTP: the log requires NEXT_PUBLIC_SUPABASE_URL and a current sb_publishable_ GitHub Actions Variable and explicitly says no request was sent.
+- Inherited validation only: Actions 48984222318 exact source 8722e9f050851005c2b1db7ea7c75d58338e0393, M5 Python 287/287, overall 5/6; no tests were run in Session487.
+- O1–O7 remain [ENG] proposals pending explicit owner confirm/amend/decline under CF-M5-13. D-B2G-037 sole-owner review policy preserved; no second reviewer requested.
+- No application/tests/fixtures/workflow/canonical data changed; no production DB/config/secret/deployment/provider/billing operation; no PR merge/close/rebase/retarget/force-push; no M5/M6 acceptance.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Next: obtain the owner's explicit CF-M5-13 decision on O1–O7; separately provision fresh safe public Supabase Variables before retrying the R9 API gate.
+
+---
+
 # Senior Session 486 — M5 R10 row-level cross-package evidence joins (12 December 2026)
 
 - Continued from Session485 without repeating A–P or restarting source/semantic/syllabus work.

@@ -1,6 +1,6 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.4
+# M5 R10 — cross-package acceptance matrix, working revision 0.5
 
-**Status:** IN PROGRESS — A–P 16/16 FIRST-PASS JOINS (SESSION 485); R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 PARENT ROWS AND G-01…G-13 13/13 FIRST-PASS ROW-LEVEL TRACEABILITY JOINS (SESSION 486); CRITERIA ACCEPTANCE AND O1–O7 OWNER CONFIRMATION REMAIN OPEN; NOT OWNER-ACCEPTED.
+**Status:** IN PROGRESS — A–P 16/16 FIRST-PASS JOINS (SESSION 485); R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 PARENT ROWS AND G-01…G-13 13/13 FIRST-PASS ROW-LEVEL TRACEABILITY JOINS (SESSION 486); O1–O7 EVIDENCE DETAIL ADDED (SESSION 487); CRITERIA REMAIN [ENG] PROPOSALS PENDING OWNER CONFIRMATION; NOT OWNER-ACCEPTED.
 **Session:** 486 — 12 December 2026 (Session485 A–P ledger retained). (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
 **Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
 **Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
@@ -204,3 +204,22 @@ The companion ledger docs/project-control/M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION48
 **No acceptance status changes.** B2/B3/B4/B5/B6/B7/B8 and relevant R/G gates retain their OPEN/PARTIAL/FAIL/BLOCKED/DEFERRED statuses. B2G-8.3 remains OPEN / NOT SEALED; B2G-7.4–7.7 remain incomplete; G-11 remains DEFERRED / OPEN / NOT SEALED. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. G-09 is validation-scope only; G-10's 6/6 result is bound to its historical exact SHA; current changed candidate 8722e9f… remains 5/6 because the API job failed closed before HTTP.
 
 The matrix is now working revision 0.4. This is traceability only. R10 remains IN PROGRESS; M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+
+---
+
+## Session 487 addendum — O1–O7 proposed-criteria evidence detail (12 December 2026)
+
+See **M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md** for the full per-criterion artifact/test/blob-SHA map and exact residuals.
+
+| Proposed criterion | Session 487 evidence disposition | Residual preserved |
+|---|---|---|
+| O1 — real ITEMS/EMPTY/UNRECOGNISED per reader family | **PARTIAL.** Real S3WaaS Bankura ITEMS and Alipurduar/Bankura-page-2 EMPTY; source-bound WordPress ITEMS profiles; generic WP EMPTY/UNRECOGNISED fixtures are synthetic. | No real EMPTY coverage for every adopted family; custom WBCSC remains PARTIAL due pager; NIC uninspected; identity/family crosswalk unresolved. |
+| O2 — verbatim title/description/dates and source URL | **PARTIAL.** Real Bankura and selected WordPress capture tests verify raw fields and source links; generic contract tests are synthetic. | 50/62 assignment rows NOT_ASSESSED; not all in-scope notices covered. |
+| O3 — explainable six-kind rules and unclassified fallback | **IMPLEMENTATION / TEST-CONTRACT EVIDENCE PRESENT.** Rule text and unclassified fallback are in contract.py; 15 hand-labelled real P4 titles plus synthetic false-positive tests; M5 Python 287/287 at exact SHA 8722e9f…. | No representative adjudicated real corpus/per-class metrics; CF-M5-12 and B7/R7/G-06 remain open. |
+| O4 — explicit host states for 62 + 83 | **BOUNDED SOURCE META-CHECK.** 145 P4 rows have state categories; 62 M5 assignment rows have explicit source/decision dispositions. | 50 assignment rows NOT_ASSESSED; historical denominators and assignments remain separate; no family/reader completion inferred. |
+| O5 — Stage 1 before Stage 2 | **PARTIAL.** Source writes all Stage 1 rows before Stage 2, with fake/in-memory read-back/idempotency tests. | Test explicitly demonstrates a partial-write window; no real DB/schema validation; CF-M5-15/WP-M5.6/R8 remain blocked. |
+| O6 — archive reader and browser-only decision | **OPEN / NOT IMPLEMENTED.** Archive-only source dispositions exist. | No archive-reader module/test under M5 reader source/tests; 16 NEEDS-BROWSER and 46 NO-ANSWER-HERE states not resolved into an approved browser/archive plan. |
+| O7 — all M5 tests on final commit | **OPEN / NOT MET.** Latest changed candidate 8722e9f… Actions 48984222318 is 5/6; M5 Python 287/287. | Jobs API job failed closed before HTTP due absent safe public Variables. Historical 9.4 6/6 is tied to older SHA 0e2e94e… and cannot be reused as current final pass. |
+
+**Authority boundary:** O1–O7 remain [ENG] proposals. Session487 adds evidence only; it does not adopt/amend them or convert them to acceptance tests. CF-M5-13 requires an explicit owner decision. M5 remains NOT ACCEPTED.

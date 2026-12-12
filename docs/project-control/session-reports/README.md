@@ -1,3 +1,11 @@
+## New report — 2026-12-12 (Session 487)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md](SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md) | Senior — M5 R10 O1–O7 proposed-criteria evidence map | Maps each proposed O criterion to source/test/fixture/CI evidence and explicit residuals. Keeps O1–O7 pending owner confirmation under CF-M5-13; R9 remains 5/6 with API job blocked before HTTP. No code/test/production changes. |
+
+---
+
 ## New report — 12 December 2026 (Session 486)
 
 | Report | Owner / work ID | Summary |
