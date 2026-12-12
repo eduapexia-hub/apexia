@@ -1,3 +1,27 @@
+# Authoritative current state — Session 482 (12 December 2026)
+
+## Session 482 — B2G-9.5 owner acceptance; B2G-9.6 product disposition
+
+**D-B2G-038:** Owner reviewed the 9.5 packet and prior reports and approved the work. B2G-9.5 is **OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS**. This is sole-owner review under D-B2G-037, not independent peer review.
+
+**B2G-9.3:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY (D-B2G-036).
+
+**B2G-9.4:** COMPLETED — exact tested source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all six jobs.
+
+**B2G-9.5:** OWNER-ACCEPTED WITH EXPLICIT QUALIFICATIONS — Session 482 / D-B2G-038. No second reviewer is required.
+
+**B2G-9.6:** TECHNICAL COMPLETE WITH QUALIFICATIONS. Report: `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`. Not M5 acceptance.
+
+**Email configuration:** Source and deployed mail-lifeline v4 inspection confirm Brevo, `BREVO_API_KEY`, `APEXIA_FEED_KEY`, 275/day cap and Apexia yellow/gold HTML template. Brevo Free publishes 300 sends/day; 275 leaves 25 in reserve. Production v4 unchanged; atomic reservation candidate not deployed. Actual delivery, Outlook rendering and credential configuration after owner-reported key deletion are UNVERIFIED. No provider call or test send occurred.
+
+**Public-repository security:** Draft PR #34 (`security/remove-exposed-env-example-key-2026-12-12`) replaces public `.env.example` values with placeholders. Owner reports exposed key deleted/revoked. Git history not rewritten; old key must remain revoked. Fresh keys are needed in secure stores before runtime verification.
+
+**Remaining gates:** R10 IN PROGRESS / NOT COMPLETE; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-010 hard block for production DDL/SQL/migration/ACL/RPC; Jobs API hostile-path/consumer/API-contract/full least privilege, deployed mail/push, retention/data-rights and manual device/accessibility remain open or unverified. M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.
+
+**Next:** R10 cross-package evidence matrix from existing registers, decisions and reports. Do not repeat closed investigations absent a specific reopen trigger.
+
+---
+
 # Authoritative current state — Session 481 (12 December 2026)
 
 ## Session 481 — sole-owner review policy recorded; B2G-9.5 ready for owner (12 December 2026)
