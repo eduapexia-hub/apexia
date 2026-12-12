@@ -62,7 +62,7 @@ Read-only source and deployed-function inspections continue to confirm Brevo, `B
 
 No production DB/schema/ACL/RPC write, Edge Function deployment, Cron change, provider request, mail/push send, key creation, secret write, paid resource, data deletion, PR merge/close, branch rewrite, M5 acceptance or M6 kickoff occurred.
 
-**Next:** owner creates the modern publishable key and adds the required GitHub Actions / Cloudflare public configuration. Then re-run the read-only API probe and the exact-candidate integrated workflow. Meanwhile continue R10 by recovering the authoritative per-letter A–P definitions, then join each to its exact evidence and residual. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+**Next:** owner creates the modern publishable key and adds the required GitHub Actions / Cloudflare public configuration. Then re-run the read-only API probe and the exact-candidate integrated workflow. Meanwhile continue R10 by joining the recovered A–P definitions to exact artifacts/evidence and resolving CF-M5-13 O1–O7 owner confirmation, then join each to its exact evidence and residual. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
 
 
 ## Session 483 addendum — G-01…G-13 legacy gate reconciliation
@@ -74,3 +74,10 @@ A later bounded read of `docs/project-control/ACCEPTANCE_GATES.md` lines 2290–
 - G-12 PARTIAL; owner-only policy D-B2G-037 is not independent certification. G-13 NOT ACCEPTED; B2G-9.5/9.6 decisions do not constitute M5 acceptance.
 
 The 23-Nov A–P individual definition source was not found in this pass. It remains explicitly unreconciled; the matrix does not invent letter titles. R10 remains IN PROGRESS.
+
+
+## Session 483 addendum — A–P and G gate definitions recovered
+
+The complete A–P baseline definitions have been fetched from `docs/m5/M5_BASELINE.md` and transcribed into R10 matrix v0.2. Each letter A–P now has its original requirement, current evidence-backed disposition and next action. A–P row-level evidence joins remain to be completed. The baseline labels O1–O7 as [ENG] proposals pending owner confirmation; the Session 482 9.5 approval did not confirm those as final M5 exit tests. CF-M5-13 remains OPEN.
+
+The G-01…G-13 legacy definitions and statuses have also been transcribed from `docs/project-control/ACCEPTANCE_GATES.md`. The matrix retains their exact scope limits, including G-09/G-10 historical validation-only passes and G-11 owner deferral. This is R10 working revision 0.2, not M5 acceptance.
