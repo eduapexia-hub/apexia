@@ -42,13 +42,14 @@ UNCLASSIFIED = "unclassified"  # safe no-match outcome, not a notice kind
 TENDER_RE = re.compile(r"\btenders?\b|\bquotations?\b|\bniq\b|\bnit\b|\be-?tenders?\b|\bexpressions?\s+of\s+interest\b", re.I)
 RULES = [
     ("cancellation", r"\bcancel", "title contains 'cancel'"),
-    ("corrigendum", r"corrigend|\baddendum|\bamendment\s+(?:to|of|in)\b|\bmodification\s+(?:to|of)\b|\brevised\b",
-     "title contains a correction word (corrigendum, addendum, amendment to/of/in, modification of/to, revised)"),
+    ("corrigendum", r"corrigend|\baddendum|\bamendment\s+(?:to|of|in)\b|\bmodification\s+(?:to|of)\b",
+     "title explicitly identifies a corrigendum, addendum, amendment or modification"),
     ("admit_card", r"admit\s*card|call\s*letter|hall\s*ticket", "title names an admit card or call letter"),
-    ("result", r"\bresults?\b|merit\s*list", "title names a result or merit list"),
+    ("result", r"\bresults?\b|merit\s*list|\bwaiting\s+list\b|\bselected\s+candidates?\b|\bfinally\s+selected\s+candidates?\b|\bcandidates?\s+who\s+passed\b|\bpassed\s+(?:the\s+)?(?:written|computer|typing)\b|\b(?:eligible|shortlisted)\s+candidates?\s+for\s+(?:written|computer|typing|interview)\b|\bcandidates?\s+called\s+for\s+(?:written|computer|typing|interview)\b|\bappointment\s+in\s+the\s+post\b",
+     "title identifies a result, merit/waiting/selection list, passed/eligible candidates or appointment outcome"),
     ("panel", r"\bpann?el\b(?!\s+doors?\b)", "title names a panel ('Panel Door' is a product, not a panel)"),
-    ("application", r"advertis|recruitment|(?:applications?\s+(?:are\s+)?invited|inviting\s+applications?)|\bvacanc",
-     "title names an advertisement, recruitment, vacancy or an invitation to apply"),
+    ("application", r"advertis|recruitment|applications?\b.{0,120}\binvited|inviting\s+applications?|\bwalk[\s-]*in[\s-]*interview\b|\bpost\s+on\s+contractual\s+basis\b|\bengagement\s+of\b|\bvacanc",
+     "title identifies a recruitment advertisement/invitation, walk-in interview or contractual engagement"),
 ]
 # Bare category labels (site menu/section headings) are not notice titles and are never classified.
 CATEGORY_ONLY = {"recruitment", "recruitments", "notice", "notices", "announcement", "announcements",
@@ -61,6 +62,19 @@ def classify_kind(title):
     t = (title or "").lower()
     if re.sub(r"[^a-z ]", "", t).strip() in CATEGORY_ONLY:
         return {"kind": UNCLASSIFIED, "rule": "bare category label, not a notice title"}
+
+    # Source-backed process/status titles below are not one of the six notice kinds.
+    # Fail closed rather than treating every use of "vacancy" or "revised" as an Application
+    # or Corrigendum. See AD-M5-17 and the Session489 frozen capture set.
+    if re.search(r"\bfeedback\b.*\bvacancy\s+status\b|\bvacancy\s+status\b|\bvacancy\s+list\b", t):
+        return {"kind": UNCLASSIFIED, "rule": "vacancy-status feedback/list, not a candidate-facing application notice"}
+    if re.search(r"\brequisition\s+for\s+the\s+post\b", t):
+        return {"kind": UNCLASSIFIED, "rule": "requisition notice, not an evidenced candidate-facing application"}
+    if re.search(r"\binterview\s+schedule\b", t):
+        return {"kind": UNCLASSIFIED, "rule": "interview schedule process update, outside the six notice kinds"}
+    if re.search(r"\bcancel", t) and not re.search(r"recruit|advertis|selection|appointment|candidate|post|examination|application", t):
+        return {"kind": UNCLASSIFIED, "rule": "cancellation title lacks recruitment/selection context"}
+
     tender = bool(TENDER_RE.search(t))
     for kind, pattern, why in RULES:
         if re.search(pattern, t):
