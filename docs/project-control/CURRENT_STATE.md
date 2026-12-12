@@ -2,7 +2,7 @@
 
 ## Session 487 — M5 R10 O1–O7 proposed-criteria evidence map
 
-**PR #32:** OPEN / DRAFT / UNMERGED; starting live HEAD c5c94a6ecc4225013d0b197e8b76167a37015f85; branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; base PR #31 head b4f50c6ab5716a1365645298347e6cc46e63145b.
+**PR #32:** OPEN / DRAFT / UNMERGED; starting live HEAD c5c94a6ecc4225013d0b197e8b76167a37015f85; Session487 grouped evidence-map publication commit 057ba57f273464c03eccf095f465e13a4f280d65 (fetched back); re-fetch the live PR head before any next write; branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; base PR #31 head b4f50c6ab5716a1365645298347e6cc46e63145b.
 
 **R10:** Session485/486 53/53 top-level evidence joins remain traceability only. Session487 maps the remaining O1–O7 criteria to their actual source, fixture, mocked-test and exact-CI evidence. O1–O7 are still [ENG] proposals pending explicit owner confirmation under CF-M5-13. No criterion was accepted or passed by this session.
 
@@ -10,7 +10,7 @@
 
 **R9 exact candidate:** application/config SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; Actions 48984222318 completed 5/6 jobs. Web, mail, M5 Python (287/287), B2G-7.3 and disposable PostgreSQL 17 passed. API job failed closed before HTTP because GitHub repository Variables NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY are absent. Its log explicitly says no request was sent. Do not reuse old revoked keys or bypass the guard.
 
-**Validation:** Session487 changed documentation/evidence only; no tests were run. Compare from 8722e9f… to starting HEAD c5c94a6… contained only control and session-report documentation; the 287/287 M5 Python result remains bound to exact SHA 8722e9f….
+**Published artifacts:** map blob 39011f414c0bb8c8f9281232d583935f15c02c78; report blob 47c941d7f2b2cac92debf97481788367b3e45d82; grouped commit 057ba57f273464c03eccf095f465e13a4f280d65 (fetched back).\n\n**Validation:** Session487 changed documentation/evidence only; no tests were run. Compare from 8722e9f… to starting HEAD c5c94a6… contained only control and session-report documentation; the 287/287 M5 Python result remains bound to exact SHA 8722e9f….
 
 **Next:** obtain the owner's explicit confirm/amend/decline decision on O1–O7 under CF-M5-13. The R9 API job separately requires a fresh public Supabase URL and modern publishable key configured by the owner in GitHub Actions repository Variables. No secrets in chat or Git. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
 

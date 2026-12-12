@@ -4,7 +4,7 @@
 **Work ID:** M5-R10-O1-O7-MAP-487  
 **Repository / branch:** eduapexia-hub/apexia / senior/b2g93-alert-runtime-truthfulness-2026-12-10  
 **PR #32:** OPEN / DRAFT / UNMERGED  
-**Starting PR #32 HEAD:** c5c94a6ecc4225013d0b197e8b76167a37015f85  
+**Starting PR #32 HEAD:** c5c94a6ecc4225013d0b197e8b76167a37015f85  \n**Grouped documentation publication commit:** 057ba57f273464c03eccf095f465e13a4f280d65  
 **Parent/base:** PR #31 head b4f50c6ab5716a1365645298347e6cc46e63145b  
 **Tested application candidate reused:** 8722e9f050851005c2b1db7ea7c75d58338e0393  
 **Scope class:** control/evidence documentation only
@@ -64,7 +64,7 @@ Actions 48984222318 completed 5/6 jobs at exact source SHA 8722e9f… . Web regr
 - Actions 48984222318 remains 5/6, not 6/6. The API job did not issue an HTTP request.
 - No production SQL/DDL/DML, migration, grants/revokes, RLS/policy, Supabase configuration, GitHub Variables/secrets, Edge Function deployment, Cron, provider request/send, data deletion, credential rotation, paid resource, PR merge/close/rebase/retarget, branch rewrite or M5/M6 acceptance occurred.
 
-## 5. Acceptance truth and next action
+## 5. Publication record\n\n- Grouped documentation commit: 057ba57f273464c03eccf095f465e13a4f280d65.\n- O1–O7 evidence map Git blob: 39011f414c0bb8c8f9281232d583935f15c02c78.\n- Session report Git blob at publication: 47c941d7f2b2cac92debf97481788367b3e45d82.\n- Fetch-back verified: evidence map, session report, current state, R10 matrix revision 0.5, Session486 ledger addendum, WORK_REGISTER.csv (all populated rows parse to 11 columns), Session Log and report index.\n\n## 6. Acceptance truth and next action
 
 R10 remains IN PROGRESS. The Session 485/486 53/53 joins remain traceability only. O1–O7 are mapped but remain [ENG] proposals pending the owner decision required by CF-M5-13. O1/O2/O5 are partial; O3 has bounded code/test-contract evidence but no representative accuracy proof; O4 has bounded host-state metadata coverage; O6 is not implemented; O7 remains 5/6 with the API job blocked before request.
 
