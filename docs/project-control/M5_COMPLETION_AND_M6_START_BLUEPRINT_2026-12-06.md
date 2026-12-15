@@ -1,3 +1,11 @@
+## Session 481 governance update — D-B2G-037
+
+The project owner is the sole final reviewer and acceptance authority for Apexia milestone/sub-milestone reviews and M5 acceptance. No second human reviewer, external senior or GitHub reviewer is to be requested or made a prerequisite unless the owner explicitly changes this policy. This supersedes earlier second-person/independent-review wording in this forward plan. Owner-only review is not independent peer review and must not be labelled as such.
+
+This changes reviewer multiplicity only. It does not waive evidence, test, security/privacy, manual verification, production safety, denominator, residual-risk or explicit owner-acceptance requirements. For any future gate in this blueprint, record the owner's review outcome and qualifications. B2G-9.5 is owner-only technical review and finding disposition under D-B2G-037.
+
+---
+
 ## Session 270 addendum — B2G-6 documentary package and B2G-7 readiness (2026-12-06)
 
 This addendum supersedes the older checkpoint above for B2G-6 status only. B2G-6.1–6.8 are COMPLETE WITH QUALIFICATIONS at documented scope. B2G-6 overall is READY FOR OWNER DESIGN REVIEW WITH QUALIFICATIONS, NOT OWNER-ACCEPTED and NOT RUNTIME-READY; no independent senior review was available and owner design acceptance is pending. The complete B2G-6.8 audit/handoff is `docs/b2g/B2G-6.8_STRATEGY_ACCEPTANCE_AND_B2G7_HANDOFF_2026-12-06.md`. B2G-7 readiness 7.0 remains BLOCKED pending M5 B5/R5 source/denominator reconciliation, exact 21-lead register verification/disposition, syllabus coverage denominator/schema, detailed B2G-7 plan and separate owner acquisition-scope approval. No syllabus collection or runtime activity is authorized. M5 remains NOT ACCEPTED; separate M6 remains CLOSED / NOT ELIGIBLE.
@@ -141,7 +149,7 @@ This section preserves the established R0–R11/M5 work register. The current se
 - For every verified org/route, classify as direct competitive exam conductor, direct non-exam recruiter, notice publisher, application/exam vendor, shared route, historical/closed or unresolved.
 - Identify actual conducting/selecting body and linked exam/post/cycle; avoid inferred roles from name, notices, membership or vendor.
 - Complete cycle-specific role taxonomy and exact edge diff; preserve current 59 conducting edges as historical state until approved changes.
-- **Exit:** role labels/edges have first-party evidence, cycle scope and independent review; owner approves canonical change where required.
+- **Exit:** role labels/edges have first-party evidence, cycle scope and owner review under D-B2G-037; owner approves canonical change where required.
 
 ### R4 — Competitive exam inventory, source and cycle content
 - Complete 35-exam semantic review and exam/route/cycle denominator; resolve F03 high findings, including PSC-linked cycle/title/scope and MVI Technical 18/2024 where actual scheme/occurrence remains unverified.
@@ -189,7 +197,7 @@ This section preserves the established R0–R11/M5 work register. The current se
 
 ### R10 — M5 gate-by-gate acceptance and explicit owner decision
 - Assemble a single M5 acceptance matrix mapping every legacy 23-Nov A–P obligation, B0–B8/R0–R9 deliverable, M5 G-01…G-13, B2F G-11 and all qualified B2G outcomes to evidence.
-- For each gate: scope, denominator, criteria, exact source/candidate, evidence link, test result, independent review, residual limitation, severity, risk, disposition and required owner decision.
+- For each gate: scope, denominator, criteria, exact source/candidate, evidence link, test result, sole-owner review outcome under D-B2G-037, residual limitation, severity, risk, disposition and required owner decision.
 - Verify no hidden criteria dropped; no denominator substitution; no “complete” from a documentation-only/offline prototype.
 - Present final acceptance report with explicit PASS/PARTIAL/FAIL/NOT APPLICABLE and why; preserve all non-waived blockers and qualifications.
 - Obtain explicit owner acceptance of M5; record decision in DECISIONS, acceptance gates, current state, roadmap, work register, session log and report.
@@ -212,7 +220,7 @@ No agent should promise literal perfection. Aim for evidence-backed high quality
 - Data correctness: stable IDs, canonical schemas, immutable capture provenance, additive enrichment, idempotency, no destructive overwrite, approved corrections and rollback.
 - Security/privacy: least privilege, RLS/roles, no secret exposure, SSRF/DNS/redirect/hostile content controls, safe source links and no public/private data leakage.
 - UX: phone-first, fast search, clear actions, accessibility, no-JS fallback, truthful stale/offline/live/persistence status, bilingual support only when verified and quality-reviewed.
-- Engineering: reuse-first, exact-head clean build, reproducible tests, route/sitemap/link parity, frozen artifact protection, independent review and documented known limitations.
+- Engineering: reuse-first, exact-head clean build, reproducible tests, route/sitemap/link parity, frozen artifact protection, owner-only review under D-B2G-037 and documented known limitations.
 - Operations: workload/account limits proven for actual account before runtime; failure/monitoring/recovery and retention are designed; no paid or hidden-charge path.
 
 ## 6. Immediate next-session task list (B2G-6 only)

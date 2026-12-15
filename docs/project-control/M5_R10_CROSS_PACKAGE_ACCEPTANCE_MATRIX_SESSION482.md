@@ -1,0 +1,225 @@
+# M5 R10 — cross-package acceptance matrix, working revision 0.5
+
+**Status:** IN PROGRESS — A–P 16/16 FIRST-PASS JOINS (SESSION 485); R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 PARENT ROWS AND G-01…G-13 13/13 FIRST-PASS ROW-LEVEL TRACEABILITY JOINS (SESSION 486); O1–O7 EVIDENCE DETAIL ADDED (SESSION 487); CRITERIA REMAIN [ENG] PROPOSALS PENDING OWNER CONFIRMATION; NOT OWNER-ACCEPTED.
+**Session:** 487 — 12 December 2026 (Session485 A–P and Session486 R/B/B2G/G ledgers retained). (Session 484 separately advanced B2G-8.3 on PR #29; its latest exact-head evidence is incorporated below.)  
+**Working branch:** `senior/b2g93-alert-runtime-truthfulness-2026-12-10`.  
+**Exact changed-code candidate covered by latest CI:** `8722e9f050851005c2b1db7ea7c75d58338e0393`. Later docs-only commits update this matrix and controls; they do not change that tested application candidate.  
+**Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
+**Latest changed-candidate integrated run:** [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318), **5/6 jobs PASS** at `8722e9f050851005c2b1db7ea7c75d58338e0393`; the anonymous Jobs API probe failed closed before sending any request because required GitHub repository Variables were absent. The other five jobs passed. This does not replace the prior 9.4 exact-candidate result or constitute full current-head acceptance.
+
+This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are transcribed with evidence-backed dispositions. The authoritative A–P definitions are in docs/m5/M5_BASELINE.md and each now has a first-pass artifact/blob-SHA/test-or-residual join in docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md. This is a traceability improvement, not a claim that the criteria passed. R0–R9, B0–B8 and B2G row-level evidence joins, plus O1–O7 owner confirmation, remain open. A row is not considered closed merely because a related package or test passed.
+
+## 1. Disposition vocabulary
+
+- **ACCEPTED / SEALED WITH QUALIFICATIONS:** owner decision exists; qualifications remain active.
+- **COMPLETED:** the bounded technical deliverable and its stated evidence pass; does not close its parent package automatically.
+- **PARTIAL / IN PROGRESS:** some required evidence or implementation exists, but exit criteria remain.
+- **OPEN / NOT STARTED:** criterion or work item has not been completed.
+- **BLOCKED:** a named prerequisite prevents the next action.
+- **DEFERRED / OPEN / NOT SEALED:** owner-directed deferral; criteria are retained and not waived.
+- **NOT RUN / UNVERIFIED / UNKNOWN / HELD / CONTRADICTED:** separate states; never converted to PASS by inference.
+
+## 2. R0–R11 crosswalk
+
+| R | Requirement | Current evidence and disposition | R10 status / next action |
+|---|---|---|---|
+| R0 | Project control, reproducibility and relay | Master manual v3.0, current-state checkpoints, decision log, work register, evidence index, session reports; Sessions 477–483. Session 482 records the sole-owner 9.5 outcome and 9.6 disposition. | **CONTINUOUS — EVIDENCE PRESENT, FINAL RECONCILIATION OPEN.** Fetch back final control files after the final candidate; preserve exact tested source SHA separately from later docs-only or source descendants. |
+| R1 | Official source universe | B1 evidence phase is owner-accepted/complete with qualifications; 495 observations and 13 known gaps were recorded. 26 IGOD rows were unexposed; P&RD hierarchy and PSU list are not exhaustive; PC-B-001 and PC-B-005 remain open. B0's historic 214-authority reconstruction is not a modern unique-site denominator. | **PARTIAL / NOT COMPLETE.** Map the 495 observation ledger and its denominator, preserve all 13 gaps, distinguish primary/secondary/derivative observations, and obtain explicit dispositions for every unexposed or unverified item. Do not claim exhaustive West Bengal coverage. |
+| R2 | Authority, host and route identity | B2 remains OPEN. Current catalogue has 268 authority rows; P4 host work includes 145 hosts, with 62 detailed M5-derived host assignments. CF-M5-07 has 13 family plus 2 listing disputes; 19 historical-parser/M5-family differences and 7 public-label differences are distinct denominators; M5-FA-023 is a priority identity conflict. | **OPEN.** Reconcile authority, host, alias, shared-host, listing route, reader family and disposition as distinct fields. Preserve unresolved aliases and conflicts; do not infer a family from a historic parser label. |
+| R3 | Recruitment/conducting/publishing/application role taxonomy | B3 remains OPEN; work-register exit requires first-party evidence for roles or explicit unresolved status. | **OPEN.** Crosswalk every role edge to its primary source; keep conductor, employer, publisher, application vendor and direct recruiter distinct. |
+| R4 | Exam/post/route/cycle inventory | B4 is PARTIAL. A 35-family historical denominator exists but is not the recruitment-cycle denominator; source-backed cycle and route associations remain held, unbound or unresolved. B2G-9.1 added 27 cycle records, 27 cycle-role edges and 2 aliases; 20 verified / 7 review-required, with additional cycle-gap and held/evidence-open dispositions preserved. | **PARTIAL.** Keep exam family, post, recruiting cycle, stage and notice separate. Crosswalk all 35 families and 37 historical cycle gaps without treating counts as a frozen cycle denominator. |
+| R5 | Official syllabus and learning handoff | B5 remains OPEN. The 21 syllabus-source rows are research leads, not a complete stage/paper/subject/topic corpus; official current version, cycle mapping and full hierarchy remain incomplete. | **OPEN.** Reuse the existing B2G-7.2/7.3 evidence. Preserve unpublished, missing, partial and issuer-access states; map each relevant cycle/stage/paper/topic or explicitly mark it unresolved. |
+| R6 | Reader, capture, pagination and freshness | B6 remains PARTIAL. 62-host assignment register is reconstructed; four WordPress HTML profiles were source-verified at the historical checkpoint, three other WordPress rows explicitly non-profile/blocked; WBCSC custom reader remains PARTIAL because pagination pages 2–4 are not safely traversed. Other families and current readiness states require exact evidence. | **PARTIAL.** Reconcile all 62 host assignments, 62-family denominators, per-host capture hashes, pagination stop evidence, reader state and fixture coverage. Keep source snapshots time-bounded. |
+| R7 | Classifier ground truth | B7 remains OPEN. Existing rules/tests are not a representative independently labelled live-notice sample; historical titleless/unclassified denominators remain. | **OPEN.** Establish a real notice/negative sample across applicable families, label provenance, adjudication, class balance, per-class precision/recall and an abstention/human-review path. Do not count synthetic fixtures as real ground truth. |
+| R8 | Persistence/data contracts | B8 is IN PROGRESS. Python Stage 1/Stage 2 contracts and validation-only SQL/test work exist. The checked-in M5 Stage 1/2 objects remain in-memory; no `job_notices` DDL was found in the inspected repository SQL; `notifications_posts`, `sources` and `feed_items` have different existing semantics. Deployed catalog/migration history and final approved persistence table contract remain unverified. The authenticated validation JWT/REST harness waits on a protected secret. | **IN PROGRESS / PRODUCTION COMPATIBILITY BLOCKED.** Keep WP-M5.6 blocked until the read-only deployed schema/migration baseline and authoritative owner-approved immutable Stage 1 / append-only Stage 2 persistence contract exist. Test only in an isolated non-production database; no production writes. |
+| R9 | Exact final-candidate integrated QA | Prior candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed Actions 48974218163, 6/6. Current descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` changed source client/configuration and has 5/6 jobs passing; the API job stopped before any HTTP request because the new Variables were absent. Web regression, mail, Python, synthetic PostgreSQL and B2G-7.3 jobs passed on the current candidate. Manual/device/deployed/privacy gates remain. | **PARTIAL — FINAL CANDIDATE NOT YET ACCEPTABLE.** Provision current safe configuration, rerun the API probe, then run the final integrated workflow on the exact final source candidate. Preserve manual/deployed evidence as NOT RUN/UNVERIFIED until performed. |
+| R10 | Cross-package M5 acceptance and owner decision | This document is the working crosswalk. The owner accepted 9.5 with qualifications and 9.6 is technically complete with qualifications; those do not equal M5 acceptance. | **IN PROGRESS.** Complete every applicable legacy A–P, B0–B8, R0–R9, G-01…G-13 and B2G-5…9 row, include all unknowns and deferrals, then present one exact final candidate for explicit owner M5 acceptance. |
+| R11 | M6 proposal and start | M6.0–M6.9 is planning only. Owner has not accepted M5 or separately approved M6 kickoff. | **CLOSED / NOT ELIGIBLE.** Prepare/activate only after R10 M5 owner acceptance and separate scope, cost and safety approval. |
+
+## 3. B0–B8 crosswalk
+
+| Package | Current recorded position | R10 qualification |
+|---|---|---|
+| B0 — historic 214-authority source recovery | COMPLETED WITH QUALIFICATIONS | Historic 214-row parser baseline and 14 core-file hashes were reconciled. This does not resolve current G-02, CF-M5-07, B2 or B6. |
+| B1 — official source universe | COMPLETE WITH QUALIFICATIONS | Evidence phase sealed; global R1 remains PARTIAL. 13 gaps, 26 unexposed IGOD rows and other enumerated source/route limits stay visible. |
+| B2 — authority/host/route identity | OPEN | 268-authority/145-host/62-assignment lineage and conflict reconciliation remains incomplete. |
+| B3 — role taxonomy | OPEN | Every role requires primary evidence or an explicit unresolved state. |
+| B4 — exam/cycle inventory | PARTIAL | 35 family rows do not represent a verified cycle denominator; cycle/stage/route gaps remain. |
+| B5 — syllabus handoff | OPEN | 21 source leads are not the complete official cycle/stage/paper/topic hierarchy. |
+| B6 — reader coverage | PARTIAL | Reconstructed host assignments and reader dispositions remain incomplete; pagination and family fixture coverage are still qualifications. |
+| B7 — classifier ground truth | OPEN | Real labelled sample, adjudication and per-class measures remain absent/incomplete. |
+| B8 — Stage 1/Stage 2 persistence | IN PROGRESS | Contract/validation evidence exists; deployed schema, protected authenticated write/read-back, production compatibility and recovery remain unverified or blocked. |
+
+## 4. B2G-5 through B2G-9 crosswalk
+
+### Session 484 B2G-8.3 implementation delta (12 December 2026)
+
+On separate implementation PR [#29](https://github.com/eduapexia-hub/apexia/pull/29), branch `senior/b2g8-relay-recovery-2026-12-09`, exact candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a` passed push Actions [48986265778](https://github.com/eduapexia-hub/apexia/actions/runs/48986265778) and PR Actions [48986272018](https://github.com/eduapexia-hub/apexia/actions/runs/48986272018). Source progress: atomic single-record active/previous release pointer with read-back; persisted resource body revalidation before marker commit; bounded quota-aware LRU eviction restricted to verified Apexia-owned resources; unknown quota fails closed. Suites: offline-cache 21/21, worker safety 7/7, B2G-8.4 network 28/28, AdminEditors 16/16, B2G-8.5 10/10; TypeScript/build/routes/artifact assertions passed.
+
+**B2G-8.3 remains OPEN / NOT SEALED.** Build output is UNSIGNED_NETWORK_ONLY (1,327 eligible resources / 81,678,878 decoded bytes). Per-resource commits remain separate; this is not a release-wide all-resource transaction. Production signing/key custody, real supported-device/browser Cache Storage quota/eviction/rollback tests, manual offline/update/multi-tab behavior and production cache activation/deployment remain NOT RUN / blocked. No production signing key/secret, deployment or Cache Storage activation occurred. See Session 484 report on PR #29.
+
+
+| Package | Current recorded position | R10 treatment |
+|---|---|---|
+| B2G-5 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — OFFLINE ONLY (D-B2G-019) | Reuse accepted offline contracts and tests. Preserve no live transport, durable DB atomicity/recovery, authenticated durable review/publication and account-headroom qualifications. |
+| B2G-6 | Documentary strategy accepted/approved with qualifications; separate from M6 | Keep the walled-host/corroboration strategy separate from M6. No recurring runtime, host admission, worker/cron or production implementation is inferred. |
+| B2G-7.0 | Qualified owner-directed scope exit (D-B2G-022); denominator not certified | Do not reopen routine scope decisions; source/cycle denominator remains partial. |
+| B2G-7.1 | Owner-accepted qualified seal | Reuse normalized source register/custody. Keep the seven no-overlay candidates and partial/blocked outcomes visible. |
+| B2G-7.2 | Owner-accepted qualified seal | Documentary/source extraction qualifications remain. Do not imply complete official syllabus coverage. |
+| B2G-7.3 | Owner-approved qualified reconciliation; isolated regression 74/74 on the 9.4 tested candidate | Preserve 27 cycles/27 edges/2 aliases, legacy parity and held/evidence-open relations. 7.4–7.7 are still required for full B2G-7 handoff. |
+| B2G-7.4 | NOT COMPLETE | Coverage denominator and gap matrix across exam × cycle × stage × paper × topic required. |
+| B2G-7.5 | NOT COMPLETE | Versioned evidence-linked learning-engine crosswalk and consumer compatibility required. |
+| B2G-7.6 | NOT COMPLETE | Adversarial validation and sole-owner disposition with synthetic/real evidence clearly separated. |
+| B2G-7.7 | NOT COMPLETE | Consolidated package, evidence index, consumer migration and residual register required. |
+| B2G-8.3 | OPEN / NOT SEALED | D-B2G-033 authorizes a bounded implementation candidate only. Trust/manifest authenticity, integrity, atomic admission/update, quota/eviction/retry, rollback/read-back and supported-device verification remain release gates. Current worker/cache behavior must not be called production offline-cache delivery. |
+| B2G-8.4 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-028) | Reuse accepted poor-network/update/error UX evidence; retain device/localization/manual qualifications. |
+| B2G-8.5 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-029) | Reuse installability/source regression; physical Android/browser, assistive technology, zoom/reflow and rendered contrast checks remain NOT RUN where no evidence exists. |
+| B2G-8.6 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-030) | Reuse 62/62 explicit tests and static audit; fresh browser/CWV/device/offline/manual tests remain NOT RUN. Does not close B2G-8 while 8.3 is open. |
+| B2G-9.0 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-031) | Reuse Jobs surface inventory; per-path artifacts and manual runtime remain qualified. |
+| B2G-9.1 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-034) | Preserve 27 cycle/role edges, legacy parity and held/contradicted/evidence-open relations; do not reopen without a specific trigger. |
+| B2G-9.2 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS (D-B2G-035) | Narrow truthfulness scope; only concrete defect triggers reopening. |
+| B2G-9.3 | OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY (D-B2G-036) | Manual/deployed/privacy/security qualifications remain open; do not describe as production readiness. |
+| B2G-9.4 | COMPLETED on exact source `0e2e94e…`, Actions 48974218163, 6/6 | Historical exact-candidate pass; current source descendant needs current complete final-candidate CI. |
+| B2G-9.5 | OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS (D-B2G-038) | Sole-owner review, not independent peer review. |
+| B2G-9.6 | TECHNICAL COMPLETE WITH QUALIFICATIONS | See `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`; not M5 acceptance. |
+
+## 5. Global M5 G-01…G-13 crosswalk
+
+The authoritative legacy gate definitions and historic dispositions are transcribed from `docs/project-control/ACCEPTANCE_GATES.md` (23-Nov M5 gate table, with later owner decisions applied). They remain separate from B0–B8, R0–R11 and additive B2G-5…9.
+
+| Gate | Required evidence | Current evidence-backed disposition | R10 treatment |
+|---|---|---|---|
+| G-01 Scope and authority population | Approved in-scope source universe; 268/145/62 reconciliation; exclusions and denominator | **PARTIAL / FAIL FOR COMPLETENESS CLAIM.** B1 evidence phase is sealed with qualifications, but source-universe discovery is incomplete. PC-B-001 and PC-B-005 remain open; 26 IGOD results unenumerated; dynamic Panchayat lower tiers and full PSU census not established; 268/145/62 reconciliation is separate B2/CF-M5-07 work. | Preserve B1's qualified seal, but do not pass global G-01 or claim exhaustive source coverage. |
+| G-02 Canonical source identity | Authority ↔ host ↔ source route crosswalk with aliases, shared-host and conflicts | **FAIL / OPEN.** Historic 214 parser recovery is qualified only; current 214/145/62 identity, alias and route crosswalk is incomplete. 13 family + 2 listing decisions, 19 parser/family differences, 7 public-label differences and M5-FA-023 remain. | Keep B2 and CF-M5-07 open. Distinguish the four separate denominators; no identity/family inference. |
+| G-03 Official recruitment-source coverage | Evidence-backed route/disposition for all in-scope bodies and source families | **FAIL.** 62 assignments reconstructed; source/reader evidence partial; 83 historical non-parseable hosts still need disposition. | Finish host/site/route dispositions and source-denominator crosswalk. |
+| G-04 Reader family correctness | Each applicable route has correct evidence-backed family/profile or explicit non-reader state | **PARTIAL.** Four WordPress profiles were verified at the recorded checkpoint; five custom dispositions existed but no end-to-end custom reader was established; two NIC rows uninspected; S3WaaS issues remain. | Reconcile every assignment to verified reader family or explicit non-reader/blocked state; pin captures and hashes. |
+| G-05 Pagination and archive completeness | First/later pages, stop conditions, duplicates, errors and declared-total reconciliation | **PARTIAL / FAIL FOR GLOBAL COMPLETENESS.** WBCSC ASP.NET pagination remains incomplete; Bankura 42-page discrepancy and Alipurduar conflict remain; all-family pagination coverage absent. | Retain per-host pagination stop evidence and incomplete/blocked states; do not infer archive completeness. |
+| G-06 Classification accuracy | Frozen independently labelled real notice sample; per-class precision/recall and false positive/negative outcomes | **FAIL.** No representative labelled real-notice dataset; real-world classifier accuracy unknown. | Keep B7 open until a genuine adjudicated sample and metrics are produced. Synthetic fixtures are not ground truth. |
+| G-07 Exam/recruitment-route inventory | Distinct exam/post/route/cycle records with official source and verified fields | **FAIL (legacy gate snapshot).** The cited gate snapshot recorded 35 exam rows with `source_url=null` and no completeness proof. Later B2G-9.1 added 27 cycle/27 role edges, but this does not prove the full original G-07 denominator. | Reconcile latest B4/R4 and B2G-9.1 cycle contract to original G-07; keep the older 35-row snapshot distinct from current exact-cycle evidence. |
+| G-08 Official syllabus coverage | Official sources mapped by stage/paper/subject/topic, with gaps explicit | **FAIL (legacy gate snapshot).** Topics were missing from the corpus for all 35 rows in the cited gate snapshot; 17 PASS / 18 PARTIAL stage-subject checks did not establish the full official syllabus denominator. | Reconcile current B5/R5 and B2G-7.2/7.3 evidence. Keep 7.4 coverage matrix and 7.5 handoff open. |
+| G-09 Stage 1 / Stage 2 persistence | Owner-approved contract, actual deployed schema/migrations, permissions and non-production proof | **PASS — VALIDATION SCOPE ONLY** in the legacy gate table. Sessions 41–43 and Actions run #65 attempt 2 reportedly verified Auth-issued student/owner JWT RLS behaviour, Stage 1/Stage 2 service-role REST write/read-back, idempotency/immutability and fixture cleanup on the validation project. This is not production schema or migration proof. | Preserve the bounded validation pass. R8 remains IN PROGRESS / production compatibility blocked because production deployed schema/migration state and authoritative final Stage 1/Stage 2 storage contract remain unverified. |
+| G-10 Integration and regression | Full suite and relevant M4 checks on exact final-candidate SHA; error/boundary tests | **PASS — B2F CANDIDATE REGRESSION / BUILD SCOPE ONLY** on historical exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`, Actions run #65 attempt 2, all five jobs. It is not the current PR #32 final candidate. Current PR #32 descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` passed 5/6; its API probe blocked before HTTP because variables were missing. | Keep the historic bounded pass, but require exact final-candidate R9 validation. Do not conflate the older SHA or new 5/6 run with current final acceptance. |
+| G-11 Operations and continuity | Owner-approved encrypted production backup scope, independent retention, PG17 restore, integrity verification and rollback/recovery | **DEFERRED / OPEN / NOT SEALED** under D-B2F-G11-014 (1 Dec 2026). Earlier technical status was PARTIAL / OPEN / BLOCKED: no export, no encrypted backup, no isolated production restore or rollback; cost headroom, encryption/key custody and transfer path remained unproven. | Respect owner deferral. Preserve the full manifest, encryption/key custody, transfer, isolated PG17 restore, integrity and rollback criteria. No gate passed or waived. |
+| G-12 Risk disclosure and independence | All gates reported with evidence; unresolved risks/deferred work visible; senior independent review | **PARTIAL.** Risk-review/session disclosures exist, but the legacy table said final independent B2F gate reconciliation and acceptance report remained outstanding. D-B2G-037 subsequently establishes owner-only milestone review; do not label owner review independent or add a second reviewer. | Keep full risk disclosure and final cross-package owner disposition in R10. State that owner-only policy changes review authority and does not create independent certification. |
+| G-13 Owner acceptance | Explicit owner decision on M5 criteria/exceptions and separate M5 acceptance record | **NOT ACCEPTED.** The legacy table says original O1–O7 wording and verbatim owner decisions were not fully recovered; no replacement criteria were invented. Sessions 482–483 accepted B2G-9.5 and recorded 9.6, but not M5. | Recover original O1–O7 / owner decisions, reconcile all R10 rows and obtain a distinct explicit owner M5 acceptance. |
+
+**Important:** Later B2G work adds evidence to legacy gates but does not silently rewrite the legacy gate's denominator or original requirement. G-09/G-10 PASS statements above are bounded to their cited validation/candidate scope. G-13 remains NOT ACCEPTED until M5 itself is explicitly accepted.
+
+## 6. Legacy M5 A–P baseline crosswalk
+
+**Authoritative definition source:** `docs/m5/M5_BASELINE.md`, sections A–P. The baseline labels each item [BLUEPRINT], [ENG] or [OPEN]. This A–P crosswalk is distinct from the G-01…G-13 gate table.
+
+| Letter | Original meaning | Current evidence / disposition | R10 action |
+|---|---|---|---|
+| A | M5 objective: readers for West Bengal government recruitment sites, supplying real, sourced notices to Jobs. | Reader/discovery/classification code and captures exist, but source/family/host coverage remains partial. | PARTIAL. Map each in-scope site, reader, data outcome and source evidence. |
+| B | Authoritative scope: S3WaaS 25, WordPress 7, custom HTML/ASP 28, NIC 2; discovery; extraction; verbatim-first two-stage publish; six kinds; archive reader for server-unreachable hosts. Older Worker/Cron/15-minute v1 scope is superseded. | 62 host assignments reconstructed; CF-M5-07 has 13 family + 2 listing disputes; 4/7 WP HTML profiles verified; custom and NIC coverage incomplete; Stage 1/2 persistence and archive reader incomplete. | PARTIAL. Reconcile family counts and host assignments; keep superseded v1 runtime out of M5. |
+| C | Functional F1–F7: all 62 parseable-host readers; listing/page discovery; title/description/dates/attachment/source extraction; Stage 1 before Stage 2; six kinds; archive reader; explicit EMPTY/UNRECOGNISED/unreachable states. | Reader and discovery code exists; 287 M5 Python tests passed on the prior exact candidate. Full real-family/host coverage is not proved; DB-backed Stage 1/2 absent; archive work open. | PARTIAL. Map each F requirement to code, fixture, denominator and current status. Do not equate unit tests with coverage. |
+| D | Candidate journeys: publisher title/dates and official link; meaningful kind; unreadable-site copy must not claim “no notices”. | Truthfulness source/CI reviewed; manual route/device testing remains unverified. | PARTIAL. Map each journey state/copy to M2/M4 consumers and preserve NOT RUN manual checks. |
+| E | Data contract: Stage 1 notice fields, lifecycle states and host route states; source corpus/readiness inputs. | SQL has notifications_posts, sources and feed_items; no job_notices DDL found; deployed schema and approved persistence contract unverified. | OPEN / WP-M5.6 BLOCKED. Do not invent a table or repurpose feed_items.raw. |
+| F | Architecture: Next.js static export, Node Jobs generation, Python standard-library readers emitting JSON; no third-party parser. No schedule/Worker/Cron/paid service in M5. | Reader architecture and offline tests exist; provider/host availability and data persistence remain separate dependencies. | PARTIAL. Preserve Python/Node boundary and $0/no-runtime limit. |
+| G | Provenance: verbatim title/description/date strings; strict dates with raw fallback; listing/source and attachment URL; news is reported, never official. | Parser tests exercise verbatim and raw-date handling; real family fixtures and source denominators are thin. | PARTIAL. Require hash-pinned real fixtures per family; never infer unsupported values. |
+| H | UX: M5 adds no screen; use existing M2/M4 card; no colour-only status, invented count or broken-looking empty state. | Existing M2/M4 components and automated contracts passed; no new M5 screen. Real-device rendering remains unverified. | SOURCE/AUTOMATED EVIDENCE; MANUAL OPEN. Avoid new M5 UI scope. |
+| I | Accessibility: no new M5 interface; M8 holds formal accessibility certification. | B2G-2 automated contracts passed; physical Android/browser, keyboard, screen reader, contrast, zoom/reflow and no-JS checks remain NOT RUN where no evidence exists. | AUTOMATED PARTIAL; MANUAL NOT RUN. Do not claim accessibility certification. |
+| J | Performance: [OPEN] in blueprint; linear parsing/short tests are [ENG] proposals. Cadence and quotas belong to M6. | B2G-8.6 has qualified performance/integrity regression; no owner-approved M5 reader SLA or cadence found. | OPEN. Do not invent an M5 performance budget; keep cadence in later runtime work. |
+| K | Offline/local data: offline-first applies to the reading interface, not the readers; readers run outside browser and write to data store. | Offline/UI work has 8.4–8.6 qualified seals; B2G-8.3 remains OPEN; persistent M5 Stage 1/2 storage remains unverified. | PARTIAL. Keep offline UI, reader ingestion and database persistence distinct. |
+| L | Security/privacy: no personal data, no login, no government-ID/card account; no credentials in repo; readers request public pages only. | Reader boundary is public-source/offline. Supabase credentials were rotated/deleted; PR #34 replaces tracked .env values; Jobs API and complete least privilege/data-rights remain open. | PARTIAL. Keep public-only capture, credential hygiene and API/data-rights gates explicit. |
+| M | WP-M5.1–M5.8 sequence: initial reader; discovery; WordPress; custom HTML/ASP; NIC; two-stage persistence; archive reader; final acceptance. | WP-M5.1 historical DONE; M5 Python 287 tests; WP-M5.2 partial discrepancies; WP-M5.3 4/7 WP profiles; WP-M5.4 partial; WP-M5.5 NIC uninspected; WP-M5.6 blocked; WP-M5.7 and WP-M5.8 incomplete. | IN PROGRESS. Reconcile current work register over stale original Next/Planned labels. |
+| N | Testing: hash-pinned fixtures; independently sourced expected values; break-it tests; offline/no-network test execution; dated live probes; reconciled counts. | M5 Python 287/287 and B2G-7.3 74/74 passed on prior candidate; latest changed candidate 5/6 (API job stopped before HTTP due missing vars). Host-family denominator remains partial. | PARTIAL. Join each test to fixture hash, host, date, SHA and denominator. |
+| O | O1–O7 acceptance tests: family ITEMS/EMPTY/UNRECOGNISED fixtures; verbatim data/source URL; explainable classifier/unclassified; explicit states for 62 + 83 hosts; Stage 1 before Stage 2; archive coverage/decision; all tests pass on final SHA with NOT RUN recorded. | Baseline marks O1–O7 **[ENG] proposed, pending owner confirmation**; CF-M5-13 says owner confirmation not located. Session 482 approved 9.5 progression, not M5 exit criteria or M5 acceptance. Evidence is partial across the seven tests. | PROPOSED / NOT CONFIRMED. Keep CF-M5-13 open; obtain a precise owner decision if O1–O7 are to become formal M5 exit tests. Do not mark passed or waived. |
+| P | Exclusions: scheduling/cadence/state machine/dedupe/parent links/correction propagation to M6; monitoring/egress/route fallback/incident log to M7; voice/accessibility certification/CI budgets/launch/analytics to M8; specified deferred/future work; superseded v1 runtime; no paid service or extra M4 feature. | Zero-cost and no Worker/Cron/paid-service boundary preserved; M6 closed; CF-11/12/13 remain separately dispositioned. | EXCLUSIONS PRESERVED. Do not import these items into M5 without an explicit owner scope change. |
+
+### O1–O7 approval and completion remain separate
+
+The baseline explicitly labels O1–O7 as engineering proposals pending owner confirmation. Session 482 accepted the 9.5 review with qualifications and authorised progression; it did not expressly approve O1–O7 as formal M5 exit tests and did not accept M5. CF-M5-13 therefore remains open. Even after criteria are confirmed, each evidence requirement must still pass or be explicitly owner-dispositioned.
+
+## 7. Specific carry-forward / blocker register
+
+| ID / area | Current position | R10 action |
+|---|---|---|
+| CF-M5-07 | 13 family + 2 listing disputes; source family disagreement remains | Resolve with exact one-row-per-host evidence table before claiming family reader assignment complete. |
+| CF-M5-08 | Alipurduar item-bearing layout not verified in cited capture | Keep host-specific claim bounded; obtain real listing or retain EMPTY-only/unknown disposition. |
+| CF-M5-10 | Non-parseable host buckets include NO-ANSWER-HERE / LIST-NOT-FOUND / NEEDS-BROWSER | Preserve explicit disposition for each host; scope NEEDS-BROWSER separately. |
+| CF-M5-11 | Real listing fixture coverage across each family incomplete | Require at least one hash-pinned real listing per applicable family; synthetic fixtures are separate. |
+| CF-M5-12 | Classifier sample too small / real labelled ground truth incomplete | Keep B7 open until representative labelled corpus and metrics exist. |
+| CF-M5-13 | O1–O7 are engineering proposals in baseline / carry-forward; owner confirmation is not located | Do not describe these proposed exit tests as owner-approved unless the later owner decision is found. |
+| CF-M5-15 | Stage 1/Stage 2 persistence table and deployed schema state unavailable | Keep WP-M5.6 blocked; no table/RPC/migration changes without baseline and explicit approval. |
+| F9.3-010 | Hard blocker for production DDL/SQL/migration/ACL/RPC | Requires authoritative read-only production schema-only baseline and provenance before any production DB change. |
+| Jobs API / F9.3-007/011 | Prior row-free HTTP 200 reachability and 401 negative control were proven at an earlier exact candidate; hostile path, external consumers, API contract, ACL/default privileges remain open | Current candidate probe is **BLOCKED before any request** pending fresh GitHub Variables. Restore a valid modern publishable key only through secure account settings; then re-run. Do not use an old committed key. |
+| Supabase browser configuration | PR #32 now requires env URL and modern `sb_publishable_` key; stale source fallback removed; login reports actual configuration. Latest CI API job exited before sending requests because repository Variables are absent. | Owner creates current key in Supabase and adds URL/key as GitHub Actions Variables and Cloudflare Pages environment values. Never add secret/server key to browser variables. |
+| Mail | Brevo / owner 275 per day / gold-yellow template confirmed in source; production mail v4 and push v3 unchanged | Actual provider delivery, Outlook rendering, replacement function secrets and retry/concurrency behaviour remain unverified. Keep $0, no paid upgrade, no cap increase. |
+| Accessibility / device | Automated source contracts are not physical/manual validation | Android/browser, keyboard, screen reader, contrast, zoom/reflow and no-JS remain NOT RUN / UNVERIFIED unless evidenced. |
+| Data rights / retention | Source-level corrections and draft SOPs exist; full operational workflow and provider/backup copy deletion not evidenced | Preserve NOT RUN / UNVERIFIED until identity, case, handler, escalation, request fulfilment and propagation are tested/documented. |
+| B2G-8.3 | OPEN / NOT SEALED | Keep trust, integrity, quota, atomic update/rollback, read-back and supported-device gates visible. |
+| B2-F G-11 | DEFERRED / OPEN / NOT SEALED | Explicit owner disposition needed; no criteria waived. |
+
+## 8. Current exact-candidate validation ledger
+
+| Candidate / run | Result | Meaning |
+|---|---|---|
+| `0e2e94ed49c92b41ae6fcd3894a05116edacc236` / Actions 48974218163 | 6/6 PASS | Completed B2G-9.4 exact-candidate regression only. |
+| `8722e9f050851005c2b1db7ea7c75d58338e0393` / Actions 48984222318 | 5/6 PASS; anonymous API job fails closed | Mail lifecycle, web build/regression, M5 Python, B2G-7.3 and synthetic PostgreSQL 17 pass. API job logged missing repository Variables and exited before any request. Full current-candidate 6/6 not claimed. |
+| `8722e9f050851005c2b1db7ea7c75d58338e0393` / Actions 48984222267 | PASS | B2G-7.3 isolated network-disabled synthetic adapter suite. |
+| `8722e9f050851005c2b1db7ea7c75d58338e0393` / Actions 48984222236 | BLOCKED before HTTP | Same fail-closed API configuration issue; log states no request sent. |
+
+## 9. R10 completion rules and next actions
+
+1. Join each recovered A–P baseline definition to its exact artifact, denominator, decision, SHA/date, validation and residual. `docs/m5/M5_BASELINE.md` is the current definition source. O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13; G-01…G-13 are transcribed from the acceptance-gates table.
+2. Join every B0–B8 and R0–R9 work-register item to its controlling decision, report, artifact, denominator, exact tested SHA and residual.
+3. Resolve contradictions using the latest explicit owner decision; preserve historic status as history, not current fact.
+4. Reuse frozen baselines; reopen only for source/denominator/contract changes, failed invariants, changed security boundaries, stale evidence or a specific missing exit criterion.
+5. Distinguish technical pass from owner acceptance, manual pass, deployed verification and release readiness.
+6. Run current-candidate API probe only after modern public publishable configuration has been securely provisioned. Do not send secrets through chat.
+7. Create one final matrix with all criteria and explicit owner qualifications/deferrals, then run the applicable exact final-candidate R9 suite.
+8. Present M5 for explicit owner acceptance at the exact final SHA. M6 remains separate and requires a fresh scope/cost/safety kickoff approval.
+
+## 10. Not authorised by R10
+
+No production schema/SQL/ACL/RPC/Auth/data write, Edge Function deployment, Cron/scheduling/cache activation, email or push send, provider call, deletion/retention mutation, secret change, paid resource, PR merge/close, branch rewrite, default-branch update, M5 acceptance or M6 kickoff is authorised by this working matrix.
+
+
+## 11. Session 485 evidence-join and live cross-branch delta — 12 December 2026
+
+### 11.1 A–P first-pass evidence joins
+
+The new companion ledger, docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md, maps all sixteen A–P baseline categories to exact repository artifacts, Git blob SHAs, available validation and still-open residuals. This closes the *traceability gap* for A–P at first-pass level; it does not mark A–P criteria as passed or accepted.
+
+The current assignment denominator is preserved exactly: P4 readiness has 145 checked hosts (62 LIST-PARSEABLE; 46 NO-ANSWER-HERE; 21 LIST-NOT-FOUND; 16 NEEDS-BROWSER). The 62-row assignment CSV contains four VERIFIED_HTML_PROFILE rows but all four remain PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN; 58/62 rows remain RECONSTRUCTED_PROFILE_OPEN. Fifty rows are NOT_ASSESSED. Three WP dispositions are explicit non-reader/blocked states; five custom candidates also remain mixed (content mismatch, partial pagination, historical-only, cross-origin robots block, robots timeout). These are not 62 completed readers.
+
+### 11.2 B2G-8.3 live PR #29 refresh — supersedes the older R10 pointer only
+
+PR #29 remains OPEN / DRAFT / UNMERGED. Its live head is now dce3809140a7c990ffa41402282fbc29d9b529a1, not the older e098ad2… candidate cited in earlier R10 rows. GitHub Actions 48986698214 completed SUCCESS on exact PR head dce3809140a7c990ffa41402282fbc29d9b529a1. The job passed offline-cache/service-worker integration, inherited worker safety, TypeScript, production static build, route/bank/bundle/artifact checks and inherited B2G-8.4/8.5 regressions. The Session 484 report records 21/21 integration and 7/7 worker-safety tests; source changes include one read-back-verified release-state pointer, persisted-body/marker read-back, and bounded owned-cache LRU eviction/retry.
+
+The result does not seal 8.3. The build remains UNSIGNED_NETWORK_ONLY (1,327 eligible resources / 81,678,878 decoded bytes); no owner-controlled production signing key, supported-device/browser quota or rollback test, release-wide all-resource transaction, production cache activation or deployment exists. Snapshot consistency remains NOT_PROVEN_NON_ATOMIC. Do not reopen the 8.4–8.6 qualified seals.
+
+### 11.3 PR #32 current candidate and acceptance truth
+
+PR #32 bootstrap documentation head for Session 485 was afc22b9178674cff190d099964c5794a5bee8a0e; grouped evidence/control update commit is `b011e1e25023c298186f6f8f916e7f09e9499c27`. Re-fetch live branch metadata before any next write. Compare from the tested application candidate 8722e9f050851005c2b1db7ea7c75d58338e0393 shows only control-document changes; therefore its source test evidence remains associated with 8722e9f, not a new execution at afc22b9. Actions 48984222318 passed five jobs, including 287/287 M5 Python tests and the web/build, mail, B2G-7.3 and synthetic PostgreSQL jobs. The anonymous API configuration gate failed closed before HTTP because the required repository Variables were absent; no HTTP request was sent. Do not report six-of-six or a live API/security result.
+
+B2G-9.5 remains owner-accepted with explicit qualifications (D-B2G-038); B2G-9.6 remains technical complete with qualifications. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+## 12. Session 486 — R0–R9, B0–B8, B2G and G-gate row-level joins (12 December 2026)
+
+The companion ledger docs/project-control/M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md provides first-pass joins for every remaining top-level R10 row: R0–R9 (10/10), B0–B8 (9/9), B2G-5…9 (5/5 parent packages with substage dispositions), and G-01…G-13 (13/13). Combined with Session485's A–P ledger (16/16), all 53 listed top-level rows now have traceability pointers to controlling artifacts, blob SHAs, existing validation and residuals.
+
+**No acceptance status changes.** B2/B3/B4/B5/B6/B7/B8 and relevant R/G gates retain their OPEN/PARTIAL/FAIL/BLOCKED/DEFERRED statuses. B2G-8.3 remains OPEN / NOT SEALED; B2G-7.4–7.7 remain incomplete; G-11 remains DEFERRED / OPEN / NOT SEALED. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13. G-09 is validation-scope only; G-10's 6/6 result is bound to its historical exact SHA; current changed candidate 8722e9f… remains 5/6 because the API job failed closed before HTTP.
+
+The matrix is now working revision 0.4. This is traceability only. R10 remains IN PROGRESS; M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+
+---
+
+## Session 487 addendum — O1–O7 proposed-criteria evidence detail (12 December 2026)
+
+See **M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md** for the full per-criterion artifact/test/blob-SHA map and exact residuals.
+
+| Proposed criterion | Session 487 evidence disposition | Residual preserved |
+|---|---|---|
+| O1 — real ITEMS/EMPTY/UNRECOGNISED per reader family | **PARTIAL.** Real S3WaaS Bankura ITEMS and Alipurduar/Bankura-page-2 EMPTY; source-bound WordPress ITEMS profiles; generic WP EMPTY/UNRECOGNISED fixtures are synthetic. | No real EMPTY coverage for every adopted family; custom WBCSC remains PARTIAL due pager; NIC uninspected; identity/family crosswalk unresolved. |
+| O2 — verbatim title/description/dates and source URL | **PARTIAL.** Real Bankura and selected WordPress capture tests verify raw fields and source links; generic contract tests are synthetic. | 50/62 assignment rows NOT_ASSESSED; not all in-scope notices covered. |
+| O3 — explainable six-kind rules and unclassified fallback | **IMPLEMENTATION / TEST-CONTRACT EVIDENCE PRESENT.** Rule text and unclassified fallback are in contract.py; 15 hand-labelled real P4 titles plus synthetic false-positive tests; M5 Python 287/287 at exact SHA 8722e9f…. | No representative adjudicated real corpus/per-class metrics; CF-M5-12 and B7/R7/G-06 remain open. |
+| O4 — explicit host states for 62 + 83 | **BOUNDED SOURCE META-CHECK.** 145 P4 rows have state categories; 62 M5 assignment rows have explicit source/decision dispositions. | 50 assignment rows NOT_ASSESSED; historical denominators and assignments remain separate; no family/reader completion inferred. |
+| O5 — Stage 1 before Stage 2 | **PARTIAL.** Source writes all Stage 1 rows before Stage 2, with fake/in-memory read-back/idempotency tests. | Test explicitly demonstrates a partial-write window; no real DB/schema validation; CF-M5-15/WP-M5.6/R8 remain blocked. |
+| O6 — archive reader and browser-only decision | **OPEN / NOT IMPLEMENTED.** Archive-only source dispositions exist. | No archive-reader module/test under M5 reader source/tests; 16 NEEDS-BROWSER and 46 NO-ANSWER-HERE states not resolved into an approved browser/archive plan. |
+| O7 — all M5 tests on final commit | **OPEN / NOT MET.** Latest changed candidate 8722e9f… Actions 48984222318 is 5/6; M5 Python 287/287. | Jobs API job failed closed before HTTP due absent safe public Variables. Historical 9.4 6/6 is tied to older SHA 0e2e94e… and cannot be reused as current final pass. |
+
+**Authority boundary:** O1–O7 remain [ENG] proposals. Session487 adds evidence only; it does not adopt/amend them or convert them to acceptance tests. CF-M5-13 requires an explicit owner decision. M5 remains NOT ACCEPTED.

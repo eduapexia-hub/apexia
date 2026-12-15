@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { saveProfile, type Profile } from "@/lib/student";
-import { getSupabase } from "@/lib/supabase";
+import { getSupabase, supabaseConfigured } from "@/lib/supabase";
 import { exams } from "@/lib/exams";
 
 export default function LoginPage() {
@@ -13,7 +13,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState(""); const [msg, setMsg] = useState("");
   const [emailBusy, setEmailBusy] = useState(false);
   const emailSubmitting = useRef(false);
-  const supabaseReady = true; // Supabase project is live; publishable key ships in the client bundle by design (RLS secures data)
+  const supabaseReady = supabaseConfigured();
 
   const start = () => {
     if (!form.name.trim()) { setMsg("Please write your name — we will greet you by it every day 😊"); return; }
@@ -87,7 +87,7 @@ export default function LoginPage() {
               ["🎯", "Local revision suggestions", "Dashboard suggestions use locally saved test results when available; they are not a synced personal plan."],
               ["🔖", "Continue learning on this browser", "Some lesson progress is stored locally and may not follow you to another device."],
               ["📥", "Study resources", "Browse available study materials. A personal cross-device PDF library is not currently implemented."],
-              ["⚡", "Exam-alert preferences", "Email and push alert delivery is not active. Sign-in does not guarantee early alerts or exam updates."],
+              ["⚡", "Exam-alert preferences", "Apexia has scheduled email and push processing, but delivery to an individual account or browser is not verified or guaranteed. Do not rely on alerts for deadlines or exam updates."],
               ["🎓", "Made for WB Aspirants", "Every West Bengal Govt job — one golden home, in EN · বাংলা · हिन्दी."],
             ].map(([icon, title, desc]) => (
               <div key={title} className="flex gap-2.5 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-3">

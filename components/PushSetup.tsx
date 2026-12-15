@@ -174,7 +174,7 @@ export default function PushSetup() {
       {manageOpen && (
         <div className="fixed bottom-4 left-4 z-[9998] max-w-[320px] rounded-2xl border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-xl" role="dialog" aria-label="Manage browser exam-alert registration">
           <p className="font-black text-[var(--color-cocoa)]">Browser alert registration</p>
-          <p className="mt-1 text-sm">{manageAvailable ? "This browser has a registered push subscription. Exam-alert delivery is currently disabled. You can remove this browser's subscription at any time." : "This browser’s previous push subscription was removed. Exam-alert delivery is currently disabled; you can register this browser again if you wish."}</p>
+          <p className="mt-1 text-sm">{manageAvailable ? "This browser has a registered push subscription. Apexia has scheduled push processing, but delivery to this browser is not verified or guaranteed. Do not rely on alerts for deadlines. Use Remove browser to request server-side removal; if the service cannot confirm it, the browser subscription is kept so you can retry." : "This browser’s previous push subscription was removed. Scheduled processing may occur, but delivery to a new subscription is not verified or guaranteed. Do not rely on alerts for deadlines."}</p>
           {manageStatus && <p className="mt-3 text-sm font-semibold" role="status" aria-live="polite">{manageStatus}</p>}
           <div className="mt-3 flex gap-2">
             {manageAvailable ? (
@@ -189,11 +189,11 @@ export default function PushSetup() {
       {show && (
         <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts" aria-describedby="push-setup-status">
           {done ? (
-            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Browser push subscription registered. Alert delivery is currently disabled.</p>
+            <p className="font-black text-[var(--color-cocoa)]" role="status" aria-live="polite">🎉 Browser push subscription registered. Scheduled processing does not guarantee delivery to this browser; check official notices directly.</p>
           ) : (
             <>
               <p className="font-black text-[var(--color-cocoa)]">🔔 Register this browser for future exam alerts</p>
-              <p className="mt-1 text-[.85rem] font-medium">Apexia can register this browser for push notifications, but exam-alert delivery is currently disabled. Registering now will not send exam updates.</p>
+              <p className="mt-1 text-[.85rem] font-medium">Apexia can register this browser for push notifications. Scheduled push processing exists, but delivery to this browser is not verified or guaranteed. Registering stores the subscription; it does not itself send a notification. Do not rely on alerts for deadlines; check official notices directly.</p>
               {status && <p id="push-setup-status" className="mt-3 text-sm font-semibold" role="alert">{status}</p>}
               <div className="mt-3 flex gap-2">
                 <button type="button" onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Setting up…" : status ? "Retry setup" : "Register browser"}</button>

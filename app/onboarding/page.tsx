@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Choose Your Target Exams — Apexia",
-  description: "Tell Apexia which West Bengal government exams you are preparing for. Your dashboard, deadlines and alerts personalise around your dream exams.",
+  description: "Tell Apexia which West Bengal government exams you are preparing for. Your dashboard and target-exam views personalise around your choices; alert delivery is not guaranteed.",
 };
 
 export default function OnboardingPage() {

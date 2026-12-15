@@ -175,27 +175,71 @@
       "host": "wbmsc.gov.in",
       "p4_family_label": "custom-asp-jsp",
       "family_adjudication": "OPEN_RECONSTRUCTED",
-      "source_disposition": "BLOCKED_ROBOTS_FETCH_TIMEOUT",
+      "source_disposition": "SOURCE_CAPTURED_REVIEW_PENDING",
       "profile_id": null,
       "profile_state": "NOT_ASSESSED",
       "listing_url": "https://wbmsc.gov.in/recruitment-notice.php",
-      "http_status": null,
-      "route_state": "SKIPPED_ROBOTS_POLICY",
-      "robots_http_status": null,
-      "robots_state": "FETCH_ERROR",
-      "robots_error_type": "URLError",
-      "robots_error_detail": "timed out",
-      "robots_decision": "ROBOTS_UNAVAILABLE",
-      "robots_capture_path": null,
-      "robots_capture_sha256": null,
-      "capture_path": null,
-      "capture_sha256": null,
-      "captured_at_utc": "2026-11-25T07:45:10.062995+00:00",
+      "http_status": 200,
+      "route_state": "FETCHED",
+      "robots_http_status": 404,
+      "robots_state": "HTTP_ERROR",
+      "robots_error_type": null,
+      "robots_error_detail": null,
+      "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES",
+      "robots_capture_path": "docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/robots.html",
+      "robots_capture_sha256": "9481fb71e4a1b696cfd9664a0603901949dd18d3634f808ce30f137668852d19",
+      "capture_path": "docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html",
+      "capture_sha256": "1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449",
+      "captured_at_utc": "2026-11-25T20:04:08.097220+00:00",
       "limitations": [
-        "The single robots.txt request timed out.",
-        "No robots response body or listing-route body was captured.",
-        "The recruitment route was correctly skipped under the fail-closed policy.",
-        "This is a transient capture failure, not evidence that the host has no recruitment listing."
+        "The source is P4-reconstructed; CF-M5-07 family/authority identity remains open.",
+        "This is a captured public GET route, not a verified or approved reader profile.",
+        "Pagination completeness has not been assessed; no parser validation or Stage 1 cards were performed/emitted.",
+        "The 68 attachment hrefs are metadata only; no PDF attachments were fetched or inspected.",
+        "Displayed dates are source-page metadata; the capture is dated 25-Nov-2026 and does not establish present vacancy status.",
+        "The earlier 07:45 robots timeout is retained in prior_attempts; the later 20:04 response is HTTP 404 and the manifest records ROBOTS_NOT_FOUND_NO_RULES."
+      ],
+      "prior_attempts": [
+        {
+          "run_id": 45570508473,
+          "captured_at_utc": "2026-11-25T07:45:10.062995+00:00",
+          "robots_state": "FETCH_ERROR",
+          "robots_error_type": "URLError",
+          "robots_error_detail": "timed out",
+          "route_state": "SKIPPED_ROBOTS_POLICY",
+          "source_manifest_path": "docs/m5/evidence/custom_host_captures/run-45570508473/manifest.json",
+          "disposition": "Earlier attempt failed closed; no listing route body was captured in that run."
+        }
+      ],
+      "route_id": "recruitment-notice-p4",
+      "source_observations": {
+        "page_title": "WBMSC RECRUITMENT",
+        "page_heading": "Recruitment Notices",
+        "page_authority_label": "West Bengal Medical Services Corporation Ltd; Wholly Owned By Govt. of West Bengal",
+        "visible_table_rows": 68,
+        "item_layout": "HTML table: serial number, description/link, recruitment number, date",
+        "parser_assessment": "NOT_ASSESSED",
+        "pagination_assessment": "NOT_ASSESSED",
+        "stage1_cards_emitted": 0,
+        "date_span_as_displayed": "2014-08-06 through 2026-03-13",
+        "attachment_links": "68 relative /recruitment/ PDF hrefs retained as source metadata; no attachment fetched"
+      },
+      "capture_history": [
+        {
+          "run_id": 45691273691,
+          "source_manifest_path": "docs/m5/evidence/custom_host_captures/run-45691273691/manifest.json",
+          "source_manifest_blob_sha1": "f786d176525986ff75bd06dda58df326ebfcf76c",
+          "source_route_capture_path": "docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html",
+          "source_route_capture_blob_sha1": "43b9ebd917821a26622f9b91b080d4496b16915b",
+          "source_route_capture_sha256": "1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449",
+          "robots_capture_path": "docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/robots.html",
+          "robots_capture_sha256": "9481fb71e4a1b696cfd9664a0603901949dd18d3634f808ce30f137668852d19",
+          "robots_http_status": 404,
+          "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES",
+          "route_http_status": 200,
+          "captured_at_utc": "2026-11-25T20:04:08.097220+00:00",
+          "disposition": "Later robots-first capture supersedes the earlier timeout as latest observed state; listing remains unassessed for reader use."
+        }
       ]
     }
   ],
@@ -216,5 +260,13 @@
     "assignment_id": "M5-FA-005",
     "branch_commit": "1824ce00c7e8da56cc15a6bb2240f8f6ebdb6bff",
     "result": "P4_ROUTE_CONTENT_SCOPE_MISMATCH_NO_READER"
+  },
+  "latest_capture_reconciliation": {
+    "run_id": 45691273691,
+    "source_manifest_path": "docs/m5/evidence/custom_host_captures/run-45691273691/manifest.json",
+    "source_manifest_blob_sha1": "f786d176525986ff75bd06dda58df326ebfcf76c",
+    "result": "robots HTTP 404 / ROBOTS_NOT_FOUND_NO_RULES, followed by same-origin listing route HTTP 200; reader profile remains NOT_ASSESSED.",
+    "reconciles_prior_timeout": true,
+    "no_parser_or_stage1_approval": true
   }
 }

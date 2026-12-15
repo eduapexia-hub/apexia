@@ -130,11 +130,11 @@ class Register(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     build_register.build()
 
-    def test_three_audited_custom_host_dispositions_are_nonpublishable(self):
+    def test_audited_custom_host_dispositions_remain_unverified_until_reader_approval(self):
         expected = {
             "M5-FA-033": ("HISTORICAL_RECRUITMENT_ARCHIVE_ONLY", "custom-html"),
             "M5-FA-034": ("BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT", "custom-asp-jsp"),
-            "M5-FA-051": ("BLOCKED_ROBOTS_FETCH_TIMEOUT", "custom-asp-jsp"),
+            "M5-FA-051": ("SOURCE_CAPTURED_REVIEW_PENDING", "custom-asp-jsp"),
         }
         for assignment_id, (state, p4_family) in expected.items():
             row = self.by_id[assignment_id]
@@ -142,9 +142,16 @@ class Register(unittest.TestCase):
             self.assertEqual(row["family_p4"], p4_family)
             self.assertEqual(row["family"], "custom")
             self.assertEqual(row["profile_id"], "UNRESOLVED")
-            self.assertEqual(row["listing_url"], "")
             self.assertEqual(row["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
             self.assertNotEqual(row["p4_listing_url_raw"], "")
+            if assignment_id == "M5-FA-051":
+                self.assertEqual(row["listing_url"], "https://wbmsc.gov.in/recruitment-notice.php")
+                self.assertEqual(row["pagination_observed"], "NOT_ASSESSED")
+                self.assertIn("PROFILE_NOT_ASSESSED", row["listing_url_status"])
+                self.assertIn("NO_STAGE1_CARDS", row["listing_url_status"])
+                self.assertEqual(row["evidence_kind"], "CAPTURED_PUBLIC_GET_HTML_PENDING_PROFILE_REVIEW")
+            else:
+                self.assertEqual(row["listing_url"], "")
 
         archive = self.by_id["M5-FA-033"]
         self.assertIn("HISTORICAL", archive["listing_url_status"])
@@ -164,11 +171,37 @@ class Register(unittest.TestCase):
                          redirect["capture_sha256"])
         self.assertIn("not a recruitment listing body", redirect["notes"])
 
-        timeout = self.by_id["M5-FA-051"]
-        self.assertEqual(timeout["capture_sha256"], "")
-        self.assertIn("TIMEOUT", timeout["listing_url_status"])
-        self.assertTrue((ROOT / timeout["evidence_path"]).is_file())
-        self.assertIn("no response body", timeout["notes"])
+        captured = self.by_id["M5-FA-051"]
+        capture_path = ROOT / captured["evidence_path"]
+        self.assertTrue(capture_path.is_file())
+        self.assertEqual(
+            hashlib.sha256(capture_path.read_bytes()).hexdigest(),
+            "1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449",
+        )
+        self.assertEqual(captured["capture_sha256"],
+                         "1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449")
+        self.assertIn("68 table rows", captured["notes"])
+        self.assertIn("68 relative PDF hrefs were not fetched", captured["notes"])
+        self.assertIn("no Stage 1 cards", captured["notes"])
+
+    def test_review_pending_capture_rejects_incomplete_or_cross_host_evidence(self):
+        base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))
+        mutations = (
+            ("pagination_observed", "OBSERVED_TERMINAL"),
+            ("listing_url_status", "CAPTURED_GET_200;ROBOTS_HTTP_404_NO_RULES;PROFILE_NOT_ASSESSED"),
+            ("listing_url", "https://example.org/recruitment-notice.php"),
+        )
+        for field, invalid_value in mutations:
+            altered = copy.deepcopy(base)
+            target = next(item for item in altered["host_dispositions"]
+                          if item["assignment_id"] == "M5-FA-051")
+            target["field_updates"][field] = invalid_value
+            with tempfile.TemporaryDirectory() as directory:
+                overlay_path = pathlib.Path(directory) / "overlay.json"
+                overlay_path.write_text(json.dumps(altered), encoding="utf-8")
+                with patch.object(build_register, "OVERLAY", str(overlay_path)):
+                    with self.assertRaises(SystemExit):
+                        build_register.build()
 
     def test_historical_archive_overlay_requires_hash_and_no_effective_route(self):
         base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))

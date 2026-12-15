@@ -1,8 +1,38 @@
+## Session 500 addendum — current Jobs API reachability evidence and M5 continuation (15 December 2026)
+
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression only under D-B2G-036; Session500 does not change or widen that seal. The owner screenshot showed the two public Supabase configuration names under Repository Secrets, and both probe workflows now use Repository Variables first with existing Repository Secrets as fallback. Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), SUCCESS 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) also passed. Nine anonymous Jobs routes/projections were reachable (HTTP 200), with a denied negative control (HTTP 401) and no relation rows read. This confirms reachability only; F9.3-007 and F9.3-011 security disposition remains open. F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations. No production change.
+
+The next overall M5 closure activity remains **R10 cross-package reconciliation and explicit owner acceptance**, after required remaining B2G/R0–R9 evidence. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. See Session500 report and updated CURRENT_STATE / ACCEPTANCE_GATES.
+
+---
+
+## Session 483 — R10 crosswalk v0.2 and Supabase config gate (12 December 2026)
+
+B2G-9.5 is owner-accepted with explicit qualifications (D-B2G-038); 9.6 product disposition is technically complete with qualifications. The next M5 closure activity is R10 cross-package reconciliation, not M6.
+
+Current R10 working matrix: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`, revision 0.2. It maps R0–R11, B0–B8, B2G-5…9, all G-01…G-13 definitions/statuses and carry-forward gates. A–P definitions are now transcribed from `docs/m5/M5_BASELINE.md`; row-level evidence joins remain incomplete. O1–O7 are [ENG] proposals pending owner confirmation. Matrix is not an M5 seal.
+
+Current PR #32 descendant `8722e9f050851005c2b1db7ea7c75d58338e0393` has Actions 48984222318 5/6 jobs PASS; API probe fails closed before HTTP because GitHub Variables are absent. Historical 9.4 6/6 PASS remains attached to exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`. New modern publishable key and secure runtime configuration are required after owner-reported key deletion. PR #34 public `.env.example` placeholder cleanup remains draft/unmerged.
+
+B2G-8.3 remains separately OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-010 blocks production DDL/SQL/migration/ACL/RPC; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session 481 — D-B2G-037 sole-owner review policy (12 December 2026)
+
+D-B2G-037 supersedes previous second-person/independent-review prerequisites for future project milestone/sub-milestone acceptance: the project owner is the sole reviewer and final acceptance authority. Do not request or add a second reviewer. Owner review must not be called independent peer review. This policy changes reviewer multiplicity only; all technical, evidentiary, manual, privacy/security and production-safety gates remain.
+
+Current M5 sequence: B2G-7 remaining gates → B2G-8.3 separately open → B2G-9.3 owner-qualified development seal → B2G-9.4 exact-SHA completed → B2G-9.5 owner-only technical review/disposition → B2G-9.6 product disposition → R1–R8 evidence reconciliation → R9 final integrated candidate → R10 explicit owner M5 acceptance → R11 separate M6 approval. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+Exact 9.4 tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs. 9.5 owner review packet: `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`. Owner review is pending, not passed.
+
+---
+
 # M5/M6 execution authority — Session 464
 
 The authoritative work breakdown and current execution order are now in `docs/project-control/M5_M6_MASTER_EXECUTION_PLAN.md`. This file remains the chronological roadmap/evidence archive; old snapshots and branch names below are historical, not live operating state. Do not add another unstructured status checkpoint instead of updating current state and the work register.
 
-**M5 remains NOT ACCEPTED.** Current close order: (1) B2G-7 remaining syllabus gates; (2) B2G-8.3 only (8.4–8.6 retain qualified owner seals); (3) B2G-9.3 bounded closure; (4) 9.4 exact-candidate regression; (5) 9.5 independent review; (6) 9.6 B2G disposition; (7) reconcile R1–R8 once against existing evidence; (8) R9 final integrated candidate; (9) R10 owner acceptance. R0 is continuous; R11 is the separate M6 proposal/start gate.
+**M5 remains NOT ACCEPTED.** Current close order: (1) B2G-7 remaining syllabus gates; (2) B2G-8.3 only (8.4–8.6 retain qualified owner seals); (3) B2G-9.3 owner-qualified development seal; (4) 9.4 exact-candidate regression (completed at Session 480); (5) 9.5 sole-owner review/disposition under D-B2G-037; (6) 9.6 B2G disposition; (7) reconcile R1–R8 once against existing evidence; (8) R9 final integrated candidate; (9) R10 explicit owner M5 acceptance. R0 is continuous; R11 is the separate M6 proposal/start gate.
 
 **B2G-9.3 scope reset:** use the F9.3-001…011 consolidated disposition in the execution plan. A new finding does not automatically extend 9.3. F9.3-009 is a confirmed retry-quota defect whose 9.3 blocking relevance depends on whether mail sending is in the frozen accepted surface; F9.3-010 is a production DDL safety prerequisite; F9.3-011 is a least-privilege concern pending bounded reachability analysis, not a proven remote exploit. No production mutation was performed.
 
@@ -91,7 +121,7 @@ Next: bounded remediation plan and owner-safe proposal for privacy-sensitive dat
 - B2G-9.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS under D-B2G-035. Scope is documented Sessions 440–441 truthfulness corrections and source-guard coverage. Full claim inventory, repo script runtime, exact-candidate TS/build/regression, browser/device/service runtime and privacy are not declared passed.
 - B2G-9.3 NEXT: privacy/security/responsive/accessibility review. Start with IPAPI city/region profile storage, admin PIN boundary, push subscription lifecycle/retention/deletion, disclosure/consent, purpose/minimization, third-party, retention and deletion.
 - B2G-9.4: exact-SHA regression/validation; include execution of npm run check:b2g92-truthfulness in safe full checkout and relevant TS/build/regressions. Carry full inventory scan; narrowly reopen 9.2 if a concrete defect appears.
-- B2G-9.5: independent review. B2G-9.6: final disposition/overall B2G-9 closeout. Do not skip gates.
+- B2G-9.5: owner-only technical review and finding disposition under D-B2G-037 (no second reviewer). B2G-9.6: final disposition/overall B2G-9 closeout. Do not skip gates.
 - Existing state preserved: B2G-9.1 owner-sealed qualified; B2G-8.3 separate/open; 8.4–8.6 sealed; B2-F G-11 deferred; M5 not accepted; M6 closed.
 
 ---

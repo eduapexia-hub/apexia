@@ -1,3 +1,209 @@
+## New report — 15 December 2026 (Session 500)
+
+| [Session 500 — GitHub Actions configuration and exact-head Jobs API probe](SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Corrects Variables/Secrets workflow wiring in both probe jobs and records exact-candidate integrated CI 6/6 plus row-free Jobs API reachability. F9.3-007/010/011 remain open; no production changes. |
+
+## New report — 15 December 2026 (Session 499)
+
+| [Session 499 — current Data API configuration and security reconciliation](SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Captures owner Data API settings and no-external-RPC confirmation, retests the exact current PR head, and records read-only PostgreSQL/Security Advisor findings for Jobs views/functions. No production changes; Actions Variables still do not reach the fresh job environment. |
+
+## New report — 15 December 2026 (Session 498)
+
+| [Session 498 — live-head configuration and relay integrity reconciliation](SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md) | Senior / `B2G9-3-LIVE-HEAD-CONFIG-RELAY-498` | Verifies live PR #32 head, exact integrated CI and Supabase metadata; corrects the distinction between owner-confirmed Jobs schema exposure and unresolved net/extensions settings; identifies a stale Library manual mirror (replacement remains outstanding) and refreshes project-control indexes. No production or credential changes. |
+
+## New report — 15 December 2026 (Session 497)
+
+| [Session 497 — PostgreSQL extension function-level EXECUTE matrix](SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md) | Senior / `B2G9-3-EXTENSION-FUNCTION-EXECUTE-MATRIX-497` | Completes a bounded 76-routine effective EXECUTE matrix and records role/schema owner boundaries; managed Data API exposure and external consumers remain unknown. See [full matrix](../POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md). |
+
+## New report — 15 December 2026 (Session 496)
+
+| [Session 496 — extension schema and execution-consumer cross-check](SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md) | Senior / `B2G9-3-EXTENSION-API-SCHEMA-MATRIX-496` | Maps extension schema USAGE, effective callers, scheduled pg_net consumers and unresolved managed Data API/external-client configuration. |
+
+---
+
+## New report — 15 December 2026 (Session 495)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 495 — Phase-15 extension execution-role cross-check](SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md) | Senior / `B2G9-3-EXTENSION-EXECUTION-PROVENANCE-495` | pg_stat_statements corroborates postgres insert statement families and supabase_read_only_user verification SELECT families for extensions.digest. Aggregated evidence only; exact per-file attribution and API allowlist remain open. No production change. |
+
+## New report — 15 December 2026 (Session 494)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 494 — PostgreSQL extension SQL caller inventory](SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md) | Senior / `B2G9-3-EXTENSION-SQL-CALLERS-494` | Maps four Phase‑15 SQL `extensions.digest` callsites and distinguishes pg_catalog gen_random_uuid from pgcrypto extension member. Script execution provenance and managed PostgREST exposure remain unknown; no production changes. |
+
+## New report — 15 December 2026 (Session 493)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 493 — PostgreSQL global function-default creator boundary](SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md) | Senior / `B2G9-3-FUNCTION-CREATOR-BOUNDARY-493` | Maps global postgres default-function impact into extensions and provider creator paths; adds passing synthetic PG17 extension/provider tests. CI 5/6 because anonymous API probe is blocked before HTTP. F9.3-011 open; no production mutation. |
+
+## New report — 15 December 2026 (Session 492)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 492 — F9.3-011 PostgreSQL 17 least-privilege/default-ACL forward and rollback contract](SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md) | Senior / `B2G9-3-PG17-ACL-DEFAULTS-CONTRACT-492` | Adds a synthetic PG17 transaction for the 25-table MAINTAIN set and future-object defaults; demonstrates global PUBLIC EXECUTE cross-schema effect and inverse. Exact candidate Actions 49562541296 5/6, API probe blocked before HTTP; no production changes. |
+
+## New report — 15 December 2026 (Sessions 490–491)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-15-491-senior-production-catalogue-and-least-privilege-reconciliation.md](SESSION-2026-12-15-491-senior-production-catalogue-and-least-privilege-reconciliation.md) | Senior / `B2G9-3-LIVE-CATALOGUE-491` | Reconfirms live PostgreSQL 17.11 relation, SELECT, MAINTAIN, default-ACL, view/function/trigger and Security Advisor state; records precise production-baseline limitation and object-level remediation/rollback gates. No production mutation. Includes Session490 WBMSC generator regression repair and exact-head 294-test CI evidence. |
+
+---
+
+## New report — 2026-12-12 (Session 489)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md](SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md) | Senior / `M5-R7-CLASSIFIER-CALIBRATION-489` | Adds a 71-row provisional manual title regression from six existing issuer captures/four reconstructed P4 labels; refines Result/Application precedence and conservative Unclassified cases. Fixed sample match 71/71 after correcting two prior-contract regressions. CF-M5-12/R7 remains PARTIAL / OPEN; no new retrieval or production change. |
+
+---
+
+## New report — 2026-12-12 (Session 488)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md](SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md) | Senior — M5 R8 production persistence catalogue recheck | Read-only production catalogue finds no dedicated M5 Stage 1/Stage 2 tables; existing Jobs/legacy notice tables are different contracts. Historical Stage 1/Stage 2 migration is validation-only. R8 remains blocked; no production or validation mutation. |
+
+---
+
+## New report — 2026-12-12 (Session 487)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md](SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md) | Senior — M5 R10 O1–O7 proposed-criteria evidence map | Maps each proposed O criterion to source/test/fixture/CI evidence and explicit residuals. Keeps O1–O7 pending owner confirmation under CF-M5-13; R9 remains 5/6 with API job blocked before HTTP. No code/test/production changes. |
+
+---
+
+## New report — 12 December 2026 (Session 486)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 486 — M5 R10 R/B2G/G row-level evidence joins](SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md) | Senior / M5-R10-ROW-JOINS-486 | Adds first-pass artifact/blob-SHA/validation/residual joins for R0–R9, B0–B8, B2G-5…9 and G-01…G-13; advances the working matrix to v0.4. Traceability only; M5 remains unaccepted. |
+
+## New report — 12 December 2026 (Session 485)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 485 — M5 R10 A–P first-pass evidence joins and latest B2G-8.3 reconciliation](SESSION-2026-12-12-485-senior-M5-R10-A-P-evidence-joins-and-B2G8-3-current-head-reconcile.md) | Senior / `M5-R10-EVIDENCE-JOIN-485`, `M5-R10-CROSSWALK-482` | Adds first-pass SHA-pinned artifact/evidence/validation/residual joins for all A–P rows; advances R10 matrix to v0.3; refreshes PR #29 B2G-8.3 exact-head evidence. R10 remains open and M5 is not accepted. |
+
+## New report — 12 December 2026 (Session 483)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 483 — M5 R10 crosswalk and Supabase configuration gate](SESSION-2026-12-12-483-senior-M5-R10-crosswalk-and-supabase-config-gate.md) | Senior / `M5-R10-CROSSWALK-482`, `M5-SUPABASE-RECONFIG-483` | Publishes R10 crosswalk v0.2 with all G-01…G-13 legacy gate dispositions, preserves A–P unknown definitions, records the 5/6 exact-candidate CI and the fail-closed Supabase configuration prerequisite. M5 remains unaccepted. |
+## New report — 12 December 2026 (Session 482)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 482 — B2G-9.5 owner acceptance and B2G-9.6 product disposition](SESSION-2026-12-12-482-senior-B2G9-5-owner-acceptance-and-B2G9-6-product-disposition.md) | Project owner / `B2G9-5-OWNER-REVIEW-481`; Senior / `B2G9-6-PRODUCT-DISPOSITION-482` | Records 9.5 owner acceptance with qualifications, confirms Brevo/275/day/yellow-gold source settings, records credential-cleanup PR #34 and completes the 9.6 product disposition. M5 remains unaccepted. |
+
+## New report — 12 December 2026 (Session 481)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 481 — sole-owner review policy and relay checkpoint](SESSION-2026-12-12-481-senior-B2G9-5-owner-only-review-and-handoff.md) | Senior / `B2G9-5-OWNER-REVIEW-481` | Records D-B2G-037: the project owner alone reviews and accepts milestones; no second reviewer is required. Re-scopes 9.5 and prepares owner review packet; 9.5 remains pending owner decision. |
+
+## New report — 12 December 2026 (Session 480)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 480 — B2G-9.4 exact-SHA integrated regression completed](SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md) | Senior / `B2G9-4-INTEGRATED-REGRESSION-479` | Exact PR #32 candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed all six integrated jobs. Includes stale pre-9.1 test corrections, M5 Python 287, B2G-7.3 74, mail/push, PostgreSQL17, build and cross-package regressions. No production changes. |
+
+## New report — 12 December 2026 (Session 479)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 479 — owner-approved qualified B2G-9.3 seal and B2G-9.4 start](SESSION-2026-12-12-479-senior-B2G9-3-owner-approved-qualified-seal-and-b2g9-4-start.md) | Senior / B2G9-3-QUALIFIED-SEAL-479 + B2G9-4-INTEGRATED-REGRESSION-479 | Records owner decision D-B2G-036, closes 9.3 with explicit development-progression qualifications, and starts exact-SHA 9.4 integrated regression. Manual checks remain unrun and deferred; production security/schema gates remain hard release blockers. |
+
+## New report — 12 December 2026 (Session 478)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 478 — PostgreSQL 17 candidate-migration contract validation](SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md) | Senior / `B2G9-3-PG17-MIGRATION-CONTRACT-478` | Adds disposable PostgreSQL 17 execution/ACL/concurrency coverage for the existing mail/push candidate SQL. Exact PR #32 candidate CI passed all four jobs. Synthetic fixture only; F9.3-010 production baseline blocker remains. No production changes. |
+
+## New report — 12 December 2026 (Session 477)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 477 — Frozen F9.3 finding matrix and mail-content safety integration](SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md) | Senior / `B2G9-3-FINDING-MATRIX-MAIL-SAFETY-477` | Consolidates F9.3-001…011, reapplies mail content safeguards onto current PR #32 without rewriting PR #33, and records exact candidate Actions PASS plus remaining deployed/manual/owner/schema blockers. No production changes. |
+
+## New report — 12 December 2026 (Session 476)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 476 — Current-head Jobs API reachability and relay verification](SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md) | Senior / `B2G9-3-JOBS-API-LIVE-REACHABILITY-476` | Exact PR #32 head confirms nine anonymous Jobs API routes/projections; negative control denied. PR #33 content-safety exact-head checks reused and stack blocker recorded. CLI/PostgreSQL baseline remains blocked; no production changes. |
+
+---
+
+## New report — 12 December 2026 (Session 475)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 475 — Object-level least-privilege disposition](SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) | Senior / B2G9-3-ACL-OBJECT-DISPOSITION-475 | Exact read-only MAINTAIN ACL inventory, future-object defaults and provider-managed exclusions; object-level dispositions and approval-gated migration/rollback runbook. No production change. |
+
+---
+
+## New report — 12 December 2026 (Session 474)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 474 — ACL and default-privilege reconciliation](SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md) | Senior / `B2G9-3-ACL-BASELINE-474` | Compared snapshot grants with live ACLs; all expected tuples present, 104 additional MAINTAIN privileges recorded, Postgres defaults compared and provider-managed supabase_admin defaults kept separate. No production change. |
+
+---
+
+## New report — 12 December 2026 (Session 473)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 473 — Production baseline structural reconciliation](SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md) | Senior / `B2G9-3-MIGRATION-BASELINE-473` | Bounded comparison of the 28-Nov production catalogue snapshot with live public/Jobs object names, columns, function signatures, policy identities, constraint names, indexes, RLS state and application triggers. Strong structural parity; ACL/definition/managed-object and historical-chain qualifications remain. |
+
+---
+
+## New report — 12 December 2026 (Session 472)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 472 — Jobs API consumer and migration-baseline reconciliation](SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md) | Senior / `B2G9-3-JOBS-API-472` | Bounded first-party consumer inventory, organisation repository disposition, read-only production catalogue/trigger/ACL refresh, migration registry confirmation and reconciliation of the curated-v2 vs private/static-only API proposals. No production changes; 9.3 remains open. |
+
+---
+
+## New report — 2026-12-12 (Session 471)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-12-471-senior-B2G9-3-jobs-api-http-validation-and-probe-hardening.md](SESSION-2026-12-12-471-senior-B2G9-3-jobs-api-http-validation-and-probe-hardening.md) | Senior — B2G-9.3 Jobs API HTTP validation and probe hardening | Confirms anonymous HTTP reachability through production Jobs Data API; corrects earlier one-row probe design to HEAD/limit=0 and records exact-SHA success. F9.3-007/011 remain open; empty production migration registry blocks DDL; no production change. |
+
+---
+## New report — 2026-12-11 (Session 470)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md](SESSION-2026-12-11-470-senior-B2G9-3-jobs-api-anon-access-and-http-probe.md) | Senior — Jobs API anonymous access and HTTP probe preparation | Finds direct anon role visibility on three Jobs base tables and broad operational column privileges; bounded source review confirms static first-party search; probe committed but no Actions run, so live HTTP remains untested. No production changes. |
+
+---
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md](../JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md) | Senior — Jobs Data API least-privilege design | Object-by-object disposition; Advisor maps anonymous RPC route; recommends private operational schema + static first-party artifacts. Not production-approved; external consumers and migration baseline unresolved. |
+
+## New report — 2026-12-11 (Session 468)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md](SESSION-2026-12-11-468-senior-B2G9-3-jobs-api-object-reachability.md) | Senior — B2G-9.3 Jobs Data API object-level reachability and least-privilege review | Confirms owner-configured `jobs` schema exposure; all eight owner-privileged views SELECT-accessible to anon/auth; anon can execute SECURITY DEFINER `jobs.search('')` (40 rows). Direct DML on the audited Jobs tables/views denied. First-party Jobs search is static JSON in checked code; external consumers unknown. No HTTP request or production change; F9.3-007/011 remain open. |
+
+---
+
+## New report — 2026-12-10 (Session 467)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md](SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md) | Senior — B2G-9.3 alert, mail quota, push lifecycle and ACL source remediation | PR #32 corrects alert disclosures; adds mail last_attempt_at/advisory-locked quota candidate; adds push hashed-bucket rate-limit candidate; prepares narrow mail/push registry ACL revocations; extends mail/push CI. Exact-head Actions 48547797519 SUCCESS. SQL candidates are hand-authored/unapplied/not clean-DB tested; production baseline, deployed/manual/data-rights/owner gates remain open. 9.3 not sealed. |
+
+---
+
 ## New report — 2026-12-10 (Session 466)
 
 | Report | Agent / task | Summary |
@@ -2233,4 +2439,3 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
-

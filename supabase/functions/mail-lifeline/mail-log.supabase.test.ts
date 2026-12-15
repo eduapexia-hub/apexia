@@ -1,8 +1,8 @@
 import { createClient } from "npm:@supabase/supabase-js@2.109.0";
-import { claimMailLog, countReservedMailSlots, finishMailLog, type MailCountClient, type MailLogClient } from "./mail-log.ts";
+import { claimMailLog, countReservedMailSlots, finishMailLog, reserveMailDailySlot, type MailCountClient, type MailLogClient, type MailReservationClient } from "./mail-log.ts";
 
 interface RequestRecord { url: URL; method: string; body: unknown }
-type Scenario = "insert" | "retry" | "finish" | "count" | "count-invalid";
+type Scenario = "insert" | "retry" | "finish" | "count" | "count-invalid" | "reserve" | "reserve-capped" | "reserve-invalid";
 
 function jsonResponse(value: unknown, status = 200): Response {
   return new Response(JSON.stringify(value), {
@@ -11,7 +11,7 @@ function jsonResponse(value: unknown, status = 200): Response {
   });
 }
 
-function clientFor(scenario: Scenario, requests: RequestRecord[]): MailLogClient & MailCountClient {
+function clientFor(scenario: Scenario, requests: RequestRecord[]): MailLogClient & MailCountClient & MailReservationClient {
   const fetcher: typeof fetch = async (input, init) => {
     const url = new URL(typeof input === "string" ? input : input instanceof URL ? input.href : input.url);
     const method = init?.method ?? "GET";
@@ -34,13 +34,18 @@ function clientFor(scenario: Scenario, requests: RequestRecord[]): MailLogClient
     if (scenario === "count-invalid" && method === "HEAD") {
       return new Response(null, { status: 200, headers: { "Content-Range": "0-0/*" } });
     }
+    if (url.pathname === "/rest/v1/rpc/reserve_mail_daily_slot" && method === "POST") {
+      if (scenario === "reserve") return jsonResponse("reserved");
+      if (scenario === "reserve-capped") return jsonResponse("capped");
+      if (scenario === "reserve-invalid") return jsonResponse("unexpected");
+    }
     return jsonResponse({ message: "unexpected mock request", method, path: url.pathname }, 500);
   };
 
   const supabase = createClient("http://127.0.0.1:54321", "test-publishable-key", {
     global: { fetch: fetcher },
   });
-  return supabase as unknown as MailLogClient & MailCountClient;
+  return supabase as unknown as MailLogClient & MailCountClient & MailReservationClient;
 }
 
 function equal(actual: unknown, expected: unknown, message: string): void {
@@ -96,6 +101,33 @@ Deno.test("Supabase JS finalization updates only a pending row by id", async () 
   equal((requests[0].body as Record<string, unknown>).status, "sent", "final state");
 });
 
+Deno.test("atomic slot RPC reserves one UTC-day mail slot through the database function", async () => {
+  const requests: RequestRecord[] = [];
+  const db = clientFor("reserve", requests);
+  const state = await reserveMailDailySlot(db, "mail-log-row-1", 275);
+
+  equal(state, "reserved", "reservation result");
+  equal(requests.length, 1, "RPC request count");
+  equal(requests[0].method, "POST", "RPC method");
+  equal(requests[0].url.pathname, "/rest/v1/rpc/reserve_mail_daily_slot", "RPC endpoint");
+  equal((requests[0].body as Record<string, unknown>).p_mail_log_id, "mail-log-row-1", "mail log row id");
+  equal((requests[0].body as Record<string, unknown>).p_daily_cap, 275, "owner daily cap");
+});
+
+Deno.test("atomic slot RPC reports a full daily cap without sending", async () => {
+  const requests: RequestRecord[] = [];
+  const db = clientFor("reserve-capped", requests);
+  equal(await reserveMailDailySlot(db, "mail-log-row-1", 275), "capped", "cap state");
+});
+
+Deno.test("atomic slot RPC rejects unexpected response data", async () => {
+  const requests: RequestRecord[] = [];
+  const db = clientFor("reserve-invalid", requests);
+  let didThrow = false;
+  try { await reserveMailDailySlot(db, "mail-log-row-1", 275); } catch { didThrow = true; }
+  equal(didThrow, true, "invalid RPC result must fail closed");
+});
+
 Deno.test("daily count uses exact HEAD query over sent, pending and unknown UTC reservations", async () => {
   const requests: RequestRecord[] = [];
   const db = clientFor("count", requests);
@@ -110,7 +142,7 @@ Deno.test("daily count uses exact HEAD query over sent, pending and unknown UTC 
   equal(requests[0].method, "HEAD", "count uses HEAD");
   equal(requests[0].url.pathname, "/rest/v1/mail_log", "count endpoint");
   equal(requests[0].url.searchParams.get("status"), "in.(sent,pending,unknown)", "count includes possibly accepted states");
-  const bounds = requests[0].url.searchParams.getAll("created_at");
+  const bounds = requests[0].url.searchParams.getAll("last_attempt_at");
   equal(bounds[0], "gte.2026-12-10T00:00:00.000Z", "UTC day lower bound");
   equal(bounds[1], "lt.2026-12-11T00:00:00.000Z", "UTC day upper bound");
 });

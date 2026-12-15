@@ -136,6 +136,7 @@ def apply_overlays(rows):
         "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
         "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY",
         "SOURCE_CAPTURED_PARTIAL_PAGINATION",
+        "SOURCE_CAPTURED_REVIEW_PENDING",
     }
     host_seen = set()
     host_allowed_fields = {
@@ -185,14 +186,37 @@ def apply_overlays(rows):
         if disposition in no_reader_route_states:
             if route != "":
                 sys.exit("non-reader disposition must not retain an effective listing route: " + assignment_id)
-        elif disposition == "SOURCE_CAPTURED_PARTIAL_PAGINATION":
+        elif disposition in {"SOURCE_CAPTURED_PARTIAL_PAGINATION", "SOURCE_CAPTURED_REVIEW_PENDING"}:
             if not isinstance(route, str) or not route.startswith("https://"):
-                sys.exit("partial source capture must retain its HTTPS route: " + assignment_id)
+                sys.exit("captured source must retain its HTTPS route: " + assignment_id)
             route_host = (urlsplit(route).hostname or "").lower()
             if route_host.startswith("www."):
                 route_host = route_host[4:]
             if route_host != row["host_normalized"]:
-                sys.exit("partial capture route host mismatch: " + assignment_id)
+                sys.exit("captured source route host mismatch: " + assignment_id)
+            if disposition == "SOURCE_CAPTURED_REVIEW_PENDING":
+                status = updates.get("listing_url_status", "")
+                if updates.get("pagination_observed") != "NOT_ASSESSED":
+                    sys.exit("review-pending capture must leave pagination unassessed: " + assignment_id)
+                required_status = ("CAPTURED_GET_200", "ROBOTS_HTTP_404_NO_RULES",
+                                   "PROFILE_NOT_ASSESSED", "NO_STAGE1_CARDS")
+                if not isinstance(status, str) or any(token not in status for token in required_status):
+                    sys.exit("review-pending capture status must preserve its non-reader limits: " + assignment_id)
+                if updates.get("evidence_kind") != "CAPTURED_PUBLIC_GET_HTML_PENDING_PROFILE_REVIEW":
+                    sys.exit("review-pending capture must identify unapproved HTML evidence: " + assignment_id)
+                captured_digest = updates.get("capture_sha256", "")
+                if not isinstance(captured_digest, str) or len(captured_digest) != 64:
+                    sys.exit("review-pending capture must pin its raw body SHA-256: " + assignment_id)
+                capture_path = os.path.abspath(os.path.join(REPO, updates["evidence_path"]))
+                if os.path.commonpath((REPO, capture_path)) != REPO:
+                    sys.exit("review-pending capture evidence path escapes repository: " + assignment_id)
+                try:
+                    with open(capture_path, "rb") as capture_handle:
+                        actual_digest = hashlib.sha256(capture_handle.read()).hexdigest()
+                except OSError:
+                    sys.exit("review-pending capture evidence file is missing: " + assignment_id)
+                if actual_digest != captured_digest:
+                    sys.exit("review-pending capture body SHA-256 mismatch: " + assignment_id)
         else:
             sys.exit("unsupported host disposition route semantics: " + assignment_id)
         if not isinstance(updates.get("evidence_path"), str) or not updates["evidence_path"]:

@@ -14,7 +14,7 @@ async function json(path) { return JSON.parse((await bytes(path)).toString("utf8
 
 const pinnedInputs = {
   "public/data/jobs/exams.json":"5bf9c33877578fe0a68d1574d2ffad488296071b",
-  "public/data/jobs/relations.json":"15126f62c5949d16818bf230d8bd8d9212abd0c1",
+  "public/data/jobs/relations.json":"f02d0763f091fd7c3d6302ebb10b89a0ef5d0b17",
   "public/data/jobs/authorities.json":"49b08381ec2af26409c3714860d9a094c4295b2d",
   "public/data/jobs/posts.json":"bd99acaf4fae5c03b448df3c0c6951c5c90119df",
   "public/data/jobs/notices.json":"406ce92b9b746565e20d445059361c0389318651",
@@ -28,26 +28,39 @@ const pinnedCsv = {
   "public/data/jobs/registers.csv":"703efe757a9d28040996101d6ce67643fbd7b7af"
 };
 
-test("H4-01 — pinned legacy Jobs JSON source snapshots are byte-identical", async () => {
-  for(const [path,sha] of Object.entries(pinnedInputs)) assert.equal(gitBlobSha(await bytes(path)),sha,path+" legacy source changed");
+test("H4-01 — pinned Jobs JSON snapshots match the approved B2G-9.1 additive source", async () => {
+  for(const [path,sha] of Object.entries(pinnedInputs)) assert.equal(gitBlobSha(await bytes(path)),sha,path+" approved source snapshot changed");
+  const relations = JSON.parse((await bytes("public/data/jobs/relations.json")).toString("utf8"));
+  assert.equal(relations.meta?.note?.includes("Legacy relation arrays remain unchanged for v1 compatibility."), true);
 });
 
-test("H4-02 — legacy Jobs source cardinalities and empty cycle arrays remain pinned", async () => {
-  const [exams,relations,authorities,posts,notices,registers]=await Promise.all([
+test("H4-02 — pre-9.1 legacy relation arrays stay exact and additive cycles are present", async () => {
+  const [exams,relations,authorities,posts,notices,registers,legacyFixture]=await Promise.all([
     json("public/data/jobs/exams.json"),json("public/data/jobs/relations.json"),
     json("public/data/jobs/authorities.json"),json("public/data/jobs/posts.json"),
-    json("public/data/jobs/notices.json"),json("public/data/jobs/registers.json")
+    json("public/data/jobs/notices.json"),json("public/data/jobs/registers.json"),
+    json("tests/b2g73/fixtures/legacy-relations-v1.json")
   ]);
   assert.equal(exams.length,35);
   assert.equal(authorities.length,268);
   assert.equal(posts.length,348);
   assert.equal(notices.length,7);
   assert.equal(registers.length,4);
-  assert.equal(relations.exam_cycles.length,0);
-  assert.equal(relations.exam_cycle_authority.length,0);
+
+  // D-B2G-032 added an evidence layer without replacing legacy v1 relationships.
+  for (const [key,expected] of Object.entries(legacyFixture.arrays)) {
+    assert.deepEqual(relations[key],expected,"legacy relation array "+key+" changed");
+  }
   assert.equal(relations.exam_post.length,145);
   assert.equal(relations.exam_authority.length,59);
   assert.equal(relations.authority_post.length,380);
+
+  assert.equal(relations.exam_cycles.length,27);
+  assert.equal(relations.exam_cycle_authority.length,27);
+  assert.equal(relations.authority_aliases.length,2);
+  assert.equal(relations.meta?.public_counts?.exam_cycles,27);
+  assert.equal(relations.meta?.public_counts?.exam_cycle_authority,27);
+  assert.equal(relations.meta?.public_counts?.authority_aliases,2);
 });
 
 test("H4-03 — adapter preserves actual legacy family and relation projections exactly", async () => {

@@ -39,3 +39,11 @@ The table reader's single-page terminal flag is permitted only in a VERIFIED per
 The separate P4 `/vacancy/` route was captured at run-45480588442 as well. It contains apparent demonstration/test rows (e.g. "dev", "ting ting", implausible numeric values and unrelated image attachments), so it is not registered as a recruitment reader target. WBSWC Notice and Tenders routes remain separate categories.
 
 | `wordpress/calcuttatramways_career_2026-11-25.html` | M5-FA-006 CTC | https://www.calcuttatramways.com/career/ | `2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4` | Git blob `0b510e02f50e83149d87c45ac3ffaf901184c511` | One descriptive notice link group with two same-origin PDF attachments; no displayed publication/closing date, so not evidence of a currently open vacancy. |
+
+
+## WBMSC custom ASP/JSP capture — title-only classifier evidence (25 November 2026)
+
+The official-source GET capture is stored at `docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html` (Git blob `43b9ebd917821a26622f9b91b080d4496b16915b`; raw response SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`). Its manifest is `docs/m5/evidence/custom_host_captures/run-45691273691/manifest.json` (Git blob `f786d176525986ff75bd06dda58df326ebfcf76c`). The manifest records a preceding robots request to `https://wbmsc.gov.in/robots.txt` returning HTTP 404 / `ROBOTS_NOT_FOUND_NO_RULES` (body SHA-256 `9481fb71e4a1b696cfd9664a0603901949dd18d3634f808ce30f137668852d19`), followed by the same-origin listing GET returning HTTP 200 from `https://wbmsc.gov.in/recruitment-notice.php`.
+
+The capture contains 68 table records with Description, Recruitment No and Date columns. Session490 uses it only as title-level classifier evidence (including nine real Call Letter titles); the 68 relative PDF hrefs are preserved as source metadata and **were not fetched**. The listing was captured on 25-Nov-2026 and is not evidence that any vacancy remains current. WBMSC remains P4-reconstructed under `M5-FA-051`; its reader profile and pagination are NOT ASSESSED, and no Stage 1 cards were emitted. This capture does not settle family/authority identity or approve a parser.
+

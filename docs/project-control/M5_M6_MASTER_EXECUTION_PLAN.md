@@ -1,4 +1,114 @@
+## Session 500 addendum — F9.3 current-head API evidence (15 December 2026)
+
+Session500 resolved the GitHub Actions configuration mismatch in both read-only probe workflows (Variables preferred, existing Repository Secrets fallback; no credential values accessed or changed). Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). Nine anonymous Jobs routes/projections returned HTTP 200; negative control HTTP 401; relation checks HEAD/`limit=0`; no relation rows; unique no-match RPC returned empty array. This is API reachability evidence, not security acceptance.
+
+F9.3-007 remains OPEN pending hostile-path/API and object-contract review; F9.3-010 remains the HARD BLOCKER for production DDL/ACL/RPC/migrations pending authoritative production schema-only baseline and migration provenance; F9.3-011 remains OPEN for Jobs view/function exposure and least privilege. No production change. The D-B2G-036 qualified 9.3 development seal is unchanged. The next overall M5 closure activity remains R10 cross-package reconciliation and explicit owner acceptance; M5 NOT ACCEPTED, M6 CLOSED / NOT ELIGIBLE, B2-F G-11 DEFERRED / OPEN / NOT SEALED. See the Session500 report.
+
+---
+
+## Session 485 addendum — R10 A–P first-pass evidence joins and B2G-8.3 live-head refresh (12 December 2026)
+
+The R10 working matrix is revision 0.3. Companion `docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` joins all 16 A–P definitions to exact repository artifacts/blob SHAs, available validation and residuals. This closes the initial **traceability join** only; it does not pass or accept those criteria. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13.
+
+Denominators remain unchanged: P4 145 checked hosts = 62 LIST-PARSEABLE + 83 non-parseable. The current 62-row M5 assignment register has 58 reconstructed/profile-open rows, four verified HTML profiles whose assignment reconciliation remains open, and 50 NOT_ASSESSED. Do not equate profile or capture verification with reader coverage.
+
+**B2G-8.3 refresh:** PR #29 live head `dce3809140a7c990ffa41402282fbc29d9b529a1`, Actions `48986698214` SUCCESS on exact head. Session 484 added read-back-verified active/previous release pointer, per-resource body/marker read-back and bounded owned-cache LRU. B2G-8.3 remains OPEN/NOT SEALED: build is `UNSIGNED_NETWORK_ONLY` (1,327 eligible resources / 81,678,878 decoded bytes); snapshot consistency `NOT_PROVEN_NON_ATOMIC`; production key custody, supported-device quota/rollback/offline tests, release-wide all-resource transaction, production activation and deployment remain open. Preserve 8.4–8.6 seals.
+
+**PR #32:** Session 485 bootstrap docs head `afc22b9178674cff190d099964c5794a5bee8a0e`; grouped evidence/control update commit `b011e1e25023c298186f6f8f916e7f09e9499c27`; tested application candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`; Actions `48984222318` 5/6 PASS (M5 Python 287/287). The public Jobs API probe failed closed before HTTP due missing repository Variables; no request was sent. No new API result is claimed.
+
+M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+## Session 483 addendum — R10 crosswalk v0.1 and current Supabase config gate (12 December 2026)
+
+R10 work has started in `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md` revision 0.1. It maps R0–R11, B0–B8, B2G-5…9, known G-01/G-02/G-11 dispositions and specific carry-forward items. Legacy A–P and G-03…G-10/G-12/G-13 definitions remain unreconciled and are explicitly not inferred. The matrix is not complete or an M5 seal.
+
+Current PR #32 candidate `8722e9f050851005c2b1db7ea7c75d58338e0393` passed 5/6 jobs in Actions 48984222318. Web/build, mail lifecycle, M5 Python, B2G-7.3 and synthetic PostgreSQL 17 passed. The anonymous Jobs API probe failed closed before requests because the current GitHub Actions Variables were absent. The previous 9.4 6/6 historical evidence remains attached only to exact source `0e2e94ed49c92b41ae6fcd3894a05116edacc236`.
+
+The source client no longer falls back to a committed Supabase key; modern `sb_publishable_` browser configuration is required. Owner reports old Supabase keys revoked. PR #34 replaces tracked `.env.example` values with placeholders; history remains unchanged. Owner must create current public publishable key and set GitHub Actions / Cloudflare Pages public environment values; server-only credentials belong in Supabase Edge Function Secrets. No key or secret values are requested in chat.
+
+**Next:** clear safe browser configuration and rerun current-head anonymous API probe; meanwhile complete the legacy A–P/G-gate definition recovery and evidence joins. M5 NOT ACCEPTED; B2G-8.3 OPEN; B2-F G-11 deferred; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session 482 addendum — 9.5 owner acceptance, 9.6 product disposition, R10 next (12 December 2026)
+
+B2G-9.5 is **OWNER-ACCEPTED — ACCEPT WITH EXPLICIT QUALIFICATIONS** under D-B2G-038. The owner reviewed the packet, Session 480 and prior review materials and approved progression. Owner-only review is not independent peer review.
+
+B2G-9.6 is **TECHNICAL COMPLETE WITH QUALIFICATIONS**; see `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`. Not M5 acceptance.
+
+Email settings confirmed from source: Brevo SMTP API, `BREVO_API_KEY`, `APEXIA_FEED_KEY`, owner cap 275/day, and Apexia yellow/gold HTML. Production mail-lifeline v4 remains active with these settings. Candidate atomic reservation/retry changes are not deployed. Actual delivery, Outlook rendering and fresh secrets after owner-reported key deletion remain unverified. No live provider call occurred. Stale 250/day comment corrected to 275/day on PR #32 source candidate.
+
+Public `.env.example` contained a secret-shaped value; the owner reports the key deleted/revoked. Draft security cleanup PR #34 replaces tracked values with placeholders. No history rewrite.
+
+**Next:** M5 R10 cross-package matrix is active. Map A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9 and all held/unknown/qualification/deferral states to exact evidence. B2G-8.3 remains OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session 481 — D-B2G-037 sole-owner review policy; 9.5 owner review pending (12 December 2026)
+
+The owner has explicitly directed that they alone will review and approve project milestone/sub-milestone outcomes. No second reviewer is to be requested, added or made a prerequisite. D-B2G-037 supersedes any prior requirement for a second-person review for B2G-9.5 and establishes the forward-looking owner-only review policy. Do not call owner review an independent peer review.
+
+B2G-9.5 is now **OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION**. Status is READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED. Use `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`; exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS (6/6 jobs). The owner must explicitly choose ACCEPT, ACCEPT WITH EXPLICIT QUALIFICATIONS, RETURN FOR SPECIFIC CORRECTION or DEFER. D-B2G-037 records review authority only and does not imply that owner review has already happened.
+
+The owner-only policy does not waive evidence, security/privacy, manual/device/accessibility/data-rights checks, deployed-service gates, or production safety constraints. F9.3-010 remains a hard production DDL/SQL/migration/ACL/RPC blocker pending the authoritative production schema-only baseline and provenance. M5 remains NOT ACCEPTED. After 9.5 owner disposition, proceed to 9.6, then R10 cross-package M5 acceptance. M6 remains closed pending M5 and separate kickoff approval.
+
+---
+
+## Session 480 — B2G-9.4 exact-SHA integrated regression completed (12 December 2026)
+
+Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236` passed GitHub Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163), all 6 jobs: web/build/cross-package regression; mail/push Edge Function tests; synthetic PostgreSQL 17 candidate contract; B2G-7.3 network-disabled suite; M5 Python readers; row-free Jobs API probe. B2G-7.3 74/74; M5 Python 287; mail 32; push 4; M3 189; M4 31; B2G-2 12/6/8/9; B2G-8.3–8.6 6/28/16/10/2; route/sitemap 688/688/688.
+
+Two stale pre-9.1 assumptions were fixed in tests only: B2G-7.3 now verifies exact pre-9.1 legacy relation arrays plus approved 27 cycle/27 cycle-role/2 alias additions; B2G-2 verifies exam-family role wording remains distinct from cycle-specific role evidence. No canonical inputs or product runtime changed.
+
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036. Manual/deployed/operational/security qualifications are preserved for final audit/release readiness; F9.3-010 blocks production DDL only. Next is 9.5 sole-owner review under D-B2G-037, then 9.6 product disposition and R10/M5 acceptance. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+The integrated workflow is the existing `.github/workflows/b2g93-mail-lifecycle.yml` (branch display name “B2G-9.4 integrated M5 regression”) to preserve the repository's active PR trigger. The temporary separate B2G-9.4 workflow file was removed.
+
+---
+
+## Session 479 — D-B2G-036 qualified 9.3 seal and 9.4 release
+
+B2G-9.3 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY** under D-B2G-036. B2G-9.4 exact-SHA integrated regression is **START AUTHORIZED**. This supersedes the earlier blanket instruction that no 9.4 work could begin until every manual/deployed/production gate had closed.
+
+The owner approved deferring outstanding manual/owner-side checks to the final M5 audit. They remain NOT RUN/UNVERIFIED, not passes. Owner-only review remains assigned to 9.5 under D-B2G-037; no second reviewer is required. F9.3-010 remains a hard blocker for production DDL/SQL/migration/ACL/RPC, but no longer blocks source-level 9.4 regression. All deployed/security/data-rights/least-privilege residuals remain release blockers and must remain visible through R10; M5 is not accepted and M6 remains closed.
+
+The initially-created standalone .github/workflows/b2g94-integrated-regression.yml was removed because its PR trigger was not active from the base workflow catalogue; its integrated jobs were moved into the active .github/workflows/b2g93-mail-lifecycle.yml (display name B2G-9.4 integrated M5 regression), which covers Node/TypeScript/build/bundle/routes, B2G-1/2, M2B/M3/M4, B2G-7.3 isolated tests, B2G-8.3–8.6 regressions, M5 Python readers, mail/push Deno tests, synthetic PostgreSQL 17 migration contract and row-free Jobs API probe. It has contents:read and no production credentials/deployment/provider operations.
+
+**Stop rule:** reuse Sessions 477–478; run one exact-head 9.4 suite; fix concrete failures only. Do not reopen 9.3 without a changed source/configuration, failed invariant or missing frozen criterion. See D-B2G-036 and Session 479 report.
+
+---
+## Session 478 addendum — disposable PostgreSQL 17 candidate contract (12 December 2026)
+
+Exact PR #32 candidate `9e1039e11c04a2d5aa34d840398f995df5101828` passed Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), all four jobs. A new disposable PostgreSQL 17 service job applied the exact existing mail/push candidate SQL files to a clean synthetic fixture and passed DDL, selected ACL/RPC, mail UTC reservation, push throttle rollover and concurrent-cap assertions. Mail lifecycle/content tests passed 32/32, push validation 4/4, full web regression and row-free Jobs API probe also passed. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) SUCCESS.
+
+The new validation is **synthetic fixture only**. It is not a production schema-only baseline, migration provenance, full schema compatibility or rollout approval. Production migration list remains empty; deployed mail v4/push v3 unchanged. F9.3-003/009 gained candidate test evidence; F9.3-011's narrow registry ACL contract passed; F9.3-007 remains reachability-confirmed/security-open; F9.3-010 remains hard blocker. No production changes. B2G-9.3 remains open/not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+
+**Next prerequisite:** obtain an authorised Supabase CLI/PostgreSQL 17 repo environment and generate/reconcile the read-only production schema-only baseline. Do not apply production SQL before baseline, review and separate approval.
+
+---
+
+## Session 477 addendum — current F9.3 disposition matrix (12 December 2026)
+
+The frozen finding scope in §5.1 is consolidated with the Sessions 443–476 evidence in [Session 477's F9.3-001…011 disposition matrix](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md). This addendum updates statuses and current candidate evidence; it does not change the original acceptance criteria or any prior owner decision/seal.
+
+PR #32's exact source candidate `9e69680e12ca2aba62f20d63b5ceb2c417de7155` integrates PR #33's mail-content escaping, HTTPS URL validation, safe subject handling and Deno tests. Actions [48960394976](https://github.com/eduapexia-hub/apexia/actions/runs/48960394976) passed all three jobs, including web regression, mail lifecycle/content and the row-free Jobs API probe. Production mail v4/push v3 remain unchanged.
+
+F9.3-007 remains reachability-confirmed/security-open; F9.3-010 remains a hard production DDL prerequisite; F9.3-011 remains open. F9.3-001…006 and 008–009 retain the precise qualified/source/manual/deployed statuses in the matrix. B2G-9.3 remains not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible; B2-F G-11 deferred/open/not sealed.
+
+**Next bounded prerequisite:** obtain an authorised local repository checkout with Supabase CLI and PostgreSQL 17 tools; generate and reconcile a read-only current production schema-only baseline. No production mutation is authorised by the source/CI pass.
+
+---
+
 # M5 Completion and M6 Start — Master Execution Plan
+
+## Session 476 addendum — Jobs API reachability and current blocker (12 December 2026)
+
+Exact current PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc` passed Actions 48956124042. Nine anonymous Jobs Data API routes/projections returned HTTP 200 under HEAD/limit=0 or a unique no-match RPC; the negative-control `jobs.watch_config` route returned HTTP 401. No row values were read. Update the F9.3-007 interpretation to **reachability confirmed, security acceptance open**. F9.3-011 remains open because ACL remediation is not implemented or clean-tested.
+
+PR #33 exact HEAD `738d500dd2c900205d1e7b150b57208a5aa8316d` passed Actions 48591652171, but remains non-mergeable on a stale base. Mail-content source safeguards are reviewed, not deployed. External/partner Jobs API consumers remain unknown. F9.3-010 remains a hard DDL blocker: migration list empty and no local CLI/PostgreSQL tools to generate the required authoritative schema-only baseline.
+
+---
+
 
 **Version:** 1.0 · **Date:** 10 December 2026 · **Repository:** `eduapexia-hub/apexia`  
 **Status:** authoritative planning crosswalk only; it does not accept M5 or authorize M6.
@@ -24,7 +134,7 @@ This plan consolidates the legacy M5 R0–R11 roadmap, B2G-7/8/9 blueprints, cur
 | B2G-9.1 | Owner-accepted qualified seal D-B2G-034 | Preserve held/evidence-open cycle edges and independent-review waiver |
 | B2G-9.2 | Owner-accepted qualified seal D-B2G-035 | Bounded truthfulness scope; reopen only for concrete defect/regression |
 | B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Active package; findings classified below |
-| B2G-9.4–9.6 | Planned / not closed | Integration, independent review, product disposition |
+| B2G-9.4–9.6 | 9.4 complete; 9.5 owner review pending; 9.6 not started | Integrated regression, sole-owner review/disposition, product-track disposition |
 
 Where a latest decision conflicts with an older report, the latest explicit owner decision controls only its stated scope. Re-fetch the current register and gate file before making status changes.
 
@@ -108,7 +218,7 @@ Only 8.3 is the known outstanding feature package. Resume under D-B2G-033. No pr
 | 9.2 | User-visible truthfulness and state claims | D-B2G-035 owner-qualified seal; narrow reopen only for concrete defect |
 | 9.3 | Responsive, accessibility, privacy, security and user-path QA | In-scope findings fixed or explicitly escalated; manual/automated/deployed evidence distinguished |
 | 9.4 | Exact-SHA integrated build/regression | Clean checkout; applicable Node/Python/Deno, B2G-2…8, M2B/M3/M4, route/search/feed/sitemap/internal links, snapshots/cache/offline/frozen hashes |
-| 9.5 | Independent review and defect closure | Real second-person review; critical defects fixed or owner-dispositioned; waiver never mislabelled |
+| 9.5 | Owner-only technical review and finding disposition | Sole project owner reviews exact candidate and records outcome; no second reviewer required; owner review is never labelled independent |
 | 9.6 | B2G product-track disposition | Single evidence report, exact candidate and qualified residuals; not M5 acceptance |
 
 ### 5.1 F9.3-001…011 consolidated disposition — Session 466
@@ -136,7 +246,7 @@ Other mail risks remain: non-atomic global cap, stale pending recovery, provider
 
 1. **B2G-7:** reconcile the latest 7.2/7.3 decision state; finish 7.4 denominator/gap matrix, 7.5 handoff, 7.6 adversarial/independent QA, 7.7 qualified close.
 2. **B2G-8.3:** complete the only known open offline-cache feature package under D-B2G-033, including trust, atomicity, quota/eviction/retry, read-back, rollback and supported-device evidence. B2G-8 overall remains open until 8.3 accepted.
-3. **B2G-9.3:** close through §5.1. Then **9.4** exact integrated regression; **9.5** independent review/defect closure; **9.6** B2G disposition.
+3. **B2G-9.3:** owner-accepted qualified seal under D-B2G-036 for development progression only; production/manual residuals remain release gates. **9.4** exact integrated regression is authorized; **9.5** owner-only technical review/defect disposition under D-B2G-037; **9.6** B2G disposition.
 4. **R1–R8 crosswalk:** map every existing contract/artifact/status/denominator/test/residual to its R row. Reuse accepted evidence; reopen only changed/stale/failed invariants or missing criteria.
 5. **R9:** one final clean exact-candidate build and regression for all applicable product tracks and M2B/M3/M4 consumers. Record generated-output/protected-input hashes and manual/device/deployed evidence or qualifications.
 6. **R10:** one matrix covering legacy A–P, B0–B8, R0–R9, G-01…G-13, B2G-5…9, owner qualifications and B2-F G-11 deferral. Every row needs requirement, denominator, source contract, exact evidence/SHA, test result, reviewer, residual, risk and owner disposition. Explicit owner acceptance is required.
@@ -171,10 +281,24 @@ Before M5 acceptance, complete or explicitly qualify whatever is needed to claim
 2. Read Session 463 and this §5.1. Build/refresh the compact finding matrix from existing evidence; do not repeat discovery.
 3. Decide whether mail send is in the frozen 9.3 user-facing scope; classify F9.3-009 accordingly and fix the confirmed defect before accepting that capability.
 4. Complete bounded F9.3-011 reachability assessment and any required manual/device/a11y checks.
-5. Close 9.3 via independent review and owner request; then 9.4, 9.5 and 9.6.
+5. Historical sequencing note superseded by D-B2G-036/D-B2G-037: 9.3 is qualified-sealed, 9.4 is complete, 9.5 is owner-only review, and 9.6 follows owner disposition.
 6. Crosswalk existing R1–R8 artifacts; close B2G-7 and B2G-8.3 residuals without reopening accepted predecessor work.
 7. Do not start M6 or alter production.
 
+## Session 467 addendum — B2G-9.3 source remediation and exact-head validation (10 December 2026)
+
+PR #32 (OPEN/DRAFT/UNMERGED, stacked on PR #31) contains F9.3-005 alert-disclosure correction; F9.3-009 mail retry/quota source candidate using `last_attempt_at` plus advisory-locked UTC daily reservation; F9.3-003 push unsubscribe/rate-limit source candidate; and targeted F9.3-011 mail/push registry ACL revocations. Push delivery modes remain disabled.
+
+Exact PR-head Actions [48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) passed every step on `2032052718d0a5e3503beadf8e74b1b731bf36d0`: Node guard, mail Deno tests, mail and push Edge Function checks, push Deno validation tests, TypeScript, production build and B2G-8.3–8.6 regression.
+
+Two SQL files are unapplied candidates authored through GitHub APIs because no repository checkout or Supabase CLI was available. They have not been CLI-generated, clean-Postgres executed, migration-baseline reconciled or tested under real concurrent PostgreSQL transactions. Production lacks the proposed mail attempt column/RPC and push rate-limit table/RPC. Do not deploy/apply until the authoritative baseline is reconstructed and migrations are recreated/reviewed with the normal CLI workflow, clean-DB validated and separately approved.
+
+B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. F9.3-001/002/004/006/007/008/010/011, data-rights/retention, deployed/provider validation, full least-privilege/API review, manual accessibility/device/owner-path tests, independent review and explicit owner acceptance remain open. B2G-9.4 NOT STARTED; wait for 9.3 owner acceptance.
 ## 9. Update rules
 
 A milestone changes only when its frozen criteria and owner gates are met. Qualified seal preserves non-passes; deferred is not complete; blocked names the exact action it blocks; not run is never pass. Any scope, denominator, exception or acceptance change requires a decision record before execution.
+
+
+## Session 475 addendum — B2G-9.3 least-privilege evidence (12 December 2026)
+
+F9.3-011 now has exact read-only object-level evidence for 104 non-owner MAINTAIN tuples plus target-schema default ACL groupings. Existing postgres-owned public defaults grant client privileges for future public objects and require a tested least-privilege redesign. Provider-owned defaults are kept outside application writes. See Session 475 report and updated Jobs Data API design. F9.3-010 remains a hard production-DDL blocker because the CLI-generated schema-only baseline and migration provenance are still absent. No production changes; B2G-9.3 remains open and 9.4 remains unstarted.

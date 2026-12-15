@@ -153,14 +153,14 @@ export default function OnboardingWizard() {
 
       {step === 3 && (
         <>
-          <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">📬 Never miss <span className="gold-text">your exam&apos;s news</span></h1>
-          <p className="mt-1.5 font-medium">These are your preferences for future email alerts. Email alert delivery is not active yet; choosing options here does not subscribe you to a live notification service.</p>
+          <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">📬 Follow <span className="gold-text">your exam&apos;s news</span></h1>
+          <p className="mt-1.5 font-medium">These preferences may be processed by Apexia's scheduled email service, but delivery to an individual address is not verified or guaranteed. Do not rely on alerts for deadlines; check official notices directly.</p>
           <label className="mt-5 block font-black text-[var(--color-cocoa)]">Email for alerts (optional)</label>
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none placeholder:text-[var(--color-toffee)] focus:border-[var(--color-gold)]" />
           <div className="mt-4 space-y-2.5">
             {([
-              ["⚡ Instant alerts", "Preference: send an instant email alert when supported exam updates are available", alerts, setAlerts],
-              ["📰 Morning digest", "Preference: include supported deadlines, current affairs and new items in a daily digest", digest, setDigest],
+              ["⚡ Instant alerts", "Preference: include matching exam updates in scheduled email processing; delivery is not guaranteed", alerts, setAlerts],
+              ["📰 Morning digest", "Preference: include supported deadlines, current affairs and new items in a scheduled digest; delivery is not guaranteed", digest, setDigest],
             ] as const).map(([t, d, val, set]) => (
               <button key={t} onClick={() => set(!val)} aria-pressed={val} className={`flex w-full items-center gap-3 rounded-2xl border p-4 text-left ${val ? "border-[var(--color-gold)] bg-[#FEF3C7]" : "border-[var(--color-champagne)] bg-[#FFFDF5]"}`}>
                 <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">{t}</span><span className="text-[.82rem] font-medium">{d}</span></span>
@@ -168,7 +168,7 @@ export default function OnboardingWizard() {
               </button>
             ))}
           </div>
-          <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.85rem] font-bold text-[var(--color-copper)]">🔒 These are saved alert preferences only. Delivery, frequency and unsubscribe controls depend on the email-alert service being implemented and activated.</p>
+          <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.85rem] font-bold text-[var(--color-copper)]">🔒 These preferences are stored locally and sync to the account profile when signed in. Scheduled email processing exists, but individual delivery and unsubscribe handling have not been verified end to end. Do not rely on alerts for deadlines.</p>
           <div className="mt-5 flex gap-2">
             <button onClick={() => setStep(2)} className="btn-cream !min-h-[52px] !px-5">← Back</button>
             <button onClick={finish} disabled={syncBusy} className="btn-gold flex-1 !text-lg disabled:opacity-50">{syncBusy ? "Saving your profile…" : "🚀 Build My Dashboard"}</button>

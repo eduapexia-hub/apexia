@@ -1,4 +1,409 @@
-# Session 466 — production runtime, scheduled delivery and security evidence
+## Session 500 — exact-head Actions configuration and Jobs API reachability evidence (15 December 2026)
+
+- Report: [Session500](session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md).
+- Code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS, 6/6; standalone read-only probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS.
+- Variables-first / Repository Secrets fallback wired into both probe workflows; masked logs show both env inputs populated; no secret values read/changed.
+- Nine anonymous Jobs routes/projections HTTP 200, negative control HTTP 401; relation checks HEAD/`limit=0`, RPC unique-no-match returned an empty array. Reachability only; no security pass. Probe coverage directly includes three of eight flagged SECURITY DEFINER views and one of seven flagged SECURITY DEFINER functions; five views and six functions remain untested over HTTP. Fresh Security Issues recheck reproduces the Session499 findings; project ACTIVE_HEALTHY / PG17.11; migrations empty.
+- F9.3-007/F9.3-010/F9.3-011 remain OPEN; no production change. M5 NOT ACCEPTED; M6 CLOSED.
+- Exact per-object view projections, function definitions, effective privileges, trigger dependencies and candidate dispositions are recorded in `JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` (Session500 addendum); design evidence only, not production approval.
+
+---
+## Session 499 — current Data API configuration and least-privilege evidence (15 December 2026)
+
+- Report: [Session499](session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md).
+- PR #32 tested workflow candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae`; integrated run [49608276870](https://github.com/eduapexia-hub/apexia/actions/runs/49608276870) 5/6 PASS; standalone row-free probe [49608276835](https://github.com/eduapexia-hub/apexia/actions/runs/49608276835) preflight blocked; isolated B2G-7.3 [49608276774](https://github.com/eduapexia-hub/apexia/actions/runs/49608276774) PASS. Both Supabase variables were empty in the fresh Actions environment; no HTTP request was sent.
+- Owner Dashboard evidence: Data API enabled (owner-reported); schemas `graphql_public`, `jobs`, `public`; 25/54 tables and 7/9 functions exposed; automatic exposure of new tables ON; `net`/`extensions` not in exposed schema list. Owner confirms no external RPC consumers.
+- Read-only PG17 production metadata and Advisor: eight postgres-owned SECURITY DEFINER Jobs views with anon/auth SELECT; seven SECURITY DEFINER functions with anon/auth EXECUTE (including two trigger-return functions attached to enabled triggers); see Session499 report for exact objects/projections. No row contents were read.
+- F9.3-007/010/011 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; G-11 deferred. No production changes.
+---
+
+## Session 498 — live-head/configuration/relay reconciliation (15 December 2026)
+
+- Report: [Session498](session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md).
+- PR #32 current start HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; exact integrated Actions [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) 5/6 PASS; anonymous API preflight sent no request. Standalone [49592702407](https://github.com/eduapexia-hub/apexia/actions/runs/49592702407) same; isolated B2G-7.3 [49592702384](https://github.com/eduapexia-hub/apexia/actions/runs/49592702384) PASS.
+- Supabase project ACTIVE_HEALTHY / PG17.11; legacy anon key exists, no modern `sb_publishable_` returned; production migration list empty. Session468 owner evidence confirms `jobs` exposed; `net`/`extensions` settings/per-function toggles and external callers unresolved.
+- Secondary validation project is INACTIVE; no restore/dump. F9.3-011/010/007 remain open in their recorded scopes; M5 NOT ACCEPTED.
+
+---
+## Session 497 — PostgreSQL extension function-level EXECUTE matrix (15 December 2026)
+
+- Report: [Session497](../docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md); [full 76-routine matrix](../docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md).
+- Effective EXECUTE anon68, authenticated68, service_role71, read-only68, dashboard69, postgres74; inherited/PUBLIC grants included.
+- Anon/auth have schema USAGE on net/extensions; 12/12 pg_net and 48/49 postgres-owned extensions routines executable. Conditional API risk only; managed settings unknown.
+- Supabase project ACTIVE_HEALTHY; no active modern sb_publishable_ key returned. [Integrated run 49587657460](https://github.com/eduapexia-hub/apexia/actions/runs/49587657460) 5/6; [standalone 49587657592](https://github.com/eduapexia-hub/apexia/actions/runs/49587657592) preflight blocked.
+- Reused Sessions494–496 evidence, no repeated R10 joins. F9.3-011/F9.3-010/F9.3-007 open; M5 not accepted; no production change.
+
+---
+## Session 496 — PostgreSQL extension schema and execution-consumer cross-check (15 December 2026)
+
+- Report: [Session 496 — extension schema and execution-consumer cross-check](session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md).
+- Read-only PostgreSQL 17.11 catalogue: 76 extension-member routines across pg_cron (7), pg_net (12), pg_stat_statements (3), pgcrypto (36), plpgsql (3), supabase_vault (5), uuid-ossp (10).
+- Anon/authenticated have schema USAGE on net and extensions; pg_net routines and many pgcrypto/uuid routines have broad EXECUTE. API reachability is conditional on managed Data API schema/per-function exposure, not established by grants alone. cron and vault deny anon/authenticated schema USAGE.
+- Five active pg_cron jobs run as postgres; metadata-only review found their stored commands reference net.http_post. Command bodies were not retrieved. Normalized statistics show net.http_post (5,125 + 1) and cron.schedule (6) under postgres.
+- No PostgREST database/role override or PostgREST log source was found. Managed Exposed Schemas and external clients remain UNKNOWN.
+- Exact starting source/test head 97560c9c7a41a6fa8c79fa64e59c4f080fa4a88a: Actions 49580588858 5/6; API probe failed before HTTP due missing GitHub Variables; no request sent. No production changes. F9.3-011/F9.3-010/F9.3-007 OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+
+## Session 495 — Phase-15 extension execution role cross-check (15 December 2026)
+
+- Report: [Session 495 — Phase-15 extension execution-role cross-check](session-reports/SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md).
+- Read-only pg_stat_statements evidence: normalized extensions.digest INSERT/CTE statement families under postgres; verification SELECT families under supabase_read_only_user. Aggregated counters/statistics, not per-file complete audit trail.
+- Both digest(text,text) and digest(bytea,text) currently allow EXECUTE for anon/authenticated/service_role/supabase_read_only_user/dashboard_user/postgres.
+- Existing ACLs are not retroactively changed by default privilege changes. Exact per-file run attribution, external consumers and managed PostgREST exposed-schema value remain open.
+- No production change; F9.3-011/F9.3-010/F9.3-007 OPEN; M5 NOT ACCEPTED.
+
+## Session 494 — extension SQL caller inventory (15 December 2026)
+
+- Report: [Session 494 — PostgreSQL extension SQL caller inventory](session-reports/SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md).
+- Caller map: [PostgreSQL extension SQL callers](POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md).
+- PR tree contains four explicit `extensions.digest(...,'sha256')` callsites in Phase‑15 SQL publish/verify files; exact paths and blob SHAs in the caller map.
+- Live PG17.11 confirms digest(text,text) and digest(bytea,text) are postgres-owned pgcrypto members with current EXECUTE for anon/auth/service_role. Unqualified gen_random_uuid resolves to pg_catalog under effective current search_path.
+- No checked-in PostgREST schema allowlist; managed exposed-schema configuration unknown. Script execution role/history and external consumers remain unresolved.
+- No code or production changes. F9.3-011/F9.3-010/F9.3-007 remain OPEN; M5 NOT ACCEPTED.
+
+## Session 493 — postgres global function creator boundary (15 December 2026)
+
+- Report: [Session 493 — PostgreSQL global function-default creator boundary](session-reports/SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md).
+- Catalogue map: [PostgreSQL function creator boundary](POSTGRES_FUNCTION_CREATOR_BOUNDARY_SESSION493_2026-12-15.md).
+- Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) **5/6 PASS**: PG17, web, M5 Python294, B2G-7.3, mail32 and push4 passed. API probe failed before HTTP; no request sent.
+- Live catalogue: 49 postgres-owned extension-member functions (48 anon/auth EXECUTE). API exposure and external callers remain unknown. Synthetic regression verifies global-default and provider creator separation.
+- F9.3-011/F9.3-010/F9.3-007 remain OPEN; no production mutation. M5 NOT ACCEPTED.
+
+## Session 492 — PostgreSQL 17 least-privilege/default-ACL contract (15 December 2026)
+
+- Report: [Session 492 PG17 least-privilege contract](session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md).
+- Exact tested source/workflow SHA `767022839f8fbf2c2af9e26d233a837d9c571ec4`; Actions [49562541296](https://github.com/eduapexia-hub/apexia/actions/runs/49562541296) overall 5/6 PASS, FAILURE due the anonymous Jobs API job failing closed before HTTP (no request sent). PostgreSQL17 contract, web regression, mail lifecycle 32/32 + push 4/4, M5 Python 294 tests and B2G-7.3 isolated job passed.
+- New synthetic PG17 contract tests MAINTAIN-only revoke on the Session491 25-table set, preserves remaining seven direct table privileges and service_role maintenance, verifies future default table/sequence/function grants, demonstrates global PUBLIC EXECUTE inheritance/cross-schema effect, runs inverse and rolls back.
+- F9.3-011 remains OPEN; F9.3-010 remains HARD BLOCKER; F9.3-007 remains OPEN; no production mutation.
+
+## Session 491 — live production catalogue and least-privilege evidence (15 December 2026)
+
+| Evidence | Exact result | Limitation / disposition |
+|---|---|---|
+| Current source/test SHA | `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; PR #32 OPEN/DRAFT/UNMERGED | Later Session491 control-doc commits are docs-only; keep source SHA distinct |
+| M5 Python readers/offline contracts | 294 tests PASS in Actions 49541201476 | Fixed repository regression suite, not population accuracy or M5 acceptance |
+| Integrated CI | 5/6 jobs PASS; web, PG17 contract, mail lifecycle, M5 Python, B2G-7.3 pass | Only anonymous API probe failed before HTTP due missing Variables |
+| API probe | Actions 49541201542 blocked before HTTP; log says no request sent | Not a route reachability/security pass |
+| Production PostgreSQL | ACTIVE_HEALTHY, version 17.11 | Read-only metadata/catalogue only |
+| Application migration registry | Supabase list empty; `supabase_migrations.schema_migrations` absent | `auth.schema_migrations` 85 rows are internal Auth migrations, not app history |
+| Relation inventory | Jobs 19 base + 8 views + 7 sequences; public 27 base tables | 46/46 base tables RLS enabled; none FORCE RLS |
+| Effective SELECT | Jobs anon/auth: 3 base tables + 8 views; public anon/auth: 26/27 tables | No row values requested; RLS and view security remain separate |
+| SECURITY DEFINER views/functions | 8 Jobs views; 7 SECURITY DEFINER functions executable anon/auth | Definitions/ACLs and dependencies recorded in Session491 manifest |
+| MAINTAIN ACLs | 104 non-owner tuples: 27 Jobs service_role, 27 public service_role, 25 public anon, 25 public authenticated | Database ACL fact only; no maintenance SQL/API operation attempted |
+| Default ACLs | postgres owner: jobs 11, public 48; provider-owned defaults separately catalogued | Do not alter supabase_admin/supabase_auth_admin defaults |
+| Triggers/search_path | Four application triggers; two mutable-search_path trigger routines | Preserve triggers; no function/trigger changes |
+| Separate Security Advisor warnings | leaked-password protection disabled; pg_net in public | Separate provider/configuration and dependency decisions |
+
+- Detailed baseline and proposed object-level remediation/rollback boundaries: `PRODUCTION_CATALOGUE_LEAST_PRIVILEGE_BASELINE_SESSION491_2026-12-15.md`.
+- Session report: `session-reports/SESSION-2026-12-15-491-senior-production-catalogue-and-least-privilege-reconciliation.md`.
+- No SQL, ACL, default ACL, RLS, schema, API setting, secret, deployment, provider or PR lifecycle mutation.
+
+## Session 490 — WBMSC review-pending generator correction (15 December 2026)
+
+- Commit `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; modified generator and focused test.
+- WBMSC evidence remains 68 captured HTML table rows, 68 relative PDF hrefs not fetched, profile/pagination NOT_ASSESSED, no Stage-1 cards, P4 identity reconstructed/open.
+- Exact-head M5 Python suite 294 tests PASS; current Actions integrated suite 5/6 with only API probe blocked before HTTP.
+
+---
+
+## Session 489 verified test and CI evidence
+
+- Implementation SHA: `d10399b925d945111ac7536a4794c29f3b57ba99`; Actions push run [48996545912](https://github.com/eduapexia-hub/apexia/actions/runs/48996545912) completed 5/6 jobs (overall FAILURE).
+- M5 Python readers/offline suite **292/292 PASS**; web regression, mail lifecycle, disposable PostgreSQL 17 contract and B2G-7.3 isolated synthetic tests PASS.
+- Anonymous Jobs API probe **BLOCKED before HTTP** because current public Supabase URL and publishable-key GitHub Variables were absent. Raw job log explicitly states **no request sent**. This is not an HTTP reachability pass.
+- Final PR #32 branch HEAD after Session489 report/control-centre fetch-back: `af0c6f9a8cf1ddaa6ea192ce6d716a5568fc3f48`. R7/CF-M5-12 remains PARTIAL / OPEN; M5 NOT ACCEPTED.
+
+---
+
+## Session 489 evidence — M5 R7 captured-title classifier calibration
+
+- Evidence note: `docs/m5/M5_R7_CAPTURED_TITLE_CLASSIFIER_CALIBRATION_SESSION489.md`
+- Provisional manual-label CSV: `app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv` (71 rows / six hosts / four reconstructed P4 labels).
+- Offline test: `app/jobs/_tests/m5/test_classifier_ground_truth.py`; classifier: `app/jobs/_watch/contract.py`.
+- Session report: `session-reports/SESSION-2026-12-12-489-senior-M5-R7-captured-title-classifier-calibration.md`.
+- Implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`; fixed sample regression 71/71. Zero real Admit card examples; not representative/inter-rater evidence. R7 remains PARTIAL / OPEN.
+
+# Session 488 — M5 R8 production persistence catalogue evidence (12 December 2026)
+
+| Evidence | Exact result | Limitation / disposition |
+|---|---|---|
+| Production project | ACTIVE_HEALTHY; PostgreSQL 17.11.0.018; project grpljrehqhauydoxvgwx | Read-only project metadata. |
+| Production migration list | Supabase list_migrations returned an empty list | Does not prove no manually created/applied objects; live catalog queried separately. |
+| M5 target tables | Neither public.m5_stage1_cards nor public.m5_stage2_enrichments found in any non-system schema | Confirms R8 production persistence schema mismatch; no production write made. |
+| Existing tables | public.notifications_posts, public.sources, public.feed_items, jobs.job_notices present | Distinct legacy/Jobs contracts; not approved M5 Stage 1/Stage 2 substitutes. |
+| Jobs table ACL/RLS metadata | jobs.job_notices: RLS enabled, FORCE RLS false, anon/auth SELECT true; no row contents fetched | Remains separately covered by F9.3-007/F9.3-011. |
+| Validation migration | 20261129125309_m5_stage1_stage2_persistence.sql; blob fcb513e5ca4c039d5091a82a0fd04db031dbedaf | Header says validation project only; Session31 is historical evidence, not production approval. |
+| Validation project current state | Read-only connector returned “Database is possibly not accessible at the moment” | No retry; current live validation schema NOT RECHECKED. |
+| R8 gate | BLOCKED / NOT ACCEPTED | Production contract approval, migration baseline, backup/restore/rollback, trusted writer and actual DB read-back remain open. |
+| Session 488 report | [Session 488 report](session-reports/SESSION-2026-12-12-488-senior-M5-R8-production-persistence-catalogue-recheck.md) | No DDL/DML, migration, grant, deployment or credential changes. |
+
+---
+
+## Session 487 — M5 R10 O1–O7 proposed-criteria evidence map (12 December 2026)
+
+| Evidence | Exact result | Limitation / disposition |
+|---|---|---|
+| O1–O7 evidence map | M5_R10_O1_O7_PROPOSED_CRITERIA_EVIDENCE_MAP_SESSION487.md; blob 39011f414c0bb8c8f9281232d583935f15c02c78 | O1/O2/O5 partial; O3 bounded rule/test evidence, no representative real ground truth; O4 bounded host-state metadata; O6 no archive reader; O7 open. |
+| M5 exact test evidence | Actions 48984222318 at source SHA 8722e9f050851005c2b1db7ea7c75d58338e0393; M5 Python 287/287 | Overall run 5/6; anonymous API job blocked before HTTP because required GitHub Variables were absent. |
+| Owner decision | CF-M5-13 | O1–O7 remain [ENG] proposals; no owner confirmation or amendment inferred. |
+| Session 487 report | [Session 487 report](session-reports/SESSION-2026-12-12-487-senior-M5-R10-O1-O7-proposed-criteria-evidence-map.md) | Documentation/evidence map only; no tests or application changes. |
+
+---
+
+# Senior Session 486 — M5 R10 row-level evidence joins (12 December 2026)
+
+- R0 hygiene: repaired two historical WORK_REGISTER.csv quote-boundary defects; a structural parse now confirms 11 columns for every populated row.
+- Created M5_R10_ROW_LEVEL_JOIN_LEDGER_SESSION486.md; first-pass joins: R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows (substages disclosed), G-01…G-13 13/13.
+- Matrix revision 0.4 links the ledger. Session485 A–P 16/16 remains unchanged. All counts are traceability only, not criteria passes or acceptance.
+- Exact artifact/blob SHAs, prior CI runs and residuals are in the ledger. Inherited run evidence is not relabelled as Session486 testing.
+- O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED.
+- Session report: session-reports/SESSION-2026-12-12-486-senior-M5-R10-R-B2G-G-row-level-evidence-joins.md.
+
+---
+
+# Senior Session 485 — M5 R10 A–P first-pass evidence joins and latest B2G-8.3 reconciliation (12 December 2026)
+
+- Created `M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` with first-pass exact artifact/blob-SHA/validation/residual joins for all 16 A–P categories; updated R10 working matrix to v0.3.
+- A–P join count 16/16 is **traceability only**, not pass/acceptance. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending owner confirmation under CF-M5-13.
+- Preserved P4 and M5 source denominators: 145 hosts checked = 62 LIST-PARSEABLE + 83 non-parseable. Current 62-row assignment CSV has 58 PROFILE_OPEN, four verified reader profiles but assignment reconciliation open, and 50 NOT_ASSESSED.
+- Refreshed separate PR #29: live B2G-8.3 head `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions `48986698214` SUCCESS on exact head. Session 484 adds read-back-verifiable release pointer, per-resource body/marker integrity and bounded owned-cache LRU. B2G-8.3 remains OPEN/NOT SEALED; UNSIGNED_NETWORK_ONLY and snapshot NOT_PROVEN_NON_ATOMIC; no production key, device validation or deployment.
+- PR #32 bootstrap docs head for Session 485 `afc22b9178674cff190d099964c5794a5bee8a0e`; grouped evidence/control update commit `b011e1e25023c298186f6f8f916e7f09e9499c27`; latest tested source candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`. Actions `48984222318` 5/6 pass; M5 Python suite 287/287. Anonymous API probe failed closed before HTTP because repository Variables were absent; no request was sent.
+- 9.5 owner-accepted with explicit qualifications (D-B2G-038); 9.6 technical complete with qualifications; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No application source, canonical data, tests, database/schema/ACL/RPC, secrets/variables, provider, mail/push send, deployment, paid resource, PR lifecycle or Git history was changed. No production request or migration.
+- Next: continue R10 row-level joins for R0–R9, B0–B8, B2G-5…9 and G-01…G-13 using existing work-register items, decisions and reports. Do not repeat source research without a concrete reopen trigger.## Session 483 — 12 December 2026
+
+- R10 matrix v0.2: `M5_R10_CROSS_PACKAGE_ACCEPTANCE_MATRIX_SESSION482.md`; maps R0–R11, B0–B8, B2G-5…9, all legacy G-01…G-13 definitions/statuses and carry-forwards. The original A–P per-letter definition source and row-level evidence joins remain incomplete; matrix not complete.
+- Current PR #32 candidate `8722e9f050851005c2b1db7ea7c75d58338e0393`: Actions [48984222318](https://github.com/eduapexia-hub/apexia/actions/runs/48984222318) 5/6 jobs PASS; API job failed closed before HTTP due missing GitHub Variables. Mail, web/build, Python, B2G-7.3 and synthetic PG17 passed.
+- Actions [48984222267](https://github.com/eduapexia-hub/apexia/actions/runs/48984222267) isolated B2G-7.3 SUCCESS. Current API job failure is config BLOCKED, not route result.
+- `lib/supabase.ts` source fallback removed; modern publishable key and HTTPS project URL required. Login state tied to `supabaseConfigured()`. Local study profile remains local.
+- Supabase owner reports old keys deleted/revoked. PR #34 .env placeholder cleanup fetched back; no `sb_secret_` format remains in latest file; historical git objects remain.
+- Email source: Brevo, 275/day, gold/yellow; production mail v4/push v3 unchanged; real provider/Outlook tests not run.
+- M5 remains NOT ACCEPTED; B2G-8.3 OPEN; B2-F G-11 deferred; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session 482 — 12 December 2026
+
+- D-B2G-038: owner accepts B2G-9.5 with explicit qualifications; sole-owner review, not independent peer review.
+- B2G-9.6 technical product-track disposition complete with qualifications: `reviews/B2G-9.6_PRODUCT_TRACK_DISPOSITION_2026-12-12.md`; Session 482 report.
+- Email source facts: Brevo SMTP API, `BREVO_API_KEY`, `APEXIA_FEED_KEY`, owner cap 275/day and Apexia yellow/gold template. Production mail v4 remains active; candidate atomic reservation not deployed. No real provider send or Outlook render test.
+- Public `.env.example` placeholder correction in draft PR #34; owner reports exposed Supabase key deleted/revoked; history not rewritten.
+- Exact 9.4 source remains `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions 48974218163 SUCCESS, 6/6. Current source comment descendant requires new CI.
+- M5 remains NOT ACCEPTED; R10 cross-package matrix IN PROGRESS; B2G-8.3 OPEN; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session 481 — 12 December 2026
+
+- Owner decision D-B2G-037: project owner alone is the final reviewer/acceptance authority; do not request/add a second reviewer. Owner review is not independent peer review.
+- B2G-9.5 re-scoped to OWNER-ONLY TECHNICAL REVIEW AND FINDING DISPOSITION; READY FOR OWNER REVIEW / NOT STARTED / NOT PASSED. Review packet: `docs/project-control/reviews/B2G-9.5_OWNER_REVIEW_PACKET_2026-12-12.md`.
+- Exact tested source SHA `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS all 6 jobs; see Session 480 report. D-B2G-036 qualified 9.3 progression seal remains unchanged.
+- D-B2G-037 waives reviewer multiplicity only, not tests, manual/deployed/privacy/security evidence or F9.3-010 production DDL protection. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 480 — 12 December 2026
+
+- [Session 480 — B2G-9.4 exact-SHA integrated regression completed](session-reports/SESSION-2026-12-12-480-senior-B2G9-4-integrated-regression-completion.md).
+- Exact candidate `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, all 6 jobs passed. Mail 32/32; push 4/4; M5 Python 287; B2G-7.3 74/74; M3 189; M4 31; B2G-2 12/6/8/9; B2G-8.3–8.6 6/28/16/10/2; 688/688/688 route/sitemap parity. PostgreSQL17 synthetic contract and row-free Jobs API probe passed.
+- Fixed only two stale pre-9.1 test assertions: B2G-7.3 legacy-array compatibility plus additive cycle layer; B2G-2 family versus cycle-scoped authority assertions. No runtime/canonical data change.
+- D-B2G-036 qualified 9.3 development seal remains in force. Manual/deployed/security/production residuals remain final-audit/release gates; F9.3-010 blocks production DDL only. M5 not accepted; M6 not eligible.
+- Active PR workflow path: `.github/workflows/b2g93-mail-lifecycle.yml` (display name B2G-9.4 integrated M5 regression); temporary separate file removed.
+
+## Session 479 — 12 December 2026
+
+- Owner decision D-B2G-036 (DECISIONS.md): B2G-9.3 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS for development progression only; B2G-9.4 START AUTHORIZED. Manual/owner checks deferred to final M5 audit, not marked pass; independent review remains 9.5.
+- Session 479 report: session-reports/SESSION-2026-12-12-479-senior-B2G9-3-owner-approved-qualified-seal-and-b2g9-4-start.md.
+- Reused exact Session 478 evidence: source 9e1039e11c04a2d5aa34d840398f995df5101828; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS all four jobs; mail 32/32; push 4/4; full web regression; row-free API and synthetic PostgreSQL 17 candidate SQL/concurrency contract.
+- Added read-only exact-SHA B2G-9.4 integration workflow .github/workflows/b2g94-integrated-regression.yml. Run pending at Session 479 creation. It covers Node/Python/Deno, B2G-1/2/7/8/9, M2B/M3/M4, build, routes/links, static and SQL fixture checks; no production credentials/actions.
+- Production release gates remain open; F9.3-010 blocks production DDL only and no longer blocks 9.4 source regression. M5 not accepted; M6 closed/not eligible.
+
+## Session 478 — 12 December 2026
+
+- [Session 478 PostgreSQL 17 candidate migration-contract report](session-reports/SESSION-2026-12-12-478-senior-B2G9-3-postgresql-17-migration-contract.md) — new disposable PostgreSQL 17 fixture applies the exact mail/push candidates; DDL, ACL/RPC, UTC reservation, throttle rollover and concurrency assertions pass. Synthetic fixture only; not production baseline.
+- Exact candidate `9e1039e11c04a2d5aa34d840398f995df5101828`; Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) SUCCESS, all four jobs passed. Mail tests 32/32; push tests 4/4; full web regression and row-free Jobs API probe passed. Standalone probe [48971269923](https://github.com/eduapexia-hub/apexia/actions/runs/48971269923) also SUCCESS.
+- PR #32 OPEN/DRAFT/UNMERGED; PR #33 untouched. Production migration list remains empty; deployed mail v4/push v3 unchanged; no production operation.
+- F9.3-003/009 gained synthetic PG17 execution/concurrency evidence; F9.3-011 narrow ACL contract passed; F9.3-007 reachability confirmed/security open; F9.3-010 remains hard production-baseline blocker. B2G-9.3 not accepted/sealed.
+
+## Session 477 — 12 December 2026
+
+- [Session 477 frozen F9.3-001…011 finding matrix and mail-content safety integration](session-reports/SESSION-2026-12-12-477-senior-B2G9-3-frozen-finding-matrix-and-mail-content-integration.md) — consolidated scope, evidence, classification and remaining acceptance criteria for all eleven 9.3 findings; current PR #32 mail-content source integration; hard baseline and owner/manual/deployed gates.
+- Exact candidate source `9e69680e12ca2aba62f20d63b5ceb2c417de7155`; Actions [48960394976](https://github.com/eduapexia-hub/apexia/actions/runs/48960394976) SUCCESS (web-regression, mail-lifecycle, read-only anonymous Jobs API probe); standalone probe [48960399356](https://github.com/eduapexia-hub/apexia/actions/runs/48960399356) SUCCESS.
+- PR #32 remains OPEN/DRAFT/UNMERGED. PR #33 remains OPEN/DRAFT/non-mergeable on stale base; source content-safety changes were reapplied to #32, with no PR lifecycle action.
+- B2G-9.3 remains not accepted/not sealed; 9.4 not started; M5 not accepted; M6 closed/not eligible.
+
+# Session 476 — exact-head Jobs Data API reachability evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| PR #32 exact-head workflow | Actions 48956124042 SUCCESS at `c94a2bd72fea91879faa2845c549384d12e493fc`; probe, web-regression and mail-lifecycle jobs passed. | CI/source verification, not production security acceptance. |
+| Anonymous Jobs API routes | Nine named relation/projection/RPC requests returned HTTP 200; `jobs.watch_config` negative control returned HTTP 401. | Relation requests used HEAD/limit=0 and search RPC a unique no-match query; no row content was read. Confirms route reachability only. |
+| Probe implementation | Blob `fcc3f37e1b43a1dd73c426ae65c08a317806a256`; output withholds values and fails closed on blocked/unexpected results. | No MAINTAIN/maintenance HTTP operation attempted. |
+| PR #33 exact-head workflow | Actions 48591652171 SUCCESS at `738d500dd2c900205d1e7b150b57208a5aa8316d`; mail-lifecycle and web-regression passed. | Source candidate only; PR #33 remains non-mergeable/unmerged and production mail v4 unchanged. |
+| Mail content safety | Dynamic HTML fields escaped; HTTPS link and subject guards/tests present; `email_alerts` opt-out preserved in parent and child branches. | SOURCE REVIEWED/AUTOMATED PASS only; not deployed/provider verification. |
+| Production migration registry | Current Supabase migration list returned empty; project remains PostgreSQL 17.11 ACTIVE_HEALTHY. | CLI schema-only baseline/clean PostgreSQL 17 tests remain unavailable. |
+
+See [Session 476 report](session-reports/SESSION-2026-12-12-476-senior-B2G9-3-jobs-api-live-reachability-and-relay-verification.md).
+
+---
+
+# Session 475 — object-level ACL/default-privilege evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| Direct MAINTAIN ACLs | 104 non-owner tuples: service_role on 27 Jobs +27 public relations; anon/authenticated each on the same 25 public tables; owner/grantor postgres, no grant option. | Catalogue ACL evidence only; no direct MAINTAIN SQL or HTTP operation. |
+| Public anon/authenticated list | attempts, audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, follows, lesson_progress, lessons, mail_log, notifications_posts, plans, profiles, push_log, push_subscriptions, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions, tests. | RLS enabled on all 25; RLS does not remove object-level privileges. |
+| Postgres-owned defaults | 47 snapshot tuples remain; live has 59 in public/jobs, with 12 additional postgres self-grantee defaults in public (function 1, sequence 3, table 8). | Origin/timing of extra self-grants unresolved. |
+| Future public-object client defaults | postgres owner defaults give anon/authenticated eight table privileges, three sequence privileges and function EXECUTE. | Existing policy, not part of 12-tuple delta; needs consumer review and future-object tests. |
+| Provider defaults | 48 supabase_admin default tuples in public; additional provider-managed schemas excluded from application package. | Preserve; no provider ACL changes. |
+| Tool boundary | Supabase migration list returned empty; CLI and local repository checkout unavailable in this runtime. | No CLI schema-only dump or clean-PostgreSQL validation. |
+
+See [Session 475 report](session-reports/SESSION-2026-12-12-475-senior-B2G9-3-object-level-least-privilege-disposition.md) and [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+---
+
+# Session 474 — ACL/default-privilege evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| Direct relation ACLs | Snapshot expands to 777 table/sequence privilege tuples; all are present live. Live adds 104 MAINTAIN tuples: service_role on 27 Jobs relations and 27 public relations; anon/authenticated each on 25 public tables. | Database-level ACL evidence; no direct SQL maintenance or HTTP operation was attempted. |
+| Public MAINTAIN scope | The 25 anon/auth public tables are RLS-enabled and include mail_log, push_log and push_subscriptions. | MAINTAIN is separate from row visibility; HTTP callability is unverified. |
+| Schema/function ACLs | Seven schema privilege tuples and 29 function EXECUTE tuples match the 28-Nov snapshot. | Does not prove every role-membership/inheritance path outside this comparison. |
+| Default privileges | All 47 snapshot Postgres-owned default-privilege tuples exist live. Live additionally has 12 Postgres-grantee tuples and 48 supabase_admin tuples. | Snapshot expressly excludes provider-managed supabase_admin defaults; exact provenance requires fresh CLI/catalogue review. |
+| PostgreSQL privilege semantics | PostgreSQL 17 MAINTAIN includes VACUUM, ANALYZE, CLUSTER, REFRESH MATERIALIZED VIEW, REINDEX and LOCK TABLE. | No operation attempted; this is not evidence of public HTTP exploitability. |
+
+See [Session 474 report](session-reports/SESSION-2026-12-12-474-senior-B2G9-3-acl-and-default-privilege-reconciliation.md), [Session 473 baseline manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md) and [PostgreSQL 17 privilege documentation](https://www.postgresql.org/docs/17/ddl-priv.html).
+
+---
+
+# Session 473 — production migration-baseline structural evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| 28-Nov schema snapshot | Blob `b5cf29aae63cc21d15372d62198e318718a2d7b0`; declares 46 tables, 8 views, 7 sequences, 9 functions, 45 policies, 4 triggers, 17 explicit indexes, 161 constraints; 220 GRANT statements and 2 REVOKEs. | Snapshot header says current state, not historical migration chain; excludes provider-managed extension objects and `supabase_admin` default ACLs. |
+| Live public/Jobs relation parity | 61 identities/types match: 46 tables, 8 views, 7 sequences. | Names/schema/type set only; not full definitions or provider-managed schemas. |
+| Column names | All 46 tables have matching column-name sets and counts. | Types, defaults, nullability, collation, identity/generated expressions, comments and order not compared. |
+| Functions and policies | Nine function identity signatures and 45 schema/table/policy-name identities match. | Function bodies/ACLs and policy expressions/roles were not compared in this manifest pass. |
+| Constraints / indexes | 161 constraint names match; 17 explicit snapshot index names present live. | Constraint relation/definition and index definitions not compared; live has 87 total indexes including constraint-backed indexes. |
+| RLS / triggers | RLS-enabled set matches across 46 tables; all four application triggers in snapshot observed live. | Live has 13 additional non-internal triggers in cron/realtime/storage provider schemas. No trigger tests run. |
+| Production migration history | Migration listing empty; `to_regclass('supabase_migrations.schema_migrations')` false. | No migration-history record created or stamped; full baseline remains open. |
+
+See [Session 473 baseline recovery manifest](PRODUCTION_MIGRATION_BASELINE_RECOVERY_MANIFEST_SESSION473_2026-12-12.md) and [Session 473 report](session-reports/SESSION-2026-12-12-473-senior-B2G9-3-production-baseline-structural-reconciliation.md).
+
+---
+
+# Session 472 — Jobs API consumer and migration-baseline evidence
+
+| Evidence | Exact observation | Limitation |
+|---|---|---|
+| Actions `48949985733` | SUCCESS at source SHA `57337afe570dbbb036b3dd84ecc20cf457a06170`; nine anonymous Jobs routes/projections HTTP 200; `jobs.watch_config` negative control HTTP 401. | HEAD + `limit=0` relations and unique no-match RPC; no relation rows returned; not a security pass or breach proof. |
+| PR #32 source-to-head compare | Seven commits ahead from tested source SHA to the fetched Session 472 relay checkpoint `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5`; all changed paths are documentation/report files only. Main Session 472 grouped control/report commit `1ef2034357a5a6d6fba87369f3aa9a55bc9c7f07`; subsequent relay-alignment commits `79e732bc851fdb7d616e7bfd3e6deaac368eec28` and `9181133e96bb27ed1cb1ccbca8e0c8ad35c06ca5` are also documentation-only. Re-fetch the live branch pointer before any new write. | Reuses the existing exact-SHA probe; no rerun was needed. |
+| First-party search files | `app/jobs/pages/search.js` loads static `/jobs/search.json` and `/jobs/search-terms.json`; `app/jobs/_gen/build.mjs` generates them from committed static data. | Bounded first-party source review only; no external-consumer absence claim. |
+| Organisation repositories | Two visible repositories: `apexia` and developer-tooling `agent-toolkit`; the latter README describes a tooling environment, not a Jobs REST client. | GitHub code-search index reports false for both private repositories. External/partner consumers remain UNKNOWN. |
+| Production catalogue | 54 public/jobs relations, 9 application functions, 45 policies; Jobs = 19 base tables + 8 views; client SELECT on 3 base tables + 8 views. | Catalogue metadata only; no application row contents retrieved. |
+| Function/trigger catalogue | `jobs.search` is SECURITY DEFINER and anon/auth executable; six public SECURITY DEFINER functions also anon/auth executable; trigger mappings and two invoker trigger functions with mutable search_path recorded in Session 472 report. | No function invocation except the row-free unique no-match search probe; no trigger test or ACL change. |
+| Production migration registry | `list_migrations` returned []; `to_regclass('supabase_migrations.schema_migrations')` false. | No migration registry was created or stamped. |
+| Candidate migration absence | `last_attempt_at`, `reserve_mail_daily_slot`, `push_rate_limits`, `consume_push_rate_limit` absent by current catalog-name/presence checks. | The exact production schema remains unreconciled with the archived snapshot/CLI migration chain. |
+
+See [Session 472 report](session-reports/SESSION-2026-12-12-472-senior-B2G9-3-jobs-api-consumer-and-migration-baseline-reconciliation.md), [B2F migration recovery archive](../../supabase/migrations/README-B2F-RECOVERY.md), [B2F production security compatibility plan](B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md) and [Jobs Data API least-privilege design](JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md).
+
+---
+
+# Session 471 — Jobs API HTTP confirmation evidence
+
+| Evidence | Exact result | Limitation |
+|---|---|---|
+| PR #32 | OPEN/DRAFT/UNMERGED; tested source candidate `57337afe570dbbb036b3dd84ecc20cf457a06170` | Later descendants contain project-control documentation only; no merge/deploy. |
+| Earlier HTTP result | Actions `48646292140` SUCCESS at `9a95980...`; Jobs base relations/views/RPC HTTP 200; negative control 401 | Three base relation Range 0-0 checks returned one projected sample row each to runner. |
+| Corrected HTTP result | Actions `48949985733` SUCCESS at exact source `57337afe570dbbb036b3dd84ecc20cf457a06170`; nine anonymous relation/field/RPC routes HTTP 200; negative control HTTP 401 | Relations use HEAD + limit=0; no rows returned. Reachability only, not security pass. |
+| Supabase metadata | ACTIVE_HEALTHY PostgreSQL 17.11; migration list empty; eight Jobs SECURITY DEFINER views and seven public/jobs SECURITY DEFINER function warnings | Read-only metadata; migration baseline unreconciled. |
+| PR #33 | OPEN/DRAFT/UNMERGED at `738d500dd2c900205d1e7b150b57208a5aa8316d` | Base SHA `3ed71f8...` stale; leave unchanged pending stack reconciliation. |
+| Production boundary | No DDL/DML/grants/RLS/Exposed Schemas/deploy/Cron/provider/data/secrets changes | Baseline and explicit owner approval required. |
+---
+
+## Preserved historical records
+
+# Session 470 — Jobs API anonymous access and probe evidence
+
+| Evidence | Exact result | Limitation |
+|---|---|---|
+| PR #32 | OPEN / DRAFT / UNMERGED; candidate `42b0f3a663f63349aeb0e65bb105b0c14786da70` | Based on PR #31 head `b4f50c6...`; no merge or deploy. |
+| Prior CI | Run 48635611405 SUCCESS on `915dc2839a0a2182490aec9127b4057df9e0b887` | Predates new probe; cannot be carried forward to 42b0f3a. |
+| Current CI query | No Actions runs and no combined statuses on `42b0f3a...` | New probe has not been executed by Actions. |
+| Anon role simulation | `job_sources` 215 rows; `job_notices` 7 rows; `jobs_live_version` 1 row | Aggregate counts only; no row values fetched. Not HTTP proof. |
+| RLS/policies | All three tables RLS enabled; source and live-version policies `USING(true)`; notice policy `state='published'` | FORCE RLS false; grants and policies allow the simulated anon role to select. |
+| Column privilege | Anon can SELECT source watch/parser/egress/diagnostic columns and notice memo/payload/signature/source-file/stage columns | Metadata only; no values fetched. |
+| Source population | 215/215 source rows currently enabled; 0 disabled | No disabled-row overexposure at this snapshot; broad column visibility remains. |
+| First-party search | Static `/jobs/search.json` generated by Jobs build; checked Jobs page/build uses no Jobs view/RPC caller | Bounded source review; external/partner consumers UNKNOWN. |
+| B2F candidate | Enabled-only source policy, column grants and curated security-invoker projections exist in validation-only migration | Not production authority; do not replay. |
+| HTTP probe | Script committed; HEAD/zero-row field checks, no-match RPC, negative control | Local DNS blocked; Actions run absent; HTTP NOT RUN. |
+| Production boundary | No SQL/ACL/RLS/schema/function/data mutation | Migration registry empty; baseline and specific owner approval required. |
+
+---
+
+| Evidence | Exact result | Limitation |
+|---|---|---|
+| PR #32 | Starting head 83859da0965493a20e924cbc4a11af2e7669e268; OPEN/DRAFT/UNMERGED | Re-fetched before design write. |
+| Actions | 48632752034 SUCCESS; web-regression and mail-lifecycle passed | Source suites only; no SQL/HTTP/device/provider proof. |
+| Security Advisor | Eight Jobs SECURITY DEFINER views; jobs.search anon-executable at /rest/v1/rpc/search | Advisor route mapping, not captured HTTP response. |
+| Live definitions | Eight view projections and both Jobs functions re-read | No individual contact/user/endpoint values queried. |
+| Migration registry | Empty | No authoritative migration ledger; production DDL/ACL blocked pending baseline recovery. |
+| Consumer search | Static /jobs/search.json first-party path; GitHub indexed searches returned zero matches | No consumer found in checked paths/index; external consumers UNKNOWN. |
+| Design | Private operational Jobs schema + static first-party artifacts recommended | Candidate only; consumer inventory and owner approval required. |
+
+---
+
+## Session 468 historical evidence
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack at takeover | PR #30 OPEN/DRAFT at `d79ce579bff0ead40410d89149adca146bc1c472`; PR #31 OPEN/DRAFT at `b4f50c6ab5716a1365645298347e6cc46e63145b`; PR #32 OPEN/DRAFT at starting HEAD `3ed71f8b8981beaf059b885d09873b2b0ae6ea5d`, based on PR #31 | Three-PR stack was re-fetched; all unmerged. Session 468 changes control docs only. |
+| Owner Data API setting | Owner confirms `jobs` is in Exposed schemas; screen reported 25/54 tables and 7/9 functions selected | Confirms the Jobs schema configuration. The screen-wide counts do not match the Jobs-only catalogue denominator and are not yet reconciled. |
+| Jobs catalogue | 19 base tables, 8 views, 2 functions; all eight views owned by postgres and `security_invoker=false` | Live production catalogue; no data writes. |
+| Eight view grants | anon/authenticated effective SELECT on all eight views; owner-role SQL simulation reads all eight | Permission-layer public read path. No HTTP/PostgREST request was run. |
+| View payload scope | authority view includes `contact` and `notes`; source view includes watch URLs/parser; watch view includes parser/transport configuration | Column definitions and aggregate counts only; no field values or individual contacts inspected. |
+| Anonymous search | `jobs.search(text)` SECURITY DEFINER with anon/auth EXECUTE; `jobs.search('')` as anon returns 40 rows | Function is executable under database role simulation; no authenticated HTTP/RPC route test. |
+| Underlying tables | Client SELECT only on job_notices, job_sources, jobs_live_version; all three have RLS/public SELECT policies. Other 16 Jobs base tables deny direct SELECT. | View owner privileges bypass the underlying client-table grants/RLS boundary; no direct DML on 27 audited relations was found. |
+| Function edge | `bump_live_version()` SECURITY INVOKER trigger routine, default/PUBLIC EXECUTE metadata, no explicit search_path | No direct invocation/HTTP trigger path demonstrated; separate cleanup review only. |
+| First-party consumer check | Jobs search uses static `/jobs/search.json`; checked Jobs page/build files did not call the eight views or `jobs.search` | Targeted first-party source review; does not exclude external/partner consumers. |
+| Historical SQL artifact | `20261128184501_b2f_staging_security_remediation_20261128.sql` declares isolated validation only / not production-approved | Do not replay or treat as production baseline. |
+| Production migration registry | Supabase migration listing remains empty | Reconstruct authoritative live baseline before DDL/ACL/RPC work. |
+| Non-actions | No DDL/DML, grants, revokes, RLS/policies, function deployment, HTTP test, app build/CI or production mutation | This report is a read-only catalogue/source review; F9.3-007/011 stay open. |
+
+---
+
+## Historical evidence — Session 467
+
+
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #30/#31 OPEN/DRAFT/UNMERGED; PR #32 OPEN/DRAFT/UNMERGED, base PR #31, with subsequent documentation-only descendants; last code-changing/CI-tested SHA `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Preserves #30 → #31 → #32; no merge/branch rewrite. |
+| Final exact-head CI | [Actions 48547797519](https://github.com/eduapexia-hub/apexia/actions/runs/48547797519) SUCCESS at `2032052718d0a5e3503beadf8e74b1b731bf36d0` | Both jobs/all steps passed: Node guard; mail Deno tests; mail/push function checks; push validation tests; TS/build; B2G-8.3–8.6. No SQL execution, real DB concurrency, provider or manual testing. |
+| F9.3-005 | Alert disclosure correction in PR #32 | False disabled/inactive and unconditional unsubscribe claims removed; individual delivery remains unverified/not guaranteed. |
+| F9.3-009 | `last_attempt_at`, advisory-locked UTC daily `reserve_mail_daily_slot`, mocked RPC tests | Source candidate only. Production lacks column/RPC; CI does not prove real PostgreSQL concurrency. |
+| F9.3-003 | Endpoint/key-matched unsubscribe and `push_rate_limits`/`consume_push_rate_limit` candidate | Push type-check/tests pass; production v3 lacks endpoint/RPC/table; news/reengage/test modes remain disabled. |
+| F9.3-011 | Candidate revocations of browser-role mail/push registry grants and client `mail_sent_today()` execution | Read-only broad grants found; revocations unapplied. Broader jobs SECURITY DEFINER/API review open. |
+| Mail migration | `20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql` | Hand-authored via GitHub API; not CLI-generated, clean-DB parsed/executed, concurrency tested or independently reviewed. |
+| Push migration | `20261210124000_b2g93_push_rate_limit_production_candidate_20261210.sql` | Hashed bucket throttle table/RPC; 24h TTL only for rate-limit buckets, not subscription/log retention. Hand-authored/not DB-validated. |
+| Production state | mail v4, push v3 active; proposed mail column/RPC and push rate-limit table/RPC absent; migration listing empty | No migration/deploy applied; reconstruct authoritative baseline before DDL. |
+| Least privilege/API | mail_log/push_subscriptions/push_log RLS/no policies; broad anon/auth grants; mail_sent_today client-executable; eight SECURITY DEFINER jobs views | Catalog metadata only; PostgREST exposure unverified; no direct HTTP exploit shown. |
+
+---reshed production metadata
+
+| Evidence | Exact result | What it proves / limitation |
+|---|---|---|
+| PR stack | PR #30 OPEN/DRAFT at d79ce579bff0ead40410d89149adca146bc1c472; PR #31 OPEN/DRAFT at b4f50c6ab5716a1365645298347e6cc46e63145b; PR #32 OPEN/DRAFT on new branch | PR #32 is stacked on PR #31; no merge or branch rewrite. |
+| Source correction | Commit 9c8095050d27d6d96f625aefaa037a3a4751ca0c; seven intended source paths | Five UI surfaces, onboarding metadata and truthfulness guard changed; source-only. |
+| Guard fix | Commit bd91d8cd0f67e124cd6df85adc3cd7166b7e74e5 | Relaxes one over-specific phrase assertion; no application behavior change. |
+| Exact-PR Actions | Run 48543867615 FAILED in Node truthfulness guard; web-regression passed. Follow-up 48544455783 IN_PROGRESS at record time. | Do not claim CI passed until follow-up completes on exact source SHA. |
+| Production functions | mail-lifeline ACTIVE v4; push-lifeline ACTIVE v3 | Read-only metadata; functions unchanged. |
+| Migration listing | Empty | No production migration applied; missing ledger remains a DDL prerequisite. |
+| Security advisor | Eight SECURITY DEFINER jobs views; seven anon and seven authenticated function warnings; 20 RLS-enabled/no-policy tables | Advisor evidence is a review input, not proof of exploit. |
+| jobs role access | anon/auth have schema USAGE and SELECT on all eight jobs views; pgrst.db_schemas returned NULL | PostgREST exposed-schema reachability unverified; no HTTP exploit demonstrated. |
+| Source static review | 13 targeted source-copy invariants checked | Static review only, not Node guard/full CI. |
+
+---
+
+## Historical evidence baseline — Session 466
+
 
 | Evidence | Exact result | What it proves / limitation |
 |---|---|---|
@@ -2877,3 +3282,8 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Read-only has_table_privilege query for anon and authenticated returned true for SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log.
 - RLS is enabled and pg_policies has zero rows for mail_log. This default-denies normal row operations but does not protect TRUNCATE or REFERENCES; see PostgreSQL Row Security Policies and Privileges documentation: https://www.postgresql.org/docs/16/ddl-rowsecurity.html and https://www.postgresql.org/docs/16/ddl-priv.html.
 - A direct PostgREST/HTTP TRUNCATE path was not demonstrated. Treat this as excessive table-level ACL exposure, not proof of a successful remote exploit. Revoke anon/auth privileges in a reviewed migration; no production change made.
+
+
+
+
+- Session 483 addendum: A–P definitions recovered from `docs/m5/M5_BASELINE.md` and mapped in R10 v0.2; exact evidence joins remain open. CF-M5-13 keeps O1–O7 owner confirmation pending.

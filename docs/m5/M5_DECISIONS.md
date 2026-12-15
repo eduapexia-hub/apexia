@@ -44,3 +44,12 @@ The recovered historical `apexia_synthesis/data/authorities.json` contains 214 u
 This decision does not replace AD-M5-05, AD-M5-12 or the detailed CF-M5-07 requirements. Historical parser metadata, observed P4 page family and operational reader disposition are different fields. Keep 13 family + 2 listing adjudications open, record 19 literal old-parser/M5-family differences separately, keep seven historical/current public-label differences open, and leave M5-FA-023 for B2 adjudication. The 62-row P4-derived register remains reconstructed, and the remaining 152 historical rows receive no inferred modern family.
 
 No canonical data, parser, reader, app, DB, migration or deployment change is authorised by this decision. B2 remains OPEN, B6 PARTIAL, G-02 FAIL, M5 NOT ACCEPTED and M6 CLOSED.
+
+
+AD-M5-17 — Captured-title classifier calibration (Session 489).
+
+A source-linked, title-level regression sample is stored in `app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv`. It contains 71 exact titles from six already-captured issuer pages, across four P4 reader labels that remain reconstructed under CF-M5-07. Labels are provisional single-pass technical manual labels, not owner-approved ground truth, a representative population, or an independent inter-rater study.
+
+The sample supports: explicit waiting/selected/eligible/passed candidate lists and appointment-in-post outcomes as Result; explicit recruitment/contractual/walk-in invitations as Application; and conservative Unclassified handling for requisitions, vacancy-status feedback/lists, interview schedules and non-recruitment notices. "Revised" alone is not a Corrigendum signal. Preserve explicit correction terms and the tender-type negative control. No real captured Admit card title is present, so that class remains synthetic-only in this evidence set.
+
+Refinement/reversal condition: a source-grounded false positive/negative in a wider holdout or an owner-approved change to the six-kind semantics. Do not infer authority/family identity from this sample or use it to close CF-M5-07/CF-M5-12. No canonical data, persistence, production or deployment authority is conferred.
