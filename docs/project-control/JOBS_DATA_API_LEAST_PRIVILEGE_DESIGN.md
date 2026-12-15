@@ -270,3 +270,49 @@ This corroborates role-level provenance for publisher and verification statement
 
 Both `extensions.digest(text,text)` and `extensions.digest(bytea,text)` remain postgres-owned pgcrypto members. Live `has_function_privilege` checks are true for anon, authenticated, service_role, supabase_read_only_user, dashboard_user and postgres on both overloads. Existing object ACLs are not changed by ALTER DEFAULT PRIVILEGES.
 
+
+
+## Session 500 addendum — exact Jobs view projections and SECURITY DEFINER function disposition (15 December 2026)
+
+### Fresh read-only catalogue result
+
+A fresh PostgreSQL 17.11 catalogue query returned all eight target Jobs views. Every view is owned by `postgres`, has no `security_invoker=true` reloption (`reloptions=[]`), and has effective SELECT for both `anon` and `authenticated`. No view data rows were queried.
+
+| View | Current projection / predicate | Read-only security disposition |
+|---|---|---|
+| `jobs.authority_public` | `slug, name, name_bn, host, category, roles, public_label, status, origin, contact, notes, source_url`; predicate `status <> 'retired' OR host IS NOT NULL`. | `contact` and `notes` require explicit public-data approval; not safe to assume all contact JSON/notes are public. |
+| `jobs.exam_public` | `slug, name, name_bn, authority_slugs, stages, subjects, posts_covered, source_url`; no publication predicate. | Could support public taxonomy, but keep private/static until a public projection contract is approved. |
+| `jobs.notice_public` | `host, item_key, kind, title, memo, href, start_date, end_date, deadline, public_state, authority_slug`; predicate `state='published'`. | Published predicate is useful; `memo` still needs classification and column-level approval. |
+| `jobs.post_public` | `slug, name, name_bn, group_code, department_slug, source_url`; no publication predicate. | Likely public taxonomy, but no current database API consumer has been evidenced; static artifact remains the first-party contract. |
+| `jobs.register_public` | `key, title, total, named, members` (aggregated authority slugs); no publication predicate. | Treat counts/member coverage as internal until a product use is approved. |
+| `jobs.source_public` | `slug, name, host, category, cadence, status, public_label, watch_urls, parser`; predicate `enabled`. | `watch_urls` and `parser` are ingestion/monitoring configuration and should not be public by default. |
+| `jobs.vacancy_public` | `slug, title, authority_slug, posts, notice_ref, posted_on, deadline, selection_method, source_url`; no publication-state predicate. | Do not expose until linkage to a published notice and vacancy publication lifecycle are enforced. |
+| `jobs.watch_public` | `authority_slug, host, cadence, listing_url, parser_family, methods, tls_profile, deep_links, district_path`; predicate `enabled`. | Crawler, transport and routing configuration; internal operational data, not a public catalogue. |
+
+The exact-head HTTP probe exercised only three of these eight views: `authority_public`, `source_public`, and `notice_public`. The remaining five view routes were not individually probed. The probe also checked the three previously identified Jobs base relations/projections and `jobs.search`; relation requests used HEAD/`limit=0`, so no relation row bodies were returned.
+
+### Fresh SECURITY DEFINER function definitions and consumers
+
+A read-only `pg_proc` query confirms all seven functions are owned by `postgres`, SECURITY DEFINER, and effectively executable by both `anon` and `authenticated`. The result below distinguishes authorization/policy helpers, trigger infrastructure, public search and operational aggregates:
+
+| Function | Live definition / dependency | Recommended disposition |
+|---|---|---|
+| `jobs.search(q text)` | SQL, STABLE, fixed search path `jobs, pg_temp`; combines authority, exam, post and published notice matches; returns up to 40 rows. `coalesce(q,'')` means an empty/null query becomes `%%` and can return the first 40 matching records. | Anonymous route is confirmed reachable, but only the unique-no-match case was tested. First-party search currently uses generated static JSON. Unless the owner explicitly retains this public API, prefer private/static-only; otherwise define a narrow invoker-based API with non-empty bounded input and safe columns. |
+| `public.apexia_current_profile_role()` | Returns `profiles.role` for `id=auth.uid()`; fixed `public, pg_temp` search path. Referenced by the own-profile role policy (see Session469 dependency review). | Preserve policy semantics; check whether anon invocation is needed (it returns no matching profile for null UID). Do not blanket revoke without replacing/testing the policy dependency. |
+| `public.is_owner_admin()` | Returns whether `auth.uid()` has role `owner`; fixed `public, pg_temp` search path. Used by owner authorization RLS policies, including Storage policy dependencies recorded in the existing design. | Preserve execution for policy evaluation; ensure only the current UID is evaluated. Do not blanket revoke or change security mode without policy regression tests. |
+| `public.handle_new_user()` | SECURITY DEFINER trigger function; inserts a `student` profile for `NEW.id`; enabled trigger `on_auth_user_created` on `auth.users`. Its configured search path is `public`. | Trigger-only infrastructure. Preserve the enabled trigger and profile initialization. Evaluate direct client/PUBLIC EXECUTE separately and prove the trigger still works before any approved ACL change. |
+| `public.prevent_profile_role_escalation()` | SECURITY DEFINER trigger function; rejects untrusted insert/update changes to privileged roles; enabled trigger `trg_prevent_profile_role_escalation` on `public.profiles`. Search path `public, pg_temp`. | Critical role-escalation guard. Preserve the trigger/function behaviour; test trusted and untrusted paths before any separately approved ACL/search-path change. |
+| `public.mail_sent_today()` | Counts `public.mail_log` rows with status `sent` since current day boundary; SECURITY DEFINER, search path `public`. | Aggregate operational metric; no intended public consumer established here. Prefer trusted admin/server access, subject to complete caller search and approval. |
+| `public.push_sub_count()` | Counts alert-enabled rows in `public.push_subscriptions`; SECURITY DEFINER, search path `public`. | Aggregate operational metric; no intended public consumer established here. Prefer trusted admin/server access, subject to complete caller search and approval. |
+
+Only `jobs.search` among these seven functions was exercised by the Session500 anonymous HTTP probe. The six `public.*` functions were not invoked. Trigger-return functions are deliberately not called as HTTP probe targets.
+
+### Current API-contract recommendation
+
+The owner's confirmation that there are no third-party RPC consumers resolves the prior **RPC** consumer uncertainty, but does not itself select a public Jobs REST/RPC contract or prove all possible external REST consumers absent. The existing first-party web search uses generated static `/jobs/search.json` artifacts (Sessions469/472). Accordingly, retain the earlier **private operational Jobs schema + static first-party artifacts** proposal as the preferred design candidate unless the owner identifies a supported database API requirement. This is not authorization to change the exposed-schema list or production ACLs.
+
+The current dashboard evidence still shows `jobs` among exposed schemas, 25/54 tables and 7/9 functions exposed, with automatic exposure of new tables ON. The exact per-object toggles among the 25/54 and 7/9 were not enumerated by the owner's screenshots. The current anonymous probe proves only the specific route statuses listed in the Session500 report.
+
+### Production-safety boundary
+
+The production application migration registry remains empty and the authoritative schema-only/migration-provenance baseline remains absent. **F9.3-010 therefore continues to block every production DDL, view change, function alteration, GRANT/REVOKE, RLS/policy or Data API exposed-schema change.** Do not perform a blanket revocation or switch all views to SECURITY INVOKER: RLS-enabled base tables with no policies could turn intended public projections into empty results, and policy/trigger helper functions have dependencies. Any future migration needs per-object caller proof, an explicit owner API-contract decision, a reproducible production baseline, clean-database tests, dependency/rollback verification and specific owner approval. No production object or setting was changed in Session500.
