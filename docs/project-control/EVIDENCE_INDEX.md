@@ -1,3 +1,12 @@
+## Session 499 — current Data API configuration and least-privilege evidence (15 December 2026)
+
+- Report: [Session499](session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md).
+- PR #32 tested workflow candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae`; integrated run [49608276870](https://github.com/eduapexia-hub/apexia/actions/runs/49608276870) 5/6 PASS; standalone row-free probe [49608276835](https://github.com/eduapexia-hub/apexia/actions/runs/49608276835) preflight blocked; isolated B2G-7.3 [49608276774](https://github.com/eduapexia-hub/apexia/actions/runs/49608276774) PASS. Both Supabase variables were empty in the fresh Actions environment; no HTTP request was sent.
+- Owner Dashboard evidence: Data API enabled (owner-reported); schemas `graphql_public`, `jobs`, `public`; 25/54 tables and 7/9 functions exposed; automatic exposure of new tables ON; `net`/`extensions` not in exposed schema list. Owner confirms no external RPC consumers.
+- Read-only PG17 production metadata and Advisor: eight postgres-owned SECURITY DEFINER Jobs views with anon/auth SELECT; seven SECURITY DEFINER functions with anon/auth EXECUTE (including two trigger-return functions attached to enabled triggers); see Session499 report for exact objects/projections. No row contents were read.
+- F9.3-007/010/011 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; G-11 deferred. No production changes.
+---
+
 ## Session 498 — live-head/configuration/relay reconciliation (15 December 2026)
 
 - Report: [Session498](session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md).

@@ -1,3 +1,7 @@
+## New report — 15 December 2026 (Session 499)
+
+| [Session 499 — current Data API configuration and security reconciliation](SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Captures owner Data API settings and no-external-RPC confirmation, retests the exact current PR head, and records read-only PostgreSQL/Security Advisor findings for Jobs views/functions. No production changes; Actions Variables still do not reach the fresh job environment. |
+
 ## New report — 15 December 2026 (Session 498)
 
 | [Session 498 — live-head configuration and relay integrity reconciliation](SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md) | Senior / `B2G9-3-LIVE-HEAD-CONFIG-RELAY-498` | Verifies live PR #32 head, exact integrated CI and Supabase metadata; corrects the distinction between owner-confirmed Jobs schema exposure and unresolved net/extensions settings; identifies a stale Library manual mirror (replacement remains outstanding) and refreshes project-control indexes. No production or credential changes. |

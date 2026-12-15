@@ -1,4 +1,23 @@
-# Authoritative current state — Session 498 (15 December 2026)
+# Authoritative current state — Session 499 (15 December 2026)
+
+## Session 499 — current Data API configuration and read-only security reconciliation (15 December 2026)
+
+PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, base `senior/control-centre-m5-m6-reset-2026-12-10`. Starting HEAD `bc7ad40cd6380707cc38e9eb20734d8827172968`; tested workflow candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae` after a comment-only annotation in the existing probe workflow.
+
+Fresh exact-candidate Actions: [integrated 49608276870](https://github.com/eduapexia-hub/apexia/actions/runs/49608276870) **5/6 PASS** (M5 Python, web regression, mail lifecycle, clean PostgreSQL 17 contract and B2G-7.3 synthetic suite); the sole API job failed closed before HTTP. [Standalone probe 49608276835](https://github.com/eduapexia-hub/apexia/actions/runs/49608276835) also failed before HTTP because both repository `vars` values were empty in the fresh event after the owner reported saving them. Logs state no request sent. [B2G-7.3 49608276774](https://github.com/eduapexia-hub/apexia/actions/runs/49608276774) PASS. No current-head HTTP proof.
+
+Owner Dashboard evidence: Data API enabled (owner-reported; separate confirmation screenshot not attached); exposed schemas exactly `graphql_public`, `jobs`, `public` (3/3); 25/54 tables exposed; 7/9 functions exposed; automatically expose new tables ON. `net` and `extensions` are absent from the selected exposed-schema list. Owner confirms no third-party RPC consumers; only Apexia itself uses RPC. Do not confuse this with preventing anonymous internet callers from reaching public routes.
+
+Read-only production catalog/Advisor checks: eight `jobs` SECURITY DEFINER views are `postgres`-owned and have anon/auth SELECT; their projections include contact/notes, notice memo and source/watch/parser/TLS/deep-link metadata. Seven SECURITY DEFINER functions have anon/auth EXECUTE; two are enabled trigger-return routines and must be preserved, while other ordinary-return routines require an object-by-object RPC/exposure review. Advisor also notes pg_net in public, leaked-password protection disabled, two mutable-search_path routines and 20 RLS-enabled/no-policy tables. No HTTP row reads or production changes.
+
+F9.3-007 OPEN (current probe blocked before HTTP); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC/migrations (application migration registry empty; authoritative schema-only/provenance baseline absent); F9.3-011 OPEN (Jobs/public least-privilege findings remain). B2G-9.3 qualified owner seal only for development progression; B2G-9.4 complete; 9.5 owner-accepted qualified; 9.6 technical complete qualified. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.**
+
+**Next:** owner sends a redacted screenshot of the repository's GitHub Actions **Variables** tab, showing only the two exact variable names; no values. Do not paste keys or URLs in chat. No production privilege/API setting change before F9.3-010 and specific approval.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md`.
+---
+
+## Previous checkpoint — Session 498 (15 December 2026)
 
 ## Session 498 — live-head configuration and relay integrity
 

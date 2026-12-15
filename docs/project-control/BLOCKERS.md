@@ -1,3 +1,14 @@
+## Session 499 — Data API settings and current-head security gate (15 December 2026)
+
+- Fresh PR #32 candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae`: integrated run [49608276870](https://github.com/eduapexia-hub/apexia/actions/runs/49608276870) **5/6 PASS**; sole failure is the anonymous Data API preflight. Standalone [49608276835](https://github.com/eduapexia-hub/apexia/actions/runs/49608276835) also stops before HTTP. Both env values are empty in the fresh run; logs say no request was sent. B2G-7.3 [49608276774](https://github.com/eduapexia-hub/apexia/actions/runs/49608276774) PASS.
+- Owner dashboard screenshots: exposed schemas `graphql_public`, `jobs`, `public` (3/3); `net` and `extensions` absent; 25/54 tables and 7/9 functions exposed; automatic exposure of new tables ON. Data API Enabled is owner-reported; confirmation screenshot not attached. Owner confirms no external RPC consumers; only Apexia itself uses RPC.
+- **F9.3-011 remains OPEN.** Supabase Advisor reports eight critical SECURITY DEFINER views in `jobs`; anon/auth have SELECT on all eight. Their projections contain contact/notes, memo, parser/watch URL, TLS/deep-link and related operational metadata. Seven SECDEF functions have anon/auth EXECUTE; two are enabled trigger functions and must be preserved. Ordinary-return functions require separate intention/exposure review. No production privilege or API setting changed.
+- Additional Advisor items: `pg_net` in public, leaked-password protection disabled, mutable search paths on `jobs.bump_live_version` and `public.touch_syllabus_map`, and 20 RLS-enabled/no-policy tables. Keep separate from any narrowly scoped ACL migration.
+- **F9.3-007 OPEN:** no current-head HTTP result; the probe is blocked before request, not a route-level failure or pass. Historical reachability remains historical only.
+- **F9.3-010 OPEN / HARD BLOCKER** for production DDL/ACL/RPC/migration until authoritative schema-only and migration provenance baseline exists; application migration list remains empty.
+- **Next:** verify the two exact names are in the repository Actions **Variables** tab (not Secrets or Environment variables). Owner screenshot must hide values. Then run a fresh approved PR event and re-evaluate HTTP reachability. No Data API setting or privilege changes without F9.3-010 and specific approval.
+
+---
 ## Session 498 — live-head and configuration reconciliation (15 December 2026)
 
 - Current PR #32 HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; Session497 → this start is docs-only.

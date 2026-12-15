@@ -1,3 +1,17 @@
+# Senior Session 499 — current Data API configuration and security reconciliation (15 December 2026)
+
+- Continued from Session498 on PR #32; verified OPEN/DRAFT/UNMERGED, same branch/base; starting HEAD `bc7ad40cd6380707cc38e9eb20734d8827172968`.
+- Owner supplied Data API screenshots: 3/3 exposed schemas (`graphql_public`, `jobs`, `public`); 25/54 tables and 7/9 functions exposed; auto-expose new tables ON. Data API Enabled remains owner-reported because its separate screenshot was unavailable. Owner confirmed no external RPC consumers; only Apexia itself uses RPC.
+- Added one comment to the existing row-free probe workflow to create a fresh PR synchronize event; workflow candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae`. No probe logic changed.
+- Fresh integrated Actions 49608276870: 5/6 PASS; standalone probe 49608276835 blocked before HTTP because both repository vars were empty; no request sent. Isolated B2G-7.3 49608276774 PASS.
+- Read-only PG17 production catalogue/Advisor review: eight SECURITY DEFINER Jobs views with anon/auth SELECT; seven SECURITY DEFINER functions with anon/auth EXECUTE, including two trigger-return functions on enabled triggers; additional Advisor items recorded in Session499 report. No row data queried.
+- `net` and `extensions` are not in the exposed schema list, narrowing their Data API route risk. F9.3-011 remains OPEN for Jobs/public view/function exposure and final dispositions. F9.3-010 remains a production DDL/ACL/RPC/migration hard blocker; application migration list empty. F9.3-007 remains open; no current-head HTTP result.
+- PR remains OPEN/DRAFT/UNMERGED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production SQL/DDL/ACL/RLS/API change, key/variable value access, migration, deployment, provider send, billing, second-project restore or PR lifecycle action.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md`.
+- **Next:** owner sends a redacted screenshot of the repo Settings → Secrets and variables → Actions → Variables tab showing the exact two variable names only. Then verify scope and run a fresh approved PR event.
+---
+
 # Senior Session 498 — live-head configuration and relay integrity (15 December 2026)
 
 - Continued from Session497 at verified PR #32 HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; same open/draft/unmerged branch/base. Session497→498 start delta is one docs-only commit.
