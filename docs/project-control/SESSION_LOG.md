@@ -57,3 +57,9 @@
 - No force-push or PR lifecycle/metadata mutation was used. A follow-up documentation-only contents-API commit, `489e4acc916b862ec40239775e42ddf3b055ab01`, refreshed the PR's observed head; raw branch-ref API, branch API, PR #35 REST and the connector PR metadata now all agree on `489e4acc916b862ec40239775e42ddf3b055ab01`.
 - PR #35 remains OPEN / DRAFT / UNMERGED, with `head.repo.full_name=eduapexia-hub/apexia`, the original branch name and base `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. The original metadata lag is resolved; before future writes, re-fetch the live head and stack as required by the master manual.
 - No PR lifecycle action, branch rewrite, merge or retarget occurred.
+
+## Session 504 post-commit PR-head reconciliation note
+
+- After the grouped Git-data documentation commit, branch-ref API and the PR #35 commit-list endpoint both identify \`be3f22f55bfcd91bd4bb7700fa68a4570b048352\` as the latest branch commit.
+- The first PR #35 metadata response still reported the preceding documentation commit \`e2fe9e2fd0e0a4d7e63872b2b1f51e2766531e1a\`. The parent PR #32 remains OPEN / DRAFT / UNMERGED at \`0dcd939d3db6d1c286cfcd75b111690963c330db\`.
+- As in the Session503 fetch-back procedure, issue one no-force documentation-only contents-API refresh to let the PR metadata catch up. Re-fetch the branch ref, PR #35 metadata and PR #35 commit list after this commit before any subsequent write. Do not force-push, rewrite history or change PR lifecycle metadata.
