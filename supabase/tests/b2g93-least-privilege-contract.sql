@@ -150,9 +150,20 @@ ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
 -- Existing extension functions keep their explicit/effective ACL after the
 -- default changes; a newly-created function by postgres does not inherit PUBLIC.
 CREATE SCHEMA extensions;
-GRANT USAGE ON SCHEMA extensions TO anon, authenticated, service_role;
+GRANT USAGE ON SCHEMA extensions TO anon, authenticated, service_role, supabase_read_only_user;
 CREATE FUNCTION extensions.b2g93_existing_extension_function()
 RETURNS integer LANGUAGE sql IMMUTABLE AS $extension_existing$ SELECT 8 $extension_existing$;
+-- Mirror the exact pgcrypto overload signatures used by Phase-15 SQL.
+-- These are synthetic postgres-owned functions, created before the global
+-- default change to model existing extension-member ACLs.
+CREATE FUNCTION extensions.digest(text, text)
+RETURNS bytea LANGUAGE sql IMMUTABLE STRICT
+AS $digest_text$ SELECT pg_catalog.decode('00', 'hex') $digest_text$;
+
+CREATE FUNCTION extensions.digest(bytea, text)
+RETURNS bytea LANGUAGE sql IMMUTABLE STRICT
+AS $digest_bytes$ SELECT pg_catalog.decode('00', 'hex') $digest_bytes$;
+
 
 DO $extension_existing_acl$
 BEGIN
@@ -198,6 +209,38 @@ CREATE SCHEMA jobs;
 GRANT USAGE ON SCHEMA jobs TO anon, authenticated, service_role;
 CREATE FUNCTION jobs.b2g93_future_jobs_function()
 RETURNS integer LANGUAGE sql IMMUTABLE AS $fn$ SELECT 4 $fn$;
+
+-- Existing digest overload ACLs survive the later global default change.
+-- The four roles mirror the observed caller/consumer groups; direct calls
+-- exercise both overload signatures after the default has been narrowed.
+DO $existing_digest_acl$
+DECLARE
+  v_role name;
+BEGIN
+  FOREACH v_role IN ARRAY ARRAY['anon','authenticated','service_role','supabase_read_only_user']::name[] LOOP
+    IF NOT has_function_privilege(v_role,'extensions.digest(text,text)','EXECUTE')
+       OR NOT has_function_privilege(v_role,'extensions.digest(bytea,text)','EXECUTE') THEN
+      RAISE EXCEPTION 'existing pgcrypto digest overloads lost EXECUTE for %', v_role;
+    END IF;
+  END LOOP;
+END
+$existing_digest_acl$;
+
+SET LOCAL ROLE anon;
+SELECT extensions.digest('fixture', 'sha256');
+RESET ROLE;
+
+SET LOCAL ROLE authenticated;
+SELECT extensions.digest(pg_catalog.convert_to('fixture', 'UTF8'), 'sha256');
+RESET ROLE;
+
+SET LOCAL ROLE service_role;
+SELECT extensions.digest('fixture', 'sha256');
+RESET ROLE;
+
+SET LOCAL ROLE supabase_read_only_user;
+SELECT extensions.digest(pg_catalog.convert_to('fixture', 'UTF8'), 'sha256');
+RESET ROLE;
 
 DO $future_forward$
 DECLARE
