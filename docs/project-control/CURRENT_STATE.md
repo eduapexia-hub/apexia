@@ -12,7 +12,7 @@ F9.3-007 remains OPEN pending the full hostile-path/API security assessment and 
 
 B2G-9.3 remains owner-accepted/sealed with qualifications for development progression only under D-B2G-036; B2G-9.4 is complete; 9.5 owner-accepted qualified; 9.6 technically complete qualified. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.**
 
-Report: `session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`.
+Report: `session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`. Read-only per-object view/function/trigger/role dispositions are documented in `JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` (Session500 addendum). The preferred private operational Jobs schema plus static first-party artifacts remains a design recommendation only; no owner API-contract selection or production remediation is implied.
 ---
 
 # Authoritative current state — Session 499 (15 December 2026)
