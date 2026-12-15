@@ -10,6 +10,7 @@ import {
   INVENTORY_SCHEMA,
   buildResourceInventory,
   classifyPublicResource,
+  summarizeResourceInventory,
 } from "../../scripts/b2g83/resource-inventory.mjs";
 
 const RELEASE = "a".repeat(40);
@@ -117,4 +118,19 @@ test("symlinks are rejected rather than followed outside the public root", async
     buildResourceInventory({ publicRoot, releaseCommit: RELEASE }),
     /SYMLINK_NOT_ALLOWED:linked-file\.txt/
   );
+});
+
+
+test("summary is deterministic and omits resource entries while retaining class counts", async (t) => {
+  const { root, publicRoot } = await fixtureRoot();
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const inventory = await buildResourceInventory({ publicRoot, releaseCommit: RELEASE });
+  const summary = summarizeResourceInventory(inventory);
+  assert.equal(summary.entryCount, 7);
+  assert.equal(summary.resourceClassCounts.OVERSIZED_BLUEPRINT, 1);
+  assert.equal(summary.resourceClassCounts.PUBLIC_DATASET_REVIEW, 2);
+  assert.equal(summary.cacheDispositionCounts.NOT_ADMITTED, 6);
+  assert.equal(summary.cacheDispositionCounts.EXCLUDED, 1);
+  assert.equal("entries" in summary, false);
+  assert.equal(summary.admission.admittedResourceCount, 0);
 });

@@ -134,6 +134,31 @@ function assertReleaseCommit(value) {
   return value.toLowerCase();
 }
 
+export function summarizeResourceInventory(inventory) {
+  if (!inventory || !Array.isArray(inventory.entries) || !inventory.measurement) {
+    throw new TypeError("A complete resource inventory is required.");
+  }
+  const counts = (field) => {
+    const totals = {};
+    for (const entry of inventory.entries) {
+      const key = entry[field] || "UNSPECIFIED";
+      totals[key] = (totals[key] || 0) + 1;
+    }
+    return Object.fromEntries(Object.entries(totals).sort(([a], [b]) => compareStable(a, b)));
+  };
+  return {
+    schema: inventory.schema,
+    purpose: inventory.purpose,
+    releaseCommit: inventory.releaseCommit,
+    inventoryDigest: inventory.inventoryDigest,
+    entryCount: inventory.entries.length,
+    resourceClassCounts: counts("resourceClass"),
+    cacheDispositionCounts: counts("cacheDisposition"),
+    measurement: inventory.measurement,
+    admission: inventory.admission,
+  };
+}
+
 /**
  * Build an inventory from a read-only public directory.
  * No entry is ever cache-eligible; a later approved design must make admission
@@ -217,14 +242,15 @@ export async function buildResourceInventory({ publicRoot, releaseCommit }) {
 }
 
 async function main(argv) {
-  const [publicRoot, releaseCommit] = argv;
-  if (!publicRoot || !releaseCommit) {
+  const [publicRoot, releaseCommit, outputMode] = argv;
+  if (!publicRoot || !releaseCommit || (outputMode && outputMode !== "--summary")) {
     throw new Error(
-      "Usage: node scripts/b2g83/resource-inventory.mjs <public-directory> <full-40-char-release-commit>"
+      "Usage: node scripts/b2g83/resource-inventory.mjs <public-directory> <full-40-char-release-commit> [--summary]"
     );
   }
   const inventory = await buildResourceInventory({ publicRoot, releaseCommit });
-  process.stdout.write(JSON.stringify(inventory, null, 2) + "\n");
+  const output = outputMode === "--summary" ? summarizeResourceInventory(inventory) : inventory;
+  process.stdout.write(JSON.stringify(output, null, 2) + "\n");
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
