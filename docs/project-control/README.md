@@ -1,3 +1,9 @@
+## Session 504 — M5 B2 / CF-M5-07 route corroboration and capture boundary (16 December 2026)
+
+Session504 independently corroborates the P4 Results Notice as a results/review/marksheet surface and General Notice as a mixed-purpose Guest Teacher recruitment-bearing candidate, with a linked Registrar selection notice dated 15-Dec-2026. A 04-Sep-2024 Registrar notice hosted on msduniv.ac.in shows the university used that domain before the 2026 statutory rename. The old-domain alias/redirect/transfer relationship remains unproven. Raw robots.txt preflight for both domains failed DNS before HTTP; no raw capture was obtained. M5-FA-023 unchanged; B2 and Conflict001 remain open. M5 NOT ACCEPTED; M6 CLOSED. See Session504 report and Conflict001 §6.8.
+
+---
+
 ## Session 503 — B2 / CF-M5-07 route-scope and legal-identity evidence (16 December 2026)
 
 Session503 advanced Conflict001 / M5-FA-023 with the Gazette's 01-Apr-2026 statutory rename of Murshidabad University, the Department of Higher Education's current listing of Murshidabad Maharaja Krishnanath University at msduniv.ac.in, and direct rendered-page review of the exact P4 Results Notice and separate General Notice routes. Results Notice is not a recruitment listing; General Notice is a mixed-purpose recruitment-bearing candidate. The raw response bytes/status/headers/checksum and pagination were not captured, so this is SOURCE REVIEWED, not reader verification. No canonical authority, assignment, profile or application changes. Domain relation to murshidabaduniversity.ac.in remains unresolved; B2 and Conflict001 OPEN. See Session503 report and Conflict001 §6.7.

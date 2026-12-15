@@ -1,3 +1,9 @@
+## Session 504 — M5 B2 / CF-M5-07 current route corroboration and raw-capture boundary (16 December 2026)
+
+[Session504 report](SESSION-2026-12-16-504-senior-M5-B2-MSDUNIV-current-route-corroboration-and-capture-boundary.md) — validates the distinct route scope of P4 Results Notice and mixed-purpose recruitment-bearing General Notice, including its linked Registrar selection notice dated 15-Dec-2026. A 2024 Registrar notice supports institutional continuity for msduniv.ac.in; the relation to murshidabaduniversity.ac.in remains unresolved. Raw-capture preflight failed DNS before HTTP. No canonical change; B2 OPEN; M5 not accepted; M6 closed.
+
+---
+
 ## Session 503 — M5 B2 / CF-M5-07 direct route-scope and legal-identity evidence (16 December 2026)
 
 [Session503 report](SESSION-2026-12-16-503-senior-M5-B2-MSDUNIV-route-scope-and-identity-evidence.md) — advances Conflict001 / M5-FA-023 with the Murshidabad statutory rename, current Government directory linkage to msduniv.ac.in and direct rendered-page source review. P4 Results Notice is a results surface; General Notice is a distinct mixed-purpose recruitment candidate. Raw response custody, hash, pagination, domain-alias proof and canonical adjudication remain open. No canonical data or application changes; B2 remains OPEN.
