@@ -5,7 +5,7 @@
 - Primary project has an active legacy anon key but no modern `sb_publishable_` key returned; no key value recorded. Application migration registry/list is empty.
 - Session468 owner evidence confirms `jobs` is exposed. `net`/`extensions` exposure, per-function controls and external RPC clients remain unverified. Do not claim the entire exposed-schema list is unknown.
 - Secondary validation project is INACTIVE; no restore or data dump. Disposable PG17 CI contract passed.
-- Library manual mismatch corrected in Session498 by syncing from canonical repository file.
+- Library manual mismatch identified in Session498 but not corrected: repository manual is 326 lines; Library mirror is 159 lines. Until a verified replacement is completed, use repository-root manual at current PR head.
 - **F9.3-011 OPEN; F9.3-010 HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 historical reachability confirmed / security acceptance open.** M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred. No production or credential change.
 
 ---

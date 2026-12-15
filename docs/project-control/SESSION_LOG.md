@@ -1,10 +1,10 @@
 # Senior Session 498 — live-head configuration and relay integrity (15 December 2026)
 
 - Continued from Session497 at verified PR #32 HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; same open/draft/unmerged branch/base. Session497→498 start delta is one docs-only commit.
-- Current exact-head integrated Actions 49592702433: 5/6 PASS; anonymous Data API job stopped before HTTP because required Variables missing, no request sent. Standalone 49592702407 same. B2G-7.3 standalone 49592702384 PASS.
+- Current integrated Actions 49592702433: 5/6 PASS on Session498 starting HEAD. Follow-on run 49596834780 on Session498 ending HEAD failed at preflight with both Variables empty; no HTTP request sent. Standalone 49592702407 has the same preflight blocker. B2G-7.3 standalone 49592702384 PASS.
 - Primary Supabase project ACTIVE_HEALTHY / PG17.11; active legacy anon key surfaced, no modern sb_publishable_ key returned; production application migration list empty.
 - Session468 owner evidence confirms `jobs` exposed; `net`/`extensions` Data API settings/per-function toggles and external consumers remain unknown. Secondary validation project INACTIVE; no dump/restore.
-- Corrected stale README/current-state pointers; indexed Sessions496–498; canonical 312-line repository manual was not identical to stale 159-line Library mirror, so the Library mirror was re-synchronized from exact repository source.
+- Corrected stale README/current-state pointers; indexed Sessions496–498; canonical repository manual is 326 lines and differs from stale 159-line Library mirror. Replacement was attempted but not completed; next seniors must use the repository-root manual at the current PR head.
 - F9.3-011 OPEN; F9.3-010 hard blocker for production DDL/ACL/RPC; F9.3-007 historical reachability confirmed / security acceptance open. M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md`. Documentation-only; no app/test/workflow/migration, production, key/Actions variable, project, provider, data, billing or PR lifecycle mutation.
 - **Next:** obtain current Data API Dashboard settings and external-consumer confirmation, configure URL + modern publishable key securely as Actions Variables, then rerun the existing row-free probe.

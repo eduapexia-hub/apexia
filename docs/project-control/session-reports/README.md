@@ -1,6 +1,6 @@
 ## New report — 15 December 2026 (Session 498)
 
-| [Session 498 — live-head configuration and relay integrity reconciliation](SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md) | Senior / `B2G9-3-LIVE-HEAD-CONFIG-RELAY-498` | Verifies live PR #32 head, exact integrated CI and Supabase metadata; corrects the distinction between owner-confirmed Jobs schema exposure and unresolved net/extensions settings; reconciles the canonical manual mirror and stale indexes. No production or credential changes. |
+| [Session 498 — live-head configuration and relay integrity reconciliation](SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md) | Senior / `B2G9-3-LIVE-HEAD-CONFIG-RELAY-498` | Verifies live PR #32 head, exact integrated CI and Supabase metadata; corrects the distinction between owner-confirmed Jobs schema exposure and unresolved net/extensions settings; identifies a stale Library manual mirror (replacement remains outstanding) and refreshes project-control indexes. No production or credential changes. |
 
 ## New report — 15 December 2026 (Session 497)
 

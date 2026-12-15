@@ -8,14 +8,15 @@
 
 ## Purpose and frozen scope
 
-Resume from Session497. Verify the actual PR head and CI, reconcile only the immediate F9.3-011/F9.3-010/F9.3-007 configuration dependencies that are visible through connected read-only tools, repair stale relay records and synchronize the canonical manual's Library mirror. Do not repeat the 76-routine matrix, SQL caller scan, role aggregation, or completed R10 joins. No application, workflow, canonical data, database or production work is in scope.
+Resume from Session497. Verify the actual PR head and CI, reconcile only the immediate F9.3-011/F9.3-010/F9.3-007 configuration dependencies that are visible through connected read-only tools, repair stale relay records and attempt to synchronize the canonical manual's Library mirror. Do not repeat the 76-routine matrix, SQL caller scan, role aggregation, or completed R10 joins. No application, workflow, canonical data, database or production work is in scope.
 
 ## Takeover and exact-head evidence
 
 - PR #32 was re-fetched before writing: OPEN / DRAFT / UNMERGED; branch and base are unchanged.
 - Session497's starting SHA `d3336418f2ffa2a54771245cd99ab2429eb014de` to this session's start SHA `dc98d79328f63893b3a3d12065ee6fde1f03cce9` is exactly one documentation-only commit. No app source, tests, workflow, fixture or migration changed in that delta.
-- Integrated workflow [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) is associated with the current exact PR HEAD and completed **5/6 jobs successfully**: M5 Python, mail lifecycle, disposable PostgreSQL 17 migration contract, web regression and B2G-7.3 synthetic adapter tests.
+- Integrated workflow [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) on Session498's starting exact HEAD completed **5/6 jobs successfully**: M5 Python, mail lifecycle, disposable PostgreSQL 17 migration contract, web regression and B2G-7.3 synthetic adapter tests.
 - The anonymous Data API job failed its configuration preflight, not an HTTP test. Its log says the required `NEXT_PUBLIC_SUPABASE_URL` and current `sb_publishable_` repository Variables must be configured and **no request was sent**. Standalone probe [49592702407](https://github.com/eduapexia-hub/apexia/actions/runs/49592702407) has the same pre-HTTP blocker. B2G-7.3 standalone [49592702384](https://github.com/eduapexia-hub/apexia/actions/runs/49592702384) passed.
+- Follow-on run [49596834780](https://github.com/eduapexia-hub/apexia/actions/runs/49596834780) was triggered on Session498's documentation commit `22dd7e295810199ece41f6263529bb093c7bd2e9`; it completed with the same preflight failure, both Variables empty and no HTTP request sent. No current-head HTTP result is available.
 - A historical row-free probe remains valid evidence: Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) on candidate `9e1039e11c04a2d5aa34d840398f995df5101828` reached nine anonymous Jobs routes/projections (HTTP 200) and a negative-control route (HTTP 401), without reading row contents. This historical reachability is not a current-head result or security acceptance.
 
 ## Supabase configuration reconciliation
@@ -29,7 +30,7 @@ Resume from Session497. Verify the actual PR head and CI, reconcile only the imm
 
 ## Relay integrity correction
 
-The repository-root `ApexJobMasterGPT.md` is canonical and 312 lines before this session. The Library copy surfaced during takeover was only 159 lines and did not match the repository file, contrary to Session497's “agree” statement. This session corrects the repository relay and re-synchronizes the Library mirror from the exact committed repository file, with fetch-back verification recorded after upload.
+The repository-root `ApexJobMasterGPT.md` is canonical and is 326 lines at the Session498 ending HEAD. The Library copy surfaced during takeover was only 159 lines and did not match the repository file, contrary to Session497's “agree” statement. A replacement was attempted but not completed: the connected Library update path requires a local exported file, and this session could not place the fetched GitHub contents into that path. The Library mirror therefore remains stale; no successful upload or fetch-back is claimed. Until a later senior completes the replacement and verifies it by reading back the full text, all seniors must fetch/read the repository-root manual at the current PR #32 head, not rely on the Library item.
 
 The project-control README had an outdated Session468 milestone summary and a false “exact-text matched” mirror statement. The session-report index did not list Sessions496–497. The current-state, blocker, evidence and session-log entries are updated without rewriting historical reports or decisions.
 
