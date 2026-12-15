@@ -1,8 +1,8 @@
 ## Session 500 — F9.3 API evidence delta (15 December 2026)
 
-- **F9.3-007:** current PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed the exact-head anonymous probe: nine route/projection checks HTTP 200, negative control HTTP 401, row-free HEAD/`limit=0` relation checks and empty unique-no-match RPC. **Reachability confirmed; security acceptance remains OPEN.**
-- **F9.3-010:** remains **OPEN / HARD BLOCKER** for production DDL/SQL/migration/ACL/RPC pending authoritative production schema-only and migration-provenance reconciliation.
-- **F9.3-011:** remains **OPEN**; Jobs view/function exposure and least-privilege dispositions have not been completed. No production changes.
+- **F9.3-007:** current PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed the exact-head anonymous probe: nine route/projection checks HTTP 200, negative control HTTP 401, row-free HEAD/`limit=0` relation checks and empty unique-no-match RPC. **Reachability confirmed; hostile-path/security acceptance remains OPEN.** Only three of eight flagged SECURITY DEFINER Jobs views and one of seven flagged SECURITY DEFINER functions were individually exercised over HTTP; five views and six functions remain untested by this probe.
+- **F9.3-010:** remains **OPEN / HARD BLOCKER** for production DDL/SQL/migration/ACL/RPC pending authoritative production schema-only and migration-provenance reconciliation; live migration registry remains empty.
+- **F9.3-011:** the read-only object-level inventory of all eight Jobs views and seven SECURITY DEFINER functions is recorded in `JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` (Session500 addendum). **Disposition remains OPEN** pending Jobs API contract decision, caller/dependency acceptance and any approved least-privilege remediation. Fresh Security Issues still reports eight critical SECDEF views, seven anon- and seven authenticated-executable SECDEF functions, leaked-password protection disabled, `pg_net` in public, two mutable search paths and 20 RLS-enabled/no-policy tables. No production changes.
 
 ---
 ## Session 489 — R7 classifier calibration (12 December 2026)
