@@ -449,6 +449,7 @@ CREATE TABLE auth.users (
   id integer PRIMARY KEY,
   trigger_ran boolean NOT NULL DEFAULT false
 );
+ALTER TABLE auth.users OWNER TO supabase_auth_admin;
 GRANT USAGE ON SCHEMA public TO supabase_auth_admin;
 
 CREATE FUNCTION public.b2g93_auth_trigger()
