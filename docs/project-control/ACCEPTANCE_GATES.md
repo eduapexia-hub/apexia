@@ -1,3 +1,10 @@
+## Session 500 — F9.3 API evidence delta (15 December 2026)
+
+- **F9.3-007:** current PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed the exact-head anonymous probe: nine route/projection checks HTTP 200, negative control HTTP 401, row-free HEAD/`limit=0` relation checks and empty unique-no-match RPC. **Reachability confirmed; security acceptance remains OPEN.**
+- **F9.3-010:** remains **OPEN / HARD BLOCKER** for production DDL/SQL/migration/ACL/RPC pending authoritative production schema-only and migration-provenance reconciliation.
+- **F9.3-011:** remains **OPEN**; Jobs view/function exposure and least-privilege dispositions have not been completed. No production changes.
+
+---
 ## Session 489 — R7 classifier calibration (12 December 2026)
 
 - **R7 / B7 / G-06 / CF-M5-12: PARTIAL / OPEN.** A 71-row provisional manual captured-title regression was added from six existing hosts/four reconstructed P4 labels; the fixed sample matched 71/71 after rule refinement.
