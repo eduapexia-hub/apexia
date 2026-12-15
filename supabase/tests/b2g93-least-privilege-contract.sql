@@ -291,6 +291,64 @@ ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
 ALTER DEFAULT PRIVILEGES FOR ROLE postgres
   REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC;
 
+-- Model a postgres-owned extension schema before the global default change.
+-- Existing extension functions keep their explicit/effective ACL after the
+-- default changes; a newly-created function by postgres does not inherit PUBLIC.
+CREATE SCHEMA extensions;
+GRANT USAGE ON SCHEMA extensions TO anon, authenticated, service_role;
+CREATE FUNCTION extensions.b2g93_existing_extension_function()
+RETURNS integer LANGUAGE sql IMMUTABLE AS $extension_existing$ SELECT 8 $extension_existing$;
+
+DO $extension_existing_acl$
+BEGIN
+  IF NOT has_function_privilege('anon','extensions.b2g93_existing_extension_function()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','extensions.b2g93_existing_extension_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'synthetic existing extension function did not inherit initial PUBLIC EXECUTE';
+  END IF;
+END
+$extension_existing_acl$;
+
+-- This provider-owned creator is deliberately separate from postgres. The
+-- postgres-only default change must not rewrite another creator's defaults.
+CREATE SCHEMA b2g93_provider_owned AUTHORIZATION supabase_admin;
+GRANT USAGE ON SCHEMA b2g93_provider_owned TO anon, authenticated, service_role;
+
+-- These new objects are created after the postgres-only global revoke.
+CREATE FUNCTION extensions.b2g93_future_extension_function()
+RETURNS integer LANGUAGE sql IMMUTABLE AS $extension_future$ SELECT 9 $extension_future$;
+
+SET LOCAL ROLE supabase_admin;
+CREATE FUNCTION b2g93_provider_owned.b2g93_provider_future_function()
+RETURNS integer LANGUAGE sql IMMUTABLE AS $provider_future$ SELECT 10 $provider_future$;
+RESET ROLE;
+
+DO $cross_schema_creator_boundary$
+DECLARE
+  v_provider_owner name;
+BEGIN
+  IF NOT has_function_privilege('anon','extensions.b2g93_existing_extension_function()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','extensions.b2g93_existing_extension_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'global default change retroactively changed an existing extension function';
+  END IF;
+
+  IF has_function_privilege('anon','extensions.b2g93_future_extension_function()','EXECUTE')
+     OR has_function_privilege('authenticated','extensions.b2g93_future_extension_function()','EXECUTE')
+     OR NOT has_function_privilege('postgres','extensions.b2g93_future_extension_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'postgres-owned future extension function did not reflect the global PUBLIC default boundary';
+  END IF;
+
+  SELECT r.rolname INTO v_provider_owner
+  FROM pg_proc p JOIN pg_roles r ON r.oid=p.proowner
+  WHERE p.oid='b2g93_provider_owned.b2g93_provider_future_function()'::regprocedure;
+
+  IF v_provider_owner IS DISTINCT FROM 'supabase_admin'::name
+     OR NOT has_function_privilege('anon','b2g93_provider_owned.b2g93_provider_future_function()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','b2g93_provider_owned.b2g93_provider_future_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'postgres global default change unexpectedly altered provider-owned function creation';
+  END IF;
+END
+$cross_schema_creator_boundary$;
+
 -- Existing routines are not retroactively changed by ALTER DEFAULT PRIVILEGES.
 -- The default policy only affects objects created after it is changed.
 DO $existing_function_unchanged$
