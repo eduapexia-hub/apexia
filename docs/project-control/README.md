@@ -1,3 +1,9 @@
+## Session 501 — R10 cross-package current-head reconciliation (16 December 2026)
+
+Session500 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) **6/6** and standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. Twenty-four commits to Session501 starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db` were documentation-only. R10 matrix revision 0.6 retains 53/53 traceability joins—not criteria passes. O1–O7 remain pending CF-M5-13; F9.3-007/010/011 remain open; M5 NOT ACCEPTED; M6 CLOSED; no production change. See [Session501 report](session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md).
+
+---
+
 ## Session 500 — exact-head Jobs API probe and Actions configuration fix (15 December 2026)
 
 Fixed the workflow configuration after the owner screenshot showed both Supabase public configuration names under Repository Secrets. The standalone and integrated read-only probe jobs now use Variables first and existing Secrets as fallback; no credential values were accessed or changed. Exact PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS, 6/6; standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. Nine anonymous Jobs routes/projections returned HTTP 200 with relation checks HEAD/`limit=0`; the negative control returned 401; the RPC returned an empty array. This confirms reachability, not security acceptance. F9.3-007/010/011 remain open; no production changes. See [Session500 report](session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md).

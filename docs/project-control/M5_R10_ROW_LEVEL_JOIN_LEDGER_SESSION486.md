@@ -142,3 +142,8 @@ The provisional single-pass label distribution is Application 24, Cancellation 2
 ## Session489 verification — exact candidate CI
 
 Implementation `d10399b925d945111ac7536a4794c29f3b57ba99`; run `48996545912`: five jobs pass including M5 Python 292/292, web, mail, disposable PG17 fixture and B2G-7.3 synthetic. Anonymous API job fails closed before HTTP due missing current public Variables and logs “no request sent”. Overall workflow 5/6, not green. R7 remains PARTIAL / OPEN.
+
+
+## Session 501 addendum — current exact-candidate evidence (16 December 2026)
+
+The 53 first-pass R10 joins remain. Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). The 24 commits to Session501 start `0dcd939d3db6d1c286cfcd75b111690963c330db` are docs-only. R9/G-10/O7 now reference current-candidate automated CI; O1–O7 remain [ENG] pending CF-M5-13. No row join is converted into criterion acceptance; F9.3-007/010/011 remain open.

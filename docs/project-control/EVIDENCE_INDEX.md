@@ -1,3 +1,13 @@
+## Session 501 — R10/current candidate evidence (16 December 2026)
+
+- Report: [Session501](session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md).
+- Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone read-only probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS.
+- Nine anonymous Jobs routes/projections HTTP 200; negative control 401; HEAD/`limit=0`, no relation rows, no-match RPC empty. Reachability only; 3/8 flagged views and 1/7 functions HTTP-tested.
+- Compare to Session501 start `0dcd939d3db6d1c286cfcd75b111690963c330db`: 24 commits, documentation-only; Session501 did not rerun application tests.
+- R10 joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13. Traceability only.
+- O1–O7 remain [ENG] pending CF-M5-13. F9.3-007/010/011 open. M5 NOT ACCEPTED; M6 CLOSED; G-11 deferred/open/not sealed. No production change.
+
+---
 ## Session 500 — exact-head Actions configuration and Jobs API reachability evidence (15 December 2026)
 
 - Report: [Session500](session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md).

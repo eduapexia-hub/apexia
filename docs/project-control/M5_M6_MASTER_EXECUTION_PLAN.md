@@ -1,3 +1,12 @@
+## Session 501 — R10 current-head reconciliation (16 December 2026)
+
+R10 matrix revision 0.6 retains 53/53 first-pass traceability joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13. Current PR #32 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. The 24 commits to Session501 start `0dcd939d3db6d1c286cfcd75b111690963c330db` were docs-only; no new code test is claimed.
+
+O1–O7 remain [ENG] proposals pending CF-M5-13. R1–R8 and listed G/B2G residuals, B2G-8.3, F9.3-007/010/011, manual/device/accessibility/data-rights/deployed/provider gates and G-11 remain open/partial/blocked/deferred. B2G-9.3 retains its qualified development-only seal; 9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** No production changes.
+
+**Next action:** record the owner's explicit CF-M5-13 decision on O1–O7. Keep Jobs API contract and F9.3-010/011 separate.
+
+---
 ## Session 500 addendum — F9.3 current-head API evidence (15 December 2026)
 
 Session500 resolved the GitHub Actions configuration mismatch in both read-only probe workflows (Variables preferred, existing Repository Secrets fallback; no credential values accessed or changed). Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). Nine anonymous Jobs routes/projections returned HTTP 200; negative control HTTP 401; relation checks HEAD/`limit=0`; no relation rows; unique no-match RPC returned empty array. This is API reachability evidence, not security acceptance.

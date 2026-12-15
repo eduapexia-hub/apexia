@@ -1,3 +1,19 @@
+# Authoritative current state — Session 501 (16 December 2026)
+
+## Session 501 — M5 R10 cross-package reconciliation
+
+- R10 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Parent PR #32 remains OPEN / DRAFT / UNMERGED.
+- Tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. Compare to starting HEAD shows 24 documentation-only commits. Session501 is docs-only; no fresh CI run claimed.
+- R10 matrix revision 0.6: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13. These are traceability joins, not criteria passes.
+- R1–R8 and multiple G-gates remain PARTIAL / OPEN / FAIL / BLOCKED as itemized in the Session501 report and matrix. O1–O7 remain [ENG] proposals pending CF-M5-13 owner decision. Current R9 candidate CI is 6/6; manual/device/deployed/privacy gates remain open or NOT RUN.
+- F9.3-007 OPEN (reachability only; 3/8 flagged views and 1/7 functions HTTP-covered); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration; F9.3-011 OPEN.
+- B2G-9.3 owner-accepted with qualifications for development progression only; 9.4 completed; 9.5 owner-accepted with qualifications; 9.6 technically complete with qualifications. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Only the project owner may accept M5 or separately authorize M6.
+- Next action: record the owner's explicit CF-M5-13 disposition of O1–O7 (confirm, amend or decline). Keep Jobs API contract and F9.3-010/011 as separate gates.
+- Report: `session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md`.
+
+---
+
 # Authoritative current state — Session 500 (15 December 2026)
 
 ## Session 500 — GitHub Actions configuration and exact-head Jobs API probe

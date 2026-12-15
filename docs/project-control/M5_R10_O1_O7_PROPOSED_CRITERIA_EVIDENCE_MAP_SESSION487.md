@@ -68,3 +68,8 @@ M5 remains NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEF
 ## 6. Next action
 
 Obtain and record the owner's explicit CF-M5-13 decision on O1–O7. Separately, the R9 API job remains blocked until owner-controlled GitHub Actions Variables contain a fresh public Supabase URL and modern publishable key; never bypass the fail-closed guard or reuse revoked keys.
+
+
+## Session 501 addendum — O7 current-candidate evidence (16 December 2026)
+
+Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). This supersedes the earlier 5/6 pre-request API configuration result for older candidate `8722e9f...`. O7 now has current automated CI evidence only; it remains an [ENG] proposal pending CF-M5-13. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED where no evidence exists. This does not pass O1–O6, adopt O1–O7 or accept M5.

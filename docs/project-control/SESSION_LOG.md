@@ -1,3 +1,15 @@
+# Senior Session 501 — M5 R10 cross-package current-head reconciliation (16 December 2026)
+
+- Starting R10/PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 remains OPEN / DRAFT / UNMERGED.
+- Canonical manual/control records, Session500 report, R10 matrix and Session485–487 ledgers reviewed. Frozen source/host/syllabus baselines reused; no broad audit repeated.
+- Compare `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` → `0dcd939d3db6d1c286cfcd75b111690963c330db`: 24 commits, all documentation-only. Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. No Session501 test run/dispatch.
+- R10 revision 0.6 and row-level/O1–O7 evidence refreshed. Joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G parent rows 5/5; G 13/13. Traceability, not criterion acceptance.
+- O1–O7 remain [ENG] proposals under CF-M5-13. F9.3-007/010/011 open. R1–R8 and other G/B2G residuals unchanged. B2G-8.3 open; G-11 deferred/open/not sealed.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production schema/data/grants/RLS/API setting/migration/deployment/provider/secret/billing operation, PR merge/close/retarget or history rewrite.
+- Report: `session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md`.
+- **Next:** obtain explicit owner CF-M5-13 disposition of O1–O7 (confirm/amend/decline); keep Jobs API contract and F9.3-010/011 separate.
+
+---
 # Senior Session 500 — Actions configuration fix and exact-head Jobs API probe (15 December 2026)
 
 - Continued from Session499 on PR #32; re-fetched PR state and branch head. PR remains OPEN/DRAFT/UNMERGED; base unchanged. Starting HEAD `e654b8bc7647213d766c4d9d790502fa07a88e02`.

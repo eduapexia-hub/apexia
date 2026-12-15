@@ -1,3 +1,11 @@
+## Session 501 — R10 candidate QA and acceptance truth (16 December 2026)
+
+- Current PR #32 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS.
+- G-10: exact-candidate automated integrated CI pass only; not production/deployed/manual validation or M5 acceptance. O7: automated CI evidence current, but O1–O7 remain [ENG] proposals pending CF-M5-13.
+- F9.3-007 OPEN (reachability only; 3/8 flagged views and 1/7 functions tested); F9.3-010 OPEN / HARD BLOCKER for production DDL/SQL/migration/ACL/RPC; F9.3-011 OPEN pending owner Jobs API contract and object/caller dispositions.
+- G-01…09, G-11…13 and underlying packages retain dispositions in R10 revision 0.6. G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
 ## Session 500 — F9.3 API evidence delta (15 December 2026)
 
 - **F9.3-007:** current PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed the exact-head anonymous probe: nine route/projection checks HTTP 200, negative control HTTP 401, row-free HEAD/`limit=0` relation checks and empty unique-no-match RPC. **Reachability confirmed; hostile-path/security acceptance remains OPEN.** Only three of eight flagged SECURITY DEFINER Jobs views and one of seven flagged SECURITY DEFINER functions were individually exercised over HTTP; five views and six functions remain untested by this probe.

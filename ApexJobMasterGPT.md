@@ -337,3 +337,14 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - **Milestone truth:** B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; B2G-9.4 complete; B2G-9.5 owner-accepted with qualifications; B2G-9.6 technically complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - **Non-actions:** no production SQL/DDL/DML/grants/RLS/Data API setting/migration/deployment/provider call/data access/secret retrieval or mutation/GitHub secret or variable write/paid resource/merge/close/ready transition/branch rewrite/M5 acceptance/M6 start.
 - **Session report:** `docs/project-control/session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`. See also Session500 control centre and least-privilege design addendum. Reuse Sessions491–499; do not rerun catalog/source scans without a changed baseline or a concrete reopen trigger.
+
+
+## 17. Latest continuation checkpoint — Session 501 (16 December 2026)
+
+- M5 R10 continues on `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Parent PR #32 remains OPEN / DRAFT / UNMERGED.
+- Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) passed. Compare to starting HEAD shows 24 documentation-only commits; no fresh test run this session.
+- R10 matrix revision 0.6 retains 53 first-pass traceability joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G 5/5 parent rows; G 13/13. These are not criteria passes.
+- R1–R8 and other G/B2G residuals remain open/partial/blocked/deferred. O1–O7 remain [ENG] proposals pending CF-M5-13 owner decision.
+- F9.3-007 OPEN (reachability only; 3/8 flagged views and 1/7 functions tested); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration; F9.3-011 OPEN. No production mutation.
+- B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: record explicit owner CF-M5-13 decision (confirm/amend/decline O1–O7); keep Jobs API contract and F9.3-010/011 separate. See Session501 report.

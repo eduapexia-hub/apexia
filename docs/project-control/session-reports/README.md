@@ -1,3 +1,7 @@
+## New report — 16 December 2026 (Session 501)
+
+| [Session 501 — M5 R10 cross-package current-head reconciliation](SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md) | Senior / `M5-R10-CURRENT-HEAD-RECONCILIATION-501` | Refreshes R10 crosswalk revision 0.6 with Session500 exact-candidate CI 6/6; retains 53 traceability joins and every open/partial/blocked/deferred criterion. O1–O7 pending owner disposition; M5 not accepted; no production changes. |
+
 ## New report — 15 December 2026 (Session 500)
 
 | [Session 500 — GitHub Actions configuration and exact-head Jobs API probe](SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Corrects Variables/Secrets workflow wiring in both probe jobs and records exact-candidate integrated CI 6/6 plus row-free Jobs API reachability. F9.3-007/010/011 remain open; no production changes. |

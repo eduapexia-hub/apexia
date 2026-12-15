@@ -1,3 +1,8 @@
+## Session 501 — current-candidate CI blocker narrowed; acceptance blockers remain (16 December 2026)
+
+The pre-request configuration issue is resolved on candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. The underlying gates are not resolved: F9.3-007 hostile-path/API security and object coverage remain open; F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations; F9.3-011 requires owner API-contract and object/caller/least-privilege disposition. R1–R8, CF-M5-13, CF-M5-15, B2G-8.3, manual/device/accessibility/data-rights and G-11 retain open/partial/blocked/deferred statuses. M5 NOT ACCEPTED; M6 CLOSED. No production change. See Session501 report and R10 revision 0.6.
+
+---
 ## Session 500 — current-head API reachability verified; security findings remain open (15 December 2026)
 
 - Fixed the workflow configuration using Variables-first / existing Repository Secrets fallback in both standalone and integrated probe jobs. No credential values were read or changed.
