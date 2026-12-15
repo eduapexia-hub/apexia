@@ -239,3 +239,15 @@ Complete or qualify any prerequisite needed to accept the current M5 product (tr
 ## 13. End-of-session rule
 
 End with fetched-back records, exact ending SHA, acceptance truth, approvals still required and one next action. If the environment blocks a task, state the specific blocker. Never invent success or promise background work.
+
+
+## 12.2 Current continuation checkpoint — Senior Session 492 (15 December 2026)
+
+- Live PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, base PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Exact tested source/workflow candidate: `767022839f8fbf2c2af9e26d233a837d9c571ec4`; subsequent Session492 control commits are documentation-only. Re-fetch live head before any write. PR #33 remains unchanged.
+- Session492 report: `docs/project-control/session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md`. It adds a disposable PG17 transactional contract for the 25 public anon/auth MAINTAIN relations, narrow MAINTAIN-only revocation (preserve other seven privileges), future defaults, synthetic inverse and ROLLBACK.
+- Exact Actions `49562541296` completed 5/6 jobs PASS, overall FAILURE. PG17 migration/least-privilege contract, web regression, mail lifecycle (32 mail + 4 push), M5 Python (294 tests) and B2G-7.3 isolated suite passed. Anonymous Jobs API job failed closed before HTTP because current `NEXT_PUBLIC_SUPABASE_URL` and `sb_publishable_` GitHub Variables are missing; log explicitly says no request sent. Do not report this as HTTP reachability or security acceptance.
+- New PG17 contract proved that schema-specific default EXECUTE revokes do not remove inherited global PUBLIC EXECUTE on new functions. A global default-privilege revoke would affect future postgres-created functions across schemas, including Jobs. Map creation paths/callers and preserve policy/trigger/provider dependencies before any production candidate.
+- F9.3-011 remains OPEN; synthetic test evidence is not production remediation. F9.3-010 remains OPEN / HARD BLOCKER; no CLI-generated production schema-only baseline or migration provenance. F9.3-007 remains OPEN; current API probe did not reach HTTP. No production SQL, grants/revokes/default ACL, schema/RLS/API settings, deployment, provider, data, secrets, billing, merge or PR lifecycle action occurred.
+- Milestone truth: B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; 9.4 completed; 9.5/9.6 dispositions unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Next: map postgres-owned global function-creation paths across schemas and their callers, triggers, policies and provider dependencies; test explicit function grants on disposable PG17. Do not create/apply production SQL until authoritative baseline and separate explicit owner approval exist.
+
