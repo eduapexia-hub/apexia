@@ -5,6 +5,7 @@ CREATE ROLE anon NOLOGIN;
 CREATE ROLE authenticated NOLOGIN;
 CREATE ROLE service_role NOLOGIN;
 CREATE ROLE supabase_auth_admin NOLOGIN;
+CREATE ROLE supabase_admin NOLOGIN;
 
 CREATE TABLE public.mail_log (
   id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
