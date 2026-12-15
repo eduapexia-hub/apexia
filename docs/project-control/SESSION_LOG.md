@@ -1,3 +1,20 @@
+# Senior Session 504 — M5 B2 / CF-M5-07 current route corroboration and raw-capture boundary
+
+**Date:** 16 December 2026 · **Work ID:** M5-B2-CF-M5-07-MSDUNIV-ROUTE-EVIDENCE-504
+
+- Starting PR #35 HEAD bac47fb51627c9f1a6eb52329877435f19eb2369; branch senior/m5-r10-current-head-reconciliation-2026-12-15; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db; PR #32 remains OPEN / DRAFT / UNMERGED.
+- Reused candidate ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7; exact compare to starting HEAD: 34 ahead, 0 behind, 23 changed paths, all documentation/control. Actions 49611328100: all six jobs SUCCESS; standalone 49611328116 SUCCESS; B2G-7.3 run 49611328324 SUCCESS. No new workflow run.
+- Results Notice contains exam results/review/marksheets. General Notice includes Guest Teacher engagement/interview notices; linked Registrar PDF dated 15-Dec-2026 lists selected Guest Teachers. SOURCE REVIEWED, not reader validation.
+- A 04-Sep-2024 Registrar notice hosted at msduniv.ac.in already identifies Murshidabad University and that domain. Gazette Act VI of 2026 and DHE listing establish renamed legal identity; WBSCHE still lists murshidabaduniversity.ac.in. No technical domain redirect/alias/transfer proof.
+- Raw robots.txt preflight for both domains failed DNS (curl exit 6) before HTTP. No status/headers/body/robots/redirect/hash was obtained.
+- Reused 214 / 268 / 145 / 62 populations; 50/62 dispositions remain NOT_ASSESSED; 58/62 profiles remain UNRESOLVED.
+- M5-FA-023 canonical row unchanged; Conflict001 / B2 / CF-M5-07 remain OPEN. No canonical authority/family/profile/app or production changes; no workflow dispatch or PR lifecycle change.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next: acquire policy-compliant raw captures and formal domain relationship evidence in a network-enabled approved environment, then prepare reversible M5-FA-023 adjudication.
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-504-senior-M5-B2-MSDUNIV-current-route-corroboration-and-capture-boundary.md.
+
+---
+---
+
 # Senior Session 503 — M5 B2 / CF-M5-07 direct route and legal-identity evidence
 
 **Date:** 16 December 2026 · **Work ID:** `M5-B2-CF-M5-07-MSDUNIV-ROUTE-SCOPE-503`

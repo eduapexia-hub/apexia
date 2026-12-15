@@ -1,3 +1,14 @@
+## Session 504 continuation — B2 / CF-M5-07 current route corroboration and raw-capture boundary (16 December 2026)
+
+- Rechecked the exact P4 Results Notice and separate General Notice through current rendered retrieval. Results Notice contains exam results/review/marksheet items; General Notice is mixed-purpose and includes Guest Teacher selection/interview notices. Its 15-Dec-2026 Registrar-linked PDF is a selection notification, not an open-vacancy proof.
+- A 04-Sep-2024 Registrar notice hosted on msduniv.ac.in already identifies that domain as Murshidabad University's website. The statutory rename and current DHE directory are established; WBSCHE still lists the older Murshidabad domain. The technical redirect/alias/domain-transfer relationship remains unproven.
+- Raw robots.txt preflight for both domains failed before HTTP at DNS resolution (curl exit 6). No status, headers, redirect chain, raw body, robots policy or SHA-256 was captured. This is an environment limitation, not a host-availability finding.
+- M5-FA-023 remains unchanged: NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Conflict001, B2 and CF-M5-07 remain OPEN. No canonical data/profile/application change.
+- Reused 214 / 268 / 145 / 62 populations and exact application validation; this was a documentation/evidence session with no new CI run. Among 62 assignments, 50 source dispositions remain NOT_ASSESSED and 58 profiles UNRESOLVED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration hard blocker; B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Next:** obtain policy-compliant original HTTP captures for both routes in a network-enabled approved environment and formal domain relationship evidence; then make a dated reversible M5-FA-023 adjudication. Do not change canonical rows before the decision and reversal path exist.
+---
+
 ## Session 503 continuation — B2 / CF-M5-07 direct route and legal-identity evidence (16 December 2026)
 
 - West Bengal Act VI of 2026, published 01 April 2026, renamed Murshidabad University to Murshidabad Maharaja Krishnanath University with immediate commencement. The Department of Higher Education currently lists that institution with https://msduniv.ac.in/; WBSCHE still lists “Murshidabad University” with https://www.murshidabaduniversity.ac.in/. Legal identity is strengthened; the two-domain relationship remains unresolved.

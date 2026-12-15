@@ -1,3 +1,12 @@
+## Session 504 — B2 / M5-FA-023 route evidence strengthened; raw custody remains blocked (16 December 2026)
+
+- Current rendered Results Notice corroborates results/review/marksheet-only route scope. Separate General Notice includes current Guest Teacher selection/interview notices, supported by a linked Registrar selection notification dated 15-Dec-2026. General Notice is a recruitment-bearing mixed-purpose candidate, not a validated reader.
+- A 04-Sep-2024 Murshidabad University Registrar notice hosted at msduniv.ac.in supports institutional continuity before the 2026 legal rename. WBSCHE still lists murshidabaduniversity.ac.in; no redirect, alias or domain-transfer proof was found.
+- Raw robots.txt preflight on both domains failed at DNS resolution before HTTP (curl exit 6). No headers/body/status/redirect/hash or robots policy was obtained. This is an environment blocker, not proof the sites are unavailable.
+- Keep M5-FA-023 unchanged at NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Do not edit authorities.json, M5_FAMILY_ASSIGNMENTS.csv or host profiles until raw custody and dated reversible adjudication are recorded. Conflict001 / B2 / CF-M5-07 OPEN.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production or PR lifecycle change.
+---
+
 ## Session 503 — B2 evidence advanced; adjudication still open (16 December 2026)
 
 - Conflict001 / M5-FA-023 now has Gazette-backed legal-name evidence and direct rendered-page route-scope review. The historical P4 Results Notice route is a results/marksheet surface; General Notice is a distinct mixed-purpose recruitment-bearing candidate.

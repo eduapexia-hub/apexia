@@ -145,3 +145,22 @@ These two page findings are **SOURCE REVIEWED** using rendered page retrieval, n
 The formal M5-FA-023 assignment remains unchanged: source disposition NOT_ASSESSED, profile UNRESOLVED, P4 URL retained, and decision status RECONSTRUCTED_PROFILE_OPEN. The high-confidence source observations must be converted into a dated reversible adjudication before canonical data is changed. Keep the historic P4 family label separate from a measured live reader/platform result.
 
 **Next:** capture both routes with a policy-compliant network-enabled mechanism and body checksums; establish the two Murshidabad domains' legal/technical relationship; then prepare a reversible authority/route decision for M5-FA-023. Continue the other B2 rows. Conflict001 and B2 remain OPEN.
+
+
+### 6.8 Session504 live-route corroboration and raw-capture boundary (16 December 2026)
+
+The current rendered https://msduniv.ac.in/Results-notice.aspx page is titled Results Notice. Its visible recent entries include UG/PG results publication, review-result distribution and hardcopy marksheet distribution. Its menu separately lists General Notice, Examination Notice, Results Notice, Tender Notice, Government Notice, Office Order, Event and Archive. The exact historical P4 route is therefore a high-confidence results/review/marksheet surface, not a recruitment listing route. This remains SOURCE REVIEWED and does not change the formal M5-FA-023 source disposition.
+
+The rendered https://msduniv.ac.in/General-notice.aspx page is mixed-purpose. Its current table includes the 15 December 2026 Guest Teacher selected list for Geography, Philosophy and Bengali, an 11 December interview-schedule corrigendum and a 9 December Guest Teacher walk-in interview. The linked Registrar PDF https://www.msduniv.ac.in/Notice/34168c8ffa0f4e0ea9a2110f6fbc4437.pdf is dated 15 December 2026 (Ref. MU(R)/21/D/1357/26), headed Murshidabad Maharaja Krishnanath University, Office of the Registrar; it records selected Guest Teachers, interview dates and a seven-working-day reporting instruction. General Notice is a mixed-purpose recruitment-bearing candidate surface, not a validated reader or proof of an open vacancy.
+
+The Department of Higher Education lists the renamed university and msduniv.ac.in: https://banglaruchchashiksha.wb.gov.in/university_campuses. A Registrar notice dated 4 September 2024, hosted on msduniv.ac.in, uses the former name Murshidabad University and identifies msduniv.ac.in as its website: https://msduniv.ac.in/Pdf/Admission/Important%20Dates2.pdf. WBSCHE still lists Murshidabad University with murshidabaduniversity.ac.in and separately lists MAKAUT with makautwb.ac.in: https://wbsche.wb.gov.in/universities. West Bengal Act VI of 2026, published 1 April 2026, makes the statutory rename immediate: https://ccmshed.wb.gov.in/act_download_pdf?actName=MURSHIDABAD_UNIVERSITY_AMENDMENT_2026.pdf.
+
+This supports institutional continuity for msduniv.ac.in but does not prove a transfer, alias, redirect or ownership continuity for murshidabaduniversity.ac.in. No formal domain-transition notice or redirect trace was captured.
+
+Raw robots.txt preflight for both domains failed at DNS resolution (curl exit 6, “Could not resolve host”) before HTTP. No HTTP status, headers, robots body, redirect chain, original response body or SHA-256 is available. This is an environment limitation, not evidence that either origin is down or its robots policy permits/denies access. The legacy-domain rendered retrieval was also unavailable, which is not a server-state conclusion.
+
+Evidence class: SOURCE REVIEWED via rendered pages and an official linked PDF. Not raw capture, reader verification or DEPLOYED VERIFIED.
+
+M5-FA-023 remains unchanged: source_disposition=NOT_ASSESSED; profile=UNRESOLVED; decision=RECONSTRUCTED_PROFILE_OPEN. Do not modify canonical authority, assignment or host-profile data until raw route custody and a dated reversible mapping decision (including reversal path) are recorded. Conflict001 / B2 / CF-M5-07 remain OPEN.
+
+Next: obtain policy-compliant raw captures from a network-enabled approved environment after checking site access policy; establish the two Murshidabad domains' formal relationship; then prepare the reversible M5-FA-023 identity/route adjudication. Keep Results Notice and General Notice separate.
