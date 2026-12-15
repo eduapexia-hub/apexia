@@ -5,6 +5,7 @@
 - Variables-first / Repository Secrets fallback wired into both probe workflows; masked logs show both env inputs populated; no secret values read/changed.
 - Nine anonymous Jobs routes/projections HTTP 200, negative control HTTP 401; relation checks HEAD/`limit=0`, RPC unique-no-match returned an empty array. Reachability only; no security pass. Probe coverage directly includes three of eight flagged SECURITY DEFINER views and one of seven flagged SECURITY DEFINER functions; five views and six functions remain untested over HTTP. Fresh Security Issues recheck reproduces the Session499 findings; project ACTIVE_HEALTHY / PG17.11; migrations empty.
 - F9.3-007/F9.3-010/F9.3-011 remain OPEN; no production change. M5 NOT ACCEPTED; M6 CLOSED.
+- Exact per-object view projections, function definitions, effective privileges, trigger dependencies and candidate dispositions are recorded in `JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` (Session500 addendum); design evidence only, not production approval.
 
 ---
 ## Session 499 — current Data API configuration and least-privilege evidence (15 December 2026)
