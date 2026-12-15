@@ -383,3 +383,10 @@ Session report: `docs/project-control/session-reports/SESSION-2026-12-16-502-sen
 
 The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the controlling source of truth. The Library mirror listed as `/ApexJobMasterGPT.md` was inspected during Session 502 and is an older version-2 file (20,719 bytes), while the canonical repository file at the Session502 checkpoint is materially newer (about 59 KB) and contains the latest relay sections. Do not treat the Library mirror as the latest checkpoint or let it override repository records. A safe byte-preserving Library replacement was not completed in this session; do not upload a partial reconstruction over the mirror. The incoming senior should continue to follow this canonical repository-root file and, if the supported file materialization/upload path is available, synchronize the Library mirror from the exact canonical bytes and verify the resulting version.
 
+
+
+## 21. Session 502 follow-up — M5-FA-023 route-scope index check (16 December 2026)
+
+- Exact P4 URL `https://msduniv.ac.in/Results-notice.aspx` is indexed as **Results Notice**; sample indexed entries are exam results and marksheet distribution, not recruitment notices. The direct HTML page could not be opened for capture, so this is search-index scope evidence only, not a completed reader test.
+- Separate `https://msduniv.ac.in/General-notice.aspx` is indexed as General Notice and includes recent Guest Teacher engagement notices / selection lists. It is a candidate mixed-purpose recruitment-bearing surface, not yet a directly captured or validated reader.
+- Conflict001 addendum §6.6 records both URLs and exact findings. Direct captures, pagination/coverage, formal domain-alias resolution and authority mapping remain open. Do not alter M5-FA-023 or canonical authority/family records.

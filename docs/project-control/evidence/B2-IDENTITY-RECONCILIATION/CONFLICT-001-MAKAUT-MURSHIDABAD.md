@@ -89,7 +89,7 @@ Together, the first-party registrar records establish with high confidence that 
 
 **HIGH CONFIDENCE — IDENTITY/HOST MISMATCH:** `msduniv.ac.in` is associated by the university's own Registrar records with Murshidabad University / Murshidabad Maharaja Krishnath University, while MAKAUT's official Government directory and first-party recruitment surface use `makautwb.ac.in`. The existing M5-FA-023 attribution of `msduniv.ac.in` to the MAKAUT-named `msduniv-ac-in` authority row is not supportable by the sources reviewed and must not be treated as verified.
 
-**NOT YET RESOLVED:** WBSCHE's current directory links Murshidabad University to `murshidabaduniversity.ac.in`, whereas the Department of Higher Education listing and 19 November 2026 Registrar notification use `msduniv.ac.in`. No official alias notice, domain-transition instrument or verifiable HTTP redirect between these domains was established. The exact P4 route `https://msduniv.ac.in/Results-notice.aspx` also remains un-fetched/unverified as a recruitment listing; the newer indexed notice surface is not proof that the P4 route is the right reader entry point.
+**NOT YET RESOLVED:** WBSCHE's current directory links Murshidabad University to `murshidabaduniversity.ac.in`, whereas the Department of Higher Education listing and 19 November 2026 Registrar notification use `msduniv.ac.in`. No official alias notice, domain-transition instrument or verifiable HTTP redirect between these domains was established. The exact P4 route `https://msduniv.ac.in/Results-notice.aspx` is now search-indexed as a **Results Notice** page, with indexed exam-result and marksheet-distribution items, not as a recruitment feed. The exact live page could not be opened for a direct capture; see §6.6 for the bounded index evidence.
 
 ### 6.5 Required next B2 actions
 
@@ -100,3 +100,18 @@ Together, the first-party registrar records establish with high confidence that 
 5. Keep P4 family `custom-asp-jsp` as a historical P4 observation only; no live technical family/profile validation has been completed by this addendum.
 
 **No canonical changes:** `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles and application code are unchanged. B2 remains OPEN; this addendum raises the evidential confidence of Conflict001 but does not close it.
+
+
+### 6.6 Exact P4 route and alternate notice-surface index check (16 December 2026)
+
+The exact historical P4 URL `https://msduniv.ac.in/Results-notice.aspx` is returned by the search index under the page title **Results Notice**. Its extracted rows include 19 November 2026 UG 1st Semester review-result distribution, 18 November 2026 PG 2nd Semester marksheet distribution, 05 November 2026 PG 2nd Semester results published, 03 November 2026 UG 1st Semester review results, and 12 October 2026 PG 4th Semester review results.
+
+Source: https://msduniv.ac.in/Results-notice.aspx (search-index extraction checked 16 December 2026; direct HTML page open was unavailable).
+
+The separate `https://msduniv.ac.in/General-notice.aspx` page is indexed as **General Notice**. Its extracted recent rows include the 19 November 2026 Walk-in-Interview for Engagement of Guest Teachers, 17 November 2026 selected Guest Teachers lists in several departments, and other October/November 2026 guest-teacher engagement notices.
+
+Source: https://msduniv.ac.in/General-notice.aspx (search-index extraction checked 16 December 2026; direct HTML page open was unavailable).
+
+**Updated route-scope finding:** the P4-assigned `Results-notice.aspx` route is a high-confidence **non-recruitment/results surface** based on its indexed title and sample rows. The separate General Notice page is a candidate mixed-purpose recruitment-bearing surface, but it is not yet directly captured or validated for a reader. This is a source-disposition / route-scope issue separate from authority identity.
+
+**Required next check:** obtain a policy-compliant direct capture of the P4 Results Notice route and the General Notice route with retrieval date, response status and SHA-256; confirm whether the P4 route is a historical stale assignment. Assess General Notice recruitment extraction coverage and pagination separately. Until then, do not set a verified reader profile or claim ITEMS/EMPTY behavior, and do not make canonical changes.
