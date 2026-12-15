@@ -1,3 +1,9 @@
+## Session 503 — M5 B2 / CF-M5-07 direct route-scope and legal-identity evidence (16 December 2026)
+
+[Session503 report](SESSION-2026-12-16-503-senior-M5-B2-MSDUNIV-route-scope-and-identity-evidence.md) — advances Conflict001 / M5-FA-023 with the Murshidabad statutory rename, current Government directory linkage to msduniv.ac.in and direct rendered-page source review. P4 Results Notice is a results surface; General Notice is a distinct mixed-purpose recruitment candidate. Raw response custody, hash, pagination, domain-alias proof and canonical adjudication remain open. No canonical data or application changes; B2 remains OPEN.
+
+---
+
 ## New report — 16 December 2026 (Session 502)
 
 | [Session 502 — M5 R10 owner criteria adoption and O7 evidence refresh](SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md) | Senior / `M5-R10-CF-M5-13-OWNER-DISPOSITION-502` | Records owner confirmation of O1–O7 verbatim under CF-M5-13; refreshes O7 with exact-candidate Actions 49611328100 SUCCESS 6/6 and standalone probe 49611328116 SUCCESS. O1–O6 evidence gaps remain; M5 not accepted; no production or PR lifecycle changes. |

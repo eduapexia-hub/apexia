@@ -1,3 +1,14 @@
+## Session 503 continuation — B2 / CF-M5-07 direct route and legal-identity evidence (16 December 2026)
+
+- West Bengal Act VI of 2026, published 01 April 2026, renamed Murshidabad University to Murshidabad Maharaja Krishnanath University with immediate commencement. The Department of Higher Education currently lists that institution with https://msduniv.ac.in/; WBSCHE still lists “Murshidabad University” with https://www.murshidabaduniversity.ac.in/. Legal identity is strengthened; the two-domain relationship remains unresolved.
+- Direct rendered-page source review now confirms the exact P4 https://msduniv.ac.in/Results-notice.aspx is a Results Notice route with examination results/review/marksheet entries, not a recruitment-listing feed. Separate https://msduniv.ac.in/General-notice.aspx is a mixed notice stream containing Guest Teacher selection and interview notices; it is a candidate route for separate reader assessment.
+- Evidence class is SOURCE REVIEWED, not raw-byte capture or reader verification: no HTTP status/headers, raw HTML bytes, SHA-256, redirect-chain proof or pagination interaction was captured. The local raw retrieval attempt failed DNS resolution.
+- M5-FA-023 remains unchanged: the existing MAKAUT-named host association is unsupported by the reviewed first-party evidence, but no canonical authority JSON, assignment CSV, source-family or profile edit is made before a reversible adjudication. Conflict001 and B2 / CF-M5-07 remain OPEN.
+- Preserve distinct 214 historic authority, 268 current authority, 145 P4 host and 62 assignment populations; among the 62, 50 source dispositions remain NOT_ASSESSED and 58 profiles UNRESOLVED.
+- **Next:** obtain policy-compliant raw captures for both notice routes with timestamps, status/redirect evidence and SHA-256; establish the formal relationship between the two Murshidabad domains; then prepare the reversible M5-FA-023 mapping decision and continue the remaining B2 conflicts. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 502 continuation — B2 / CF-M5-07 identity evidence delta (16 December 2026)
 
 - Official-source recheck of B2 Conflict001 establishes a high-confidence identity mismatch: `msduniv.ac.in` is associated with Murshidabad University / Murshidabad Maharaja Krishnath University, while MAKAUT's separate official source/career page is `makautwb.ac.in`. WBSCHE presently links Murshidabad University to `murshidabaduniversity.ac.in`; its relation to `msduniv.ac.in` still needs formal alias/domain-history proof.

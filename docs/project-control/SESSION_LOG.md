@@ -1,3 +1,18 @@
+# Senior Session 503 — M5 B2 / CF-M5-07 direct route and legal-identity evidence
+
+**Date:** 16 December 2026 · **Work ID:** `M5-B2-CF-M5-07-MSDUNIV-ROUTE-SCOPE-503`
+
+- Starting PR #35 HEAD `20827593fc551e651eef58a7c217e89524a35f63`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED.
+- Reused app/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS. Candidate-to-starting-head compare: 31 ahead, 0 behind, docs/control-only. No CI dispatch or new test run.
+- Reused 214 historic / 268 current authority / 145 P4 host / 62 assignment denominators. Within 62: 50 source dispositions NOT_ASSESSED; 58 profiles UNRESOLVED; four named/verified profiles still assignment-reconciliation open.
+- Gazette Act VI of 2026 (01 April 2026) establishes the statutory rename to Murshidabad Maharaja Krishnanath University. Department of Higher Education lists the institution at msduniv.ac.in; WBSCHE still lists Murshidabad University at murshidabaduniversity.ac.in. Domain relationship not established.
+- SOURCE REVIEWED: P4 Results Notice page contains results/review/marksheet entries and is not the recruitment listing route. Separate General Notice is mixed-purpose and contains Guest Teacher selection/interview notices; candidate reader surface only.
+- No raw HTML body, HTTP status/headers, redirect chain, body SHA-256 or pagination test. Canonical M5-FA-023, authority JSON, family/host profiles and application files unchanged. Conflict001 / B2 / CF-M5-07 remain OPEN.
+- No production DB/schema/data/privilege/API/migration/deployment/provider/secrets/billing mutation, workflow dispatch, PR lifecycle change, merge or M6 start.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-503-senior-M5-B2-MSDUNIV-route-scope-and-identity-evidence.md`. **Next:** obtain policy-compliant raw captures of both routes and formal domain-history evidence; then prepare reversible M5-FA-023 mapping adjudication and continue remaining B2 conflicts.
+
+---
+
 # Senior Session 502 — M5 R10 owner criteria adoption and O7 evidence refresh (16 December 2026)
 
 - Work ID: `M5-R10-CF-M5-13-OWNER-DISPOSITION-502`. Starting PR #35 HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, stacked on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db` (parent remains OPEN / DRAFT / UNMERGED).

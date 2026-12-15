@@ -1,3 +1,12 @@
+## Session 503 — B2 / CF-M5-07 exact route and statutory identity evidence (16 December 2026)
+
+- New official legal source: West Bengal Act VI of 2026, published 01 April 2026, renames Murshidabad University as Murshidabad Maharaja Krishnanath University and comes into force at once: https://ccmshed.wb.gov.in/act_download_pdf?actName=MURSHIDABAD_UNIVERSITY_AMENDMENT_2026.pdf
+- Department of Higher Education current directory lists the renamed institution at https://msduniv.ac.in/ ; WBSCHE's directory still lists “Murshidabad University” at https://www.murshidabaduniversity.ac.in/ and MAKAUT at https://www.makautwb.ac.in/. Formal relationship between the two Murshidabad domains remains open.
+- SOURCE REVIEWED: exact https://msduniv.ac.in/Results-notice.aspx is a results/marksheet route, not a recruitment-listing route. Separate https://msduniv.ac.in/General-notice.aspx is a mixed stream with Guest Teacher engagement notices and is a candidate recruitment surface.
+- No raw HTML/status/header/redirect/SHA-256 capture or pagination test; no verified reader disposition. No canonical authority/assignment/profile/app changes; Conflict001 and B2 remain OPEN. See Conflict001 §6.7 and Session503 report.
+
+---
+
 ## Session 502 — B2 / CF-M5-07 identity conflict evidence recheck (16 December 2026)
 
 - Updated evidence record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md` (Session502 addendum). WBSCHE lists MAKAUT at `makautwb.ac.in` and Murshidabad University separately at `murshidabaduniversity.ac.in`; Government Higher Education listing and Murshidabad Registrar evidence associate `msduniv.ac.in` with Murshidabad University's institution.

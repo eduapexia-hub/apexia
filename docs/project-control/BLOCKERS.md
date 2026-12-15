@@ -1,3 +1,12 @@
+## Session 503 — B2 evidence advanced; adjudication still open (16 December 2026)
+
+- Conflict001 / M5-FA-023 now has Gazette-backed legal-name evidence and direct rendered-page route-scope review. The historical P4 Results Notice route is a results/marksheet surface; General Notice is a distinct mixed-purpose recruitment-bearing candidate.
+- Domain relationship between msduniv.ac.in and murshidabaduniversity.ac.in remains unresolved. No raw response body, HTTP status/headers, SHA-256 or pagination test was obtained, so formal capture/reader disposition is still outstanding.
+- Do not change authorities.json, M5_FAMILY_ASSIGNMENTS.csv, family assignments or host profiles yet. The row remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; Conflict001, B2 and CF-M5-07 remain OPEN.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production or PR lifecycle change.
+
+---
+
 ## Session 502 — CF-M5-13 decision dependency resolved; evidence blockers retained (16 December 2026)
 
 The owner confirmed O1–O7 exactly as written under CF-M5-13. D-M5-R10-OWNER-CRITERIA-502 records the decision; **CF-M5-13 is CLOSED as an owner-decision dependency only**. This does not close O1–O7 or the wider M5 gates.

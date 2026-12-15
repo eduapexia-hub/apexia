@@ -115,3 +115,33 @@ Source: https://msduniv.ac.in/General-notice.aspx (search-index extraction check
 **Updated route-scope finding:** the P4-assigned `Results-notice.aspx` route is a high-confidence **non-recruitment/results surface** based on its indexed title and sample rows. The separate General Notice page is a candidate mixed-purpose recruitment-bearing surface, but it is not yet directly captured or validated for a reader. This is a source-disposition / route-scope issue separate from authority identity.
 
 **Required next check:** obtain a policy-compliant direct capture of the P4 Results Notice route and the General Notice route with retrieval date, response status and SHA-256; confirm whether the P4 route is a historical stale assignment. Assess General Notice recruitment extraction coverage and pagination separately. Until then, do not set a verified reader profile or claim ITEMS/EMPTY behavior, and do not make canonical changes.
+
+### 6.7 Session503 direct page review and legal-identity evidence (16 December 2026)
+
+#### Legal identity and official website
+
+1. The West Bengal Gazette published West Bengal Act VI of 2026, the Murshidabad University (Amendment) Act, on 01 April 2026. The Act substitutes “Murshidabad Maharaja Krishnanath University, Berhampore” for “Murshidabad University” in the principal Act and states that it comes into force at once. Official source: https://ccmshed.wb.gov.in/act_download_pdf?actName=MURSHIDABAD_UNIVERSITY_AMENDMENT_2026.pdf
+2. The Department of Higher Education's current university-campuses directory lists “Murshidabad Maharaja Krishnanath University” and gives https://msduniv.ac.in/ as its website: https://banglaruchchashiksha.wb.gov.in/university_campuses
+3. WBSCHE's current state-university directory still presents an entry named “Murshidabad University” with https://www.murshidabaduniversity.ac.in/ and separately lists MAKAUT with https://www.makautwb.ac.in/: https://wbsche.wb.gov.in/universities
+
+**Identity conclusion:** the statutory rename and current Department listing strongly establish that msduniv.ac.in is used by the Murshidabad University institution under its renamed legal identity, not MAKAUT. MAKAUT's Government directory destination remains makautwb.ac.in. The Gazette proves the legal name change, not the transfer or aliasing of web domains. The relationship between msduniv.ac.in and murshidabaduniversity.ac.in remains OPEN; no redirect, domain-transfer record or official alias notice was established.
+
+#### Exact P4 Results Notice route
+
+The exact P4 URL https://msduniv.ac.in/Results-notice.aspx was opened and its rendered content reviewed. The page heading is “Results Notice”; the navigation presents General Notice, Examination Notice, Results Notice, Tender Notice, Govt. Notice, Office Order, Event and Archive as separate surfaces. The displayed entries are results publication, review results and marksheet-distribution items dated October–November 2026.
+
+**Route-scope assessment:** high confidence that the historical P4 Results Notice route is a results/marksheet surface, not a recruitment-listing route. This is a candidate rejection of the old reader assignment, not a reader test or a recorded canonical source-disposition change.
+
+#### Separate General Notice route
+
+The separate URL https://msduniv.ac.in/General-notice.aspx was opened and its rendered content reviewed. It contains a mixed stream of administrative/student notices and recruitment-bearing Guest Teacher items, including selection lists, an interview-schedule corrigendum and a Walk-in Interview for Guest Teacher engagement. The same rendered page includes older entries extending into 2024.
+
+**Route-scope assessment:** General Notice is a mixed-purpose recruitment-bearing candidate surface for a separate reader assessment. No pagination interaction, full listing denominator, ITEMS/EMPTY semantics or reader coverage test was completed.
+
+#### Evidence class and boundaries
+
+These two page findings are **SOURCE REVIEWED** using rendered page retrieval, not raw-byte captures. The retrieval view did not expose HTTP status/headers or original HTML bytes; local raw HTTP retrieval failed because this execution environment could not resolve msduniv.ac.in. No response-body SHA-256, redirect-chain capture, byte-custody manifest or pagination test exists. No checksum is claimed.
+
+The formal M5-FA-023 assignment remains unchanged: source disposition NOT_ASSESSED, profile UNRESOLVED, P4 URL retained, and decision status RECONSTRUCTED_PROFILE_OPEN. The high-confidence source observations must be converted into a dated reversible adjudication before canonical data is changed. Keep the historic P4 family label separate from a measured live reader/platform result.
+
+**Next:** capture both routes with a policy-compliant network-enabled mechanism and body checksums; establish the two Murshidabad domains' legal/technical relationship; then prepare a reversible authority/route decision for M5-FA-023. Continue the other B2 rows. Conflict001 and B2 remain OPEN.
