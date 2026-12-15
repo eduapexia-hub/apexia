@@ -21,6 +21,7 @@ jobs:
     name: read-only-anonymous-Data-API
     runs-on: ubuntu-latest
     # Public Supabase configuration comes from repository Variables, not stale source fallbacks.
+    # Session 499: a fresh synchronize event rechecks variables saved after the previous run.
     env:
       NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
       NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
