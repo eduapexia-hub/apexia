@@ -77,3 +77,12 @@
 - After the grouped Git-data documentation commit, branch-ref API and the PR #35 commit-list endpoint both identify \`be3f22f55bfcd91bd4bb7700fa68a4570b048352\` as the latest branch commit.
 - The first PR #35 metadata response still reported the preceding documentation commit \`e2fe9e2fd0e0a4d7e63872b2b1f51e2766531e1a\`. The parent PR #32 remains OPEN / DRAFT / UNMERGED at \`0dcd939d3db6d1c286cfcd75b111690963c330db\`.
 - As in the Session503 fetch-back procedure, issue one no-force documentation-only contents-API refresh to let the PR metadata catch up. Re-fetch the branch ref, PR #35 metadata and PR #35 commit list after this commit before any subsequent write. Do not force-push, rewrite history or change PR lifecycle metadata.
+
+
+## Senior Session 506 — M5-FA-023 owner-approved bounded acquisition (16 December 2026)
+
+- Work ID `M5-B2-CF-M5-07-MSDUNIV-BOUNDED-ACQUISITION-506`; starting HEAD `7829c09021be7bede31ed16a861a6048766ccab5`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN/DRAFT/UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Owner approved exactly five URLs. One raw HTTP attempt per URL failed DNS before HTTP; rendered retrieval showed Results Notice and General Notice only, with both robots files and legacy-domain root inaccessible. No status/headers/raw body/redirect/SHA-256; no retries or bypass.
+- No canonical/app/production changes; no CI dispatch. Existing tested candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, Actions 49611328100 6/6 and standalone 49611328116 PASS; inherited only.
+- M5-FA-023 NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Conflict001 / B2 / CF-M5-07 OPEN. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`. Next: same exact raw captures in a network-enabled approved environment after policy check, plus formal domain relationship evidence; then reversible adjudication. No retry/bypass here.

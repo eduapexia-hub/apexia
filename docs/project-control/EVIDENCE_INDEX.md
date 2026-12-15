@@ -3350,3 +3350,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 
 
 - Session 483 addendum: A–P definitions recovered from `docs/m5/M5_BASELINE.md` and mapped in R10 v0.2; exact evidence joins remain open. CF-M5-13 keeps O1–O7 owner confirmation pending.
+
+
+## Session 506 — M5-FA-023 five-URL bounded acquisition
+
+- Owner approval and exact five-URL scope, one-shot raw attempt results, rendered route observations and evidence limitations: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`.
+- Raw HTTP: all five exact URLs failed DNS resolution before HTTP from this runtime; no response metadata, body, redirect chain, robots decision or hash.
+- Rendered: Results Notice and General Notice pages retrieved and inspected; robots files and legacy-domain root inaccessible. Evidence class SOURCE REVIEWED only; raw custody BLOCKED.
+- Conflict001 remains OPEN; no canonical data change.

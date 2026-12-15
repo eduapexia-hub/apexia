@@ -439,3 +439,13 @@ The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the co
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 remains HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - **Next:** obtain policy-compliant raw captures of both exact notice routes in a network-enabled approved environment after site access policy can be verified, and first-party proof of the two Murshidabad domains' relationship. Then prepare the dated reversible M5-FA-023 adjudication. Do not change canonical rows before the decision/reversal path is recorded.
 
+
+
+## 26. Latest continuation checkpoint — Senior Session 506 (16 December 2026)
+
+- Work ID: `M5-B2-CF-M5-07-MSDUNIV-BOUNDED-ACQUISITION-506`. Owner approved exactly five read-only URLs: the two Murshidabad domains' `/robots.txt`, `msduniv.ac.in/Results-notice.aspx`, `msduniv.ac.in/General-notice.aspx`, and the legacy-domain root. No other URL was attempted.
+- One raw HTTP attempt per URL from this runtime failed before HTTP with DNS resolution error `[Errno -3] Temporary failure in name resolution`; no status, headers, redirect chain, body or SHA-256 was obtained. No retry or bypass.
+- Rendered retrieval succeeded for Results Notice (results/review/marksheet entries) and General Notice (mixed notices including Guest Teacher recruitment-related notices); both robots files and legacy-domain root were inaccessible through rendered retrieval. This is SOURCE REVIEWED only, not raw capture or reader verification.
+- The raw-capture objective remains BLOCKED by runtime DNS. Domain alias/redirect/transfer relationship remains unresolved. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; no canonical change. Conflict001 / B2 / CF-M5-07 OPEN.
+- Session506 report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next: obtain same exact raw captures in a network-enabled approved environment after checking site policy; establish formal domain relationship; then prepare dated reversible adjudication. Do not retry here or bypass access controls.

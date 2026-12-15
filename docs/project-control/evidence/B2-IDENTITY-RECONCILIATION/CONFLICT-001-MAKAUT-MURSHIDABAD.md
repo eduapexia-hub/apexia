@@ -164,3 +164,16 @@ Evidence class: SOURCE REVIEWED via rendered pages and an official linked PDF. N
 M5-FA-023 remains unchanged: source_disposition=NOT_ASSESSED; profile=UNRESOLVED; decision=RECONSTRUCTED_PROFILE_OPEN. Do not modify canonical authority, assignment or host-profile data until raw route custody and a dated reversible mapping decision (including reversal path) are recorded. Conflict001 / B2 / CF-M5-07 remain OPEN.
 
 Next: obtain policy-compliant raw captures from a network-enabled approved environment after checking site access policy; establish the two Murshidabad domains' formal relationship; then prepare the reversible M5-FA-023 identity/route adjudication. Keep Results Notice and General Notice separate.
+
+
+## Session 506 — owner-approved five-URL acquisition attempt (16 December 2026)
+
+The owner approved one free, read-only attempt for exactly the two domains' `/robots.txt`, `msduniv.ac.in/Results-notice.aspx`, `msduniv.ac.in/General-notice.aspx` and `murshidabaduniversity.ac.in/`.
+
+One raw HTTP attempt per URL failed before HTTP with DNS resolution error `[Errno -3] Temporary failure in name resolution`. No status, headers, redirect chain, original body, body length, robots decision or SHA-256 was obtained. No retry, proxy or bypass was attempted.
+
+Rendered retrieval succeeded for Results Notice and General Notice only. Results Notice visible rows concern results/review/marksheets; General Notice contains mixed notices including Guest Teacher interview/selection notices. The two robots files and legacy-domain root were not accessible via rendered retrieval. This is SOURCE REVIEWED route-scope evidence only, not raw capture, parser/reader verification or pagination coverage.
+
+M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. The formal technical relationship between `msduniv.ac.in` and `murshidabaduniversity.ac.in` remains unproven. No canonical authority, assignment, family or host-profile change is made. Conflict001 / B2 / CF-M5-07 remain OPEN.
+
+See Session506 report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`. Next: obtain the same exact raw captures in a network-enabled approved environment after policy check and first-party evidence of the domain relationship; then prepare dated reversible adjudication. Do not retry/bypass from this runtime.

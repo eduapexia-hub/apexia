@@ -56,3 +56,13 @@
 - **Milestone truth:** M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. The owner remains the sole reviewer under D-B2G-037.
 - **Next action:** continue B2 / CF-M5-07 host-to-family identity and denominator reconciliation, since it is a prerequisite to claiming O1 reader-family coverage and affects the 62-host / 145-host crosswalk. Preserve 214 historical authorities, 268 current authorities, 145 P4 hosts and 62 parseable assignments as distinct populations.
 
+
+
+## Session 506 — owner-approved five-URL read-only acquisition attempt (16 December 2026)
+
+- Owner explicitly approved one free, read-only attempt limited to the two exact robots.txt URLs, `msduniv.ac.in/Results-notice.aspx`, `msduniv.ac.in/General-notice.aspx` and `murshidabaduniversity.ac.in/`.
+- One raw HTTP attempt per URL failed before HTTP with DNS resolution error `[Errno -3] Temporary failure in name resolution`. No status, headers, redirect chain, raw bytes or SHA-256. No retry or bypass.
+- Rendered retrieval was successful only for Results Notice (results/review/marksheet content) and General Notice (mixed notices including Guest Teacher recruitment-related content). Both robots.txt URLs and the legacy-domain root were inaccessible via rendered retrieval. SOURCE REVIEWED only; raw capture remains BLOCKED.
+- M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; no canonical data changed. Domain relationship remains unproven. Conflict001 / B2 / CF-M5-07 OPEN.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- **Next:** use a network-enabled approved environment for the same exact raw captures and formal first-party domain relationship evidence; then prepare reversible adjudication. No retry/bypass here.

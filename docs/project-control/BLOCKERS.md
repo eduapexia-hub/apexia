@@ -3325,3 +3325,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
 - **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
 - Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.
+
+
+## M5 B2 / CF-M5-07 — Session 506 five-URL acquisition result (16 December 2026)
+
+- Owner-approved exact five-URL read-only attempt executed once per URL. Raw HTTP requests all failed DNS resolution before HTTP; no response status/headers/body/redirect/hash or robots decision exists. Rendered retrieval could display only Results Notice and General Notice; robots files and legacy-domain root remained inaccessible.
+- Disposition: RAW CAPTURE BLOCKED BY CURRENT RUNTIME DNS; route scope SOURCE REVIEWED only. This is not evidence of origin outage or permission to bypass access controls.
+- Required next: same exact raw captures from a network-enabled approved environment after policy check, plus first-party evidence of the two domains' formal relationship. No retries from this runtime, no proxy/bypass, no canonical mutation.
+- M5-FA-023, Conflict001, B2 and CF-M5-07 remain OPEN. See Session506 report.
