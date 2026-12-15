@@ -1,3 +1,20 @@
+# Authoritative current state — Session 500 (15 December 2026)
+
+## Session 500 — GitHub Actions configuration and exact-head Jobs API probe
+
+PR #32 remains **OPEN / DRAFT / UNMERGED** on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on `senior/control-centre-m5-m6-reset-2026-12-10` (`b4f50c6ab5716a1365645298347e6cc46e63145b`). Starting HEAD `e654b8bc7647213d766c4d9d790502fa07a88e02`; current code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+
+The owner's screenshot shows `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in **Repository Secrets** (values hidden); it does not establish whether same-named Variables also exist. Both the standalone and integrated read-only API probe workflows now prefer Repository Variables and fall back to these existing Secrets. No credential value was read or changed.
+
+Exact candidate integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) **SUCCESS — 6/6 jobs**. Standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) **SUCCESS**. Current-head row-free Jobs API probe: nine anonymous routes/projections returned HTTP 200 (eight relation/column checks and one no-match RPC); negative control returned HTTP 401. Relation checks used HEAD/`limit=0`; no relation row bodies were returned; RPC returned an empty array. This proves tested route reachability only, not security acceptance.
+
+F9.3-007 remains OPEN pending the full hostile-path/API security assessment and object-contract disposition. F9.3-010 remains OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration changes because the authoritative schema-only baseline and migration provenance are still absent. F9.3-011 remains OPEN for Jobs/public view/function exposure and least-privilege disposition. No production changes.
+
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression only under D-B2G-036; B2G-9.4 is complete; 9.5 owner-accepted qualified; 9.6 technically complete qualified. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.**
+
+Report: `session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`.
+---
+
 # Authoritative current state — Session 499 (15 December 2026)
 
 ## Session 499 — current Data API configuration and read-only security reconciliation (15 December 2026)
