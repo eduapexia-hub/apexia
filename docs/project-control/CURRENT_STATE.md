@@ -78,3 +78,11 @@
 - R7 / CF-M5-12 remains PARTIAL / OPEN; B2 / CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007/010/011 remain open with F9.3-010 the production DDL/ACL/RPC/migration hard blocker.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
 - **Next bounded action:** prepare a pure offline WBMSC parser/test proposal against the pinned capture. It must preserve all 68 source rows and duplicate attachment target as separate row observations, keep pagination completeness unproven and emit zero Stage 1 cards unless positive terminal-page evidence and the other publication gates are later met. No new source request or attachment fetch without exact owner approval.
+
+
+## Latest continuation checkpoint — Senior Session 508 (16 December 2026)
+
+- Work ID `M5-R7-WBMSC-OFFLINE-PARSER-CANDIDATE-508`; tested code head `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`; PR #36 OPEN / DRAFT / UNMERGED, stacked on PR #35 exact head `f5a6f6798116539b9b554a17dbf44d255c71cc95`.
+- Added an offline WBMSC parser candidate and ten tests. Actions run 49657096014 at the exact candidate completed SUCCESS 6/6. M5 Python job 152945463443 passed 304 tests / 0 failures; anonymous Data API, clean PostgreSQL 17, B2G-7.3 synthetic, mail-lifecycle and web-regression all passed.
+- Candidate preserves all 68 source rows and repeated PDF target (rows 37/63), treats displayed dates as source metadata, rejects off-origin/non-PDF targets and malformed rows. The saved page has no terminal-pagination evidence; result PARTIAL, `pagination_complete=false`, shared publication gate `READER_STATE_NOT_COMPLETE`, zero Stage 1. Parser is not registered or dispatched.
+- `M5-FA-051` remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED / zero Stage 1; PDFs unfetched; no family or canonical changes. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report: `session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`.
