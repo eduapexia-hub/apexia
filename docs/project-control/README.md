@@ -1,3 +1,7 @@
+## Session 492 — F9.3-011 PostgreSQL 17 least-privilege contract (15 December 2026)
+
+Added a transactional synthetic PG17 test for Session491's 25-table anon/auth MAINTAIN exposure and future-object defaults. It verifies MAINTAIN-only removal, preservation of other privileges, service_role maintenance, the inherited global PUBLIC EXECUTE default, a synthetic inverse and rollback. Actions [49562541296](https://github.com/eduapexia-hub/apexia/actions/runs/49562541296) passed the PG17, web, mail, M5 Python and B2G-7.3 jobs; overall 5/6 because the Jobs API probe failed closed before HTTP for missing fresh public Variables (no request sent). This is synthetic validation only; F9.3-011 remains open and F9.3-010 still blocks production DDL. See [Session 492 report](session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md).
+
 ## Latest development — Session 489 (12 December 2026)
 
 M5 R7 captured-title calibration: 71 provisional manually labelled title/subject cells from six existing issuer captures/four reconstructed P4 labels, source provenance CSV and offline regression test, plus source-backed classifier refinements. Fixed sample match 71/71 after preserving existing cancellation behavior. It is not population accuracy or inter-rater evidence and has no real Admit card positive. CF-M5-12/R7 remains PARTIAL / OPEN; CF-M5-07 remains unresolved. No new source acquisition or production change. See Session489 report.
