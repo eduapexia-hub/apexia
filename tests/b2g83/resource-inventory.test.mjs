@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { gzipSync } from "node:zlib";
 import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -41,7 +42,7 @@ test("inventory is deterministic for the same release and public files", async (
   assert.equal(first.releaseCommit, RELEASE);
   assert.equal(first.entries.length, 7);
   assert.equal(first.entries.map((item) => item.sourcePath).join("\n"),
-    [...first.entries].map((item) => item.sourcePath).sort((a, b) => a.localeCompare(b, "en")).join("\n"));
+    [...first.entries].map((item) => item.sourcePath).sort().join("\n"));
   assert.equal("generatedAt" in first, false);
   assert.equal("timestamp" in first, false);
 });
@@ -55,7 +56,7 @@ test("each record carries content hash, raw length, media type and synthetic gzi
   assert.equal(entry.sha256, createHash("sha256").update(bytes).digest("hex"));
   assert.equal(entry.byteLength, bytes.length);
   assert.equal(entry.mediaType, "text/css");
-  assert.equal(entry.gzipEstimateBytes, entry.gzipEstimateBytes);
+  assert.equal(entry.gzipEstimateBytes, gzipSync(bytes, { level: 9, mtime: 0 }).length);
   assert.ok(entry.gzipEstimateBytes > 0);
   assert.ok(inventory.measurement.decodedBytes >= entry.byteLength);
   assert.equal(inventory.measurement.httpTransferMeasured, false);

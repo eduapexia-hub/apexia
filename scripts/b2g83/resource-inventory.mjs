@@ -23,6 +23,10 @@ const CONTROL_PATHS = new Set([
   "jobs-skeleton.html",
 ]);
 
+function compareStable(left, right) {
+  return left < right ? -1 : left > right ? 1 : 0;
+}
+
 const MIME_TYPES = new Map([
   [".css", "text/css"],
   [".csv", "text/csv"],
@@ -104,7 +108,7 @@ export function classifyPublicResource(relativePath) {
 
 async function collectFiles(root, current = root, output = []) {
   const children = await readdir(current, { withFileTypes: true });
-  children.sort((a, b) => a.name.localeCompare(b.name, "en"));
+  children.sort((a, b) => compareStable(a.name, b.name));
   for (const child of children) {
     const absolutePath = path.join(current, child.name);
     const details = await lstat(absolutePath);
@@ -150,7 +154,7 @@ export async function buildResourceInventory({ publicRoot, releaseCommit }) {
   files.sort((a, b) => {
     const left = path.relative(resolvedRoot, a).split(path.sep).join("/");
     const right = path.relative(resolvedRoot, b).split(path.sep).join("/");
-    return left.localeCompare(right, "en");
+    return compareStable(left, right);
   });
 
   const entries = [];
