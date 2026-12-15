@@ -1,3 +1,16 @@
+# Senior Session 500 — Actions configuration fix and exact-head Jobs API probe (15 December 2026)
+
+- Continued from Session499 on PR #32; re-fetched PR state and branch head. PR remains OPEN/DRAFT/UNMERGED; base unchanged. Starting HEAD `e654b8bc7647213d766c4d9d790502fa07a88e02`.
+- Owner screenshot shows both configuration names under Repository Secrets; values hidden. Same-named Variables were not verified. Both standalone and integrated workflow jobs now use `vars.NAME || secrets.NAME`; integrated job previously had no env mapping. New code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- Exact PR integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. Both jobs' log environment values are masked; no values accessed or printed.
+- Row-free current-head probe: eight relation/column projections and one no-match RPC returned HTTP 200; restricted negative control returned HTTP 401; HEAD/`limit=0` prevented relation row bodies; RPC response was empty. Reachability evidence only, not a security pass.
+- F9.3-007 remains OPEN pending hostile-path/API security and object-contract disposition. F9.3-010 remains OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration pending authoritative schema-only baseline/provenance. F9.3-011 remains OPEN for Jobs view/function and least-privilege findings.
+- B2G-9.3 remains qualified owner-sealed for development progression only under D-B2G-036; 9.4 complete; 9.5 owner-accepted qualified; 9.6 technical complete qualified. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; G-11 deferred/open/not sealed.
+- No production SQL/DDL/DML/grants/RLS/API setting/migration/deployment/provider send/data read/credential access or change/billing/PR lifecycle action.
+- Report: `session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`.
+- **Next:** complete read-only per-object Jobs view and ordinary-return function exposure/least-privilege dispositions, preserving the two enabled trigger functions; no production remediation before F9.3-010 baseline and specific approval.
+---
+
 # Senior Session 499 — current Data API configuration and security reconciliation (15 December 2026)
 
 - Continued from Session498 on PR #32; verified OPEN/DRAFT/UNMERGED, same branch/base; starting HEAD `bc7ad40cd6380707cc38e9eb20734d8827172968`.
