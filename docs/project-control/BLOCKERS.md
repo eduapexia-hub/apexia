@@ -1,3 +1,12 @@
+## Session 500 — current-head API reachability verified; security findings remain open (15 December 2026)
+
+- Fixed the workflow configuration using Variables-first / existing Repository Secrets fallback in both standalone and integrated probe jobs. No credential values were read or changed.
+- Exact PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: integrated run [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) **SUCCESS 6/6**; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) **SUCCESS**.
+- Current-head anonymous Jobs probe: nine positive routes/projections HTTP 200; negative control HTTP 401; relation checks HEAD/`limit=0`, no relation row bodies; unique no-match RPC returned empty array. Reachability is confirmed; it is not a security pass.
+- **F9.3-007 remains OPEN** for hostile-path/API security and object-contract acceptance. **F9.3-010 remains OPEN / HARD BLOCKER** for production DDL/ACL/RPC/migrations pending authoritative schema-only baseline and provenance. **F9.3-011 remains OPEN** for view/function exposure and least-privilege dispositions.
+- No production SQL, grants, RLS, Data API settings, migration, deployment, provider, data or credential mutation. M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+---
 ## Session 499 — Data API settings and current-head security gate (15 December 2026)
 
 - Fresh PR #32 candidate `357a3c690d4ec9d83b0b6e997b63e5ea635693ae`: integrated run [49608276870](https://github.com/eduapexia-hub/apexia/actions/runs/49608276870) **5/6 PASS**; sole failure is the anonymous Data API preflight. Standalone [49608276835](https://github.com/eduapexia-hub/apexia/actions/runs/49608276835) also stops before HTTP. Both env values are empty in the fresh run; logs say no request was sent. B2G-7.3 [49608276774](https://github.com/eduapexia-hub/apexia/actions/runs/49608276774) PASS.
