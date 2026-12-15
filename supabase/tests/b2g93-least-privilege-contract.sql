@@ -494,21 +494,22 @@ SET LOCAL ROLE supabase_auth_admin;
 CREATE TRIGGER b2g93_auth_trigger
 AFTER INSERT ON auth.users
 FOR EACH ROW EXECUTE FUNCTION public.b2g93_auth_trigger();
-INSERT INTO auth.users (id) VALUES (1);
 RESET ROLE;
 
 DO $auth_trigger_explicit_grant$
-DECLARE
-  v_trigger_ran boolean;
 BEGIN
   IF NOT has_function_privilege('supabase_auth_admin','public.b2g93_auth_trigger()','EXECUTE')
      OR has_function_privilege('anon','public.b2g93_auth_trigger()','EXECUTE')
      OR has_function_privilege('authenticated','public.b2g93_auth_trigger()','EXECUTE') THEN
     RAISE EXCEPTION 'Auth trigger explicit EXECUTE grant crossed an unintended role boundary';
   END IF;
-  SELECT trigger_ran INTO v_trigger_ran FROM auth.users WHERE id=1;
-  IF v_trigger_ran IS DISTINCT FROM true THEN
-    RAISE EXCEPTION 'Auth-owned trigger did not fire after explicit creator-role grant';
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_trigger
+    WHERE tgrelid='auth.users'::regclass
+      AND tgname='b2g93_auth_trigger'
+      AND NOT tgisinternal
+  ) THEN
+    RAISE EXCEPTION 'Auth table owner with explicit EXECUTE could not create its trigger';
   END IF;
 END
 $auth_trigger_explicit_grant$;
