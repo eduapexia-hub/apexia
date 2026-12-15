@@ -3358,3 +3358,14 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Raw HTTP: all five exact URLs failed DNS resolution before HTTP from this runtime; no response metadata, body, redirect chain, robots decision or hash.
 - Rendered: Results Notice and General Notice pages retrieved and inspected; robots files and legacy-domain root inaccessible. Evidence class SOURCE REVIEWED only; raw custody BLOCKED.
 - Conflict001 remains OPEN; no canonical data change.
+
+
+## Session 507 — WBMSC source-capture / classifier-fixture parity review
+
+- Exact saved capture: `run-45691273691/wbmsc-gov-in/route-01.html`, SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; 30,474 bytes; captured 2026-11-25. Robots HTTP 404 was already recorded as `ROBOTS_NOT_FOUND_NO_RULES`; no new request.
+- Source table contains 68 sequential rows and 68 PDF hrefs (67 distinct targets); rows 37 and 63 reuse `./recruitment/wbmsc-recruitment-6307.pdf`. Saved page has no visible pagination control, but terminal completeness is unproven.
+- Existing 68 WBMSC classifier fixture rows exactly match source serial/title/recruitment reference/displayed date/attachment href: 68/68, zero mismatches. Source meta-check only, no new automated test.
+- Correction: the previous disposition's earliest date `2014-08-06` omits source row 68; captured row 68 is 30-Jul-2014. Correct observed span 30-Jul-2014–13-Mar-2026. Earlier artifact preserved; correction is in Session507 report.
+- Existing M5 Python job 152530557715 from Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed separately on read-only anonymous Data API. No new CI run. M5 test code/fixtures were not modified in descendants checked.
+- WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`; profile null / NOT_ASSESSED, pagination terminality unproven, no attachments fetched, zero Stage 1 cards. Family identity remains reconstructed under CF-M5-07. No register/overlay/canonical/app/production changes.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.

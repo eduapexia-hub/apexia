@@ -201,3 +201,12 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - GitHub Actions run **45579528522** completed SUCCESS: Python 3.13 compileall passed; complete offline M5 suite **211 tests, 0 failures, 0 errors, 0 skips**.
 - The new FA-005 regression verifies the captured route SHA-256 and rejects any attempt to restore the P4 civic-notice URL as an effective reader route.
 - The targeted capture workflow run **45579037204** completed SUCCESS and saved the robots and route bytes. The evidence audit records a route-content mismatch, not a verified reader.
+
+
+## 2026-12-16 — WBMSC saved-capture structural and fixture parity review (Session 507)
+- Reviewed only the exact captured WBMSC HTML at `run-45691273691`; no network request, PDF retrieval or source retry.
+- Verified 68 sequential rows; all 68 match existing WBMSC classifier fixture rows across serial/title/recruitment reference/displayed date/attachment href (zero mismatches). The 68 hrefs resolve to 67 distinct relative PDF targets; source rows 37 and 63 share one target and both remain separate source rows.
+- Page has no visible form or pager/next marker. Pagination terminal completeness remains unproven; no parser profile, reader promotion or Stage 1 output. All 68 PDFs uninspected.
+- Dated correction: captured row 68 is 30-Jul-2014, not 06-Aug-2014 as stated in the prior disposition summary; correct visible date span is 30-Jul-2014 to 13-Mar-2026. Historical disposition JSON retained unchanged.
+- Existing M5 offline Actions job: 294 tests passed on `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed only at the separate anonymous Data API job. This session did not dispatch CI.
+- Work ID `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`; report at `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.

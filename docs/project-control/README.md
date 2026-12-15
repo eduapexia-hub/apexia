@@ -1128,3 +1128,11 @@ The active production database has no supabase_migrations schema or schema_migra
 ## Session 463 addendum — mail_log ACL nuance
 
 has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.
+
+
+## Current project checkpoint — Senior Session 507 (16 December 2026)
+
+- Completed an offline structural review of the saved WBMSC recruitment route and classifier fixture. Exact row parity is 68/68 for serial, title, recruitment reference, displayed date and PDF href; 68 rows contain 67 distinct PDF targets, with one repeated target on rows 37/63.
+- The saved page has no visible pager/terminal marker. This is not proof of a complete listing. WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`, profile NOT_ASSESSED, zero Stage 1 cards; PDFs uninspected. The previous date-span note is corrected by a dated report to 30-Jul-2014–13-Mar-2026.
+- Existing M5 Python test job 294/294 passed at SHA `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed on the separate read-only anonymous Data API job. No new CI dispatched or canonical/source data changed.
+- Report: `session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. CF-M5-07 and CF-M5-12 remain open.

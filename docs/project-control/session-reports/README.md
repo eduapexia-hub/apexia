@@ -2469,3 +2469,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-16 (Session 507)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md](SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md) | Sole Senior — M5 WBMSC source capture / classifier-fixture parity | Offline structural review of the saved 68-row WBMSC listing: 68/68 exact parity with classifier fixture across serial/title/recruitment reference/date/PDF href; 67 distinct href targets, duplicate retained for rows 37/63; date-range note corrected to 30-Jul-2014 through 13-Mar-2026. Pagination terminality remains unproven, PDF attachments remain unfetched, profile NOT_ASSESSED and zero Stage 1 cards. Existing M5 Python job 294/294 passed at SHA 640263b; integrated workflow overall failed on separate anonymous Data API job. No new CI or source/canonical changes. |
