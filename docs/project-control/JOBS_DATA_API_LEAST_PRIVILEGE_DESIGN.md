@@ -1,3 +1,15 @@
+## Session 492 addendum — PG17 MAINTAIN and future-default contract (15 December 2026)
+
+A new synthetic PostgreSQL 17 contract is committed in `supabase/tests/b2g93-least-privilege-contract.sql` and invoked from `scripts/security/b2g93-postgres-migration-contract.sh`. Exact candidate `767022839f8fbf2c2af9e26d233a837d9c571ec4`, Actions `49562541296`, passed the disposable PostgreSQL 17 job. The test covers the same 25 public relations where Session491 found anon/authenticated MAINTAIN, removes MAINTAIN only while proving the other seven direct table privileges and service_role maintenance remain, tests future table/sequence/function defaults, exercises an inverse and ends with ROLLBACK.
+
+**New important default-function distinction:** PostgreSQL's inherited global default grants EXECUTE to PUBLIC on new functions. Schema-specific `ALTER DEFAULT PRIVILEGES ... REVOKE EXECUTE FROM anon, authenticated` does not remove that inherited global PUBLIC grant. A global default-privilege revoke is required, and it applies to future postgres-created functions across schemas—not merely public. The test proves that behavior by showing a new public function remains executable after schema-only revoke, then shows that a global PUBLIC revoke removes effective execution for a future Jobs function too.
+
+This global change therefore cannot be proposed as an isolated public-schema tweak. Before preparing production SQL, enumerate all postgres-owned function creation paths across schemas, map intended PUBLIC/role callers, inspect Supabase/provider object boundaries, and write explicit per-function EXECUTE grants for required consumers. Preserve RLS policy helpers and the four Session491 trigger dependencies. Provider-owned `supabase_admin`/`supabase_auth_admin` defaults remain excluded.
+
+**Limits:** this is a synthetic fixture, not a current production schema clone. Its inverse restores the synthetic pre-state only; it is not a production rollback because exact production grantor/grantee/grant-option/ownership provenance and the authoritative migration baseline remain absent. The test's direct relation change only removes MAINTAIN; it does not justify the other seven direct privileges as necessary. Consumer analysis remains required for SELECT/DML/TRUNCATE/REFERENCES/TRIGGER and functions.
+
+Actions `49562541296` overall 5/6: PG17, web, mail, M5 Python and B2G-7.3 passed; current anonymous Jobs API probe failed closed before HTTP because repository URL/publishable-key Variables are absent, and no request was sent. Thus F9.3-007 remains OPEN; F9.3-010 remains the production DDL hard blocker; F9.3-011 remains OPEN pending full consumer/privilege design and owner review. No production changes.
+
 ## Session 491 addendum — live catalogue, effective API grants and provider-default boundary (15 December 2026)
 
 The current live PostgreSQL 17.11 catalogue reconfirms the production security posture:
