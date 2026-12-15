@@ -1,3 +1,36 @@
+# Authoritative current state — Session 491 (15 December 2026)
+
+## Session 491 — production catalogue and least-privilege reconciliation
+
+**PR #32:** OPEN / DRAFT / UNMERGED; source/test head `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; branch `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base `senior/control-centre-m5-m6-reset-2026-12-10`. Session491 documentation is published in a later docs-only descendant; retain code/test SHA separately from control-document HEAD. PR #33 untouched.
+
+**Session490 WBMSC regression correction:** commit `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f` updated the register generator and regression tests for `SOURCE_CAPTURED_REVIEW_PENDING`. It preserves NOT_ASSESSED pagination/profile and zero Stage-1-card limits, verifies same-host HTTPS, and checks committed capture bytes against SHA-256. Current M5 source-linked ground-truth CSV contains 139 rows across seven hosts; source-family/authority mapping remains reconstructed/open, and the sample is not population accuracy or inter-rater evidence.
+
+**Exact-head validation:** Actions [49541201476](https://github.com/eduapexia-hub/apexia/actions/runs/49541201476) completed 5/6 jobs PASS; M5 Python readers/offline contracts **294 tests PASS**, web-regression PASS, disposable PostgreSQL17 migration contract PASS, mail-lifecycle PASS and B2G-7.3 network-disabled adapter PASS (isolated [49541201398](https://github.com/eduapexia-hub/apexia/actions/runs/49541201398)). The only integrated failure was the anonymous Jobs API probe, which stopped before HTTP because the required public URL and modern publishable-key GitHub Variables were absent; the log says **no request was sent**. Standalone probe [49541201542](https://github.com/eduapexia-hub/apexia/actions/runs/49541201542) likewise failed closed before HTTP. This is not API reachability or a security pass.
+
+**Production catalogue:** project `grpljrehqhauydoxvgwx` remains ACTIVE_HEALTHY / PostgreSQL 17.11. Live inventory: Jobs 19 base tables + 8 views + 7 sequences; public 27 base tables. All 46 base tables have RLS enabled; none uses FORCE RLS. Effective anon/auth SELECT: Jobs 3 base tables + all 8 views; public 26/27 base tables (the only excluded public table is `apexia_editorial_blueprint_upload_chunks`). All eight Jobs views are SECURITY DEFINER and expose operational/internal projections (contact/notes, memo, parser/watch fields; vacancy lacks a publication predicate).
+
+**ACL/default ACL:** live catalogue reconfirms 104 non-owner MAINTAIN tuples: service_role on 27 Jobs relations + 27 public tables; anon and authenticated each on the same 25 public tables. Postgres-owned defaults: Jobs 11, public 48; public future-object defaults include anon/auth all eight table privileges, sequence SELECT/UPDATE/USAGE and function EXECUTE. Provider-owned supabase_admin/supabase_auth_admin defaults are separately catalogued and must be preserved. Four application triggers and the seven SECURITY DEFINER function dependencies are recorded in the Session491 manifest.
+
+**Migration baseline limitation:** the Supabase application migration-list interface is empty and `to_regclass('supabase_migrations.schema_migrations')` is false. `auth.schema_migrations` exists with 85 internal Auth entries; it is not the app migration history. No local Supabase CLI/pg_dump environment was available, so this is a bounded live catalogue, not the required authoritative CLI schema-only dump. F9.3-010 stays OPEN / HARD BLOCKER.
+
+**Current dispositions:** F9.3-011 OPEN (object-level remediation proposed, not applied); F9.3-007 OPEN (prior row-free HTTP evidence is historical; current-head API probe blocked before HTTP); private/static-only versus curated public Jobs API remains an unresolved owner decision because external consumers are UNKNOWN. No production SQL, ACL, migration, API setting, secret, deployment or provider change occurred.
+
+**Milestones:** B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036; B2G-9.4 completed. M5 NOT ACCEPTED; R7 PARTIAL / OPEN; R8 BLOCKED / NOT ACCEPTED; O1–O7 [ENG] proposals pending CF-M5-13 owner confirmation; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+**Next:** secure CLI-enabled checkout and fresh schema-only baseline; reconcile semantic definitions, ACL/default ACL and provider dependencies; complete external-consumer inventory and obtain owner Jobs API choice; test exact forward/rollback ACL package on disposable PostgreSQL17; obtain separate owner approval before any production action.
+
+---
+
+## Session 490 — WBMSC captured-but-unapproved register fix
+
+- Exact implementation commit: `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`.
+- Two files changed: register generator and its focused regression tests.
+- Exact-head M5 Python suite: 294 tests PASS. Do not treat this as R7 acceptance or representative classifier accuracy.
+- Integrated 5/6 is attributable only to the missing public Supabase GitHub Variables; no API HTTP request was sent.
+
+---
+
 # Authoritative current state — Session 489 (12 December 2026)
 
 ## Session 489 — M5 R7 captured-title classifier calibration
