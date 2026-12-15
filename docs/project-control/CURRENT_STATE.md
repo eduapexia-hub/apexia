@@ -1,3 +1,12 @@
+## Session 502 continuation — B2 / CF-M5-07 identity evidence delta (16 December 2026)
+
+- Official-source recheck of B2 Conflict001 establishes a high-confidence identity mismatch: `msduniv.ac.in` is associated with Murshidabad University / Murshidabad Maharaja Krishnath University, while MAKAUT's separate official source/career page is `makautwb.ac.in`. WBSCHE presently links Murshidabad University to `murshidabaduniversity.ac.in`; its relation to `msduniv.ac.in` still needs formal alias/domain-history proof.
+- Exact P4 `Results-notice.aspx` has not been captured or classified. M5-FA-023 canonical row remains unchanged; no authority/assignment/profile/app data changed. Conflict001 OPEN; B2 and CF-M5-07 remain OPEN.
+- Preserve denominators: 214 historical authorities, 268 current authorities, 145 P4 readiness hosts and 62 parseable assignments. Among 62, 50 are NOT_ASSESSED and 58 profiles remain UNRESOLVED; these counts are not substitutes for one another.
+- Next: prove domain relationship, capture exact P4 route, prepare reversible identity adjudication and continue remaining host-family reconciliation. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Authoritative current state — Session 502 (16 December 2026)
 
 ## Session 502 — O1–O7 owner decision recorded; R10 evidence refreshed

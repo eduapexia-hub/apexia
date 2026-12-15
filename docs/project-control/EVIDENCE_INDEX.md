@@ -1,3 +1,13 @@
+## Session 502 — B2 / CF-M5-07 identity conflict evidence recheck (16 December 2026)
+
+- Updated evidence record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md` (Session502 addendum). WBSCHE lists MAKAUT at `makautwb.ac.in` and Murshidabad University separately at `murshidabaduniversity.ac.in`; Government Higher Education listing and Murshidabad Registrar evidence associate `msduniv.ac.in` with Murshidabad University's institution.
+- MAKAUT first-party Careers page: https://www.makautwb.ac.in/page.php?id=211. Murshidabad Registrar source PDFs: 2024 https://msduniv.ac.in/Pdf/Admission/Important%20Dates2.pdf and 19 November 2026 https://www.msduniv.ac.in/Notice/b16d99fa83ea42968f193cb2479a6efc.pdf.
+- Finding: high-confidence identity mismatch for M5-FA-023's current MAKAUT-named host row; exact relationship between `msduniv.ac.in` and WBSCHE's `murshidabaduniversity.ac.in` domain remains unresolved. P4 `/Results-notice.aspx` route not captured or classified.
+- The 268 authority / 145 P4 host / 62 parseable assignment denominators remain separate. 62 assignment register counts: 50 NOT_ASSESSED source dispositions, 58 UNRESOLVED profile IDs, 4 profile-verified rows (identity/assignment reconciliation still open). P4 platform family and implementation family labels are distinct.
+- No authority JSON, family-assignment register, host profile or app code changed. Conflict001 and B2 remain OPEN; no global CF-M5-07 closure inferred.
+
+---
+
 ## Session 502 — O1–O7 adoption and current R9/O7 evidence (16 December 2026)
 
 - Owner decision: D-M5-R10-OWNER-CRITERIA-502 adopts the exact O1–O7 wording in M5_BASELINE.md §O. CF-M5-13 decision dependency CLOSED; adopted criteria are not thereby passed.

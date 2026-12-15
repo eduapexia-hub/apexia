@@ -365,3 +365,15 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - **Non-actions:** no production mutation, secret/provider/deployment/payment change, workflow dispatch, PR merge/close/retarget/rebase/ready transition or M6 start.
 
 Session report: `docs/project-control/session-reports/SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md`.
+
+
+## 19. Session 502 continuation — B2 / CF-M5-07 identity conflict evidence delta (16 December 2026)
+
+- **Register integrity:** M5_FAMILY_ASSIGNMENTS.csv contains 62 rows: P4 families = 25 S3WaaS, 14 custom-ASP/JSP, 14 custom HTML, 7 WordPress, 2 NIC. The implementation-family field groups these separately as 25 S3WaaS, 28 custom, 7 WordPress REST, 2 NIC. Do not conflate fields. 50 source dispositions are NOT_ASSESSED; 58 profile IDs are UNRESOLVED; four have named/verified profiles but still have assignment reconciliation open.
+- **Denominators:** P4_PARSE_READINESS remains 145 hosts: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER. Historical 214-authority recovery and current 268-authority JSON are separate populations. No denominator is silently substituted for another.
+- **Conflict001 result:** official-source recheck strongly establishes that `msduniv.ac.in` belongs to the Murshidabad University institution (current 19 November 2026 Registrar notice labels it Murshidabad Maharaja Krishnath University) and is not MAKAUT's official domain. WBSCHE's current directory lists MAKAUT at `makautwb.ac.in` and Murshidabad University at `murshidabaduniversity.ac.in`; the Department of Higher Education listing and Murshidabad Registrar PDFs also identify `msduniv.ac.in` with Murshidabad. Exact relationship between the two Murshidabad domains remains unresolved.
+- **MAKAUT:** official first-party Career page is https://www.makautwb.ac.in/page.php?id=211; use as source/issuer evidence, not as proof that its current vacancy notices are still open. The TPO notice deadline displayed there (04 December 2026) has passed as of this checkpoint.
+- **P4 reader boundary:** the register's `https://msduniv.ac.in/Results-notice.aspx` remains un-fetched/unverified as a recruitment listing. Do not assign a reader profile or accept the P4 custom-ASP/JSP label as a live measured technology finding from this identity recheck.
+- **Canonical change restriction:** the explicit Conflict001 control remains in force. No edit to `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles or app code. Conflict001 and B2 remain OPEN. See the dated evidence addendum for official source URLs and the confidence boundary.
+- **Next action:** establish the Government/university domain relationship and capture `/Results-notice.aspx`; then prepare the reversible B2 authority mapping decision. Continue remaining family/identity conflicts and row-level crosswalk without treating this one finding as CF-M5-07 completion.
+

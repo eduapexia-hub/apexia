@@ -1,7 +1,7 @@
 # B2 Conflict 001 — MAKAUT vs Murshidabad University Host Identity
 
 **Severity:** HIGH  
-**Status:** OPEN — senior evidence supports a mismatch; no canonical adjudication/change made  
+**Status:** OPEN — high-confidence identity mismatch corroborated by current official sources; formal row/alias adjudication and all canonical changes remain pending  
 **Discovered:** 2026-11-26 (Asia/Kolkata)  
 **Affected assignment:** `M5-FA-023`  
 **Primary evidence report:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`
@@ -55,3 +55,48 @@ B2 must:
 5. Keep the 268/145/62 populations separate until the complete crosswalk and all other conflicts are adjudicated.
 
 **Prohibited now:** do not edit `authorities.json`, `M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles or application code. B0 remains BLOCKED; B2 remains OPEN.
+
+
+## 6. Session 502 evidence addendum — current official identity cross-check (16 December 2026)
+
+**Recheck scope:** identity and first-party recruitment-domain distinction only. This does not validate the P4 listing route, reader profile, or parser family, and it does not change any canonical file.
+
+### 6.1 Government university directory cross-check
+
+The West Bengal State Council of Higher Education (WBSCHE), a statutory body under the Department of Higher Education, Government of West Bengal, separately lists:
+- **Maulana Abul Kalam Azad University of Technology** (State University entry 18) with website `www.makautwb.ac.in`.
+- **Murshidabad University** (State University entry 25) with website `www.murshidabaduniversity.ac.in`.
+
+Source: WBSCHE, Universities directory, https://wbsche.wb.gov.in/universities (checked 16 December 2026; see distinct rows 18 and 25).
+
+The Department of Higher Education's Banglar Uchchashiksha university-campuses listing has also been indexed with a separate **Murshidabad University** entry, registrar contact details and website `https://msduniv.ac.in/`. Source: https://banglaruchchashiksha.wb.gov.in/university_campuses (search-index extraction checked 16 December 2026). This Government listing and the current WBSCHE directory point to different Murshidabad University domains; the difference is retained as an unresolved domain-history/alias issue, not silently normalised.
+
+### 6.2 First-party domain evidence for Murshidabad
+
+1. An official Registrar-signed PDF hosted at `msduniv.ac.in`, dated **04 September 2024**, identifies the institution as **Murshidabad University**, lists `www.msduniv.ac.in` as its website and gives its Berhampore address and registrar contact. Source: https://msduniv.ac.in/Pdf/Admission/Important%20Dates2.pdf.
+2. A later Registrar notification hosted at `www.msduniv.ac.in`, dated **19 November 2026**, is headed **Murshidabad Maharaja Krishnath University, Berhampore**; its letterhead repeats `www.msduniv.ac.in`, `registrar@msduniv.ac.in` and the university's Berhampore location. It is a notice for Guest Teacher engagement and is signed/issued by the Registrar's office. Source: https://www.msduniv.ac.in/Notice/b16d99fa83ea42968f193cb2479a6efc.pdf.
+3. The current official notice index on `msduniv.ac.in` is indexed under Murshidabad Maharaja Krishnath University and includes institutional notices. Its exact live HTML route could not be independently opened in this inspection; the registrar PDF above is the direct first-party artifact.
+
+Together, the first-party registrar records establish with high confidence that `msduniv.ac.in` is/was used by the Murshidabad University institution, not by MAKAUT. The current institution name used in the November 2026 notice is recorded verbatim; no legal name-change instrument was reviewed.
+
+### 6.3 First-party domain evidence for MAKAUT
+
+- WBSCHE's official directory links MAKAUT separately to `www.makautwb.ac.in`.
+- MAKAUT's own homepage identifies the full name **Maulana Abul Kalam Azad University of Technology, West Bengal (formerly West Bengal University of Technology)** and presents its own Vacancies section. Source: https://www.makautwb.ac.in/.
+- Its first-party Career at MAKAUT page, https://www.makautwb.ac.in/page.php?id=211, lists institution-specific recruitment notices, including the Training Placement Officer advertisement with a stated last date of 04 December 2026 and a Project Associate-I notice. The TPO date is past as of this recheck; it is cited as domain/issuer identity evidence, not as an open vacancy.
+
+### 6.4 Bounded finding
+
+**HIGH CONFIDENCE — IDENTITY/HOST MISMATCH:** `msduniv.ac.in` is associated by the university's own Registrar records with Murshidabad University / Murshidabad Maharaja Krishnath University, while MAKAUT's official Government directory and first-party recruitment surface use `makautwb.ac.in`. The existing M5-FA-023 attribution of `msduniv.ac.in` to the MAKAUT-named `msduniv-ac-in` authority row is not supportable by the sources reviewed and must not be treated as verified.
+
+**NOT YET RESOLVED:** WBSCHE's current directory links Murshidabad University to `murshidabaduniversity.ac.in`, whereas the Department of Higher Education listing and 19 November 2026 Registrar notification use `msduniv.ac.in`. No official alias notice, domain-transition instrument or verifiable HTTP redirect between these domains was established. The exact P4 route `https://msduniv.ac.in/Results-notice.aspx` also remains un-fetched/unverified as a recruitment listing; the newer indexed notice surface is not proof that the P4 route is the right reader entry point.
+
+### 6.5 Required next B2 actions
+
+1. Preserve the historical M5-FA-023 row and authority JSON exactly as currently recorded until a separately approved, reversible B2 adjudication is written.
+2. Establish the formal relationship (current domain, previous domain, alias, or separate site) between `msduniv.ac.in` and `murshidabaduniversity.ac.in` using an official Government/university order, a first-party cross-link/notice, or an independently verifiable redirect/ownership record.
+3. Prepare a separate candidate mapping for Murshidabad University's institutional identity and MAKAUT's `makautwb.ac.in` source; do not combine the two universities or silently move the host between rows.
+4. Independently capture and classify the exact P4 `Results-notice.aspx` route, with dated source URL and checksum, before assigning a reader profile or asserting ITEMS/EMPTY behavior.
+5. Keep P4 family `custom-asp-jsp` as a historical P4 observation only; no live technical family/profile validation has been completed by this addendum.
+
+**No canonical changes:** `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles and application code are unchanged. B2 remains OPEN; this addendum raises the evidential confidence of Conflict001 but does not close it.
