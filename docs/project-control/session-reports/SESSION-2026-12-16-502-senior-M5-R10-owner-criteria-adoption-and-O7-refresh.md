@@ -75,3 +75,10 @@ No application/test/workflow/fixture/canonical recruitment data/schema changes; 
 Continue B2 / CF-M5-07 host-to-family identity and denominator reconciliation using the existing evidence, preserving the distinct 214 historic authorities, 268 current authorities, 145 P4 host rows and 62 parseable assignments. This is upstream of complete O1 family-reader coverage. Keep CF-M5-12 classifier ground truth, CF-M5-15 persistence, Jobs API/F9.3-007/010/011, B2G-8.3 and G-11 as separate gates.
 
 **Session status:** owner-criteria decision recorded; R10 evidence/relay records advanced; O1–O7 evidence remains in progress; **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE**.
+
+
+## 10. Post-commit fetch-back verification
+
+The Session502 primary documentation update is commit `065f137efded7f12f4b6fd119f6547aec69f4a21`. After pushing it, I re-fetched PR #35 and PR #32 and compared the exact tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to the primary Session502 commit. GitHub reports **26 commits ahead, 0 behind, 21 changed paths**, all of which are documentation/control records (root master manual and files under `docs/`). No application source, test, workflow, fixture, package/dependency, schema or runtime path changed. This confirms the 6/6 automated candidate evidence remains bound to the same application/workflow source; no new CI run is claimed.
+
+PR #35 was fetched back as OPEN / DRAFT / UNMERGED with its original base at PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. The primary Session502 commit is the exact endpoint of this compare; subsequent relay-only metadata/doc updates, if any, must be rechecked by the next session from the live branch ref.
