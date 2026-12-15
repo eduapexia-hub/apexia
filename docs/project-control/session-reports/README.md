@@ -2439,3 +2439,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-16 (Session 509)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md](SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md) | Sole Senior — B2G-8.3 resource inventory | Added read-only deterministic public-resource inventory and eight tests. Exact Actions run 49658748160 passed 6/6; B2G-8.3 tests 14/14. Build inventory: 795 resources / 44,058,197 raw bytes / 6,724,728 synthetic gzip estimate; zero admitted. Trust, actual HTTP/device measurements and runtime cache validation remain open. |
