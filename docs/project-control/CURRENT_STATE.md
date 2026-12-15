@@ -4091,3 +4091,13 @@ Further read-only reconciliation confirmed that the production database has no s
 ### Session 463 addendum — mail_log table-level ACL nuance
 
 Further read-only has_table_privilege checks confirm anon and authenticated have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS with no policies default-denies normal row operations, but PostgreSQL documents that TRUNCATE and REFERENCES are not subject to RLS. No direct HTTP/PostgREST TRUNCATE path was demonstrated. Record P1 F9.3-011 and remove these unnecessary grants through a reviewed migration; no production ACL change was made.
+
+
+## Latest continuation checkpoint — Senior Session 509 (16 December 2026)
+
+- B2G-8.3 implementation work continues under D-B2G-033. PR #37 `senior/m5-b2g83-release-inventory-2026-12-16`, tested candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`, based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`; OPEN/DRAFT/UNMERGED.
+- Added deterministic read-only public-resource inventory generator, eight tests, package command and workflow summary. Actions run 49658748160 completed SUCCESS 6/6; B2G-8.3 command 14/14 PASS.
+- Workflow checkout/release SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 public entries, raw 44,058,197 bytes, synthetic gzip estimate 6,724,728 bytes; classes: 4 control/navigation, 726 generated Jobs pages, 39 other public, 1 oversized blueprint, 16 public datasets, 9 static assets. 794 NOT_ADMITTED, 1 EXCLUDED, zero cache eligible. Digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Measurements do not prove actual HTTP/CDN transfer, device storage, origin authenticity or cache safety. Worker stays fail-closed; no signing key/secret, cache write, production deployment or DB/data mutation. B2G-8.3 remains IN PROGRESS / NOT SEALED.
+- PR #35/#36 are parallel M5 R10/WBMSC branches (Sessions507/508); PR #37 is B2G-8.3; PR #32 is parent. All PRs #32/#35/#36/#37 are OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical record: `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.

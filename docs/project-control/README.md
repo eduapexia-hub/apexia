@@ -1092,3 +1092,12 @@ The active production database has no supabase_migrations schema or schema_migra
 ## Session 463 addendum — mail_log ACL nuance
 
 has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.
+
+
+## Current project checkpoint — Senior Session 509 (16 December 2026)
+
+- B2G-8.3 deterministic public-resource inventory generator implemented under owner-authorised D-B2G-033. PR #37 OPEN/DRAFT/UNMERGED, based directly on PR #32 exact head.
+- Exact integrated Actions run 49658748160 SUCCESS 6/6 on PR head `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; B2G-8.3 test command 14/14 PASS. Resource inventory generated for workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 files / 44,058,197 raw bytes / 6,724,728 synthetic gzip estimate; 794 NOT_ADMITTED, 1 EXCLUDED, zero cache eligible; digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Inventory is unsigned and review-only; gzip is not HTTP transfer/device budget; no resource admitted and service worker remains network-only. Trusted root, freshness/schema, real transfer/device, atomic snapshot and browser/Android runtime gates remain open. B2G-8.3 IN PROGRESS / NOT SEALED.
+- PR #35/#36 are parallel M5 R10/WBMSC branches (Sessions507/508); PR #37 is B2G-8.3; PR #32 is parent. All OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical record `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.

@@ -263,3 +263,12 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - F9.3-011 remains OPEN; F9.3-010 remains OPEN / HARD BLOCKER; F9.3-007 remains OPEN. B2G-9.3 stays owner-accepted with qualifications for development progression only; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - Report: session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md; caller-map addendum: POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md.
 - Next: obtain owner-authorized managed Data API settings (enabled state, Exposed Schemas, per-function toggles) and external-consumer confirmation; configure the current publishable key and URL as GitHub Actions Variables before rerunning the existing API probe. No production privilege or API setting change without exact separate approval and authoritative baseline.
+
+
+## Senior Session 509 — B2G-8.3 deterministic public-resource inventory (16 December 2026)
+
+- Work ID `B2G83-RESOURCE-INVENTORY-509`; starting parent `0dcd939d3db6d1c286cfcd75b111690963c330db`; tested candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; PR #37 OPEN/DRAFT/UNMERGED based on PR #32 branch.
+- Added deterministic offline inventory generator `scripts/b2g83/resource-inventory.mjs`, eight tests, `inventory:b2g83` package command and integrated workflow summary. Exact run 49658748160 SUCCESS 6/6; B2G-8.3 tests 14/14 PASS.
+- Workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 files; 44,058,197 raw bytes; 6,724,728 synthetic gzip estimate; class counts 4/726/39/1/16/9; dispositions 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; inventory digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Inventory is unsigned/review-only; SHA-256 is not publisher authenticity; gzip is not real HTTP/device measurement. Worker remains network-only; no signing keys, secrets, database, production cache, deployment, paid resource or PR lifecycle action.
+- B2G-8.3 overall remains IN PROGRESS / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical note `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.

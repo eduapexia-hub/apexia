@@ -302,3 +302,11 @@ A milestone changes only when its frozen criteria and owner gates are met. Quali
 ## Session 475 addendum — B2G-9.3 least-privilege evidence (12 December 2026)
 
 F9.3-011 now has exact read-only object-level evidence for 104 non-owner MAINTAIN tuples plus target-schema default ACL groupings. Existing postgres-owned public defaults grant client privileges for future public objects and require a tested least-privilege redesign. Provider-owned defaults are kept outside application writes. See Session 475 report and updated Jobs Data API design. F9.3-010 remains a hard production-DDL blocker because the CLI-generated schema-only baseline and migration provenance are still absent. No production changes; B2G-9.3 remains open and 9.4 remains unstarted.
+
+
+## Session 509 addendum — B2G-8.3 deterministic public-resource inventory
+
+- Under D-B2G-033, added an offline deterministic generator and CI summary; PR #37 OPEN/DRAFT/UNMERGED. Candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; Actions 49658748160 SUCCESS 6/6, B2G-8.3 tests 14/14 PASS.
+- The exact workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc` inventoried 795 public resources (44,058,197 raw bytes, 6,724,728 synthetic gzip estimate); 794 NOT_ADMITTED, one oversized blueprint EXCLUDED, zero admitted. This is not actual HTTP transfer or device storage measurement.
+- Inventory digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`. The inventory is unsigned and review-only; it does not resolve origin trust/authenticity. Worker remains network-only.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED pending trust-root, exact resource admission/freshness/schema, staged atomicity, device/browser and owner acceptance gates. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md` and Session509 report.
