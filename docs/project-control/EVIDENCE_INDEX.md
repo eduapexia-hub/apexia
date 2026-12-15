@@ -1,3 +1,12 @@
+## Session 496 — PostgreSQL extension schema and execution-consumer cross-check (15 December 2026)
+
+- Report: [Session 496 — extension schema and execution-consumer cross-check](session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md).
+- Read-only PostgreSQL 17.11 catalogue: 76 extension-member routines across pg_cron (7), pg_net (12), pg_stat_statements (3), pgcrypto (36), plpgsql (3), supabase_vault (5), uuid-ossp (10).
+- Anon/authenticated have schema USAGE on net and extensions; pg_net routines and many pgcrypto/uuid routines have broad EXECUTE. API reachability is conditional on managed Data API schema/per-function exposure, not established by grants alone. cron and vault deny anon/authenticated schema USAGE.
+- Five active pg_cron jobs run as postgres; metadata-only review found their stored commands reference net.http_post. Command bodies were not retrieved. Normalized statistics show net.http_post (5,125 + 1) and cron.schedule (6) under postgres.
+- No PostgREST database/role override or PostgREST log source was found. Managed Exposed Schemas and external clients remain UNKNOWN.
+- Exact starting source/test head 97560c9c7a41a6fa8c79fa64e59c4f080fa4a88a: Actions 49580588858 5/6; API probe failed before HTTP due missing GitHub Variables; no request sent. No production changes. F9.3-011/F9.3-010/F9.3-007 OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Session 495 — Phase-15 extension execution role cross-check (15 December 2026)
 
 - Report: [Session 495 — Phase-15 extension execution-role cross-check](session-reports/SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md).

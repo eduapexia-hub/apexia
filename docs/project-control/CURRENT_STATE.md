@@ -1,3 +1,24 @@
+# Authoritative current state — Session 496 (15 December 2026)
+
+## Session 496 — extension schema and execution-consumer cross-check
+
+PR #32: OPEN / DRAFT / UNMERGED. Branch senior/b2g93-alert-runtime-truthfulness-2026-12-10; starting HEAD 97560c9c7a41a6fa8c79fa64e59c4f080fa4a88a; base branch senior/control-centre-m5-m6-reset-2026-12-10 at b4f50c6ab5716a1365645298347e6cc46e63145b. Session496 publication is documentation-only. Re-fetch PR/head before any subsequent write.
+
+Latest exact source/test validation: Actions 49580588858 ran on the exact starting source/test head 97560c9c7a41a6fa8c79fa64e59c4f080fa4a88a: 5/6 jobs passed (PG17 contract, web regression, M5 Python, mail/push and B2G-7.3). The only failure was read-only-anonymous-Data-API, whose log confirms both required GitHub repository Variables were empty and no HTTP request was sent. Standalone probe run 49580589076 stopped identically. This is not a Data API HTTP/security result. Session496 changed documentation only; do not claim a rerun on its later docs-only HEAD.
+
+Production context: connected apexia Project is ACTIVE_HEALTHY / PostgreSQL 17.11.0.018. Read-only extension catalogue found 76 extension-member routines across pg_cron 7, pg_net 12, pg_stat_statements 3, pgcrypto 36, plpgsql 3, supabase_vault 5 and uuid-ossp 10. The 49 postgres-owned members in extensions (pgcrypto/uuid-ossp/pg_stat_statements) remain distinct from 27 provider-owned members.
+
+Conditional API surface: anon/authenticated have schema USAGE on extensions and net; all 12 pg_net routines report EXECUTE for anon/authenticated/service_role/read_only/dashboard. The extension/uuid routines in extensions also have broad client EXECUTE. These are conditionally reachable only if the managed Data API exposed-schema and per-function settings include them. cron and vault deny anon/authenticated schema USAGE. No pgrst.db_schemas / pgrst.db_extra_search_path database/role override was found; that does not reveal the Dashboard setting.
+
+Internal consumer evidence: five active cron.job records (apexia-feed, apexia-mail-instant, apexia-mail-digest, apexia-push-news, apexia-push-reengage) run as postgres, and each stored command references net.http_post. Command bodies were not read. pg_stat_statements shows normalized net.http_post calls (5,125 + 1) and cron.schedule (6) under postgres; Phase-15 digest publisher calls under postgres and verification SELECTs under supabase_read_only_user. These are role-level/normalized evidence, not a complete call audit.
+
+Remaining unknowns: actual managed Data API enabled state, Exposed Schemas and per-function exposure; external RPC clients; exact per-file invocation history; future extension upgrade/install creator path; final function-by-function EXECUTE disposition. No PostgREST log source was available from connected project logs. Repository tree has no checked-in managed Data API allowlist.
+
+Gates: F9.3-011 OPEN; F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 OPEN because the anonymous probe has not reached HTTP. B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; B2G-9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technically complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+Next: obtain an owner-authorized Data API settings export (enabled state, Exposed Schemas and per-function toggles), confirm external net/extensions RPC consumers, and configure the modern sb_publishable_ key plus project URL as GitHub Actions Variables before rerunning the existing HTTP probe. Do not change production grants/API settings until authoritative schema/migration baseline and separate explicit approval exist.
+
+---
 # Authoritative current state — Session 495 (15 December 2026)
 
 ## Session 495 — pg_stat_statements role cross-check

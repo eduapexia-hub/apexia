@@ -189,3 +189,17 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Managed PostgREST exposed-schema config, external clients, future extension update role/ACL and exact source-file invocation history remain open. No production change.
 - F9.3-011/F9.3-010/F9.3-007 open; M5 NOT ACCEPTED; M6 CLOSED. Next: secure API configuration evidence and exact source execution audit or operator attestation; finalize function-level grant matrix.
 
+
+# Senior Session 496 — PostgreSQL extension schema and execution-consumer cross-check (15 December 2026)
+
+- Continued Session495 on PR #32 after re-fetching the canonical repository manual and live branch. Start HEAD 97560c9c7a41a6fa8c79fa64e59c4f080fa4a88a; PR remains OPEN / DRAFT / UNMERGED on the existing branch and base.
+- Read-only PostgreSQL 17.11 catalogue found 76 extension-member routines across pg_cron (7), pg_net (12), pg_stat_statements (3), pgcrypto (36), plpgsql (3), supabase_vault (5) and uuid-ossp (10). The 49 postgres-owned members in extensions remain distinct from 27 provider-owned extension members.
+- Schema privileges: anon/authenticated have USAGE on net and extensions; pg_net's 12 routines report EXECUTE for the checked client roles. cron and vault deny anon/authenticated schema USAGE. This is conditional API exposure risk only if net/extensions are in managed Exposed Schemas and function settings allow access; that setting remains UNKNOWN.
+- Metadata-only review found five active pg_cron jobs (feed, mail-instant, mail-digest, push-news, push-reengage), all scheduled as postgres and all stored commands reference net.http_post. Command bodies and possible credentials were not read.
+- pg_stat_statements(true) shows normalized net.http_post counts 5,125 + 1 and cron.schedule count 6 under postgres; Phase-15 digest publishing is under postgres and verification reads under supabase_read_only_user. These aggregated families are not per-file execution audit evidence.
+- No pgrst role/database setting override was found. Supabase log sources did not include PostgREST; the bounded postgres-log search returned no schema-cache config lines. Managed Data API enabled state, Exposed Schemas, per-function toggles and external clients remain unknown.
+- Exact starting-head Actions 49580588858 passed 5/6 jobs. The only failed job and standalone probe 49580589076 stopped before HTTP because NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY Variables were empty. No request was sent. Session496 is docs-only; no new test run is claimed on its docs head.
+- No production SQL/DDL/DML/GRANT/REVOKE/default ACL/RLS/API setting, scheduled-job, provider, secret, deployment, billing, PR lifecycle, merge, M5 acceptance or M6 action.
+- F9.3-011 remains OPEN; F9.3-010 remains OPEN / HARD BLOCKER; F9.3-007 remains OPEN. B2G-9.3 stays owner-accepted with qualifications for development progression only; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Report: session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md; caller-map addendum: POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md.
+- Next: obtain owner-authorized managed Data API settings (enabled state, Exposed Schemas, per-function toggles) and external-consumer confirmation; configure the current publishable key and URL as GitHub Actions Variables before rerunning the existing API probe. No production privilege or API setting change without exact separate approval and authoritative baseline.
