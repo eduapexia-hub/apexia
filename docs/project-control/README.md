@@ -1,3 +1,9 @@
+## Session 500 — exact-head Jobs API probe and Actions configuration fix (15 December 2026)
+
+Fixed the workflow configuration after the owner screenshot showed both Supabase public configuration names under Repository Secrets. The standalone and integrated read-only probe jobs now use Variables first and existing Secrets as fallback; no credential values were accessed or changed. Exact PR candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS, 6/6; standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. Nine anonymous Jobs routes/projections returned HTTP 200 with relation checks HEAD/`limit=0`; the negative control returned 401; the RPC returned an empty array. This confirms reachability, not security acceptance. F9.3-007/010/011 remain open; no production changes. See [Session500 report](session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md).
+
+---
+
 ## Session 499 — Data API configuration and Jobs security reconciliation (15 December 2026)
 
 Fresh exact-head CI still reaches 5/6 integrated jobs; the remaining anonymous Data API probe fails closed before HTTP because the new PR event receives both public configuration `vars` as empty. The owner supplied Supabase Dashboard evidence showing `graphql_public`, `jobs` and `public` exposed, 25/54 tables and 7/9 functions exposed, automatic new-table exposure ON, and confirmed no external RPC consumers. Read-only production checks confirm eight SECURITY DEFINER Jobs views and seven SECURITY DEFINER functions with anon/auth EXECUTE; no production changes. F9.3-007/010/011 remain open and M5 is not accepted. See [Session499 report](session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md).
