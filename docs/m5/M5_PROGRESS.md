@@ -210,3 +210,11 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Dated correction: captured row 68 is 30-Jul-2014, not 06-Aug-2014 as stated in the prior disposition summary; correct visible date span is 30-Jul-2014 to 13-Mar-2026. Historical disposition JSON retained unchanged.
 - Existing M5 offline Actions job: 294 tests passed on `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed only at the separate anonymous Data API job. This session did not dispatch CI.
 - Work ID `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`; report at `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+
+
+## 2026-12-16 — WBMSC offline parser candidate and exact-head regression (Session 508)
+- Added `app/jobs/_watch/custom_wbmsc_reader.py` as an unregistered parser candidate bound to the captured WBMSC `tender-tabl` listing and `CAPTURE_SHA256`; added `app/jobs/_tests/m5/test_custom_wbmsc_reader.py` with ten new cases.
+- Exact source-to-fixture parity remains 68/68. Duplicate PDF target remains attached to source rows 37 and 63 as distinct source items. Displayed date remains source-page metadata only, with start/end fields null. Same-origin `.pdf` links only; malformed rows and unexpected route/table shape fail closed.
+- No pager/terminal evidence is in the pinned capture. Parser result remains PARTIAL; pagination_complete false. The shared family_reader publication gate returns READER_STATE_NOT_COMPLETE and zero Stage 1 cards. No registration, assignment, overlay or canonical change.
+- Exact Actions run 49657096014 at `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46` completed SUCCESS 6/6; M5 Python job 152945463443 passed 304 tests / 0 failures.
+- Work ID `M5-R7-WBMSC-OFFLINE-PARSER-CANDIDATE-508`; report `docs/project-control/session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`.
