@@ -1,3 +1,7 @@
+## New report — 15 December 2026 (Session 500)
+
+| [Session 500 — GitHub Actions configuration and exact-head Jobs API probe](SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Corrects Variables/Secrets workflow wiring in both probe jobs and records exact-candidate integrated CI 6/6 plus row-free Jobs API reachability. F9.3-007/010/011 remain open; no production changes. |
+
 ## New report — 15 December 2026 (Session 499)
 
 | [Session 499 — current Data API configuration and security reconciliation](SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Captures owner Data API settings and no-external-RPC confirmation, retests the exact current PR head, and records read-only PostgreSQL/Security Advisor findings for Jobs views/functions. No production changes; Actions Variables still do not reach the fresh job environment. |
