@@ -1,3 +1,25 @@
+# Authoritative current state — Session 492 (15 December 2026)
+
+## Session 492 — F9.3-011 PostgreSQL 17 least-privilege/default-ACL contract
+
+**PR #32:** OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Exact tested code/workflow candidate `767022839f8fbf2c2af9e26d233a837d9c571ec4`; Session492 report and later relay commits are documentation-only.
+
+**Session492 test delta:** added `supabase/tests/b2g93-least-privilege-contract.sql` and invoked it from `scripts/security/b2g93-postgres-migration-contract.sh`. The transactional synthetic fixture models all 25 public relations from Session491's anon/authenticated MAINTAIN list; it proves a narrow MAINTAIN-only revoke preserves the other seven table privileges and service_role maintenance, then exercises public future table/sequence/function defaults, global PUBLIC function EXECUTE behavior, a synthetic inverse, and final ROLLBACK. This is **test-only**; it is not a production migration or exact production ACL rollback.
+
+**Important PostgreSQL finding:** schema-specific default EXECUTE revokes do not suppress inherited global PUBLIC EXECUTE on new functions. The PG17 contract proved that a global default-privilege revoke is needed to remove it. That global change affects future postgres-created functions across schemas, not public alone; the Jobs-schema test verifies the wider effect. Any proposal must map cross-schema function creation and consumers, then explicitly GRANT only required functions and preserve provider/trigger/policy dependencies. Do not apply a global default change by assumption.
+
+**Exact Actions run:** [49562541296](https://github.com/eduapexia-hub/apexia/actions/runs/49562541296) completed **5/6 jobs PASS; overall FAILURE**. Passing: disposable PostgreSQL 17 migration/ACL/defaults contract, web regression, mail lifecycle (32/32), push validation (4/4), M5 Python readers/offline contracts (294), and B2G-7.3 isolated synthetic suite. The sole failed job was the read-only anonymous Jobs API probe; required `NEXT_PUBLIC_SUPABASE_URL` and current `sb_publishable_` repository Variables are absent; its log explicitly says **no request sent**. This is not HTTP evidence or a failed HTTP security test.
+
+**Reused live production evidence:** Session491 and a fresh read-only pg_default_acl expansion reconfirm postgres-owned Jobs/public defaults and separate provider-owned supabase_admin/supabase_auth_admin defaults. App migration list remains empty; `supabase_migrations.schema_migrations` remains absent. No local CLI/pg_dump/psql/PostgreSQL/container environment was available, so no authoritative CLI schema-only baseline was produced.
+
+**Current gates:** F9.3-011 remains OPEN (candidate contract verified, full object/consumer remediation and approval open); F9.3-010 remains OPEN / HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 remains OPEN because current-head API probe did not reach HTTP and external Jobs API consumers/architecture remain unresolved. No production SQL/ACL/default-ACL/RLS/API setting/deployment/provider/data operation occurred.
+
+**Milestones:** B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; 9.4 completed; 9.5/9.6 dispositions unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+**Next:** map postgres-owned global function-creation paths across all schemas and their callers, triggers, RLS policies and provider dependencies; exercise an explicit-grant design on disposable PostgreSQL 17. Do not create/apply production SQL before the authoritative schema-only baseline and separate explicit owner approval.
+
+---
+
 # Authoritative current state — Session 491 (15 December 2026)
 
 ## Session 491 — production catalogue and least-privilege reconciliation
