@@ -101,3 +101,10 @@ PR #35 was fetched back as OPEN / DRAFT / UNMERGED with its original base at PR 
 ### Session502 follow-up — P4 route search-index evidence
 
 An exact-path search returns `https://msduniv.ac.in/Results-notice.aspx` as "Results Notice", with recent exam-result and marksheet-distribution rows. A separate `https://msduniv.ac.in/General-notice.aspx` index includes dated Guest Teacher engagement notices and selection lists. The direct HTML pages could not be opened, so this is search-index route-scope evidence only; it is not a direct source capture, pagination validation or reader test. P4 Results Notice must not be treated as a recruitment feed. General Notice is a candidate mixed-purpose surface for later direct capture.
+
+
+## 12. Final fetch-back after B2 route-scope refinement
+
+The B2 evidence refinement commit `10f02df09ef408b4b875b1c1cf216d82d411af09` was fetched back from the live branch. GitHub compare from the exact tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to this head reports **30 commits ahead, 0 behind, 22 changed paths**, all documentation/control records. No application source, tests, workflow, fixture, package/dependency, schema or runtime path changed. This validates that the existing 6/6 O7 automated evidence remains tied to unchanged application/workflow source; no new CI run is claimed.
+
+PR #35 was fetched back OPEN / DRAFT / UNMERGED on the established R10 branch, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. The final relay-record correction that follows this checkpoint changes only this report, `SESSION_LOG.md` and `ApexJobMasterGPT.md`; the next senior must verify the live branch ref and PR metadata again before acting.

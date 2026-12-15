@@ -16,3 +16,5 @@
 
 
 - Session502 route-scope follow-up: exact P4 `/Results-notice.aspx` and separate `/General-notice.aspx` search-index findings recorded in Conflict001 §6.6; first is not a recruitment feed, second is candidate mixed-purpose source. No direct capture/reader test and no canonical changes.
+
+- **Final route-refinement fetch-back checkpoint:** head `10f02df09ef408b4b875b1c1cf216d82d411af09`; compare from tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` = 30 commits ahead / 0 behind / 22 changed paths, all docs/control. PR #35 OPEN/DRAFT/UNMERGED, still based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN/DRAFT/UNMERGED. Final relay correction changes only report, session log and master manual; verify live ref on next session.

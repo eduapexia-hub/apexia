@@ -390,3 +390,14 @@ The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the co
 - Exact P4 URL `https://msduniv.ac.in/Results-notice.aspx` is indexed as **Results Notice**; sample indexed entries are exam results and marksheet distribution, not recruitment notices. The direct HTML page could not be opened for capture, so this is search-index scope evidence only, not a completed reader test.
 - Separate `https://msduniv.ac.in/General-notice.aspx` is indexed as General Notice and includes recent Guest Teacher engagement notices / selection lists. It is a candidate mixed-purpose recruitment-bearing surface, not yet a directly captured or validated reader.
 - Conflict001 addendum §6.6 records both URLs and exact findings. Direct captures, pagination/coverage, formal domain-alias resolution and authority mapping remain open. Do not alter M5-FA-023 or canonical authority/family records.
+
+
+## 22. Session 502 final route-refinement checkpoint (16 December 2026)
+
+- Live R10 branch checkpoint before final relay-only documentation correction: `10f02df09ef408b4b875b1c1cf216d82d411af09`.
+- Compared with tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: 30 commits ahead, 0 behind, 22 changed paths, all documentation/control files. No application/tests/workflows/fixtures/package/dependencies/schema/runtime changed; no new CI run.
+- PR #35 remained OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remained OPEN / DRAFT / UNMERGED.
+- Owner decision O1–O7 adopted under D-M5-R10-OWNER-CRITERIA-502; CF-M5-13 decision dependency closed only. O1/O2 partial, O3 accuracy open, O4 bounded, O5 partial/blocked, O6 not implemented, O7 automated candidate 6/6 only. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- B2 Conflict001: high-confidence identity mismatch for M5-FA-023; `msduniv.ac.in` relates to Murshidabad institution, not MAKAUT. Exact P4 Results Notice route is indexed with result/marksheet rows, not recruitment; General Notice has indexed Guest Teacher engagement notices. Direct captures, domain alias relationship and canonical mapping remain open. No canonical record change. See Conflict001 §6.6.
+- The Library mirror `/ApexJobMasterGPT.md` remains older version 2; repository-root v3.0 is canonical. No partial/unsafe Library overwrite performed.
+- Next action: obtain direct, policy-compliant captures for the exact P4 Results Notice and General Notice routes, establish the two Murshidabad domains' formal relationship, then prepare a reversible B2 mapping decision. Continue the other unresolved rows/conflicts; do not claim CF-M5-07 or B2 complete.
