@@ -317,8 +317,3 @@ def read_listing(html_text, listing_url=LISTING_URL):
             "terminal-page evidence; publication completeness remains unverified"
         )
     return result
-
-
-def build_stage1_cards(result, **_kwargs):
-    """Fail closed: this captured single-page candidate cannot prove terminal completeness."""
-    return []

@@ -11,12 +11,23 @@ from custom_wbmsc_reader import (  # noqa: E402
     CAPTURE_SHA256,
     EVIDENCE_PATH,
     LISTING_URL,
-    build_stage1_cards,
     read_listing,
 )
+from family_reader import build_cards  # noqa: E402
 
 CAPTURE = ROOT / EVIDENCE_PATH
 FIXTURE = ROOT / "app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv"
+
+
+def publication_result(result):
+    return build_cards(
+        result,
+        authority_slug="wbmsc-gov-in",
+        host="wbmsc.gov.in",
+        capture={"http_status": 200, "body_sha256": CAPTURE_SHA256},
+        origin="reconstructed-p4",
+        reader_family="custom-html",
+    )
 
 
 class WBMSCSourceCaptureTests(unittest.TestCase):
@@ -87,7 +98,8 @@ class WBMSCSourceCaptureTests(unittest.TestCase):
         self.assertFalse(self.result["pagination_complete"])
         self.assertFalse(self.result["pagination"]["terminal_evidence"])
         self.assertEqual(self.result["stop_reason"], "PAGINATION_TERMINAL_EVIDENCE_ABSENT")
-        self.assertEqual(build_stage1_cards(self.result), [])
+        self.assertEqual(publication_result(self.result)["stage1_cards"], [])
+        self.assertEqual(publication_result(self.result)["reason_code"], "READER_STATE_NOT_COMPLETE")
 
     def test_wrong_route_is_rejected_before_parsing(self):
         result = read_listing(self.html, "https://example.net/recruitment-notice.php")
@@ -102,7 +114,7 @@ class WBMSCSourceCaptureTests(unittest.TestCase):
         self.assertEqual(len(result["items"]), 67)
         self.assertEqual(len(result["row_errors"]), 1)
         self.assertEqual(result["row_errors"][0]["reason"], "ATTACHMENT_NOT_SAME_ORIGIN_PDF")
-        self.assertEqual(build_stage1_cards(result), [])
+        self.assertEqual(publication_result(result)["stage1_cards"], [])
 
     def test_missing_row_cell_is_recorded_not_guessed(self):
         marker = '<td >1965</td>'
@@ -113,7 +125,7 @@ class WBMSCSourceCaptureTests(unittest.TestCase):
         self.assertIn("SOURCE_ROW_CELL_COUNT_MISMATCH", {
             error["reason"] for error in result["row_errors"]
         })
-        self.assertEqual(build_stage1_cards(result), [])
+        self.assertEqual(publication_result(result)["stage1_cards"], [])
 
     def test_unrecognised_table_header_does_not_emit_items(self):
         marker = '<td scope="col">RECRUITMENT NO</td>'
