@@ -21,6 +21,7 @@ const CONTROL_PATHS = new Set([
   "manifest.json",
   "sw.js",
   "jobs-skeleton.html",
+  "jobs/life/sw.js",
 ]);
 
 function compareStable(left, right) {

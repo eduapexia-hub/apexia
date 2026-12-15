@@ -88,6 +88,8 @@ test("classifications preserve explicit review groups without admitting any grou
   assert.equal(classifyPublicResource("jobs/assets/life.js").resourceClass, "STATIC_ASSET_CANDIDATE_REVIEW");
   assert.equal(classifyPublicResource("data/jobs/notices.json").resourceClass, "PUBLIC_DATASET_REVIEW");
   assert.equal(classifyPublicResource("unknown/file.bin").resourceClass, "OTHER_PUBLIC_FILE_REVIEW");
+  assert.equal(classifyPublicResource("jobs/life/sw.js").resourceClass, "CONTROL_OR_NAVIGATION");
+  assert.equal(classifyPublicResource("jobs/life/sw.js").cacheDisposition, "NOT_ADMITTED");
 });
 
 test("inventory digest binds the complete deterministic inventory body", async (t) => {
