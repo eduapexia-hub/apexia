@@ -20,11 +20,11 @@ jobs:
   anon-http-probe:
     name: read-only-anonymous-Data-API
     runs-on: ubuntu-latest
-    # Public Supabase configuration comes from repository Variables, not stale source fallbacks.
-    # Session 499: a fresh synchronize event rechecks variables saved after the previous run.
+    # Prefer repository Variables; support the owner's existing Actions Secrets as a fallback.
+    # Values are passed only to this read-only probe and must never be printed.
     env:
-      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
-      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
     timeout-minutes: 3
     steps:
       - name: Check out exact PR candidate

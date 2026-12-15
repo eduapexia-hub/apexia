@@ -156,6 +156,11 @@ jobs:
   jobs-api-anon-http-probe:
     name: read-only-anonymous-Data-API
     runs-on: ubuntu-latest
+    # Match the standalone probe: Variables are preferred, with an owner-configured Secret fallback.
+    # Only this read-only job receives the public URL and publishable key; neither is logged.
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
     timeout-minutes: 3
     steps:
       - name: Check out exact PR candidate
