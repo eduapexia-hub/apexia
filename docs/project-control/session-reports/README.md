@@ -1,3 +1,9 @@
+## New report — 15 December 2026 (Session 494)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 494 — PostgreSQL extension SQL caller inventory](SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md) | Senior / `B2G9-3-EXTENSION-SQL-CALLERS-494` | Maps four Phase‑15 SQL `extensions.digest` callsites and distinguishes pg_catalog gen_random_uuid from pgcrypto extension member. Script execution provenance and managed PostgREST exposure remain unknown; no production changes. |
+
 ## New report — 15 December 2026 (Session 493)
 
 | Report | Owner / work ID | Summary |

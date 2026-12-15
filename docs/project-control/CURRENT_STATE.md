@@ -1,3 +1,23 @@
+# Authoritative current state — Session 494 (15 December 2026)
+
+## Session 494 — extension SQL caller inventory
+
+**PR #32:** OPEN / DRAFT / UNMERGED; latest Session493 docs head `5df2871ac305e22ae53ed02e38770a1dedaf209e`. Tested source candidate remains `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; any Session494 publication is documentation-only. Refetch live head before writing.
+
+**New source finding:** tree-level review of all 35 SQL files in `supabase/` and `syllabus-engine-phase15/` (excluding the 3 MB generated seed dataset) found four direct `extensions.digest(...,'sha256')` callers in Phase‑15 publish/verify SQL. Live catalogue confirms both `extensions.digest(text,text)` and `extensions.digest(bytea,text)` are postgres-owned pgcrypto members with current EXECUTE for anon/authenticated/service_role. These existing ACLs are not retroactively modified by ALTER DEFAULT PRIVILEGES. The Phase‑15 SQL runtime execution role/history remains unverified; do not assume these scripts ran as postgres.
+
+**UUID resolution:** the unqualified `gen_random_uuid()` references in Supabase step SQL resolve under current effective search_path `{pg_catalog,public,extensions}` to postgres-independent `pg_catalog.gen_random_uuid()` owned by supabase_admin. A separate `extensions.gen_random_uuid()` pgcrypto member exists. Keep these distinct.
+
+**API exposure:** no checked-in `supabase/config.toml` or PostgREST allowlist was found in the PR tree. Connected project tools expose project health and database catalogue, not managed Dashboard API schema settings. `extensions` API exposure remains UNKNOWN; schema USAGE does not prove PostgREST exposure.
+
+**Prior validation remains:** Session493 source candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) 5/6 PASS, sole API failure before HTTP/no request. This Session494 work is source-inventory/control documentation, not a new CI or production change.
+
+**Gates:** F9.3-011 OPEN until SQL script execution provenance, external consumers, API exposure and function-level grant decisions are resolved. F9.3-010 remains OPEN/HARD BLOCKER for production DDL/ACL/RPC. F9.3-007 OPEN. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+**Next:** determine role/execution history for the four Phase‑15 SQL files and obtain the managed PostgREST exposed-schema value through an authorized settings export; continue object-level grant matrix. No production changes.
+
+---
+
 # Authoritative current state — Session 493 (15 December 2026)
 
 ## Session 493 — postgres global function-default creator boundary

@@ -1,3 +1,11 @@
+## Session 494 — direct SQL consumers of postgres-owned extensions (15 December 2026)
+
+- **F9.3-011 — OPEN.** A PR-tree scan found four explicit `extensions.digest(...,'sha256')` callsites in Phase‑15 publish/verify SQL; these are real source consumers of existing pgcrypto functions and are now mapped with exact blob SHAs. Runtime execution/role history and extension update path remain unknown.
+- Live PG17.11 catalogue confirms `extensions.digest(text,text)` and `extensions.digest(bytea,text)` are postgres-owned pgcrypto members; anon/authenticated/service_role currently have EXECUTE. Current object ACLs are not changed by default-privilege changes.
+- Four unqualified `gen_random_uuid()` calls in Supabase step SQL resolve to `pg_catalog.gen_random_uuid()` with current effective path `{pg_catalog,public,extensions}`, not the separate `extensions.gen_random_uuid()` pgcrypto member.
+- No checked-in supabase/config.toml, postgrest.conf or API allowlist exists in PR tree. Managed API exposed-schema setting unavailable through connected project controls; effective PostgREST exposure remains UNKNOWN.
+- F9.3-010 remains OPEN/HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 OPEN. No production privileges, API settings, or runtime changes. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Session 493 — postgres function creator boundary (15 December 2026)
 
 - **F9.3-011 — OPEN.** Synthetic PG17 contract tests global postgres default-function revoke across schemas: existing extension function retains its ACL, future postgres-created extension function loses inherited PUBLIC EXECUTE, and future supabase_admin-created function follows its separate creator defaults. Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) passes PG17.

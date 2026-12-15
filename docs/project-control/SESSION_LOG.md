@@ -166,3 +166,15 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Intermediate test attempt failed because “existing” extension setup followed global revoke; corrected ordering passed. One final ROLLBACK. No production mutation.
 - F9.3-011/F9.3-007 OPEN; F9.3-010 hard baseline blocker. M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred. Next: verify PostgREST exposed schemas and bounded extension/Jobs source and external consumers; no production SQL before CLI baseline and separate owner approval.
 
+
+
+# Senior Session 494 — extension SQL caller source inventory (15 December 2026)
+
+- Continued Session493 from docs-only head `5df2871ac305e22ae53ed02e38770a1dedaf209e`; source/test candidate remains `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`. No app source/test changes.
+- Recursive tree showed 35 SQL files in supabase/ and syllabus-engine-phase15/. Excluding the 3 MB generated syllabus seed payload, the SQL source scan identified four direct `extensions.digest(...,'sha256')` callsites in Phase15 publish/editorial and verification scripts; paths/blob SHAs recorded in Session494 report/map.
+- Read-only live PG17.11 query confirms digest(text,text)/digest(bytea,text) are postgres-owned pgcrypto members; anon/auth/service_role currently EXECUTE. Existing ACLs remain unaffected by a default privilege change.
+- Four unqualified gen_random_uuid() calls resolve under effective current search_path {pg_catalog,public,extensions} to pg_catalog.gen_random_uuid(), owned by supabase_admin; distinct from extensions.gen_random_uuid() pgcrypto member.
+- Repo PR tree has no supabase/config.toml, postgrest.conf or exposed-schema allowlist. Supabase connector only exposes project health/engine/catalogue, not managed Dashboard API exposed schema; effective PostgREST list UNKNOWN.
+- Phase15 SQL script invocation/role history and external consumers are still not proven. No production changes; F9.3-011 remains open. F9.3-010 hard blocker; F9.3-007 open. M5 NOT ACCEPTED; M6 CLOSED.
+- Next: establish script execution provenance and obtain authorized managed API exposed-schema export; map external consumers and complete per-function EXECUTE dispositions.
+

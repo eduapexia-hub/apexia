@@ -1,3 +1,13 @@
+## Session 494 addendum — direct SQL callers of extensions.digest (15 December 2026)
+
+The PR tree includes four explicit calls to `extensions.digest(...,'sha256')` in Phase‑15 publish/verify SQL files. Live catalogue confirms `extensions.digest(text,text)` and `extensions.digest(bytea,text)` are postgres-owned pgcrypto members and currently executable by anon/authenticated/service_role. These are real SQL-source consumers and must be included in any extension/function caller matrix. The files are not application routine bodies; actual invocation history and execution role remain unknown.
+
+The four unqualified `gen_random_uuid()` calls in Supabase step SQL resolve to `pg_catalog.gen_random_uuid()` under live effective search_path `{pg_catalog,public,extensions}`; the separate `extensions.gen_random_uuid()` is a pgcrypto member. Do not conflate the two.
+
+No checked-in supabase/config.toml, postgrest.conf or API exposed-schema allowlist exists in the PR tree. The connected Supabase project controls do not expose the managed Dashboard exposed-schema value. Effective PostgREST exposure for extensions remains UNKNOWN.
+
+See Session494 report/map. F9.3-011 remains OPEN; F9.3-010 is still the production DDL/ACL hard blocker; F9.3-007 remains OPEN. No production changes.
+
 ## Session 493 addendum — postgres function creator boundary (15 December 2026)
 
 Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) passed PG17, web, M5 Python294, B2G-7.3 and mail/push. Anonymous Data API probe failed closed before HTTP because required public URL/current sb_publishable_ GitHub Variable is missing; no request sent.

@@ -1,3 +1,12 @@
+## Session 494 — extension SQL caller inventory (15 December 2026)
+
+- Report: [Session 494 — PostgreSQL extension SQL caller inventory](session-reports/SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md).
+- Caller map: [PostgreSQL extension SQL callers](POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md).
+- PR tree contains four explicit `extensions.digest(...,'sha256')` callsites in Phase‑15 SQL publish/verify files; exact paths and blob SHAs in the caller map.
+- Live PG17.11 confirms digest(text,text) and digest(bytea,text) are postgres-owned pgcrypto members with current EXECUTE for anon/auth/service_role. Unqualified gen_random_uuid resolves to pg_catalog under effective current search_path.
+- No checked-in PostgREST schema allowlist; managed exposed-schema configuration unknown. Script execution role/history and external consumers remain unresolved.
+- No code or production changes. F9.3-011/F9.3-010/F9.3-007 remain OPEN; M5 NOT ACCEPTED.
+
 ## Session 493 — postgres global function creator boundary (15 December 2026)
 
 - Report: [Session 493 — PostgreSQL global function-default creator boundary](session-reports/SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md).
