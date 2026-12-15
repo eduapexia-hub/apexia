@@ -154,3 +154,15 @@
 ## Session 483 addendum — A–P baseline definition recovery
 
 The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md` and transcribed into R10 matrix v0.2. The 16 categories now have a current evidence/disposition/action row. The source labels O1–O7 as [ENG] proposals pending owner confirmation; no explicit owner confirmation has yet been located. Exact row-level evidence joins and O1–O7 status remain open. This does not accept M5.
+
+
+# Senior Session 493 — global function-default creator boundary (15 December 2026)
+
+- Continued from Session492 checkpoint. Test candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; only disposable PG17 contract and fixture changed.
+- Read-only PG17.11 catalogue: 49 postgres-owned extension-member functions in extensions (pgcrypto36, uuid-ossp10, pg_stat_statements3), 48 anon/auth executable; roles have USAGE. PostgREST exposure remains unverified.
+- Bounded routine/dependency checks found no direct refs in inspected nine public/Jobs routines or public/jobs/storage column defaults. Not repo-wide or external-client evidence.
+- Synthetic PG17 test proves existing extension ACLs not retroactively changed, future postgres-created extension function loses inherited PUBLIC EXECUTE, and supabase_admin-created function retains separate creator defaults. RLS helper, trigger/Auth creator, Jobs and storage cases remain passing.
+- Actions49574474560: PG17, web, M5 Python294, B2G-7.3 and mail/push pass; 5/6 overall due API job blocked before HTTP (missing public URL/current publishable-key Variables, no request sent).
+- Intermediate test attempt failed because “existing” extension setup followed global revoke; corrected ordering passed. One final ROLLBACK. No production mutation.
+- F9.3-011/F9.3-007 OPEN; F9.3-010 hard baseline blocker. M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred. Next: verify PostgREST exposed schemas and bounded extension/Jobs source and external consumers; no production SQL before CLI baseline and separate owner approval.
+

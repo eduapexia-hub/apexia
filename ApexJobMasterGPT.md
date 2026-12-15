@@ -251,3 +251,15 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Milestone truth: B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; 9.4 completed; 9.5/9.6 dispositions unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - Next: map postgres-owned global function-creation paths across schemas and their callers, triggers, policies and provider dependencies; test explicit function grants on disposable PG17. Do not create/apply production SQL until authoritative baseline and separate explicit owner approval exist.
 
+
+
+## 12.3 Current continuation checkpoint — Senior Session 493 (15 December 2026)
+
+- Re-fetch PR #32 head before any write. Validated source/test candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Session493 control records, once published, will be a docs-only descendant. PR32 remains OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, base PR31 `b4f50c6ab5716a1365645298347e6cc46e63145b`.
+- Session493 report: `docs/project-control/session-reports/SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md`; map: `docs/project-control/POSTGRES_FUNCTION_CREATOR_BOUNDARY_SESSION493_2026-12-15.md`.
+- PG17 test-only delta: extension creator-boundary assertions for existing/future postgres-owned functions and a future supabase_admin-created function; fixture adds disposable supabase_admin role. Runner unchanged; one final transaction ROLLBACK.
+- Actions 49574474560: 5/6 PASS; PG17, web, M5 Python294, B2G-7.3, mail/push (32/4) pass. Sole API probe failed before HTTP because NEXT_PUBLIC_SUPABASE_URL/current sb_publishable_ GitHub variables are absent; log says no request sent. Not HTTP/security acceptance.
+- Live PG17.11 read-only catalogue: 49 postgres-owned extension members (pgcrypto36, uuid-ossp10, pg_stat_statements3), 48 anon/auth executable; extensions USAGE granted. PostgREST exposed-schema status unknown. Bounded public/Jobs routine/dependency checks are not repo-wide or external-consumer inventory.
+- Preserve is_owner_admin() (21 policy refs), apexia_current_profile_role() (profile self-update), provider-owned auth.uid(), all four application triggers and provider triggers. Global postgres default affects future postgres-created functions across schemas, not existing ACLs or other creator defaults. No production privilege change.
+- F9.3-011 OPEN; F9.3-010 OPEN/HARD BLOCKER; F9.3-007 OPEN. M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE; B2-F G-11 DEFERRED/OPEN/NOT SEALED. 9.3 qualified owner-accepted for development progression only; 9.4 complete; 9.5/9.6 unchanged.
+- Next: establish actual PostgREST exposed schemas and bounded extension/Jobs source/external clients; continue explicit function EXECUTE disposition. No production ACL SQL before authoritative CLI baseline and separate explicit owner approval.

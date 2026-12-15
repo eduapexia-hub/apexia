@@ -1,3 +1,15 @@
+## Session 493 addendum — postgres function creator boundary (15 December 2026)
+
+Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) passed PG17, web, M5 Python294, B2G-7.3 and mail/push. Anonymous Data API probe failed closed before HTTP because required public URL/current sb_publishable_ GitHub Variable is missing; no request sent.
+
+Read-only PG17.11 catalogue found 49 postgres-owned extension-member functions under extensions: pgcrypto36, uuid-ossp10, pg_stat_statements3; 48 currently permit anon/auth EXECUTE. anon/auth also have schema USAGE. A global ALTER DEFAULT PRIVILEGES FOR ROLE postgres revoke changes the default for future postgres-created functions in extensions as well as public/Jobs; existing function ACLs are not retroactively changed. supabase_admin/supabase_auth_admin creator defaults remain separate.
+
+The test covers an existing postgres-created extension function, a future postgres-created extension function and a future supabase_admin-created function. It proves existing ACL preservation, no inherited PUBLIC EXECUTE for the future postgres-created extension function, and independent provider creator defaults. RLS helper, trigger/Auth-creator, Jobs service_role and storage schema-default tests also pass.
+
+Bounded routine bodies/pg_depend/default-expression checks found no direct extension-function dependency in the inspected nine public/Jobs routines or public/jobs/storage defaults. This is not repo-wide static analysis or an external-client inventory. Actual PostgREST exposed-schema membership remains unverified: schema USAGE is not API exposure; bounded pg_db_role_setting checks returned no pgrst.db_schemas/extra-search-path rows.
+
+**Disposition:** do not propose a global postgres default revoke until extension update/install paths, API schema exposure, external/database consumers and explicit grants are resolved. F9.3-011 OPEN; F9.3-010 OPEN/HARD BLOCKER; F9.3-007 OPEN. No production change.
+
 ## Session 492 addendum — PG17 MAINTAIN and future-default contract (15 December 2026)
 
 A new synthetic PostgreSQL 17 contract is committed in `supabase/tests/b2g93-least-privilege-contract.sql` and invoked from `scripts/security/b2g93-postgres-migration-contract.sh`. Exact candidate `767022839f8fbf2c2af9e26d233a837d9c571ec4`, Actions `49562541296`, passed the disposable PostgreSQL 17 job. The test covers the same 25 public relations where Session491 found anon/authenticated MAINTAIN, removes MAINTAIN only while proving the other seven direct table privileges and service_role maintenance remain, tests future table/sequence/function defaults, exercises an inverse and ends with ROLLBACK.

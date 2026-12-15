@@ -1,3 +1,25 @@
+# Authoritative current state — Session 493 (15 December 2026)
+
+## Session 493 — postgres global function-default creator boundary
+
+**PR #32:** OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base PR #31 at `b4f50c6ab5716a1365645298347e6cc46e63145b`. **Validated source/test candidate:** `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`. Any Session493 control-record publication is documentation-only; refetch the live PR head before the next write.
+
+**Test delta:** two test files only: the PG17 contract adds synthetic postgres-owned extension and provider-owned creator assertions; the fixture adds disposable `supabase_admin NOLOGIN`. Runner unchanged. Test transaction ends with one `ROLLBACK`.
+
+**Exact Actions:** [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) = **5/6 jobs PASS**, overall FAILURE only because anonymous Data API probe failed before HTTP. PG17 contract, web, M5 Python **294**, B2G-7.3, mail/push (**32/4**) pass. Probe log: missing `NEXT_PUBLIC_SUPABASE_URL` and current `sb_publishable_` GitHub Variable; **no request sent**. Standalone probe [49574474927](https://github.com/eduapexia-hub/apexia/actions/runs/49574474927) is similarly blocked.
+
+**Live creator boundary:** PostgreSQL 17.11 catalogue shows **49 postgres-owned extension-member functions** in `extensions` (pgcrypto36, uuid-ossp10, pg_stat_statements3); 48 currently EXECUTE-able by anon/authenticated. A global postgres default EXECUTE revoke affects future postgres-created functions there and across public/Jobs/other schemas. Existing function ACLs and supabase_admin/supabase_auth_admin creator defaults are separate. Whether extensions is in PostgREST exposed schemas remains UNKNOWN; schema USAGE does not establish exposure. Bounded public/Jobs routine-body/dependency/default-expression checks found no direct extension dependency, but are not repo-wide or external-client coverage. See `POSTGRES_FUNCTION_CREATOR_BOUNDARY_SESSION493_2026-12-15.md`.
+
+**Policy/trigger preservation:** `is_owner_admin()` has 21 RLS policy references; `apexia_current_profile_role()` is used by authenticated profile self-update; `auth.uid()` is provider-owned and referenced by seven own-record policies. Four application triggers and provider triggers remain mapped.
+
+**Production:** all catalogue work was read-only. App migration list remains empty; no authoritative CLI schema-only dump/provenance. No production SQL/DDL/DML, grants/revokes/default ACL, RLS/policy, function/trigger, exposed-schema/API setting, deployment/provider/data/secret operation occurred.
+
+**Gates:** F9.3-011 OPEN (consumer/exposure/object-grant matrix incomplete); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 OPEN (current probe did not reach HTTP; external Jobs consumers/API choice unresolved). M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. 9.3 remains owner-accepted with qualifications for development progression only under D-B2G-036; 9.4 completed; 9.5/9.6 unchanged.
+
+**Next:** verify actual PostgREST exposed-schema configuration and complete bounded extension source/external-consumer inventory; continue exact object-level EXECUTE disposition. No production ACL SQL before authoritative baseline and separate explicit approval.
+
+---
+
 # Authoritative current state — Session 492 (15 December 2026)
 
 ## Session 492 — F9.3-011 PostgreSQL 17 least-privilege/default-ACL contract

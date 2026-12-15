@@ -1,3 +1,11 @@
+## Session 493 — postgres global function creator boundary (15 December 2026)
+
+- Report: [Session 493 — PostgreSQL global function-default creator boundary](session-reports/SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md).
+- Catalogue map: [PostgreSQL function creator boundary](POSTGRES_FUNCTION_CREATOR_BOUNDARY_SESSION493_2026-12-15.md).
+- Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) **5/6 PASS**: PG17, web, M5 Python294, B2G-7.3, mail32 and push4 passed. API probe failed before HTTP; no request sent.
+- Live catalogue: 49 postgres-owned extension-member functions (48 anon/auth EXECUTE). API exposure and external callers remain unknown. Synthetic regression verifies global-default and provider creator separation.
+- F9.3-011/F9.3-010/F9.3-007 remain OPEN; no production mutation. M5 NOT ACCEPTED.
+
 ## Session 492 — PostgreSQL 17 least-privilege/default-ACL contract (15 December 2026)
 
 - Report: [Session 492 PG17 least-privilege contract](session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md).

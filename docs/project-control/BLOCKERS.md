@@ -1,3 +1,15 @@
+## Session 493 — postgres function creator boundary (15 December 2026)
+
+- **F9.3-011 — OPEN.** Synthetic PG17 contract tests global postgres default-function revoke across schemas: existing extension function retains its ACL, future postgres-created extension function loses inherited PUBLIC EXECUTE, and future supabase_admin-created function follows its separate creator defaults. Candidate `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`; Actions [49574474560](https://github.com/eduapexia-hub/apexia/actions/runs/49574474560) passes PG17.
+- Live PG17.11 catalogue: 49 postgres-owned extension-member functions in extensions (pgcrypto36, uuid-ossp10, pg_stat_statements3); 48 anon/auth EXECUTE. Those roles have schema USAGE. Global postgres default change affects future functions there as well as public/Jobs.
+- PostgREST exposed-schema membership remains UNKNOWN; schema USAGE is not proof. Bounded public/Jobs routine-body/dependency/default-expression checks found no direct extension calls, but no whole-repo or external-client inventory. Do not claim no consumers.
+- Preserve is_owner_admin() (21 policy refs), apexia_current_profile_role() (profile self-update), provider-owned auth.uid(), four application triggers and separate provider triggers.
+- Actions 49574474560 is 5/6 PASS; PG17, web, M5 Python294, B2G-7.3 and mail/push pass. Sole failure is anonymous API probe blocked before HTTP because public URL/current sb_publishable_ Variables are absent; no request sent.
+- **F9.3-010 OPEN / HARD BLOCKER** for production ACL/DDL/RPC: no app migration registry or authoritative CLI schema-only baseline. **F9.3-007 OPEN:** no current-head HTTP probe; external Jobs consumers/API architecture unknown.
+- No production ACL/default ACL, SQL/DDL/DML, RLS, function/trigger, schema-exposure/API setting, deployment, provider, data or secret mutation. PR32 OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 492 — least-privilege/default-ACL contract delta (15 December 2026)
 
 - **F9.3-011 — OPEN; test evidence advanced, production remediation not approved.** Exact PR #32 candidate `767022839f8fbf2c2af9e26d233a837d9c571ec4` / Actions `49562541296` passed a new disposable PostgreSQL 17 contract for the exact 25 public MAINTAIN relation names, preserving other table privileges and service_role MAINTAIN; it also exercises synthetic future-object defaults and inverse behavior in a transaction ending ROLLBACK. This validates the narrow test contract only, not the complete least-privilege package.

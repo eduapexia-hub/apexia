@@ -1,3 +1,9 @@
+## New report — 15 December 2026 (Session 493)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 493 — PostgreSQL global function-default creator boundary](SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md) | Senior / `B2G9-3-FUNCTION-CREATOR-BOUNDARY-493` | Maps global postgres default-function impact into extensions and provider creator paths; adds passing synthetic PG17 extension/provider tests. CI 5/6 because anonymous API probe is blocked before HTTP. F9.3-011 open; no production mutation. |
+
 ## New report — 15 December 2026 (Session 492)
 
 | Report | Owner / work ID | Summary |
