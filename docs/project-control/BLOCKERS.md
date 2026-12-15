@@ -1,3 +1,16 @@
+## Session 491 live catalogue and least-privilege delta (15 December 2026)
+
+- **F9.3-010 — OPEN / HARD BLOCKER for production DDL, ACL, RPC or schema changes.** Supabase application migration list is empty; `to_regclass('supabase_migrations.schema_migrations')` is false. The separate `auth.schema_migrations` table has 85 internal Auth entries and is not the application history. This environment did not provide a local checkout + Supabase CLI/pg_dump/psql to produce the required current schema-only dump. Live catalogue checks are bounded evidence only; the 28-Nov snapshot is not a verified migration chain.
+- **F9.3-011 — OPEN.** Current live catalogue re-confirms 104 non-owner MAINTAIN ACL tuples: service_role on 27 Jobs relations and 27 public tables; anon and authenticated each on the same 25 public tables. It also confirms postgres-owned future-object defaults in public (48 expanded entries) and Jobs (11), including broad anon/auth public table, sequence and function defaults. Object-level disposition is documented in the Session491 manifest; nothing has been revoked or applied.
+- **Jobs Data API — SECURITY ACCEPTANCE OPEN.** Current effective anon/auth SELECT exists on 3 Jobs base tables and all 8 SECURITY DEFINER Jobs views; public SELECT exists on 26/27 base tables. The views include contact/notes, memo, parser/watch and other operational projections. RLS is enabled on all base tables but does not make table-level ACLs or SECURITY DEFINER view semantics least-privileged. No row values were queried.
+- **Functions/triggers — OPEN.** Seven SECURITY DEFINER functions are executable by anon/auth; policy helper and trigger dependencies require object-by-object treatment. Four application triggers were confirmed and must be preserved. Two mutable-search_path functions are trigger routines requiring fixed-path review. No function ACL was changed.
+- **Provider/Auth items — separate OPEN findings.** Security Advisor also reports leaked-password protection disabled and pg_net installed in public. These require separate provider/configuration and dependency decisions, not inclusion in an application ACL migration. Provider-owned defaults remain out of scope.
+- **Jobs API owner choice — OPEN.** External/partner consumers remain UNKNOWN. No implicit choice between private/static-only and curated public API has been made.
+- **Current-head API probe — BLOCKED BEFORE HTTP.** Actions 49541201476 and 49541201542 stopped because required public URL and current `sb_publishable_` GitHub Variables are absent; logs state no request sent. Historical exact-head row-free reachability evidence remains historical, not a new current-head result.
+- No production SQL, grants/revokes, default ACLs, RLS, view/function, exposed-schema, secret, deployment or provider configuration was changed. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 489 final exact-CI disposition (12 December 2026)
 
 Implementation SHA `d10399b925d945111ac7536a4794c29f3b57ba99`; push run `48996545912`: **5/6 jobs pass, overall workflow FAILURE**. M5 Python 292/292 PASS. The anonymous Jobs API job failed closed before HTTP because the current public URL/publishable-key GitHub Variables are absent; the job log states no request was sent. No secret was reused or changed. This does not constitute a successful API probe.
