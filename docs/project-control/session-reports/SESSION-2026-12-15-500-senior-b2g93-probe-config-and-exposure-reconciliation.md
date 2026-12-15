@@ -72,9 +72,11 @@ All relation checks used **HEAD with `limit=0`**; no relation row bodies were re
 
 No Supabase SQL/DDL/DML, GRANT/REVOKE/default ACL, RLS/policy, Data API exposure setting, migration, deployment, provider call, mail/push send, data read, secret retrieval or mutation, GitHub secret/variable write, billing action, branch rewrite, PR merge/close/ready transition or M6 action occurred.
 
-## Next action
+## Completed follow-through and next gate
 
-Continue the bounded **read-only per-object Jobs API exposure and least-privilege disposition** for the eight Jobs views and ordinary-return SECURITY DEFINER functions, explicitly preserving trigger functions. Production remediation remains blocked until F9.3-010's authoritative schema-only/migration-provenance baseline exists and the specific production action has separate owner approval.
+The bounded **read-only per-object catalogue disposition** is now documented in `docs/project-control/JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` (Session500 addendum). It enumerates all eight view projections, owners, options and effective anon/auth SELECT; all seven SECURITY DEFINER function definitions, effective EXECUTE and trigger attachments; and distinguishes policy helpers, trigger infrastructure, public search and operational aggregates. It records the three-of-eight view and one-of-seven function HTTP coverage boundary and a private/static-only recommendation as a design candidate, not an approved production contract.
+
+The remaining next gate is to obtain/record the explicit Jobs API contract decision (private/static-only versus a deliberately curated public API), finish the required external REST/first-party dependency inventory, and resolve F9.3-010's authoritative schema-only/migration-provenance baseline. Production remediation remains blocked until those prerequisites and specific approval for the exact production change exist.
 
 
 ## Supplemental live Supabase security recheck (15 December 2026)
