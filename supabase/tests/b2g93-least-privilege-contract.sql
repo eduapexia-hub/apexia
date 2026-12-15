@@ -283,6 +283,14 @@ END
 $rollback$;
 
 
+-- The preceding synthetic inverse correctly restored the original
+-- defaults. Re-enter the forward state for the independent dependency tests
+-- below; the enclosing transaction is still rolled back at file end.
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
+  REVOKE EXECUTE ON FUNCTIONS FROM anon, authenticated;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres
+  REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC;
+
 -- Existing routines are not retroactively changed by ALTER DEFAULT PRIVILEGES.
 -- The default policy only affects objects created after it is changed.
 DO $existing_function_unchanged$
