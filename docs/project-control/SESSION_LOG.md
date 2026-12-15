@@ -8,7 +8,8 @@
 - B2G-9.3 remains qualified owner-sealed for development progression only under D-B2G-036; 9.4 complete; 9.5 owner-accepted qualified; 9.6 technical complete qualified. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; G-11 deferred/open/not sealed.
 - No production SQL/DDL/DML/grants/RLS/API setting/migration/deployment/provider send/data read/credential access or change/billing/PR lifecycle action.
 - Report: `session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`.
-- **Next:** complete read-only per-object Jobs view and ordinary-return function exposure/least-privilege dispositions, preserving the two enabled trigger functions; no production remediation before F9.3-010 baseline and specific approval.
+- Completed read-only per-object catalogue disposition for all eight Jobs views and seven SECURITY DEFINER functions; see `JOBS_DATA_API_LEAST_PRIVILEGE_DESIGN.md` Session500 addendum. Three views and one function received direct HTTP route checks; five views and six functions remain untested over HTTP.
+- **Next:** record the explicit Jobs API contract choice and continue the production schema-only/migration-provenance baseline recovery; production DDL/ACL/API changes remain prohibited until F9.3-010 is resolved and the exact action has specific owner approval.
 ---
 
 # Senior Session 499 — current Data API configuration and security reconciliation (15 December 2026)
