@@ -1,3 +1,10 @@
+## Session 492 — PostgreSQL 17 least-privilege/default-ACL contract (15 December 2026)
+
+- Report: [Session 492 PG17 least-privilege contract](session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md).
+- Exact tested source/workflow SHA `767022839f8fbf2c2af9e26d233a837d9c571ec4`; Actions [49562541296](https://github.com/eduapexia-hub/apexia/actions/runs/49562541296) overall 5/6 PASS, FAILURE due the anonymous Jobs API job failing closed before HTTP (no request sent). PostgreSQL17 contract, web regression, mail lifecycle 32/32 + push 4/4, M5 Python 294 tests and B2G-7.3 isolated job passed.
+- New synthetic PG17 contract tests MAINTAIN-only revoke on the Session491 25-table set, preserves remaining seven direct table privileges and service_role maintenance, verifies future default table/sequence/function grants, demonstrates global PUBLIC EXECUTE inheritance/cross-schema effect, runs inverse and rolls back.
+- F9.3-011 remains OPEN; F9.3-010 remains HARD BLOCKER; F9.3-007 remains OPEN; no production mutation.
+
 ## Session 491 — live production catalogue and least-privilege evidence (15 December 2026)
 
 | Evidence | Exact result | Limitation / disposition |
