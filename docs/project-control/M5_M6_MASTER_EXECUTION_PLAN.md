@@ -1,3 +1,11 @@
+## Session 500 addendum — F9.3 current-head API evidence (15 December 2026)
+
+Session500 resolved the GitHub Actions configuration mismatch in both read-only probe workflows (Variables preferred, existing Repository Secrets fallback; no credential values accessed or changed). Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). Nine anonymous Jobs routes/projections returned HTTP 200; negative control HTTP 401; relation checks HEAD/`limit=0`; no relation rows; unique no-match RPC returned empty array. This is API reachability evidence, not security acceptance.
+
+F9.3-007 remains OPEN pending hostile-path/API and object-contract review; F9.3-010 remains the HARD BLOCKER for production DDL/ACL/RPC/migrations pending authoritative production schema-only baseline and migration provenance; F9.3-011 remains OPEN for Jobs view/function exposure and least privilege. No production change. The D-B2G-036 qualified 9.3 development seal is unchanged. The next overall M5 closure activity remains R10 cross-package reconciliation and explicit owner acceptance; M5 NOT ACCEPTED, M6 CLOSED / NOT ELIGIBLE, B2-F G-11 DEFERRED / OPEN / NOT SEALED. See the Session500 report.
+
+---
+
 ## Session 485 addendum — R10 A–P first-pass evidence joins and B2G-8.3 live-head refresh (12 December 2026)
 
 The R10 working matrix is revision 0.3. Companion `docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md` joins all 16 A–P definitions to exact repository artifacts/blob SHAs, available validation and residuals. This closes the initial **traceability join** only; it does not pass or accept those criteria. R0–R9, B0–B8, B2G-5…9 and G-01…G-13 row-level joins remain open. O1–O7 remain [ENG] proposals pending explicit owner confirmation under CF-M5-13.
