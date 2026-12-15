@@ -66,3 +66,15 @@
 - M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; no canonical data changed. Domain relationship remains unproven. Conflict001 / B2 / CF-M5-07 OPEN.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - **Next:** use a network-enabled approved environment for the same exact raw captures and formal first-party domain relationship evidence; then prepare reversible adjudication. No retry/bypass here.
+
+
+## Latest continuation checkpoint — Senior Session 507 (16 December 2026)
+
+- Work ID: `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`. Evidence / work-register commit: `1979d4bc4923e09277a589fb304ae6d8f6b44470`; parent/start HEAD: `38297e14871da536b706da467d2ada26e3da5c97`. Branch `senior/m5-r10-current-head-reconciliation-2026-12-15`.
+- PR #35 remains OPEN / DRAFT / UNMERGED on PR #32's exact base branch. PR #32 remains OPEN / DRAFT / UNMERGED. No merge, retarget, rebase, close or ready transition.
+- Offline WBMSC review compared the saved 68-row listing capture to the 68 WBMSC fixture rows: exact 68/68 parity for serial/title/recruitment reference/displayed date/PDF href; zero mismatches. There are 67 distinct PDF hrefs because rows 37 and 63 share one target. Captured visible date range corrected in a dated report to 30-Jul-2014–13-Mar-2026; the earlier JSON disposition is preserved unchanged.
+- WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`; profile NULL / NOT_ASSESSED; pagination terminality unproven despite no pager markup; 68 attachments unfetched; zero Stage 1 cards. No source capture, assignment, overlay, canonical data, reader or application code changed.
+- Existing M5 Python Actions job 152530557715 in run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`. The whole integrated run failed at the separate read-only anonymous Data API job. Session507 dispatched no CI. Candidate/code lineage checks show no M5 source/test/fixture changes in subsequent docs/workflow/SQL descendants; do not claim a new CI run.
+- R7 / CF-M5-12 remains PARTIAL / OPEN; B2 / CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007/010/011 remain open with F9.3-010 the production DDL/ACL/RPC/migration hard blocker.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+- **Next bounded action:** prepare a pure offline WBMSC parser/test proposal against the pinned capture. It must preserve all 68 source rows and duplicate attachment target as separate row observations, keep pagination completeness unproven and emit zero Stage 1 cards unless positive terminal-page evidence and the other publication gates are later met. No new source request or attachment fetch without exact owner approval.

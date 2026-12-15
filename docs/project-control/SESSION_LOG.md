@@ -86,3 +86,13 @@
 - No canonical/app/production changes; no CI dispatch. Existing tested candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, Actions 49611328100 6/6 and standalone 49611328116 PASS; inherited only.
 - M5-FA-023 NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Conflict001 / B2 / CF-M5-07 OPEN. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`. Next: same exact raw captures in a network-enabled approved environment after policy check, plus formal domain relationship evidence; then reversible adjudication. No retry/bypass here.
+
+
+## Senior Session 507 — M5 WBMSC captured-listing structural and fixture parity review (16 December 2026)
+
+- Work ID `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`; start HEAD `38297e14871da536b706da467d2ada26e3da5c97`; evidence/control commit `1979d4bc4923e09277a589fb304ae6d8f6b44470`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN/DRAFT/UNMERGED on PR #32 base.
+- Offline source review: saved WBMSC capture has 68 sequential listing rows, 68 PDF hrefs/67 distinct targets (rows 37/63 duplicate one target); no pager/next marker; 68/68 exact parity to WBMSC classifier fixture across serial/title/recruitment reference/date/href. Date range note corrected to 30-Jul-2014–13-Mar-2026 in the dated report; historical disposition JSON not overwritten.
+- No parser/profile promotion, PDF fetch, network request, Stage1 cards, canonical/assignment/overlay/source/app/production changes. `M5-FA-051` remains SOURCE_CAPTURED_REVIEW_PENDING / profile NOT_ASSESSED / pagination terminality unproven / zero Stage1.
+- Reused only exact inherited M5 job evidence: Actions run 49541201476, M5 Python job 152530557715 SUCCESS, 294 tests / 0 failures at SHA 640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f. The full integrated workflow was FAILED because its separate read-only anonymous Data API job failed. No Session507 CI dispatch.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`. Next: pure offline parser/test proposal with strict no-terminal-evidence => no Stage1 rule; don't retry sources or fetch attachments without exact approval.
+- Acceptance truth: M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; R7/CF-M5-12 and B2/CF-M5-07 remain OPEN/PARTIAL as recorded.
