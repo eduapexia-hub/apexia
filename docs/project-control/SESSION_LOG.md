@@ -1,3 +1,18 @@
+# Senior Session 492 — PostgreSQL 17 F9.3-011 least-privilege/default-ACL contract (15 December 2026)
+
+- Continued from Session491 on the existing PR #32 branch; reused the Session491 production catalogue/default-ACL manifest. No broad project or 9.3/9.4 re-audit.
+- Reconfirmed Supabase project grpljrehqhauydoxvgwx ACTIVE_HEALTHY / PostgreSQL 17.11; application migration list empty. A read-only pg_default_acl expansion reconfirmed postgres-owned Jobs/public defaults and separately identified provider-owned defaults.
+- Added `supabase/tests/b2g93-least-privilege-contract.sql` and invoked it from `scripts/security/b2g93-postgres-migration-contract.sh`. It uses a synthetic PG17 fixture, tests a MAINTAIN-only revoke on the exact 25 public relations while preserving the other seven table privileges and service_role MAINTAIN, exercises future table/sequence/function defaults, explicitly demonstrates inherited global PUBLIC EXECUTE and its cross-schema effect, tests a synthetic inverse and ends with ROLLBACK.
+- Exact source/workflow candidate `767022839f8fbf2c2af9e26d233a837d9c571ec4`; Actions run `49562541296` completed 5/6 jobs PASS, overall FAILURE. PG17 contract, web-regression, mail lifecycle (32 mail / 4 push), M5 Python (294 tests) and B2G-7.3 isolated suite passed. Anonymous Jobs API probe failed closed before HTTP because current `NEXT_PUBLIC_SUPABASE_URL` and `sb_publishable_` GitHub Variables are absent; log says no request sent.
+- Global default function EXECUTE revoke has a cross-schema impact on future functions created by postgres. It is not an approved production change; the next task is consumer/creation-path mapping and explicit-grant design on disposable PG17.
+- F9.3-011 remains OPEN; this is synthetic test evidence only. F9.3-010 remains OPEN / HARD BLOCKER; no CLI schema-only baseline or migration history. F9.3-007 remains OPEN; no current-head HTTP request.
+- No production SQL/DDL/GRANT/REVOKE/default-ACL/RLS/API setting, migration, deployment, provider, mail/push or data operation; no secrets, billing, merge, PR lifecycle or branch history change. PR #32 remains OPEN/DRAFT/UNMERGED; PR #33 unchanged.
+- B2G-9.3 remains owner-accepted/sealed with qualifications for development progression under D-B2G-036; B2G-9.4 completed; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Report: `session-reports/SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md`.
+- **Next:** map postgres-owned global function-creation paths across schemas and their callers/triggers/policies/provider dependencies; test explicit-grant treatment on disposable PG17 before any production proposal.
+
+---
+
 ## Session 491 — 15 December 2026 — live production catalogue and least-privilege recheck
 
 - Continued from the Session474 handover but used the live repository through Sessions475–489; no replay of completed work.
