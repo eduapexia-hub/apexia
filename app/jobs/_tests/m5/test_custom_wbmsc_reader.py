@@ -19,6 +19,7 @@ CAPTURE = ROOT / EVIDENCE_PATH
 FIXTURE = ROOT / "app/jobs/_tests/m5/fixtures/m5_classifier_ground_truth_2026-12-12.csv"
 
 
+# Exercise the same shared publication gate used by admitted M5 family readers.
 def publication_result(result):
     return build_cards(
         result,
