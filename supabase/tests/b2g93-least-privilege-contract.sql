@@ -146,6 +146,28 @@ ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
   REVOKE ALL PRIVILEGES ON TABLES FROM anon, authenticated;
 ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
   REVOKE ALL PRIVILEGES ON SEQUENCES FROM anon, authenticated;
+-- Model a postgres-owned extension schema before the global default change.
+-- Existing extension functions keep their explicit/effective ACL after the
+-- default changes; a newly-created function by postgres does not inherit PUBLIC.
+CREATE SCHEMA extensions;
+GRANT USAGE ON SCHEMA extensions TO anon, authenticated, service_role;
+CREATE FUNCTION extensions.b2g93_existing_extension_function()
+RETURNS integer LANGUAGE sql IMMUTABLE AS $extension_existing$ SELECT 8 $extension_existing$;
+
+DO $extension_existing_acl$
+BEGIN
+  IF NOT has_function_privilege('anon','extensions.b2g93_existing_extension_function()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','extensions.b2g93_existing_extension_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'synthetic existing extension function did not inherit initial PUBLIC EXECUTE';
+  END IF;
+END
+$extension_existing_acl$;
+
+-- This provider-owned creator is deliberately separate from postgres. The
+-- postgres-only default change must not rewrite another creator's defaults.
+CREATE SCHEMA b2g93_provider_owned AUTHORIZATION supabase_admin;
+GRANT USAGE ON SCHEMA b2g93_provider_owned TO anon, authenticated, service_role;
+
 ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
   REVOKE EXECUTE ON FUNCTIONS FROM anon, authenticated;
 
@@ -290,28 +312,6 @@ ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
   REVOKE EXECUTE ON FUNCTIONS FROM anon, authenticated;
 ALTER DEFAULT PRIVILEGES FOR ROLE postgres
   REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC;
-
--- Model a postgres-owned extension schema before the global default change.
--- Existing extension functions keep their explicit/effective ACL after the
--- default changes; a newly-created function by postgres does not inherit PUBLIC.
-CREATE SCHEMA extensions;
-GRANT USAGE ON SCHEMA extensions TO anon, authenticated, service_role;
-CREATE FUNCTION extensions.b2g93_existing_extension_function()
-RETURNS integer LANGUAGE sql IMMUTABLE AS $extension_existing$ SELECT 8 $extension_existing$;
-
-DO $extension_existing_acl$
-BEGIN
-  IF NOT has_function_privilege('anon','extensions.b2g93_existing_extension_function()','EXECUTE')
-     OR NOT has_function_privilege('authenticated','extensions.b2g93_existing_extension_function()','EXECUTE') THEN
-    RAISE EXCEPTION 'synthetic existing extension function did not inherit initial PUBLIC EXECUTE';
-  END IF;
-END
-$extension_existing_acl$;
-
--- This provider-owned creator is deliberately separate from postgres. The
--- postgres-only default change must not rewrite another creator's defaults.
-CREATE SCHEMA b2g93_provider_owned AUTHORIZATION supabase_admin;
-GRANT USAGE ON SCHEMA b2g93_provider_owned TO anon, authenticated, service_role;
 
 -- These new objects are created after the postgres-only global revoke.
 CREATE FUNCTION extensions.b2g93_future_extension_function()
