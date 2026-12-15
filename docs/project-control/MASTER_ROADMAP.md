@@ -1,3 +1,13 @@
+## Session505 — R10 current-state and B2 blocker reconciliation (16 December 2026)
+
+Live PR #35 remains OPEN / DRAFT / UNMERGED as a child of PR #32, which also remains OPEN / DRAFT / UNMERGED. The branch ref and PR metadata agreed at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`. Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` remains the exact tested application/workflow SHA (Actions 49611328100 6/6; standalone 49611328116 PASS); the 37-commit / 25-path descendant comparison is documentation/control-only. No new CI run.
+
+Owner decision D-M5-R10-OWNER-CRITERIA-502 confirms O1–O7 verbatim. CF-M5-13 is closed as a decision dependency only. O1/O2 remain PARTIAL; O3 representative accuracy OPEN; O4 bounded; O5 PARTIAL / real database recovery blocked; O6 NOT IMPLEMENTED; O7 automated candidate evidence only. R10's 53/53 joins remain traceability, not acceptance. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+B2 / CF-M5-07 remains the immediate M5 identity/family reconciliation workstream. Current official evidence associates `msduniv.ac.in` with Murshidabad Maharaja Krishnanath University and keeps MAKAUT separately listed at `makautwb.ac.in`; WBSCHE still lists the older Murshidabad domain. Results Notice is results/marksheet scope; General Notice is mixed and recruitment-bearing. Fresh robots.txt-only preflight still fails DNS before HTTP for both Murshidabad domains; no raw body, response metadata, redirects or hashes exist. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Do not alter canonical data before a reversible adjudication. See Session505 report and Conflict001 §6.8.
+
+---
+
 ## Session 501 — R10 current-head evidence reconciliation (16 December 2026)
 
 R10 matrix revision 0.6 carries forward 53/53 traceability joins and refreshes R9/G-10/O7 with candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6. The 24 commits to Session501 starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db` were docs-only; no fresh test run is claimed. O1–O7 remain [ENG] proposals pending CF-M5-13. R1–R8 and specific G/B2G residuals remain open/partial/blocked/deferred. F9.3-007/010/011 remain open; M5 NOT ACCEPTED; M6 CLOSED; G-11 deferred. No production changes. See Session501 report.

@@ -1,3 +1,17 @@
+## Session505 — current M5 execution checkpoint (16 December 2026)
+
+**Immediate active work:** B2 / CF-M5-07, beginning with M5-FA-023 raw capture and formal domain/route adjudication. Session505 reverified the current PR stack and corrected stale R10 control summaries. PR #35 OPEN / DRAFT / UNMERGED remains based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN / DRAFT / UNMERGED. Starting branch HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`.
+
+The exact application/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with integrated Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS. Compare to Session505 starting HEAD is 37 commits ahead / 0 behind / 25 docs/control paths. No new tests or CI run.
+
+**Owner criteria:** O1–O7 are confirmed exactly as written under D-M5-R10-OWNER-CRITERIA-502; CF-M5-13 is closed as the owner-decision dependency only. They remain mandatory exit criteria with separate evidence outcomes: O1 PARTIAL; O2 PARTIAL; O3 representative accuracy OPEN; O4 bounded source-state meta-check; O5 PARTIAL / real DB and recovery blocked; O6 OPEN / NOT IMPLEMENTED; O7 automated current-candidate evidence only. No pass or M5 acceptance is inferred.
+
+**B2 blocker:** current official-source review supports Murshidabad institutional identity and distinct Results Notice / General Notice scope. The two-domain relationship remains unproven; raw robots.txt preflight failed DNS before HTTP in the current runtime. No raw capture or hash. Keep M5-FA-023 NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN and do not edit canonical assignments before a dated reversible decision.
+
+After B2 is dispositioned, continue the remaining R1–R8 evidence reconciliation, then R9 exact final-candidate regression, then R10 owner M5 acceptance. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE pending separate owner authorization. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+---
+
 ## Session 501 — R10 current-head reconciliation (16 December 2026)
 
 R10 matrix revision 0.6 retains 53/53 first-pass traceability joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13. Current PR #32 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. The 24 commits to Session501 start `0dcd939d3db6d1c286cfcd75b111690963c330db` were docs-only; no new code test is claimed.

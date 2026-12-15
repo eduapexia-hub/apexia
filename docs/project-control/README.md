@@ -1,3 +1,11 @@
+## Session 505 — takeover and current control-state reconciliation (16 December 2026)
+
+Session505 re-fetched the live PR #35 / PR #32 stack and branch ref, confirming PR #35 remains an open draft child of PR #32 and the branch ref matches the PR metadata at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`. The 37-commit compare from tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` remains documentation/control-only; existing integrated 6/6 and standalone PASS are reused at that exact candidate, with no new CI.
+
+The owner has already adopted O1–O7 exactly under D-M5-R10-OWNER-CRITERIA-502; CF-M5-13 is closed as the decision dependency only. Current R10/roadmap summaries were corrected; individual criterion statuses remain unchanged and none is thereby passed. Current official-source review again distinguishes Results Notice from the mixed General Notice route. A fresh robots.txt-only preflight still fails DNS before HTTP for both domains; no raw response/hash or domain-alias proof exists. M5-FA-023 remains unresolved, B2/CF-M5-07 OPEN, M5 NOT ACCEPTED and M6 CLOSED. See Session505 report.
+
+---
+
 ## Session 504 — M5 B2 / CF-M5-07 route corroboration and capture boundary (16 December 2026)
 
 Session504 independently corroborates the P4 Results Notice as a results/review/marksheet surface and General Notice as a mixed-purpose Guest Teacher recruitment-bearing candidate, with a linked Registrar selection notice dated 15-Dec-2026. A 04-Sep-2024 Registrar notice hosted on msduniv.ac.in shows the university used that domain before the 2026 statutory rename. The old-domain alias/redirect/transfer relationship remains unproven. Raw robots.txt preflight for both domains failed DNS before HTTP; no raw capture was obtained. M5-FA-023 unchanged; B2 and Conflict001 remain open. M5 NOT ACCEPTED; M6 CLOSED. See Session504 report and Conflict001 §6.8.

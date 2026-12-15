@@ -1,3 +1,12 @@
+## Session505 — takeover/control reconciliation and current source recheck (16 December 2026)
+
+- Exact PR/branch checkpoint, candidate comparison and existing Actions evidence reverified; compare remains docs/control-only and no new CI was run.
+- Owner adoption of O1–O7 under D-M5-R10-OWNER-CRITERIA-502 is reconciled into current R10/roadmap summaries. Adoption is not a criterion pass or M5 acceptance.
+- Current official sources: [Kolkata Gazette Act VI of 2026](https://ccmshed.wb.gov.in/act_download_pdf?actName=MURSHIDABAD_UNIVERSITY_AMENDMENT_2026.pdf), [DHE university directory](https://banglaruchchashiksha.wb.gov.in/university_campuses), [WBSCHE universities](https://wbsche.wb.gov.in/universities), [Results Notice](https://msduniv.ac.in/Results-notice.aspx) and [General Notice](https://msduniv.ac.in/General-notice.aspx).
+- SOURCE REVIEWED only. Fresh robots.txt-only preflight still fails DNS before HTTP for both domains; no raw capture, redirects, robots policy or hash. Domain relationship remains unproven. See [Session505 report](session-reports/SESSION-2026-12-16-505-senior-M5-R10-B2-control-state-reconciliation.md).
+
+---
+
 ## Session 504 — B2 / CF-M5-07 M5-FA-023 route corroboration (16 December 2026)
 
 - SOURCE REVIEWED: exact P4 Results Notice rendered page contains results/review/marksheet items; separate General Notice includes Guest Teacher selection and interview notices. Its linked Registrar selection notification is dated 15-Dec-2026.

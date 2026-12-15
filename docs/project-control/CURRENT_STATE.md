@@ -1,3 +1,16 @@
+## Session505 — current state (16 December 2026)
+
+- Live PR #35 is OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 is OPEN / DRAFT / UNMERGED. PR #35 base is exactly PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR metadata and branch ref agreed at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`.
+- R10 tested application/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated Actions 49611328100 SUCCESS 6/6 and standalone probe 49611328116 SUCCESS. Compare from that candidate to Session505 starting HEAD is 37 commits ahead / 0 behind / 25 documentation/control paths. No new CI was run.
+- Owner decision D-M5-R10-OWNER-CRITERIA-502 adopts O1–O7 exactly as written. CF-M5-13 is closed as the criteria-selection dependency only. O1/O2 PARTIAL; O3 representative accuracy OPEN; O4 bounded state-label meta-check; O5 PARTIAL / real DB persistence and recovery blocked; O6 OPEN / NOT IMPLEMENTED; O7 automated candidate CI evidence only. No criterion is passed by adoption.
+- Current official-source review again confirms the statutory rename and DHE listing of Murshidabad Maharaja Krishnanath University at `msduniv.ac.in`; WBSCHE still lists Murshidabad University at `murshidabaduniversity.ac.in` and MAKAUT separately at `makautwb.ac.in`. Results Notice is results/review/marksheet content; General Notice is mixed and recruitment-bearing, but not validated as a reader.
+- Fresh robots.txt-only preflight failed DNS before HTTP (curl exit 6) for both Murshidabad hosts. No raw response/status/headers/redirect/policy/hash exists. Domain alias/redirect/transfer relationship remains unproven.
+- M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Conflict001 / B2 / CF-M5-07 OPEN. Preserve distinct 214 / 268 / 145 / 62 populations; among 62, 50 source dispositions NOT_ASSESSED and 58 profiles UNRESOLVED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Next:** obtain policy-compliant raw captures in an approved network-enabled environment and first-party evidence of the two Murshidabad domains' relationship; then prepare reversible M5-FA-023 adjudication. No canonical change before recorded decision/reversal path.
+
+---
+
 ## Session 504 continuation — B2 / CF-M5-07 current route corroboration and raw-capture boundary (16 December 2026)
 
 - Rechecked the exact P4 Results Notice and separate General Notice through current rendered retrieval. Results Notice contains exam results/review/marksheet items; General Notice is mixed-purpose and includes Guest Teacher selection/interview notices. Its 15-Dec-2026 Registrar-linked PDF is a selection notification, not an open-vacancy proof.

@@ -1,3 +1,12 @@
+## Session505 — M5-FA-023 raw-capture blocker revalidated (16 December 2026)
+
+- Repeated a robots.txt-only preflight from the current runtime for `msduniv.ac.in` and `murshidabaduniversity.ac.in`. Both failed DNS resolution before HTTP (curl exit 6). The rendered retrieval service also did not return either robots.txt body.
+- No robots/access policy, origin status, response headers, redirect chain, raw Results/General route body or SHA-256 was obtained. Do not infer host outage, robots permission or domain alias from this failure; do not bypass access controls.
+- Official rendered pages and Gazette evidence remain SOURCE REVIEWED only. Domain relationship remains unproven. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN.
+- Next: use a network-enabled approved environment to check site policy and perform the bounded raw capture; then document a reversible adjudication. B2 / CF-M5-07 / Conflict001 OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
 ## Session 504 — B2 / M5-FA-023 route evidence strengthened; raw custody remains blocked (16 December 2026)
 
 - Current rendered Results Notice corroborates results/review/marksheet-only route scope. Separate General Notice includes current Guest Teacher selection/interview notices, supported by a linked Registrar selection notification dated 15-Dec-2026. General Notice is a recruitment-bearing mixed-purpose candidate, not a validated reader.

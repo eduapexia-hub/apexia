@@ -1,3 +1,17 @@
+# Senior Session505 — M5 R10 / B2 takeover and control-state reconciliation
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R10-CONTROL-STATE-RECONCILIATION-505`
+
+- Starting PR #35 HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED.
+- Compare from tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to starting HEAD: 37 ahead, 0 behind, 25 changed paths, all docs/control. Existing integrated Actions 49611328100 6/6 and standalone 49611328116 PASS are reused only at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; no new workflow run.
+- Corrected R10/roadmap current summaries for D-M5-R10-OWNER-CRITERIA-502: O1–O7 owner-approved, CF-M5-13 decision dependency closed only, criterion evidence statuses unchanged.
+- Fresh rendered-source recheck: Gazette/DHE identity evidence, WBSCHE legacy domain listing, separate MAKAUT entry, Results Notice vs General Notice route distinction.
+- Repeated robots.txt-only preflight for both Murshidabad domains; curl exit 6 / DNS failure before HTTP. No robots policy, origin response or raw route capture.
+- M5-FA-023 unchanged; Conflict001 / B2 / CF-M5-07 OPEN. No canonical/app/production/PR lifecycle change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-505-senior-M5-R10-B2-control-state-reconciliation.md`.
+
+---
+
 # Senior Session 504 — M5 B2 / CF-M5-07 current route corroboration and raw-capture boundary
 
 **Date:** 16 December 2026 · **Work ID:** M5-B2-CF-M5-07-MSDUNIV-ROUTE-EVIDENCE-504
