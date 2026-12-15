@@ -1,3 +1,11 @@
+## Session 500 addendum — current Jobs API reachability evidence and M5 continuation (15 December 2026)
+
+B2G-9.3 remains owner-accepted/sealed with qualifications for development progression only under D-B2G-036; Session500 does not change or widen that seal. The owner screenshot showed the two public Supabase configuration names under Repository Secrets, and both probe workflows now use Repository Variables first with existing Repository Secrets as fallback. Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), SUCCESS 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) also passed. Nine anonymous Jobs routes/projections were reachable (HTTP 200), with a denied negative control (HTTP 401) and no relation rows read. This confirms reachability only; F9.3-007 and F9.3-011 security disposition remains open. F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations. No production change.
+
+The next overall M5 closure activity remains **R10 cross-package reconciliation and explicit owner acceptance**, after required remaining B2G/R0–R9 evidence. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED. See Session500 report and updated CURRENT_STATE / ACCEPTANCE_GATES.
+
+---
+
 ## Session 483 — R10 crosswalk v0.2 and Supabase config gate (12 December 2026)
 
 B2G-9.5 is owner-accepted with explicit qualifications (D-B2G-038); 9.6 product disposition is technically complete with qualifications. The next M5 closure activity is R10 cross-package reconciliation, not M6.
