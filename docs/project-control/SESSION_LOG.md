@@ -1,3 +1,25 @@
+## Session 491 — 15 December 2026 — live production catalogue and least-privilege recheck
+
+- Continued from the Session474 handover but used the live repository through Sessions475–489; no replay of completed work.
+- Verified PR #32 source/test head `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`, OPEN/DRAFT/UNMERGED. PR #33 untouched.
+- Recorded Session490 fix `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`: register generator now accepts WBMSC `SOURCE_CAPTURED_REVIEW_PENDING` only with same-host HTTPS, NOT_ASSESSED pagination/profile, explicit no-Stage-1-card status and byte-level SHA-256 verification. Two code/test files only.
+- Exact-head Actions 49541201476: M5 Python 294 tests PASS; web regression, clean PG17 migration-contract, mail lifecycle and 7.3 synthetic adapter PASS. Only failing job is anonymous Jobs API probe, which blocks before HTTP because modern public GitHub Variables are absent; log explicitly says no request sent. Isolated 7.3 Actions 49541201398 SUCCESS; standalone API run 49541201542 blocked before HTTP.
+- Supabase production project ACTIVE_HEALTHY / PostgreSQL 17.11. Read-only catalogue: Jobs 19 tables / 8 views / 7 sequences; public 27 tables; all 46 base tables RLS-enabled, none FORCE RLS. Anon/auth effective SELECT on 3 Jobs base tables + all 8 views and 26/27 public tables.
+- Reconfirmed 104 non-owner MAINTAIN tuples; exact sets and postgres/provider default-ACL breakdown recorded in `PRODUCTION_CATALOGUE_LEAST_PRIVILEGE_BASELINE_SESSION491_2026-12-15.md`.
+- Confirmed seven anon/auth executable SECURITY DEFINER functions, all eight Jobs SECURITY DEFINER views, four application triggers and two mutable-search_path trigger functions. Security Advisor also reports leaked-password protection disabled and pg_net in public; kept separate.
+- Application migration registry absent / migration list empty; internal Auth migration relation has 85 rows and is not the app ledger. No local CLI dump generated. F9.3-010 remains hard blocker; F9.3-011 and F9.3-007 remain open.
+- No application row values, credentials, or secrets selected; no production write, maintenance operation, grant/revoke, migration, setting, deployment, provider or PR lifecycle action occurred.
+- M5 remains NOT ACCEPTED; R7 PARTIAL/OPEN; R8 BLOCKED; O1–O7 pending CF-M5-13 owner decision; M6 closed/not eligible; B2-F G-11 deferred.
+
+## Session 490 — 15 December 2026 — WBMSC review-pending register regression repair
+
+- Fixed generator allowlist/validation for the already-recorded WBMSC captured-but-unapproved disposition and updated focused tests. Commit `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`.
+- Exact-head M5 Python suite 294 tests PASS. This is not classifier population-accuracy or M5 acceptance.
+- Integrated CI 5/6 PASS; API probe failed closed before HTTP due missing public Variables; no request sent.
+- No external retrieval, production DB, secrets, deployment, provider, billing or PR lifecycle changes.
+
+---
+
 ## Session 489 final verified checkpoint — 12 December 2026
 
 - Exact tested implementation `d10399b925d945111ac7536a4794c29f3b57ba99`; Actions run `48996545912`, completed **5/6 jobs** (overall workflow FAILURE).
