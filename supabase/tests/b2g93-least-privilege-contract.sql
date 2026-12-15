@@ -282,4 +282,270 @@ BEGIN
 END
 $rollback$;
 
+
+-- Existing routines are not retroactively changed by ALTER DEFAULT PRIVILEGES.
+-- The default policy only affects objects created after it is changed.
+DO $existing_function_unchanged$
+BEGIN
+  IF NOT has_function_privilege('anon','public.b2g93_before_default_revoke()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','public.b2g93_before_default_revoke()','EXECUTE')
+     OR NOT has_function_privilege('anon','public.mail_sent_today()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','public.mail_sent_today()','EXECUTE') THEN
+    RAISE EXCEPTION 'default-ACL change unexpectedly modified an existing function ACL';
+  END IF;
+END
+$existing_function_unchanged$;
+
+-- A future RLS policy helper is not executable by client roles after the
+-- global PUBLIC + public-schema defaults are narrowed. Policy evaluation
+-- therefore requires an explicit EXECUTE grant for each policy target role.
+CREATE TABLE public.b2g93_policy_fixture (
+  id integer PRIMARY KEY,
+  visible boolean NOT NULL DEFAULT true
+);
+INSERT INTO public.b2g93_policy_fixture (id, visible) VALUES (1, true);
+ALTER TABLE public.b2g93_policy_fixture ENABLE ROW LEVEL SECURITY;
+GRANT SELECT ON public.b2g93_policy_fixture TO anon, authenticated;
+
+CREATE FUNCTION public.b2g93_policy_helper()
+RETURNS boolean
+LANGUAGE sql
+STABLE
+AS $policy_fn$ SELECT true $policy_fn$;
+
+CREATE POLICY b2g93_policy_anon
+ON public.b2g93_policy_fixture
+FOR SELECT TO anon
+USING (public.b2g93_policy_helper());
+
+CREATE POLICY b2g93_policy_authenticated
+ON public.b2g93_policy_fixture
+FOR SELECT TO authenticated
+USING (public.b2g93_policy_helper());
+
+DO $policy_default_denied$
+BEGIN
+  IF has_function_privilege('anon','public.b2g93_policy_helper()','EXECUTE')
+     OR has_function_privilege('authenticated','public.b2g93_policy_helper()','EXECUTE') THEN
+    RAISE EXCEPTION 'future policy helper unexpectedly inherited client EXECUTE';
+  END IF;
+END
+$policy_default_denied$;
+
+GRANT EXECUTE ON FUNCTION public.b2g93_policy_helper() TO anon, authenticated;
+
+DO $policy_explicit_grant$
+BEGIN
+  IF NOT has_function_privilege('anon','public.b2g93_policy_helper()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','public.b2g93_policy_helper()','EXECUTE') THEN
+    RAISE EXCEPTION 'explicit policy-helper grants did not reach both policy target roles';
+  END IF;
+END
+$policy_explicit_grant$;
+
+SET LOCAL ROLE anon;
+DO $policy_anon_read$
+DECLARE
+  v_rows integer;
+BEGIN
+  SELECT count(*) INTO v_rows FROM public.b2g93_policy_fixture;
+  IF v_rows <> 1 THEN
+    RAISE EXCEPTION 'anon RLS policy/helper read returned % rows, expected 1', v_rows;
+  END IF;
+END
+$policy_anon_read$;
+RESET ROLE;
+
+SET LOCAL ROLE authenticated;
+DO $policy_authenticated_read$
+DECLARE
+  v_rows integer;
+BEGIN
+  SELECT count(*) INTO v_rows FROM public.b2g93_policy_fixture;
+  IF v_rows <> 1 THEN
+    RAISE EXCEPTION 'authenticated RLS policy/helper read returned % rows, expected 1', v_rows;
+  END IF;
+END
+$policy_authenticated_read$;
+RESET ROLE;
+
+-- Trigger execution is driven by the trigger attachment. Once postgres has
+-- created the trigger, the invoking client role need not receive direct
+-- EXECUTE on the trigger function. The CREATE TRIGGER operation itself does
+-- require EXECUTE for the role creating the trigger.
+CREATE TABLE public.b2g93_trigger_fixture (
+  id integer PRIMARY KEY,
+  trigger_ran boolean NOT NULL DEFAULT false
+);
+GRANT INSERT ON public.b2g93_trigger_fixture TO anon;
+ALTER TABLE public.b2g93_trigger_fixture ENABLE ROW LEVEL SECURITY;
+CREATE POLICY b2g93_trigger_anon_insert
+ON public.b2g93_trigger_fixture
+FOR INSERT TO anon
+WITH CHECK (true);
+
+CREATE FUNCTION public.b2g93_trigger_flag()
+RETURNS trigger
+LANGUAGE plpgsql
+AS $trigger_fn$
+BEGIN
+  NEW.trigger_ran := true;
+  RETURN NEW;
+END
+$trigger_fn$;
+
+DO $trigger_function_default_denied$
+BEGIN
+  IF has_function_privilege('anon','public.b2g93_trigger_flag()','EXECUTE')
+     OR has_function_privilege('authenticated','public.b2g93_trigger_flag()','EXECUTE') THEN
+    RAISE EXCEPTION 'future trigger function unexpectedly grants client EXECUTE';
+  END IF;
+END
+$trigger_function_default_denied$;
+
+CREATE TRIGGER b2g93_trigger_flag
+BEFORE INSERT ON public.b2g93_trigger_fixture
+FOR EACH ROW EXECUTE FUNCTION public.b2g93_trigger_flag();
+
+SET LOCAL ROLE anon;
+INSERT INTO public.b2g93_trigger_fixture (id) VALUES (1);
+RESET ROLE;
+
+DO $trigger_runtime_without_client_execute$
+DECLARE
+  v_trigger_ran boolean;
+BEGIN
+  IF has_function_privilege('anon','public.b2g93_trigger_flag()','EXECUTE') THEN
+    RAISE EXCEPTION 'trigger test accidentally granted anon direct EXECUTE';
+  END IF;
+  SELECT trigger_ran INTO v_trigger_ran
+  FROM public.b2g93_trigger_fixture WHERE id=1;
+  IF v_trigger_ran IS DISTINCT FROM true THEN
+    RAISE EXCEPTION 'trigger did not execute when anon inserted without direct function EXECUTE';
+  END IF;
+END
+$trigger_runtime_without_client_execute$;
+
+-- Model the separate Supabase Auth table-owner path. The auth.users owner is
+-- supabase_auth_admin, while the trigger routine can be postgres-owned. A
+-- global postgres default revoke means a newly-created trigger routine must
+-- be granted to the role that creates/recreates the Auth trigger.
+CREATE SCHEMA auth AUTHORIZATION supabase_auth_admin;
+CREATE TABLE auth.users (
+  id integer PRIMARY KEY,
+  trigger_ran boolean NOT NULL DEFAULT false
+);
+GRANT USAGE ON SCHEMA public TO supabase_auth_admin;
+
+CREATE FUNCTION public.b2g93_auth_trigger()
+RETURNS trigger
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, pg_temp
+AS $auth_trigger_fn$
+BEGIN
+  NEW.trigger_ran := true;
+  RETURN NEW;
+END
+$auth_trigger_fn$;
+
+DO $auth_trigger_default_denied$
+BEGIN
+  IF has_function_privilege('supabase_auth_admin','public.b2g93_auth_trigger()','EXECUTE')
+     OR has_function_privilege('anon','public.b2g93_auth_trigger()','EXECUTE')
+     OR has_function_privilege('authenticated','public.b2g93_auth_trigger()','EXECUTE') THEN
+    RAISE EXCEPTION 'future Auth trigger did not start with the expected narrow ACL';
+  END IF;
+END
+$auth_trigger_default_denied$;
+
+SET LOCAL ROLE supabase_auth_admin;
+DO $auth_trigger_create_denied$
+BEGIN
+  BEGIN
+    EXECUTE 'CREATE TRIGGER b2g93_auth_trigger AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION public.b2g93_auth_trigger()';
+    RAISE EXCEPTION 'CREATE TRIGGER unexpectedly succeeded without function EXECUTE';
+  EXCEPTION
+    WHEN insufficient_privilege THEN
+      NULL;
+  END;
+END
+$auth_trigger_create_denied$;
+RESET ROLE;
+
+GRANT EXECUTE ON FUNCTION public.b2g93_auth_trigger() TO supabase_auth_admin;
+
+SET LOCAL ROLE supabase_auth_admin;
+CREATE TRIGGER b2g93_auth_trigger
+AFTER INSERT ON auth.users
+FOR EACH ROW EXECUTE FUNCTION public.b2g93_auth_trigger();
+INSERT INTO auth.users (id) VALUES (1);
+RESET ROLE;
+
+DO $auth_trigger_explicit_grant$
+DECLARE
+  v_trigger_ran boolean;
+BEGIN
+  IF NOT has_function_privilege('supabase_auth_admin','public.b2g93_auth_trigger()','EXECUTE')
+     OR has_function_privilege('anon','public.b2g93_auth_trigger()','EXECUTE')
+     OR has_function_privilege('authenticated','public.b2g93_auth_trigger()','EXECUTE') THEN
+    RAISE EXCEPTION 'Auth trigger explicit EXECUTE grant crossed an unintended role boundary';
+  END IF;
+  SELECT trigger_ran INTO v_trigger_ran FROM auth.users WHERE id=1;
+  IF v_trigger_ran IS DISTINCT FROM true THEN
+    RAISE EXCEPTION 'Auth-owned trigger did not fire after explicit creator-role grant';
+  END IF;
+END
+$auth_trigger_explicit_grant$;
+
+-- Jobs has no schema-specific postgres function default ACL. After the global
+-- PUBLIC default is removed, a new Jobs function requires an explicit grant
+-- to any intended API/worker caller; the application does not inherit a
+-- client or service_role EXECUTE grant in that schema.
+DO $jobs_future_function_initial$
+BEGIN
+  IF has_function_privilege('anon','jobs.b2g93_future_jobs_function()','EXECUTE')
+     OR has_function_privilege('authenticated','jobs.b2g93_future_jobs_function()','EXECUTE')
+     OR has_function_privilege('service_role','jobs.b2g93_future_jobs_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'future Jobs function unexpectedly inherited EXECUTE';
+  END IF;
+END
+$jobs_future_function_initial$;
+
+GRANT EXECUTE ON FUNCTION jobs.b2g93_future_jobs_function() TO service_role;
+
+DO $jobs_future_function_explicit$
+BEGIN
+  IF has_function_privilege('anon','jobs.b2g93_future_jobs_function()','EXECUTE')
+     OR has_function_privilege('authenticated','jobs.b2g93_future_jobs_function()','EXECUTE')
+     OR NOT has_function_privilege('service_role','jobs.b2g93_future_jobs_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'explicit Jobs service_role function grant failed least-privilege assertion';
+  END IF;
+END
+$jobs_future_function_explicit$;
+
+-- postgres-owned storage schema defaults exist separately in production. A
+-- global PUBLIC EXECUTE revoke does not erase these schema-specific additions.
+CREATE SCHEMA storage;
+GRANT USAGE ON SCHEMA storage TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA storage
+  GRANT EXECUTE ON FUNCTIONS TO anon, authenticated, service_role;
+
+CREATE FUNCTION storage.b2g93_future_storage_function()
+RETURNS integer
+LANGUAGE sql
+IMMUTABLE
+AS $storage_fn$ SELECT 7 $storage_fn$;
+
+DO $storage_schema_default_survives$
+BEGIN
+  IF NOT has_function_privilege('anon','storage.b2g93_future_storage_function()','EXECUTE')
+     OR NOT has_function_privilege('authenticated','storage.b2g93_future_storage_function()','EXECUTE')
+     OR NOT has_function_privilege('service_role','storage.b2g93_future_storage_function()','EXECUTE') THEN
+    RAISE EXCEPTION 'storage schema-specific function default did not remain additive after global PUBLIC revoke';
+  END IF;
+END
+$storage_schema_default_survives$;
+
+
 ROLLBACK;
