@@ -105,3 +105,11 @@ No production SQL/DDL/DML/GRANT/REVOKE/default-ACL/RLS/policy/function/view/API 
 - M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
 
 **Next action:** map postgres-owned global function creation paths across all schemas and their caller/trigger/policy/provider dependencies, then test a least-privilege default design with explicit required function grants on disposable PostgreSQL 17. Do not produce or apply production SQL until the authoritative CLI baseline, complete object/consumer reconciliation and a separate explicit owner approval exist.
+
+
+## 9. Relay publication and fetch-back verification
+
+- Exact tested source/workflow SHA remains `767022839f8fbf2c2af9e26d233a837d9c571ec4` (Actions `49562541296`).
+- Final PR #32 docs/control HEAD after Session492 publication: `9d08f039a37271f522c8c02878984ba4dfefda72`.
+- GitHub compare from tested source SHA to that final HEAD shows **10 commits and documentation/control files only**: the Session492 report/index/manual/control centre. It does not change `supabase/tests/b2g93-least-privilege-contract.sql`, `scripts/security/b2g93-postgres-migration-contract.sh`, any source, workflow, fixture, or build input. The source/test evidence is therefore inherited only for the exact SHA above, not claimed as Actions executed on the docs-only final head.
+- Fetch-back verified the Session492 report, current-state, blockers, work register, session log, evidence index, project README, report index, Jobs API least-privilege design and root developer manual. PR #32 remains OPEN/DRAFT/UNMERGED; PR #33 remains untouched.
