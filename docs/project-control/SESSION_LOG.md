@@ -33,3 +33,10 @@
 - Session502 route-scope follow-up: exact P4 `/Results-notice.aspx` and separate `/General-notice.aspx` search-index findings recorded in Conflict001 §6.6; first is not a recruitment feed, second is candidate mixed-purpose source. No direct capture/reader test and no canonical changes.
 
 - **Final route-refinement fetch-back checkpoint:** head `10f02df09ef408b4b875b1c1cf216d82d411af09`; compare from tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` = 30 commits ahead / 0 behind / 22 changed paths, all docs/control. PR #35 OPEN/DRAFT/UNMERGED, still based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN/DRAFT/UNMERGED. Final relay correction changes only report, session log and master manual; verify live ref on next session.
+
+## Session 503 post-commit PR-head reconciliation note
+
+- GitHub `GET /git/ref/heads/senior/m5-r10-current-head-reconciliation-2026-12-15` and `GET /branches/senior/m5-r10-current-head-reconciliation-2026-12-15` both return branch head `c819c39ae3e2a4356f6441814c8db39a0a2ce80b` (Session503 documentation commit).
+- The same repository's PR #35 REST metadata still reports `head.sha=20827593fc551e651eef58a7c217e89524a35f63`; `/pulls/35/commits` also ends at that older SHA. The PR's `head.repo.full_name` is `eduapexia-hub/apexia` and `head.ref` is the same branch, so the mismatch is not explained by a fork or different branch.
+- PR #35 remains OPEN / DRAFT / UNMERGED in the PR API, with its original base at PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED.
+- Treat this as an unresolved GitHub branch-ref vs PR-head metadata inconsistency. Do not retry the ref update, force-push, or alter PR lifecycle metadata. **Before the next write**, the incoming senior must re-fetch branch and PR endpoints and reconcile why PR #35 still snapshots `20827593...` while the named branch resolves to `c819c39...`. Until then, do not describe c819 as a PR-verified head; it is the verified branch-ref head. No additional branch or PR operation was performed in this reconciliation check.
