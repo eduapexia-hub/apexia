@@ -1,3 +1,9 @@
+## New report — 15 December 2026 (Session 492)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 492 — F9.3-011 PostgreSQL 17 least-privilege/default-ACL forward and rollback contract](SESSION-2026-12-15-492-senior-b2g93-least-privilege-pg17-contract.md) | Senior / `B2G9-3-PG17-ACL-DEFAULTS-CONTRACT-492` | Adds a synthetic PG17 transaction for the 25-table MAINTAIN set and future-object defaults; demonstrates global PUBLIC EXECUTE cross-schema effect and inverse. Exact candidate Actions 49562541296 5/6, API probe blocked before HTTP; no production changes. |
+
 ## New report — 15 December 2026 (Sessions 490–491)
 
 | Report | Agent / task | Summary |
