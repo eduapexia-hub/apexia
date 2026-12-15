@@ -288,10 +288,16 @@ $rollback$;
 DO $existing_function_unchanged$
 BEGIN
   IF NOT has_function_privilege('anon','public.b2g93_before_default_revoke()','EXECUTE')
-     OR NOT has_function_privilege('authenticated','public.b2g93_before_default_revoke()','EXECUTE')
-     OR NOT has_function_privilege('anon','public.mail_sent_today()','EXECUTE')
-     OR NOT has_function_privilege('authenticated','public.mail_sent_today()','EXECUTE') THEN
-    RAISE EXCEPTION 'default-ACL change unexpectedly modified an existing function ACL';
+     OR NOT has_function_privilege('authenticated','public.b2g93_before_default_revoke()','EXECUTE') THEN
+    RAISE EXCEPTION 'global default-ACL change unexpectedly modified a pre-existing function ACL';
+  END IF;
+
+  -- This existing aggregate is separately changed by the candidate's explicit
+  -- per-function ACL migration; it is not an effect of ALTER DEFAULT PRIVILEGES.
+  IF has_function_privilege('anon','public.mail_sent_today()','EXECUTE')
+     OR has_function_privilege('authenticated','public.mail_sent_today()','EXECUTE')
+     OR NOT has_function_privilege('service_role','public.mail_sent_today()','EXECUTE') THEN
+    RAISE EXCEPTION 'mail_sent_today direct ACL does not match its service-role-only candidate disposition';
   END IF;
 END
 $existing_function_unchanged$;
