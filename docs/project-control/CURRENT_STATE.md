@@ -1,3 +1,23 @@
+# Authoritative current state — Session 498 (15 December 2026)
+
+## Session 498 — live-head configuration and relay integrity
+
+PR #32 OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`; base `senior/control-centre-m5-m6-reset-2026-12-10` at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Starting HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`. Session497 → start is one documentation-only commit; no app/test/workflow/fixture/migration changes.
+
+Exact-current-head integrated Actions [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433): **5/6 PASS** (M5 Python, mail lifecycle, disposable PostgreSQL17 contract, web regression, B2G-7.3 synthetic tests). Anonymous Data API job stops before HTTP because the required Actions Variables are missing; log explicitly says no request sent. Standalone [49592702407](https://github.com/eduapexia-hub/apexia/actions/runs/49592702407) has the same preflight blocker. B2G-7.3 standalone [49592702384](https://github.com/eduapexia-hub/apexia/actions/runs/49592702384) PASS. Historical row-free HTTP reachability remains evidenced by [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926) on `9e1039e11c04a2d5aa34d840398f995df5101828`; do not treat it as current-head CI or full security acceptance.
+
+Primary Supabase project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY / PG17.11. Connected key listing returned an active legacy anon key but no modern `sb_publishable_` key (key value not recorded). Application migration list is empty. Session468's existing owner evidence confirms `jobs` is exposed; `net`/`extensions` exposure and per-function controls remain unknown. External RPC consumers remain unconfirmed. Dashboard settings and GitHub Actions Variables are not writable/readable through current connector actions.
+
+Secondary `apexia-b2f-validation` project `pvrkpqtajiitmogvorwz` is INACTIVE; no restore, dump or use. Existing disposable PG17 CI fixture passed.
+
+Canonical root manual is v3.0. Its prior Library mirror was stale (159 lines vs repository 312 pre-correction); Session498 replaces it from exact committed repository source and fetches it back. Project-control and session-report indexes are corrected.
+
+**Gates:** F9.3-011 OPEN; F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 historical reachability confirmed / security acceptance open, current probe pre-HTTP blocked. B2G-9.3 qualified owner seal for development progression; 9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.**
+
+**Next:** obtain current Dashboard Data API settings (confirm `net`/`extensions` and per-function controls; `jobs` already owner-confirmed exposed) and external-client confirmation; generate modern publishable key in Dashboard and set URL/key as Actions Variables through secure UIs; rerun existing row-free probe. No production grants/API setting changes before F9.3-010 baseline and separate specific approval.
+
+---
+
 # Authoritative current state — Session 497 (15 December 2026)
 
 ## Session 497 — extension EXECUTE matrix and configuration reconciliation
@@ -4035,6 +4055,3 @@ Further read-only reconciliation confirmed that the production database has no s
 ### Session 463 addendum — mail_log table-level ACL nuance
 
 Further read-only has_table_privilege checks confirm anon and authenticated have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS with no policies default-denies normal row operations, but PostgreSQL documents that TRUNCATE and REFERENCES are not subject to RLS. No direct HTTP/PostgREST TRUNCATE path was demonstrated. Record P1 F9.3-011 and remove these unnecessary grants through a reviewed migration; no production ACL change was made.
-
-
-

@@ -1,3 +1,17 @@
+## New report — 15 December 2026 (Session 498)
+
+| [Session 498 — live-head configuration and relay integrity reconciliation](SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md) | Senior / `B2G9-3-LIVE-HEAD-CONFIG-RELAY-498` | Verifies live PR #32 head, exact integrated CI and Supabase metadata; corrects the distinction between owner-confirmed Jobs schema exposure and unresolved net/extensions settings; reconciles the canonical manual mirror and stale indexes. No production or credential changes. |
+
+## New report — 15 December 2026 (Session 497)
+
+| [Session 497 — PostgreSQL extension function-level EXECUTE matrix](SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md) | Senior / `B2G9-3-EXTENSION-FUNCTION-EXECUTE-MATRIX-497` | Completes a bounded 76-routine effective EXECUTE matrix and records role/schema owner boundaries; managed Data API exposure and external consumers remain unknown. See [full matrix](../POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md). |
+
+## New report — 15 December 2026 (Session 496)
+
+| [Session 496 — extension schema and execution-consumer cross-check](SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md) | Senior / `B2G9-3-EXTENSION-API-SCHEMA-MATRIX-496` | Maps extension schema USAGE, effective callers, scheduled pg_net consumers and unresolved managed Data API/external-client configuration. |
+
+---
+
 ## New report — 15 December 2026 (Session 495)
 
 | Report | Owner / work ID | Summary |
@@ -2417,6 +2431,3 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
-
-
-

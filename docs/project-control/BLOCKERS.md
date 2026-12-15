@@ -1,3 +1,14 @@
+## Session 498 — live-head and configuration reconciliation (15 December 2026)
+
+- Current PR #32 HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; Session497 → this start is docs-only.
+- Integrated Actions [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) 5/6 PASS. The sole failure is the anonymous Data API **preflight**, which says required URL and modern publishable-key Variables are missing and no HTTP request was sent. Standalone [49592702407](https://github.com/eduapexia-hub/apexia/actions/runs/49592702407) is blocked identically. Historical row-free route reachability at Actions 48971269926 remains prior-candidate evidence only.
+- Primary project has an active legacy anon key but no modern `sb_publishable_` key returned; no key value recorded. Application migration registry/list is empty.
+- Session468 owner evidence confirms `jobs` is exposed. `net`/`extensions` exposure, per-function controls and external RPC clients remain unverified. Do not claim the entire exposed-schema list is unknown.
+- Secondary validation project is INACTIVE; no restore or data dump. Disposable PG17 CI contract passed.
+- Library manual mismatch corrected in Session498 by syncing from canonical repository file.
+- **F9.3-011 OPEN; F9.3-010 HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 historical reachability confirmed / security acceptance open.** M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred. No production or credential change.
+
+---
 ## Session 497 — extension EXECUTE and Data API configuration blockers (15 December 2026)
 
 - **F9.3-011 OPEN.** Live PG17.11 matrix covers 76/76 extension routines. Anon/auth have schema USAGE on net/extensions and EXECUTE on 12/12 net and 48/49 postgres-owned extensions routines. API exposure is conditional on managed settings, still UNKNOWN.
@@ -3241,6 +3252,3 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
 - **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
 - Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.
-
-
-

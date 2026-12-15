@@ -1,3 +1,11 @@
+## Session 498 — live-head/configuration/relay reconciliation (15 December 2026)
+
+- Report: [Session498](session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md).
+- PR #32 current start HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; exact integrated Actions [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) 5/6 PASS; anonymous API preflight sent no request. Standalone [49592702407](https://github.com/eduapexia-hub/apexia/actions/runs/49592702407) same; isolated B2G-7.3 [49592702384](https://github.com/eduapexia-hub/apexia/actions/runs/49592702384) PASS.
+- Supabase project ACTIVE_HEALTHY / PG17.11; legacy anon key exists, no modern `sb_publishable_` returned; production migration list empty. Session468 owner evidence confirms `jobs` exposed; `net`/`extensions` settings/per-function toggles and external callers unresolved.
+- Secondary validation project is INACTIVE; no restore/dump. F9.3-011/010/007 remain open in their recorded scopes; M5 NOT ACCEPTED.
+
+---
 ## Session 497 — PostgreSQL extension function-level EXECUTE matrix (15 December 2026)
 
 - Report: [Session497](../docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md); [full 76-routine matrix](../docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md).

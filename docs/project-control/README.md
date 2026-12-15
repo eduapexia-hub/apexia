@@ -151,6 +151,16 @@ PR #32 (OPEN/DRAFT/UNMERGED) now includes alert-disclosure correction, mail retr
 
 # Project control centre — start here
 
+## Session 498 — live PR/configuration and relay reconciliation (15 December 2026)
+
+The latest PR #32 HEAD, exact workflow result, Supabase key/migration metadata, Data API configuration gaps and canonical-manual mirror mismatch are reconciled in the [Session498 report](session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md). Current integrated Actions 49592702433 passed 5/6; the anonymous probe stopped before HTTP because required Variables are missing. Session468's owner evidence confirms `jobs` is exposed; `net`/`extensions` and external consumers remain unresolved. F9.3-011/010/007 remain open in their distinct scopes; M5 not accepted, M6 closed, B2-F G-11 deferred.
+
+## Session 497 — extension function-level EXECUTE matrix (15 December 2026)
+
+Session497 completed the read-only 76/76 extension-routine EXECUTE matrix and documented schema USAGE, role and owner boundaries. It did not establish managed API exposure or external consumers, did not claim HTTP reachability, and did not change production privileges. See the [Session497 report](session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md) and [76-routine matrix](POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md).
+
+---
+
 ## Canonical senior-developer entry points
 
 1. **`/ApexJobMasterGPT.md`** — mandatory operating instructions, takeover bootstrap, scope lock, approvals, exact-SHA tests and relay.
@@ -163,7 +173,7 @@ PR #32 (OPEN/DRAFT/UNMERGED) now includes alert-disclosure correction, mail retr
 
 ## Publication and mirror status
 
-The v3.0 manual and reset control-centre documents are on PR #31's branch `senior/control-centre-m5-m6-reset-2026-12-10` (OPEN / DRAFT / UNMERGED), stacked on PR #30. They are **not yet present on the default branch**. The Library `/ApexJobMasterGPT.md` mirror was fetched back and exact-text matched to the branch file; this does not merge or publish the PR. Use the branch-specific file URL and verify live PR state.
+The repository-root `/ApexJobMasterGPT.md` v3.0 remains canonical. Session498 found that its Library mirror was stale (159 lines versus 312 in the repository copy before correction), despite Session497 reporting an exact match. Session498 re-synchronized the Library file from the committed PR #32 branch version and fetched it back for verification. The manual and control-centre changes remain on PR #32's stacked draft branch, not on the default branch; no merge or publication to production/default branch occurred.
 
 ## Takeover principle
 
@@ -171,7 +181,7 @@ Do not restart from chat history or old branch names. Verify live branch/PR/head
 
 ## Current milestone truth
 
-B2G-9.3 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED after Session 468's object-level Jobs API review. PR #32 source fixes retain exact-head CI success at the recorded code SHA; candidate SQL migrations are unvalidated/unapplied. Owner-confirmed Jobs-schema exposure and the eight anon-readable SECURITY DEFINER views plus client-executable `jobs.search` are now mapped at the PostgreSQL role layer; HTTP/hostile-path testing, public-field/consumer disposition and a least-privilege plan remain open. Deployed push/mail functions, migration baseline, data-rights, retention decisions, manual accessibility/device checks and independent review also remain open. B2G-8.3 separately remains OPEN; B2G-8.6 retains its qualified owner seal; M5 is not accepted; M6 is closed/not eligible; B2-F G-11 remains deferred. See the [Session 467 report](session-reports/SESSION-2026-12-10-467-senior-B2G9-3-scheduled-alert-truthfulness-remediation.md). Do not start 9.4 before 9.3 closes. PR merges, production changes and paid resources remain approval-gated.
+B2G-9.3 is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS for development progression only under D-B2G-036; B2G-9.4 is complete at the exact candidate recorded by Session480; B2G-9.5 is owner-accepted with qualifications under D-B2G-038; B2G-9.6 is technically complete with qualifications. PR #32 remains OPEN / DRAFT / UNMERGED at the Session498 verified start HEAD `dc98d79328f63893b3a3d12065ee6fde1f03cce9`. Current integrated Actions [49592702433](https://github.com/eduapexia-hub/apexia/actions/runs/49592702433) passed 5/6 jobs; the anonymous Data API job stopped before HTTP because its required Actions Variables were missing, and no request was sent. Historical row-free Jobs API reachability remains evidenced by Actions [48971269926](https://github.com/eduapexia-hub/apexia/actions/runs/48971269926), but full hostile-path/security acceptance remains open. Session497 completed the 76-routine extension EXECUTE matrix; owner evidence from Session468 confirms `jobs` is exposed, while `net`/`extensions` exposure, per-function settings and external RPC consumers remain unverified. F9.3-011 remains OPEN; F9.3-010 remains a hard blocker for production DDL/ACL/RPC because the authoritative schema-only migration baseline/provenance is absent; F9.3-007 remains security-open. The primary Supabase project is ACTIVE_HEALTHY / PG17.11; its migration list is empty, a legacy anon key exists, and no modern `sb_publishable_` key was returned. The validation project is inactive and was not restored. B2G-8.3 separately remains OPEN; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED; M5 is NOT ACCEPTED; M6 is CLOSED / NOT ELIGIBLE. See the [Session498 report](session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md). Production changes, credentials, merge and paid resources remain approval-gated.
 
 ---
 
@@ -1071,6 +1081,3 @@ The active production database has no supabase_migrations schema or schema_migra
 ## Session 463 addendum — mail_log ACL nuance
 
 has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.
-
-
-

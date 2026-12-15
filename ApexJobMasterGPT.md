@@ -310,3 +310,16 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Next: owner supplies Data API settings/external-caller confirmation, modern publishable key and two Actions Variables through secure UIs; rerun row-free probe. Never paste keys into chat.
 - F9.3-010 remains OPEN/HARD BLOCKER for production DDL/ACL/RPC pending authoritative schema-only baseline and migration provenance. No production ACL/API/credential/deployment changes without separate approval.
 - F9.3-011/007 open; 9.3 qualified owner seal for development progression; 9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications; M5 NOT ACCEPTED; M6 CLOSED/not eligible; B2-F G-11 deferred/open/not sealed.
+
+
+## 15. Latest continuation checkpoint — Session 498 (15 December 2026)
+
+- PR #32 remains OPEN / DRAFT / UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on `senior/control-centre-m5-m6-reset-2026-12-10`. Session498 start HEAD: `dc98d79328f63893b3a3d12065ee6fde1f03cce9`; exact ending SHA is recorded in the Session498 report and live PR.
+- Session497 → Session498 start is one documentation-only commit; no application source, tests, workflows, fixtures or migrations changed.
+- Current integrated Actions run 49592702433 passed 5/6 jobs; the anonymous Data API preflight sent no HTTP request because required GitHub Actions Variables are missing. The standalone probe has the same pre-HTTP blocker. Historical row-free HTTP reachability evidence at Actions 48971269926 remains historical only.
+- Supabase primary project remains ACTIVE_HEALTHY / PG17.11; the connected key listing returned a legacy anon key but no modern active `sb_publishable_` key. Never record key values. The production application migration list is empty.
+- Existing Session468 owner evidence confirms `jobs` is in Exposed Schemas; `net` and `extensions` exposure and per-function controls remain unverified. External RPC consumers remain unconfirmed.
+- Secondary `apexia-b2f-validation` project remains INACTIVE; no restore/dump/use. Disposable PostgreSQL17 Actions fixture is the existing validation route.
+- The canonical repository manual and prior Library mirror did not match (312 vs 159 lines before correction); Session498 re-synchronized the Library copy from the committed canonical file and fetched it back.
+- F9.3-011 OPEN; F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 historical reachability confirmed / security acceptance open. B2G-9.3 qualified development seal; 9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technically complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Reuse Sessions493–497 evidence and completed R10 traceability joins; do not restart broad scans. Full work and one next action: `docs/project-control/session-reports/SESSION-2026-12-15-498-senior-b2g93-live-head-config-and-relay-integrity.md`.
