@@ -1,3 +1,11 @@
+## New report — 16 December 2026 (Session 502)
+
+| [Session 502 — M5 R10 owner criteria adoption and O7 evidence refresh](SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md) | Senior / `M5-R10-CF-M5-13-OWNER-DISPOSITION-502` | Records owner confirmation of O1–O7 verbatim under CF-M5-13; refreshes O7 with exact-candidate Actions 49611328100 SUCCESS 6/6 and standalone probe 49611328116 SUCCESS. O1–O6 evidence gaps remain; M5 not accepted; no production or PR lifecycle changes. |
+
+
+
+---
+
 ## New report — 16 December 2026 (Session 501)
 
 | [Session 501 — M5 R10 cross-package current-head reconciliation](SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md) | Senior / `M5-R10-CURRENT-HEAD-RECONCILIATION-501` | Refreshes R10 crosswalk revision 0.6 with Session500 exact-candidate CI 6/6; retains 53 traceability joins and every open/partial/blocked/deferred criterion. O1–O7 pending owner disposition; M5 not accepted; no production changes. |

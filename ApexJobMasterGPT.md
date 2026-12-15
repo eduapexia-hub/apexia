@@ -348,3 +348,19 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - F9.3-007 OPEN (reachability only; 3/8 flagged views and 1/7 functions tested); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration; F9.3-011 OPEN. No production mutation.
 - B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Next: record explicit owner CF-M5-13 decision (confirm/amend/decline O1–O7); keep Jobs API contract and F9.3-010/011 separate. See Session501 report.
+
+
+## 18. Latest continuation checkpoint — Session 502 (16 December 2026)
+
+- **Owner decision:** D-M5-R10-OWNER-CRITERIA-502 records the owner's confirmation to **CONFIRM O1–O7 AS WRITTEN under CF-M5-13, without amendments**. The exact wording in `docs/m5/M5_BASELINE.md` §O is unchanged. CF-M5-13 is CLOSED as an owner-decision dependency only; no criterion is thereby passed.
+- **Live R10 stack at Session502 start:** PR #35 OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b`. Preserve stack and draft state. No PR lifecycle action.
+- **O7 current automated evidence:** application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. The six jobs are web regression, clean synthetic PG17 migration contract, read-only anonymous Data API probe, B2G-7.3 synthetic adapters, M5 Python readers/offline contracts and mail lifecycle. This is not production security or M5 acceptance.
+- **Delta check:** GitHub compare from the tested candidate to Session502 starting HEAD reports 25 commits and documentation-only paths. Session502 is docs-only; no code/test/workflow/fixture/dependency/schema/runtime change or new CI run is claimed.
+- **O1–O7 status:** O1 PARTIAL; O2 PARTIAL; O3 implementation/automated contract evidence present but representative accuracy open; O4 bounded source meta-check only; O5 partial with real DB and persistence recovery unverified/blocked; O6 open/not implemented; O7 current-candidate automated CI 6/6, with final M5 QA inventory and all unavailable manual/device/deployed/privacy checks still to report as NOT RUN / UNVERIFIED.
+- **R10:** revision 0.7 retains 53 first-pass traceability joins only (A–P 16/16, R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows, G-01…G-13 13/13). R1–R8 and underlying G/B2G residuals retain their recorded dispositions.
+- **Separate blockers:** F9.3-007 OPEN; F9.3-010 OPEN / HARD BLOCKER for production DDL/SQL/migration/ACL/RPC; F9.3-011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Milestone truth:** M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Owner remains sole reviewer under D-B2G-037.
+- **Next action:** B2 / CF-M5-07 host-to-family identity and denominator reconciliation, prerequisite to complete O1 family-reader claims. Keep 214 historic authorities, 268 current authorities, 145 P4 hosts and 62 parseable assignments distinct.
+- **Non-actions:** no production mutation, secret/provider/deployment/payment change, workflow dispatch, PR merge/close/retarget/rebase/ready transition or M6 start.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md`.

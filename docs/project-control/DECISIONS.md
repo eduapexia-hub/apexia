@@ -1,3 +1,27 @@
+## D-M5-R10-OWNER-CRITERIA-502 — Owner adopts M5 exit criteria O1–O7 verbatim (16 December 2026)
+
+**Approver:** Project owner. The current owner instruction reaffirms the prior-session handoff's explicit disposition: **“CONFIRM O1–O7 AS WRITTEN under CF-M5-13, without amendments.”**
+
+**Decision:** Adopt the seven O1–O7 M5 acceptance criteria exactly as written in `docs/m5/M5_BASELINE.md`, Section O. No wording is amended. This resolves the owner-decision dependency in CF-M5-13. The criteria are now **OWNER-APPROVED M5 EXIT TESTS**, not engineering proposals awaiting approval.
+
+**Scope and acceptance effect:** This is a criteria-selection decision only, as CF-M5-13 specifies. It does not expand M5 scope, change the blueprint denominator, reclassify historical populations, or relax any pre-existing acceptance evidence. O1–O7 each retain their current evidence disposition and must still be proven independently:
+- O1 PARTIAL — real ITEMS/EMPTY and UNRECOGNISED coverage is incomplete across adopted reader families.
+- O2 PARTIAL — selected source-bound verbatim checks exist; coverage of the full in-scope notice/host population is incomplete.
+- O3 IMPLEMENTATION / AUTOMATED CONTRACT EVIDENCE PRESENT — representative classifier accuracy, adjudicated ground truth and per-class metrics remain OPEN.
+- O4 BOUNDED SOURCE META-CHECK — readiness and assignment state labels exist, but source identity/family and denominator reconciliation remain incomplete.
+- O5 PARTIAL — source order and mocked/in-memory contracts are tested; real database behavior, recovery and the approved immutable persistence contract remain unverified/blocked.
+- O6 OPEN / NOT IMPLEMENTED — no archive-reader module or archive-reader test is evidenced.
+- O7 AUTOMATED CURRENT-CANDIDATE CI EVIDENCE PASS — exact application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), 6/6, with standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. Final M5 QA closeout remains OPEN; unavailable manual/device/deployed/privacy checks must remain explicitly NOT RUN / UNVERIFIED.
+
+**Not waived or authorised:** This decision does not convert any PARTIAL / OPEN / BLOCKED / NOT RUN item to PASS; does not waive CF-M5-07, CF-M5-12, CF-M5-15, F9.3-007, F9.3-010 or F9.3-011; does not authorise production SQL/DDL/migrations/grants/RLS/API settings, credentials/secrets, deployment, provider sends, paid services, merge/close/retarget, M5 acceptance or M6 kickoff. The owner remains the sole reviewer under D-B2G-037.
+
+**Acceptance truth:** CF-M5-13's owner-decision dependency is RESOLVED. The seven adopted criteria remain IN PROGRESS against their evidence. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+**Affected records:** `M5_BASELINE.md`, `M5_CARRY_FORWARD.md`, R10 matrix and O1–O7 evidence map, CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, report index and `ApexJobMasterGPT.md`.
+
+
+---
+
 ## D-B2G-038 — Owner accepts B2G-9.5 with explicit qualifications and authorizes 9.6/R10 progression (12 December 2026)
 
 **Approver:** Project owner, explicit instruction after review of the B2G-9.5 packet, Session 480 and prior repository reviews.

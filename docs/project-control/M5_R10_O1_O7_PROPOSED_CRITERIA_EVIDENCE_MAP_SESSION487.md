@@ -59,17 +59,30 @@ PR #32 has moved 44 commits beyond the latest tested application candidate 8722e
 
 ## 5. R10 and owner decision boundary
 
-The 53/53 Session 485/486 joins remain **traceability only**. This map does not change an OPEN/PARTIAL/FAIL/BLOCKED/DEFERRED/NOT RUN disposition to PASS and does not make O1–O7 formal exit tests.
-
-**Required owner decision under CF-M5-13:** confirm O1–O7 as written, amend specific criteria, or decline them as formal M5 exit tests. If confirmed or amended, the approved wording must be recorded in the owner decision log and then each criterion must be validated on the final candidate. The owner remains the sole reviewer under D-B2G-037; no second reviewer is required.
+The 53/53 Session 485/486 joins remain **traceability only**. This map does not change an OPEN/PARTIAL/FAIL/BLOCKED/DEFERRED/NOT RUN disposition to PASS. Session502 records that the owner adopted O1–O7 verbatim under D-M5-R10-OWNER-CRITERIA-502; the criteria are now formal owner-approved M5 exit tests, but their individual evidence statuses remain as shown. The owner remains the sole reviewer under D-B2G-037; no second reviewer is required.
 
 M5 remains NOT ACCEPTED. M6 remains CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
 
 ## 6. Next action
 
-Obtain and record the owner's explicit CF-M5-13 decision on O1–O7. Separately, the R9 API job remains blocked until owner-controlled GitHub Actions Variables contain a fresh public Supabase URL and modern publishable key; never bypass the fail-closed guard or reuse revoked keys.
+Continue B2 / CF-M5-07 host-to-family and denominator reconciliation before claiming complete O1 reader-family coverage. Keep the R9 API/hostile-path/security work and F9.3-010/011 production gates separate; do not bypass fail-closed guards or use revoked keys.
 
 
 ## Session 501 addendum — O7 current-candidate evidence (16 December 2026)
 
 Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). This supersedes the earlier 5/6 pre-request API configuration result for older candidate `8722e9f...`. O7 now has current automated CI evidence only; it remains an [ENG] proposal pending CF-M5-13. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED where no evidence exists. This does not pass O1–O6, adopt O1–O7 or accept M5.
+
+
+## Session 502 addendum — owner adoption and current O7 evidence (16 December 2026)
+
+The owner has confirmed **O1–O7 as written in M5_BASELINE.md §O, without amendments**. D-M5-R10-OWNER-CRITERIA-502 records this decision. CF-M5-13 is CLOSED as an owner-decision dependency only; the criteria are now owner-approved M5 exit tests. The evidence dispositions below are not changed to PASS by adoption.
+
+- **O1 PARTIAL:** S3WaaS real ITEMS/EMPTY fixtures and tests exist; selected WordPress real ITEMS profiles are source-bound. Real EMPTY coverage is not established across adopted families. WBCSC pagination remains incomplete; NIC has no reader inspection evidence; CF-M5-07 family/identity reconciliation remains upstream.
+- **O2 PARTIAL:** verbatim field/source URL checks are source-bound for selected S3WaaS/WordPress fixtures; full coverage is limited by the unresolved 62-host denominator and 50 NOT_ASSESSED assignments.
+- **O3 IMPLEMENTATION / AUTOMATED CONTRACT EVIDENCE PRESENT; ACCURACY OPEN:** rule explanations and safe unclassified fallback exist; 15 hand-labelled real titles plus synthetic contract cases do not establish representative accuracy, adjudicated ground truth, class balance or per-class metrics. CF-M5-12 remains open.
+- **O4 BOUNDED SOURCE META-CHECK:** state labels are present for the 145-row readiness snapshot and 62-row parseable assignment overlay; this does not establish completed readers or resolve source identity/family conflicts.
+- **O5 PARTIAL / DATABASE VALIDATION BLOCKED:** source ordering and in-memory fake-persister idempotency/retry contracts are tested; partial-write visibility window, missing approved immutable persistence contract and absence of authoritative schema/migration baseline remain. CF-M5-15 / WP-M5.6 / R8 remain blocked; F9.3-010 still blocks production DDL/ACL/RPC/migrations.
+- **O6 OPEN / NOT IMPLEMENTED:** no archive reader or archive-reader tests exist in the inspected reader package; archive source dispositions are not archive-reader delivery.
+- **O7 AUTOMATED CURRENT-CANDIDATE EVIDENCE PASS; FINAL M5 CLOSEOUT OPEN:** candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), all 6/6 jobs, and standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). Jobs: web regression, clean synthetic PostgreSQL 17 migration contract, read-only anonymous Data API, B2G-7.3 network-disabled synthetic adapters, M5 Python readers/offline contracts, mail lifecycle. This is automated source-candidate evidence, not production security or deployment proof. Manual/device/accessibility/data-rights/deployed provider checks remain NOT RUN / UNVERIFIED where no evidence exists.
+
+GitHub compare `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to the Session502 starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b` reports 25 commits and documentation-only changed paths. Session502 adds only documentation/control records and does not claim a fresh application test run. R10's 53/53 first-pass joins remain traceability only. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.

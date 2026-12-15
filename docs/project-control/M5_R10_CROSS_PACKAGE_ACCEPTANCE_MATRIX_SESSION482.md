@@ -1,13 +1,13 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.6
+# M5 R10 — cross-package acceptance matrix, working revision 0.7
 
-**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session501 refreshes current-candidate R9/G-10/O7 evidence. Joins are traceability only; criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 [ENG] proposals pending CF-M5-13; M5 NOT ACCEPTED.
-**Session:** 501 — 16 December 2026 (Sessions485–487 evidence joins retained; Session501 current-head delta).  
+**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session501 refreshes current-candidate R9/G-10/O7 evidence. Joins are traceability only; criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 OWNER-APPROVED under D-M5-R10-OWNER-CRITERIA-502; individual criterion evidence remains PARTIAL/OPEN/BLOCKED; M5 NOT ACCEPTED.
+**Session:** 502 — 16 December 2026 (Sessions485–487 evidence joins retained; Session501 candidate QA and Session502 owner criteria adoption).  
 **Working branch:** `senior/m5-r10-current-head-reconciliation-2026-12-15` (docs-only child of PR #32).  
 **Latest exact changed-code candidate covered by integrated CI:** `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions 49611328100 SUCCESS 6/6. Session501 verified 24 docs-only descendant commits to its starting HEAD.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
 **Latest integrated candidate:** [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), **6/6 jobs PASS** at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. Automated candidate evidence only; not M5 acceptance or production security certification.
 
-This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are transcribed with evidence-backed dispositions. The authoritative A–P definitions are in docs/m5/M5_BASELINE.md and each now has a first-pass artifact/blob-SHA/test-or-residual join in docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md. This is a traceability improvement, not a claim that the criteria passed. The first-pass joins now cover 53 top-level rows; underlying criteria remain open/partial/blocked as listed. O1–O7 owner confirmation remains open. A row is not considered closed merely because a related package or test passed.
+This revision is an evidence-backed working crosswalk based on the active acceptance-gates table, current work register, master execution plan, M5 baseline/carry-forward, decisions, evidence index and session reports. G-01…G-13 are transcribed with evidence-backed dispositions. The authoritative A–P definitions are in docs/m5/M5_BASELINE.md and each now has a first-pass artifact/blob-SHA/test-or-residual join in docs/project-control/M5_R10_EVIDENCE_JOIN_LEDGER_SESSION485.md. This is a traceability improvement, not a claim that the criteria passed. The first-pass joins now cover 53 top-level rows; underlying criteria remain open/partial/blocked as listed. O1–O7 were adopted verbatim under D-M5-R10-OWNER-CRITERIA-502; adoption is not a criteria pass. A row is not considered closed merely because a related package or test passed.
 
 ## 1. Disposition vocabulary
 
@@ -232,3 +232,22 @@ Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated PR Action
 The 53 first-pass joins remain A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13. These are traceability joins, not passed criteria. R1–R8 and specific G/B2G residuals remain open/partial/blocked/deferred. R9/G-10/O7 now reference current automated 6/6 evidence; O1–O7 remain [ENG] proposals pending explicit CF-M5-13 owner decision.
 
 F9.3-007 remains OPEN (reachability only; 3/8 flagged views and 1/7 flagged functions directly HTTP-tested); F9.3-010 remains OPEN / HARD BLOCKER for production DDL/SQL/migration/ACL/RPC; F9.3-011 remains OPEN. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+
+## Session 502 addendum — owner adopts O1–O7 and current-candidate O7 evidence (16 December 2026)
+
+The owner confirmed **O1–O7 exactly as written**, without amendments, under CF-M5-13. D-M5-R10-OWNER-CRITERIA-502 records this decision. CF-M5-13 is therefore CLOSED as an owner-decision dependency only. The wording in M5_BASELINE.md §O is unchanged; the seven criteria are owner-approved M5 exit tests. The decision does not pass or waive any criterion.
+
+| Criterion | Current evidence disposition after adoption |
+|---|---|
+| O1 | PARTIAL — S3WaaS real ITEMS/EMPTY evidence and selected WordPress real ITEMS exist; real EMPTY coverage across adopted families is incomplete; WBCSC pagination is partial and NIC reader inspection is absent. |
+| O2 | PARTIAL — source-bound verbatim checks cover selected captures; full in-scope host/notice coverage remains incomplete. |
+| O3 | IMPLEMENTATION / AUTOMATED CONTRACT EVIDENCE PRESENT; representative adjudicated classifier accuracy, class balance and per-class metrics remain OPEN (CF-M5-12 / R7). |
+| O4 | BOUNDED SOURCE META-CHECK — state categories exist in the 145-row P4 readiness snapshot and 62-row assignment overlay; identity/family reconciliation and NOT_ASSESSED rows remain. |
+| O5 | PARTIAL — Stage 1-before-Stage 2 source ordering and in-memory contracts tested; no authoritative schema/real database recovery proof; CF-M5-15 / WP-M5.6 / R8 remain blocked. |
+| O6 | OPEN / NOT IMPLEMENTED — no archive-reader module or archive-reader test is evidenced; browser-only and archive host dispositions remain unresolved. |
+| O7 | AUTOMATED CURRENT-CANDIDATE EVIDENCE PASS — Actions 49611328100 SUCCESS 6/6 at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, plus standalone row-free probe 49611328116 SUCCESS. The later R10 documentation head is not claimed as a separately tested source SHA; the compare shows documentation-only descendants. Final M5 test inventory and manual/device/deployed/privacy limitations still need explicit closeout. |
+
+The exact integrated workflow jobs were web regression, clean synthetic PostgreSQL 17 migration contract, read-only anonymous Data API probe, B2G-7.3 network-disabled synthetic adapter tests, M5 Python readers/offline contracts and mail lifecycle. The 25-commit compare from the tested candidate to Session502 starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b` contains documentation-only files. Session502 adds only control/evidence records; no application tests were rerun.
+
+The R10 matrix still has 53 first-pass traceability joins (A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 parent rows 5/5; G-01…G-13 13/13). None of those joins implies criteria PASS. F9.3-007/010/011 remain open; B2G-8.3 remains open/not sealed; B2-F G-11 remains deferred/open/not sealed. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**

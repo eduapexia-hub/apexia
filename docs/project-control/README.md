@@ -1,3 +1,13 @@
+## Session 502 — M5 R10 owner criteria adoption and O7 evidence refresh (16 December 2026)
+
+The owner confirmed O1–O7 exactly as written under CF-M5-13; decision D-M5-R10-OWNER-CRITERIA-502 closes that decision dependency without marking any criterion passed. The current application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` has integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6 and standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. Compare to the Session502 starting head confirms 25 documentation-only commits; this session is docs-only. O1/O2 remain partial, O3 accuracy open, O4 bounded, O5 partial/blocked, O6 not implemented, O7 automated candidate CI evidence only. F9.3-007/010/011 remain open; M5 NOT ACCEPTED; M6 CLOSED. See [Session502 report](session-reports/SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md).
+
+---
+
+
+
+---
+
 ## Session 501 — R10 cross-package current-head reconciliation (16 December 2026)
 
 Session500 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) **6/6** and standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. Twenty-four commits to Session501 starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db` were documentation-only. R10 matrix revision 0.6 retains 53/53 traceability joins—not criteria passes. O1–O7 remain pending CF-M5-13; F9.3-007/010/011 remain open; M5 NOT ACCEPTED; M6 CLOSED; no production change. See [Session501 report](session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md).

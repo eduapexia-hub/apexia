@@ -1,3 +1,18 @@
+## Session 502 — O1–O7 adoption and current R9/O7 evidence (16 December 2026)
+
+- Owner decision: D-M5-R10-OWNER-CRITERIA-502 adopts the exact O1–O7 wording in M5_BASELINE.md §O. CF-M5-13 decision dependency CLOSED; adopted criteria are not thereby passed.
+- Current app/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS.
+- Six successful jobs: web regression; clean synthetic PostgreSQL 17 migration contract; read-only anonymous Data API; B2G-7.3 network-disabled synthetic adapters; M5 Python readers/offline contracts; mail lifecycle. This automated evidence does not certify production security or M5 acceptance.
+- GitHub compare `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` → `896175b723e61fa4153e7c1d80ac582f59071b7b`: 25 commits, docs-only. Session502 is documentation/control-only; no application test rerun claimed.
+- O1 PARTIAL; O2 PARTIAL; O3 implementation/automated contract evidence present but accuracy open; O4 bounded source meta-check; O5 PARTIAL/real DB unverified; O6 OPEN/not implemented; O7 automated current-candidate 6/6 evidence only, manual/device/deployed/privacy tests remain NOT RUN / UNVERIFIED when unavailable.
+- F9.3-007/010/011 remain OPEN; F9.3-010 continues to block production DDL/ACL/RPC/migration. R10 53 joins remain traceability only. M5 NOT ACCEPTED; M6 CLOSED; G-11 deferred/open/not sealed.
+
+---
+
+
+
+---
+
 ## Session 501 — R10/current candidate evidence (16 December 2026)
 
 - Report: [Session501](session-reports/SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md).

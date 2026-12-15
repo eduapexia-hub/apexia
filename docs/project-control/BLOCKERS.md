@@ -1,3 +1,22 @@
+## Session 502 — CF-M5-13 decision dependency resolved; evidence blockers retained (16 December 2026)
+
+The owner confirmed O1–O7 exactly as written under CF-M5-13. D-M5-R10-OWNER-CRITERIA-502 records the decision; **CF-M5-13 is CLOSED as an owner-decision dependency only**. This does not close O1–O7 or the wider M5 gates.
+
+- O1/O2 remain PARTIAL; reader family/host denominator and source-bound fixture coverage remain incomplete.
+- O3 has rule-contract implementation/tests, but representative classifier accuracy, adjudicated ground truth and per-class metrics remain OPEN.
+- O4 is a bounded state-label meta-check, not complete host/family identity or reader verification.
+- O5 remains PARTIAL; CF-M5-15 / WP-M5.6 / R8 still lack an approved immutable Stage 1/Stage 2 contract and real database/recovery validation. F9.3-010 continues to block production DDL/ACL/RPC/migrations.
+- O6 remains OPEN / NOT IMPLEMENTED; no archive-reader module/test is evidenced.
+- O7 has current-candidate automated 6/6 evidence at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; final M5 test inventory and unavailable manual/device/deployed/privacy checks still require explicit reporting.
+- F9.3-007 and F9.3-011 remain OPEN for API hostile-path/security and least-privilege/caller disposition. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production change or PR lifecycle action was authorised/performed.
+
+---
+
+
+
+---
+
 ## Session 501 — current-candidate CI blocker narrowed; acceptance blockers remain (16 December 2026)
 
 The pre-request configuration issue is resolved on candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. The underlying gates are not resolved: F9.3-007 hostile-path/API security and object coverage remain open; F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations; F9.3-011 requires owner API-contract and object/caller/least-privilege disposition. R1–R8, CF-M5-13, CF-M5-15, B2G-8.3, manual/device/accessibility/data-rights and G-11 retain open/partial/blocked/deferred statuses. M5 NOT ACCEPTED; M6 CLOSED. No production change. See Session501 report and R10 revision 0.6.

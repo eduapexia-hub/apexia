@@ -92,7 +92,7 @@ No personal data. No login. No account requiring a government ID, card or person
 - Counts must reconcile across documents; a mismatch fails the check.
 
 ## O. Acceptance criteria
-[BLUEPRINT] gives no exit tests for M5. The criteria below are **[ENG] proposed**, pending owner confirmation:
+[BLUEPRINT] gives no exit tests for M5. The following seven criteria are **OWNER-APPROVED M5 EXIT TESTS**, adopted verbatim by the project owner under CF-M5-13 via D-M5-R10-OWNER-CRITERIA-502 (16 December 2026). Approval adopts the criteria only; it does not pass them or waive their evidence requirements:
 1. Every family reader reads at least one recorded real listing in each state it claims to handle (ITEMS and EMPTY), and returns UNRECOGNISED for anything else.
 2. Every notice keeps its title, description and dates verbatim. No item lacks a source URL.
 3. Kind classification is rule-based, explainable, and returns `unclassified` when no rule matches.
