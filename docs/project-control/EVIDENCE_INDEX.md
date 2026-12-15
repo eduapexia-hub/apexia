@@ -3296,3 +3296,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Inventory on workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 public entries, 44,058,197 raw bytes, 6,724,728 synthetic gzip estimate, 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
 - Class counts: CONTROL_OR_NAVIGATION 4; GENERATED_JOBS_PAGE_REVIEW 726; OTHER_PUBLIC_FILE_REVIEW 39; OVERSIZED_BLUEPRINT 1; PUBLIC_DATASET_REVIEW 16; STATIC_ASSET_CANDIDATE_REVIEW 9.
 - Inventory SHA is unsigned and does not authenticate publisher/origin. Synthetic gzip is not actual HTTP/CDN transfer or device storage. No cache writes/resource admission; worker remains network-only; no key/secret/production change.
+
+
+## Session 510 — B2G-8.3 Life worker retirement and inventory correction
+
+- Report: `session-reports/SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md`; work ID `B2G83-LIFE-SW-RETIRE-510`; finding `B2G83-F-LIFE-SW-001`.
+- PR #37 code/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; exact Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6. B2G-8.3 tests 17/17, M5 Python 294/294, M3 Life 189/189.
+- Legacy nested Life worker replaced by a bounded retirement shim; only positively owned `apexia-life-*` cache namespaces are deleted; cleanup is awaited before unregister. Life client now joins the root PWA worker. Inventory path classified CONTROL_OR_NAVIGATION, NOT_ADMITTED.
+- Refreshed inventory on workflow release identity `778c5ba61f550df1cafea1adb964a7d4821f2b30`: 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`.
+- No deployed/browser/Android cache lifecycle verification; trust root, real transfer/device measurement, per-class eligibility/freshness/schema, atomic recovery/rollback/quota gates remain open. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED. No production changes.

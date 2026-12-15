@@ -4101,3 +4101,14 @@ Further read-only has_table_privilege checks confirm anon and authenticated have
 - Measurements do not prove actual HTTP/CDN transfer, device storage, origin authenticity or cache safety. Worker stays fail-closed; no signing key/secret, cache write, production deployment or DB/data mutation. B2G-8.3 remains IN PROGRESS / NOT SEALED.
 - PR #35/#36 are parallel M5 R10/WBMSC branches (Sessions507/508); PR #37 is B2G-8.3; PR #32 is parent. All PRs #32/#35/#36/#37 are OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical record: `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.
+
+
+## Latest continuation checkpoint — Senior Session 510 (16 December 2026)
+
+PR #37 remains OPEN / DRAFT / UNMERGED on `senior/m5-b2g83-release-inventory-2026-12-16`, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Application/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; exact integrated Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6.
+
+Session510 found and corrected the omitted nested Life Engine worker. Source generator now emits a bounded `apexia-life-*` cache-retirement shim; the browser client registers the root worker and asks any legacy narrow-scope registration to update. New tests verify exact owned-cache cleanup and fail-closed behavior on deletion failure; inventory and legacy offline contract updated. This is source/CI evidence only; no deployed worker/cache behavior is claimed.
+
+Exact run results: M5 Python 294/294; M3 Life Engine 189/189; B2G-8.3 17/17; all integrated workflow jobs passed. Inventory workflow release SHA `778c5ba61f550df1cafea1adb964a7d4821f2b30`, digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`; 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate; classes CONTROL 5 / JOBS pages 726 / other public 38 / oversized blueprint 1 / datasets 16 / static assets 9; 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted.
+
+B2G-8.3 remains IN PROGRESS / NOT SEALED: trust-root/key custody, semantic resource allowlist/freshness/schema, actual HTTP transfer and device-storage measurements, staged atomic commit/recovery/quota/rollback, and browser/Android runtime remain open. D-B2G-033 authorizes development; production cache activation/deployment needs separate explicit approval. PRs #32/#35/#36/#37 remain draft and unmerged. M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE. Next action: develop the resource-level admission/freshness/provenance model while retaining zero cache admissions. See Session510 report and technical addendum.

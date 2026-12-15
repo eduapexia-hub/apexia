@@ -2446,3 +2446,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md](SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md) | Sole Senior — B2G-8.3 resource inventory | Added read-only deterministic public-resource inventory and eight tests. Exact Actions run 49658748160 passed 6/6; B2G-8.3 tests 14/14. Build inventory: 795 resources / 44,058,197 raw bytes / 6,724,728 synthetic gzip estimate; zero admitted. Trust, actual HTTP/device measurements and runtime cache validation remain open. |
+
+
+## New report — 16 December 2026 (Session 510)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md](SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md) | Sole Senior — B2G-8.3 nested Life worker retirement | Found and retired the second `/jobs/life/` caching worker, aligned Life with root PWA worker, added cleanup/failure tests and corrected inventory classification. Exact integrated Actions 49662184232 SUCCESS 6/6; B2G-8.3 17/17, M5 Python 294/294, M3 Life 189/189. Zero cache resources admitted; B2G-8.3 remains open pending trust, resource admission, budgets and browser/Android gates. |

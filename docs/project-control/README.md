@@ -1101,3 +1101,10 @@ has_table_privilege confirms anon/auth have all seven privileges on public.mail_
 - Inventory is unsigned and review-only; gzip is not HTTP transfer/device budget; no resource admitted and service worker remains network-only. Trusted root, freshness/schema, real transfer/device, atomic snapshot and browser/Android runtime gates remain open. B2G-8.3 IN PROGRESS / NOT SEALED.
 - PR #35/#36 are parallel M5 R10/WBMSC branches (Sessions507/508); PR #37 is B2G-8.3; PR #32 is parent. All OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical record `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.
+
+
+## Current project checkpoint — Senior Session 510 (16 December 2026)
+
+B2G-8.3 PR #37 received a bounded correction for the legacy Life Engine second service worker. It previously precached the Life section and cached same-origin GETs, which the root-worker-only Session347 review had missed. The generator/browser client now converge on the root PWA worker; the nested path is a one-time cache-retirement shim that removes only `apexia-life-*` caches after activation and unregisters only after cleanup succeeds. The inventory classifies the path as control/navigation. No content is admitted to Cache Storage.
+
+Exact Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6 on source/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; B2G-8.3 tests 17/17, M5 Python 294/294 and M3 Life Engine 189/189 PASS. Refreshed inventory: 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate, 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`. Actual HTTP transfer/device budget and browser/Android cache lifecycle remain unverified. B2G-8.3 IN PROGRESS / NOT SEALED. PR #37 remains OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session510 report and technical addendum.
