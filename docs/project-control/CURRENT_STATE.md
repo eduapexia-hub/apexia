@@ -1,3 +1,23 @@
+# Authoritative current state — Session 495 (15 December 2026)
+
+## Session 495 — pg_stat_statements role cross-check
+
+**PR #32:** OPEN / DRAFT / UNMERGED. Latest docs head before this update: `b30aa405c5fa3aeb979202b592d8d52bb41923d1`; validated source/test candidate remains `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`. This Session495 addition is documentation-only.
+
+**Execution-role evidence:** read-only `pg_stat_statements` query found normalized `extensions.digest` insert CTE statement families under database role `postgres` (one statement family: 5 calls, stats since 2026-11-15 19:12:33+00; another: 1 call, stats since 2026-11-15 13:59:37+00). Normalized validation SELECT families containing `extensions.digest` appear under `supabase_read_only_user` (observed counters 13, 6, 5 and 1 across stats entries with stats_since from 15–16 Nov 2026). These role/time windows align with the Phase‑15 publish/verify artifacts and commit history. Since pg_stat_statements aggregates normalized statements and counters, it cannot precisely attribute every call to a specific SQL file or individual run. Treat this as corroborating role-level evidence, not a complete audit trail.
+
+**Current function grants:** `extensions.digest(text,text)` and `extensions.digest(bytea,text)` are postgres-owned pgcrypto functions. Live `has_function_privilege` checks returned EXECUTE=true for `anon`, `authenticated`, `service_role`, `supabase_read_only_user`, `dashboard_user` and `postgres` on both signatures. The existing ACLs are not retroactively changed by default-privilege alterations.
+
+**Remaining unknowns:** actual managed PostgREST exposed-schema setting; exact per-file execution timestamps/identity beyond aggregated roles; external clients and any other non-SQL callers; future extension update/install role/ACL behavior. No checked-in API allowlist exists in the PR tree.
+
+**No changes:** no production SQL/DDL/DML, GRANT/REVOKE/default ACL, RLS, API exposure, runtime, data, secret, provider or deployment mutation; no source/test changes.
+
+**Gates:** F9.3-011 remains OPEN pending external caller/API exposure/function grant disposition. F9.3-010 remains OPEN / HARD BLOCKER for production DDL/ACL/RPC. F9.3-007 remains OPEN. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+
+**Next:** secure the managed PostgREST exposed-schema export and any exact per-script execution logs/history; then complete the object-level EXECUTE matrix. No production ACL SQL before authoritative baseline and separate approval.
+
+---
+
 # Authoritative current state — Session 494 (15 December 2026)
 
 ## Session 494 — extension SQL caller inventory

@@ -275,3 +275,14 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - No checked-in `supabase/config.toml` or PostgREST schema allowlist exists in this PR tree. Managed Dashboard exposed-schema setting remains inaccessible from current connected project controls; mark API exposure UNKNOWN.
 - CI source candidate remains Actions49574474560 5/6 (API probe pre-HTTP/no request). No new application source/test change in Session494; no production changes. F9.3-011, F9.3-010 and F9.3-007 remain OPEN. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Next: establish execution history/role for the Phase-15 SQL scripts and external consumers; obtain effective PostgREST exposed-schema value via an authorized dashboard/config export; only then complete explicit object-level grants. No production SQL before authoritative baseline and separate approval.
+
+
+## 12.5 Current continuation checkpoint — Senior Session 495 (15 December 2026)
+
+- Latest docs-only branch head after Session494: `b30aa405c5fa3aeb979202b592d8d52bb41923d1`; tested source candidate remains `cab0bb9e2d11689945a6240f2665b95dd55d7bfc`. Re-fetch PR #32 head before the next write. PR32 remains OPEN/DRAFT/UNMERGED.
+- Session495 report: `docs/project-control/session-reports/SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md`; update to extension caller map: `docs/project-control/POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md`.
+- Read-only pg_stat_statements evidence shows normalized extensions.digest insert statement families under database role postgres and verification SELECT families under supabase_read_only_user. Their stats_since windows align with the Phase‑15 publication artifact commits. This is aggregated/query-normalized evidence, not a per-execution audit trail or exact one-file-to-one-call attribution.
+- Both extensions.digest(text,text) and digest(bytea,text) are postgres-owned pgcrypto members; EXECUTE currently works for anon, authenticated, service_role, supabase_read_only_user, dashboard_user and postgres.
+- Phase‑15 direct SQL callers and exact source blob SHAs remain listed in Session494 map. PostgREST API exposed-schema setting still unavailable in connector; repo has no checked-in allowlist. Execution role evidence partially resolved, exact per-file history/external consumers remain open.
+- No source/test, production SQL, privilege, API-setting or deployment changes were made in Session495. Session493 CI result remains 5/6 (API probe blocked before HTTP/no request). F9.3-011, F9.3-010, F9.3-007 OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+- Next: obtain per-script invocation/audit evidence if available, managed API exposed-schema export, and external consumer confirmation; then finalize per-function EXECUTE matrix. No production SQL before authoritative baseline and separate explicit owner approval.

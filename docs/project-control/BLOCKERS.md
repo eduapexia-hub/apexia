@@ -1,3 +1,10 @@
+## Session 495 — role-level evidence for Phase-15 digest calls (15 December 2026)
+
+- Read-only `pg_stat_statements` output includes normalized INSERT/CTE statement families calling `extensions.digest` under database role `postgres` (entries with calls=5 and calls=1; stats_since 2026-11-15 19:12:33+00 and 13:59:37+00) and verification SELECT families under `supabase_read_only_user` (entries with calls=13, 6, 5 and 1, stats_since 15–16 Nov 2026). These match the Phase‑15 publisher/verification SQL shapes and the GitHub publication artefacts.
+- **Qualification:** pg_stat_statements aggregates normalized query families; it corroborates roles/time windows but cannot attribute every individual call to one file, hash or exact execution event, and is not a full audit log.
+- Both `extensions.digest(text,text)` and `extensions.digest(bytea,text)` remain postgres-owned pgcrypto members; EXECUTE currently true for anon, authenticated, service_role, supabase_read_only_user, dashboard_user and postgres.
+- Per-file invocation identity, external consumers, extension update path and actual managed PostgREST schema allowlist remain unresolved. F9.3-011 OPEN; F9.3-010 HARD BLOCKER; F9.3-007 OPEN. No production change.
+
 ## Session 494 — direct SQL consumers of postgres-owned extensions (15 December 2026)
 
 - **F9.3-011 — OPEN.** A PR-tree scan found four explicit `extensions.digest(...,'sha256')` callsites in Phase‑15 publish/verify SQL; these are real source consumers of existing pgcrypto functions and are now mapped with exact blob SHAs. Runtime execution/role history and extension update path remain unknown.

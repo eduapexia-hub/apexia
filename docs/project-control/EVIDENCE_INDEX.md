@@ -1,3 +1,11 @@
+## Session 495 — Phase-15 extension execution role cross-check (15 December 2026)
+
+- Report: [Session 495 — Phase-15 extension execution-role cross-check](session-reports/SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md).
+- Read-only pg_stat_statements evidence: normalized extensions.digest INSERT/CTE statement families under postgres; verification SELECT families under supabase_read_only_user. Aggregated counters/statistics, not per-file complete audit trail.
+- Both digest(text,text) and digest(bytea,text) currently allow EXECUTE for anon/authenticated/service_role/supabase_read_only_user/dashboard_user/postgres.
+- Existing ACLs are not retroactively changed by default privilege changes. Exact per-file run attribution, external consumers and managed PostgREST exposed-schema value remain open.
+- No production change; F9.3-011/F9.3-010/F9.3-007 OPEN; M5 NOT ACCEPTED.
+
 ## Session 494 — extension SQL caller inventory (15 December 2026)
 
 - Report: [Session 494 — PostgreSQL extension SQL caller inventory](session-reports/SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md).

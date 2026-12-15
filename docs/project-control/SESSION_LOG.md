@@ -178,3 +178,14 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Phase15 SQL script invocation/role history and external consumers are still not proven. No production changes; F9.3-011 remains open. F9.3-010 hard blocker; F9.3-007 open. M5 NOT ACCEPTED; M6 CLOSED.
 - Next: establish script execution provenance and obtain authorized managed API exposed-schema export; map external consumers and complete per-function EXECUTE dispositions.
 
+
+
+# Senior Session 495 — Phase-15 extension execution-role cross-check (15 December 2026)
+
+- Continued from Session494 with read-only pg_stat_statements analysis; no source/test or production changes.
+- Normalized extensions.digest INSERT/CTE statement families are recorded under postgres (calls5 and calls1; stats_since 2026-11-15 19:12:33+00 and 13:59:37+00); verification SELECT families are recorded under supabase_read_only_user (observed entries calls13,6,5,1 across 15–16 Nov 2026).
+- This supports role-level provenance for the Phase‑15 publisher/verification script families and aligns with their committed output artifacts. Query aggregation/normalization prevents complete per-file/call attribution; pg_stat_statements is not a full audit log.
+- Both existing extensions.digest overloads currently EXECUTE for anon/authenticated/service_role/supabase_read_only_user/dashboard_user/postgres.
+- Managed PostgREST exposed-schema config, external clients, future extension update role/ACL and exact source-file invocation history remain open. No production change.
+- F9.3-011/F9.3-010/F9.3-007 open; M5 NOT ACCEPTED; M6 CLOSED. Next: secure API configuration evidence and exact source execution audit or operator attestation; finalize function-level grant matrix.
+

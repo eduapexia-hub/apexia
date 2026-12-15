@@ -41,3 +41,17 @@ The PR tree contains no `supabase/config.toml`, `postgrest.conf` or checked-in A
 - F9.3-007 OPEN: current API probe remains blocked before HTTP; no request sent.
 - No production grants/default ACLs, API settings, RLS, function/trigger, data, secret, provider or deployment changes.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session 495 — execution role and current EXECUTE cross-check
+
+The live `pg_stat_statements` query returned normalized statement families containing `extensions.digest`:
+- An INSERT/CTE family recorded under database role `postgres`, with 5 calls and `stats_since=2026-11-15 19:12:33+00`.
+- Another INSERT/CTE family under `postgres`, with 1 call and `stats_since=2026-11-15 13:59:37+00`.
+- Verification SELECT families under `supabase_read_only_user`, observed counters 13, 6, 5 and 1 calls with `stats_since` spanning 15–16 November 2026.
+
+The statement shapes match the Phase‑15 publication/finalize CTE and verification SELECT artifacts; their GitHub commits and persisted validation output files align with those date windows. This corroborates the database roles used by the statement families. It does not establish a complete per-file invocation log: pg_stat_statements normalizes constants and aggregates calls, so individual calls cannot be attributed exactly to a file, bundle hash or run.
+
+Both existing overloads `extensions.digest(text,text)` and `extensions.digest(bytea,text)` are owned by postgres and are members of pgcrypto. Current EXECUTE checks return true for anon, authenticated, service_role, supabase_read_only_user, dashboard_user and postgres on both signatures. Their existing ACLs are not retroactively changed by default privilege alteration.
+
+**Disposition:** execution role is corroborated at normalized statement-family level; exact one-to-one file/call attribution remains unproven. Continue to seek any exact operator/script invocation history only if the owner needs it for the grant matrix. Managed PostgREST exposed schema and external consumer set remain unresolved.

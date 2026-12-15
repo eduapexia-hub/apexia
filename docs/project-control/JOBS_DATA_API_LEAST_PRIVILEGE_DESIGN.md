@@ -261,3 +261,12 @@ Updated dispositions:
 - F9.3-010: production migration baseline remains OPEN and blocks any production DDL/ACL/schema change.
 
 External/partner consumers remain UNKNOWN. First-party Jobs search inspected in Sessions 468–470 uses static `/jobs/search.json`; do not infer the absence of other external consumers. No production SQL, ACL, RLS, Data API Exposed Schemas, function, migration, deployment, schedule, provider or data mutation occurred. The eight-view design remains candidate only pending external consumer disposition, authoritative live migration baseline, exact migration validation, rollback plan and specific owner approval.
+
+## Session 495 addendum — aggregated execution-role cross-check (15 December 2026)
+
+Read-only pg_stat_statements returned normalized INSERT/CTE statement families containing `extensions.digest` under database role `postgres` (entries with 5 and 1 calls) and verification SELECT families under `supabase_read_only_user` (entries with 13, 6, 5 and 1 calls). Their stats_since values span 15–16 November 2026 and align with the Phase‑15 publication/verification artifact history.
+
+This corroborates role-level provenance for publisher and verification statement families. Because pg_stat_statements normalizes constants and aggregates calls, it does not map each individual call to a specific SQL file, bundle hash or exact run; it is not a complete audit log.
+
+Both `extensions.digest(text,text)` and `extensions.digest(bytea,text)` remain postgres-owned pgcrypto members. Live `has_function_privilege` checks are true for anon, authenticated, service_role, supabase_read_only_user, dashboard_user and postgres on both overloads. Existing object ACLs are not changed by ALTER DEFAULT PRIVILEGES.
+

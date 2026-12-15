@@ -1,3 +1,9 @@
+## New report — 15 December 2026 (Session 495)
+
+| Report | Owner / work ID | Summary |
+|---|---|---|
+| [Session 495 — Phase-15 extension execution-role cross-check](SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md) | Senior / `B2G9-3-EXTENSION-EXECUTION-PROVENANCE-495` | pg_stat_statements corroborates postgres insert statement families and supabase_read_only_user verification SELECT families for extensions.digest. Aggregated evidence only; exact per-file attribution and API allowlist remain open. No production change. |
+
 ## New report — 15 December 2026 (Session 494)
 
 | Report | Owner / work ID | Summary |
