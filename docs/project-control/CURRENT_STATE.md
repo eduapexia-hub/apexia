@@ -1,3 +1,20 @@
+# Authoritative current state — Session 497 (15 December 2026)
+
+## Session 497 — extension EXECUTE matrix and configuration reconciliation
+PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, base `senior/control-centre-m5-m6-reset-2026-12-10` at `b4f50c6ab5716a1365645298347e6cc46e63145b`. Starting HEAD `d3336418f2ffa2a54771245cd99ab2429eb014de`. Documentation-only; no app source/test/workflow/migration/production change.
+
+Actions [49587657460](https://github.com/eduapexia-hub/apexia/actions/runs/49587657460): **5/6 pass** (mail, web, M5 Python, PG17, B2G-7.3). Anonymous Data API probe stopped before HTTP because required Variables empty; no request sent. Standalone [49587657592](https://github.com/eduapexia-hub/apexia/actions/runs/49587657592) confirms both empty/no request. Not an HTTP result.
+
+Project grpljrehqhauydoxvgwx ACTIVE_HEALTHY / PG17.11. Metadata lacks managed Data API settings. Current key listing returned no active modern sb_publishable_ key; no credentials changed.
+
+Fresh read-only catalogue mapped 76/76 routines: pg_cron7, pg_net12, pg_stat_statements3, pgcrypto36, plpgsql3, vault5, uuid-ossp10. Effective EXECUTE anon 68, auth 68, service_role 71, read-only 68, dashboard 69, postgres 74. Anon/auth have schema USAGE on net/extensions and broad EXECUTE, conditional on unknown managed API config. Full matrix `docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md`; report `docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md`.
+
+Reuse Sessions494–496 caller/cron evidence; no source scan or R10 joins repeated. F9.3-011 OPEN; F9.3-010 OPEN/HARD BLOCKER for production DDL/ACL/RPC; F9.3-007 OPEN. B2G-9.3 qualified owner seal for development progression; B2G-9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.**
+
+Next: owner supplies Data API evidence/external caller confirmation, creates modern publishable key and both Actions Variables through secure UIs, then rerun existing probe. No production grant/API change before authoritative baseline and separate approval.
+
+---
+
 # Authoritative current state — Session 496 (15 December 2026)
 
 ## Session 496 — extension schema and execution-consumer cross-check

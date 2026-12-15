@@ -1,3 +1,23 @@
+# Senior Session 497 — extension function-level EXECUTE matrix (15 December 2026)
+
+- Continued from Session496 at PR #32 HEAD `d3336418f2ffa2a54771245cd99ab2429eb014de`; same OPEN/DRAFT/UNMERGED branch/base. Documentation-only; no application code/test change.
+- Actions49587657460 exact head: 5/6 pass; anonymous probe stopped before HTTP because Variables empty. Standalone49587657592 confirms no request.
+- Supabase ACTIVE_HEALTHY / PG17.11; no active modern sb_publishable_ returned; managed Data API settings not in project metadata.
+- Read-only 76/76 routine matrix; effective EXECUTE anon68/auth68/service71/read_only68/dashboard69/postgres74; full matrix `docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md`.
+- net/extensions schema USAGE and broad EXECUTE are conditional API risk; no HTTP proof. cron/vault boundary differs. No blanket revoke.
+- Reused Sessions494–496 caller/cron/stats evidence; no repeated scan/R10 joins. Report `docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md`.
+- F9.3-011 OPEN; F9.3-010 hard blocker; F9.3-007 OPEN; M5 NOT ACCEPTED; M6 CLOSED; B2-F G-11 deferred.
+- No production SQL/ACL/API/migration/schedule/deployment/provider/credential/data/billing action; no PR lifecycle action.
+- **Next:** owner supplies Data API settings/external-caller confirmation, modern key and two Actions Variables; rerun probe after configured.
+
+---
+## Sessions 493–496 — extension creator, callers, execution roles and schemas
+- Session493: synthetic PG17 global function-default EXECUTE contract; report session-reports/SESSION-2026-12-15-493-senior-b2g93-global-function-creator-boundary.md.
+- Session494: four Phase-15 extensions.digest callsites; per-file runtime attribution unproven; report session-reports/SESSION-2026-12-15-494-senior-b2g93-extension-consumer-source-inventory.md.
+- Session495: normalized pg_stat_statements role evidence; aggregate, not per-file audit; report session-reports/SESSION-2026-12-15-495-senior-b2g93-extension-execution-role-crosscheck.md.
+- Session496: 76 routines and five active postgres cron consumers using net.http_post; command bodies not read; report session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md.
+
+---
 # Senior Session 492 — PostgreSQL 17 F9.3-011 least-privilege/default-ACL contract (15 December 2026)
 
 - Continued from Session491 on the existing PR #32 branch; reused the Session491 production catalogue/default-ACL manifest. No broad project or 9.3/9.4 re-audit.

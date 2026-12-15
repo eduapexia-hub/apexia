@@ -1,3 +1,13 @@
+## Session 497 — extension EXECUTE and Data API configuration blockers (15 December 2026)
+
+- **F9.3-011 OPEN.** Live PG17.11 matrix covers 76/76 extension routines. Anon/auth have schema USAGE on net/extensions and EXECUTE on 12/12 net and 48/49 postgres-owned extensions routines. API exposure is conditional on managed settings, still UNKNOWN.
+- anon/auth lack cron/vault schema USAGE; they lack vault EXECUTE too. Two vault SECURITY DEFINER secret functions are service_role-executable only among checked client roles.
+- Owner split: 49 postgres-owned / 27 supabase_admin-owned. Role metadata reports supabase_admin superuser, postgres non-superuser; actual extension upgrade actor unknown.
+- Project metadata lacks managed Data API settings; key listing returned no modern active sb_publishable_; Actions Variables empty.
+- [Integrated run 49587657460](https://github.com/eduapexia-hub/apexia/actions/runs/49587657460) 5/6; probe pre-HTTP. [Standalone 49587657592](https://github.com/eduapexia-hub/apexia/actions/runs/49587657592) confirms empty Variables/no request.
+- Reuse Sessions494–496 caller evidence; external clients, API config and final object dispositions open. F9.3-010 hard production DDL/ACL/RPC blocker. No production change. M5 not accepted; M6 closed.
+
+---
 ## Session 495 — role-level evidence for Phase-15 digest calls (15 December 2026)
 
 - Read-only `pg_stat_statements` output includes normalized INSERT/CTE statement families calling `extensions.digest` under database role `postgres` (entries with calls=5 and calls=1; stats_since 2026-11-15 19:12:33+00 and 13:59:37+00) and verification SELECT families under `supabase_read_only_user` (entries with calls=13, 6, 5 and 1, stats_since 15–16 Nov 2026). These match the Phase‑15 publisher/verification SQL shapes and the GitHub publication artefacts.

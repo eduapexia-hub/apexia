@@ -299,3 +299,14 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - F9.3-011 OPEN; F9.3-010 OPEN / HARD BLOCKER; F9.3-007 OPEN. B2G-9.3 remains owner-accepted / sealed with qualifications for development progression only; B2G-9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - Next: obtain an owner-authorized export of Supabase Project Settings / Data API (enabled status, Exposed Schemas and per-function toggles), confirm external net/extensions RPC consumers, and configure a current publishable key plus project URL as GitHub Actions repository Variables before rerunning the API probe. No production database/API setting change without exact separate approval and the authoritative schema/migration baseline.
 - Session496 changed documentation only. No production SQL/DDL/DML/GRANT/REVOKE/default ACL/RLS/API setting, scheduled job, secret, provider, deployment, paid resource, branch/PR lifecycle or M5/M6 state was changed.
+## 14. Latest continuation checkpoint — Session 497 (15 December 2026)
+
+- PR #32 OPEN/DRAFT/UNMERGED on `senior/b2g93-alert-runtime-truthfulness-2026-12-10`, based on `senior/control-centre-m5-m6-reset-2026-12-10`; Session497 start HEAD `d3336418f2ffa2a54771245cd99ab2429eb014de`. Re-fetch PR before writing.
+- F9.3-011 bounded read-only 76-routine matrix complete; see `docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md` and `docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md`.
+- Project metadata does not expose managed Data API enabled state, Exposed Schemas or function toggles. No modern active sb_publishable_ returned. Both Actions Variables empty.
+- Actions49587657460 exact start: 5/6 passed; anonymous probe stopped before HTTP. Standalone49587657592 confirms no request. Not an HTTP pass/fail.
+- anon/auth have USAGE on net/extensions and broad EXECUTE; conditional risk only. cron/vault deny anon/auth schema USAGE. No blanket revocations.
+- Reuse Sessions494–496 callers/cron/stats evidence; do not repeat source scans or completed R10 joins.
+- Next: owner supplies Data API settings/external-caller confirmation, modern publishable key and two Actions Variables through secure UIs; rerun row-free probe. Never paste keys into chat.
+- F9.3-010 remains OPEN/HARD BLOCKER for production DDL/ACL/RPC pending authoritative schema-only baseline and migration provenance. No production ACL/API/credential/deployment changes without separate approval.
+- F9.3-011/007 open; 9.3 qualified owner seal for development progression; 9.4 complete; 9.5 owner-accepted with qualifications; 9.6 technical complete with qualifications; M5 NOT ACCEPTED; M6 CLOSED/not eligible; B2-F G-11 deferred/open/not sealed.

@@ -1,3 +1,12 @@
+## Session 497 — PostgreSQL extension function-level EXECUTE matrix (15 December 2026)
+
+- Report: [Session497](../docs/project-control/session-reports/SESSION-2026-12-15-497-senior-b2g93-extension-function-execute-matrix.md); [full 76-routine matrix](../docs/project-control/POSTGRES_EXTENSION_FUNCTION_EXECUTE_MATRIX_SESSION497_2026-12-15.md).
+- Effective EXECUTE anon68, authenticated68, service_role71, read-only68, dashboard69, postgres74; inherited/PUBLIC grants included.
+- Anon/auth have schema USAGE on net/extensions; 12/12 pg_net and 48/49 postgres-owned extensions routines executable. Conditional API risk only; managed settings unknown.
+- Supabase project ACTIVE_HEALTHY; no active modern sb_publishable_ key returned. [Integrated run 49587657460](https://github.com/eduapexia-hub/apexia/actions/runs/49587657460) 5/6; [standalone 49587657592](https://github.com/eduapexia-hub/apexia/actions/runs/49587657592) preflight blocked.
+- Reused Sessions494–496 evidence, no repeated R10 joins. F9.3-011/F9.3-010/F9.3-007 open; M5 not accepted; no production change.
+
+---
 ## Session 496 — PostgreSQL extension schema and execution-consumer cross-check (15 December 2026)
 
 - Report: [Session 496 — extension schema and execution-consumer cross-check](session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md).
