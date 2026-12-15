@@ -1,3 +1,22 @@
+## Session 491 addendum — live catalogue, effective API grants and provider-default boundary (15 December 2026)
+
+The current live PostgreSQL 17.11 catalogue reconfirms the production security posture:
+
+- Jobs has 19 base tables, eight views and seven sequences; public has 27 base tables. RLS is enabled on all 46 base tables; FORCE RLS is not enabled.
+- Effective anon/authenticated SELECT exists on Jobs `job_notices`, `job_sources`, `jobs_live_version` and all eight Jobs views. In public, effective SELECT exists on 26 of 27 base tables; `apexia_editorial_blueprint_upload_chunks` is the only exception.
+- All eight Jobs views are flagged SECURITY DEFINER with no explicit security_invoker reloption. Current definitions include contact/notes, memo, parser/watch configuration, and a vacancy view without a publication-state predicate.
+- Seven SECURITY DEFINER functions are executable by anon/authenticated. Preserve policy dependencies (`is_owner_admin`, `apexia_current_profile_role`) and trigger dependencies (`handle_new_user`, `prevent_profile_role_escalation`); review `jobs.search`, `mail_sent_today` and `push_sub_count` against actual consumers individually. No blanket function revoke.
+- Four application triggers are live: auth.users/on_auth_user_created, jobs.job_notices/trg_job_notices_version, public.profiles/trg_prevent_profile_role_escalation, public.syllabus_map/syllabus_map_touch. Two mutable-search_path warnings relate to trigger routines `jobs.bump_live_version` and `public.touch_syllabus_map`; preserve triggers while reviewing fixed search_path/direct EXECUTE.
+- 104 non-owner direct MAINTAIN tuples persist: service_role on 27 Jobs relations + 27 public tables; anon/authenticated each on the same 25 public tables. No client MAINTAIN exists in Jobs.
+- postgres-owned default ACLs expand to 11 entries in Jobs and 48 in public. Public future-object defaults include anon/auth all eight table privileges, sequence SELECT/UPDATE/USAGE and function EXECUTE. Provider-managed supabase_admin/supabase_auth_admin defaults must be preserved.
+- Security Advisor separately reports leaked-password protection disabled and pg_net 0.20.4 installed in public; treat as separate provider/configuration and extension/dependency decisions.
+
+The application migration list remains empty and `supabase_migrations.schema_migrations` is absent. `auth.schema_migrations` has 85 internal Auth versions and is not application migration history. No CLI schema-only dump was generated in this environment. This catalogue addendum does not satisfy F9.3-010.
+
+Session491's full exact object lists, future-default expansion, rollback boundaries and owner decision gates are in `PRODUCTION_CATALOGUE_LEAST_PRIVILEGE_BASELINE_SESSION491_2026-12-15.md`. The earlier private/static-only and curated-public Jobs API designs remain alternatives; external consumers are UNKNOWN and no owner choice is inferred. No production change occurred.
+
+---
+
 ## Session 476 addendum — exact-head anonymous Jobs API reachability (12 December 2026)
 
 Actions `48956124042` passed on exact current PR #32 HEAD `c94a2bd72fea91879faa2845c549384d12e493fc`. Its read-only probe confirmed nine anonymous Jobs Data API routes/projections return HTTP 200: `jobs.job_sources`, operational-column projection, `jobs.job_notices`, payload/signature projection, `jobs.jobs_live_version`, `jobs.authority_public` contact/notes projection, `jobs.source_public` watch/parser projection, `jobs.notice_public` memo projection and `jobs.search` with a unique no-match query. A negative-control request to `jobs.watch_config` returned HTTP 401.
