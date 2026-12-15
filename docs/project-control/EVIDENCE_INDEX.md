@@ -1,3 +1,12 @@
+## Session 500 — exact-head Actions configuration and Jobs API reachability evidence (15 December 2026)
+
+- Report: [Session500](session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md).
+- Code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS, 6/6; standalone read-only probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS.
+- Variables-first / Repository Secrets fallback wired into both probe workflows; masked logs show both env inputs populated; no secret values read/changed.
+- Nine anonymous Jobs routes/projections HTTP 200, negative control HTTP 401; relation checks HEAD/`limit=0`, RPC unique-no-match returned an empty array. Reachability only; no security pass.
+- F9.3-007/F9.3-010/F9.3-011 remain OPEN; no production change. M5 NOT ACCEPTED; M6 CLOSED.
+
+---
 ## Session 499 — current Data API configuration and least-privilege evidence (15 December 2026)
 
 - Report: [Session499](session-reports/SESSION-2026-12-15-499-senior-b2g93-data-api-config-and-security-reconciliation.md).
