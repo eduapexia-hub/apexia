@@ -76,14 +76,6 @@ Continue B2 / CF-M5-07 host-to-family identity and denominator reconciliation us
 
 **Session status:** owner-criteria decision recorded; R10 evidence/relay records advanced; O1–O7 evidence remains in progress; **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE**.
 
-
-## 10. Post-commit fetch-back verification
-
-The Session502 primary documentation update is commit `065f137efded7f12f4b6fd119f6547aec69f4a21`. After pushing it, I re-fetched PR #35 and PR #32 and compared the exact tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to the primary Session502 commit. GitHub reports **26 commits ahead, 0 behind, 21 changed paths**, all of which are documentation/control records (root master manual and files under `docs/`). No application source, test, workflow, fixture, package/dependency, schema or runtime path changed. This confirms the 6/6 automated candidate evidence remains bound to the same application/workflow source; no new CI run is claimed.
-
-PR #35 was fetched back as OPEN / DRAFT / UNMERGED with its original base at PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. The primary Session502 commit is the exact endpoint of this compare; subsequent relay-only metadata/doc updates, if any, must be rechecked by the next session from the live branch ref.
-
-
 ## 10. B2 / CF-M5-07 — Conflict001 official-source recheck (16 December 2026)
 
 While advancing the Session502 next action, inspected the 62-row M5 family assignment ledger, the 145-host P4 readiness register, the canonical 268-row authority records, the previous B1 university discovery report and the existing B2 Conflict001. The populations and dimensions remain distinct: 268 authority identities, 145 P4 hosts, 62 LIST-PARSEABLE assignment rows. Of the 62 assignment rows, 58 have unresolved profile IDs; 50 have `NOT_ASSESSED` source disposition; four rows have verified HTML profiles, but even these retain identity/assignment reconciliation status. P4 platform labels (25 S3WaaS, 14 custom ASP/JSP, 14 custom HTML, 7 WordPress, 2 NIC) are not the same as the implementation family labels (25 S3WaaS, 28 custom, 7 WordPress REST, 2 NIC).
@@ -98,3 +90,9 @@ Conflict001 recheck found a high-confidence identity mismatch: WBSCHE separately
 **Finding:** `msduniv.ac.in` is strongly evidenced as a Murshidabad University institutional domain, not MAKAUT. However, the formal relationship between `msduniv.ac.in` and WBSCHE's current `murshidabaduniversity.ac.in` link is not yet proven; the exact P4 route `/Results-notice.aspx` remains un-fetched. Therefore Conflict001 remains OPEN and the M5-FA-023 row is not edited. No authority JSON, family assignment, host profile or application file changed. See the updated Conflict001 evidence addendum for sources, confidence boundaries and next checks.
 
 Next: resolve the official Murshidabad domain/alias history and capture the exact P4 route; then adjudicate the M5-FA-023 authority mapping with a reversible evidence record. Continue the remaining CF-M5-07 row/alias reconciliation; do not treat this one conflict as completion of B2 or the 62-row assignment crosswalk.
+
+## 11. Post-commit fetch-back verification
+
+The Session502 primary documentation update is commit `065f137efded7f12f4b6fd119f6547aec69f4a21`. After pushing it, I re-fetched PR #35 and PR #32 and compared the exact tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to the primary Session502 commit. GitHub reports **26 commits ahead, 0 behind, 21 changed paths**, all of which are documentation/control records (root master manual and files under `docs/`). No application source, test, workflow, fixture, package/dependency, schema or runtime path changed. This confirms the 6/6 automated candidate evidence remains bound to the same application/workflow source; no new CI run is claimed.
+
+PR #35 was fetched back as OPEN / DRAFT / UNMERGED with its original base at PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. The primary Session502 commit is the exact endpoint of this compare; subsequent relay-only metadata/doc updates, if any, must be rechecked by the next session from the live branch ref.

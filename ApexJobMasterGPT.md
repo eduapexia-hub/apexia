@@ -377,3 +377,9 @@ Session report: `docs/project-control/session-reports/SESSION-2026-12-16-502-sen
 - **Canonical change restriction:** the explicit Conflict001 control remains in force. No edit to `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles or app code. Conflict001 and B2 remain OPEN. See the dated evidence addendum for official source URLs and the confidence boundary.
 - **Next action:** establish the Government/university domain relationship and capture `/Results-notice.aspx`; then prepare the reversible B2 authority mapping decision. Continue remaining family/identity conflicts and row-level crosswalk without treating this one finding as CF-M5-07 completion.
 
+
+
+## 20. Library mirror freshness note — Session 502 (16 December 2026)
+
+The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the controlling source of truth. The Library mirror listed as `/ApexJobMasterGPT.md` was inspected during Session 502 and is an older version-2 file (20,719 bytes), while the canonical repository file at the Session502 checkpoint is materially newer (about 59 KB) and contains the latest relay sections. Do not treat the Library mirror as the latest checkpoint or let it override repository records. A safe byte-preserving Library replacement was not completed in this session; do not upload a partial reconstruction over the mirror. The incoming senior should continue to follow this canonical repository-root file and, if the supported file materialization/upload path is available, synchronize the Library mirror from the exact canonical bytes and verify the resulting version.
+
