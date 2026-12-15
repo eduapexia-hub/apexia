@@ -1,3 +1,11 @@
+## New report — 15 December 2026 (Sessions 490–491)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-15-491-senior-production-catalogue-and-least-privilege-reconciliation.md](SESSION-2026-12-15-491-senior-production-catalogue-and-least-privilege-reconciliation.md) | Senior / `B2G9-3-LIVE-CATALOGUE-491` | Reconfirms live PostgreSQL 17.11 relation, SELECT, MAINTAIN, default-ACL, view/function/trigger and Security Advisor state; records precise production-baseline limitation and object-level remediation/rollback gates. No production mutation. Includes Session490 WBMSC generator regression repair and exact-head 294-test CI evidence. |
+
+---
+
 ## New report — 2026-12-12 (Session 489)
 
 | Report | Agent / task | Summary |
