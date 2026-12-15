@@ -23,6 +23,9 @@ psql_file < supabase/tests/b2g93-migration-fixture.sql
 psql_file < supabase/migrations/20261210113000_b2g9_mail_atomic_daily_cap_20261210.sql
 psql_file < supabase/migrations/20261210124000_b2g93_push_rate_limit_production_candidate_20261210.sql
 psql_file < supabase/tests/b2g93-migration-assertions.sql
+# Rehearse the exact 25-table MAINTAIN scope and future public-object defaults,
+# including a synthetic inverse, in a transaction that is rolled back.
+psql_file < supabase/tests/b2g93-least-privilege-contract.sql
 
 tmp_dir="$(mktemp -d)"
 trap 'rm -rf "$tmp_dir"' EXIT
