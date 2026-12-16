@@ -1,3 +1,13 @@
+## Session540 addendum — O2 independent raw-HTML extraction (17 December 2026)
+
+Test commit `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` adds a separate test-side standard-library HTMLParser extraction over existing pinned WordPress captures. It reads source table text for SCERTWB (8), WBTIDCL (4), Warehousing Corporation (26), and the CTC descriptive div (1), then compares expected text directly against production reader output for all 39 items. URL presence, listing URL, allowed origin and date-null semantics are also asserted. This removes the Session539 same-parser-sidecar dependency for expected text values.
+
+Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503) passed **6/6** on the exact pull_request candidate; M5 Python suite **308/308**. The change is test-only; no reader, profile, fixture, source capture, canonical assignment or workflow changed.
+
+**O2 remains PARTIAL / OPEN:** the new test is independent raw extraction from pinned HTML, not human-adjudicated classifier ground truth, live-source/currentness verification or full 62-assignment/source-family coverage. O1/O3/O5/O6 and existing blockers retain their recorded dispositions. O7 is exact-candidate automated CI PASS; manual/device/deployed/privacy remains NOT RUN / UNVERIFIED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session539 addendum — O2 source-field consistency across existing WordPress captures (17 December 2026)
 
 A new test-only regression at `dc56035406227201e4eef6f051dcff9f25e2267e` exercises four existing verified WordPress HTML profiles against pinned captures: SCERTWB (8 items), WBTIDCL (4), Warehousing Corporation (26) and Calcutta Tramways (1). For all 39 parsed items it checks source URL presence, listing URL, profile-allowed origin and title/description/date-field consistency with retained parser source fields. Publication labels remain distinct from application-window dates; invalid/reversed labels are retained raw and are not promoted to valid date values.
