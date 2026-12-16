@@ -310,3 +310,10 @@ F9.3-011 now has exact read-only object-level evidence for 104 non-owner MAINTAI
 - The exact workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc` inventoried 795 public resources (44,058,197 raw bytes, 6,724,728 synthetic gzip estimate); 794 NOT_ADMITTED, one oversized blueprint EXCLUDED, zero admitted. This is not actual HTTP transfer or device storage measurement.
 - Inventory digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`. The inventory is unsigned and review-only; it does not resolve origin trust/authenticity. Worker remains network-only.
 - B2G-8.3 remains IN PROGRESS / NOT SEALED pending trust-root, exact resource admission/freshness/schema, staged atomicity, device/browser and owner acceptance gates. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md` and Session509 report.
+
+
+## Session 513 continuation — B2G-8.3 source lineage evidence
+
+The unsigned, review-only source/output lineage manifest is implemented at scripts/b2g83/lineage-manifest.mjs and integrated in CI. Exact tested PR #37 head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf passed [Actions run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787), 6/6. B2G-8.3 tests 31/31; M5 Python 294/294; CSV projection check 5/5. The manifest binds 30 artifacts from 6 snapshots / 4 workstreams; digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. It is unsigned, not a trust root and does not authorize cache use.
+
+No common source DB snapshot ID or atomic generation is proven. Owner disposition of the 27 UNTRACED public posts remains needed; legacy search-index lifecycle remains unknown. The independent trust, exact HTTP/device budget, staged rollback/quota/concurrency and deployed browser/Android gates remain open. M5 remains NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED / NOT ELIGIBLE.

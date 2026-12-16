@@ -381,3 +381,14 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Legacy public/data/jobs/search-index.json has 658 entries; active search.json has 662 and is what current client consumes. Keep legacy file review-required pending lifecycle ownership.
 - Run #377 6/6; inventory and policy 795 resources; zero cache admission. Independently anchored trust, actual HTTP/device budgets, atomic staging/recovery/rollback/quota and browser/Android lifecycle remain open.
 - PR #37 remains OPEN/DRAFT/UNMERGED on its existing stack. No cache activation, production deploy, signing key, secret, data mutation or M6 start. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## 32. Senior Session 513 — unsigned lineage manifest and exact-head validation (16 December 2026)
+
+- PR #37 current code head tested: 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf. Integrated [Actions run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787) SUCCESS 6/6.
+- Added scripts/b2g83/lineage-manifest.mjs, tests/b2g83/lineage-manifest.test.mjs, package command lineage:b2g83 and CI generation step. Combined B2G-8.3 tests 31/31; M5 Python 294/294; five CSV projections byte-identical.
+- Manifest digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10; 30 artifacts, 6 source snapshots, 4 producer workstreams, 1 legacy unmapped search-index artifact and 1 owner-disposition observation. It is unsigned, NOT a trust root, not consumed by the service worker and authorizes zero cache use.
+- Continue from docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION513_2026-12-16.md and report docs/project-control/session-reports/SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md.
+- Owner blocker unchanged: 27 UNTRACED public posts were restored by an R9 AGENT DECISION contrary to historic RL1; cited AD-FX17-2 is absent from repository/history. Do not infer owner permission or alter data. Obtain explicit disposition before any offline review of these records/composites.
+- Other open B2G-8.3 gates: independently anchored trust, exact HTTP evidence, actual transfer/device-storage budgets, atomic staging/commit/recovery/quota/rollback/concurrency, deployed browser/Android lifecycle, owner acceptance.
+- PR #37 remains OPEN/DRAFT/UNMERGED; preserve its existing base and stack. No production deployment, cache activation, signing key, secret, data mutation or M6 start. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.

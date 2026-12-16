@@ -4133,3 +4133,13 @@ B2G-8.3 remains IN PROGRESS / NOT SEALED: trust-root/key custody, semantic resou
 - Owner blocker: historical F1/RL1 says 27 UNTRACED posts internal-only; M4 R9 restored them publicly under an AGENT DECISION and says cited AD-FX17-2 is absent from repository/history. Current relations metadata confirms 348 are public. No source data changed; explicit owner disposition needed before offline review of these records/composites.
 - Legacy search-index file (658) differs from active search.json (662); current client consumes the latter. Legacy lifecycle unresolved, retained as review-required.
 - Next: deterministic unsigned/read-only lineage manifest, never a trust root and never worker-consumed. Independently anchored trust, real HTTP/device budget, atomic recovery/rollback/quota, browser/Android lifecycle remain open. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED.
+
+
+## Session 513 — B2G-8.3 lineage manifest exact-head checkpoint (16 December 2026)
+
+- PR #37 tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf; run #381 SUCCESS 6/6: https://github.com/eduapexia-hub/apexia/actions/runs/49769810787.
+- M5 Python 294/294; B2G-8.3 worker+policy+lineage suite 31/31; CSV projection parity 5/5 byte-identical.
+- Unsigned lineage manifest digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10; 30 artifacts / 6 source snapshots / 4 workstreams / 1 unmapped legacy search-index / 1 owner-disposition issue. It is review-only, not a trust root, not worker-consumed and authorizes zero cache use.
+- Inventory/policy: 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED; 0 admitted. Policy dispositions: 58 REVIEW_REQUIRED, 4 NETWORK_ONLY, 726 NETWORK_ONLY_ROUTE_RESPONSE, 6 CONTROL_ONLY, 1 EXCLUDED.
+- Owner blocker: RL1/R9 disagreement over 27 UNTRACED posts; approval evidence cited by R9 is absent from repository/history. No data changed; owner decision is required before offline review of those rows or composites.
+- Source DB snapshot/common atomic generation ID, independent trust root, HTTP/device measurements, staging/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.

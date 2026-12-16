@@ -3301,3 +3301,13 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 4. **Remaining B2G-8.3 trust/runtime gates.** Separately anchored release authenticity, actual HTTP transfer and device storage, atomic staging/commit/rollback/quota/concurrency, and deployed browser/Android lifecycle evidence remain open.
 
 CI run #377: 6/6 jobs; M5 Python 294/294; B2G-8.3 27/27; CSV parity 5/5. Inventory 795, cache admission zero. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session 513 — B2G-8.3 lineage/trust and owner gates
+
+- The read-only lineage generator now binds exact Git blob SHA-1 and SHA-256, byte length and JSON shape for 30 current repo artifacts across six source snapshots and four workstreams. Run #381 passed 6/6; B2G-8.3 suite 31/31; M5 Python 294/294; CSV projection parity 5/5.
+- Manifest digest: abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. It is unsigned, not a trust root, not consumed by the service worker; zero cache admission.
+- **Owner decision:** RL1 historically classed 27 untraced posts internal-only; R9 later restored them under an AGENT DECISION whose cited AD-FX17-2 approval record is absent from repository/history. Current dataset publishes all 348. Preserve current data, but these rows and composite outputs stay blocked from offline review until owner decides.
+- **Legacy search index:** 658-entry public/data/jobs/search-index.json has no active consumer identified in inspected client path and no identified current producer. Lifecycle/ownership requires maintainer/owner disposition; do not remove by inference.
+- **Trust/runtime:** independently anchored verifier and residual-risk decision; source DB snapshot identity; actual HTTP origin/status/MIME/cache-control/Vary/Set-Cookie/redirect captures; actual compressed transfer/device storage; staged atomic commit/recovery/quota/rollback/concurrency; browser/Android lifecycle validation; independent review and owner acceptance remain open.
+- B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
