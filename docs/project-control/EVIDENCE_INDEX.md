@@ -1,3 +1,12 @@
+## Session523 — CF-M5-07 G0 and PR-stack revalidation (16 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-16-523-senior-M5-R2-CF-M5-07-G0-and-stack-revalidation.md`.
+- Session522 intake revalidated: 15 unique proposal-local slots (13 family / 2 listing), all formal IDs/old/proposed values null; all held. Nine pinned source blobs match 9/9.
+- G0 remains OPEN; no row adjudication or formal crosswalk. PR #36 is 25 commits behind current PR #35 and diverged 8 ahead / 25 behind; no stack operation. PR #36 and #37 exact-head Actions runs passed; they do not confer M5 acceptance.
+- PR #35 remains documentation/control-only relative to tested application/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; no new CI. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session522 — owner-approved CF-M5-07 sidecar method and intake shell (16 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md`.

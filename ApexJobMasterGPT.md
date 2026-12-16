@@ -545,3 +545,12 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - No canonical/source/assignment/reader/app/test/fixture/workflow/DB/schema/migration/production/secret/deployment/billing change. No CI or tests dispatched; existing Actions evidence remains bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
 - R2 / B2 / CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Next action: recover the exact original 13 family and two listing issue IDs with provenance, or obtain a separately recorded exact owner-approved formal row list. Populate only the sidecar after that gate; never infer IDs from the 19 parser/family or seven public-label comparison sets.
+
+
+## Session523 continuation checkpoint — 16 December 2026
+
+- PR #35 is OPEN / DRAFT / UNMERGED at `c6977dcefc1689912d331c935ee6599a1c6f9ca6`, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. The Library manual mirror was found at v3.0; this repository manual v3.6 remains canonical.
+- Session523 independently revalidated the Session522 intake structure (15 unique proposal-local slots; 13 family / 2 listing; no formal IDs or proposed values) and all nine pinned source blob hashes (9/9). G0 remains OPEN; no row adjudication or formal crosswalk is created.
+- PR #36 remains OPEN / DRAFT / UNMERGED but its recorded base is 25 commits behind current PR #35; its own head diverges at 8 unique commits ahead / 25 behind. Its Actions run 49771917375 passed. PR #37 remains a sibling on PR #32, 24 commits ahead / 0 behind; Actions run 49773939068 passed. No PR stack operation was performed.
+- PR #35 remains documentation/control-only relative to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` (66 commits ahead / 0 behind); no fresh CI is claimed.
+- Next action: recover the source-bearing exact 13 family + two listing formal IDs, or obtain a separate owner decision enumerating the exact 15-row replacement scope. Do not infer IDs from the separate 19-row, seven-row or candidate-listing sets. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

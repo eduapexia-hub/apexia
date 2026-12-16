@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 523)
+
+| [Session 523 — CF-M5-07 G0 and PR-stack revalidation](SESSION-2026-12-16-523-senior-M5-R2-CF-M5-07-G0-and-stack-revalidation.md) | Senior / `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523` | Revalidates the 15-slot intake and 9/9 source hashes. G0 remains open with formal 13 + 2 IDs unresolved. Records PR #36's 25-behind / 8-ahead divergence without rebase; PR36/37 CI successes remain non-acceptance evidence. |
+
+---
+
 ## New report — 16 December 2026 (Session 522)
 
 | [Session 522 — CF-M5-07 method approval and intake-shell preparation](SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md) | Senior / `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522` | Records owner approval of the reversible Session521 method and creates a 15-slot non-adjudicative intake shell. Nine source hashes match; formal issue IDs remain unresolved; no row values or canonical changes. |

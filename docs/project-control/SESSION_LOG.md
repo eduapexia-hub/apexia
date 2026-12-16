@@ -1,3 +1,18 @@
+# Senior Session 523 — M5 R2 / CF-M5-07 G0 and PR-stack revalidation
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523`
+
+- Verified live PR #35 at `c6977dcefc1689912d331c935ee6599a1c6f9ca6` on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32, #35, #36 and #37 remain OPEN / DRAFT / UNMERGED.
+- Revalidated the Session522 JSON intake shell: 15 unique proposal-local placeholders; 13 family + 2 listing; all formal IDs, old values and proposed values null; all held. Re-fetched nine manifest source paths from the live PR #35 tree; all nine blob SHAs match.
+- G0 remains OPEN. Exact 13 family and two formal listing IDs were not recovered. M5-FA-002/-013 remain listing candidates only; Session517's 19 parser/family rows, Session518's seven public-label rows and M5-FA-023 / Conflict001 remain separate. No ID inference or row adjudication.
+- PR #35 is 66 commits ahead / zero behind tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; changed paths are control/documentation only. No new tests or CI dispatched.
+- PR #36 base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is 25 commits behind current PR #35; PR #36 head diverges at 8 ahead / 25 behind. Actions 49771917375 SUCCESS. PR #37 is 24 ahead / 0 behind PR #32; Actions 49773939068 SUCCESS. No rebase, retarget, merge or other PR operation.
+- Library manual mirror is v3.0; repository manual v3.6 is canonical. No Library mutation.
+- No canonical/app/test/fixture/workflow/DB/schema/migration/production/secret/deployment/billing/source-acquisition change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session523 report.
+- **Next:** recover the source-bearing formal 13 + 2 issue list or obtain a separate owner decision enumerating an exact formal 15-row replacement scope. Then proceed through separate G2/G3 gates; no canonical application before G6 authorisation.
+
+---
+
 # Senior Session 521 — M5 R2 / CF-M5-07 reversible replacement-crosswalk plan
 
 **Date:** 16 December 2026 · **Work ID:** M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521
