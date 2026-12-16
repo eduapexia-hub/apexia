@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 522)
+
+| [Session 522 — CF-M5-07 method approval and intake-shell preparation](SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md) | Senior / `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522` | Records owner approval of the reversible Session521 method and creates a 15-slot non-adjudicative intake shell. Nine source hashes match; formal issue IDs remain unresolved; no row values or canonical changes. |
+
+---
+
 ## New report — 16 December 2026 (Session 521)
 
 | [Session 521 — M5 R2 / CF-M5-07 reversible replacement-crosswalk plan](SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md) | Senior / M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521 | Prepares a separately labelled reversible method for the 13 family / two listing disputes. Exact 13 family issue IDs remain unidentified; M5-FA-002 and -013 are candidate listing truncations only. Plan is DRAFT / OWNER REVIEW REQUIRED; no adjudication or canonical/production change. |

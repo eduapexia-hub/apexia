@@ -96,3 +96,12 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - The 13 formal family dispute IDs remain unidentified in accessible source evidence; do not infer them from Session517's separate 19-row historical-parser/current-family comparison.
 - M5-FA-002 and M5-FA-013 remain observed listing URL truncation candidates only. Full original strings survive in the pinned P4 readiness source; effective listing URLs remain blank and formal issue identity is unconfirmed.
 - Session518's seven public-label comparisons and M5-FA-023 / Conflict001 remain separate. No source, assignment, reader, canonical, production or PR relationship changed. CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+### Session522 addendum — CF-M5-07 method adoption and intake shell (16 December 2026)
+
+- The owner approved adoption of Session521's reversible replacement-crosswalk method for separately labelled sidecar preparation. Decision: `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522`.
+- Session522 created only a JSON intake shell with 15 proposal-local placeholder slots (FAM-01…FAM-13; LIST-01…LIST-02). The placeholders are not formal dispute IDs or M5 assignment IDs; formal issue IDs remain unidentified.
+- The nine pinned Session521 source blobs were re-fetched and matched 9/9. This freezes provenance references only; it does not prove issue identity or row adjudication.
+- G0 remains OPEN until exact formal IDs are recovered or a separate owner-approved formal row list is recorded. M5-FA-002 and M5-FA-013 remain candidate listing references only; effective routes remain blank. Session517's 19 parser/family rows, Session518's seven public-label rows and M5-FA-023 / Conflict001 remain separate.
+- No row-level proposed value, source acquisition, reader/profile/assignment/canonical change, production change, test/CI or PR relationship change. CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

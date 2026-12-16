@@ -1,3 +1,13 @@
+## Session522 — owner-approved CF-M5-07 sidecar method and intake shell (16 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md`.
+- Owner decision: `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522` in `DECISIONS.md`; authorises adoption of the Session521 method and non-adjudicative intake preparation only.
+- Intake shell: `evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_INTAKE_SHELL_SESSION522.json`; 15 unique proposal-local placeholders, 13 family + 2 listing. Formal dispute IDs, old values and proposed values remain null.
+- Source manifest: all nine pinned Session521 input blobs re-fetched and exact SHA matched 9/9. The manifest does not supply missing original row IDs.
+- G0 remains OPEN; no row adjudication, canonical mapping, source acquisition, production change, tests or CI. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session521 — CF-M5-07 reversible replacement-crosswalk plan (16 December 2026)
 
 - Report: session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md.
