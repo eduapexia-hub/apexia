@@ -1,3 +1,15 @@
+## Senior Session530 — M5 O3 / CF-M5-12 existing-capture holdout review (17 December 2026)
+
+- Work ID: `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530`; start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; PR #35 OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Reviewed the current 139-row classifier fixture, classifier/test source and registered dispositions for committed capture candidates; no independent holdout is supported by the unused corpus.
+- The WBMSC call-letter/admit-card examples were added and used during rule development; they are not held-out validation. The 139/139 test is fixed-sample regression, not representative accuracy, inter-rater evidence or per-class metrics.
+- O3 / CF-M5-12 remains PARTIAL / OPEN; no app/test/fixture/workflow edits or CI dispatch.
+- CF-M5-07 G0 remains OPEN; 13+2 formal dispute IDs not recovered; no placeholders promoted or rows adjudicated. All other gates and M5/M6 status retained.
+- No production/canonical/secret/deployment/billing/PR lifecycle changes.
+- Report: [Session530](session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md).
+
+---
+
 # Senior Session 528 — WBMSC offline reader proposal
 
 **Date:** 17 December 2026 · **Work ID:** `M5-R7-WBMSC-OFFLINE-READER-528`

@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.10 · **Issued:** 17 December 2026  
+**Version:** 3.11 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -608,3 +608,17 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Next: continue the CF-M5-07 reversible sidecar proposal under the Session527 delegation, with per-row provenance and uncertainty; no adjudication or canonical application until exact gates are met. If blocked, take the next independent open M5 blocker from current acceptance/control registers.
 - R7 / CF-M5-12 PARTIAL/OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.
+
+
+### Session530 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530`. Read the Session530 report, current-state entry and acceptance/blocker entries before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; session start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any further write. Do not merge, close, rebase, retarget, force-push, ready-for-review or alter the PR stack.
+- The current captured-title fixture has 139 rows across seven hosts; the current fixed-sample classifier test checks those labels. Nine WBMSC admit-card/call-letter examples were incorporated during subsequent rule work, so they are not an independent holdout. Do not call the 139-row fixture a representative accuracy estimate or an independent test set.
+- The bounded offline inventory of 114 committed route-HTML capture files and registered candidate source dispositions found no defensible unused independent holdout. O3 / R7 / CF-M5-12 remains PARTIAL / OPEN. No classifier, fixture, test, workflow or source file changed; no CI run was dispatched.
+- CF-M5-07 G0 remains OPEN. Session527 delegation is evidence-reconstruction/proposal authority only; exact formal 13+2 identities remain missing. Do not invent IDs, values or adjudications, promote Session522 placeholders, or merge the 19/7 comparison sets and M5-FA-002/-013/-023 candidates into the formal scope. No repeat of completed archive/issue sweeps.
+- Session529's exact-code integrated Actions 49879783744 attempt 2 remains SUCCESS 6/6 at code SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; this docs-only continuation adds no new test result.
+- F9.3-007/011 remain OPEN; F9.3-010 remains a HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 remains OPEN / NOT SEALED; O6 remains OPEN / NOT IMPLEMENTED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Preserve D-B2G-037 sole-owner-review policy.
+- No production/database/schema/migration/credential/deployment/billing/canonical-data/PR lifecycle change. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md`.
+

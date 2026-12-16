@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session530 (17 December 2026)
+
+The Session530 offline scope review found no defensible independent classifier holdout in the already committed capture corpus. The current classifier fixture has 139 rows, including nine WBMSC admit-card/call-letter examples already used during rule work; its test is fixed-sample regression, not representative accuracy. O3 / CF-M5-12 remains PARTIAL / OPEN. CF-M5-07 G0 remains OPEN; no formal 13+2 identities or row adjudications were invented. PR #35 remains OPEN / DRAFT / UNMERGED; **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session530 report](session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md).
+
+---
+
 ## Current project checkpoint — Senior Session 527 (17 December 2026)
 
 Owner delegated responsibility for evidence-led CF-M5-07 reconstruction/proposal preparation to the senior developer because the original register and exact 13+2 list are not in the owner's possession. This is not recovery of the historical register or approval of an exact 15-row list. G0 remains OPEN; no identities or adjudications are invented. Session526 archive findings and Session522 source pins are reused. Next independent task: prepare the offline WBMSC parser/test proposal from the pinned capture only. PR #35 remains OPEN / DRAFT / UNMERGED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session527 report](session-reports/SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md).

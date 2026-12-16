@@ -1,3 +1,11 @@
+## New report — 17 December 2026 (Session 530)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 530 — M5 O3 existing-capture holdout scope review](SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md) | Senior / `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530` | Reviews the current 139-row classifier corpus and 114 committed route-HTML captures. Finds no defensible independent holdout; WBMSC admit-card rows are already used in rule work. O3 / CF-M5-12 stays PARTIAL / OPEN; no code or CI change. |
+
+---
+
 ## New report — 17 December 2026 (Session 529)
 
 | [Session 529 — exact-head integrated CI rerun and handoff](SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md) | Senior / `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529` | Closes the previously cancelled web-regression job by rerunning it successfully; all six integrated jobs pass on exact code SHA b1e1123. Records the new continuation point and remaining M5 gates. |

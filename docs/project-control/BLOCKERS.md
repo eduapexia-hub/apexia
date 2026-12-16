@@ -1,3 +1,12 @@
+## Session530 — O3 holdout evidence disposition (17 December 2026)
+
+- Current 139-row classifier fixture is a fixed regression corpus, not an independent accuracy holdout. Nine WBMSC admit-card/call-letter examples were used in subsequent classifier rule work; do not label them as held out.
+- Review of 114 committed route-HTML captures and registered source dispositions found no defensible new independent holdout. Remaining candidates are duplicate/repeat snapshots, blocked routes, historical-only archives, non-recruitment content, or insufficiently small samples.
+- O3 / CF-M5-12 remains PARTIAL / OPEN. To advance, a future session needs separately authorised source evidence and an independently adjudicated, provenance-pinned holdout, frozen before tuning.
+- CF-M5-07 G0, F9.3-007/011, F9.3-010, B2G-8.3, O6 and B2-F G-11 retain their recorded open/blocked/deferred states. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session525 — additional CF-M5-07 recovery-source lead (16 December 2026)
 
 - Supabase read-only schema and Storage filename checks did not identify a formal crosswalk/adjudication source.

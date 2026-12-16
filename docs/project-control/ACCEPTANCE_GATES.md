@@ -1,3 +1,13 @@
+## Session530 — O3 evidence scope updated (17 December 2026)
+
+- **O3 remains PARTIAL / OPEN.** The current fixture contains 139 captured titles across seven hosts, with nine WBMSC admit-card/call-letter examples. These examples were included during subsequent rule development and do not form an independent holdout.
+- The 139-row automated match is frozen-sample regression agreement only. Representative accuracy, independent holdout, broader adjudicated positive classes, per-class precision/recall and inter-rater evidence remain OPEN.
+- A bounded review of 114 existing route-HTML capture files and recorded candidate dispositions found no defensible unused holdout. No new source acquisition or rule/test change is authorised or claimed.
+- No other O1–O7 status is promoted. O1/O2 remain PARTIAL; O4 remains a bounded source-state meta-check; O5 remains PARTIAL/blocked on production persistence; O6 remains OPEN/NOT IMPLEMENTED; O7 is exact-candidate automated CI evidence only.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session 502 — adopted O1–O7 criteria and current evidence truth (16 December 2026)
 
 - D-M5-R10-OWNER-CRITERIA-502 records the owner's decision to CONFIRM O1–O7 exactly as written, without amendments. CF-M5-13's owner-decision dependency is CLOSED; O1–O7 are now owner-approved exit criteria, not passed criteria.

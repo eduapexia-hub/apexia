@@ -1,3 +1,14 @@
+## Session530 — M5 O3 / CF-M5-12 existing-capture scope review (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md`.
+- Current 139-row captured-title fixture blob SHA: `a400a12a1470f942ce10c6d523678757e1caad0e`; current test blob SHA: `e8de1949ad7df979a74de647f8d7332bec300cb6`; classifier contract blob SHA: `64e9695fc91efbb36269e90930e556b5fb38a000`.
+- Fixture host totals: bankura.gov.in 4; warehousingwb.com 26; wbtidcl.com 4; scertwb.org 8; wbcsc.org.in 15; shg.wbscl.in 14; wbmsc.gov.in 68. Current fixed labels: Application 54, Cancellation 3, Corrigendum 4, Panel 2, Admit card 9, Result 28, Unclassified 39.
+- WBMSC's nine call-letter/admit-card examples were incorporated during subsequent rule development; not an independent holdout. The 139-row test is regression evidence only.
+- 114 route-HTML capture files inventoried; no defensible independent holdout found among recorded candidate dispositions.
+- O3 / CF-M5-12 stays PARTIAL / OPEN. No source acquisition or test/CI run.
+
+---
+
 ## Session528 — WBMSC offline reader proposal (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.

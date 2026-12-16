@@ -1,3 +1,16 @@
+## Session530 — M5 O3 / CF-M5-12 holdout scope review (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; session start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Current classifier fixture has 139 source-bound titles across seven captured hosts. The current test verifies fixed-sample regression agreement; it does not prove independent accuracy. Nine WBMSC admit-card/call-letter rows were included in later rule work and are not an independent holdout.
+- A bounded inventory of 114 committed route-HTML captures plus recorded candidate source dispositions found no defensible unused holdout: remaining material is duplicate/repeat captures, historical-only, blocked, out of recruitment scope, or too small for representative validation.
+- O3 / R7 / CF-M5-12 remains PARTIAL / OPEN. No classifier, fixture, test or workflow changes; no CI run.
+- CF-M5-07 G0 remains OPEN under Session527 delegation; no historical identities, old/proposed values or adjudications invented. Session522's placeholders remain non-adjudicative.
+- Session529 Actions 49879783744 attempt 2 remains exact-code evidence: SUCCESS 6/6 at `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; this session is documentation-only, not a fresh test.
+- F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; O6 OPEN/NOT IMPLEMENTED; B2-F G-11 DEFERRED/OPEN/NOT SEALED.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session530 report](session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md).
+
+---
+
 ## Session529 — exact-head integrated CI rerun closed; continuation handoff (17 December 2026)
 
 - PR #35 is **OPEN / DRAFT / UNMERGED**. Branch: `senior/m5-r10-current-head-reconciliation-2026-12-15`. Session529 starting HEAD: `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`. Base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. No merge, close, retarget, rebase, force-push or stack operation.
