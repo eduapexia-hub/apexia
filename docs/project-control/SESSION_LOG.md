@@ -125,3 +125,23 @@
 - Reused only exact inherited M5 job evidence: Actions run 49541201476, M5 Python job 152530557715 SUCCESS, 294 tests / 0 failures at SHA 640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f. The full integrated workflow was FAILED because its separate read-only anonymous Data API job failed. No Session507 CI dispatch.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`. Next: pure offline parser/test proposal with strict no-terminal-evidence => no Stage1 rule; don't retry sources or fetch attachments without exact approval.
 - Acceptance truth: M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; R7/CF-M5-12 and B2/CF-M5-07 remain OPEN/PARTIAL as recorded.
+
+
+## Session 516 — M5 R2 / R10 authority and reader-family structural reconciliation (16 December 2026)
+
+- Work ID `M5-R2-R10-AUTHORITY-FAMILY-STRUCTURAL-JOIN-516`; report: `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
+- Existing-evidence structural join: historic 214/current 268 authority catalogues (214/214 historical slugs; 54 current-only; zero host/name/role differences over the common set), P4 145 / assignment 62 / current host-name-slug joins 62/62, P4-to-implementation taxonomy map 62/62.
+- Nineteen historical-parser/current-family differences and seven public-label differences were separately inventoried. No canonical labels, authority identity, host, role or family changed. M5 remained NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 517 — M5 R2 / R10 historical parser-family row reconciliation (16 December 2026)
+
+- Work ID `M5-R2-R10-FAMILY-DIFF-ROW-RECON-517`; final report: `docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md`.
+- All 19 historical parser/current implementation-family differences were individually classified: four verified HTML fallback profiles, three captured but not admitted as verified profiles/exclusions, one robots-blocked/no route body, and eleven P4-only NOT_ASSESSED. P4-to-implementation mapping remains 62/62.
+- Historical `parser`, P4 `family_p4` and current implementation `family` remain distinct taxonomies. No family/identity adjudication or canonical change; seven public-label differences were left for the next bounded task. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 518 — M5 R2 / R10 historical-current public-label semantic reconciliation (16 December 2026)
+
+- Work ID `M5-R2-R10-PUBLIC-LABEL-SEMANTIC-RECON-518`; starting HEAD `167206b16831c0dcad6f694c9f0a8beb6d7777db`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED on PR #32 base.
+- Classified all seven differences: historical `publicLabel` was generated from lifecycle status; the current schema separates `public_label` (corpus designation) from `status`. Six `legacy` and one `merger-pending` states are preserved. Row-by-row findings and source-quality limits are in the Session518 report.
+- `wbbeprimary-org` remains an evidence hold because existing Session129 evidence does not confirm the host as official. No canonical data, app, fixtures, tests, workflow, database or production changes; no tests/CI run.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next: continue remaining R2/B2/CF-M5-07 identity/alias/route issues; no canonical label change or new acquisition without a dated, reversible and approved basis.

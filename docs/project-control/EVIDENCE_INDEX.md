@@ -3387,3 +3387,22 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Existing M5 Python job 152530557715 from Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed separately on read-only anonymous Data API. No new CI run. M5 test code/fixtures were not modified in descendants checked.
 - WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`; profile null / NOT_ASSESSED, pagination terminality unproven, no attachments fetched, zero Stage 1 cards. Family identity remains reconstructed under CF-M5-07. No register/overlay/canonical/app/production changes.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+
+
+## Session 516 — authority / host / family structural source meta-check
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
+- Historical authority snapshot blob `91f5f60ccd178c09152a90f330538e9d2006ce29`; current authority snapshot blob `49b08381ec2af26409c3714860d9a094c4295b2d`. Structural joins: 214/214 historic slugs, 54 current-only; P4/assignment/current-catalogue joins 62/62; seven public-label differences and 19 family differences retained.
+
+## Session 517 — legacy parser / current reader-family evidence classification
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md`.
+- All 19 historical parser/current implementation-family differences were classified against existing source captures and dispositions: four verified HTML profiles, three captured exclusions/review-pending, one robots-blocked, eleven P4-only NOT_ASSESSED. No canonical changes or new source capture.
+
+## Session 518 — historical/current public-label semantic reconciliation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md`.
+- Historical authority snapshot blob: `91f5f60ccd178c09152a90f330538e9d2006ce29`; current `public/data/jobs/authorities.json` blob: `49b08381ec2af26409c3714860d9a094c4295b2d`.
+- Historical generator `gen_authorities.py` blob: `6319ee01cbdcc5083c66a5f644957b1299aaa662`; historical `PUBLIC_LABEL` is derived from `status`. Current profile helper blob `e3a2cfc2a36b13b5be8720414c80522b72fedca7` renders `public_label` as “Corpus designation” and lifecycle `status` separately; current authority profile contract blob `5b5b8dafcfa4702031423c39ad9d6f82a13a5c05` prohibits treating a URL alone as proof of current domain ownership/activity.
+- Existing row evidence: WBBPE domain/portal audit Session129 blob `f44c880b9a751d2e9ae833cfa9cfc5ba459fe01e`; PSC primary-source recheck Session92 blob `a9f2be9ae996fb6dbfe9825a59e251bc8d585a8d`; WBSSC identity/cycle reconciliation Session402 blob `7d398ceb86abd92e6c38e22589b309b695885155`. These references are existing repository evidence; no source was newly fetched.
+- Seven field differences classified; six legacy and one merger-pending states remain represented. `wbbeprimary-org` remains an explicit unsupported-Official evidence hold. No canonical change or test/CI claim.

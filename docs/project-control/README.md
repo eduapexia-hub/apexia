@@ -1,3 +1,15 @@
+## Current project checkpoint — Senior Session 518 (16 December 2026)
+
+Session518 reconciled the seven historical/current authority public-label field differences using repository evidence only. The historical generator derived `publicLabel` from lifecycle status; the current catalogue separates `public_label` (corpus designation) from `status`. The six legacy and one merger-pending states remain preserved. One evidence hold remains: `wbbeprimary-org` is not authenticated as an official WBBPE domain under the existing Session129 audit. No canonical label/status, authority, host, role, reader, app, production or generated-output change; no tests or CI run. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session518 report](session-reports/SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md).
+
+---
+
+## Session 517 — M5 R2 / R10 historical parser-family reconciliation (16 December 2026)
+
+Session517 classified all 19 historical parser/current implementation-family differences: four verified HTML fallback profiles, three captured non-profile/exclusion/review-pending rows, one robots-blocked/no-route-body row and eleven P4-only NOT_ASSESSED rows. The parser, P4 family_p4 and current implementation family remain distinct fields; P4-to-implementation mapping remains 62/62. No canonical family/identity decision or source acquisition. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session517 report](session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md).
+
+---
+
 ## Session516 — M5 R2 / R10 authority and reader-family structural reconciliation (16 December 2026)
 
 Performed an offline source meta-check across the historical 214-authority snapshot, current 268-row catalogue, 145-row P4 readiness table and 62-row M5 assignment overlay. All 214 historical slugs remain in the current catalogue; seven public-label differences and 19 legacy-parser/current-family differences are preserved. The 62 assignments structurally match the 62 P4 parseable hosts and current catalogue records. Existing evidence splits the 19 legacy-family differences into four verified HTML profiles, three captured-but-not-admitted routes, one robots-blocked route and eleven P4-only unassessed rows. No data or application changes; R2/B2 remain open, M5 not accepted and M6 closed. See [Session516 report](session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md).

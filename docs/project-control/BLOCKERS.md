@@ -3333,3 +3333,8 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Disposition: RAW CAPTURE BLOCKED BY CURRENT RUNTIME DNS; route scope SOURCE REVIEWED only. This is not evidence of origin outage or permission to bypass access controls.
 - Required next: same exact raw captures from a network-enabled approved environment after policy check, plus first-party evidence of the two domains' formal relationship. No retries from this runtime, no proxy/bypass, no canonical mutation.
 - M5-FA-023, Conflict001, B2 and CF-M5-07 remain OPEN. See Session506 report.
+
+
+## Session518 addendum — CF-M5-07 public-label field reconciliation (16 December 2026)
+
+The seven historic/current public-label field differences are classified in the Session518 report and R10 matrix revision 1.1. The historic generator derived `publicLabel` from lifecycle status; current `public_label` is a separate corpus designation while `status` preserves lifecycle. Six legacy and one merger-pending states remain intact. This is not a canonical-data correction and does not close CF-M5-07. The `wbbeprimary-org` Official designation remains unsupported under the existing WBBPE Session129 first-party evidence review and is held for a dated reversible owner adjudication. The remaining family/listing and M5-FA-023 identity issues keep CF-M5-07 / R-002 OPEN.

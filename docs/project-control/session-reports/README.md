@@ -2488,3 +2488,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md](SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md) | Sole Senior — M5 WBMSC source capture / classifier-fixture parity | Offline structural review of the saved 68-row WBMSC listing: 68/68 exact parity with classifier fixture across serial/title/recruitment reference/date/PDF href; 67 distinct href targets, duplicate retained for rows 37/63; date-range note corrected to 30-Jul-2014 through 13-Mar-2026. Pagination terminality remains unproven, PDF attachments remain unfetched, profile NOT_ASSESSED and zero Stage 1 cards. Existing M5 Python job 294/294 passed at SHA 640263b; integrated workflow overall failed on separate anonymous Data API job. No new CI or source/canonical changes. |
+
+
+## New report — 2026-12-16 (Session 518)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md](SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md) | Sole Senior — M5 R2/R10 historical/current authority public-label semantic reconciliation | Classifies all seven historical/current public-label field differences. The historical label was status-derived; the current model separates corpus designation from lifecycle status. Six legacy and one merger-pending states are preserved. The wbbeprimary.org “Official” designation remains unsupported by the existing WBBPE first-party evidence review and is held. No canonical changes, source acquisition, tests or CI. M5 remains unaccepted. |

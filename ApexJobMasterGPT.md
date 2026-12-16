@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.2 · **Issued:** 16 December 2026  
+**Version:** 3.3 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -484,3 +484,16 @@ O1–O7 remain owner-approved exit tests, not passed. R2/B2/CF-M5-07 remain OPEN
 - **Next action:** compare the seven public-label differences using existing repository evidence only; do not edit canonical labels or authority data absent a dated, reversible, evidence-backed adjudication.
 
 The Library copy remains the older mirror; this session updates only the canonical repository manual. Incoming seniors must follow this Section 16 checkpoint and the current control centre.
+
+
+## 17. Latest continuation checkpoint — Senior Session518 (16 December 2026)
+
+- Work ID: `M5-R2-R10-PUBLIC-LABEL-SEMANTIC-RECON-518`. Read the Session518 report and current control centre before continuing. PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; its base remains PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session518 started at branch HEAD `167206b16831c0dcad6f694c9f0a8beb6d7777db`. Re-fetch the live branch and PR before any further write.
+- Session518 classified seven historical/current authority public-label field differences. The historical `gen_authorities.py` generated `publicLabel` from status (legacy → “Retired domain”; merger-pending → “Successor named in notice”). The current profile contract uses `public_label` as a separate “Corpus designation” and `status` as lifecycle state. Current catalogue distribution is 268 Official designations, with 6 legacy and 1 merger-pending statuses among the seven affected rows. Do not overwrite one field using the other without a dated, reversible, evidence-backed decision.
+- The affected slugs are `wbpsc-gov-in`, `wbbeprimary-org`, `wbbpe-org`, `wbbprimaryeducation-org`, `old-westbengalssc-com`, `wbmsc-com` and `hmcgov-in`. The current status values are preserved. `wbbeprimary-org` remains an evidence hold: existing Session129 does not confirm it as an official WBBPE host. Do not call it an official retired domain, assert fraud, delete it or change its canonical designation without an explicit owner decision.
+- PSC and the two named WBBPE predecessor domains have first-party migration evidence; the old WB Central School Service Commission host has only bounded cycle-specific official-notice evidence; Howrah old-host and Madrasah merger conclusions retain corpus-quality qualifications. No source fetch, canonical data/status/label change, authority/host/role/reader change or generated profile change occurred.
+- Session517's 19 parser/family rows remain classified; P4-to-implementation mapping remains 62/62. M5-FA-023 remains unresolved. The protected 27-post decision is unchanged.
+- Existing integrated Actions 49611328100 (6/6) and standalone 49611328116 remain attached only to tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Session518 ran no tests/build/Actions. The Session518 comparison began 44 commits ahead / 0 behind / 30 docs/control paths from that candidate.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. R2/B2/CF-M5-07 remains OPEN; F9.3-010 remains a production-change HARD BLOCKER; B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- **Next:** continue remaining R2/B2/CF-M5-07 identity, alias, route and reader-family work. Keep the `wbbeprimary-org` evidence hold; no canonical label changes or new source acquisition absent an exact, dated and approved basis.
+- The Library mirror inspected at takeover was v3.0 and was not modified. This canonical repository manual v3.3 controls; incoming seniors must follow it and the current control centre.
