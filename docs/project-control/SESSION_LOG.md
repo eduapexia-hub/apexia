@@ -1,3 +1,18 @@
+# Senior Session 528 — WBMSC offline reader proposal
+
+**Date:** 17 December 2026 · **Work ID:** `M5-R7-WBMSC-OFFLINE-READER-528`
+
+- Start HEAD `b8bcae41700bda9542a7182392c201b4a4a580c3`; PR #35 OPEN / DRAFT / UNMERGED; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Reused Session507's frozen 68-row source/fixture baseline; no re-audit.
+- Added offline WBMSC reader and source-bound tests. Preserves all rows and duplicate PDF target; strict row/origin checks; displayed dates remain metadata; pagination unknown; PARTIAL; zero cards.
+- Reader source syntax compilation PASS; synthetic 68-row exercise PASS. Repository test module/full suite NOT RUN; no CI dispatch.
+- No PDF/network acquisition, canonical data, production or PR lifecycle changes.
+- R7 PARTIAL/OPEN; R2 OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
+- Next: run source-bound reader test and M5 suite on exact commit in approved test environment.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
+
+---
+
 # Senior Session 527 — owner-delegated CF-M5-07 reconstruction boundary
 
 **Date:** 17 December 2026 · **Work ID:** `M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527`

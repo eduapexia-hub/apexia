@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 528)
+
+| [Session 528 — WBMSC offline reader proposal](SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md) | Senior / `M5-R7-WBMSC-OFFLINE-READER-528` | Adds a pure offline parser and source-bound tests for the pinned 68-row WBMSC capture; pagination remains unproven and Stage 1 cards remain zero. Repository tests are not yet run. |
+
+---
+
 ## New report — 17 December 2026 (Session 527)
 
 | [Session 527 — owner-delegated CF-M5-07 reconstruction boundary](SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md) | Senior / `M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527` | Records the owner's delegation to senior-led evidence assessment; preserves the distinction between a reconstruction mandate and the still-missing historical 13+2 formal row identities. G0 remains OPEN. |

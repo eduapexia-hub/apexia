@@ -1,3 +1,14 @@
+## Session528 — WBMSC offline reader proposal (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
+- Pinned capture: `docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html`; SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`.
+- Session507's 68/68 five-field capture/fixture parity meta-check reused; no re-audit.
+- Added offline reader and source-bound tests. Actual repository tests NOT RUN; synthetic parser exercise only.
+- Duplicate href observations at rows 37/63 retained; pagination unproven; PARTIAL; zero Stage 1 cards.
+- M5-FA-051 SOURCE_CAPTURED_REVIEW_PENDING; R7 PARTIAL/OPEN; M5 NOT ACCEPTED.
+
+---
+
 ## Session527 — owner-delegated CF-M5-07 reconstruction boundary (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md`.

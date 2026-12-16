@@ -1,3 +1,17 @@
+## Session528 — WBMSC offline reader proposal (17 December 2026)
+
+- PR #35 OPEN / DRAFT / UNMERGED; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; start HEAD `b8bcae41700bda9542a7182392c201b4a4a580c3`; base PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Added pure offline WBMSC reader and source-bound tests. Reuses Session507's 68/68 five-field parity baseline; no re-audit.
+- Capture SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; preserve 68 source rows and duplicate PDF href at rows 37/63.
+- Displayed date remains metadata; pagination unproven; state PARTIAL; zero Stage 1 cards. No PDF fetch or network acquisition.
+- Reader syntax compilation PASS; synthetic 68-row exercise PASS. Actual repository tests/full M5 suite NOT RUN; no CI dispatch.
+- M5-FA-051 SOURCE_CAPTURED_REVIEW_PENDING; R7/CF-M5-12 PARTIAL/OPEN; R2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
+- No canonical assignments/overlays, production/database/schema/migration/secrets/deployment/billing or PR lifecycle changes.
+- Next: run the exact new source-bound test and M5 reader suite on the committed candidate in an approved repository test environment.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
+
+---
+
 ## Session527 — owner-delegated CF-M5-07 reconstruction boundary (17 December 2026)
 
 - PR #35 re-fetched OPEN / DRAFT / UNMERGED; branch and PR head `b176b6a9fa675162b3e17af0e628bc52ba42053d`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.

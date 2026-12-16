@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.8 · **Issued:** 17 December 2026  
+**Version:** 3.9 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -586,3 +586,12 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Session526 archive and Session522 nine source pins are reused; do not repeat exhausted searches.
 - Next bounded independent M5 task: prepare the pure offline WBMSC parser/test proposal against the pinned M5-FA-051 capture; preserve all 68 rows, duplicate target, pagination unknown and zero Stage 1 cards. No PDF fetch/source retry without separate approval.
 - PR #35 remains OPEN / DRAFT / UNMERGED on the PR #32 exact base; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+### Session 528 continuation checkpoint — 17 December 2026
+
+- Added `app/jobs/_watch/custom_wbmsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py` for the pinned M5-FA-051 capture.
+- Reuse Session507's exact 68-row / five-field source-fixture baseline; no re-audit, live fetch or PDF fetch.
+- Preserve duplicate PDF target observations (rows 37 and 63); displayed dates are not application dates; pagination remains unproven; state PARTIAL; Stage 1 cards zero.
+- Reader syntax compilation and synthetic 68-row exercise passed. Actual source-bound repository tests/full suite NOT RUN; no CI dispatch or automated pass claimed.
+- Next: run source-bound test and M5 reader suite on exact candidate in an approved repository test environment. R7 PARTIAL/OPEN; M5 not accepted; M6 closed/not eligible.
