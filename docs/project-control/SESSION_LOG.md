@@ -1,3 +1,16 @@
+## Senior Session533 — exact-candidate CI verification and O4 frozen-readiness reconciliation (17 December 2026)
+
+- Work ID: `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533`; starting PR #35 head `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Verified Session532 exact-candidate Actions run 49887746048 on SHA `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`: SUCCESS, six of six jobs. M5 Python reader/offline-contract job and all other integrated jobs passed.
+- Reconciled Session532 WBCSC/WBMSC source URL and null-field test assertions to the exact run. O2 stays PARTIAL / OPEN; only 2 partial captures and the broader 62-host/field coverage remain open.
+- Offline-checked P4 readiness blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 145 unique hosts and 145 explicit states (62 parseable + 83 non-parseable: 46/21/16). Assignment overlay blob `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`: 62/62 exact host joins to parseable set, zero unmatched. O4 PASS for frozen P4 state enumeration only; freshness, source readiness, reader state and 50 NOT_ASSESSED dispositions remain outside this pass.
+- Refreshed R10 matrix to revision 1.3 and O1–O7 evidence map; 53/53 joins remain traceability only. O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O4 snapshot pass; O5 blocked; O6 open; O7 automated candidate pass/final closeout open.
+- Documentation/control-only in Session533. No new test/CI dispatch; no application/test/fixture/workflow/production/canonical/credential/deployment/billing changes. No PR lifecycle change.
+- CF-M5-07 G0 OPEN; CF-M5-11 and CF-M5-12 remain partial; CF-M5-15/F9.3-010 blocked; F9.3-007/011 OPEN; O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report: [Session533](session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md).
+
+---
+
 ## Senior Session532 — M5 O2 source URL / verbatim-field assertions (17 December 2026)
 
 - Work ID: `M5-R7-O2-CUSTOM-READER-SOURCE-URL-ASSERTIONS-532`; starting PR #35 HEAD `d660b9058f1ee8aeac7028a167eabeeda2e422de`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.
