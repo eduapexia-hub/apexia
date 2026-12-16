@@ -1,3 +1,26 @@
+## Session537 — exact PR-head CI and R10 continuity reconciliation (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Verified starting PR head: `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`. Pull-request Actions run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) completed SUCCESS on that exact event HEAD, with all six integrated jobs successful: web regression/build, disposable PostgreSQL 17 migration/concurrency contract, M5 Python readers/offline contracts, B2G-7.3 network-disabled synthetic adapters, read-only anonymous Data API probe, and mail lifecycle.
+
+Compare `4b99b0d108deb4836885f88d9b038ca63e82b472` → `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` is **1 commit ahead / 0 behind**, with 13 changed paths, all project-control/manual/session documentation; no application, reader, test, fixture, workflow, or runtime path changed. This confirms O7 automated current-PR-head evidence. It does not establish production database/schema approval, production deployment, API security acceptance, manual/device/deployed/privacy QA, or M5 acceptance. The current session reuses the exact evidence and performs documentation/control-only relay maintenance; no CI dispatch or application re-test is needed.
+
+Current owner-approved M5 criterion dispositions are unchanged:
+- O1 PARTIAL / OPEN; CF-M5-11 reader-state coverage incomplete.
+- O2 PARTIAL / OPEN; source-bound assertions cover two partial captures only; pagination and broader denominator remain unresolved.
+- O3 PARTIAL / OPEN; representative independently adjudicated ground truth and per-class accuracy remain absent.
+- O4 PASS only for the frozen 145-row P4 state enumeration and 62/62 structural parseable-host join; not live freshness, reader coverage or resolution of 50 NOT_ASSESSED dispositions.
+- O5 PARTIAL / BLOCKED; immutable persistence contract and authoritative production schema/migration/recovery evidence unresolved. F9.3-010 blocks production DDL/ACL/RPC/migration activity.
+- O6 OPEN / NOT IMPLEMENTED; WP-M5.7 host scope and historical-record contract remain undecided.
+- O7 AUTOMATED CURRENT-HEAD CI PASS (run 49906038175, exact HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`); final manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED.
+
+CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not recovered and must not be invented. F9.3-007 and F9.3-011 remain OPEN. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Frozen P4 counts remain 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER; keep these states distinct. The 16 candidates are not approved browser-only sources. M5-FA-033 remains historical-archive-only; M5-FA-049 remains a non-recruitment document compendium.
+
+**M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** M5 acceptance and M6 start remain owner-only decisions. No production database/schema/migration/ACL/RPC/live-data, credentials/secrets, external source acquisition, deployment, billing/paid resource, email/push send, or PR lifecycle/merge action occurred in this session.
+
+**Next bounded action:** continue only source-bound, already-approved offline M5 evidence work that does not depend on new source acquisition or unresolved owner scope. Keep WP-M5.7, CF-M5-07 row adjudication/canonical mutation and production persistence work blocked until their recorded prerequisites are met. Do not repeat completed Sessions 526/528/530/531/535/536 work absent a specific new trigger.
+
+---
+
 ## Session536 final exact-head CI closeout — 17 December 2026
 
 **Verified source/test/workflow candidate:** `4b99b0d108deb4836885f88d9b038ca63e82b472`  

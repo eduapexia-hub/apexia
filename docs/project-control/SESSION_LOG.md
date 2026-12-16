@@ -1,3 +1,15 @@
+## Senior Session537 — exact current-head CI and R10 control reconciliation (17 December 2026)
+
+- Work ID `M5-R10-EXACT-PR-HEAD-CI-AND-RELAY-RECONCILIATION-537`; PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; starting HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`.
+- Exact pull_request event run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) has head SHA `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`, COMPLETED / SUCCESS, 6/6 jobs. Current-head CI issue is resolved for O7 automated validation.
+- Compare from source/test/workflow candidate `4b99b0d108deb4836885f88d9b038ca63e82b472` to current PR head: 1 ahead / 0 behind; 13 documentation/control-only paths. No app/reader/test/fixture/workflow/runtime changes in the compare.
+- Corrected the stale R10 work-register 4/6/unverified-tip statement and refreshed project entrypoints, manual, acceptance/blocker/evidence/session records.
+- O1/O2/O3/O5/O6 residuals remain; O4 pass is only frozen P4 state enumeration and 62/62 structural join. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN; B2-F G-11 deferred.
+- No new tests/CI dispatch, source acquisition, application/production/database/credential/deployment/billing/paid-resource or PR lifecycle changes. Manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** Report: [Session537](session-reports/SESSION-2026-12-17-537-senior-M5-exact-current-head-CI-and-control-reconciliation.md).
+
+---
+
 ## Session534 final-tip CI result (17 December 2026)
 
 - Published docs/control HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; PR #35 OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.

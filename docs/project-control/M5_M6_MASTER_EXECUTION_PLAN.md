@@ -1,3 +1,17 @@
+## Session537 — exact PR-head CI and R10 continuity reconciliation (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Verified starting PR head: `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`. Pull-request Actions run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) completed SUCCESS on that exact event HEAD, with all six integrated jobs successful: web regression/build, disposable PostgreSQL 17 migration/concurrency contract, M5 Python readers/offline contracts, B2G-7.3 network-disabled synthetic adapters, read-only anonymous Data API probe, and mail lifecycle.
+
+Compare `4b99b0d108deb4836885f88d9b038ca63e82b472` → `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` is **1 commit ahead / 0 behind**, with 13 changed paths, all project-control/manual/session documentation; no application, reader, test, fixture, workflow, or runtime path changed. This confirms O7 automated current-PR-head evidence. It does not establish production database/schema approval, production deployment, API security acceptance, manual/device/deployed/privacy QA, or M5 acceptance.
+
+Current owner-approved M5 criterion dispositions are unchanged: O1 PARTIAL / OPEN; O2 PARTIAL / OPEN; O3 PARTIAL / OPEN (representative adjudicated ground truth and per-class accuracy absent); O4 PASS only for the frozen 145-row P4 state enumeration and 62/62 structural parseable-host join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 AUTOMATED CURRENT-HEAD CI PASS (run 49906038175), with final manual/device/deployed/privacy closeout NOT RUN / UNVERIFIED.
+
+CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not recovered and must not be invented. F9.3-007 and F9.3-011 remain OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration hard blocker. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Frozen P4 counts remain 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER; keep these distinct. M5-FA-033 remains historical-archive-only; M5-FA-049 remains a non-recruitment document compendium.
+
+**M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Only the owner can accept M5 and separately authorise M6. The current session is control-document-only; no production, credentials, source-acquisition, deployment, billing, or PR lifecycle action occurred.
+
+---
+
 ## Session534 — M5 live-head CI and R10 continuation (17 December 2026)
 
 PR #35's current event head `ae35134b490a7e2e80350632edbebac55e4855c9` passed integrated Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) SUCCESS 6/6; jobs used merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`. The 22-commit / 16-path descendant from tested candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` is control/documentation-only, so application/test/workflow evidence remains reusable. The anonymous Data API job confirms GitHub Actions public Supabase variables are present and the no-row probe reaches nine routes (HTTP 200) while its negative control is denied (HTTP 401); this is not a security pass.

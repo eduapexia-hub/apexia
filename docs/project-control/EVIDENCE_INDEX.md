@@ -1,3 +1,13 @@
+## Session537 — exact current PR-head integrated CI evidence (17 December 2026)
+
+- Workflow: [Actions run 49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175), pull_request event, exact `head_sha=f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`, COMPLETED / SUCCESS, 6/6 jobs.
+- Jobs: web regression/build; disposable PostgreSQL 17 migration/concurrency synthetic contract; M5 Python readers/offline contracts; B2G-7.3 network-disabled synthetic adapters; anonymous row-free Data API probe; mail lifecycle.
+- Compare: `4b99b0d108deb4836885f88d9b038ca63e82b472` → `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` = 1 commit ahead / 0 behind; 13 changed paths, all docs/control only. No app/reader/test/fixture/workflow/runtime paths changed.
+- O7 automated current-head CI evidence PASS only. Production schema/migration approval, security acceptance, manual/device/deployed/privacy verification and M5 acceptance remain open/unverified.
+- Full report: [Session537](session-reports/SESSION-2026-12-17-537-senior-M5-exact-current-head-CI-and-control-reconciliation.md).
+
+---
+
 ## Session536 — exact-head integrated CI success (17 December 2026)
 
 - Tested source/test/workflow HEAD: `4b99b0d108deb4836885f88d9b038ca63e82b472`.

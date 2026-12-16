@@ -1,3 +1,13 @@
+## Session537 — O7 current-head infrastructure issue resolved; product blockers retained (17 December 2026)
+
+The exact current PR #35 event head `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` passed Actions [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175), SUCCESS 6/6. The former Docker Hub image-pull failure is no longer the current O7 infrastructure blocker. This closes only automated O7 CI evidence, not the final M5 QA gate. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED.
+
+Remaining M5 blockers are unchanged: O1/O2 source-reader/state/field coverage partial; O3 representative adjudicated classifier ground truth and per-class accuracy open; O5 approved immutable persistence plus authoritative production schema/migration/recovery evidence blocked (F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER); O6 exact archive/browser-only host scope and historical-record contract unresolved. CF-M5-07 G0 remains OPEN; F9.3-007/011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. A green integrated workflow does not close a gate it did not directly establish.
+
+**M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
 ## Session536 — O7 automated CI blocker resolved on exact candidate; QA residuals retained (17 December 2026)
 
 - The former Docker Hub image-pull infrastructure blocker is resolved for the current PR candidate: [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) completed SUCCESS 6/6 on exact code SHA `4b99b0d108deb4836885f88d9b038ca63e82b472`.

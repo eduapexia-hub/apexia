@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 537)
+
+- [Session 537 — M5 exact current-head CI and control reconciliation](SESSION-2026-12-17-537-senior-M5-exact-current-head-CI-and-control-reconciliation.md) — verifies pull_request run 49906038175 as SUCCESS 6/6 on exact PR #35 HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`; corrects the stale R10 work-register CI state and retains all O1/O2/O3/O5/O6, manual-QA and M5 owner-acceptance gates.
+
+---
+
 ## New report — 17 December 2026 (Session 536 final closeout)
 
 - [Session536 — M5 O7 runner-native CI remediation and live relay reconciliation](SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md) — exact PR code/test/workflow candidate `4b99b0d...` passed integrated CI 6/6; O7 automated CI evidence PASS; remaining M5 acceptance and manual QA gaps retained.
