@@ -25,6 +25,7 @@
     "test:b2g93-mail-lifecycle": "deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts",
     "inventory:b2g83": "node scripts/b2g83/resource-inventory.mjs public \"$GITHUB_SHA\" --summary",
     "policy:b2g83": "node scripts/b2g83/resource-policy.mjs public \"$GITHUB_SHA\" --summary",
+    "lineage:b2g83": "node scripts/b2g83/lineage-manifest.mjs . \"$GITHUB_SHA\" --summary",
     "check:jobs-static-csv": "node app/jobs/_gen/static-csv.mjs --check"
   },
   "dependencies": {
