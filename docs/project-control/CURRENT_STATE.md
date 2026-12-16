@@ -4122,3 +4122,14 @@ B2G-8.3 remains IN PROGRESS / NOT SEALED: trust-root/key custody, semantic resou
 - Policy module hard-rejects mutable/admitted inventories, validates digest and sourcePath/urlPath identity, and produces a review-only policy digest. It is not imported by the service worker. Local focused tests 10/10 PASS; integrated exact-head CI pending at initial publication.
 - No worker/runtime/data/DB/Auth/RLS/secrets/signing-key/cache/deployment changes. Cache admission remains zero. Trust root, source/generation/schema validation, real HTTP/device budgets, staged recovery/rollback/quota and browser/Android runtime gates remain open.
 - B2G-8.3 IN PROGRESS / NOT SEALED; M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE. Report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md. Technical record: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md. Next: exact producer/source-input/generation-lineage matrix for corpus, composite search and Life catalogue.
+
+
+## Session 511/512 final validation and source-lineage checkpoint — 16 December 2026
+
+- PR #37 CI-tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb; base 0dcd939d3db6d1c286cfcd75b111690963c330db; OPEN / DRAFT / UNMERGED. [Run #377](https://github.com/eduapexia-hub/apexia/actions/runs/49768098124): SUCCESS, 6/6 jobs.
+- M5 Python readers/offline contracts 294/294; B2G-8.3 worker+policy 27/27; read-only JSON-to-CSV projections 5/5 byte-identical. B2G-1 snapshot manifest 10 exact blob hashes, but atomic generation is explicitly NOT proven.
+- Inventory: 795 entries, 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted. Policy: 58 REVIEW_REQUIRED, 4 NETWORK_ONLY, 726 NETWORK_ONLY_ROUTE_RESPONSE, 6 CONTROL_ONLY, 1 EXCLUDED; zero admitted and no service-worker consumption.
+- Session512 producer matrix records exact source blobs and generator relationships. No shared immutable generation ID binds all source datasets/derived outputs.
+- Owner blocker: historical F1/RL1 says 27 UNTRACED posts internal-only; M4 R9 restored them publicly under an AGENT DECISION and says cited AD-FX17-2 is absent from repository/history. Current relations metadata confirms 348 are public. No source data changed; explicit owner disposition needed before offline review of these records/composites.
+- Legacy search-index file (658) differs from active search.json (662); current client consumes the latter. Legacy lifecycle unresolved, retained as review-required.
+- Next: deterministic unsigned/read-only lineage manifest, never a trust root and never worker-consumed. Independently anchored trust, real HTTP/device budget, atomic recovery/rollback/quota, browser/Android lifecycle remain open. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED.

@@ -370,3 +370,14 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - The policy module does not feed the service worker and rejects any inventory with an admitted entry. No cache resource is admitted. Local focused tests 10/10 PASS; integrated exact-head CI pending at initial publication.
 - No signing key, secret, trust-root exception, cache activation, production deployment, DB/schema/Auth/RLS/data change, PR lifecycle mutation or M6 start. D-B2G-033 still governs implementation only.
 - M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE. Next: exact producer/source-input/generation-lineage matrix for corpus, search and Life catalogue while preserving zero cache admission.
+
+
+## 31. Senior Session 512 — source lineage and current M5 evidence (16 December 2026)
+
+- Session511 code, resource policy and Session512 CSV CI passed [integrated Actions run #377](https://github.com/eduapexia-hub/apexia/actions/runs/49768098124), exact tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb: 6/6 jobs. M5 Python 294/294; B2G-8.3 worker+policy 27/27; read-only CSV projection 5/5.
+- Read docs/b2g/B2G-8.3_RESOURCE_PRODUCER_LINEAGE_SESSION512_2026-12-16.md and docs/project-control/session-reports/SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md before continuing.
+- No release-wide generation ID binds JSON/CSV, feed, search and Life outputs. Next bounded source task: deterministic read-only lineage manifest binding exact input/output blob SHAs and generator revisions. It must be unsigned, not a trust root and not consumed by service worker.
+- Owner decision blocker: F1/RL1 marked 27 UNTRACED posts internal-only; later M4 R9 restored all 348 under an AGENT DECISION whose cited AD-FX17-2 approval record is missing from repository/history. Current relations metadata confirms all 348 public. Do not infer approval or alter data; obtain explicit owner disposition before offline review of those records or composites containing them.
+- Legacy public/data/jobs/search-index.json has 658 entries; active search.json has 662 and is what current client consumes. Keep legacy file review-required pending lifecycle ownership.
+- Run #377 6/6; inventory and policy 795 resources; zero cache admission. Independently anchored trust, actual HTTP/device budgets, atomic staging/recovery/rollback/quota and browser/Android lifecycle remain open.
+- PR #37 remains OPEN/DRAFT/UNMERGED on its existing stack. No cache activation, production deploy, signing key, secret, data mutation or M6 start. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE.

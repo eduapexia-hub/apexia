@@ -3291,3 +3291,13 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Life catalogue provenance/rule-source/exam-cycle binding remains open. Brand and code assets remain review-required because current URLs are not content-addressed and trusted manifest/real response measurements are missing. Generated HTML route responses and controls are not content-cache entries; unknown paths fail closed. The oversized blueprint remains excluded.
 - Local focused policy tests 10/10 PASS; integrated CI pending at initial publication. No signing key, trust exception, cache activation, deployment or production change. B2G-8.3 remains NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED.
 - Owner intervention is not required for this bounded source-level policy overlay. A separate decision is still needed before independently anchored trust/key custody, residual-risk exception, production cache activation or deployment.
+
+
+## Session 512 — M5 provenance / B2G-8.3 lineage blockers
+
+1. **Owner disposition for 27 UNTRACED public posts.** Historical F1/RL1 DATA_FREEZE says internal-only (321 public posts). M4 R9 commit 66fe80a restored all 348 under an AGENT DECISION; M4_EXIT_REPORT says its cited AD-FX17-2 record is absent from repository/history and conflicts with RL1. Current relations metadata confirms all 348 are public, including untraced records whose provenance fields are not published. No data was changed. Owner must explicitly settle public exposure/provenance requirements before these records or composites containing them are considered for offline review.
+2. **No shared generation identity.** JSON source snapshots, CSV projections, vacancies/RSS, active search outputs and Life catalogue have separate producers and commits. No manifest binds exact input/output blob SHAs, source DB snapshot and producer revision into one generation. Next task: deterministic read-only manifest, explicitly unsigned and not a trust root.
+3. **Legacy search-index lifecycle.** public/data/jobs/search-index.json contains 658 rows; the active search client uses public/jobs/search.json (662) and search-terms.json. No active consumer or producer was found for the legacy path in the inspected build/client chain. Keep it review-required until owner/maintainer classifies its lifecycle; do not delete by inference.
+4. **Remaining B2G-8.3 trust/runtime gates.** Separately anchored release authenticity, actual HTTP transfer and device storage, atomic staging/commit/rollback/quota/concurrency, and deployed browser/Android lifecycle evidence remain open.
+
+CI run #377: 6/6 jobs; M5 Python 294/294; B2G-8.3 27/27; CSV parity 5/5. Inventory 795, cache admission zero. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

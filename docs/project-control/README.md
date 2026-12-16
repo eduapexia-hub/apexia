@@ -1113,3 +1113,8 @@ Exact Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs
 ## Current project checkpoint — Senior Session 511 (16 December 2026)
 
 Added a B2G-8.3 resource-specific policy overlay on PR #37. It explicitly maps notices/vacancies/RSS to network-only with no stale fallback; search-index files to composite review; nine corpus exports to review-only with no freshness mapping; Life catalogue to review-only; versioned brand/code contracts without admitting current unversioned URLs; generated HTML to network-only route response; controls to control-only; unknown files to review-required; and the oversized blueprint remains excluded. Ten focused local tests pass. Integrated exact-head Actions are pending at initial publication. No cache resource is admitted and the policy is not used by the service worker. B2G-8.3 remains open/not sealed; M5 not accepted; M6 closed. See Session511 report and technical policy record.
+
+
+## Current checkpoint — Senior Session 512 (16 December 2026)
+
+PR #37 integrated run #377 passed 6/6 jobs. M5 Python 294/294, B2G-8.3 worker+policy 27/27, and read-only Jobs CSV parity 5/5. The 795-entry inventory admits zero resources. Session512 mapped dataset/feed/search/Life producers and found no common generation ID. An owner decision remains: 27 UNTRACED posts were restored publicly under an R9 AGENT DECISION contrary to historical RL1; its cited approval record is absent from repo/history. No data change was made; explicit owner disposition is required before offline review of these records/composites. See Session512 report and technical matrix.
