@@ -1,3 +1,15 @@
+## Session539 — O2 WordPress source-row regression and exact-head CI (17 December 2026)
+
+PR #35 code/test candidate `dc56035406227201e4eef6f051dcff9f25e2267e` passed Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397), pull_request event, exact head, COMPLETED / SUCCESS, 6/6. The M5 Python readers/offline suite passed 307/307, including a new regression over 39 captured ITEMS from four existing verified WordPress profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1). The test checks every result's URL/origin/listing and title/description/date-field consistency with retained parser source fields.
+
+This is an incremental parser/source-field consistency regression, not an independently adjudicated ground-truth corpus. No independent second parser, new source acquisition, reader/profile/fixture change, canonical identity or full 62-host denominator is claimed. **O2 remains PARTIAL / OPEN.** O1 remains PARTIAL / OPEN; O3 PARTIAL / OPEN; O4 is limited to frozen P4 state enumeration/structural join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. O7 automated exact-candidate CI PASS 6/6 only; manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED.
+
+CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+Full report: `session-reports/SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md`.
+
+---
+
 ## Session538 — exact M5 candidate and control update (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; exact test candidate is `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) completed SUCCESS on that exact pull_request event head, 6/6 jobs.
