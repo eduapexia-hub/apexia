@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session533 (17 December 2026)
+
+Session532 exact candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048), 6/6 jobs including the full M5 Python reader/offline-contract suite. O4 now passes for the frozen P4 readiness snapshot only: 145/145 hosts have explicit states and the 62 parseable P4 hosts match the 62-row assignment overlay. This does not establish freshness, reader correctness, source eligibility or resolve the 50 NOT_ASSESSED dispositions. O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O5 blocked; O6 open. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session533 report](session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md).
+
+---
+
 ## Current project checkpoint — Senior Session532 (17 December 2026)
 
 Session532 strengthened the O2 source URL/null-field assertions in the WBCSC and WBMSC captured-reader tests without changing reader code or captures. All 15 WBCSC partial-result rows and all 68 WBMSC partial-result rows are now checked for the exact listing/source URL and for no invented description/application-window dates; WBMSC's source columns continue to be compared against the pinned source fixture. CI for the exact new test SHA is pending. **O2 remains PARTIAL / OPEN; O1/CF-M5-11 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session532 report](session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md).
