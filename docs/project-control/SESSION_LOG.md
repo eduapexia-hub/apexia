@@ -1,3 +1,19 @@
+# Senior Session 521 — M5 R2 / CF-M5-07 reversible replacement-crosswalk plan
+
+**Date:** 16 December 2026 · **Work ID:** M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521
+
+- Starting PR #35 HEAD/ref 34d51ded6c30281a1ad16ab116f8235c16ccf9b1; branch senior/m5-r10-current-head-reconciliation-2026-12-15; exact base PR #32 HEAD 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #32, #35, #36 and #37 remain OPEN / DRAFT / UNMERGED. No PR lifecycle operation or relationship change.
+- Re-read canonical manual v3.4 and latest current state, Session520, M5 carry-forward, B0 recovery audit, M5 decisions and existing 516–518 evidence.
+- Re-fetched exact source blobs: historical 214 authorities, historical P4 parse JSON, P4 readiness, current 268-authority catalogue, reconstructed 62 M5 assignments and reader/evidence overlays. Exact SHAs are recorded in the Session521 plan.
+- Exact 13 formal family issue IDs remain unavailable; no guessed identifiers. M5-FA-002 and M5-FA-013 are observed listing truncation candidates only. Full P4 strings survive in the pinned P4 source; effective route values remain blank and formal listing issue identity is not proven.
+- Prepared a separately labelled reversible plan with 13 unresolved family placeholders and two candidate listing records, source hierarchy, separate-field model, approval gates, validation and rollback. Plan is DRAFT / OWNER REVIEW REQUIRED; method adoption and row decisions require explicit owner review.
+- Reused Session517's 19 historical-parser/current-family classifications and Session518's seven public-label classifications without reopening or relabelling. M5-FA-023 / Conflict001 remains separately unresolved.
+- No tests/build/CI or external acquisition. No canonical/source assignment, reader, app, fixture, workflow, DB, schema, migration, production, secret, deployment, billing or PR lifecycle change. Documentation-only update to existing PR #35 branch.
+- Last tested code SHA ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7; existing integrated Actions 49611328100 (6/6) and standalone 49611328116 SUCCESS apply only to that exact SHA.
+- R2/B2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session521 report and plan.
+
+---
+
 # Senior Session 520 — M5 R2 / R10 original crosswalk and adjudication readiness
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520`
