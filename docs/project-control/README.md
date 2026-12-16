@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session 521 (16 December 2026)
+
+Session521 prepared a separately labelled, reversible CF-M5-07 replacement-crosswalk plan for owner review. This is plan preparation only: no replacement crosswalk, row adjudication, canonical mapping, source acquisition, production change, PR lifecycle operation or milestone transition is authorised. The exact 13 formal family issue IDs were not found; the 19 Session517 parser/family comparisons and seven Session518 public-label comparisons remain separate. M5-FA-002 and M5-FA-013 are observed listing-truncation candidates only; their full original strings survive in the pinned P4 source and effective routes remain blank. M5-FA-023 remains separate. See [Session521 report](session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md) and [proposed plan](evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md). Plan state DRAFT / OWNER REVIEW REQUIRED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Current project checkpoint — Senior Session 520 (16 December 2026)
 
 Session520 performed a bounded, offline source-meta reconciliation at PR #35 starting HEAD `b97fa6cff2df3ed96623a951fff6cd3810233337`. The 62 M5 assignment host keys join syntactically to the historical 214-authority and 145-host P4 snapshots; P4 `family` matches assignment `family_p4` 62/62. These are structural joins only, not identity, reader-family or listing adjudications. Two P4 listing URL strings (M5-FA-002 and M5-FA-013) show a 90-character reconstructed raw-field truncation; effective listing routes remain blank. The formal 13 family + 2 listing adjudications remain OPEN.
