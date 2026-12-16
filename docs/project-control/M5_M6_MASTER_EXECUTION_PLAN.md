@@ -1,3 +1,15 @@
+## Session516 — current M5 execution checkpoint (16 December 2026)
+
+**Immediate active work:** owner-independent R2/R10 structural reconciliation has established the historical/current authority and P4/assignment bridges, but identity and family adjudication remain open. Use the Session516 report as the current offline baseline. Keep the 19 historic-parser/current-family rows distinct: 4 verified profiles with assignment reconciliation open, 3 capture-backed exclusions/review-pending, 1 robots-blocked and 11 P4-only NOT_ASSESSED. Preserve the seven public-label differences.
+
+PR #35 starting HEAD was `f5a6f6798116539b9b554a17dbf44d255c71cc95`, based exactly on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Both remain OPEN / DRAFT / UNMERGED. The exact app/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA. Compare from candidate to Session516 start: 41 commits, 0 behind, 26 changed paths, all docs/control; no new CI or tests.
+
+The P4 denominator remains 145 (62 parseable, 46 no-answer-here, 21 list-not-found, 16 needs-browser). The 62 assignments structurally match P4 and current catalogue records; this is not reader coverage. M5-FA-023 remains unresolved; do not repeat the exhausted Session506 five-URL acquisition or edit canonical rows without a dated reversible decision. New network acquisition needs an exact, policy-compliant finite approval.
+
+O1–O7 remain owner-approved tests with unchanged individual evidence states; no criterion or M5 acceptance is passed by this meta-check. B2G-8.3 remains open/not sealed; G-11 remains deferred/open/not sealed. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
 ## Session505 — current M5 execution checkpoint (16 December 2026)
 
 **Immediate active work:** B2 / CF-M5-07, beginning with M5-FA-023 raw capture and formal domain/route adjudication. Session505 reverified the current PR stack and corrected stale R10 control summaries. PR #35 OPEN / DRAFT / UNMERGED remains based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN / DRAFT / UNMERGED. Starting branch HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`.

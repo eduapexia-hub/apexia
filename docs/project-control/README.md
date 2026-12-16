@@ -1,3 +1,9 @@
+## Session516 — M5 R2 / R10 authority and reader-family structural reconciliation (16 December 2026)
+
+Performed an offline source meta-check across the historical 214-authority snapshot, current 268-row catalogue, 145-row P4 readiness table and 62-row M5 assignment overlay. All 214 historical slugs remain in the current catalogue; seven public-label differences and 19 legacy-parser/current-family differences are preserved. The 62 assignments structurally match the 62 P4 parseable hosts and current catalogue records. Existing evidence splits the 19 legacy-family differences into four verified HTML profiles, three captured-but-not-admitted routes, one robots-blocked route and eleven P4-only unassessed rows. No data or application changes; R2/B2 remain open, M5 not accepted and M6 closed. See [Session516 report](session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md).
+
+---
+
 ## Session 505 — takeover and current control-state reconciliation (16 December 2026)
 
 Session505 re-fetched the live PR #35 / PR #32 stack and branch ref, confirming PR #35 remains an open draft child of PR #32 and the branch ref matches the PR metadata at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`. The 37-commit compare from tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` remains documentation/control-only; existing integrated 6/6 and standalone PASS are reused at that exact candidate, with no new CI.

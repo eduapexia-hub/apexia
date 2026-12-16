@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.0 · **Issued:** 10 December 2026  
+**Version:** 3.1 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -459,3 +459,16 @@ The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the co
 - Existing M5 Python job 152530557715 in Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`. The overall integrated workflow failed at the separate anonymous Data API job. Session507 dispatched no CI; descendant compares showed no M5 reader/test/fixture changes. Do not describe the whole workflow as passing or claim current-head CI.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. R7 / CF-M5-12 PARTIAL / OPEN; B2 / CF-M5-07 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007 / 010 / 011 OPEN, with F9.3-010 a production-change hard blocker.
 - **Next action:** prepare a bounded, offline WBMSC parser/test proposal on the pinned capture. It must preserve every source row, keep repeated hrefs attached to both observations, and return incomplete/no Stage 1 until positive terminal-page evidence exists. No network or PDF retrieval without exact owner approval.
+
+
+## 15. Latest continuation checkpoint — Senior Session516 (16 December 2026)
+
+The live R10 branch is `senior/m5-r10-current-head-reconciliation-2026-12-15`, PR #35 OPEN / DRAFT / UNMERGED, based exactly on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session516 started from verified PR #35 HEAD `f5a6f6798116539b9b554a17dbf44d255c71cc95`; an incoming senior must re-fetch the live PR #35 head and branch ref before editing. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain separate and untouched.
+
+Session516's bounded, offline source meta-check joined four repository snapshots: historical authorities (214), current authorities (268), P4 readiness hosts (145) and M5 family assignments (62). All 214 historical slugs persist in the current catalogue; 54 current-only slugs remain distinct; no common-slug host/name/role differences were found; seven public-label differences remain. The 62 parseable P4 hosts match the 62 M5 assignments and current catalogue slug/host/name values; P4-to-implementation-family taxonomy mapping matches 62/62.
+
+Nineteen historical-parser/current implementation-family differences remain visible: four with verified HTML-profile captures (assignment reconciliation still open), three capture-backed but not admitted as verified profiles, one ROBOTS_UNAVAILABLE and eleven P4-only / NOT_ASSESSED. No canonical identity or family decision is made. M5-FA-023 remains unresolved; do not repeat the one-time Session506 five-URL attempt. Any new network acquisition requires a new exact finite policy-compliant approval.
+
+The tested app/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA. Compare to Session516 starting head showed 41 commits / 26 paths, all documentation/control; no new test or CI run. Session516 changed documentation/control records only. See `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
+
+O1–O7 remain owner-approved exit tests, not passed. R2/B2/CF-M5-07 remain OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. The protected 27-post owner decision is unchanged. The Library mirror has not been mutated in this session.

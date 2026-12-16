@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 516)
+
+| [Session 516 — M5 R2 / R10 authority and reader-family structural reconciliation](SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md) | Senior / `M5-R2-R10-AUTHORITY-FAMILY-STRUCTURAL-JOIN-516` | Offline source meta-check joins 214 historical authorities, 268 current authority rows, 145 P4 hosts and 62 M5 assignments; preserves seven public-label and 19 legacy-family differences with row-level evidence status. No canonical/app/production change; R2/B2 OPEN; M5 not accepted; M6 closed. |
+
+---
+
 ## Session505 — M5 R10 / B2 takeover and control-state reconciliation (16 December 2026)
 
 Reverified the PR #35 / PR #32 stack and current R10 candidate lineage; corrected stale current summaries that still described O1–O7 as awaiting owner confirmation, using D-M5-R10-OWNER-CRITERIA-502. O1–O7 are approved criteria, not passes. Rechecked the Gazette/DHE/WBSCHE identity and current notice routes. Raw robots.txt preflight remains DNS-blocked for both Murshidabad domains before HTTP; M5-FA-023 remains unresolved and no canonical records changed. See [Session505 report](SESSION-2026-12-16-505-senior-M5-R10-B2-control-state-reconciliation.md).

@@ -1,3 +1,18 @@
+# Senior Session516 — M5 R2 / R10 authority and reader-family structural reconciliation
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-R10-AUTHORITY-FAMILY-STRUCTURAL-JOIN-516`
+
+- Starting PR #35 HEAD `f5a6f6798116539b9b554a17dbf44d255c71cc95`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN / DRAFT / UNMERGED.
+- Exact tested code candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA. Compare to Session516 start: 41 commits ahead / 0 behind / 26 changed paths, all docs/control. No tests or CI run in Session516.
+- Offline source meta-check: 214/214 historical slugs retained in current 268 catalogue; 54 current-only slugs; zero host/name/role differences across 214 overlap; seven public-label differences. Current catalogue has 50 no-host rows and 218 distinct non-empty hosts.
+- P4 145-host denominator retained. The 62 parseable P4 hosts match the 62 M5 assignment rows exactly; all assignment slugs/host/name values match the current catalogue; normalized P4 family taxonomy maps to implementation family 62/62.
+- Nineteen historical-parser/current implementation-family differences classified from existing records: four verified HTML profiles; three captures but not admitted as verified profiles; one ROBOTS_UNAVAILABLE; eleven P4-only / NOT_ASSESSED. M5-FA-023 unchanged.
+- No external retrieval or retry, canonical source/data change, reader/test/app/schema/production change, secret/deployment/provider/billing operation, Actions dispatch, or PR lifecycle change. Protected 27-post decision not changed.
+- R2/B2/CF-M5-07 remain OPEN; O1 PARTIAL; O4 bounded only; G-01/G-02/G-03/G-04 statuses unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
+
+---
+
 # Senior Session505 — M5 R10 / B2 takeover and control-state reconciliation
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R10-CONTROL-STATE-RECONCILIATION-505`

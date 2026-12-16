@@ -1,3 +1,17 @@
+## Session516 — current state (16 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting head verified as `f5a6f6798116539b9b554a17dbf44d255c71cc95`. Its base is exactly PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 were not modified; preserve their stacked/sibling relationships.
+- Tested application/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions 49611328100 SUCCESS 6/6 and standalone probe 49611328116 SUCCESS are bound only to that exact SHA. Compare to Session516 starting head: 41 commits ahead / 0 behind / 26 changed paths, all project-control/documentation; no new CI or tests.
+- Offline source meta-check joins the historical 214-row and current 268-row authority catalogues: 214/214 historical slugs retained; 54 current-only slugs; 0 host/name/role changes across the common set; 7 public-label differences retained. Current catalogue: 50 records without direct host values, 218 distinct non-empty hosts.
+- P4 readiness remains 145 = 62 LIST-PARSEABLE + 46 NO-ANSWER-HERE + 21 LIST-NOT-FOUND + 16 NEEDS-BROWSER. The 62 assignment rows exactly match the 62 parseable P4 hosts and current authority host/name/slug values. P4 family ↔ implementation family mapping matches 62/62 after the documented taxonomy map.
+- The 19 legacy-parser/current-implementation-family differences remain unresolved as semantic decisions: 4 verified HTML profiles (assignment reconciliation open), 3 capture-backed exclusions/review-pending, 1 robots-blocked, 11 P4-only / NOT_ASSESSED. Seven public-label differences remain separate.
+- M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Conflict001 / B2 / CF-M5-07 OPEN. No canonical data changed; no external captures or retries.
+- O1–O7 remain owner-approved exit tests with existing individual evidence states; no pass inferred. R2/B2/CF-M5-07 OPEN; R7 and B6 remain partial/open; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** continue the existing-capture-only row-level reconciliation of the 19 legacy parser differences. Keep the 11 P4-only rows NOT_ASSESSED; no new source fetch without a new exact, policy-compliant finite approval. Do not change M5-FA-023 or canonical data before a dated reversible adjudication.
+
+---
+
 ## Session505 — current state (16 December 2026)
 
 - Live PR #35 is OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 is OPEN / DRAFT / UNMERGED. PR #35 base is exactly PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR metadata and branch ref agreed at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`.

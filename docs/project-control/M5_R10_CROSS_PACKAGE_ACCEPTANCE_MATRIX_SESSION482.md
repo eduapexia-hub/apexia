@@ -1,11 +1,11 @@
-# M5 R10 — cross-package acceptance matrix, working revision 0.8
+# M5 R10 — cross-package acceptance matrix, working revision 0.9
 
-**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session505 reconciles the current PR stack and owner-approved O1–O7 criteria. The 53 joins remain traceability only; underlying criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 are owner-approved, not passed; M5 NOT ACCEPTED.
-**Session:** 505 — 16 December 2026 (Sessions485–487 evidence joins retained; Session501 candidate QA; Session502 owner criteria adoption; Session504 B2 route evidence; Session505 current-head reconciliation).  
+**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session516 adds the authority/P4/assignment structural reconciliation and preserves unresolved family/identity decisions. The 53 joins remain traceability only; underlying criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 are owner-approved, not passed; M5 NOT ACCEPTED.
+**Session:** 516 — 16 December 2026 (Sessions485–487 evidence joins retained; Session501 candidate QA; Session502 owner criteria adoption; Sessions503–507 source/evidence work; Session516 authority/family structural meta-check).  
 **Working branch:** `senior/m5-r10-current-head-reconciliation-2026-12-15` (docs-only child of PR #32; PR #35 OPEN / DRAFT / UNMERGED).  
-**Live stack at Session505 start:** PR #35 base is PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 OPEN / DRAFT / UNMERGED; both PRs remain OPEN / DRAFT / UNMERGED. Starting branch/PR #35 HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`.  
+**Live stack at Session516 start:** PR #35 base is PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 and #35 OPEN / DRAFT / UNMERGED. Starting branch/PR #35 HEAD `f5a6f6798116539b9b554a17dbf44d255c71cc95`.  
 **Latest exact changed-code candidate covered by integrated CI:** `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions 49611328100 SUCCESS 6/6.  
-**Current docs-only descendant comparison:** candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to Session505 starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`: 37 commits ahead, 0 behind, 25 changed paths, all documentation/control; no new CI run.  
+**Session516 docs-only descendant comparison:** candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to starting HEAD `f5a6f6798116539b9b554a17dbf44d255c71cc95`: 41 commits ahead, 0 behind, 26 changed paths, all project-control/documentation; no application/test/fixture/schema/workflow/runtime change and no new CI run.  
 **Prior exact integrated 9.4 candidate:** `0e2e94ed49c92b41ae6fcd3894a05116edacc236`; Actions [48974218163](https://github.com/eduapexia-hub/apexia/actions/runs/48974218163) SUCCESS, 6/6 jobs.  
 **Latest integrated candidate:** [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), **6/6 jobs PASS** at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. These results belong to the exact candidate; not M5 acceptance or production security certification.
 
@@ -253,3 +253,19 @@ The owner confirmed **O1–O7 exactly as written**, without amendments, under CF
 The exact integrated workflow jobs were web regression, clean synthetic PostgreSQL 17 migration contract, read-only anonymous Data API probe, B2G-7.3 network-disabled synthetic adapter tests, M5 Python readers/offline contracts and mail lifecycle. The 25-commit compare from the tested candidate to Session502 starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b` contains documentation-only files. Session502 adds only control/evidence records; no application tests were rerun.
 
 The R10 matrix still has 53 first-pass traceability joins (A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 parent rows 5/5; G-01…G-13 13/13). None of those joins implies criteria PASS. F9.3-007/010/011 remain open; B2G-8.3 remains open/not sealed; B2-F G-11 remains deferred/open/not sealed. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+
+## Session516 addendum — authority, host and reader-family structural reconciliation (16 December 2026)
+
+This bounded source meta-check uses only the pinned repository files and their Git blob SHAs listed in the Session516 report. It does not replace the earlier 53 traceability joins or promote any criterion.
+
+| Join / comparison | Verified structural result | Qualification retained |
+|---|---|---|
+| Historic 214 → current 268 authority catalogue | 214/214 historical slugs retained; 54 current-only slugs; 0 host/name/role differences across common slugs | 7 public-label differences remain separate and unadjudicated; 50 current records have no direct host value; 218 distinct non-empty current host values |
+| P4 145 → M5 assignment 62 | 62/62 LIST-PARSEABLE hosts exactly match the assignment host set; no missing/extra host; P4 family label matches `family_p4` 62/62 | 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER remain distinct |
+| Assignment 62 → current catalogue 268 | 62/62 authority slugs present; host and authority name exact; normalized P4 family → implementation family mapping 62/62 | Structural crosswalk only; not authority identity proof or reader coverage |
+| Historical parser → current implementation family | 19/62 differences reproduced | 4 verified HTML profiles (assignment reconciliation open); 3 capture-backed non-admitted / review-pending; 1 ROBOTS_UNAVAILABLE; 11 P4-only NOT_ASSESSED. No automatic family disposition. |
+
+The seven public-label differences are `wbpsc-gov-in`, `wbbeprimary-org`, `wbbpe-org`, `wbbprimaryeducation-org`, `old-westbengalssc-com`, `wbmsc-com` and `hmcgov-in`. The 19 parser-difference assignments are `M5-FA-002, 006, 008, 011, 014, 015, 021, 022, 028, 032, 037, 041, 047, 048, 049, 051, 055, 060, 061`.
+
+**Disposition:** R2/B2/CF-M5-07 remain OPEN; G-01 remains PARTIAL / FAIL FOR COMPLETENESS; G-02 and G-03 remain FAIL; G-04 remains PARTIAL. O1 remains PARTIAL and O4 remains bounded. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. No data, reader, app or production changes. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session516 report](session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md).

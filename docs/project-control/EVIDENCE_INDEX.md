@@ -1,3 +1,11 @@
+## Session516 — M5 R2 / R10 authority and reader-family structural reconciliation (16 December 2026)
+
+- Source meta-check only. Exact repository blobs: historical authorities `91f5f60ccd178c09152a90f330538e9d2006ce29`; current authorities `49b08381ec2af26409c3714860d9a094c4295b2d`; P4 readiness `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`; M5 assignments `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`.
+- Results: 214/214 historical slugs exist in current 268; seven public-label differences; P4 62 parseable hosts join 62/62 M5 assignments and current authority slug/host/name; 19 historic parser/current implementation-family differences retained, with existing capture status breakdown.
+- No source/canonical data mutation, network fetch, test, workflow dispatch or PR lifecycle change. See [Session516 report](session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md).
+
+---
+
 ## Session505 — takeover/control reconciliation and current source recheck (16 December 2026)
 
 - Exact PR/branch checkpoint, candidate comparison and existing Actions evidence reverified; compare remains docs/control-only and no new CI was run.
