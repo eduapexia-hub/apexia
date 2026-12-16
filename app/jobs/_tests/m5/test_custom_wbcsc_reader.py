@@ -91,6 +91,17 @@ class WBCSCSourceFixtureTests(unittest.TestCase):
         self.assertEqual(result["row_errors"][0]["reason"], "INCOMPLETE_OR_DUPLICATE_LISTVIEW_ROW")
         self.assertEqual(result["state"], "PARTIAL")
 
+    def test_unrecognised_layout_is_not_empty_or_published(self):
+        html = "<html><body><main>Unrelated page content</main></body></html>"
+        result = read_listing(html, LISTING_URL)
+        self.assertEqual(result["state"], "UNRECOGNISED")
+        self.assertEqual(result["stop_reason"], "UNRECOGNISED_LAYOUT")
+        self.assertEqual(result["items"], [])
+        self.assertFalse(result["pagination_complete"])
+        self.assertEqual(build_stage1_cards(result, authority_slug="wbcsc-org-in",
+            host="wbcsc.org.in", origin="reconstructed-p4",
+            capture={"http_status": 200, "body_sha256": "a" * 64}), [])
+
     def test_wrong_host_route_is_rejected_before_parsing(self):
         result = read_listing(self.html, "https://example.net/notices/")
         self.assertEqual(result["state"], "PARTIAL")
