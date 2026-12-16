@@ -99,3 +99,15 @@ The two failures are runner/container image-pull throttling, not test assertion 
 **O7 disposition:** current-tip integrated CI is infrastructure-incomplete: four jobs PASS; PostgreSQL 17 and B2G-7.3 suites are NOT RUN due external Docker Hub 429. Prior code-equivalent candidate passed 6/6. A clean rerun or explicit documented NOT RUN disposition remains required before final O7 closeout; no test assertion failure is observed in this run.
 
 Latest PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No app/test/workflow/production/PR lifecycle change was made.
+
+---
+
+## 9. Final publication-head note — 17 December 2026
+
+## Session534 final publication-head note — 17 December 2026
+
+After the final-tip CI clarification was recorded, this documentation/control correction was published as commit `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`, advancing PR #35 from `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` to current HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` by fast-forward. PR #35 remains OPEN / DRAFT / UNMERGED on the same PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+The correction commit is project-control/continuity documentation only; no application, reader, test, fixture or workflow source changed. The latest available integrated run remains [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349), targeted at parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, and completed FAILURE 4/6: four jobs passed; PG17 and B2G-7.3 jobs failed before test start on Docker Hub HTTP 429. GitHub returned no newer pull_request workflow run associated with `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` at final verification. The prior full 6/6 remains run `49890196999` on earlier parent docs head ae35134; do not call either prior run an exact test of `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`.
+
+Latest exact HEAD: `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`. Latest observed automated state: run `49897895349` on parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, 4/6, with two infrastructure-blocked suites NOT RUN. O7 current final-tip closeout remains infrastructure-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

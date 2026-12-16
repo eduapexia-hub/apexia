@@ -376,3 +376,11 @@ The Session518 branch received documentation-only control-sync commits after the
 - This rerun changed no code. No new source acquisition, PDF fetch, canonical, production, database, schema, migration, secret, deployment, billing or PR lifecycle action.
 - PR #35 remains OPEN/DRAFT/UNMERGED; live head f8d34fe06e4420ae85a281b6ed3ff303f603a26c; base PR #32 exact SHA 0dcd939d3db6d1c286cfcd75b111690963c330db.
 - Next: continue CF-M5-07 under Session527 evidence-reconstruction delegation using reversible sidecar only. G0 remains OPEN; do not invent historical 13+2 IDs or substitute other comparison populations. R7 remains PARTIAL/OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
+
+---
+
+## Session534 final publication-head note (17 December 2026)
+
+Final documentation/control correction published as `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`; PR #35 current HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`; PR remains OPEN / DRAFT / UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Commit is control/continuity docs only; no app/reader/test/fixture/workflow source changed.
+
+Latest available integrated run remains [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) on immediately preceding docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, completed FAILURE 4/6: API/web/M5 Python/mail passed; PG17 and B2G-7.3 jobs failed before tests because Docker Hub returned HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`. Treat both suites as NOT RUN. GitHub returned no newer pull_request workflow run for final HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` at final verification. Prior run 49890196999 was 6/6 on earlier parent docs head ae35134, not current exact head. O7 final-tip closeout remains infra-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
