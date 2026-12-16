@@ -60,3 +60,8 @@ Only project-control/continuity documentation and the proposed plan/report were 
 - **M6: CLOSED / NOT ELIGIBLE.**
 
 Next action: owner review the proposed method and confirm provenance-backed 13 family and two listing issue IDs before any row-level proposal is written. If the original issue list cannot be recovered, the exact replacement scope must be separately approved. No canonical value is to be changed on the basis of this plan alone.
+
+
+## Library mirror handoff status
+
+The Library entry `/ApexJobMasterGPT.md` was listed as version ID `3`, 16,384 bytes, with Editor role. Canonical repository v3.5 contains 89,126 characters. The Library copy was materialized, but exact canonical bytes could not be fetched into the runtime container because network name resolution failed. No Library overwrite was attempted. The mirror remains unsynchronized; do not replace it with a partial file. Continue to use the repository-root manual as canonical and synchronize the mirror only when the exact bytes can be transferred and verified.
