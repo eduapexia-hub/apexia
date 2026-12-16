@@ -1,3 +1,13 @@
+## Session540 — O2 independent WordPress raw-source parity (17 December 2026)
+
+Exact test candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503), COMPLETED / SUCCESS, 6/6. The M5 Python suite passed 308/308. A test-side independent HTMLParser compares 39 pinned WordPress records (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1) to raw HTML-extracted expected text, rather than using only the production parser's retained `source_fields` sidecar. This is an incremental O2 evidence improvement, not a holdout or source-population closeout.
+
+**O2 remains PARTIAL / OPEN.** O1/O3 remain PARTIAL / OPEN; O4 remains limited to frozen P4 state/structural join scope; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate CI PASS only, with manual/device/deployed/privacy QA NOT RUN / UNVERIFIED. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+Full report: `session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md`.
+
+---
+
 ## Session539 — O2 WordPress source-row regression and exact-head CI (17 December 2026)
 
 PR #35 code/test candidate `dc56035406227201e4eef6f051dcff9f25e2267e` passed Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397), pull_request event, exact head, COMPLETED / SUCCESS, 6/6. The M5 Python readers/offline suite passed 307/307, including a new regression over 39 captured ITEMS from four existing verified WordPress profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1). The test checks every result's URL/origin/listing and title/description/date-field consistency with retained parser source fields.
