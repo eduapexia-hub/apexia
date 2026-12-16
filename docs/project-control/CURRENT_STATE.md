@@ -4,10 +4,10 @@
 - Added pure offline WBMSC reader and source-bound tests. Reuses Session507's 68/68 five-field parity baseline; no re-audit.
 - Capture SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; preserve 68 source rows and duplicate PDF href at rows 37/63.
 - Displayed date remains metadata; pagination unproven; state PARTIAL; zero Stage 1 cards. No PDF fetch or network acquisition.
-- Reader syntax compilation PASS; synthetic 68-row exercise PASS. Actual repository tests/full M5 suite NOT RUN; no CI dispatch.
+- M5 Python readers and offline contracts job PASS at exact HEAD b1e1123b0dc7b398027d8ebe99f1a14052d45c80 in Actions run 49879783744; compile step PASS; 304 tests ran, 0 failures/errors. Full integrated workflow still IN PROGRESS in web-regression; other completed jobs currently PASS.
 - M5-FA-051 SOURCE_CAPTURED_REVIEW_PENDING; R7/CF-M5-12 PARTIAL/OPEN; R2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
 - No canonical assignments/overlays, production/database/schema/migration/secrets/deployment/billing or PR lifecycle changes.
-- Next: run the exact new source-bound test and M5 reader suite on the committed candidate in an approved repository test environment.
+- Next: monitor the remaining web-regression job in integrated run 49879783744; do not treat the full workflow as passed until all jobs conclude.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
 
 ---
