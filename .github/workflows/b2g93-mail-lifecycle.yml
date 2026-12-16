@@ -137,6 +137,8 @@ jobs:
           if p["expected_routes"] != p["generated_routes"]:
               raise SystemExit("Expected/generated route counts differ")
           PY
+      - name: Check committed Jobs CSV projections (read-only)
+        run: npm run check:jobs-static-csv
       - name: Reconfirm protected canonical data and snapshot
         run: |
           git diff --exit-code -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv
