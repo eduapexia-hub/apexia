@@ -1136,3 +1136,11 @@ has_table_privilege confirms anon/auth have all seven privileges on public.mail_
 - The saved page has no visible pager/terminal marker. This is not proof of a complete listing. WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`, profile NOT_ASSESSED, zero Stage 1 cards; PDFs uninspected. The previous date-span note is corrected by a dated report to 30-Jul-2014–13-Mar-2026.
 - Existing M5 Python test job 294/294 passed at SHA `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed on the separate read-only anonymous Data API job. No new CI dispatched or canonical/source data changed.
 - Report: `session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. CF-M5-07 and CF-M5-12 remain open.
+
+
+## Current project checkpoint — Senior Session 508 (16 December 2026)
+
+- PR #36 adds an offline WBMSC parser candidate and ten regression tests; branch `senior/m5-wbmsc-capture-reader-2026-12-16`, code SHA `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`, PR OPEN/DRAFT/UNMERGED, stacked on PR #35.
+- Actions run 49657096014 completed SUCCESS 6/6. M5 Python job 304/304; read-only Data API, clean PostgreSQL 17 contract, B2G-7.3 synthetic, mail lifecycle and web regression all passed.
+- Parser is offline, unregistered and undispatched. It preserves 68 source observations including duplicate PDF references, marks pagination incomplete and blocks Stage 1 through the shared publication gate. PDFs unfetched; no canonical/source/production changes.
+- `M5-FA-051` remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED / zero Stage 1. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report: `session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`.

@@ -459,3 +459,21 @@ The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the co
 - Existing M5 Python job 152530557715 in Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`. The overall integrated workflow failed at the separate anonymous Data API job. Session507 dispatched no CI; descendant compares showed no M5 reader/test/fixture changes. Do not describe the whole workflow as passing or claim current-head CI.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. R7 / CF-M5-12 PARTIAL / OPEN; B2 / CF-M5-07 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007 / 010 / 011 OPEN, with F9.3-010 a production-change hard blocker.
 - **Next action:** prepare a bounded, offline WBMSC parser/test proposal on the pinned capture. It must preserve every source row, keep repeated hrefs attached to both observations, and return incomplete/no Stage 1 until positive terminal-page evidence exists. No network or PDF retrieval without exact owner approval.
+
+
+## 28. Latest continuation checkpoint — Senior Session 508 (16 December 2026)
+
+- Continue from Session508 report and tested code head `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46` on `senior/m5-wbmsc-capture-reader-2026-12-16`; PR #36 OPEN/DRAFT/UNMERGED is stacked on PR #35 exact base `f5a6f6798116539b9b554a17dbf44d255c71cc95`.
+- Added offline, source-specific WBMSC parser and ten tests. M5 Python job passed 304/304 at the exact candidate; integrated Actions run 49657096014 passed 6/6, including web regression, anonymous Data API, PostgreSQL 17 contract, B2G-7.3 and mail lifecycle.
+- Parser retains all 68 visible source rows, duplicate PDF href on source rows 37/63, treats displayed dates only as source metadata and rejects off-origin/non-PDF targets. As terminal pagination evidence is absent, it returns PARTIAL; shared `family_reader.build_cards` blocks Stage 1. Parser remains unregistered and undispatched.
+- `M5-FA-051` remains SOURCE_CAPTURED_REVIEW_PENDING / profile NOT_ASSESSED / zero Stage 1. No PDFs fetched, no identity or assignment mapping changed. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: continue the remaining CF-M5-07 family/authority reconciliation; keep the WBMSC parser unregistered until positive pagination terminality and source identity are established.
+
+
+## 29. Senior Session 514 — WBMSC exact-head regression refresh (16 December 2026)
+
+- PR #36 current head tested: 7a0b4e6f2735ff30001c13c84355a13d3dc70be9; base PR #35 f5a6f6798116539b9b554a17dbf44d255c71cc95; OPEN/DRAFT/UNMERGED. Actions run #365 (https://github.com/eduapexia-hub/apexia/actions/runs/49657762892) SUCCESS 6/6; M5 Python 304/304 including ten WBMSC parser tests.
+- Two commits since earlier parser test changed documentation/report/control files only; parser code/tests are unchanged.
+- Candidate remains offline, capture-bound, 68 rows, 68/68 fixture match, duplicate href preserved, date metadata only. Capture has no terminal-pagination evidence; state remains PARTIAL; shared publisher returns zero Stage 1; parser remains unregistered.
+- M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; 68 PDF files unfetched. R7 / CF-M5-12 partial/open; B2 / CF-M5-07 open; O1/O2 not complete; O6 open/not implemented. M5 NOT ACCEPTED; M6 CLOSED.
+- Read report docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md.

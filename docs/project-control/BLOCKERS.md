@@ -3333,3 +3333,8 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - Disposition: RAW CAPTURE BLOCKED BY CURRENT RUNTIME DNS; route scope SOURCE REVIEWED only. This is not evidence of origin outage or permission to bypass access controls.
 - Required next: same exact raw captures from a network-enabled approved environment after policy check, plus first-party evidence of the two domains' formal relationship. No retries from this runtime, no proxy/bypass, no canonical mutation.
 - M5-FA-023, Conflict001, B2 and CF-M5-07 remain OPEN. See Session506 report.
+
+
+## Session 514 — WBMSC reader acceptance remains partial
+
+PR #36 current head 7a0b4e6f2735ff30001c13c84355a13d3dc70be9 passed Actions run #365 6/6 and M5 Python 304/304. The parser's ten tests pass, but this does not resolve R7/CF-M5-12 or B2/CF-M5-07: WBMSC source capture remains single-page with no terminal-pagination evidence, parser stays PARTIAL/unregistered, shared publication gate emits zero Stage 1, and M5-FA-051 remains profile NOT_ASSESSED. O1/O2 remain partial overall and O6 remains unimplemented. No source/PDF fetch or canonical data change.

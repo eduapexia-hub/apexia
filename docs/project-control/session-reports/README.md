@@ -2476,3 +2476,17 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md](SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md) | Sole Senior — M5 WBMSC source capture / classifier-fixture parity | Offline structural review of the saved 68-row WBMSC listing: 68/68 exact parity with classifier fixture across serial/title/recruitment reference/date/PDF href; 67 distinct href targets, duplicate retained for rows 37/63; date-range note corrected to 30-Jul-2014 through 13-Mar-2026. Pagination terminality remains unproven, PDF attachments remain unfetched, profile NOT_ASSESSED and zero Stage 1 cards. Existing M5 Python job 294/294 passed at SHA 640263b; integrated workflow overall failed on separate anonymous Data API job. No new CI or source/canonical changes. |
+
+
+## New report — 2026-12-16 (Session 508)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md](SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md) | Sole Senior — WBMSC offline parser candidate | Added an unregistered WBMSC parser and ten tests. Exact Actions run 49657096014 passed 6/6; M5 Python job passed 304 tests. Parser preserves 68 source rows and duplicated PDF target, rejects off-origin/malformed inputs, and keeps PARTIAL/no-Stage1 because terminal pagination evidence is absent. No source or canonical mutation. |
+
+
+## New report — 16 December 2026 (Session 514)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md](SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md) | Sole Senior — WBMSC parser exact-head CI revalidation | PR #36 exact current head passed Actions run #365 6/6; M5 Python 304/304 including 10 WBMSC tests. Parser still PARTIAL/no Stage 1 due to missing terminal-pagination evidence; profile/identity open, no PDFs fetched. |

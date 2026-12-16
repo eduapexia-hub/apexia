@@ -3369,3 +3369,20 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Existing M5 Python job 152530557715 from Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed separately on read-only anonymous Data API. No new CI run. M5 test code/fixtures were not modified in descendants checked.
 - WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`; profile null / NOT_ASSESSED, pagination terminality unproven, no attachments fetched, zero Stage 1 cards. Family identity remains reconstructed under CF-M5-07. No register/overlay/canonical/app/production changes.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+
+
+## Session 508 — WBMSC offline parser candidate and exact-head CI
+
+- Candidate code SHA `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`, PR #36 on `senior/m5-wbmsc-capture-reader-2026-12-16`, stacked on PR #35 exact base `f5a6f6798116539b9b554a17dbf44d255c71cc95`.
+- Added `app/jobs/_watch/custom_wbmsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py`. Offline parser pinned to capture SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; exact `tender-tabl` schema; fixture parity 68/68; retains duplicate PDF target on rows 37/63; page dates are source metadata only.
+- The capture supplies no terminal-pagination evidence. Candidate remains PARTIAL / pagination_complete false; shared `family_reader.build_cards` returns `READER_STATE_NOT_COMPLETE` and zero Stage 1. Not registered or dispatched; PDFs not fetched.
+- Actions run 49657096014 SUCCESS 6/6 at code SHA `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`; M5 Python job 152945463443 SUCCESS 304 tests / 0 failures. Data API, PostgreSQL 17 migration contract, B2G-7.3 synthetic, mail-lifecycle and web-regression also SUCCESS.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`. No assignment, canonical, production or app dispatch mutation.
+
+
+## Session 514 — WBMSC current-head validation
+
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md.
+- PR #36 exact head 7a0b4e6f2735ff30001c13c84355a13d3dc70be9; Actions run #365 (https://github.com/eduapexia-hub/apexia/actions/runs/49657762892) SUCCESS 6/6.
+- M5 Python readers/offline contracts 304/304, including WBMSC parser 10/10.
+- Capture-bound parser still PARTIAL, zero Stage 1, unregistered; M5-FA-051 NOT_ASSESSED. No PDF fetch or canonical data change.
