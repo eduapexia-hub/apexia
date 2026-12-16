@@ -1,3 +1,13 @@
+## Session521 — CF-M5-07 reversible replacement-crosswalk plan (16 December 2026)
+
+- Report: session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md.
+- Proposed plan: evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md; DRAFT / OWNER REVIEW REQUIRED / NOT APPROVED FOR ADJUDICATION OR CANONICAL USE.
+- Frozen source blobs re-fetched on PR #35: historical 214 authorities 91f5f60ccd178c09152a90f330538e9d2006ce29; P4 parse metadata 9ac89ce78bbbecbc86c27119bf9a2319eb2f67e7; P4 readiness 779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f; current 268 authority catalogue 49b08381ec2af26409c3714860d9a094c4295b2d; reconstructed 62 M5 assignments 2aaeb9702e14429ed59f6ecdbd9350867e99b9f7; reader/evidence overlay a0113ddaa52de15caf28c667dbf02627b753634c; M5 decisions a5412e4afbd2c0b4a14536d5a586c2b41de77818; B0 recovery audit 22f12044f209a8afe41382b3464183a15cd9ab32.
+- Exact 13 family dispute IDs were not present in evidence inspected; no inference from the separate 19-row Session517 set. M5-FA-002 and -013 are listing URL truncation candidates only; their full P4 source strings are preserved and effective listing URLs remain blank.
+- No tests/build/CI, source acquisition, canonical data change or production change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session520 — original crosswalk and adjudication readiness (16 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md`.
