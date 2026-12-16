@@ -63,3 +63,9 @@ M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
 ## 6. Next action
 
 Keep the WBMSC parser unregistered. Continue the remaining B2 family/authority adjudications and only revisit WBMSC pagination when positive terminal-page evidence is available from an approved source capture. Preserve the zero-Stage-1 rule until both source-family and completeness gates pass.
+
+---
+
+## Session 514 exact-head revalidation addendum
+
+[Actions run #365](https://github.com/eduapexia-hub/apexia/actions/runs/49657762892) tested current PR #36 head 7a0b4e6f2735ff30001c13c84355a13d3dc70be9: SUCCESS 6/6. M5 Python 304/304, including 10/10 WBMSC parser-specific cases. The two intervening commits since the earlier test changed documentation/report/control files only. Parser remains PARTIAL / unregistered / zero Stage 1 because the capture lacks positive terminal-pagination evidence. M5-FA-051 remains NOT_ASSESSED; all 68 PDFs unfetched. No source, assignment, canonical, database, cache or deployment changes.
