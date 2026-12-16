@@ -69,3 +69,11 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - Preserve three layers separately: historical parser declaration (`custom` 101 / `nic` 91 / `s3waas` 22), observed platform/page family (P4 evidence: S3WaaS, WordPress, custom-HTML, custom-ASP/JSP, NIC portal), and operational reader disposition (verified/partial/blocked/non-reader/not-assessed plus fixtures, tests and pagination proof).
 - Residuals: keep the previous 13 family + 2 listing adjudications open; separately record 19 literal historic-parser/M5-family label differences among the 62; separately keep seven historic/current public-label differences; M5-FA-023 remains a high-priority identity conflict. Do not auto-map labels or infer modern reader family for the 152 historic hosts without later M5 assignments.
 - No canonical authority data, assignment family, host, URL, alias, role or reader code changed. B2 remains OPEN and B6 PARTIAL; G-02 remains FAIL until the complete relationship crosswalk is adjudicated.
+
+
+### Session518 addendum — CF-M5-07 / public-label disposition (16 December 2026)
+
+- The seven historic/current public-label field differences are classified in the Session518 report. Historical publicLabel was status-derived; current public_label is a separate corpus designation, with lifecycle preserved in status. This explains the field difference structurally; no owner-approved semantic migration decision was identified and no canonical change is approved.
+- The six legacy and one merger-pending states remain unchanged. wbbeprimary-org is still an evidence hold: exact-host official status is not established by the existing WBBPE first-party audit.
+- Keep CF-M5-07 OPEN for its 13 family + 2 listing row adjudications, and keep M5-FA-023 separately unresolved. The 19 parser/family labels and seven public-label differences are distinct comparison sets.
+- Session506's five-URL attempt is exhausted; do not repeat it or bypass policy. New acquisition requires a fresh exact, finite and authorised plan using an approved network-enabled environment.

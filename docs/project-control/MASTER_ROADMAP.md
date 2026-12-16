@@ -1,3 +1,15 @@
+## Session518 — M5 R2/R10 authority public-label and continuation update (16 December 2026)
+
+Session518 classified all seven historical/current public-label field differences from existing repository evidence. The historical generator derives publicLabel from lifecycle status; the current authority profile separates public_label (“Corpus designation”) from status. The six legacy and one merger-pending lifecycle states remain intact. This is a structural repository/code observation, not an owner-approved semantic migration decision. No canonical label/status change is authorised. The exact wbbeprimary-org WBBPE host remains an evidence hold because the existing first-party audit does not authenticate it as official.
+
+The 19 historical-parser/current-family rows remain classified by Session517. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Session506's five-URL read-only attempt is exhausted and did not produce raw capture/custody; do not repeat it or bypass site policy from this runtime. Further acquisition requires an exact finite scope and policy-compliant approved environment. Next unblocked R2 work is a specific remaining CF-M5-07 family/listing row mismatch or evidence contradiction using existing repository records only; do not restart broad source/site research.
+
+PR #35 remains OPEN / DRAFT / UNMERGED on its existing branch and original PR #32 base. PR #36 remains untouched; its base ref names the PR #35 branch but its recorded base SHA has lagged the documentation-only relay commits. Re-fetch exact refs and compare before stack operations. No rebase, retarget, merge, or production change.
+
+Exact tested application/workflow candidate remains ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7, Actions 49611328100 6/6 and standalone Actions 49611328116 pass at that exact SHA only. Session518 docs/control changes are not a new test candidate. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See the Session518 report and current control centre.
+
+---
+
 ## Session505 — R10 current-state and B2 blocker reconciliation (16 December 2026)
 
 Live PR #35 remains OPEN / DRAFT / UNMERGED as a child of PR #32, which also remains OPEN / DRAFT / UNMERGED. The branch ref and PR metadata agreed at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`. Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` remains the exact tested application/workflow SHA (Actions 49611328100 6/6; standalone 49611328116 PASS); the 37-commit / 25-path descendant comparison is documentation/control-only. No new CI run.
