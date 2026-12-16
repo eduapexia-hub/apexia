@@ -6,7 +6,7 @@
 **Branch / PR:** `senior/m5-r10-current-head-reconciliation-2026-12-15` / PR #35  
 **PR state:** OPEN / DRAFT / UNMERGED  
 **PR base:** PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`  
-**Live PR head at handoff:** `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`
+**Session529 starting HEAD:** `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`
 
 ## 1. Purpose and exact scope
 
