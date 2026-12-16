@@ -390,3 +390,9 @@ Latest available integrated run remains [49897895349](https://github.com/eduapex
 ## Session534 CI retry state (17 December 2026)
 
 GitHub accepted rerun of failed jobs only for Actions 49897895349, attempt 2. At last poll it was PENDING with no new job records; it remains bound to parent docs/code head e6a0d2fafdfb6d3761680d4c66921dd0c22f393a. No pass is inferred. Next senior should poll existing run 49897895349 attempt 2; don't start another retry before it completes.
+
+---
+
+## Session534 failed-job retry final result (17 December 2026)
+
+Actions 49897895349 attempt 2 completed FAILURE. PostgreSQL 17 and B2G-7.3 jobs failed before tests with Docker authentication required / incorrect username-password while pulling public postgres:17 and node:22.23.5-bookworm-slim. Attempt1 returned HTTP429. Other four jobs passed; both suites NOT RUN. Workflow inspection showed no Docker login step or repository Docker credential in those jobs. No credentials touched and no further retries. O7 infrastructure-incomplete; M5 NOT ACCEPTED; M6 CLOSED.

@@ -115,3 +115,14 @@ Latest exact HEAD: `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`. Latest observed a
 ## CI retry state after Session534 final verification
 
 GitHub accepted a retry of only the two failed jobs in Actions run `49897895349` (attempt 2). At final poll the run was PENDING, still bound to parent docs/code head `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; no attempt-2 job records were yet available. This is NOT a pass and the two suites remain unresolved until the actual retry job conclusions are fetched. The retry does not modify repository or production source. Next senior: poll existing run `49897895349` attempt 2; do not start another retry unless attempt 2 completes unsuccessfully or is cancelled.
+
+## 10. Failed-job retry final result — attempt 2 (17 December 2026)
+
+The targeted retry of only failed jobs in Actions `49897895349` completed **FAILURE** on attempt 2:
+- PostgreSQL 17 job `153781453048`: Docker pull `postgres:17` repeatedly returned `authentication required - incorrect username or password` before the service started.
+- B2G-7.3 job `153781453383`: explicit Docker pull `node:22.23.5-bookworm-slim` returned `authentication required - incorrect username or password` before tests started.
+- The other four jobs remained SUCCESS: Data API `153781454963`, M5 Python readers `153781455945`, web regression `153781543415`, mail lifecycle `153781549846`.
+
+Attempt 1 returned Docker Hub HTTP 429; attempt 2 changed to auth-required errors. Both suites are NOT RUN, not assertion failures. Workflow inspection of `.github/workflows/b2g93-mail-lifecycle.yml` confirms the PostgreSQL service image at lines 175–187 and direct Node image pull at lines 200–221; neither job has a Docker login step or repository-supplied Docker credential. Do not infer an invalid repository secret. No Docker credential was inspected or changed.
+
+No further retries were initiated. Treat this as Docker Hub/hosted-runner image-pull authentication blocker until a verified registry approach is available. No application, test, fixture, workflow, production or PR lifecycle source change was made. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

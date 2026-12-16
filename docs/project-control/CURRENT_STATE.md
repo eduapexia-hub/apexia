@@ -1,3 +1,11 @@
+## Session534 — failed-job retry final result (17 December 2026)
+
+Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) attempt 2 completed FAILURE. Only the two container-dependent jobs failed, both before tests: PostgreSQL service pull `postgres:17` and B2G-7.3 Node image pull `node:22.23.5-bookworm-slim` returned **authentication required — incorrect username or password**. Attempt 1 had returned HTTP 429. Four jobs remained successful (anonymous Data API, web regression, M5 Python readers/offline contracts, mail lifecycle). Treat PG17 and B2G-7.3 suites as NOT RUN, not test failures.
+
+Workflow inspection of `.github/workflows/b2g93-mail-lifecycle.yml` confirms these are direct public Docker Hub pulls (PG service lines 175–187; B2G-7.3 pull lines 200–221) without Docker login or repo-supplied credentials. Do not infer a bad repository secret; no credential was inspected/changed. No further retry was initiated. O7 remains infra-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session534 final publication-head note — 17 December 2026
 
 After the final-tip CI clarification was recorded, this documentation/control correction was published as commit `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`, advancing PR #35 from `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` to current HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` by fast-forward. PR #35 remains OPEN / DRAFT / UNMERGED on the same PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.

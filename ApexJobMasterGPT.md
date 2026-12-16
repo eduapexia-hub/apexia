@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.17 · **Issued:** 17 December 2026  
+**Version:** 3.18 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -696,3 +696,15 @@ After the final-tip CI clarification was recorded, this documentation/control co
 The correction commit is project-control/continuity documentation only; no application, reader, test, fixture or workflow source changed. The latest available integrated run remains [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349), targeted at parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, and completed FAILURE 4/6: four jobs passed; PG17 and B2G-7.3 jobs failed before test start on Docker Hub HTTP 429. GitHub returned no newer pull_request workflow run associated with `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` at final verification. The prior full 6/6 remains run `49890196999` on earlier parent docs head ae35134; do not call either prior run an exact test of `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`.
 
 Latest exact HEAD: `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`. Latest observed automated state: run `49897895349` on parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, 4/6, with two infrastructure-blocked suites NOT RUN. O7 current final-tip closeout remains infrastructure-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session534 failed-job retry final result — 17 December 2026
+
+The targeted failed-job retry (Actions run `49897895349`, attempt 2) completed FAILURE. The same two container jobs failed before test start:
+- PostgreSQL 17 service pull `postgres:17`: repeated Docker response **authentication required — incorrect username or password**.
+- B2G-7.3 explicit pull `node:22.23.5-bookworm-slim`: Docker response **authentication required — incorrect username or password**.
+
+All other four jobs stayed SUCCESS: read-only anonymous Data API, web regression, M5 Python readers/offline contracts and mail lifecycle. The PostgreSQL and B2G-7.3 suites remain NOT RUN. Attempt 1 had Docker Hub HTTP 429; attempt 2 changed to auth-required errors. The workflow source `.github/workflows/b2g93-mail-lifecycle.yml` declares the public PostgreSQL service image at lines 175–187 and directly pulls the public Node image at lines 200–221. Neither job has a Docker login step or repo-supplied Docker credential. Do not infer a bad repository secret; no Docker credentials were exposed or changed. This is a Docker Hub/hosted-runner pull/authentication blocker until independently resolved.
+
+No further retries were initiated. Do not alter workflow images or add credentials without a verified registry approach and safe credential source. Current source/test/workflow files remain unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
