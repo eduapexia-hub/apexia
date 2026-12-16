@@ -86,3 +86,13 @@ The owner has confirmed **O1–O7 as written in M5_BASELINE.md §O, without amen
 - **O7 AUTOMATED CURRENT-CANDIDATE EVIDENCE PASS; FINAL M5 CLOSEOUT OPEN:** candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), all 6/6 jobs, and standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116). Jobs: web regression, clean synthetic PostgreSQL 17 migration contract, read-only anonymous Data API, B2G-7.3 network-disabled synthetic adapters, M5 Python readers/offline contracts, mail lifecycle. This is automated source-candidate evidence, not production security or deployment proof. Manual/device/accessibility/data-rights/deployed provider checks remain NOT RUN / UNVERIFIED where no evidence exists.
 
 GitHub compare `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to the Session502 starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b` reports 25 commits and documentation-only changed paths. Session502 adds only documentation/control records and does not claim a fresh application test run. R10's 53/53 first-pass joins remain traceability only. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+
+## Session 532 addendum — targeted O2 source URL and verbatim-field assertions (17 December 2026)
+
+The existing WBCSC and WBMSC source-capture readers are now covered by stronger row-level O2 assertions in `test_custom_wbcsc_reader.py` and `test_custom_wbmsc_reader.py`:
+
+- WBCSC's 15 captured first-page items are each asserted to carry the exact listing/source URL; the absent description and application-window fields remain null; each item retains a nonempty displayed-date source field. Its explicit first/last title/date assertions remain as before.
+- WBMSC's 68 items continue to match the pinned capture-derived fixture for title, serial, recruitment number, displayed date and raw attachment href. Every row is additionally asserted to carry the exact listing/source URL and to leave description/start/end raw/parsed fields null where the captured source exposes no such values.
+
+**Disposition remains O2 PARTIAL / OPEN.** This extends source-bound test coverage for two captured custom ASP/JSP candidates; it does not cover all 62 reconstructed assignment rows, the 50 NOT_ASSESSED source dispositions, or resolve the family identity crosswalk. Both real source results remain PARTIAL and zero Stage 1 because pagination is not proven. The exact changed-test SHA must pass the integrated workflow before any automated-pass wording is used.

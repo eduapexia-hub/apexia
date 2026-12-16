@@ -1,3 +1,12 @@
+## Session532 — targeted O2 source URL / null-field coverage (17 December 2026)
+
+- **O2 remains PARTIAL / OPEN.** WBCSC source-bound tests now assert that all 15 captured first-page items retain the exact source/listing URL, do not invent description or application-window dates, and retain a displayed source-date field. WBMSC's 68-row source-fixture parity loop now additionally asserts the exact source/listing URL and null description/start/end raw/parsed fields on every item.
+- These tests apply only to the two pinned custom ASP/JSP captures, both of which remain PARTIAL / zero Stage 1 because pagination is unproven. No host/family denominator or identity is resolved; the remaining NOT_ASSESSED rows remain.
+- CI must be verified on the exact test-change SHA; no pass is claimed until then. O2 cannot be promoted from this bounded assertion improvement.
+- O1 / CF-M5-11 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session531 — O1 / CF-M5-11 fixture coverage reconciliation (17 December 2026)
 
 - **O1 remains PARTIAL / NOT PASSED. CF-M5-11 remains PARTIAL / OPEN.** The old statement "no WordPress/custom fixtures" is corrected: four source-bound WordPress HTML fallback fixtures/profiles now exist; WBCSC and WBMSC have captured source pages with offline parser tests.

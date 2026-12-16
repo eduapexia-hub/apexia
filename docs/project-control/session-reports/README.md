@@ -1,3 +1,11 @@
+## New report — 17 December 2026 (Session 532)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 532 — M5 O2 source URL and verbatim-field assertions](SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md) | Senior / `M5-R7-O2-CUSTOM-READER-SOURCE-URL-ASSERTIONS-532` | Adds source-bound exact listing/source URL and null source-field assertions across 15 WBCSC and 68 WBMSC captured items. Reader code/captures unchanged; O2 remains PARTIAL / OPEN pending exact-SHA CI and broader denominator coverage. |
+
+---
+
 ## New report — 17 December 2026 (Session 531)
 
 | Report | Agent / task | Summary |

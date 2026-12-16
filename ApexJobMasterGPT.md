@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.12 · **Issued:** 17 December 2026  
+**Version:** 3.13 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -636,4 +636,16 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - CF-M5-12 / O3 remains PARTIAL; CF-M5-15 / O5 remains blocked on authoritative read-only production schema/migration evidence and approved Stage 1/2 contract; F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER. O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - No production/database/canonical/secret/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md`.
+
+
+
+### Session532 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-O2-CUSTOM-READER-SOURCE-URL-ASSERTIONS-532`. Read Session532 report and O2 evidence-map addendum before further work.
+- PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15` starting HEAD `d660b9058f1ee8aeac7028a167eabeeda2e422de`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; preserve OPEN / DRAFT / UNMERGED status. Re-fetch live refs before any further write.
+- Two source-bound test files now assert exact source/listing URL for every item (15 WBCSC, 68 WBMSC), and null description/application-window fields where those sources expose none. WBMSC retains full title/serial/recruitment-number/display-date/raw-href comparison with the pinned CSV fixture. No reader implementation, capture, expected fixture or workflow changed.
+- The new exact-candidate integrated CI result is PENDING. Do not claim a test pass or update O7 until the Actions run is fetched and checked against the precise new head. O2 remains PARTIAL / OPEN; two captured hosts do not close the 62-row reconstructed denominator or the 50 NOT_ASSESSED source rows.
+- O1 / CF-M5-11 remains PARTIAL / OPEN; CF-M5-07 G0 remains OPEN; O3 / CF-M5-12 PARTIAL; O5 / CF-M5-15 remains blocked; F9.3-010 production write hard block; O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production/database/canonical/credential/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md`.
 

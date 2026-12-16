@@ -48,6 +48,14 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
             self.assertEqual(fields["display_date_raw"], fixture["source_display_date"])
             self.assertEqual(fields["attachment_href_raw"], fixture["source_attachment_href"])
             self.assertEqual(fixture["source_capture_sha256"], CAPTURE_SHA256)
+            self.assertTrue(item["source_url"])
+            self.assertEqual(item["source_url"], LISTING_URL)
+            self.assertEqual(item["listing_url"], LISTING_URL)
+            self.assertIsNone(item["description"])
+            self.assertIsNone(item["start_raw"])
+            self.assertIsNone(item["start_date"])
+            self.assertIsNone(item["end_raw"])
+            self.assertIsNone(item["end_date"])
 
     def test_repeated_pdf_target_keeps_both_distinct_source_rows(self):
         rows = self.result["items"]

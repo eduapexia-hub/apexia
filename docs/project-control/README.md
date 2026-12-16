@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session532 (17 December 2026)
+
+Session532 strengthened the O2 source URL/null-field assertions in the WBCSC and WBMSC captured-reader tests without changing reader code or captures. All 15 WBCSC partial-result rows and all 68 WBMSC partial-result rows are now checked for the exact listing/source URL and for no invented description/application-window dates; WBMSC's source columns continue to be compared against the pinned source fixture. CI for the exact new test SHA is pending. **O2 remains PARTIAL / OPEN; O1/CF-M5-11 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session532 report](session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md).
+
+---
+
 ## Current project checkpoint — Senior Session531 (17 December 2026)
 
 Session531 corrected the stale CF-M5-11 fixture statement: the current tree has four source-bound WordPress HTML fallback profiles and WBCSC/WBMSC custom ASP/JSP parser/test pairs, in addition to S3WaaS fixtures. Both custom source readers remain PARTIAL / zero Stage 1; custom-HTML has only a historical-only SHG capture/no verified reader; two NIC assignments remain NOT_ASSESSED with no capture/reader. The 62-row P4 family split remains reconstructed pending CF-M5-07. **CF-M5-11 remains PARTIAL / OPEN; O1 remains PARTIAL / NOT PASSED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session531 report](session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md).

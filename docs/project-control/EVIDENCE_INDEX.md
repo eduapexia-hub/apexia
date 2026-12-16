@@ -1,3 +1,12 @@
+## Session532 — O2 source URL and null source-field assertions (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md`.
+- WBCSC test target: `app/jobs/_tests/m5/test_custom_wbcsc_reader.py`; source reader unchanged at blob `1cf44e2d2020fc3ac99057399de8d69ab95efad0`; capture `run-45569485098/wbcsc-org-in/route-01.html`, raw SHA-256 `8d2b0d9de0d6a0f24cc40b294053157e0386568b1febfc096d7d5121f7e36f26`; tests now assert source/listing URL and null non-source fields for all 15 partial results.
+- WBMSC test target: `app/jobs/_tests/m5/test_custom_wbmsc_reader.py`; source reader unchanged at blob `e4783a9fbbe1c4da98c32ec39d06ed49272dfd2f`; capture `run-45691273691/wbmsc-gov-in/route-01.html`, raw SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; existing 68-row fixture parity loop retained and now checks source/listing URL plus null description/start/end raw/parsed fields for every row.
+- O2 remains PARTIAL / OPEN. CI status is pending for the exact test-change candidate; do not infer a pass.
+
+---
+
 ## Session531 — CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md`.

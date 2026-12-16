@@ -1,3 +1,14 @@
+## Session532 — O2 source URL / verbatim-field assertions (17 December 2026)
+
+- PR #35 start HEAD `d660b9058f1ee8aeac7028a167eabeeda2e422de`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; OPEN / DRAFT / UNMERGED.
+- Added source-bound assertions to WBCSC and WBMSC custom reader tests. For all 15 WBCSC extracted rows, asserts exact listing/source URL, no fabricated description or application-window dates, and a retained displayed-date source field. For all 68 WBMSC rows, the existing source-fixture title/serial/recruitment-number/display-date/attachment-href comparison now also asserts exact source/listing URL and null description/start/end fields.
+- Reader code, raw captures, expected-value fixture, workflows and canonical assignments unchanged. CI result pending exact new SHA; no pass claimed here.
+- O2 remains PARTIAL / OPEN; the two captured hosts do not close the 62-host denominator, other NOT_ASSESSED source rows or family identity. O1/CF-M5-11 remains PARTIAL / OPEN.
+- CF-M5-07 G0 OPEN; O3 PARTIAL; O5/F9.3-010 blocked; O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- See [Session532 report](session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md).
+
+---
+
 ## Session531 — M5 CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
 
 - Starting PR #35 HEAD `2ff71372e7f3b83d45b8743081a0fe1c430ed887`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.

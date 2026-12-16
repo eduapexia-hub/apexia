@@ -32,6 +32,16 @@ class WBCSCSourceFixtureTests(unittest.TestCase):
     def test_first_page_parses_all_fifteen_visible_listview_items(self):
         result = read_listing(self.html, LISTING_URL)
         self.assertEqual(len(result["items"]), 15)
+        for item in result["items"]:
+            self.assertTrue(item["source_url"])
+            self.assertEqual(item["source_url"], LISTING_URL)
+            self.assertEqual(item["listing_url"], LISTING_URL)
+            self.assertIsNone(item["description"])
+            self.assertIsNone(item["start_raw"])
+            self.assertIsNone(item["start_date"])
+            self.assertIsNone(item["end_raw"])
+            self.assertIsNone(item["end_date"])
+            self.assertTrue(item["source_fields"]["wbcsc_listview"]["display_date_raw"])
         first = result["items"][0]
         self.assertEqual(first["title"],
             "NOTICE : REQUISITION FOR THE POST OF ASSISTANT PROFESSOR IN GOVT.-AIDED GENERAL DEGREE & TEACHERS' TRAINING COLLEGES")
