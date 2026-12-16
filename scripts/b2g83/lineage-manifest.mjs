@@ -78,14 +78,14 @@ function treeArtifact(root,commit,filePath){
   }).filter(entry=>entry.path===filePath);
   if(found.length!==1)throw new Error((found.length?"AMBIGUOUS_GIT_TREE_PATH:":"LINEAGE_PATH_MISSING_FROM_RELEASE:")+filePath);
   const entry=found[0];
-  if(entry.type!=="blob"||!["100644","100755"].includes(entry.mode)||!/[a-f0-9]{40}/i.test(entry.sha))throw new Error("LINEAGE_PATH_NOT_A_REGULAR_FILE:"+filePath);
+  if(entry.type!=="blob"||!["100644","100755"].includes(entry.mode)||!/^[a-f0-9]{40}$/i.test(entry.sha))throw new Error("LINEAGE_PATH_NOT_A_REGULAR_FILE:"+filePath);
   const size=git(root,["cat-file","-s",entry.sha]).trim();
   if(!/^\d+$/.test(size)||!Number.isSafeInteger(Number(size)))throw new Error("INVALID_GIT_BLOB_SIZE:"+filePath);
   return {path:filePath,mode:entry.mode,type:entry.type,gitBlobSha:entry.sha.toLowerCase(),byteLength:Number(size)};
 }
 export async function buildLineageManifest({repoRoot,releaseCommit,sourceSnapshots=SOURCE_SNAPSHOTS,workstreams=SOURCE_WORKSTREAMS,unmappedArtifacts=UNMAPPED_ARTIFACTS,validationHarness=VALIDATION_HARNESS,sourceSystemObservation=SOURCE_SYSTEM_OBSERVATION,governanceObservations=GOVERNANCE_OBSERVATIONS}){
   if(typeof repoRoot!=="string"||!repoRoot.trim())throw new TypeError("repoRoot is required.");
-  if(typeof releaseCommit!=="string"||!/[a-f0-9]{40}/i.test(releaseCommit))throw new TypeError("releaseCommit must be a full 40-character Git commit SHA.");
+  if(typeof releaseCommit!=="string"||!/^[a-f0-9]{40}$/i.test(releaseCommit))throw new TypeError("releaseCommit must be a full 40-character Git commit SHA.");
   const root=path.resolve(repoRoot); await assertRepository(root,releaseCommit);
   const works=workstreams.map(work=>{
     if(!work||typeof work.id!=="string"||!work.id)throw new TypeError("Each workstream requires an id.");

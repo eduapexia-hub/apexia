@@ -35,9 +35,10 @@ test("manifest rejects missing paths",async t=>{
   const {root,commit}=await fixture(t);await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:commit,sourceSnapshots:["missing.json"],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/LINEAGE_PATH_MISSING_FROM_RELEASE/);
 });
 test("manifest rejects malformed release identity and unsafe paths",async t=>{
-  const {root}=await fixture(t);
+  const {root,commit}=await fixture(t);
   await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:"short",sourceSnapshots:[],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/full 40-character Git commit SHA/);
-  await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:"c".repeat(40),sourceSnapshots:["../escape"],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/UNSAFE_REPOSITORY_PATH/);
+  await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:"a".repeat(40)+"x",sourceSnapshots:[],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/full 40-character Git commit SHA/);
+  await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:commit,sourceSnapshots:["../escape"],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/UNSAFE_REPOSITORY_PATH/);
   await assert.rejects(buildLineageManifest({repoRoot:root,releaseCommit:"d".repeat(40),sourceSnapshots:[],workstreams:[],unmappedArtifacts:[],validationHarness:[]}),/fatal|RELEASE_COMMIT_NOT_RESOLVED_EXACTLY/i);
 });
 test("manifest rejects symlinks in the release tree",async t=>{
