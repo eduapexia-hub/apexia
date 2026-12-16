@@ -5,10 +5,10 @@
 - Start HEAD `b8bcae41700bda9542a7182392c201b4a4a580c3`; PR #35 OPEN / DRAFT / UNMERGED; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
 - Reused Session507's frozen 68-row source/fixture baseline; no re-audit.
 - Added offline WBMSC reader and source-bound tests. Preserves all rows and duplicate PDF target; strict row/origin checks; displayed dates remain metadata; pagination unknown; PARTIAL; zero cards.
-- Actions run 49879783744 on exact commit b1e1123b0dc7b398027d8ebe99f1a14052d45c80: M5 Python readers job PASS, compile step PASS, 304 tests/0 failures/errors. Integrated run remains in progress in web-regression; no full-workflow pass claimed.
+- Actions run 49879783744 on exact commit b1e1123b0dc7b398027d8ebe99f1a14052d45c80: M5 Python readers job PASS, compile step PASS, 304 tests/0 failures/errors. Integrated run 49879783744 ended CANCELLED: five of six jobs SUCCESS; web-regression cancelled during production-build step; no full-workflow pass claimed.
 - No PDF/network acquisition, canonical data, production or PR lifecycle changes.
 - R7 PARTIAL/OPEN; R2 OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
-- Next: monitor remaining web-regression job in run 49879783744 and record final workflow conclusion.
+- Next: assess the cancelled web-regression job and use an approved test trigger if a rerun is available.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
 
 ---

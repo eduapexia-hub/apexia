@@ -27,11 +27,11 @@ Tests cover capture SHA, all 68 rows and serial order, five-field parity against
 - Python syntax compilation of reader source: PASS.
 - Synthetic 68-row parser exercise: PASS (rows retained, duplicate target retained, PARTIAL state, zero cards, malformed row flagged).
 - Actions run [49879783744](https://github.com/eduapexia-hub/apexia/actions/runs/49879783744), exact candidate SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`: M5 Python readers and offline contracts job **PASS**; compile step PASS; **304 tests, 0 failures, 0 errors**.
-- The overall integrated workflow remains IN PROGRESS in the web-regression job at this report update; no full-workflow pass is claimed. Session507 source/fixture meta-check is reused, not re-audited.
+- Overall run 49879783744 ended **CANCELLED**: five of six jobs completed SUCCESS; web-regression was cancelled during its production-build step. The M5 Python readers job independently passed 304/304. No full-workflow pass is claimed. Session507 source/fixture meta-check is reused, not re-audited.
 
 ## 5. Acceptance truth and non-actions
 
-**OFFLINE PARSER IMPLEMENTED; SOURCE-BOUND TESTS ADDED; M5 PYTHON READER JOB AUTOMATED-PASS (304/304) AT THE EXACT COMMIT.** M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING; pagination NOT_ASSESSED; zero Stage 1 cards. This does not verify the live reader profile, terminal completeness, PDF content, vacancy status or P4 family/authority mapping. R7 / CF-M5-12 remains PARTIAL / OPEN; CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+**OFFLINE PARSER IMPLEMENTED; SOURCE-BOUND TESTS ADDED; M5 PYTHON READER JOB AUTOMATED-PASS (304/304) AT THE EXACT COMMIT; INTEGRATED WORKFLOW CANCELLED WITH WEB-REGRESSION INCOMPLETE.** M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING; pagination NOT_ASSESSED; zero Stage 1 cards. This does not verify the live reader profile, terminal completeness, PDF content, vacancy status or P4 family/authority mapping. R7 / CF-M5-12 remains PARTIAL / OPEN; CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
 No source/network acquisition, PDF fetch, canonical data, production, database, schema, migration, secret, deployment, billing or PR lifecycle change. No merge, close, rebase, retarget or force-push.
 

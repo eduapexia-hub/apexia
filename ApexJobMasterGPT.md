@@ -593,5 +593,5 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Added `app/jobs/_watch/custom_wbmsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py` for the pinned M5-FA-051 capture.
 - Reuse Session507's exact 68-row / five-field source-fixture baseline; no re-audit, live fetch or PDF fetch.
 - Preserve duplicate PDF target observations (rows 37 and 63); displayed dates are not application dates; pagination remains unproven; state PARTIAL; Stage 1 cards zero.
-- M5 Python readers and offline contracts job passed at exact commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80` in Actions run `49879783744`; compile step passed; 304 tests, 0 failures/errors. The integrated workflow remains in progress in web-regression; do not claim full workflow pass yet.
-- Next: monitor the remaining web-regression job and record the integrated workflow conclusion. R7 PARTIAL/OPEN; M5 not accepted; M6 closed/not eligible.
+- M5 Python readers and offline contracts job passed at exact commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80` in Actions run `49879783744`; compile step passed; 304 tests, 0 failures/errors. Integrated run 49879783744 ended CANCELLED: five of six jobs succeeded; web-regression was cancelled during its production-build step. The M5 reader job itself passed 304/304. Do not claim full integrated workflow pass.
+- Next: assess the cancelled web-regression job and use an approved test trigger if a rerun is available. R7 PARTIAL/OPEN; M5 not accepted; M6 closed/not eligible.

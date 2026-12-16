@@ -4,10 +4,10 @@
 - Added pure offline WBMSC reader and source-bound tests. Reuses Session507's 68/68 five-field parity baseline; no re-audit.
 - Capture SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; preserve 68 source rows and duplicate PDF href at rows 37/63.
 - Displayed date remains metadata; pagination unproven; state PARTIAL; zero Stage 1 cards. No PDF fetch or network acquisition.
-- M5 Python readers and offline contracts job PASS at exact HEAD b1e1123b0dc7b398027d8ebe99f1a14052d45c80 in Actions run 49879783744; compile step PASS; 304 tests ran, 0 failures/errors. Full integrated workflow still IN PROGRESS in web-regression; other completed jobs currently PASS.
+- M5 Python readers and offline contracts job PASS at exact HEAD b1e1123b0dc7b398027d8ebe99f1a14052d45c80 in Actions run 49879783744; compile step PASS; 304 tests ran, 0 failures/errors. Integrated workflow run 49879783744 ended CANCELLED: five of six jobs completed SUCCESS; web-regression was cancelled during its production-build step. M5 Python readers job independently PASS (304 tests).
 - M5-FA-051 SOURCE_CAPTURED_REVIEW_PENDING; R7/CF-M5-12 PARTIAL/OPEN; R2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
 - No canonical assignments/overlays, production/database/schema/migration/secrets/deployment/billing or PR lifecycle changes.
-- Next: monitor the remaining web-regression job in integrated run 49879783744; do not treat the full workflow as passed until all jobs conclude.
+- Next: assess the cancelled web-regression job and use an approved test trigger if a rerun is available; do not claim integrated workflow PASS.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md`.
 
 ---
