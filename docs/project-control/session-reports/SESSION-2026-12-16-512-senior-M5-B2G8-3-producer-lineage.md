@@ -49,3 +49,10 @@ B2G-8.3 IN PROGRESS / NOT SEALED. M5 NOT ACCEPTED. B2-F G-11 DEFERRED / OPEN / N
 ## 7. Next action
 
 Build a deterministic read-only lineage manifest with exact source/output blob SHAs and generator revisions, unsigned, not a trust root and unconsumed by the service worker. Keep cache admission zero. Obtain explicit owner disposition for the 27 UNTRACED public posts before offline review of these records or their derived composites.
+
+
+---
+
+## Session 513 continuation — unsigned lineage manifest completed
+
+Session513 added a deterministic read-only lineage manifest and integrated CI step. [Run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787) passed 6/6 at exact head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf; B2G-8.3 31/31; M5 Python 294/294; CSV parity 5/5. Manifest covers 30 artifacts, six source snapshots and four workstreams; records one legacy unmapped search-index artifact and one owner-disposition issue. Digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. It is unsigned, not a trust root and cannot authorize cache admission. The 27-post RL1/R9 issue and independent trust/runtime gates remain open.
