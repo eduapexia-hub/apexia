@@ -340,3 +340,16 @@ O4 remains PASS for frozen P4 state enumeration and 62-host structural join only
 - R7 / CF-M5-12 remains PARTIAL / OPEN; B2 / CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007/010/011 remain open with F9.3-010 the production DDL/ACL/RPC/migration hard blocker.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
 - **Next bounded action:** prepare a pure offline WBMSC parser/test proposal against the pinned capture. It must preserve all 68 source rows and duplicate attachment target as separate row observations, keep pagination completeness unproven and emit zero Stage 1 cards unless positive terminal-page evidence and the other publication gates are later met. No new source request or attachment fetch without exact owner approval.
+
+
+---
+
+## Session535 — current state (17 December 2026)
+
+- PR #35 branch and metadata verified at starting HEAD `4648e2040b288ec0a00a45a856a0dfeed16d017f`; OPEN / DRAFT / UNMERGED; base remains PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Exact PR event Actions run `49899650614` on HEAD `4648e204...`: 4/6 passed (anonymous Data API, M5 Python readers, web regression, mail lifecycle). PostgreSQL 17 and B2G-7.3 jobs failed during public image pulls before tests; both suites NOT RUN. No assertion failure.
+- Compare from exact 6/6 source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` to starting HEAD is 27 commits ahead / 0 behind / 17 paths; all paths are project-control/session docs. The 6/6 result is bound only to `750d6a4`; current HEAD has the separate 4/6 result.
+- O6/WP-M5.7 evidence packet prepared from pinned P4/capture data only. Frozen P4 population: 145 total = 62 parseable, 46 no-answer, 21 not-found, 16 needs-browser. The 16 browser candidates remain a scope decision, not live-verified browser-only sources. SHG M5-FA-033 is a server-fetchable historical archive, not a browser-only source; WBLLROA M5-FA-049 is a document archive, not recruitment feed. No archive reader exists in inspected code/test paths; O6 remains OPEN / NOT IMPLEMENTED.
+- ECR Public registry alternative assessed and not applied: anonymous shared-IP transfer limits can themselves cause 429 failures on hosted runners; no owner-controlled authenticated path exists. No workflow change, credential, paid service or retry.
+- O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 pass remains snapshot-only; O7 4/6 infra-incomplete. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

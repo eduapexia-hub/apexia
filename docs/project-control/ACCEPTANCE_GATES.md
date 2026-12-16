@@ -68,3 +68,18 @@
 - Previous parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed 6/6 in Actions `49890196999`; the application/test/workflow source tree is unchanged in the docs-only descendant.
 - O7 current-tip closeout is infrastructure-incomplete pending clean rerun or an explicit documented NOT RUN disposition. Do not state current HEAD is 6/6.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session535 addendum — 17 December 2026
+
+| Gate | Position after exact-head recheck |
+|---|---|
+| O1 / CF-M5-11 | PARTIAL / OPEN; reader-family ITEMS/EMPTY coverage incomplete |
+| O2 | PARTIAL / OPEN; source-bound assertions cover WBCSC and WBMSC captures only; both remain partial / zero Stage 1 |
+| O3 / CF-M5-12 | Accuracy OPEN; no defensible independent holdout |
+| O4 | PASS only for frozen 145-host P4 state enumeration and 62/62 structural join |
+| O5 / CF-M5-15 | PARTIAL / BLOCKED; persistence contract and production schema gate unresolved |
+| O6 / WP-M5.7 | OPEN / NOT IMPLEMENTED; 16 P4 NEEDS-BROWSER candidates require explicit scope decision; no archive reader/test exists |
+| O7 | Current PR event HEAD `4648e204...`, run `49899650614`: 4/6; PostgreSQL 17 and B2G-7.3 suites did not start due image-pull failures |
+
+The 16 P4 NEEDS-BROWSER rows are a frozen readiness-snapshot category, not a fresh browser-only assessment. Keep the 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND rows distinct. M5-FA-033 is a server-fetchable historical archive and M5-FA-049 is a non-recruitment document compendium; neither proves the WP-M5.7 browser-only scope. See Session535 report. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

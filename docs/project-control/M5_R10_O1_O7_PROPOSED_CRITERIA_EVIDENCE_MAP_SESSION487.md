@@ -120,3 +120,12 @@ O4 continues to PASS only for the unchanged frozen P4 state snapshot and 62-host
 Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE, 4/6 on current PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`. M5 Python readers, web regression, mail lifecycle and read-only Data API passed. PostgreSQL 17 migration-contract and B2G-7.3 synthetic adapter jobs did not start because Docker Hub returned HTTP 429 while pulling their base images; treat both suites as NOT RUN on this head, not as assertion failures.
 
 Previous parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed Actions `49890196999` 6/6, and application/test/workflow sources are unchanged in the docs-only descendant. Nevertheless, current-tip O7 integrated closeout is infrastructure-incomplete. Do not claim a 6/6 result on `e6a0d2f`. See Session534 report final-tip addendum.
+
+
+## Session535 addendum — O6 host scope and O7 current-head reconciliation (17 December 2026)
+
+**O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED.** The exact frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` separates 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 62 LIST-PARSEABLE rows. The 16 NEEDS-BROWSER hostnames and their P4 family labels are listed in the Session535 report. The P4 snapshot is undated and does not establish current browser-only behavior, current routes or reader eligibility. NO-ANSWER-HERE is not synonymous with NEEDS-BROWSER.
+
+M5-FA-033 / SHG has a server-fetchable capture with 14 historical rows (publication dates 2015–2020); it remains HISTORICAL_RECRUITMENT_ARCHIVE_ONLY, has no reader profile, and must not emit current Stage 1 cards. M5-FA-049 / WBLLROA remains DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED. Neither proves the browser-only host list or closes the archive-reader criterion. No archive reader/test is present in the inspected package tree. The Session535 scope packet is a proposal only; exact owner scope decision required before implementation.
+
+**O7 current-head correction:** PR event HEAD `4648e2040b288ec0a00a45a856a0dfeed16d017f`, run `49899650614`, completed 4/6. Four jobs passed; PostgreSQL 17 and B2G-7.3 image pulls failed before test start and are NOT RUN. The exact 6/6 source/test/workflow candidate remains SHA `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`, run `49887746048`; compare to current head is documentation/control-only (27 ahead / 0 behind / 17 paths). O7 final-tip closeout remains infrastructure-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

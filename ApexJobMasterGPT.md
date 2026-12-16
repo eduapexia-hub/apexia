@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.18 · **Issued:** 17 December 2026  
+**Version:** 3.19 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -708,3 +708,18 @@ The targeted failed-job retry (Actions run `49897895349`, attempt 2) completed F
 All other four jobs stayed SUCCESS: read-only anonymous Data API, web regression, M5 Python readers/offline contracts and mail lifecycle. The PostgreSQL and B2G-7.3 suites remain NOT RUN. Attempt 1 had Docker Hub HTTP 429; attempt 2 changed to auth-required errors. The workflow source `.github/workflows/b2g93-mail-lifecycle.yml` declares the public PostgreSQL service image at lines 175–187 and directly pulls the public Node image at lines 200–221. Neither job has a Docker login step or repo-supplied Docker credential. Do not infer a bad repository secret; no Docker credentials were exposed or changed. This is a Docker Hub/hosted-runner pull/authentication blocker until independently resolved.
 
 No further retries were initiated. Do not alter workflow images or add credentials without a verified registry approach and safe credential source. Current source/test/workflow files remain unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+---
+
+## Session535 continuation checkpoint — 17 December 2026
+
+- Canonical repository manual v3.19. Library copy v3.0 remains a stale mirror; repository root is authoritative.
+- Re-fetch live PR #35, branch, base and HEAD before every write. Session535 starting HEAD is `4648e2040b288ec0a00a45a856a0dfeed16d017f`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Exact current-head Actions run `49899650614` completed 4/6: Data API, M5 Python, web regression and mail lifecycle passed; PostgreSQL 17 and B2G-7.3 image pulls failed before tests (Docker Hub auth / 429). The two suites are NOT RUN, not assertion failures. Full-pass source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` remains bound to run `49887746048` 6/6; docs-only compare to Session535 starting HEAD is 27 ahead / 0 behind / 17 documentation/control paths.
+- Do not change Docker image registries or add credentials based only on a public mirror. ECR Public has a shared-source-IP 500 GB/month anonymous allowance with a documented hosted-CI 429 failure mode. No safe, owner-controlled authenticated registry path is currently established; no retry/image change/credential action was made.
+- WP-M5.7/O6 scope packet is in Session535 report. The 16 frozen P4 NEEDS-BROWSER hosts are candidate scope only; the 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND hosts remain separate. M5-FA-033 is a server-fetchable historical archive, not a browser-only source; M5-FA-049 is a non-recruitment document compendium. O6 remains OPEN / NOT IMPLEMENTED; the proposed boundary is not owner-approved.
+- Do not implement browser automation or an archive publication path until the exact host scope and historical-record contract are explicitly approved. No formal CF-M5-07 13+2 IDs or adjudications have been invented. Do not repeat Session528 WBMSC proposal, Session526 archive recovery, Session530 holdout inventory or Session531 fixture audit absent new evidence.
+- O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 PASS only for the frozen P4 snapshot state enumeration; O6 OPEN; O7 current-head 4/6 infrastructure-incomplete. F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER; B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No application/test/fixture/workflow/canonical/production/database/credential/deployment/billing/paid-resource action or PR lifecycle change in Session535. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Read Session535 report and WP-M5.7 scope proposal before the next implementation decision: `docs/project-control/session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md`.

@@ -352,3 +352,12 @@ The 53/53 first-pass R10 joins remain traceability only. **M5 NOT ACCEPTED; M6 C
 - PostgreSQL 17 migration-contract and B2G-7.3 network-disabled synthetic adapter jobs FAILED before tests due Docker Hub HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`; both suites are NOT RUN on this head.
 - Parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` had prior Actions `49890196999` SUCCESS 6/6; application/test/workflow sources unchanged in the 23-commit/16-path docs-only descendant. Prior result is exact-parent evidence only.
 - O7 current-tip integrated closeout infrastructure-incomplete; require clean rerun or explicit documented NOT RUN disposition. O1/O2/O3/O5/O6 unchanged; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session535 addendum — O6 scope and exact-head O7 recheck (17 December 2026)
+
+- **O6 / WP-M5.7 OPEN / NOT IMPLEMENTED.** The pinned P4 readiness blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` contains 145 rows: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The 16 are candidate rows from an undated snapshot, not fresh browser-only proof or approved routes. The 46 and 21 remain separate states.
+- Existing source dispositions do not close O6: M5-FA-033 SHG is a server-fetchable 14-row historical recruitment archive (2015–2020), with no current Stage 1; M5-FA-049 WBLLROA is a document compendium, not a recruitment feed. No archive reader or archive-reader test exists under the inspected app/jobs reader/test paths. An owner scope decision remains required before browser/archive implementation.
+- **O7 current exact PR event head:** `4648e2040b288ec0a00a45a856a0dfeed16d017f`, Actions `49899650614`, 4/6. Anonymous API, M5 Python, web regression and mail lifecycle passed; PostgreSQL 17 and B2G-7.3 container image pulls failed before tests (auth/429). Mark both suites NOT RUN, not test assertion failures. Exact full-pass source/test/workflow candidate `750d6a44...` / run `49887746048` remains separate and cannot be promoted to current-head 6/6.
+- Compare from `750d6a44...` to Session535 start: 27 ahead / 0 behind / 17 documentation/control paths. No code/test/fixture/workflow changes in that interval. ECR Public anonymous mirror is not a demonstrated safe fix because of shared source-IP 500GB/month limits and hosted-runner 429 experience; no registry, credential or paid-resource change.
+- The 53/53 joins remain traceability only; no gate promotion. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

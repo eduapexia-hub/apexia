@@ -2599,3 +2599,6 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 ## Session534 final-tip CI correction (17 December 2026)
 
 The current PR #35 tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) finished 4/6 SUCCESS, with PostgreSQL 17 and B2G-7.3 jobs failing before tests due Docker Hub HTTP 429. Both test suites are NOT RUN on this head. Previous parent head ae35134 was 6/6 with source/test/workflow paths unchanged. O7 current-tip closeout remains infrastructure-incomplete. Full addendum: [Session534 report](SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md).
+
+
+- [Session535 — WP-M5.7 scope and exact-head CI reconciliation (17 December 2026)](SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md) — exact PR-head 4/6 recheck; O6 archive/browser-only scope packet; no reader implementation or owner scope decision.

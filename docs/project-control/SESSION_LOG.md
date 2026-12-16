@@ -396,3 +396,12 @@ GitHub accepted rerun of failed jobs only for Actions 49897895349, attempt 2. At
 ## Session534 failed-job retry final result (17 December 2026)
 
 Actions 49897895349 attempt 2 completed FAILURE. PostgreSQL 17 and B2G-7.3 jobs failed before tests with Docker authentication required / incorrect username-password while pulling public postgres:17 and node:22.23.5-bookworm-slim. Attempt1 returned HTTP429. Other four jobs passed; both suites NOT RUN. Workflow inspection showed no Docker login step or repository Docker credential in those jobs. No credentials touched and no further retries. O7 infrastructure-incomplete; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## Session535 — 17 December 2026
+
+- PR #35 HEAD at start `4648e2040b288ec0a00a45a856a0dfeed16d017f`, OPEN / DRAFT / UNMERGED; base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Rechecked run 49899650614 on exact current head: 4/6. Four jobs passed; PG17 service image and B2G-7.3 Node test-image pulls failed before tests due Docker Hub auth/429. Both suites NOT RUN.
+- Prepared evidence-only WP-M5.7/O6 host-scope packet. Keep 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 62 LIST-PARSEABLE P4 populations distinct. Historical SHG is server-fetchable and not browser-only; WBLLROA is a document archive, not a recruitment feed. No reader implemented; explicit owner scope decision still required.
+- No production, database, canonical, source acquisition, code, test, fixture, workflow, credential, deployment, billing or PR lifecycle changes. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: [Session535](session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md).
