@@ -1,5 +1,11 @@
 ## Session520 — M5 R2 / R10 original crosswalk checkpoint (16 December 2026)
 
+
+## Session521 addendum — CF-M5-07 replacement-crosswalk plan prepared (16 December 2026)
+
+A separately labelled reversible plan is recorded at docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md and the Session521 report at docs/project-control/session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md. This is plan preparation only. The exact 13 formal family issue IDs were not recovered; M5-FA-002 and M5-FA-013 are candidate listing-truncation observations, not confirmed formal issue identities. The 19 Session517 parser/family classifications, seven Session518 public-label classifications and M5-FA-023 remain separate. No row adjudication, canonical update, source acquisition, production change, PR stack operation or milestone transition occurred. Plan state is DRAFT / OWNER REVIEW REQUIRED; CF-M5-07 remains OPEN, M5 NOT ACCEPTED and M6 CLOSED / NOT ELIGIBLE.
+
+
 **Status:** bounded offline structural reconciliation completed; formal CF-M5-07 adjudications remain open.
 
 The historical 214-authority recovery and P4 parse/readiness snapshots can be joined structurally to the reconstructed 62-row assignment overlay (62/62 host-key joins; P4 family ↔ family_p4 62/62). This does not supply the missing row-level P4-to-M5 crosswalk, establish identity, validate an operational reader family or adjudicate listing routes. Two literal P4 listing URL field truncations are present (M5-FA-002 and M5-FA-013); neither is treated as a formal adjudication or route repair.
