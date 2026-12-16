@@ -1,3 +1,19 @@
+## Session521 — current state (16 December 2026)
+
+- PR #35 task-start branch/ref/head verified at 34d51ded6c30281a1ad16ab116f8235c16ccf9b1 on senior/m5-r10-current-head-reconciliation-2026-12-15; PR #35 remains OPEN / DRAFT / UNMERGED on exact PR #32 base 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #32, #36 and #37 remain OPEN / DRAFT / UNMERGED. PR #36's base ref/snapshot is preserved without retargeting; PR #37 remains a sibling on PR #32.
+- Session521 prepared a separately labelled reversible plan at docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md and report at docs/project-control/session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md. Owner authorisation covered preparation only. The plan is DRAFT / OWNER REVIEW REQUIRED and is not approved for adjudication, canonical use, external acquisition or production change.
+- Re-fetched source blob SHAs: historical 214 authorities 91f5f60ccd178c09152a90f330538e9d2006ce29; historical P4 parse 9ac89ce78bbecbc86c27119bf9a2319eb2f67e7; P4 readiness 779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f; current 268 authorities 49b08381ec2af26409c3714860d9a094c4295b2d; reconstructed 62 assignments 2aaeb9702e14429ed59f6ecdbd9350867e99b9f7; reader/evidence overlay a0113ddaa52de15caf28c667dbf02627b753634c.
+- Historical source recovery is present with qualifications. Original P4-to-M5 family/route crosswalk and original adjudication register remain missing. Exact 13 family issue IDs were not identified; no mapping to the Session517 19-row parser-difference set was guessed.
+- P4 source retains full original listing strings for M5-FA-002 and M5-FA-013 while the reconstructed CSV holds 90-character prefixes and blank effective listing URLs. These are candidate references only; they do not conclusively identify the formal two listing issue IDs or prove valid routes. M5-FA-002 remains robots-blocked/fail-closed; M5-FA-013 remains not assessed.
+- Session517's 19 historical-parser/current implementation-family comparisons and Session518's seven public-label comparisons remain separate. M5-FA-023 / Conflict001 remains separately unresolved. Session506's finite five-URL attempt remains exhausted.
+- No test/build/CI was run. Last tested application/workflow SHA remains ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7; Actions 49611328100 (6/6) and 49611328116 (PASS) are bound only to that exact SHA.
+- No canonical, source, reader, app, test, fixture, workflow, DB, schema, migration, production, secret, deployment, external acquisition or PR relationship changed. Only documentation was added to the existing PR #35 branch.
+- R2 / B2 / CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 remains the production-change HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** owner review the proposed method; identify/approve exact formal issue IDs and scope; then build a separate sidecar only after that gate. Do not edit canonical mappings or production from this plan.
+
+---
+
 ## Session520 — current state (16 December 2026)
 
 - Starting PR #35 branch/ref/head was freshly verified at `b97fa6cff2df3ed96623a951fff6cd3810233337`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`. PR #35 remains OPEN / DRAFT / UNMERGED, with PR #32 exact base `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED.
