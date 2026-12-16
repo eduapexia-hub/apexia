@@ -1,3 +1,15 @@
+## Session524 — current state (16 December 2026)
+
+- Starting PR #35 HEAD: `55d7d6e3ebfcdd80a6773eb95b9a7881d1aa1434`. Session524 performed a bounded offline recovery sweep for the original CF-M5-07 formal dispute identities.
+- Exact GitHub issue searches for CF-M5-07, M5-FA-002, M5-FA-013, M5-FA-023, Conflict001 and family/listing dispute returned zero matching issues. Repository code search for CF-M5-07 and family/listing issue identity returned no matching results. Branch search for crosswalk returned none; commit search yielded no source-bearing adjudication list.
+- Recursive PR #35 tree contains the known plan, intake, B0 audit, B1 candidate crosswalk, P4 evidence, reconstructed 62-row M5 assignments and Sessions516–521 reports. No original formal adjudication register/crosswalk is tracked. Library search surfaced historical progress/control summaries, not the source-bearing original artifact or an exact approved row list.
+- G0 remains OPEN / NOT SATISFIED. 13 family + two listing identities are still missing. The 19 parser/family differences, seven public-label differences, M5-FA-002/-013 listing candidates and M5-FA-023/Conflict001 remain separate; none is substituted into the formal 15.
+- No source acquisition, code/test/fixture/workflow/canonical-data/assignment/reader/DB/schema/migration/production/secret/deployment/billing or PR-stack operation. No CI dispatched.
+- **Smallest unblocking owner input:** original source-bearing crosswalk/register or sanitised Git object bundle with provenance; alternatively an explicit exact 15-row owner-approved list containing 13 stable family dispute IDs and two stable listing dispute IDs. Method approval/count-only/general approval does not identify rows.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See Session524 report.
+
+---
+
 ## Session523 — current state (16 December 2026)
 
 - PR #35 session start HEAD was `c6977dcefc1689912d331c935ee6599a1c6f9ca6`: OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain OPEN / DRAFT / UNMERGED.

@@ -1,3 +1,11 @@
+## Session524 — CF-M5-07 formal identity recovery sweep (16 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md`.
+- Six exact/near GitHub issue searches returned zero matches; repository code search returned no matching formal list; crosswalk branch search returned none; commit and Library searches did not surface a source-bearing original register. Current recursive tree contains only known plans, intake and reconstruction evidence.
+- G0 remains OPEN. Exact 13 family + two listing formal IDs must come from original source-bearing artifact or exact owner-approved row list. No inference from separate comparison populations/candidates/reconstruction. No external acquisition or CI.
+
+---
+
 ## Session523 — CF-M5-07 G0 and PR-stack revalidation (16 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-16-523-senior-M5-R2-CF-M5-07-G0-and-stack-revalidation.md`.

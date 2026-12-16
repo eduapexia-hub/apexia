@@ -554,3 +554,12 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - PR #36 remains OPEN / DRAFT / UNMERGED but its recorded base is 25 commits behind current PR #35; its own head diverges at 8 unique commits ahead / 25 behind. Its Actions run 49771917375 passed. PR #37 remains a sibling on PR #32, 24 commits ahead / 0 behind; Actions run 49773939068 passed. No PR stack operation was performed.
 - PR #35 remains documentation/control-only relative to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` (66 commits ahead / 0 behind); no fresh CI is claimed.
 - Next action: recover the source-bearing exact 13 family + two listing formal IDs, or obtain a separate owner decision enumerating the exact 15-row replacement scope. Do not infer IDs from the separate 19-row, seven-row or candidate-listing sets. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session524 continuation checkpoint — 16 December 2026
+
+- Session524 completed a bounded source-identity recovery sweep from PR #35 starting HEAD `55d7d6e3ebfcdd80a6773eb95b9a7881d1aa1434`. GitHub issue searches (six exact/near queries) returned zero matches; code search returned no matching records; crosswalk branch search returned none; commit search did not surface a source-bearing formal list. The recursive current PR tree and Library search surfaced only known control/reconstruction evidence, not the original adjudication register.
+- G0 remains OPEN. Do not infer the formal 13 family + two listing IDs from the 19 parser/family rows, seven public-label rows, M5-FA-002/-013 listing candidates, M5-FA-023/Conflict001, B1 candidate identity crosswalk or reconstructed 62-row assignment file.
+- Smallest owner input: (a) original source-bearing crosswalk/adjudication register or sanitised Git object bundle with provenance, or (b) explicit exact 15-row owner-approved list with stable formal IDs and classes (13 family, two listing). General permission or method approval is not row-list approval.
+- No external-source acquisition or project mutation beyond this control checkpoint. Do not repeat the completed searches or Session506 finite source attempt. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md`.

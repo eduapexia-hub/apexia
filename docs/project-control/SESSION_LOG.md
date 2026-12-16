@@ -1,3 +1,17 @@
+# Senior Session 524 — CF-M5-07 formal identity recovery sweep
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-G0-FORMAL-IDENTITY-RECOVERY-524`
+
+- Starting PR #35 HEAD: `55d7d6e3ebfcdd80a6773eb95b9a7881d1aa1434`.
+- Searched six exact/near GitHub issue queries: zero matching issues. Repository code search for CF-M5-07 and family/listing dispute identity returned no matching results. Crosswalk branch search returned none; commit search returned no source-bearing formal adjudication list.
+- Re-enumerated current PR #35 recursive tree and searched the Library. Found the known Session521 plan, Session522 intake, B0 recovery audit, B1 candidate identity crosswalk, P4 readiness and reconstructed 62-row assignment; no original source-bearing adjudication register or exact approved row list.
+- G0 remains OPEN. Do not map the 19 parser/family differences, seven public-label differences, M5-FA-002/-013 candidates, M5-FA-023/Conflict001, B1 candidate crosswalk or 62-row reconstruction into the formal 13+2 scope.
+- Smallest owner input: original source-bearing crosswalk/register or sanitised Git object bundle with provenance, OR explicit exact owner-approved 15-row list containing 13 stable family IDs and two stable listing IDs. Method approval/count-only/general approval does not identify rows.
+- No source acquisition, code/test/fixture/workflow/canonical data/assignment/reader/DB/schema/migration/production/secret/deployment/billing/PR-stack changes; no CI. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- See Session524 report for search scope and limitations. Do not repeat these searches or the exhausted Session506 source attempt.
+
+---
+
 # Senior Session 523 — M5 R2 / CF-M5-07 G0 and PR-stack revalidation
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523`

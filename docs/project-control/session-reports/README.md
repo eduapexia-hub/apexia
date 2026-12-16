@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 524)
+
+| [Session 524 — CF-M5-07 formal identity recovery sweep](SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md) | Senior / `M5-R2-CF-M5-07-G0-FORMAL-IDENTITY-RECOVERY-524` | Bounded GitHub issue/code/branch/commit, recursive tree and Library sweep did not recover the source-bearing formal 13+2 dispute list. G0 remains open; exact owner input required. No inferred IDs or external acquisition. |
+
+---
+
 ## New report — 16 December 2026 (Session 523)
 
 | [Session 523 — CF-M5-07 G0 and PR-stack revalidation](SESSION-2026-12-16-523-senior-M5-R2-CF-M5-07-G0-and-stack-revalidation.md) | Senior / `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523` | Revalidates the 15-slot intake and 9/9 source hashes. G0 remains open with formal 13 + 2 IDs unresolved. Records PR #36's 25-behind / 8-ahead divergence without rebase; PR36/37 CI successes remain non-acceptance evidence. |
