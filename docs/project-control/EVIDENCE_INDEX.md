@@ -1,3 +1,13 @@
+## Session533 — exact CI and O4 frozen readiness-state evidence (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
+- Exact tested source/test/workflow candidate: `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; integrated Actions run 49887746048 SUCCESS, all 6/6 jobs, including the M5 Python readers/offline-contract suite.
+- WBCSC test blob `e57e399e47df752591fa08271c8ab8038b757910`; WBMSC test blob `fd71e56e3095252bccf22af710b803ae76432086`; source readers/captures remain separate and source states remain PARTIAL / zero Stage 1.
+- O4 evidence: P4 readiness blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` (145/145 unique hosts with explicit states); assignment overlay blob `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7` (62/62 unique parseable hosts joined, zero unmatched). O4 PASS applies only to frozen P4 snapshot state enumeration; it does not prove freshness, source assessment, reader readiness or family identity.
+- O2 remains PARTIAL / OPEN; O1 PARTIAL; O3 PARTIAL; O5 blocked; O6 open; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session532 — O2 source URL and null source-field assertions (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md`.
