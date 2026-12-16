@@ -196,8 +196,14 @@ jobs:
               sudo pg_ctlcluster 17 main start
             fi
           fi
-          sudo -u postgres createdb apexia_test
-          pg_isready --host /var/run/postgresql --port 5432 --username postgres --dbname apexia_test
+          cluster_port="$(sudo pg_lsclusters --no-header | awk '$1 == "17" && $2 == "main" { print $3 }')"
+          if [[ ! "$cluster_port" =~ ^[0-9]+$ ]]; then
+            echo "Could not determine the PostgreSQL 17 cluster port." >&2
+            exit 1
+          fi
+          echo "PGPORT=$cluster_port" >> "$GITHUB_ENV"
+          sudo -u postgres createdb -p "$cluster_port" apexia_test
+          pg_isready --host /var/run/postgresql --port "$cluster_port" --username postgres --dbname apexia_test
       - name: Execute migration and concurrency contracts on disposable PostgreSQL 17
         run: bash scripts/security/b2g93-postgres-migration-contract.sh
 

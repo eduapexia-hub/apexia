@@ -14,11 +14,11 @@ if [[ -n "${PG_CONTAINER_ID:-}" ]]; then
   }
 else
   psql_file() {
-    sudo -u postgres psql -d apexia_test -X -v ON_ERROR_STOP=1 -f -
+    sudo -u postgres psql -p "${PGPORT:-5432}" -d apexia_test -X -v ON_ERROR_STOP=1 -f -
   }
 
   psql_value() {
-    sudo -u postgres psql -d apexia_test -X -A -t -q -v ON_ERROR_STOP=1 -c "$1"
+    sudo -u postgres psql -p "${PGPORT:-5432}" -d apexia_test -X -A -t -q -v ON_ERROR_STOP=1 -c "$1"
   }
 fi
 
