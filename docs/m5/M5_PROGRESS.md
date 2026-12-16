@@ -210,3 +210,13 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Dated correction: captured row 68 is 30-Jul-2014, not 06-Aug-2014 as stated in the prior disposition summary; correct visible date span is 30-Jul-2014 to 13-Mar-2026. Historical disposition JSON retained unchanged.
 - Existing M5 offline Actions job: 294 tests passed on `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed only at the separate anonymous Data API job. This session did not dispatch CI.
 - Work ID `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`; report at `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+
+
+## 2026-12-17 — Session533: exact candidate CI and O4 state enumeration
+
+- Verified Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`: Actions run 49887746048 completed SUCCESS, all six jobs including the complete M5 Python reader/offline-contract suite.
+- WBCSC/WBMSC source URL/null-field test assertions have exact-candidate CI evidence; O2 remains PARTIAL / OPEN because only two partial captures are covered and both remain zero Stage 1.
+- O4 passes for frozen P4 readiness-state enumeration only: 145 unique P4 hosts with 145 explicit states (62 parseable, 83 non-parseable); the 62 parseable P4 hosts match the 62-row M5 assignment overlay exactly. No freshness, reader, recruitment-source, family identity or source-assessment conclusion is implied.
+- Updated R10 matrix to revision 1.3 and project-control relay records. No Session533 code/test/fixture/workflow change or new CI run. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
+
