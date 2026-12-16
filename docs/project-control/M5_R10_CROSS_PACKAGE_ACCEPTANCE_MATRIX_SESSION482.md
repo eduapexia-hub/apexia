@@ -273,16 +273,16 @@ The seven public-label differences are `wbpsc-gov-in`, `wbbeprimary-org`, `wbbpe
 
 ## Session517 addendum — legacy parser / current family row reconciliation (16 December 2026)
 
-Session517 individually classified all 19 differences between the historical authority snapshot's \`parser\` field and the current M5 assignment's implementation \`family\`. The 19 IDs are \`002, 006, 008, 011, 014, 015, 021, 022, 028, 032, 037, 041, 047, 048, 049, 051, 055, 060, 061\`.
+Session517 individually classified all 19 differences between the historical authority snapshot's `parser` field and the current M5 assignment's implementation `family`. The 19 IDs are `002, 006, 008, 011, 014, 015, 021, 022, 028, 032, 037, 041, 047, 048, 049, 051, 055, 060, 061`.
 
 | Evidence disposition | Count | Assignment IDs |
 |---|---:|---|
-| Verified per-host WordPress HTML fallback profiles | 4 | \`006, 032, 037, 060\` |
-| Captured but not admitted as verified profiles / scope mismatch / archive / review pending | 3 | \`041, 049, 051\` |
-| Robots unavailable; no route body | 1 | \`002\` |
-| P4-only, source disposition NOT_ASSESSED | 11 | \`008, 011, 014, 015, 021, 022, 028, 047, 048, 055, 061\` |
+| Verified per-host WordPress HTML fallback profiles | 4 | `006, 032, 037, 060` |
+| Captured but not admitted as verified profiles / scope mismatch / archive / review pending | 3 | `041, 049, 051` |
+| Robots unavailable; no route body | 1 | `002` |
+| P4-only, source disposition NOT_ASSESSED | 11 | `008, 011, 014, 015, 021, 022, 028, 047, 048, 055, 061` |
 
-The historic \`parser\`, P4 \`family_p4\` and current implementation \`family\` fields are not established as the same taxonomy. The existing WordPress dispatcher is REST-first with only a verified per-host HTML fallback; the four HTML profiles therefore do not imply a platform-family change. The source evidence explains the current row states but does not adjudicate canonical families or authority identity. The 62-row P4-to-implementation family mapping remains 62/62.
+The historic `parser`, P4 `family_p4` and current implementation `family` fields are not established as the same taxonomy. The existing WordPress dispatcher is REST-first with only a verified per-host HTML fallback; the four HTML profiles therefore do not imply a platform-family change. The source evidence explains the current row states but does not adjudicate canonical families or authority identity. The 62-row P4-to-implementation family mapping remains 62/62.
 
 M5-FA-023 and the seven historical/current public-label differences remain unchanged. No source, canonical data, reader, test, fixture, application or production resource changed. No tests or CI were run. The 42-commit comparison from the tested candidate to Session517 start contains 29 documentation/project-control paths only. See [Session517 report](session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md).
 

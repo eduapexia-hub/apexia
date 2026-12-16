@@ -1,15 +1,15 @@
 # Senior Session 517 — M5 R2 / R10 legacy parser-family row reconciliation
 
-**Date:** 16 December 2026 · **Work ID:** \`M5-R2-R10-FAMILY-DIFF-ROW-RECON-517\`
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-R10-FAMILY-DIFF-ROW-RECON-517`
 
-- Starting PR #35 HEAD \`b8e4adbedbba5cac3c86cd5795d1eba22476ccfa\`; branch \`senior/m5-r10-current-head-reconciliation-2026-12-15\`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 HEAD \`0dcd939d3db6d1c286cfcd75b111690963c330db\`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 were verified and left unchanged.
-- Compared the tested app/workflow candidate \`ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7\` to starting HEAD: 42 commits ahead / 0 behind / 29 changed paths, all docs/project-control. Existing Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS remain bound only to the exact tested candidate. No app/test/fixture/workflow/schema/runtime change; no new CI or tests.
-- Existing-evidence row review accounts for all 19 historical \`parser\` / current implementation \`family\` differences: 4 verified per-host WordPress HTML fallback profiles (006, 032, 037, 060); 3 capture-backed but not admitted profiles (041, 049, 051); 1 robots-blocked with no route body (002); 11 P4-only NOT_ASSESSED rows (008, 011, 014, 015, 021, 022, 028, 047, 048, 055, 061).
-- Important taxonomy distinction: historical \`parser\`, P4 \`family_p4\` and current implementation \`family\` are separately named fields. The P4-to-implementation map still matches 62/62; historical parser values are not established as an equivalent identity taxonomy. The existing WordPress dispatcher is REST-first with a verified per-host HTML fallback. No family/identity decision or canonical data edit was made.
+- Starting PR #35 HEAD `b8e4adbedbba5cac3c86cd5795d1eba22476ccfa`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 were verified and left unchanged.
+- Compared the tested app/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to starting HEAD: 42 commits ahead / 0 behind / 29 changed paths, all docs/project-control. Existing Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS remain bound only to the exact tested candidate. No app/test/fixture/workflow/schema/runtime change; no new CI or tests.
+- Existing-evidence row review accounts for all 19 historical `parser` / current implementation `family` differences: 4 verified per-host WordPress HTML fallback profiles (006, 032, 037, 060); 3 capture-backed but not admitted profiles (041, 049, 051); 1 robots-blocked with no route body (002); 11 P4-only NOT_ASSESSED rows (008, 011, 014, 015, 021, 022, 028, 047, 048, 055, 061).
+- Important taxonomy distinction: historical `parser`, P4 `family_p4` and current implementation `family` are separately named fields. The P4-to-implementation map still matches 62/62; historical parser values are not established as an equivalent identity taxonomy. The existing WordPress dispatcher is REST-first with a verified per-host HTML fallback. No family/identity decision or canonical data edit was made.
 - M5-FA-023 unchanged / unresolved. Seven public-label differences remain separate. Session506 finite five-URL acquisition was not repeated; no sources or attachments fetched.
 - No authority JSON, assignment CSV, P4 snapshot, reader, capture, fixture, app/test/workflow/schema, production record, secret, deployment, provider, billing or PR lifecycle state changed. Protected 27-post decision unchanged.
 - F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. O1–O7 approved criteria remain unpassed. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
-- Report: \`docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md\`. Next: compare the seven historical/current public-label differences using existing evidence only; no canonical label change absent a dated reversible adjudication.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md`. Next: compare the seven historical/current public-label differences using existing evidence only; no canonical label change absent a dated reversible adjudication.
 
 ---
 # Senior Session516 — M5 R2 / R10 authority and reader-family structural reconciliation
@@ -103,8 +103,8 @@
 
 ## Session 504 post-commit PR-head reconciliation note
 
-- After the grouped Git-data documentation commit, branch-ref API and the PR #35 commit-list endpoint both identify \`be3f22f55bfcd91bd4bb7700fa68a4570b048352\` as the latest branch commit.
-- The first PR #35 metadata response still reported the preceding documentation commit \`e2fe9e2fd0e0a4d7e63872b2b1f51e2766531e1a\`. The parent PR #32 remains OPEN / DRAFT / UNMERGED at \`0dcd939d3db6d1c286cfcd75b111690963c330db\`.
+- After the grouped Git-data documentation commit, branch-ref API and the PR #35 commit-list endpoint both identify `be3f22f55bfcd91bd4bb7700fa68a4570b048352` as the latest branch commit.
+- The first PR #35 metadata response still reported the preceding documentation commit `e2fe9e2fd0e0a4d7e63872b2b1f51e2766531e1a`. The parent PR #32 remains OPEN / DRAFT / UNMERGED at `0dcd939d3db6d1c286cfcd75b111690963c330db`.
 - As in the Session503 fetch-back procedure, issue one no-force documentation-only contents-API refresh to let the PR metadata catch up. Re-fetch the branch ref, PR #35 metadata and PR #35 commit list after this commit before any subsequent write. Do not force-push, rewrite history or change PR lifecycle metadata.
 
 

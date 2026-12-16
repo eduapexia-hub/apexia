@@ -1,8 +1,8 @@
 ## Session517 — 19-row legacy parser / current family evidence classification (16 December 2026)
 
-- Report: \`docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md\`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md`.
 - Existing-evidence classification accounts for all 19 differences: four verified per-host WordPress HTML fallback profiles (M5-FA-006/032/037/060), three capture-backed non-profiles/exclusions (041/049/051), one ROBOTS_UNAVAILABLE with no route body (002), and eleven P4-only NOT_ASSESSED rows (008/011/014/015/021/022/028/047/048/055/061).
-- Exact source/control blobs reviewed: historical authority \`91f5f60ccd178c09152a90f330538e9d2006ce29\`; assignments \`2aaeb9702e14429ed59f6ecdbd9350867e99b9f7\`; WordPress dispositions \`5e8c39527785f2b15ad83e55f8cff33dd2b3a6fd\`; custom dispositions \`82f8827a7f0bc165fbc1feb0f3240300df6ea791\`; WordPress profiles \`8989a91c040ad89de092a2421ca54be64da4bf60\`; dispatcher \`33991e5e79f0c8e6cb96d8e784e1952837e581a9\`.
+- Exact source/control blobs reviewed: historical authority `91f5f60ccd178c09152a90f330538e9d2006ce29`; assignments `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`; WordPress dispositions `5e8c39527785f2b15ad83e55f8cff33dd2b3a6fd`; custom dispositions `82f8827a7f0bc165fbc1feb0f3240300df6ea791`; WordPress profiles `8989a91c040ad89de092a2421ca54be64da4bf60`; dispatcher `33991e5e79f0c8e6cb96d8e784e1952837e581a9`.
 - P4-to-implementation family map remains 62/62. Historical parser and current family are differently named fields; no semantic family/identity adjudication. Eleven P4-only rows remain NOT_ASSESSED. No fetch/retry/canonical change/test/CI.
 - Seven historical/current public-label differences remain separate. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
