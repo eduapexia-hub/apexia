@@ -1,3 +1,16 @@
+## Session525 — supplementary GitHub/Supabase recovery-source sweep (16 December 2026)
+
+- Re-fetched PR #35 at `c2a089b5fe62ce2e0863bceb32b833419a480fea`; it remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 at `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Canonical repository manual is v3.6; the Library mirror found is v3.0 and is stale. Repository copy remains authoritative.
+- Supabase read-only inspection found no formal crosswalk/adjudication/dispute table or matching identity column in the scanned application schemas. Storage filename search for crosswalk/adjudication/register/M5/backup/archive terms returned no match.
+- GitHub Actions artifact inventory: 84 retained artifacts; none is the source-bearing CF-M5-07 register.
+- **New recovery candidate:** draft/unpublished release `B2G-4.1 Recovery Archive`, tag `recovery-archive-2026-12-04`, asset `apexia-termux-recovery.tar.gz` (340,708,326 bytes; GitHub digest SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`). Metadata only was accessible; archive bytes/listing remain unread. Do not publish this potentially sensitive archive.
+- G0 remains OPEN. No IDs were inferred, no source populations were substituted, and no canonical data changed.
+- **Next:** obtain a private owner-authorised path to inspect the draft asset's file inventory only. If it does not contain the register, an exact owner-approved replacement 15-row scope remains required. See Session525 report.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session524 — current state (16 December 2026)
 
 - Starting PR #35 HEAD: `55d7d6e3ebfcdd80a6773eb95b9a7881d1aa1434`. Session524 performed a bounded offline recovery sweep for the original CF-M5-07 formal dispute identities.

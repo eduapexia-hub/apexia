@@ -1,3 +1,12 @@
+## Session525 — additional CF-M5-07 recovery-source lead (16 December 2026)
+
+- Supabase read-only schema and Storage filename checks did not identify a formal crosswalk/adjudication source.
+- All 84 retained Actions artifacts were enumerated; no matching recovery/register artifact was found.
+- A draft/unpublished GitHub release, `B2G-4.1 Recovery Archive`, contains a 340,708,326-byte `apexia-termux-recovery.tar.gz` asset with GitHub-reported SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`. Only metadata is readable in the current connected session. The archive's contents are NOT INSPECTED; do not state that it contains the crosswalk and do not make the draft release public.
+- **Disposition:** new recovery lead / retrieval blocked; G0 remains OPEN. Continue only after an owner-authorised private read path is available. The 19 parser/family rows and seven public-label rows remain distinct from the formal 13+2.
+
+---
+
 ## Session505 — M5-FA-023 raw-capture blocker revalidated (16 December 2026)
 
 - Repeated a robots.txt-only preflight from the current runtime for `msduniv.ac.in` and `murshidabaduniversity.ac.in`. Both failed DNS resolution before HTTP (curl exit 6). The rendered retrieval service also did not return either robots.txt body.

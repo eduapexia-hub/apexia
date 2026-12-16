@@ -1,3 +1,17 @@
+# Senior Session 525 — supplementary GitHub/Supabase recovery-source sweep
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-GITHUB-SUPABASE-RECOVERY-525`
+
+- Starting PR #35 HEAD: `c2a089b5fe62ce2e0863bceb32b833419a480fea`; OPEN / DRAFT / UNMERGED, still based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Read-only Supabase scan found no formal crosswalk/adjudication/dispute table or field in the scanned app schemas; Storage filename pattern search returned no match.
+- Enumerated all 84 retained Actions artifacts; no matching source-bearing recovery artifact.
+- Found draft release `B2G-4.1 Recovery Archive` with asset `apexia-termux-recovery.tar.gz` (340,708,326 bytes; digest `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`). Binary is inaccessible to current connected tools; metadata only. Do not publish or claim inspected contents.
+- G0 remains OPEN; no ID inference, no canonical or database change, no CI.
+- Report: `session-reports/SESSION-2026-12-16-525-senior-M5-R2-CF-M5-07-GitHub-Supabase-backup-recovery-audit.md`.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
 # Senior Session 524 — CF-M5-07 formal identity recovery sweep
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-G0-FORMAL-IDENTITY-RECOVERY-524`

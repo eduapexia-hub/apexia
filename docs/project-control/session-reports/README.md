@@ -1,3 +1,7 @@
+## New report — 16 December 2026 (Session 525)
+
+| [Session 525 — supplementary GitHub/Supabase recovery-source sweep](SESSION-2026-12-16-525-senior-M5-R2-CF-M5-07-GitHub-Supabase-backup-recovery-audit.md) | Senior / `M5-R2-CF-M5-07-GITHUB-SUPABASE-RECOVERY-525` | Supabase and Actions metadata searches did not find the register; a draft recovery archive is identified but its binary contents are not accessible in the current session. G0 remains open. | 
+
 ## New report — 16 December 2026 (Session 524)
 
 | [Session 524 — CF-M5-07 formal identity recovery sweep](SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md) | Senior / `M5-R2-CF-M5-07-G0-FORMAL-IDENTITY-RECOVERY-524` | Bounded GitHub issue/code/branch/commit, recursive tree and Library sweep did not recover the source-bearing formal 13+2 dispute list. G0 remains open; exact owner input required. No inferred IDs or external acquisition. |
