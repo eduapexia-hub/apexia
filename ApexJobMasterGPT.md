@@ -529,3 +529,6 @@ The Library copy remains the older mirror; this session updates only the canonic
 - Report: docs/project-control/session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md. Plan: docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md.
 
 The Library copy remains a mirror. Synchronize it to canonical v3.5 after the repository control update and verify that it matches; never let the Library copy override a newer repository manual.
+
+
+**Session521 Library mirror sync status:** the Library entry `/ApexJobMasterGPT.md` was listed as version ID `3`, 16,384 bytes, with Editor role. The canonical repository v3.5 file is 89,126 characters. The file was materialized for inspection, but this runtime could not retrieve the exact repository bytes into the container (network name resolution failed). No Library overwrite was attempted. Do not upload a partial reconstruction. The repository-root manual remains authoritative; synchronize the Library mirror only from the exact canonical bytes and verify the fetched-back version.
