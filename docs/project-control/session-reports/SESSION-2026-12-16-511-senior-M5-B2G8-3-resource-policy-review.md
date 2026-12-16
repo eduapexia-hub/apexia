@@ -62,3 +62,27 @@ No signing-key custody or same-origin residual-risk exception is inferred from D
 B2G-8.3 remains IN PROGRESS / NOT SEALED. M5 remains NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE.
 
 **Next:** reconcile exact producer and source-input identities for the nine public corpus exports, composite search outputs and Life catalogue into a single generation-lineage matrix. Keep cache admission at zero pending every B2G-8.2 gate.
+
+## Final integrated validation addendum — 16 December 2026
+
+GitHub Actions run #377: https://github.com/eduapexia-hub/apexia/actions/runs/49768098124
+Exact PR head tested: 11c97abd7abaeb383e575fbcc74f1a39e7f819fb
+Result: SUCCESS — 6/6 jobs.
+
+M5 Python readers/offline contracts: 294/294 PASS.
+B2G-8.3 service-worker and resource-policy suite: 27/27 PASS.
+Read-only CSV projection check: 5/5 byte-identical:
+- authorities.csv: 44,915 bytes
+- exams.csv: 13,298 bytes
+- posts.csv: 19,938 bytes
+- notices.csv: 2,614 bytes
+- registers.csv: 2,469 bytes
+
+The workflow also passed production build, TypeScript, bundle/static routes, accepted B2G-9.1, B2G-2, M2B role compatibility, M3 Life regressions, M4 feeds/vacancy, route/link reconciliation, protected canonical data, B2G-8.4, B2G-8.5 and B2G-8.6.
+
+Inventory: 795 entries; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Decoded bytes 44,057,110; synthetic gzip estimate 6,724,520 bytes. Real HTTP transfer and supported-device storage remain unmeasured.
+Policy: 795 entries; 58 REVIEW_REQUIRED, 4 NETWORK_ONLY, 726 NETWORK_ONLY_ROUTE_RESPONSE, 6 CONTROL_ONLY, 1 EXCLUDED; 0 admitted; serviceWorkerMayConsume=false. Release authenticity and separate verifier approval remain false.
+Inventory digest: 2cb7da8b0f93be770a3ef849d16dc6d3063eb4ec478276eb122b1e2c29ef7a89
+Policy digest: 1074f5ab9b2806093f0c91aeddc170a9064a8a1efdfb5ebb5e552dd9285cfe2a
+
+B2G-1 snapshot check validates 10 Git blob hashes but explicitly does not prove atomic-generation consistency. These are CI/source checks only, not deployed browser/Android lifecycle evidence, trust-root acceptance, cache authorization or M5 acceptance. PR #37 remains open/draft/unmerged; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
