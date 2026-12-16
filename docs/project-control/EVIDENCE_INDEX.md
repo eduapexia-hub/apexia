@@ -1,3 +1,11 @@
+## Session540 — O2 independent raw-source parity and exact automated evidence (17 December 2026)
+
+- Exact test commit / pull_request head: `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`; single changed code/test path `app/jobs/_tests/m5/test_wp_html.py` (224 additions, 0 deletions relative to the Session539 docs tip).
+- Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503): COMPLETED / SUCCESS 6/6 on exact `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. M5 Python readers/offline contracts PASS 308/308; new `test_all_39_verified_items_match_independent_raw_html_extraction` explicitly PASS; all five other integrated jobs PASS.
+- Independent test-side raw HTML extraction compares 39 existing records: SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1. It independently extracts title/description/date display values from captured markup and retains separate URL/listing/origin assertions. No new capture/source or profile/fixture/reader change.
+- O2 PARTIAL / OPEN; not a holdout, live-source validation or complete 62-assignment result. O1/O3 PARTIAL; O4 frozen snapshot/join scope only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. O7 exact-candidate automated CI PASS; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- Report: [Session540](session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md).
+
 ## Session539 — M5 O2 WordPress row-source regression (17 December 2026)
 
 - Test commit / exact pull_request head: `dc56035406227201e4eef6f051dcff9f25e2267e`; single changed file `app/jobs/_tests/m5/test_wp_html.py`.
