@@ -187,6 +187,7 @@ jobs:
           sudo apt-get install -y postgresql-common
           echo | sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh
           sudo apt-get update
+          sudo apt-get install -y postgresql-17
           if ! sudo pg_lsclusters --no-header | awk '$1 == "17" && $2 == "main" { found = 1 } END { exit !found }'; then
             sudo pg_createcluster 17 main --start
           else
@@ -195,6 +196,8 @@ jobs:
               sudo pg_ctlcluster 17 main start
             fi
           fi
+          sudo -u postgres createdb apexia_test
+          pg_isready --host /var/run/postgresql --port 5432 --username postgres --dbname apexia_test
       - name: Execute migration and concurrency contracts on disposable PostgreSQL 17
         run: bash scripts/security/b2g93-postgres-migration-contract.sh
 
