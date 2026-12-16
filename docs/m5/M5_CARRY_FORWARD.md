@@ -77,3 +77,14 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - The six legacy and one merger-pending states remain unchanged. wbbeprimary-org is still an evidence hold: exact-host official status is not established by the existing WBBPE first-party audit.
 - Keep CF-M5-07 OPEN for its 13 family + 2 listing row adjudications, and keep M5-FA-023 separately unresolved. The 19 parser/family labels and seven public-label differences are distinct comparison sets.
 - Session506's five-URL attempt is exhausted; do not repeat it or bypass policy. New acquisition requires a fresh exact, finite and authorised plan using an approved network-enabled environment.
+
+
+### Session520 addendum — CF-M5-07 original crosswalk / formal adjudication boundary (16 December 2026)
+
+- A bounded offline join confirmed 62/62 reconstructed M5 assignment host keys syntactically match the historical authority and P4 parse snapshots; P4 `family` and assignment `family_p4` match 62/62. These are source-structure checks only and do not prove real-world identity, operational reader family or a listing route.
+- Two literal P4 URL field differences (M5-FA-002 and M5-FA-013) show a 90-character reconstructed raw-field prefix; effective listing URL remains blank. This is not an adjudication or a closure of the two formal listing disputes.
+- Keep Session517's 19 parser/family classification and Session518's seven public-label classification separate from CF-M5-07's **13 family + 2 listing adjudications**. All 13 + 2 remain OPEN.
+- Historical 214-authority recovery is present with qualifications, but the provenance-verifiable original P4-to-M5 crosswalk and adjudication register remain missing from the repository/accessible Library. The 62-row assignment overlay remains reconstructed. No replacement was created or approved.
+- Unblocking requires recovery of the original artifact with provenance, or a separate explicit owner decision authorising a reversible, separately labelled replacement-crosswalk plan. General permission to continue does not satisfy that specific decision.
+- M5-FA-023 / Conflict001 remains separately OPEN; Session506's five-URL attempt is exhausted and must not be repeated from the same runtime.
+

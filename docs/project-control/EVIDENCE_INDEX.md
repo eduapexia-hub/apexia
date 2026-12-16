@@ -1,3 +1,15 @@
+## Session520 — original crosswalk and adjudication readiness (16 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md`.
+- Exact starting source blobs: historical authorities `91f5f60ccd178c09152a90f330538e9d2006ce29`; historical P4 parse `9ac89ce78bbbecbc86c27119bf9a2319eb2f67e7`; P4 readiness `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`; M5 reconstructed assignment overlay `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`; current authorities `49b08381ec2af26409c3714860d9a094c4295b2d`.
+- Structural result: 62/62 reconstructed assignment host keys join syntactically to historical authority/P4 records; P4 `family` ↔ assignment `family_p4` 62/62. Not identity, reader or listing adjudication.
+- Two literal P4 listing URL differences at M5-FA-002 and M5-FA-013 reflect 90-character raw-field truncation in the reconstructed assignment; effective listing URL remains blank. Formal two listing adjudications remain OPEN.
+- Original P4-to-M5 source crosswalk and provenance-bearing adjudication register not found in repo/Library; 62-row overlay remains reconstructed. The historical 214-row recovery is present with qualifications.
+- Reuse Session517 19 parser/family classifications and Session518 seven public-label classifications. These are distinct from formal 13 family + 2 listing decisions. M5-FA-023 remains separate OPEN identity conflict.
+- No tests, build, CI or canonical changes. Existing integrated Actions 49611328100 6/6 and standalone 49611328116 PASS remain bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session517 — 19-row legacy parser / current family evidence classification (16 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md`.

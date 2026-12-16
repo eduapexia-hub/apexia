@@ -1,3 +1,19 @@
+# Senior Session 520 — M5 R2 / R10 original crosswalk and adjudication readiness
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520`
+
+- Starting PR #35 HEAD/ref `b97fa6cff2df3ed96623a951fff6cd3810233337`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN/DRAFT/UNMERGED on exact PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32, #36 and #37 remain OPEN/DRAFT/UNMERGED; #36's recorded base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` is behind #35 and was left untouched; #37 remains a sibling on PR #32.
+- Reconciled preserved historical authority (214), P4 readiness (145), P4 parse (62 parseable) and M5 reconstructed assignment overlay (62) from exact repository blobs. All 62 assignment host keys syntactically join to historical/P4 records; P4 family ↔ assignment family_p4 62/62. Syntactic joins only, not identity or reader adjudication.
+- Identified two literal P4 listing URL field truncation differences at M5-FA-002 and M5-FA-013; current reconstructed raw values are 90-character prefixes and effective listing URLs remain blank. This is not closure of the formal two listing decisions.
+- Historical parser / P4 family / implementation family remain separate. Reuse Session517's 19-row classification and Session518's seven public-label classification; neither equals or closes the formal 13 family + 2 listing adjudications.
+- Library and repo recovery search did not locate a provenance-verifiable original P4-to-M5 crosswalk or adjudication register. Historical 214 recovery exists with qualifications; the 62-row overlay remains reconstructed. No explicit replacement-crosswalk approval was located.
+- No canonical/source assignment, reader, app, test, fixture, workflow, DB, migration, production, secret, deployment, external acquisition or PR lifecycle change. Documentation-only updates.
+- Last tested application/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; compare to start 49 ahead / 0 behind / 30 paths, all docs/control. Actions 49611328100 6/6 and 49611328116 SUCCESS only at that exact SHA. No new test/CI.
+- R2/B2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session520 report.
+- **Next:** source the original crosswalk with provenance, or obtain separate explicit owner authorisation for a reversible, separately labelled replacement-crosswalk plan. Then adjudicate only the exact remaining 13 family / two listing rows.
+
+---
+
 # Senior Session 517 — M5 R2 / R10 legacy parser-family row reconciliation
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-R10-FAMILY-DIFF-ROW-RECON-517`

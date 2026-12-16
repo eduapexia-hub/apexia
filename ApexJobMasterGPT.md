@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.3 · **Issued:** 16 December 2026  
+**Version:** 3.4 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -498,3 +498,19 @@ The Library copy remains the older mirror; this session updates only the canonic
 - **Next:** continue remaining R2/B2/CF-M5-07 identity, alias, route and reader-family work. Keep the `wbbeprimary-org` evidence hold; no canonical label changes or new source acquisition absent an exact, dated and approved basis.
 - PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; its base ref is this PR #35 branch but its recorded base SHA remains `f5a6f6798116539b9b554a17f44d255c71cc95`. The ahead/behind distance is snapshot-sensitive; observed intervening commits are documentation/project-control only. PR #36 was not touched. Do not rebase/retarget/rewrite it without an explicit owner decision; re-fetch live refs first.
 - The Library mirror inspected at takeover was v3.0 and was not modified. This canonical repository manual v3.3 controls; incoming seniors must follow it and the current control centre.
+
+
+## 18. Latest continuation checkpoint — Senior Session520 (16 December 2026)
+
+- Work ID: `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520`. Read the Session520 report, current state, CF-M5-07 carry-forward and B0 recovery audit before further work. Session519's owner-supplied checkpoint was independently verified at PR #35 start HEAD `b97fa6cff2df3ed96623a951fff6cd3810233337`.
+- Canonical repo manual at takeover was v3.3. This Section18 update makes it v3.4. The Library mirror was v3.0 at takeover; synchronize it to the canonical file after the repo update.
+- PR #35 remains OPEN/DRAFT/UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; its base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 is OPEN/DRAFT/UNMERGED. PR #36 is OPEN/DRAFT/UNMERGED with recorded base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` (behind current PR #35); PR #37 is an OPEN/DRAFT/UNMERGED sibling on PR #32. No PR lifecycle operation, rebase or retarget was performed. Re-fetch all refs before any later stack operation.
+- The 214-row historical authority recovery exists with qualifications. The original provenance-verifiable P4-to-M5 family/route crosswalk and row-level adjudication register were not located in repo or accessible Library. The 62-row M5 assignment file remains a reconstructed P4-derived overlay.
+- Offline joins show 62/62 host-key correspondences to historical authority/P4 parse records and 62/62 P4 `family` to assignment `family_p4` label equality. These are syntactic structural checks only, not real-world identity or operational reader proof. Two listing URL strings in M5-FA-002 / M5-FA-013 are truncated to 90-character raw prefixes in the reconstruction; effective listing URLs remain blank. This observation does not close or necessarily identify the formal two listing adjudications.
+- Keep historical `parser`, P4 `family_p4` and implementation `family` distinct. Reuse Session517's 19-row classification and Session518's seven public-label classification without reopening them absent a concrete evidence trigger. They are distinct from the 13 family + 2 listing disputes; all 13 + 2 remain OPEN.
+- M5-FA-023 / Conflict001 remains separately unresolved. Do not repeat Session506's finite five-URL attempt or bypass access policy.
+- **Next prerequisite:** (A) recover the original crosswalk/source artifact with provenance-verifiable lineage, or (B) obtain separate explicit owner approval for a separately labelled replacement-crosswalk plan with row IDs, preserved old/proposed values, evidence, uncertainty, decision owner and reversible rollback path. General continue approval is not that specific decision. Do not create a replacement or edit canonical family/route records until this prerequisite and its approved method are recorded.
+- Last tested code candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated run 49611328100 (6/6) and standalone 49611328116 SUCCESS apply only to that exact SHA. Compare to PR #35 starting HEAD: 49 ahead / 0 behind / 30 changed paths, all docs/control. Session520 is docs-only and has no new test/CI result.
+- R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 remains production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md`.
+

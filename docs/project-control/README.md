@@ -1,3 +1,11 @@
+## Current project checkpoint — Senior Session 520 (16 December 2026)
+
+Session520 performed a bounded, offline source-meta reconciliation at PR #35 starting HEAD `b97fa6cff2df3ed96623a951fff6cd3810233337`. The 62 M5 assignment host keys join syntactically to the historical 214-authority and 145-host P4 snapshots; P4 `family` matches assignment `family_p4` 62/62. These are structural joins only, not identity, reader-family or listing adjudications. Two P4 listing URL strings (M5-FA-002 and M5-FA-013) show a 90-character reconstructed raw-field truncation; effective listing routes remain blank. The formal 13 family + 2 listing adjudications remain OPEN.
+
+The provenance-verifiable original P4-to-M5 crosswalk and original adjudication register were not found in the repository or accessible Library. The 62-row assignment remains a reconstruction. No replacement-crosswalk approval or source artifact was found, and none was created. The 19 parser/family classifications (Session517), seven public-label classifications (Session518), and M5-FA-023 identity conflict remain separate and are not reopened. No canonical data, application, test, workflow or production state changed; no CI run claimed. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session520 report](session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md).
+
+---
+
 ## Current project checkpoint — Senior Session 518 (16 December 2026)
 
 Session518 reconciled the seven historical/current authority public-label field differences using repository evidence only. The historical generator derived `publicLabel` from lifecycle status; the current catalogue separates `public_label` (corpus designation) from `status`. The six legacy and one merger-pending states remain preserved. One evidence hold remains: `wbbeprimary-org` is not authenticated as an official WBBPE domain under the existing Session129 audit. No canonical label/status, authority, host, role, reader, app, production or generated-output change; no tests or CI run. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session518 report](session-reports/SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md).

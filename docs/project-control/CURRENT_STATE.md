@@ -1,3 +1,19 @@
+## Session520 — current state (16 December 2026)
+
+- Starting PR #35 branch/ref/head was freshly verified at `b97fa6cff2df3ed96623a951fff6cd3810233337`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`. PR #35 remains OPEN / DRAFT / UNMERGED, with PR #32 exact base `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED.
+- PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; it still references PR #35's branch as base but its recorded base SHA is `f5a6f6798116539b9b554a17f44d255c71cc95`, behind the current PR #35 head. PR #37 remains OPEN / DRAFT / UNMERGED with head `6b545a3f3aa69c551a7a369b84869368a11cc422` and remains a sibling on PR #32. No PR stack operation occurred.
+- Session520 performed offline structural joins only: all 62 reconstructed M5 assignment host keys syntactically match the historical authority and P4 parse records; P4 `family` matches assignment `family_p4` 62/62. No real-world identity, operational reader-family or source-route adjudication is inferred.
+- Historical `parser`, P4 `family_p4` and current `family` remain distinct semantics. Session517's 19 comparison rows remain classified; Session518's seven public-label comparisons remain classified. Neither set resolves CF-M5-07.
+- Two literal historical/current P4 listing URL differences remain at M5-FA-002 and M5-FA-013; the current reconstructed raw field contains only a 90-character prefix and effective listing URL remains blank. These do not close or fully identify the formal two listing adjudications.
+- The historical 214-authority recovery is present with qualifications, but the original P4-to-M5 identity/family/route crosswalk and provenance-verifiable adjudication register were not found in the repo or accessible Library. The 62-row overlay is reconstructed. No explicit approval for a separately labelled replacement was found; no replacement or canonical change was created.
+- M5-FA-023 / Conflict001 remains separately unresolved. Session506's exact five-URL acquisition attempt remains exhausted and was not repeated.
+- Last tested code candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA only. Compare to start: 49 commits ahead / 0 behind / 30 paths, all documentation/project-control. Session520 runs no tests/build/CI.
+- R2 / B2 / CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** recover the original crosswalk with verifiable provenance, or obtain a separate explicit owner decision for a reversible, separately labelled replacement-crosswalk plan. Only after that prerequisite, adjudicate the precise 13 family / two listing rows. Reuse Session516–518; do not restart those completed comparisons or Session506.
+
+---
+
 ## Session518 — current state (16 December 2026)
 
 - PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session518 task start was `167206b16831c0dcad6f694c9f0a8beb6d7777db`; subsequent Session518 control-sync commits are documentation-only. Its base remains exactly PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PRs #32, #35, #36 and #37 remain open/draft/unmerged. PR #36 remains untouched but its base ref points to PR #35's branch at recorded base SHA `f5a6f6798116539b9b554a17f44d255c71cc95`; the exact ahead/behind distance is snapshot-sensitive and must be re-fetched from live refs before any stack operation. Observed intervening commits are documentation/project-control only. Do not rebase/retarget PR #36 absent explicit owner decision.

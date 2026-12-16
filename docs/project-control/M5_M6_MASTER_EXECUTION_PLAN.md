@@ -1,3 +1,15 @@
+## Session520 — M5 R2 / R10 original crosswalk checkpoint (16 December 2026)
+
+**Status:** bounded offline structural reconciliation completed; formal CF-M5-07 adjudications remain open.
+
+The historical 214-authority recovery and P4 parse/readiness snapshots can be joined structurally to the reconstructed 62-row assignment overlay (62/62 host-key joins; P4 family ↔ family_p4 62/62). This does not supply the missing row-level P4-to-M5 crosswalk, establish identity, validate an operational reader family or adjudicate listing routes. Two literal P4 listing URL field truncations are present (M5-FA-002 and M5-FA-013); neither is treated as a formal adjudication or route repair.
+
+**Required prerequisite before family/listing adjudication:** recover the original provenance-verifiable crosswalk/source package, or obtain a separate explicit owner decision authorising a separately labelled reversible replacement-crosswalk plan. Do not manufacture a replacement or infer the 13 family + 2 listing outcomes from current labels/counts. Keep M5-FA-023 / Conflict001 separately unresolved; do not repeat Session506's exhausted five-URL attempt.
+
+Reuse Sessions516–518 and the source blobs enumerated in the Session520 report. Do not redo the historical 214/268/145/62 structural audit, the 19 parser/family classification or the seven public-label classification absent a concrete change trigger. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session518 — current M5 execution checkpoint (16 December 2026)
 
 **Immediate position:** Session516's structural joins and Session517's 19 parser/current-family row classifications are retained. Session518 classified the seven historical/current public-label field differences: the historical generator derived labels from lifecycle status, whereas the current profile separates public_label (“Corpus designation”) from status. This is a repository/code semantics observation, not an owner-approved semantic migration decision. No canonical label/status change is authorised by this work. The six legacy and one merger-pending states remain preserved. wbbeprimary-org remains an explicit evidence hold because the existing WBBPE audit does not authenticate the exact host as official.
