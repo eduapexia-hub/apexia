@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.21 · **Issued:** 17 December 2026  
+**Version:** 3.22 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -822,3 +822,17 @@ CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not reco
 - CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - No external source acquisition, production DB/schema/ACL/RPC/migration, secrets, deployment, mail/push, billing, paid resource or PR lifecycle/stack action. Next senior: continue only the existing approved M5 residual queue from Session539 and the control centre.
 
+
+
+### Session540 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on the unchanged PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session540 began at PR HEAD `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`.
+- Test-only commit / exact candidate: `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. Only `app/jobs/_tests/m5/test_wp_html.py` changed (224 additions, no deletions). The independent test-side HTMLParser extracts expected source text from four already-pinned WordPress captures and compares 39 records (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1). No source acquisition, reader/profile/fixture/canonical/runtime/workflow change.
+- Integrated pull_request Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503) completed **SUCCESS 6/6** at exact `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. M5 Python readers/offline suite PASS **308/308**, including the independent raw-source comparison and prior Session539 consistency test. All integrated jobs passed: web regression/build, PG17 migration contract, M5 Python, anonymous Data API, mail lifecycle and B2G-7.3 isolated adapters.
+- O2 improved but remains PARTIAL / OPEN: independent extraction from saved HTML is not adjudicated classifier ground truth, live-source verification or full 62-assignment coverage. O1/O3 PARTIAL; O4 frozen P4 state/structural join only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate CI PASS only, manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities remain unresolved and must not be invented. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Preserve the 145-row P4 states: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER.
+- No production DB/schema/SQL/ACL/RPC/migration/live-data, canonical identity/family assignment, secret/provider, deployment, email/push, billing/paid resource, external acquisition, workflow dispatch/retry, PR lifecycle or M6 action.
+- Next senior: continue only an actionable, already-approved M5 evidence task from the work register and existing approved material. Do not repeat completed source/fixture/holdout audits absent a concrete trigger. Keep CF-M5-07 adjudication/canonical mutation, WP-M5.7 implementation and production persistence behind their exact prerequisites. Stop and report the owner/source prerequisite if no bounded action remains.
+- **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Owner-only acceptance/start boundary unchanged.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md`.
