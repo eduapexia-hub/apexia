@@ -1,5 +1,6 @@
 """Synthetic, offline tests for the WordPress HTML fallback page reader."""
 import hashlib, pathlib, sys, unittest
+from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from wp_html import read_listing, discover_listing, build_stage1_cards, origin_key_for_table
@@ -481,5 +482,228 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
                         self.assertIn(item["title"], source["container_text"])
                         self.assertIsNone(item["start_raw"])
                         self.assertIsNone(item["end_raw"])
+
+
+
+class _IndependentRawTableExtractor(HTMLParser):
+    """Test-only source extractor; it does not call the production reader."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tables = []
+        self._table = None
+        self._table_depth = 0
+        self._row = None
+        self._cell = None
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag == "table":
+            if self._table_depth == 0:
+                self._table = {"rows": []}
+                self.tables.append(self._table)
+            self._table_depth += 1
+            return
+        if self._table is None or self._table_depth != 1:
+            return
+        if tag == "tr":
+            self._finish_row()
+            self._row = []
+        elif tag in ("th", "td") and self._row is not None:
+            self._finish_cell()
+            self._cell = []
+
+    def handle_data(self, data):
+        if self._cell is not None:
+            self._cell.append(data)
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in ("th", "td") and self._table_depth == 1:
+            self._finish_cell()
+        elif tag == "tr" and self._table_depth == 1:
+            self._finish_row()
+        elif tag == "table" and self._table_depth:
+            if self._table_depth == 1:
+                self._finish_row()
+            self._table_depth -= 1
+            if self._table_depth == 0:
+                self._table = None
+
+    def _finish_cell(self):
+        if self._cell is not None:
+            self._row.append(" ".join("".join(self._cell).split()))
+            self._cell = None
+
+    def _finish_row(self):
+        self._finish_cell()
+        if self._row is not None:
+            if self._row:
+                self._table["rows"].append(self._row)
+            self._row = None
+
+
+def _extract_independent_table_records(html, required_headers):
+    parser = _IndependentRawTableExtractor()
+    parser.feed(html)
+    for table in parser.tables:
+        rows = table["rows"]
+        for header_index, header in enumerate(rows):
+            if not set(required_headers).issubset(set(header)):
+                continue
+            records = []
+            for source_row in rows[header_index + 1:]:
+                if not source_row:
+                    continue
+                if len(source_row) != len(header):
+                    raise AssertionError(
+                        "raw source table has a row/header cell-count mismatch: "
+                        f"{len(header)} headers, {len(source_row)} cells"
+                    )
+                records.append(dict(zip(header, source_row)))
+            return records
+    raise AssertionError(f"raw fixture has no table with headers {required_headers!r}")
+
+
+class _IndependentRawDivTextExtractor(HTMLParser):
+    """Capture source div text without reading the production reader's sidecar."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0
+        self.active = []
+        self.containers = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "div":
+            return
+        self.depth += 1
+        classes = dict(attrs).get("class", "").split()
+        if "col-md-12" in classes:
+            self.active.append({"depth": self.depth, "parts": []})
+
+    def handle_data(self, data):
+        for container in self.active:
+            container["parts"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() != "div":
+            return
+        for container in list(self.active):
+            if container["depth"] == self.depth:
+                self.containers.append(" ".join("".join(container["parts"]).split()))
+                self.active.remove(container)
+        self.depth = max(0, self.depth - 1)
+
+
+class IndependentRawSourceParityTests(unittest.TestCase):
+    """Compare all 39 parsed WordPress rows directly with the pinned HTML DOM."""
+
+    @classmethod
+    def setUpClass(cls):
+        wordpress_fixtures = FIX / "wordpress"
+        cls.scert_html = (wordpress_fixtures / "scertwb_notifications_2026-11-25.html").read_text(encoding="utf-8")
+        cls.wbtidcl_html = (wordpress_fixtures / "wbtidcl_careers_2026-11-25.html").read_text(encoding="utf-8")
+        cls.wbswc_html = (wordpress_fixtures / "wbswc_job_opportunities_2026-11-25.html").read_text(encoding="utf-8")
+        cls.ctc_html = (wordpress_fixtures / "calcuttatramways_career_2026-11-25.html").read_text(encoding="utf-8")
+
+    def test_all_39_verified_items_match_independent_raw_html_extraction(self):
+        table_cases = (
+            {
+                "host": "scertwb.org", "html": self.scert_html,
+                "required_headers": ("Subject", "Date Published"),
+                "title": "Subject", "description": None,
+                "published_date": "Date Published", "start_date": None, "end_date": None,
+                "expected_count": 8,
+            },
+            {
+                "host": "wbtidcl.com", "html": self.wbtidcl_html,
+                "required_headers": ("Subject", "Details", "Start Date", "End Date"),
+                "title": "Subject", "description": "Details",
+                "published_date": None, "start_date": "Start Date", "end_date": "End Date",
+                "expected_count": 4,
+            },
+            {
+                "host": "warehousingwb.com", "html": self.wbswc_html,
+                "required_headers": ("Jobs", "Summary", "Details"),
+                "title": "Summary", "description": None,
+                "published_date": "Jobs", "start_date": None, "end_date": None,
+                "expected_count": 26,
+            },
+        )
+
+        checked = 0
+        for case in table_cases:
+            with self.subTest(host=case["host"]):
+                verified = get_verified_html_profile(case["host"])
+                self.assertIsNotNone(verified)
+                self.assertEqual(verified["profile_state"], "VERIFIED")
+                options = verified["reader_options"]
+                self.assertIn("table_profile", options)
+                listing_url = verified["evidence"]["listing_url"]
+                raw_records = _extract_independent_table_records(
+                    case["html"], case["required_headers"]
+                )
+                self.assertEqual(len(raw_records), case["expected_count"])
+
+                result = discover_listing(
+                    listing_url, lambda url: (200, case["html"]),
+                    table_profile=options["table_profile"],
+                )
+                self.assertEqual(result["state"], "ITEMS")
+                self.assertTrue(result["pagination_complete"])
+                self.assertEqual(len(result["items"]), len(raw_records))
+
+                allowed_origins = {origin_key_for_table(listing_url)}
+                allowed_origins.update(
+                    origin_key_for_table(value)
+                    for value in options["table_profile"].get("allowed_link_origins", [])
+                )
+                for item, raw in zip(result["items"], raw_records):
+                    self.assertEqual(item["title"], raw[case["title"]])
+                    expected_description = raw[case["description"]] if case["description"] else ""
+                    self.assertEqual(item["description"], expected_description)
+                    self.assertTrue(item.get("source_url"), item)
+                    self.assertEqual(item.get("listing_url"), listing_url)
+                    self.assertIn(origin_key_for_table(item["source_url"]), allowed_origins)
+
+                    if case["published_date"]:
+                        self.assertEqual(
+                            item["source_fields"]["wordpress_html_table"]["published_date_display_raw"],
+                            raw[case["published_date"]] or None,
+                        )
+                        self.assertIsNone(item["start_raw"])
+                        self.assertIsNone(item["end_raw"])
+                    else:
+                        self.assertEqual(item["start_raw"], raw[case["start_date"]] or None)
+                        self.assertEqual(item["end_raw"], raw[case["end_date"]] or None)
+                    checked += 1
+
+        ctc_host = "calcuttatramways.com"
+        ctc = get_verified_html_profile(ctc_host)
+        self.assertIsNotNone(ctc)
+        ctc_options = ctc["reader_options"]
+        ctc_listing = ctc["evidence"]["listing_url"]
+        ctc_result = discover_listing(
+            ctc_listing, lambda url: (200, self.ctc_html),
+            link_group_profile=ctc_options["link_group_profile"],
+        )
+        self.assertEqual(ctc_result["state"], "ITEMS")
+        self.assertTrue(ctc_result["pagination_complete"])
+        self.assertEqual(len(ctc_result["items"]), 1)
+
+        div_extractor = _IndependentRawDivTextExtractor()
+        div_extractor.feed(self.ctc_html)
+        title_fragment = "The Company intends to recruit 220 Contractual Bus Drivers"
+        expected_container = next(
+            text for text in div_extractor.containers if title_fragment in text
+        )
+        ctc_item = ctc_result["items"][0]
+        self.assertEqual(ctc_item["description"], expected_container)
+        self.assertTrue(ctc_item.get("source_url"))
+        self.assertEqual(ctc_item["listing_url"], ctc_listing)
+        self.assertIsNone(ctc_item["start_raw"])
+        self.assertIsNone(ctc_item["end_raw"])
+        checked += 1
+
+        self.assertEqual(checked, 39)
 
 if __name__ == "__main__": unittest.main(verbosity=2)
