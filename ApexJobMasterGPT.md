@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.4 · **Issued:** 16 December 2026  
+**Version:** 3.5 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -514,3 +514,18 @@ The Library copy remains the older mirror; this session updates only the canonic
 - R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 remains production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md`.
 
+
+
+## 19. Latest continuation checkpoint — Senior Session521 (16 December 2026)
+
+- Work ID: M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521. Read the Session521 report and proposed CF-M5-07 replacement-crosswalk plan before continuing.
+- PR #35 task start HEAD 34d51ded6c30281a1ad16ab116f8235c16ccf9b1; branch senior/m5-r10-current-head-reconciliation-2026-12-15; base remains exact PR #32 HEAD 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #35 remains OPEN / DRAFT / UNMERGED. PR #32, #36 and #37 remain OPEN / DRAFT / UNMERGED. PR #36's existing base ref/snapshot and PR #37's sibling relationship are preserved; re-fetch live refs before any future stack operation.
+- Session521 prepared a separate reversible proposal plan only. The owner handoff authorised plan preparation, not adoption of the method, row adjudication, canonical application, new source acquisition, production change, PR lifecycle operation or M5/M6 transition. Plan state: DRAFT / OWNER REVIEW REQUIRED / NOT APPROVED FOR ADJUDICATION OR CANONICAL USE.
+- Historical 214-authority source, P4 parse/readiness files, current 268-authority catalogue and 62-row reconstructed assignment inputs were re-fetched; exact blob SHAs are recorded in the plan. Historical source recovery is present with qualifications; the original P4-to-M5 crosswalk and row-level adjudication register remain missing.
+- Exact IDs for the 13 formal family disputes were not found. Do not infer them from Session517's 19 parser/current-family differences or Session518's seven public-label differences. The two URL truncation candidates are M5-FA-002 and M5-FA-013; full source strings remain in the pinned P4 source, while reconstructed effective routes remain blank. Their identity as the formal two listing issues is not proven.
+- M5-FA-023 / Conflict001 remains separately unresolved. Do not repeat Session506's exhausted five-URL acquisition attempt.
+- No tests/build/CI were run. Existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested SHA ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7; do not transfer those results to this docs-only update.
+- No canonical data, reader, app, schema, database, migration, production, secret, deployment or external-source change. R2/B2/CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md. Plan: docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md.
+
+The Library copy remains a mirror. Synchronize it to canonical v3.5 after the repository control update and verify that it matches; never let the Library copy override a newer repository manual.
