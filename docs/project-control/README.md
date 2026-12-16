@@ -1127,3 +1127,7 @@ PR #37 latest tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf passed A
 ## Current checkpoint — Senior Session 514 (16 December 2026)
 
 Session514 hardened the B2G-8.3 lineage generator to read exact-release Git tree/blob metadata only. Actions run #386 passed 6/6; B2G-8.3 32/32, M5 Python 294/294, Life Engine 189/189 and CSV parity 5/5. Full artifact: 43 Git objects, 6 snapshots, 4 workstreams, 1 unmapped legacy search-index and 1 owner-disposition gate; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e (independently recomputed). No blob contents were read; cache admission remains zero. See Session514 report and technical note. [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227).
+
+## Current checkpoint — Senior Session 515 (16 December 2026)
+
+Session515 completed the feeds sitemap lineage: allowlist, robots.txt, root sitemap output, exact `public/jobs` tree SHA and explicit absence of the retired Jobs-only sitemap. Actions #391 passed 6/6; B2G-8.3 34/34; sitemap/P4 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. The metadata-only manifest has 46 file blobs, 1 tree object and 1 absence assertion; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed. No contents read; zero cache admission. [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588).

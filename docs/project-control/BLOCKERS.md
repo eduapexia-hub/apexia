@@ -3319,3 +3319,12 @@ CI run #377: 6/6 jobs; M5 Python 294/294; B2G-8.3 27/27; CSV parity 5/5. Invento
 - Legacy `public/data/jobs/search-index.json` remains producer/consumer-unmapped; no deletion or retention decision by inference.
 - Source DB snapshot/common atomic generation ID absent. Independent trust anchor, exact HTTP evidence, real transfer/device storage budget, atomic staging/recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
 - 795 inventory resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 515 — sitemap lineage closed; remaining B2G-8.3 blockers
+
+- The feeds producer lineage now covers vacancies CSV, RSS and canonical root sitemap; its allowlist, robots.txt and exact `public/jobs` tree SHA are bound. The retired `public/jobs/sitemap.xml` is asserted absent. Actions #391 SUCCESS 6/6; P4 sitemap 31/31; 688 Jobs URLs, zero missing, zero failed responses.
+- Manifest remains unsigned/review-only and not a trust root. It authorizes no cache use.
+- Owner decision remains required before semantic review of the 27 RL1/R9-disputed posts or composites.
+- Legacy `public/data/jobs/search-index.json` remains producer/consumer-unmapped; no deletion or retention decision by inference.
+- Source DB snapshot/common atomic generation ID absent. Independent trust anchor, exact HTTP evidence, real transfer/device storage budget, atomic staging/recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
+- 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED.

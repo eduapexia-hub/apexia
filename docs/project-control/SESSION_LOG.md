@@ -325,3 +325,12 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Uploaded full artifact ID 16986485535; 43 Git objects, 6 snapshots, 4 workstreams, 1 unmapped legacy search-index, 1 owner gate. Digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e independently recomputed.
 - First #385 attempt failed one unsafe-path test fixture ordering assertion; corrected fixture and exact-head #386 passed. Session513 manifest digest is superseded.
 - No dataset contents, canonical data, DB, schema, secrets, deployment or PR lifecycle changed. No resource admitted. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Senior Session 515 — B2G-8.3 sitemap and route-tree lineage (16 December 2026)
+
+- Work ID B2G83-SITEMAP-LINEAGE-515; PR #37 tested head `64058843299662b190f83616a4d1695cbccf287e`; merge/test tree `62d3c2aa1389b76106093faea13eb1740af59a2c`.
+- Expanded metadata-only lineage schema to v3: vacancy/RSS/sitemap producer now records allowlist, robots.txt, `public/jobs` tree SHA, root sitemap output and retired Jobs-only sitemap absence.
+- Actions #391 SUCCESS 6/6; B2G-8.3 34/34; service worker 28/28; resource policy 10/10; deletion 16/16; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Sitemap 688 Jobs URLs, zero missing and zero failed responses.
+- Full artifact ID 16986257156; 46 file blobs, 1 directory tree, 1 absent-path assertion; 6 source snapshots, 4 workstreams, 1 unmapped legacy index, 1 owner gate. Digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed.
+- No blob/tree contents read or parsed. Inventory 795; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. No trust root or cache authorization.
+- Session515 supersedes Session513/514 manifest scope/digests. No canonical data, DB, schema, secrets, deployment or PR lifecycle changed. M5 NOT ACCEPTED; M6 CLOSED.

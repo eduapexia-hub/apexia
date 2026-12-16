@@ -3341,3 +3341,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227): PR #37 head 395bbf4d6965fa4539b1cedbc2e781dec5cf9400, SUCCESS 6/6; B2G-8.3 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5.
 - Artifact ID 16986485535; 43 Git objects / 6 snapshots / 4 workstreams / 1 unmapped legacy index / 1 owner gate; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e (independently recomputed).
 - Git metadata only; no dataset content read/parsed; unsigned, no trust-root status, zero cache admission. 795 resources, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.
+
+## Session 515 — sitemap-inclusive lineage artifact
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-515-senior-M5-B2G8-3-sitemap-tree-lineage.md`.
+- Technical record: `docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION515_2026-12-16.md`.
+- [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588): PR #37 tested head 64058843299662b190f83616a4d1695cbccf287e, SUCCESS 6/6; B2G-8.3 34/34; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5.
+- Artifact ID 16986257156; name `b2g83-resource-lineage-62d3c2aa1389b76106093faea13eb1740af59a2c`; 46 file blobs, 1 directory tree, 1 absent path; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed.
+- Sitemap producer maps allowlist, robots.txt, `public/jobs` tree SHA, `public/sitemap.xml` output and absent retired `public/jobs/sitemap.xml`; 688 URLs, zero missing, zero failed responses.
+- Metadata only; no blob/tree contents read/parsed; unsigned, no trust-root status, zero cache admission. 795 resources, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.

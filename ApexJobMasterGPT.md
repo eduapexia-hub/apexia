@@ -402,3 +402,15 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Unsigned/review-only; not a trust root, not worker-consumed, zero cache admission. RL1/R9 27-post owner disposition, legacy index lifecycle, DB snapshot/common generation, trust root, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open.
 - PR #37 remains OPEN/DRAFT/UNMERGED on its existing PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate stack items; no retarget/merge. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
 - Continue from Session514 report and technical note. Preserve the owner gate and zero cache admission.
+
+## 34. Senior Session 515 — sitemap and route-tree lineage closure (16 December 2026)
+
+- PR #37 tested code head `64058843299662b190f83616a4d1695cbccf287e`; exact PR merge/test tree `62d3c2aa1389b76106093faea13eb1740af59a2c`. [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588) SUCCESS 6/6.
+- Session515 advances the metadata-only lineage manifest to schema v3. It now maps all three `feeds.mjs` outputs: vacancies CSV, RSS and root sitemap. It binds `app_sitemap_allowlist.json`, `robots.txt`, exact `public/jobs` tree SHA and asserts retired `public/jobs/sitemap.xml` absent.
+- B2G-8.3 34/34; service worker 28/28; resource policy 10/10; resource deletion 16/16; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Sitemap: 688 Jobs URLs, zero expected missing, zero sitemap responses not 200. Inventory 795; 794 NOT_ADMITTED; 1 EXCLUDED; 0 admitted.
+- Artifact ID `16986257156`, name `b2g83-resource-lineage-62d3c2aa1389b76106093faea13eb1740af59a2c`; 46 file blobs, 1 directory tree, 1 absent-path assertion; 6 snapshots, 4 workstreams, 1 unmapped legacy search-index, 1 owner gate. Digest `0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0` independently recomputed.
+- No blob/tree contents read or parsed. Manifest unsigned/review-only; not a trust root or worker input; zero cache admission. The Session513/514 manifests are superseded by schema v3.
+- Owner disposition for 27 RL1/R9 posts and legacy search-index lifecycle remain open; trust, HTTP/device, atomic recovery and deployed lifecycle gates remain open.
+- PR #37 remains OPEN/DRAFT/UNMERGED on its PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate. Session502 records owner-confirmed O1–O7 on PR #35; do not ask for reapproval, but reconcile it during final stack integration.
+- Library mirror `/ApexJobMasterGPT.md` remains version 2 and stale; repository-root version 3.0 is canonical. No Library mutation performed.
+- M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.

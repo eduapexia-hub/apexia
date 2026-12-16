@@ -4152,3 +4152,13 @@ B2G-8.3 remains IN PROGRESS / NOT SEALED: trust-root/key custody, semantic resou
 - No source/output blob contents were read or parsed. Manifest is unsigned, not a trust root, not worker-consumed and authorizes zero cache admission.
 - Owner decision remains required before semantic review of 27 RL1/R9-disputed posts or composites. Legacy search-index lifecycle, source DB snapshot/common generation, independent trust, actual HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. Sitemap/page-tree lineage is explicitly outside this dataset manifest's scope.
 - PR #37 remains OPEN/DRAFT/UNMERGED on its existing PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate; no stack retargeting. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Session 515 — B2G-8.3 sitemap and route-tree lineage exact-head checkpoint (16 December 2026)
+
+- PR #37 tested code head `64058843299662b190f83616a4d1695cbccf287e`; exact merge/test tree `62d3c2aa1389b76106093faea13eb1740af59a2c`; [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588) SUCCESS 6/6.
+- B2G-8.3 34/34; service worker 28/28; resource policy 10/10; deletion 16/16; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Sitemap 688 Jobs URLs; zero expected missing; zero responses not 200.
+- Metadata-only manifest schema v3 maps all three feeds outputs and binds allowlist, robots.txt, `public/jobs` tree SHA `1402e219e693a0358c952df2037d2673070c4495`, root sitemap output and absence of retired Jobs sitemap. 46 file blobs, 1 tree object, 1 absence assertion; 6 source snapshots, 4 workstreams, 1 legacy unmapped index, 1 owner gate.
+- Artifact ID 16986257156; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed. No blob/tree content read or parsed. Unsigned/review-only; no trust root; zero cache admission.
+- Inventory 795; 794 NOT_ADMITTED; 1 EXCLUDED; 0 admitted. The 27 RL1/R9 posts still require explicit owner disposition before semantic review; legacy search-index lifecycle, source DB snapshot/common generation, independent trust, HTTP/device, atomic recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
+- PR #37 remains OPEN/DRAFT/UNMERGED on PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate. Session502 owner-confirmed O1–O7 criteria are on PR #35; reconcile during final stack integration without asking for reapproval. Library manual mirror v2 remains stale; repository root v3.0 is canonical.
+- M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED.
