@@ -1,3 +1,16 @@
+## Session533 — exact-candidate CI and O4 frozen-readiness verification (17 December 2026)
+
+- PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting head `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #35 remains OPEN / DRAFT / UNMERGED.
+- Session532 exact candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048): completed SUCCESS, all 6/6 jobs. The six successful jobs are web-regression, read-only anonymous Data API, mail lifecycle, disposable PostgreSQL 17 migration contract, M5 Python readers/offline contracts and B2G-7.3 network-disabled synthetic adapters.
+- O2 remains PARTIAL / OPEN: 15 WBCSC and 68 WBMSC source-bound rows now assert exact source/listing URLs and null non-source fields; both captures remain PARTIAL / zero Stage 1 and do not close the 62-host/source-field denominator.
+- O4 **PASS — FROZEN P4 READINESS SNAPSHOT ONLY**. P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 145 unique hosts / 145 explicit states = 62 LIST-PARSEABLE + 46 NO-ANSWER-HERE + 21 LIST-NOT-FOUND + 16 NEEDS-BROWSER. Assignment overlay blob `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`: 62 unique hosts match all 62 parseable P4 hosts, zero unmatched. This is state enumeration only, not freshness, identity, reader, source eligibility or resolution of 50 NOT_ASSESSED dispositions.
+- O1 PARTIAL / NOT PASSED; O2 PARTIAL / OPEN; O3 PARTIAL / accuracy OPEN; O4 snapshot-state PASS; O5 PARTIAL / production persistence blocked; O6 OPEN / NOT IMPLEMENTED; O7 current-candidate automated CI pass, final M5 closeout open.
+- CF-M5-07 G0 OPEN (formal 13+2 dispute IDs absent); CF-M5-11/O1 PARTIAL; CF-M5-12/O3 PARTIAL; CF-M5-15/O5 and F9.3-010 blocked; F9.3-007/011 OPEN; O6/WP-M5.7 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- R10 matrix refreshed to revision 1.3; 53/53 first-pass joins remain traceability only. No new CI dispatch or application/test/fixture/workflow change in Session533. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: [Session533](session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md).
+
+---
+
 ## Session532 — targeted O2 source URL / null-field coverage (17 December 2026)
 
 - **O2 remains PARTIAL / OPEN.** WBCSC source-bound tests now assert that all 15 captured first-page items retain the exact source/listing URL, do not invent description or application-window dates, and retain a displayed source-date field. WBMSC's 68-row source-fixture parity loop now additionally asserts the exact source/listing URL and null description/start/end raw/parsed fields on every item.
