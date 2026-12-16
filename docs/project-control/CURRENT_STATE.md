@@ -1,3 +1,16 @@
+## Session540 — exact-candidate O2 independent WordPress raw-source parity (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with unchanged PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`; exact test candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`.
+- Added 224 lines in one test-only file, `app/jobs/_tests/m5/test_wp_html.py`: independent test-side raw-HTML table/div extraction compares all 39 records over four already-pinned WordPress profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1). No reader/profile/capture/fixture/canonical data changed.
+- Exact pull_request Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503): **COMPLETED / SUCCESS 6/6** on exact `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. M5 Python PASS **308/308** with the new independent raw-source parity test explicitly PASS; anonymous Data API, mail lifecycle, disposable PostgreSQL17, B2G-7.3 isolated adapters and web regression/build all PASS.
+- O2 remains PARTIAL / OPEN: this compares 39 existing captured items to independently extracted raw HTML text; it is not a human-adjudicated classifier holdout, full 62-assignment population or live-source/currentness test. O1/O3 PARTIAL; O4 frozen P4 state/join scope only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. Manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** continue only the existing approved M5 residual queue using pinned/approved evidence; do not repeat completed audits or bypass owner/source prerequisites.
+
+Full report: `docs/project-control/session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md`.
+
+---
+
 ## Session539 — M5 O2 WordPress source-field regression (17 December 2026)
 
 - PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with unchanged PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; source/test commit `dc56035406227201e4eef6f051dcff9f25e2267e`.
