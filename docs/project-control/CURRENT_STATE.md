@@ -1,3 +1,18 @@
+## Session522 — current state (16 December 2026)
+
+- PR #35 was re-fetched before writing: OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, exact base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`; Session522 starting HEAD `f8a47544fb49f5b6229e6384f7e42a6cd7db7c30`. The primary owner-decision / plan / intake / report commit is `2f99c9e79c3c2f3567f9cb033bfa9b8a1b19c8a8`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain OPEN / DRAFT / UNMERGED; their stack/sibling relationships were not modified.
+- Owner decision `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522` adopts the Session521 reversible sidecar method for continued preparation. This is method/intake preparation approval only, not row adjudication or canonical application authority.
+- Created `docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_INTAKE_SHELL_SESSION522.json` with exactly 15 unique proposal-local staging keys: 13 family slots and two listing slots. No formal issue IDs or assignment IDs are asserted. All historical/current/P4/assignment/adjudication values remain null; no proposed value is populated.
+- Nine Session521 source-manifest blob hashes were re-fetched from the live branch and matched 9/9: historical 214 authorities, historical P4 parse, P4 readiness, current 268 authorities, reconstructed 62 assignments, reader/evidence overlay, M5 decisions, B0 recovery audit and Session520 report. This is a provenance/hash freeze, not row adjudication.
+- G0 remains OPEN: the exact 13 formal family IDs and two formal listing issue IDs were not recovered. FAM-01…13 and LIST-01…02 are proposal-local placeholders only. M5-FA-002/-013 remain candidate assignment references, not proven formal listing issues. The Session517 19-row parser/family comparison and Session518 seven public-label comparison remain separate. M5-FA-023 / Conflict001 remains separate.
+- G1 source hash check: 9/9 exact matches. G2 row evidence, G3 row decision, G4 formal sidecar generation and G6 canonical application remain NOT STARTED / NOT AUTHORISED. Intake-shell structural check passed: 15 unique placeholders, correct 13/2 split, zero non-null formal IDs and zero old/proposed values.
+- No tests/build/CI were run or dispatched. The existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- No canonical/source/assignment/reader/app/test/fixture/workflow/database/schema/migration/production/secret/deployment/billing/external-acquisition change. No PR lifecycle or stack operation.
+- R2 / B2 / CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Next: recover the exact formal row IDs with provenance, or record a separately approved exact formal row list. Do not infer IDs or populate proposed values before that gate.
+
+---
+
 ## Session521 — current state (16 December 2026)
 
 - PR #35 task-start branch/ref/head verified at 34d51ded6c30281a1ad16ab116f8235c16ccf9b1 on senior/m5-r10-current-head-reconciliation-2026-12-15; PR #35 remains OPEN / DRAFT / UNMERGED on exact PR #32 base 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #32, #36 and #37 remain OPEN / DRAFT / UNMERGED. PR #36's base ref/snapshot is preserved without retargeting; PR #37 remains a sibling on PR #32.

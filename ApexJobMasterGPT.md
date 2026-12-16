@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.5 · **Issued:** 16 December 2026  
+**Version:** 3.6 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -532,3 +532,16 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 
 
 **Session521 Library mirror sync status:** the Library entry `/ApexJobMasterGPT.md` was listed as version ID `3`, 16,384 bytes, with Editor role. The canonical repository v3.5 file is 89,126 characters. The file was materialized for inspection, but this runtime could not retrieve the exact repository bytes into the container (network name resolution failed). No Library overwrite was attempted. Do not upload a partial reconstruction. The repository-root manual remains authoritative; synchronize the Library mirror only from the exact canonical bytes and verify the fetched-back version.
+
+
+## 20. Latest continuation checkpoint — Senior Session522 (16 December 2026)
+
+- Work ID: `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522`. Read the Session522 report, owner decision and intake-shell JSON before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with exact base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session522 start HEAD was `f8a47544fb49f5b6229e6384f7e42a6cd7db7c30`; the primary decision/plan/intake/report publication commit is `2f99c9e79c3c2f3567f9cb033bfa9b8a1b19c8a8`. Re-fetch the live refs before any future write. Preserve PR #36/#37 stack/sibling relationships.
+- The owner explicitly approved the Session521 replacement-crosswalk **method** for a separately labelled reversible sidecar and continued preparation. Decision: `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522`.
+- Session522 created a 15-slot intake shell only: proposal-local placeholders FAM-01…FAM-13 and LIST-01…LIST-02. These are not formal dispute IDs, assignment IDs or canonical identifiers. The 13 formal family issue IDs remain unidentified; M5-FA-002/-013 remain candidate listing references only.
+- Nine pinned source blob SHAs were re-fetched and matched 9/9. The shell contains no formal issue IDs, old values or proposed values. G0 remains OPEN; no formal row-level crosswalk is generated until issue scope/provenance is established.
+- M5-FA-023 / Conflict001 remains separate. Do not repeat Session506's finite five-URL attempt. No new source acquisition.
+- No canonical/source/assignment/reader/app/test/fixture/workflow/DB/schema/migration/production/secret/deployment/billing change. No CI or tests dispatched; existing Actions evidence remains bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- R2 / B2 / CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Next action: recover the exact original 13 family and two listing issue IDs with provenance, or obtain a separately recorded exact owner-approved formal row list. Populate only the sidecar after that gate; never infer IDs from the 19 parser/family or seven public-label comparison sets.

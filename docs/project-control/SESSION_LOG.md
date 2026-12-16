@@ -195,3 +195,16 @@
 ## Session518 final relay rule
 
 The Session518 branch received documentation-only control-sync commits after the original public-label report commit. The live PR #35 head is the authoritative continuation point; the exact PR #36 base-to-PR #35 head distance changes as these records move. Preserve PR #36 as-is and re-fetch both PRs, the PR #35 branch ref and the commit comparison before any subsequent PR-stack operation. No automatic rebase or retarget.
+
+
+## Senior Session522 — owner-approved CF-M5-07 method and 15-slot intake shell (16 December 2026)
+
+- Work ID: `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522`; report `docs/project-control/session-reports/SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md`; decision `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522`.
+- Start branch HEAD `f8a47544fb49f5b6229e6384f7e42a6cd7db7c30`; PR #35 OPEN / DRAFT / UNMERGED, base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Primary publication commit `2f99c9e79c3c2f3567f9cb033bfa9b8a1b19c8a8`.
+- Owner approved the Session521 method for a separately labelled reversible sidecar and continued preparation. Approval does not include row adjudication, canonical application, external acquisition, production work or milestone transitions.
+- Nine pinned source blob SHAs re-fetched and matched 9/9. Created a JSON intake shell with 15 unique proposal-local slots (13 family, 2 listing), preserving unknowns as null. No formal IDs or old/proposed values are filled.
+- G0 remains OPEN because exact 13 family and two listing dispute IDs remain unidentified. M5-FA-002 / -013 remain candidates only; Session517's 19-row parser/family set and Session518's seven public-label set remain separate; M5-FA-023 / Conflict001 remains separate.
+- Intake structural meta-check: 15 slots, unique local keys, 13/2 split, all formal IDs null, no old/proposed values. This is not the final crosswalk or a repository test.
+- No app/build/test/CI; no canonical/source/reader/app/DB/production/secret/deployment/billing/source-acquisition/PR lifecycle changes. Existing Actions evidence stays bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN; B2-F G-11 deferred; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: recover original formal issue IDs with provenance or separately record the owner's exact replacement row list. No row proposals or canonical change before G0 passes.
