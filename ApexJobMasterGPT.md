@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.13 · **Issued:** 17 December 2026  
+**Version:** 3.14 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -648,4 +648,18 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - O1 / CF-M5-11 remains PARTIAL / OPEN; CF-M5-07 G0 remains OPEN; O3 / CF-M5-12 PARTIAL; O5 / CF-M5-15 remains blocked; F9.3-010 production write hard block; O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - No production/database/canonical/credential/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md`.
+
+
+
+### Session533 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533`. Read Session533 report, R10 matrix revision 1.3, O1–O7 evidence map, current-state, acceptance-gates and work-register Session533 entries first.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session533 started at `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; re-fetch live refs before any further write. Preserve PR/base/status; no merge, close, rebase, retarget, force-push or ready-for-review transition.
+- Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed Actions 49887746048 SUCCESS 6/6, including M5 Python readers/offline contracts. Exact result supersedes pending-at-report-time wording. Use exact SHA/run pair; later docs-only control commits do not create a new code/test result.
+- O4 is PASS **for the frozen P4 readiness-snapshot state enumeration only**: 145 unique hosts / 145 explicit states = 62 parseable + 83 non-parseable (46 no-answer, 21 not-found, 16 needs-browser); P4 parseable set matches assignment overlay 62/62. Not a freshness, reader, source eligibility or family identity pass; 50 NOT_ASSESSED source dispositions remain.
+- O2 remains PARTIAL / OPEN: Session532 source URL/null-field assertions cover 15 WBCSC and 68 WBMSC partial rows only. Both captures remain PARTIAL / zero Stage 1 due unproven pagination. O1 remains PARTIAL / NOT PASSED; O3 remains PARTIAL / accuracy OPEN; O5 remains PARTIAL / production persistence blocked; O6 OPEN / NOT IMPLEMENTED; O7 exact-candidate CI pass, final M5 closeout open.
+- CF-M5-07 G0 remains OPEN; do not infer formal 13+2 IDs or substitute 19/7 comparison groups / M5-FA-002/-013/-023. Do not repeat exhausted recovery sweeps, Session530 holdout inventory or Session531 fixture audit absent new evidence.
+- F9.3-010 remains production DDL/ACL/RPC/migration HARD BLOCKER; F9.3-007/011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Keep sole-owner-review policy D-B2G-037.
+- Session533 updates are project-control/documentation-only; no new CI dispatch, application/test/fixture/workflow changes, production/database/canonical/secret/deployment/billing/paid-resource actions or PR lifecycle changes.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
 
