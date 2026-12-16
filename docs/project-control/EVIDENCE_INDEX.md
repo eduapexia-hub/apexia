@@ -3333,3 +3333,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - M5 Python 294/294; B2G-8.3 worker+policy+lineage 31/31; static CSV parity 5/5.
 - Manifest: 30 artifacts / 6 source snapshots / 4 workstreams / 1 unmapped legacy search index / 1 owner disposition item; digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. Trust false; cache admission zero.
 - Inventory: 795 entries; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Policy dispositions: 58 review-required, 4 network-only, 726 route responses network-only, 6 control-only, 1 excluded.
+
+## Session 514 — metadata-only lineage artifact
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-B2G8-3-metadata-only-lineage-hardening.md`.
+- Technical record: `docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION514_2026-12-16.md`.
+- [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227): PR #37 head 395bbf4d6965fa4539b1cedbc2e781dec5cf9400, SUCCESS 6/6; B2G-8.3 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5.
+- Artifact ID 16986485535; 43 Git objects / 6 snapshots / 4 workstreams / 1 unmapped legacy index / 1 owner gate; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e (independently recomputed).
+- Git metadata only; no dataset content read/parsed; unsigned, no trust-root status, zero cache admission. 795 resources, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.

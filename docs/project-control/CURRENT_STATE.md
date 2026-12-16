@@ -4143,3 +4143,12 @@ B2G-8.3 remains IN PROGRESS / NOT SEALED: trust-root/key custody, semantic resou
 - Inventory/policy: 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED; 0 admitted. Policy dispositions: 58 REVIEW_REQUIRED, 4 NETWORK_ONLY, 726 NETWORK_ONLY_ROUTE_RESPONSE, 6 CONTROL_ONLY, 1 EXCLUDED.
 - Owner blocker: RL1/R9 disagreement over 27 UNTRACED posts; approval evidence cited by R9 is absent from repository/history. No data changed; owner decision is required before offline review of those rows or composites.
 - Source DB snapshot/common atomic generation ID, independent trust root, HTTP/device measurements, staging/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Session 514 — B2G-8.3 metadata-only lineage exact-head checkpoint (16 December 2026)
+
+- PR #37 branch head `395bbf4d6965fa4539b1cedbc2e781dec5cf9400`; PR merge/test tree `2e05530f7d1e2c2800a75c9a900f7052fd9b0724`; [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227) SUCCESS 6/6.
+- B2G-8.3 suite 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Public-resource inventory 795; 794 NOT_ADMITTED; 1 EXCLUDED; 0 admitted.
+- Session514 supersedes Session513's content-reading manifest with exact-release Git tree/blob metadata only. Full artifact ID 16986485535; 43 Git objects, 6 source snapshots, 4 workstreams, 1 unmapped legacy search-index and 1 owner-disposition observation. Digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e independently recomputed.
+- No source/output blob contents were read or parsed. Manifest is unsigned, not a trust root, not worker-consumed and authorizes zero cache admission.
+- Owner decision remains required before semantic review of 27 RL1/R9-disputed posts or composites. Legacy search-index lifecycle, source DB snapshot/common generation, independent trust, actual HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. Sitemap/page-tree lineage is explicitly outside this dataset manifest's scope.
+- PR #37 remains OPEN/DRAFT/UNMERGED on its existing PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate; no stack retargeting. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.

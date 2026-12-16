@@ -3311,3 +3311,11 @@ CI run #377: 6/6 jobs; M5 Python 294/294; B2G-8.3 27/27; CSV parity 5/5. Invento
 - **Legacy search index:** 658-entry public/data/jobs/search-index.json has no active consumer identified in inspected client path and no identified current producer. Lifecycle/ownership requires maintainer/owner disposition; do not remove by inference.
 - **Trust/runtime:** independently anchored verifier and residual-risk decision; source DB snapshot identity; actual HTTP origin/status/MIME/cache-control/Vary/Set-Cookie/redirect captures; actual compressed transfer/device storage; staged atomic commit/recovery/quota/rollback/concurrency; browser/Android lifecycle validation; independent review and owner acceptance remain open.
 - B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 514 — B2G-8.3 lineage evidence and residual blockers
+
+- The exact-head metadata-only lineage artifact is retained and verified (Actions #386, 6/6; 43 Git objects; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e). It reads Git tree/blob metadata only; it is unsigned, not a trust root and does not authorize cache use.
+- Owner decision remains required before semantic review of the 27 posts historically marked UNTRACED/internal-only under RL1 and later restored under R9 without the cited approval record in repository/history.
+- Legacy `public/data/jobs/search-index.json` remains producer/consumer-unmapped; no deletion or retention decision by inference.
+- Source DB snapshot/common atomic generation ID absent. Independent trust anchor, exact HTTP evidence, real transfer/device storage budget, atomic staging/recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
+- 795 inventory resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

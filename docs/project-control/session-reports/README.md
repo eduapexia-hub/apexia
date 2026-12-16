@@ -2474,3 +2474,5 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md](SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md) | Sole Senior — B2G-8.3 unsigned source/output lineage manifest | Added read-only manifest covering 30 artifacts, 6 source snapshots and 4 workstreams; CI run #381 passed 6/6, B2G-8.3 31/31, M5 Python 294/294 and CSV parity 5/5. Manifest is unsigned/non-authoritative with zero cache admission; 27-post owner decision and other trust/runtime gates remain open. |
+
+| 514 | 16 Dec 2026 | B2G-8.3 metadata-only lineage hardening | Replaced Session513 content-reading manifest with exact-release Git tree/blob metadata only. Actions #386 6/6; B2G-8.3 32/32; M5 Python 294/294; Life 189/189; CSV parity 5/5. Full 43-object artifact retained; unsigned, zero cache admission; owner and trust/runtime gates remain open. |

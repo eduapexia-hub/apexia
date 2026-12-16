@@ -392,3 +392,13 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Owner blocker unchanged: 27 UNTRACED public posts were restored by an R9 AGENT DECISION contrary to historic RL1; cited AD-FX17-2 is absent from repository/history. Do not infer owner permission or alter data. Obtain explicit disposition before any offline review of these records/composites.
 - Other open B2G-8.3 gates: independently anchored trust, exact HTTP evidence, actual transfer/device-storage budgets, atomic staging/commit/recovery/quota/rollback/concurrency, deployed browser/Android lifecycle, owner acceptance.
 - PR #37 remains OPEN/DRAFT/UNMERGED; preserve its existing base and stack. No production deployment, cache activation, signing key, secret, data mutation or M6 start. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+
+## 33. Senior Session 514 — metadata-only lineage manifest hardening (16 December 2026)
+
+- PR #37 exact code head `395bbf4d6965fa4539b1cedbc2e781dec5cf9400`; PR merge/test tree `2e05530f7d1e2c2800a75c9a900f7052fd9b0724`. [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227) SUCCESS 6/6.
+- Session513's initial manifest opened/parsed JSON files. Session514 replaced it with exact-release Git tree/blob metadata only; no dataset, output, generator or consumer contents are opened or parsed. Session513 digest is historical and superseded.
+- B2G-8.3 tests 32/32; M5 Python 294/294; Life Engine 189/189; CSV projection parity 5/5. Inventory 795; 794 NOT_ADMITTED; 1 EXCLUDED; 0 admitted.
+- Full artifact ID `16986485535`, name `b2g83-resource-lineage-2e05530f7d1e2c2800a75c9a900f7052fd9b0724`; 43 Git objects, 6 source snapshots, 4 workstreams, 1 unmapped legacy search-index, 1 owner-disposition observation. Digest `fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e` independently recomputed.
+- Unsigned/review-only; not a trust root, not worker-consumed, zero cache admission. RL1/R9 27-post owner disposition, legacy index lifecycle, DB snapshot/common generation, trust root, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open.
+- PR #37 remains OPEN/DRAFT/UNMERGED on its existing PR #32 base. PR #35 R10 and PR #36 WBMSC remain separate stack items; no retarget/merge. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+- Continue from Session514 report and technical note. Preserve the owner gate and zero cache admission.

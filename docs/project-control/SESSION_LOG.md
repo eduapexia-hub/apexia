@@ -316,3 +316,12 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Actions run #381 SUCCESS 6/6; B2G-8.3 worker+policy+lineage tests 31/31; M5 Python 294/294; CSV parity 5/5. Run: https://github.com/eduapexia-hub/apexia/actions/runs/49769810787.
 - No source data, database, runtime, cache, secret, signing key, deployment or PR lifecycle change. Trust root, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open.
 - Next: owner disposition of 27 UNTRACED posts; legacy index lifecycle classification; controlled non-production HTTP/device/lifecycle test plan while keeping zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Senior Session 514 — B2G-8.3 metadata-only lineage hardening (16 December 2026)
+
+- Work ID B2G83-LINEAGE-METADATA-514; PR #37 branch head `395bbf4d6965fa4539b1cedbc2e781dec5cf9400`; exact PR merge/test tree `2e05530f7d1e2c2800a75c9a900f7052fd9b0724`.
+- Replaced Session513 content-reading JSON-shape/content-hash manifest with exact-release Git tree/blob metadata only. The generator does not open source, output, generator or consumer contents; it validates full commit SHA, exact paths, regular blobs and sizes.
+- Actions run #386 SUCCESS 6/6; B2G-8.3 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Inventory 795, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.
+- Uploaded full artifact ID 16986485535; 43 Git objects, 6 snapshots, 4 workstreams, 1 unmapped legacy search-index, 1 owner gate. Digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e independently recomputed.
+- First #385 attempt failed one unsafe-path test fixture ordering assertion; corrected fixture and exact-head #386 passed. Session513 manifest digest is superseded.
+- No dataset contents, canonical data, DB, schema, secrets, deployment or PR lifecycle changed. No resource admitted. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
