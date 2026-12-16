@@ -1,3 +1,12 @@
+## Session533 — exact CI and O4 state enumeration update (17 December 2026)
+
+- Session532 exact test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions 49887746048, six of six jobs. O2 remains PARTIAL / OPEN because only two captured sources have the additional assertions and both are partial / zero Stage 1.
+- O4 passes only for the frozen P4 readiness snapshot: 145/145 hosts have an explicit state and all 62 parseable P4 hosts join to the 62-row assignment overlay. This does not resolve the 50 NOT_ASSESSED source rows or any freshness, reader, identity or route blocker.
+- No existing blocker is cleared by the scoped O4 pass. CF-M5-07/G0, CF-M5-11/O1, CF-M5-12/O3, CF-M5-15/O5, F9.3-007/010/011, O6/WP-M5.7, B2G-8.3 and deferred B2-F G-11 remain in their recorded open/blocked/deferred states.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session533 report.
+
+---
+
 ## Session531 — CF-M5-11 updated evidence / O1 remains open (17 December 2026)
 
 - The CF-M5-11 description was stale: current committed M5 evidence contains four source-bound WordPress HTML fallback fixtures/profiles plus two custom ASP/JSP source-capture readers/tests, in addition to S3WaaS.
