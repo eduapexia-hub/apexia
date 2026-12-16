@@ -59,3 +59,12 @@
 - R10's 53/53 joins remain traceability only. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
 ---
+
+---
+
+## Session534 final-tip O7 clarification (17 December 2026)
+- Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) on PR #35 exact HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` completed FAILURE, 4/6 jobs SUCCESS.
+- PostgreSQL 17 migration-contract and B2G-7.3 synthetic adapter jobs failed before tests due Docker Hub HTTP 429 image-pull throttling. Those suites are NOT RUN on this head; no test assertion failure was observed.
+- Previous parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed 6/6 in Actions `49890196999`; the application/test/workflow source tree is unchanged in the docs-only descendant.
+- O7 current-tip closeout is infrastructure-incomplete pending clean rerun or an explicit documented NOT RUN disposition. Do not state current HEAD is 6/6.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

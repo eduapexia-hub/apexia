@@ -1,3 +1,11 @@
+## Session534 final-tip addendum — latest CI truth (17 December 2026)
+
+Current PR #35 head is `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, OPEN / DRAFT / UNMERGED, base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE on this exact head: read-only Data API, web regression, M5 Python readers/offline contracts and mail lifecycle PASS (4/6). The PG17 contract job failed before tests because Docker Hub returned HTTP 429 pulling `postgres:17`; B2G-7.3 adapter job failed before tests because Docker Hub returned HTTP 429 pulling `node:22.23.5-bookworm-slim`. Both suites are NOT RUN on this head; these are infrastructure failures, not assertion failures.
+
+Parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` had run 49890196999 SUCCESS 6/6 and app/test/workflow source paths are unchanged in the 23-commit / 16-path documentation-only descendant. Do not transfer the old 6/6 result as if run 498978 were green. O7 current-tip closeout remains infrastructure-incomplete pending clean rerun or explicit NOT RUN disposition. O1/O2/O3/O5/O6 remain as previously recorded; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Current project checkpoint — Senior Session534 (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Current PR-head at Session534 bootstrap: `ae35134b490a7e2e80350632edbebac55e4855c9`. GitHub Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) is COMPLETED / SUCCESS at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; all six integrated jobs passed. The PR merge ref checked out by the jobs was `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.

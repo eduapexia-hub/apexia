@@ -1,3 +1,12 @@
+## Session534 final-tip CI result (17 December 2026)
+
+- Published docs/control HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; PR #35 OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Current-tip integrated run [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE: 4/6 success (read-only Data API, web, M5 Python, mail); PG17 contract and B2G-7.3 jobs failed before tests because Docker Hub returned HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim` respectively.
+- Treat those two suites as NOT RUN on current tip; no assertion failures observed. Prior run 49890196999 was 6/6 at parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9`; application/test/workflow sources unchanged in the documentation-only delta.
+- O7 current-tip closeout remains infrastructure-incomplete pending clean rerun or explicitly documented NOT RUN disposition. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report final-tip addendum.
+
+---
+
 ## Senior Session534 — live PR-head CI and configuration reconciliation (17 December 2026)
 
 - Work ID: `M5-R10-CURRENT-HEAD-CI-AND-API-PROBE-534`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35.

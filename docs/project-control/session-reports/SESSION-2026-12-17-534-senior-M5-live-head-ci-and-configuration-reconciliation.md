@@ -80,3 +80,22 @@ No application, reader, test, fixture, capture, workflow, canonical authority/fa
 Continue ordered R10 residual reconciliation from the current matrix and O1–O7 evidence map. Do not repeat completed archive/recovery sweeps, WBMSC reader work, Session530 holdout inventory or Session531 fixture audit without a new evidence/input trigger. Keep CF-M5-07 G0 held until exact formal identities have provenance or an exact 15-row scope is separately approved; do not invent IDs or adjudications. Advance only the next independently evidenced M5 gate, then refresh its exact-candidate validation and cross-package matrix.
 
 **Stop condition:** do not request M5 owner acceptance while any mandatory O1–O7 criterion or R10 cross-package residual remains open, partial, blocked, deferred or unverified. Do not start M6.
+
+## 8. Final-tip CI result — post-publication check (17 December 2026)
+
+After the Session534 grouped docs commit moved PR #35 to `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, GitHub automatically ran [Actions 49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) on that exact PR event head. The run completed **FAILURE (4/6 jobs succeeded; 2 infrastructure failures)**:
+
+| Job | Result on `e6a0d2f` |
+|---|---|
+| read-only-anonymous-Data-API | SUCCESS |
+| web-regression | SUCCESS |
+| M5 Python readers and offline contracts | SUCCESS |
+| mail-lifecycle | SUCCESS |
+| clean-PostgreSQL-17-migration-contract | FAILED BEFORE TEST START — Docker Hub HTTP 429 while pulling `postgres:17` |
+| B2G-7.3 network-disabled synthetic adapter tests | FAILED BEFORE TEST START — Docker Hub HTTP 429 while pulling `node:22.23.5-bookworm-slim` |
+
+The two failures are runner/container image-pull throttling, not test assertion failures. PostgreSQL 17 and B2G-7.3 test steps did not start; treat those suites as NOT RUN on this head. No code/test/fixture/workflow source changed in the 23-commit / 16-path documentation-only descendant from `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`. The previous complete integrated PASS is Actions `49890196999` (6/6) on parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9`, with the same application/test/workflow source tree. Do not describe run `49897895349` as 6/6 or transfer its two missing job conclusions.
+
+**O7 disposition:** current-tip integrated CI is infrastructure-incomplete: four jobs PASS; PostgreSQL 17 and B2G-7.3 suites are NOT RUN due external Docker Hub 429. Prior code-equivalent candidate passed 6/6. A clean rerun or explicit documented NOT RUN disposition remains required before final O7 closeout; no test assertion failure is observed in this run.
+
+Latest PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No app/test/workflow/production/PR lifecycle change was made.

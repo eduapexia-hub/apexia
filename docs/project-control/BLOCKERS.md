@@ -3384,3 +3384,11 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 ## Session518 addendum — CF-M5-07 public-label field reconciliation (16 December 2026)
 
 The seven historic/current public-label field differences are classified in the Session518 report and R10 matrix revision 1.1. The historic generator derived `publicLabel` from lifecycle status; current `public_label` is a separate corpus designation while `status` preserves lifecycle. Six legacy and one merger-pending states remain intact. This is not a canonical-data correction and does not close CF-M5-07. The `wbbeprimary-org` Official designation remains unsupported under the existing WBBPE Session129 first-party evidence review and is held for a dated reversible owner adjudication. The remaining family/listing and M5-FA-023 identity issues keep CF-M5-07 / R-002 OPEN.
+
+---
+
+## Session534 final-tip CI infrastructure blocker (17 December 2026)
+- Latest PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE, with four jobs SUCCESS and two pre-test failures.
+- Docker Hub returned HTTP 429 while pulling `postgres:17` (clean PostgreSQL 17 contract job) and `node:22.23.5-bookworm-slim` (B2G-7.3 adapter job). Both test suites are NOT RUN on this head. No assertion failure observed.
+- Previous parent docs head ae35134 had a 6/6 integrated pass; application/test/workflow source paths remain unchanged. Do not transfer previous run's job conclusions to the current run.
+- O7 current-tip CI closeout remains infrastructure-incomplete. No retry or workflow modification was initiated. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

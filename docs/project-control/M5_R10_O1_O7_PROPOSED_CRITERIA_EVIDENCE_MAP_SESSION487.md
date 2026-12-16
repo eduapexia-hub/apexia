@@ -112,3 +112,11 @@ The existing WBCSC and WBMSC source-capture readers are now covered by stronger 
 O7 now has exact current PR-head integrated workflow evidence: run 49890196999, PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`, merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`, six of six jobs SUCCESS. This is automated CI only; manual/device/accessibility/deployed/privacy checks and M5 acceptance remain open.
 
 O4 continues to PASS only for the unchanged frozen P4 state snapshot and 62-host structural join. O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. The read-only anonymous probe reached nine no-row routes/projections with HTTP 200; negative control HTTP 401. This is not an F9.3-007/011 security pass. F9.3-010 remains a production-change HARD BLOCKER. See Session534 report.
+
+---
+
+## Session534 final-tip O7 CI clarification (17 December 2026)
+
+Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE, 4/6 on current PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`. M5 Python readers, web regression, mail lifecycle and read-only Data API passed. PostgreSQL 17 migration-contract and B2G-7.3 synthetic adapter jobs did not start because Docker Hub returned HTTP 429 while pulling their base images; treat both suites as NOT RUN on this head, not as assertion failures.
+
+Previous parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed Actions `49890196999` 6/6, and application/test/workflow sources are unchanged in the docs-only descendant. Nevertheless, current-tip O7 integrated closeout is infrastructure-incomplete. Do not claim a 6/6 result on `e6a0d2f`. See Session534 report final-tip addendum.

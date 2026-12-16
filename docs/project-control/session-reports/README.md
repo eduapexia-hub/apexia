@@ -2593,3 +2593,9 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md](SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md) | Sole Senior — M5 R2/R10 historical/current authority public-label semantic reconciliation | Classifies all seven historical/current public-label field differences. The historical label was status-derived; the current model separates corpus designation from lifecycle status. Six legacy and one merger-pending states are preserved. The wbbeprimary.org “Official” designation remains unsupported by the existing WBBPE first-party evidence review and is held. No canonical changes, source acquisition, tests or CI. M5 remains unaccepted. |
+
+---
+
+## Session534 final-tip CI correction (17 December 2026)
+
+The current PR #35 tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) finished 4/6 SUCCESS, with PostgreSQL 17 and B2G-7.3 jobs failing before tests due Docker Hub HTTP 429. Both test suites are NOT RUN on this head. Previous parent head ae35134 was 6/6 with source/test/workflow paths unchanged. O7 current-tip closeout remains infrastructure-incomplete. Full addendum: [Session534 report](SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md).

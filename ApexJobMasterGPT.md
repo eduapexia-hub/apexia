@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.15 · **Issued:** 17 December 2026  
+**Version:** 3.16 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -676,3 +676,13 @@ Canonical manual v3.15. Repository root is authoritative; the Library mirror is 
 - O4 PASS remains limited to frozen P4 state enumeration/62-host structural join. O1/O2/O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; O7 current PR-head automation pass.
 - CF-M5-07 G0 remains OPEN; no formal 13+2 identities may be invented. Session528's WBMSC offline parser/test proposal is already complete; do not repeat it. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Continue ordered R10 residual reconciliation; do not request M5 acceptance until every mandatory gate has evidence and explicit owner acceptance. Do not start M6.
+
+---
+
+## Session534 final-tip CI clarification — 17 December 2026
+
+Canonical repository manual v3.16. Current PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+Latest Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE at this exact head: four jobs succeeded (anonymous API, web regression, M5 Python readers/offline contracts, mail lifecycle); the PostgreSQL 17 migration-contract and B2G-7.3 jobs failed before tests due Docker Hub HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`. Treat those two suites as NOT RUN on current head. No assertion failure was observed. Prior parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed 6/6 in run 49890196999; app/test/workflow paths remained unchanged in the documentation-only descendant. Do not describe current head as 6/6. O7 current-tip integrated closeout remains infrastructure-incomplete.
+
+M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

@@ -1236,3 +1236,9 @@ has_table_privilege confirms anon/auth have all seven privileges on public.mail_
 - The saved page has no visible pager/terminal marker. This is not proof of a complete listing. WBMSC `M5-FA-051` remains `SOURCE_CAPTURED_REVIEW_PENDING`, profile NOT_ASSESSED, zero Stage 1 cards; PDFs uninspected. The previous date-span note is corrected by a dated report to 30-Jul-2014–13-Mar-2026.
 - Existing M5 Python test job 294/294 passed at SHA `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed on the separate read-only anonymous Data API job. No new CI dispatched or canonical/source data changed.
 - Report: `session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. CF-M5-07 and CF-M5-12 remain open.
+
+---
+
+## Session534 final-tip CI status — latest PR #35 head (17 December 2026)
+
+Current branch head `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; PR #35 remains OPEN / DRAFT / UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE 4/6: API, web, M5 Python and mail jobs PASS; PostgreSQL 17 and B2G-7.3 jobs failed before tests due Docker Hub HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`. Treat those suites as NOT RUN on this head. Previous parent head ae35134 passed 6/6 with unchanged source/test/workflow paths; do not report current head as 6/6. O7 current-tip closeout infrastructure-incomplete; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report final-tip addendum.
