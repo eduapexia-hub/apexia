@@ -3305,3 +3305,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Legacy nested Life worker replaced by a bounded retirement shim; only positively owned `apexia-life-*` cache namespaces are deleted; cleanup is awaited before unregister. Life client now joins the root PWA worker. Inventory path classified CONTROL_OR_NAVIGATION, NOT_ADMITTED.
 - Refreshed inventory on workflow release identity `778c5ba61f550df1cafea1adb964a7d4821f2b30`: 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`.
 - No deployed/browser/Android cache lifecycle verification; trust root, real transfer/device measurement, per-class eligibility/freshness/schema, atomic recovery/rollback/quota gates remain open. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED. No production changes.
+
+
+## Session 511 — B2G-8.3 resource policy evidence
+
+- Implementation: scripts/b2g83/resource-policy.mjs; tests: tests/b2g83/resource-policy.test.mjs; command: npm run policy:b2g83; integrated workflow includes a read-only policy summary after inventory generation.
+- Technical contract: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
+- Exact report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md.
+- Local Node fixture tests: 10/10 PASS. Integrated exact-head Actions result pending at initial publication. Policy review is unsigned/non-authenticating, not a service-worker allowlist, and reports zero admitted resources.

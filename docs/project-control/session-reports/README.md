@@ -2453,3 +2453,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md](SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md) | Sole Senior — B2G-8.3 nested Life worker retirement | Found and retired the second `/jobs/life/` caching worker, aligned Life with root PWA worker, added cleanup/failure tests and corrected inventory classification. Exact integrated Actions 49662184232 SUCCESS 6/6; B2G-8.3 17/17, M5 Python 294/294, M3 Life 189/189. Zero cache resources admitted; B2G-8.3 remains open pending trust, resource admission, budgets and browser/Android gates. |
+
+
+## New report — 16 December 2026 (Session 511)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md](SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md) | Sole Senior — B2G-8.3 resource-specific provenance/freshness/schema policy | Added deterministic per-path review-only mapping for core datasets, search indexes, Life catalogue, static assets, route HTML, controls and unknown resources; notices/vacancies remain network-only. Ten local tests pass; exact integrated CI pending at initial publication; zero cache admissions. |

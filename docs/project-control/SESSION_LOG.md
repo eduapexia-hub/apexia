@@ -284,3 +284,13 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Source/code and CI are verified; browser/Android legacy migration, actual HTTP transfer/device budgets, trusted release root/key custody, semantic allowlist/freshness/schema, staged snapshot recovery/quota/rollback, and production deployment remain OPEN / NOT RUN. Synthetic gzip is not actual transfer/device evidence. B2G-8.3 remains IN PROGRESS / NOT SEALED.
 - D-B2G-033 is the existing authority for development. No production cache activation/deployment, DB/schema/Auth/RLS, secrets/key custody, billing, data mutation, merge, PR close/retarget or other lifecycle action. M5 NOT ACCEPTED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
 - Next: continue bounded resource-specific provenance/freshness/schema and trust-root design using the updated inventory; keep every resource NOT_ADMITTED until B2G-8.2 evidence is complete. Report: `session-reports/SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md`.
+
+
+## Senior Session 511 — B2G-8.3 resource provenance/freshness/schema policy (16 December 2026)
+
+- Work ID B2G83-RESOURCE-POLICY-MAP-511; PR #37 starting head 6135886fe2bdfcfdfcb6934c2ee89b146858955f, branch senior/m5-b2g83-release-inventory-2026-12-16, base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added deterministic review-only policy module scripts/b2g83/resource-policy.mjs, ten focused tests, npm policy:b2g83 command and integrated CI summary. Existing test:b2g83-sw wildcard includes the new tests.
+- Exact-path mapping: notices/vacancies/RSS network-only; composite search indexes review-only with strictest constituent freshness; nine corpus JSON/CSV exports review-only with no assigned freshness pending schema/producer/generation/parity; Life catalogue review-only; versioned brand/code assets mapped to B2G-8.1 limits but current unversioned URLs remain not admitted; whole generated HTML route responses network-only; controls control-only; blueprint excluded; unknown paths fail closed.
+- Local focused tests 10/10 PASS. Exact integrated CI for candidate f9ebda4d84abb92f92a24d044a008c877d3b2119 is pending at initial publication; no CI success claim yet.
+- No service-worker/runtime/public data/database/Auth/RLS/secret/signing-key/Cache Storage/deployment change. All resources remain non-admitted; trust root, producer/schema/freshness validation, HTTP/device budgets, atomic recovery/rollback/quota and browser/Android validation remain open.
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md. Technical note: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
