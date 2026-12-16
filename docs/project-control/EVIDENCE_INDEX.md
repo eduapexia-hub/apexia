@@ -1,3 +1,11 @@
+## Session538 — exact-head automated evidence (17 December 2026)
+
+- Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698), pull_request event, exact `head_sha=214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`, COMPLETED / SUCCESS, 6/6.
+- M5 Python readers/offline contracts PASS (includes the two new custom-reader negative controls); web regression/build PASS; disposable PostgreSQL 17 migration/concurrency PASS; B2G-7.3 isolated adapters PASS; row-free anonymous Data API PASS; mail lifecycle PASS.
+- Compare from `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c` to tested candidate: 1 ahead / 0 behind, exactly the WBCSC/WBMSC test modules. No application reader, fixture, workflow or runtime path changed.
+- Negative-control scope: unrelated page markup remains UNRECOGNISED, not EMPTY, and emits no items/cards. This is not real source-backed EMPTY evidence. O1 remains PARTIAL / OPEN; deployed/privacy and owner acceptance remain open.
+- Full report: [Session538](session-reports/SESSION-2026-12-17-538-senior-M5-unrecognised-reader-negative-controls-and-exact-head-CI.md).
+
 ## Session537 — exact current PR-head integrated CI evidence (17 December 2026)
 
 - Workflow: [Actions run 49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175), pull_request event, exact `head_sha=f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`, COMPLETED / SUCCESS, 6/6 jobs.

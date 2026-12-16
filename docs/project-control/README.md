@@ -1,3 +1,15 @@
+## Session538 — exact M5 candidate and control update (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; exact test candidate is `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) completed SUCCESS on that exact pull_request event head, 6/6 jobs.
+
+Only the two M5 custom ASP/JSP test modules changed (11 added lines each). New offline negative-control tests assert that unrelated markup remains UNRECOGNISED, not EMPTY, with no items, no complete pagination and no Stage 1 cards. No reader, fixture, capture, canonical assignment, workflow or runtime code changed. The start-to-candidate compare is 1 ahead / 0 behind with exactly those two test paths.
+
+**O1 remains PARTIAL / OPEN:** these tests cover the UNRECOGNISED negative path only; they add no real source-backed EMPTY evidence and do not close the reader-family ITEMS/EMPTY denominator. O2/O3 partial; O4 frozen-state-only pass; O5 partial/blocked; O6 open/not implemented. O7 automated exact-candidate CI pass; manual/device/deployed/privacy closeout NOT RUN / UNVERIFIED. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 hard blocker; B2G-8.3 OPEN; B2-F G-11 deferred. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+Full report: `session-reports/SESSION-2026-12-17-538-senior-M5-unrecognised-reader-negative-controls-and-exact-head-CI.md`.
+
+---
+
 ## Session537 — exact PR-head CI and R10 continuity reconciliation (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Verified starting PR head: `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`. Pull-request Actions run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) completed SUCCESS on that exact event HEAD, with all six integrated jobs successful: web regression/build, disposable PostgreSQL 17 migration/concurrency contract, M5 Python readers/offline contracts, B2G-7.3 network-disabled synthetic adapters, read-only anonymous Data API probe, and mail lifecycle.

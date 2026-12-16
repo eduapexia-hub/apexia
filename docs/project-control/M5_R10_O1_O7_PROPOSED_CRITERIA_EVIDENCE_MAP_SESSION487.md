@@ -1,3 +1,11 @@
+## Session538 addendum — O1 negative controls and O7 exact candidate (17 December 2026)
+
+**O1 / CF-M5-11 remains PARTIAL / OPEN.** Exact candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80` adds two offline tests to pinned WBCSC and WBMSC source-fixture suites. Unrelated markup is asserted UNRECOGNISED (not EMPTY), with no items, no complete pagination and no Stage 1 cards. This strengthens only the fail-closed negative path. No real EMPTY listing was captured; WBCSC/WBMSC remain partial and emit zero Stage 1. Existing WordPress generic EMPTY tests are synthetic and do not count as real-host EMPTY evidence.
+
+**O7 exact candidate:** Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) COMPLETED / SUCCESS, 6/6, exact pull_request event head `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. This is automated exact-candidate evidence only; manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED.
+
+O2/O3 remain PARTIAL / OPEN; O4 remains frozen P4 state enumeration and 62/62 structural join only; O5 remains PARTIAL / BLOCKED; O6 remains OPEN / NOT IMPLEMENTED. CF-M5-07 G0, F9.3-007/011, F9.3-010, B2G-8.3 and B2-F G-11 retain recorded dispositions. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Session537 — exact PR-head CI and R10 continuity reconciliation (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Verified starting PR head: `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`. Pull-request Actions run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) completed SUCCESS on that exact event HEAD, with all six integrated jobs successful: web regression/build, disposable PostgreSQL 17 migration/concurrency contract, M5 Python readers/offline contracts, B2G-7.3 network-disabled synthetic adapters, read-only anonymous Data API probe, and mail lifecycle.

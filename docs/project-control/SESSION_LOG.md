@@ -1,3 +1,14 @@
+## Senior Session538 — O1 UNRECOGNISED negative controls and exact-head CI (17 December 2026)
+
+- Work ID `M5-R7-O1-UNRECOGNISED-READER-NEGATIVE-CONTROLS-538`; PR #35 existing branch, PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Starting HEAD `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; test-only commit / exact tested candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`.
+- Added two offline negative controls (WBCSC and WBMSC): unrelated markup must remain UNRECOGNISED, not EMPTY; no items, no complete pagination and no Stage 1 cards. Only the two test modules changed.
+- Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) SUCCESS 6/6 exact candidate. M5 Python, B2G-7.3, web regression/build, disposable PostgreSQL17, anonymous Data API and mail lifecycle jobs PASS.
+- O1 remains PARTIAL / OPEN; O2/O3 partial; O4 frozen-snapshot-only pass; O5 partial/blocked; O6 open/not implemented. O7 automated pass; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 hard blocker; B2G-8.3 OPEN; B2-F G-11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production, credential, source-acquisition, deployment, billing, paid-resource, mail/push or PR lifecycle action.
+
+---
+
 ## Senior Session537 — exact current-head CI and R10 control reconciliation (17 December 2026)
 
 - Work ID `M5-R10-EXACT-PR-HEAD-CI-AND-RELAY-RECONCILIATION-537`; PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; starting HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`.

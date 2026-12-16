@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.19 · **Issued:** 17 December 2026  
+**Version:** 3.20 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -801,3 +801,13 @@ CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not reco
 **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** M5 acceptance and M6 start remain owner-only decisions. No production database/schema/migration/ACL/RPC/live-data, credentials/secrets, external source acquisition, deployment, billing/paid resource, email/push send, or PR lifecycle/merge action occurred in this session.
 
 **Next bounded action:** continue only source-bound, already-approved offline M5 evidence work that does not depend on new source acquisition or unresolved owner scope. Keep WP-M5.7, CF-M5-07 row adjudication/canonical mutation and production persistence work blocked until their recorded prerequisites are met. Do not repeat completed Sessions 526/528/530/531/535/536 work absent a specific new trigger.
+
+
+### Session538 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`.
+- Two offline negative controls were added to `test_custom_wbcsc_reader.py` and `test_custom_wbmsc_reader.py`, exact tested candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Unrelated markup is asserted UNRECOGNISED (not EMPTY), with no items, no complete pagination and no Stage 1 output.
+- Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) passed 6/6 on that exact test candidate. Compare from Session538 start is 1 ahead / 0 behind, exactly two test-only paths. Later docs-only descendants may inherit this evidence only after an exact compare confirms no app, reader, test, fixture, workflow or runtime input changed.
+- O1 remains PARTIAL / OPEN: no real source-backed EMPTY case added or full reader-family denominator closed. O2/O3 partial; O4 frozen P4 enumeration only; O5 partial/blocked; O6 open/not implemented; O7 automated pass only, manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: continue only bounded, source-bound, already-approved offline M5 work from R10. Do not use synthetic tests to fill real-source denominators. Keep WP-M5.7, CF-M5-07 adjudication/canonical mutation, and production persistence gated by prerequisites.
