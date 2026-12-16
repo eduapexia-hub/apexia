@@ -1,3 +1,19 @@
+# Senior Session 526 — private Termux recovery archive inspection
+
+**Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526`
+
+- Starting PR #35 HEAD `63bd670a9e61bdc28be7a1610e987dd6a392d85d`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Located and privately materialized the Library file `/apexia-termux-recovery.tar.gz` (340,708,326 bytes). Independently computed SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`, an exact match to GitHub's asset digest.
+- Tar inventory: 13,688 entries / 610,976,032 uncompressed regular-file bytes. Embedded Git metadata, reflogs, refs, unreachable commits and nested B0/research ZIPs inspected. Targeted scan covered 576 M5/project-control text files.
+- The archive preserves the already-recovered historical 214-authority parser source, but no modern CF-M5-07 source-bearing crosswalk/adjudication register or exact formal 13+2 issue list was found. Two unreachable commits are historical B2G-1 WIP/index commits, not M5 recovery commits.
+- G0 remains OPEN. The Session522 owner decision approves method/intake preparation only; it does not approve formal issue identities, row adjudication, proposed values or canonical application. FAM-01…13 / LIST-01…02 remain proposal-local placeholders.
+- Do not conflate the formal 13+2 with Session517's 19 parser/family comparisons, Session518's seven public-label differences, M5-FA-002/-013 listing candidates or M5-FA-023 / Conflict001.
+- No full archive extraction, public release/share, external acquisition, canonical/app/production change, workflow dispatch, CI, or PR lifecycle/stack operation. Existing CI remains bound only to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- **Next:** resume only when the original source-bearing register/Git bundle with provenance or a separately recorded exact owner-approved 15-row list is available. Do not infer issue IDs. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
+
+---
+
 # Senior Session 525 — supplementary GitHub/Supabase recovery-source sweep
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-GITHUB-SUPABASE-RECOVERY-525`

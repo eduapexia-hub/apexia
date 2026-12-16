@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 526)
+
+| [Session 526 — private Termux recovery archive inspection](SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md) | Senior / `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526` | Independently verifies the Library archive SHA-256 and inventories its tar, embedded Git metadata, nested recovery ZIPs and M5/project-control records. Historical 214 source present; modern formal 13+2 crosswalk/register absent. G0 remains open. |
+
+---
+
 ## New report — 16 December 2026 (Session 525)
 
 | [Session 525 — supplementary GitHub/Supabase recovery-source sweep](SESSION-2026-12-16-525-senior-M5-R2-CF-M5-07-GitHub-Supabase-backup-recovery-audit.md) | Senior / `M5-R2-CF-M5-07-GITHUB-SUPABASE-RECOVERY-525` | Supabase and Actions metadata searches did not find the register; a draft recovery archive is identified but its binary contents are not accessible in the current session. G0 remains open. | 

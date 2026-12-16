@@ -1,3 +1,12 @@
+## Session526 — private Termux recovery archive inspection (16 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
+- Library archive SHA-256 independently recomputed and exact-matched to GitHub: `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`; size 340,708,326 bytes.
+- Tar inventory: 13,688 entries / 610,976,032 uncompressed regular-file bytes. Embedded Git history, nested recovery ZIPs and 576 M5/project-control text files inspected.
+- Historical 214-authority recovery source is present; no modern CF-M5-07 formal crosswalk/adjudication register or exact 13+2 issue list found. G0 remains OPEN; no IDs inferred and no canonical change.
+
+---
+
 ## Session525 — supplementary GitHub/Supabase recovery-source sweep (16 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-16-525-senior-M5-R2-CF-M5-07-GitHub-Supabase-backup-recovery-audit.md`.

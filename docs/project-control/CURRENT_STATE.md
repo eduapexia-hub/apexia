@@ -1,3 +1,17 @@
+## Session526 — private Termux recovery archive inspection (16 December 2026)
+
+- PR #35 is OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting HEAD `63bd670a9e61bdc28be7a1610e987dd6a392d85d`. Its base remains PR #32 exact HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED.
+- Canonical repository manual at session start: v3.6. Library mirror: v3.0, stale; repository copy governs. The repository manual is updated to v3.7 in this checkpoint.
+- Library archive `/apexia-termux-recovery.tar.gz`: 340,708,326 bytes. Independently computed SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`, exact match to GitHub asset metadata.
+- Archive inventory: 13,688 entries / 610,976,032 uncompressed regular-file bytes. Embedded Git repository and its refs/reflogs/unreachable commits inspected; nested B0/research ZIPs inspected by filename; 576 M5/project-control text files targeted for the missing issue list. Historical 214-authority source recovery is present; no formal modern CF-M5-07 crosswalk/adjudication register or exact 13+2 issue list was found.
+- G0 remains OPEN / NOT SATISFIED. Session522 decision approves the reversible sidecar method and non-adjudicative intake only. The 15 placeholders are not formal IDs; no row-level values or proposed adjudications are authorised. Keep the 19 parser/family rows, seven public-label rows, M5-FA-002/-013 listing candidates and M5-FA-023/Conflict001 separate.
+- Compare from tested app/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` to starting HEAD: 70 commits ahead / 0 behind / 38 paths, all documentation/control. No new CI/test result.
+- No full archive extraction, public release/share, source acquisition, canonical/app/production/DB/schema/migration/secret/deployment/billing change, workflow dispatch or PR lifecycle/stack operation.
+- **Next:** original source-bearing register/Git bundle with provenance, or a separately recorded exact owner-approved list of 15 stable formal row IDs (13 family, two listing). General approval/method approval is not sufficient. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
+
+---
+
 ## Session525 — supplementary GitHub/Supabase recovery-source sweep (16 December 2026)
 
 - Re-fetched PR #35 at `c2a089b5fe62ce2e0863bceb32b833419a480fea`; it remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 at `0dcd939d3db6d1c286cfcd75b111690963c330db`.

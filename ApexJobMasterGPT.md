@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.6 · **Issued:** 16 December 2026  
+**Version:** 3.7 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -563,3 +563,17 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Smallest owner input: (a) original source-bearing crosswalk/adjudication register or sanitised Git object bundle with provenance, or (b) explicit exact 15-row owner-approved list with stable formal IDs and classes (13 family, two listing). General permission or method approval is not row-list approval.
 - No external-source acquisition or project mutation beyond this control checkpoint. Do not repeat the completed searches or Session506 finite source attempt. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md`.
+
+
+## 21. Latest continuation checkpoint — Senior Session526 (16 December 2026)
+
+- Work ID: `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526`. Read Session526's report and the current project-control checkpoint before resuming.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session526 starting HEAD was `63bd670a9e61bdc28be7a1610e987dd6a392d85d`. Its base remains PR #32 exact HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any future write.
+- The Library file `/apexia-termux-recovery.tar.gz` was privately inspected. Its 340,708,326-byte size and independently calculated SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2` match the GitHub asset metadata exactly. Inventory: 13,688 tar entries / 610,976,032 uncompressed regular-file bytes.
+- The embedded Git repository, refs/reflogs/unreachable commits, nested B0/research ZIPs and 576 targeted M5/project-control text files were inspected. The already-recovered historical 214-authority parser source is present; the modern CF-M5-07 source-bearing crosswalk/adjudication register and exact formal 13+2 issue list are not present in the inspected archive evidence.
+- The two unreachable Git commits are historical B2G-1 WIP/index commits, not missing M5 source. Do not treat the archive's historical 214-authority snapshot as the missing modern P4-to-M5 crosswalk.
+- G0 remains OPEN. Decision `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522` approves the reversible method and non-adjudicative intake only; it does not approve formal row IDs, row adjudication, proposed values or canonical application. FAM-01…13 / LIST-01…02 remain proposal-local placeholders.
+- Keep the formal 13+2 separate from Session517's 19 parser/family comparisons, Session518's seven public-label differences, M5-FA-002/-013 listing candidates and M5-FA-023 / Conflict001. Do not infer or substitute IDs.
+- No full archive extraction, release publication, public sharing, external acquisition, canonical/app/production/DB/schema/migration/secret/deployment/billing change, workflow dispatch, CI or PR lifecycle/stack operation. Existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; no new CI is claimed.
+- **Next:** resume CF-M5-07 only when the original source-bearing register/Git bundle with provenance or a separately recorded exact owner-approved list of 15 stable formal IDs (13 family, two listing) is available. General approval or method approval is not exact row-list approval. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
