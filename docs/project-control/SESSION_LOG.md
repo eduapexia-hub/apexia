@@ -1,3 +1,16 @@
+## Senior Session531 — M5 CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
+
+- Work ID: `M5-R7-CF-M5-11-FIXTURE-FAMILY-COVERAGE-RECONCILIATION-531`; PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; start HEAD `2ff71372e7f3b83d45b8743081a0fe1c430ed887`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Corrected stale CF-M5-11 statement. Current source-backed evidence: S3WaaS fixtures; four WordPress HTML fallback fixtures/profiles/tests and seven explicit host dispositions; WBCSC and WBMSC captured ASP/JSP readers/tests (both PARTIAL / zero Stage 1); SHG custom-HTML historical-only; two NIC rows NOT_ASSESSED with no capture/reader.
+- The P4-derived 25/7/14/14/2 labels remain reconstructed pending CF-M5-07; no family adjudication. CF-M5-11 remains PARTIAL / OPEN; O1 remains PARTIAL / NOT PASSED.
+- Updated `M5_CARRY_FORWARD.md`, `M5_BASELINE.md`, fixture README, CURRENT_STATE, project README, SESSION_LOG, WORK_REGISTER, EVIDENCE_INDEX, ACCEPTANCE_GATES, BLOCKERS, session-report index and root manual v3.12.
+- Documentation/control-only. No source acquisition; no reader/test/fixture/code/workflow/production/canonical changes; no CI/test run.
+- Reused Session529 Actions 49879783744 (SUCCESS 6/6, exact application/workflow SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`, M5 Python 304 tests); this does not test a new application SHA.
+- CF-M5-07 G0 OPEN; CF-M5-12/O3 PARTIAL; CF-M5-15/O5 and F9.3-010 blockers retained; O6 OPEN; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report: [Session531](session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md).
+
+---
+
 ## Senior Session530 — M5 O3 / CF-M5-12 existing-capture holdout review (17 December 2026)
 
 - Work ID: `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530`; start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; PR #35 OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.

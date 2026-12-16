@@ -1,3 +1,13 @@
+## Session531 — O1 / CF-M5-11 fixture coverage reconciliation (17 December 2026)
+
+- **O1 remains PARTIAL / NOT PASSED. CF-M5-11 remains PARTIAL / OPEN.** The old statement "no WordPress/custom fixtures" is corrected: four source-bound WordPress HTML fallback fixtures/profiles now exist; WBCSC and WBMSC have captured source pages with offline parser tests.
+- WordPress has four verified HTML fallback profiles and three explicitly dispositioned non-profile hosts. The existing real-host evidence is not a real EMPTY listing for WordPress; generic EMPTY/UNRECOGNISED tests use synthetic fixtures.
+- WBCSC and WBMSC real source results remain PARTIAL with zero Stage 1 cards (pagination/postback not proven). Custom HTML has a historical-only SHG capture but no verified reader; 13 other reconstructed rows remain NOT_ASSESSED. Two NIC assignments remain NOT_ASSESSED with no capture/reader.
+- The 25/7/14/14/2 family labels are reconstructed P4-derived values and do not resolve CF-M5-07. No family assignment, reader promotion or acceptance state is inferred.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session530 — O3 evidence scope updated (17 December 2026)
 
 - **O3 remains PARTIAL / OPEN.** The current fixture contains 139 captured titles across seven hosts, with nine WBMSC admit-card/call-letter examples. These examples were included during subsequent rule development and do not form an independent holdout.

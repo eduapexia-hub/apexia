@@ -1,3 +1,16 @@
+## Session531 — M5 CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
+
+- Starting PR #35 HEAD `2ff71372e7f3b83d45b8743081a0fe1c430ed887`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Corrected the stale CF-M5-11 statement that no WordPress/custom fixtures existed. Current evidence includes S3WaaS listings, four source-bound WordPress HTML fallback fixtures/profiles, two custom ASP/JSP source-capture readers/tests (both PARTIAL, zero Stage 1), one SHG custom-HTML historical-only capture, and no NIC capture/reader.
+- P4-derived 62-row labels remain reconstructed (25 S3WaaS / 7 WordPress / 14 custom-ASP/JSP / 14 custom-HTML / 2 NIC); not family adjudication. WordPress has four verified HTML fallback profiles and three non-profile source dispositions.
+- CF-M5-11 remains PARTIAL / OPEN. O1 remains PARTIAL / NOT PASSED because real source evidence does not yet satisfy all family/state requirements; EMPTY/UNRECOGNISED WordPress examples are synthetic, and custom HTML/NIC gaps remain.
+- Documentation/control-only; no code, test, fixture, workflow, source acquisition, canonical mapping, production, DB, secret, deployment, billing or PR lifecycle change. No test/CI run.
+- Session529 exact-code Actions 49879783744 remains SUCCESS 6/6 on `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; reused without claiming new code validation.
+- CF-M5-07 G0 OPEN; CF-M5-12/O3 PARTIAL; CF-M5-15/O5, F9.3-010, O6, B2G-8.3 and B2-F G-11 retain open/blocked/deferred states. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- See [Session531 report](session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md).
+
+---
+
 ## Session530 — M5 O3 / CF-M5-12 holdout scope review (17 December 2026)
 
 - PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; session start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.

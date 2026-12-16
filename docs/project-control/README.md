@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session531 (17 December 2026)
+
+Session531 corrected the stale CF-M5-11 fixture statement: the current tree has four source-bound WordPress HTML fallback profiles and WBCSC/WBMSC custom ASP/JSP parser/test pairs, in addition to S3WaaS fixtures. Both custom source readers remain PARTIAL / zero Stage 1; custom-HTML has only a historical-only SHG capture/no verified reader; two NIC assignments remain NOT_ASSESSED with no capture/reader. The 62-row P4 family split remains reconstructed pending CF-M5-07. **CF-M5-11 remains PARTIAL / OPEN; O1 remains PARTIAL / NOT PASSED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session531 report](session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md).
+
+---
+
 ## Current project checkpoint — Senior Session530 (17 December 2026)
 
 The Session530 offline scope review found no defensible independent classifier holdout in the already committed capture corpus. The current classifier fixture has 139 rows, including nine WBMSC admit-card/call-letter examples already used during rule work; its test is fixed-sample regression, not representative accuracy. O3 / CF-M5-12 remains PARTIAL / OPEN. CF-M5-07 G0 remains OPEN; no formal 13+2 identities or row adjudications were invented. PR #35 remains OPEN / DRAFT / UNMERGED; **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session530 report](session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md).

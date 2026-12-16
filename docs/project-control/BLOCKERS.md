@@ -1,3 +1,13 @@
+## Session531 — CF-M5-11 updated evidence / O1 remains open (17 December 2026)
+
+- The CF-M5-11 description was stale: current committed M5 evidence contains four source-bound WordPress HTML fallback fixtures/profiles plus two custom ASP/JSP source-capture readers/tests, in addition to S3WaaS.
+- Residual coverage is material: both custom ASP/JSP sources remain PARTIAL / zero Stage 1; custom HTML has only a historical-only SHG capture/no verified reader and 13 NOT_ASSESSED assignments; both NIC assignments are NOT_ASSESSED with no source capture/reader.
+- Four WordPress profiles are HTML fallback only; three additional WordPress-labelled rows have explicit blocked/out-of-scope/archive dispositions. Real WordPress EMPTY evidence is absent; existing EMPTY/UNRECOGNISED examples are synthetic.
+- CF-M5-11 remains PARTIAL / OPEN and O1 remains PARTIAL / NOT PASSED. The P4 family labels are reconstructed pending CF-M5-07.
+- Do not repeat this fixture inventory absent a change trigger. Do not acquire sources or create profiles from missing evidence without a finite approved scope.
+
+---
+
 ## Session530 — O3 holdout evidence disposition (17 December 2026)
 
 - Current 139-row classifier fixture is a fixed regression corpus, not an independent accuracy holdout. Nine WBMSC admit-card/call-letter examples were used in subsequent classifier rule work; do not label them as held out.

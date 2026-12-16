@@ -1,3 +1,11 @@
+## New report — 17 December 2026 (Session 531)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 531 — M5 CF-M5-11 fixture-family coverage reconciliation](SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md) | Senior / `M5-R7-CF-M5-11-FIXTURE-FAMILY-COVERAGE-RECONCILIATION-531` | Corrects stale CF-M5-11 fixture summary. Records four WordPress HTML fallback profiles and two custom ASP/JSP partial reader/test pairs, while retaining custom-HTML and NIC gaps. CF-M5-11 and O1 remain PARTIAL / OPEN; documentation-only. |
+
+---
+
 ## New report — 17 December 2026 (Session 530)
 
 | Report | Agent / task | Summary |

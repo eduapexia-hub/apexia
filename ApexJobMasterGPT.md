@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.11 · **Issued:** 17 December 2026  
+**Version:** 3.12 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -621,4 +621,19 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - F9.3-007/011 remain OPEN; F9.3-010 remains a HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 remains OPEN / NOT SEALED; O6 remains OPEN / NOT IMPLEMENTED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Preserve D-B2G-037 sole-owner-review policy.
 - No production/database/schema/migration/credential/deployment/billing/canonical-data/PR lifecycle change. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md`.
+
+
+
+### Session531 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-CF-M5-11-FIXTURE-FAMILY-COVERAGE-RECONCILIATION-531`. Read the Session531 report, carry-forward row, baseline addendum and fixture README before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session531 start HEAD `2ff71372e7f3b83d45b8743081a0fe1c430ed887`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any further write; do not merge, close, rebase, retarget, force-push or alter the PR stack.
+- CF-M5-11's old "no WordPress/custom fixture" description is stale and was corrected. Current evidence includes S3WaaS fixtures; four verified WordPress HTML fallback fixtures/profiles; source-bound WBCSC and WBMSC custom ASP/JSP reader/test pairs; a historical-only SHG custom-HTML capture; and zero NIC capture/reader evidence.
+- WBCSC and WBMSC real captures remain PARTIAL / zero Stage 1 (pagination not proven). Custom HTML has no verified reader; 13 other custom-HTML assignments remain NOT_ASSESSED. Both NIC assignments remain NOT_ASSESSED. Three WordPress-labelled hosts are explicitly blocked/out-of-scope/document-archive rather than verified profiles.
+- The 62-row 25/7/14/14/2 split is P4-derived reconstructed data, not final identity/family adjudication. CF-M5-07 G0 remains OPEN. Do not promote it or repeat Session517/518/520/526 searches.
+- **CF-M5-11 remains PARTIAL / OPEN; O1 remains PARTIAL / NOT PASSED.** The correction does not create a real WordPress EMPTY source sample, does not prove all reader states, and does not close WP-M5.3–5.5.
+- Session529 exact-code Actions 49879783744 remains SUCCESS 6/6 on app/workflow SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; no code/test/fixture/workflow changes or CI run occurred in Session531.
+- CF-M5-12 / O3 remains PARTIAL; CF-M5-15 / O5 remains blocked on authoritative read-only production schema/migration evidence and approved Stage 1/2 contract; F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER. O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production/database/canonical/secret/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md`.
 

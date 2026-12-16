@@ -1,3 +1,15 @@
+## Session531 — CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md`.
+- 62-row reconstructed P4 assignment overlay: `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, blob SHA `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`; P4-derived family counts 25 S3WaaS, 7 WordPress, 14 custom-ASP/JSP, 14 custom-HTML, 2 NIC. Not canonical family adjudication; CF-M5-07 open.
+- WordPress dispositions blob SHA `5e8c39527785f2b15ad83e55f8cff33dd2b3a6fd`; four VERIFIED_HTML_PROFILE outcomes and three explicit non-profile dispositions. Profiles source `app/jobs/_watch/wp_profiles.py` blob `8989a91c040ad89de092a2421ca54be64da4bf60`; tests `app/jobs/_tests/m5/test_wp_html.py` blob `a5efa18e4fa5457b0a2ce309146b2aa1af01d289`.
+- Custom disposition ledger blob SHA `82f8827a7f0bc165fbc1feb0f3240300df6ea791`. WBCSC reader/test blobs `1cf44e2d2020fc3ac99057399de8d69ab95efad0` / `20684f42105b520d37726080dde8549d027a33f2`; source route hash `8d2b0d9de0d6a0f24cc40b294053157e0386568b1febfc096d7d5121f7e36f26`; source state PARTIAL / 15 page-one items / no Stage 1 due Next/Last postback pagination.
+- WBMSC reader/test blobs `e4783a9fbbe1c4da98c32ec39d06ed49272dfd2f` / `001e3637840cbdecd7d22f94e9ea8454d1d6192f`; source route raw SHA-256 `1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449`; 68 rows / PARTIAL / no terminal-page proof / zero Stage 1.
+- Custom HTML: SHG M5-FA-033 historical-only capture, 2015–2020; 13 other reconstructed rows NOT_ASSESSED. NIC: two rows NOT_ASSESSED; no reader/source capture. S3WaaS fixture README and WordPress fixture list pinned in `app/jobs/_tests/m5/fixtures/README.md`.
+- CF-M5-11 remains PARTIAL / OPEN; O1 PARTIAL. No test or CI was run.
+
+---
+
 ## Session530 — M5 O3 / CF-M5-12 existing-capture scope review (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md`.
