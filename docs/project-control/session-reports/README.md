@@ -1,3 +1,9 @@
+## New report — 16 December 2026 (Session 521)
+
+| [Session 521 — M5 R2 / CF-M5-07 reversible replacement-crosswalk plan](SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md) | Senior / M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521 | Prepares a separately labelled reversible method for the 13 family / two listing disputes. Exact 13 family issue IDs remain unidentified; M5-FA-002 and -013 are candidate listing truncations only. Plan is DRAFT / OWNER REVIEW REQUIRED; no adjudication or canonical/production change. |
+
+---
+
 ## New report — 16 December 2026 (Session 520)
 
 | [Session 520 — M5 R2 / R10 original crosswalk and adjudication readiness](SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md) | Senior / `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520` | Confirms 62/62 structural host-key joins and P4 family-label parity only; documents two truncated listing URL fields; the provenance-verifiable original P4-to-M5 crosswalk remains missing and formal 13 family + 2 listing decisions stay OPEN. No canonical data/test/CI changes; M5 unaccepted. |
