@@ -1,3 +1,13 @@
+## Senior Session540 — M5 O2 independent WordPress raw-source parity (17 December 2026)
+
+- Work ID `M5-R7-O2-WORDPRESS-INDEPENDENT-RAW-SOURCE-PARITY-540`; PR #35 existing branch; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`; exact test commit `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`.
+- Added 224 test-only lines in `app/jobs/_tests/m5/test_wp_html.py`. Independent stdlib `HTMLParser` extraction reads three pinned table fixtures and the CTC descriptive div, then checks all 39 existing items. No reader/profile/source/fixture/canonical/runtime/workflow changes.
+- Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503) exact pull_request head: **COMPLETED / SUCCESS 6/6**. M5 Python 308/308; independent raw-source parity test and existing consistency test PASS; anonymous Data API, mail, PG17, B2G-7.3 and web regression/build PASS.
+- O2 PARTIAL / OPEN; no live source acquisition, human-adjudicated classifier holdout or full denominator. O1/O3 partial; O4 frozen P4 snapshot scope only; O5 partial/blocked; O6 open/not implemented; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 hard blocker; B2G-8.3 OPEN; B2-F G-11 deferred/open/not sealed. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No production/canonical/credential/deployment/paid/workflow-dispatch/PR-lifecycle changes. Report: [Session540](session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md).
+
+---
 ## Senior Session539 — M5 O2 WordPress row-source regression (17 December 2026)
 
 - Work ID `M5-R7-O2-WORDPRESS-ROW-SOURCE-PROVENANCE-539`; PR #35 existing branch; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; exact test commit `dc56035406227201e4eef6f051dcff9f25e2267e`.
