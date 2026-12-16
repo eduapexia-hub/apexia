@@ -1,3 +1,13 @@
+## Session527 — owner-delegated CF-M5-07 reconstruction boundary (17 December 2026)
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md`.
+- Decision: `D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527` in DECISIONS.md.
+- Owner delegates senior-led evidence assessment and preparation of a separately labelled proposal where evidence supports it; this is not the missing historical register or an exact approved 15-row list.
+- Session526 archive inventory, Session522 method/intake and nine pinned source hashes are reused. No re-audit or exhausted search repeated.
+- G0 remains OPEN; no formal IDs or row decisions invented. Next: offline WBMSC parser/test proposal against pinned M5-FA-051 capture only.
+
+---
+
 ## Session526 — private Termux recovery archive inspection (16 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.

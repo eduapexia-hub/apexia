@@ -1,3 +1,26 @@
+## D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527 — Owner delegates senior-led evidence reconstruction (17 December 2026)
+
+**Approver:** Project owner, in the current continuation instruction: the owner does not possess the original source-bearing crosswalk/adjudication register or the exact formal 13-family + 2-listing row list and directs the senior developer to take care of the recovery/reconstruction on the owner's behalf.
+
+**Decision:** The senior developer is authorised and accountable to lead further evidence-based investigation of the missing CF-M5-07 formal scope and prepare a separately labelled replacement proposal wherever surviving repository evidence supports one. The senior must not ask the owner to repeat the exhausted recovery search or manually reconstruct information the owner does not possess. Any new proposal-local identifiers must be clearly distinguished from historical formal IDs; unknown identities remain explicitly unresolved.
+
+**Explicit limits:**
+- This is a mandate to investigate and prepare a defensible proposal, **not** recovery of the historical register and **not** an exact owner-approved list of 15 formal row IDs.
+- Do not select 13 rows from Session517's separate 19 parser/family comparison population, infer formal listing IDs from M5-FA-002/-013, or absorb M5-FA-023 / Conflict001.
+- Do not invent historical IDs, provenance, old values, proposed values, confidence or row-specific adjudications.
+- The Session522 reversible sidecar method and non-adjudicative intake remain the only previously approved CF-M5-07 preparation method. This decision does not expand authority to row adjudication, canonical application, new external-source acquisition, production/database/schema/migration/ACL/RPC changes, deployment, secrets, billing or PR lifecycle operations.
+- G0 remains OPEN until the formal row scope is evidenced or a separately explicit exact list is approved. G1 source pins may be reused; G2/G3/G4/G5/G6 remain gated as previously recorded.
+
+**Reason:** The owner has delegated responsibility for the work, but the evidence inventory does not contain the missing formal identities. Senior accountability cannot replace provenance or justify fabricated scope.
+
+**Evidence:** Current owner instruction; Session526 archive-inspection report; Session522 method decision and intake shell; Session517/518/520 reports.
+
+**Affected records:** root manual; CURRENT_STATE; WORK_REGISTER; EVIDENCE_INDEX; SESSION_LOG; project-control README; session-report index; Session527 report.
+
+**Acceptance:** This decision authorises senior-led evidence assessment only. It does not pass CF-M5-07, R2, R10 or M5. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+---
+
 ## D-M5-R2-CF-M5-07-SIDECAR-METHOD-522 — Owner approves the reversible replacement-crosswalk method (16 December 2026)
 
 **Approver:** Project owner, in the current continuation instruction responding to the explicit request to approve Session521's replacement-crosswalk method.

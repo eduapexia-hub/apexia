@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.7 · **Issued:** 16 December 2026  
+**Version:** 3.8 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -577,3 +577,12 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - No full archive extraction, release publication, public sharing, external acquisition, canonical/app/production/DB/schema/migration/secret/deployment/billing change, workflow dispatch, CI or PR lifecycle/stack operation. Existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; no new CI is claimed.
 - **Next:** resume CF-M5-07 only when the original source-bearing register/Git bundle with provenance or a separately recorded exact owner-approved list of 15 stable formal IDs (13 family, two listing) is available. General approval or method approval is not exact row-list approval. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
+
+
+### Session 527 continuation checkpoint — 17 December 2026
+
+- Owner delegated senior-led evidence reconstruction/proposal preparation for the missing CF-M5-07 formal 13-family + 2-listing scope because the original register/exact list is not in the owner's possession. See D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527.
+- This mandate does not recover historical IDs or constitute an exact owner-approved 15-row list. Do not infer from Session517's 19 comparisons, Session518's seven label differences, M5-FA-002/-013, or M5-FA-023/Conflict001. G0 remains OPEN; no row adjudication or canonical application.
+- Session526 archive and Session522 nine source pins are reused; do not repeat exhausted searches.
+- Next bounded independent M5 task: prepare the pure offline WBMSC parser/test proposal against the pinned M5-FA-051 capture; preserve all 68 rows, duplicate target, pagination unknown and zero Stage 1 cards. No PDF fetch/source retry without separate approval.
+- PR #35 remains OPEN / DRAFT / UNMERGED on the PR #32 exact base; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

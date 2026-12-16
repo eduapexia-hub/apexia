@@ -1,3 +1,9 @@
+## Current project checkpoint — Senior Session 527 (17 December 2026)
+
+Owner delegated responsibility for evidence-led CF-M5-07 reconstruction/proposal preparation to the senior developer because the original register and exact 13+2 list are not in the owner's possession. This is not recovery of the historical register or approval of an exact 15-row list. G0 remains OPEN; no identities or adjudications are invented. Session526 archive findings and Session522 source pins are reused. Next independent task: prepare the offline WBMSC parser/test proposal from the pinned capture only. PR #35 remains OPEN / DRAFT / UNMERGED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session527 report](session-reports/SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md).
+
+---
+
 ## Current project checkpoint — Senior Session 526 (16 December 2026)
 
 Session526 privately inspected the Library Termux recovery archive. Its independently computed SHA-256 exactly matches GitHub's asset digest. The tar contains 13,688 entries and 610,976,032 bytes of uncompressed regular files; the embedded Git metadata, nested B0/research recovery ZIPs and targeted M5/project-control text were inspected. The already-recovered historical 214-authority parser source is present, but no modern CF-M5-07 source-bearing crosswalk/adjudication register or exact formal 13+2 issue list was found. G0 remains OPEN; the 15 intake slots remain placeholders. Do not infer from the separate 19 parser/family rows, seven public-label rows, M5-FA-002/-013 candidates or M5-FA-023/Conflict001. PR #35 remains OPEN / DRAFT / UNMERGED on its original PR #32 base. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session526 report](session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md).

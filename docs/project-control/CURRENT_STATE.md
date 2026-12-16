@@ -1,3 +1,16 @@
+## Session527 — owner-delegated CF-M5-07 reconstruction boundary (17 December 2026)
+
+- PR #35 re-fetched OPEN / DRAFT / UNMERGED; branch and PR head `b176b6a9fa675162b3e17af0e628bc52ba42053d`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Owner explicitly delegated responsibility for investigating and preparing an evidence-backed CF-M5-07 replacement proposal to the senior developer because the original register/exact 13+2 list is not in the owner's possession. Decision D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527 records the authority and limits.
+- Delegation is not recovery of historical IDs or an exact owner-approved 15-row list. Do not infer 13 family rows from Session517's 19 comparisons, listing IDs from M5-FA-002/-013, or include M5-FA-023/Conflict001. No row adjudication/canonical application is authorised. G0 remains OPEN.
+- Session526 archive result and Session522 nine source-hash pins are reused; no exhausted archive/issue/code/branch/source searches repeated. No re-audit trigger.
+- Next bounded independent M5 task: prepare a pure offline WBMSC parser/test proposal from the pinned M5-FA-051 capture and existing fixture; preserve 68 rows and duplicate target, keep pagination unproven, and zero Stage 1 cards. No PDF fetch/source retry.
+- No application/test/fixture/workflow/canonical-data/production/secret/deployment/billing changes; no CI or workflow dispatch; no PR lifecycle/stack operation.
+- R2/B2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md`.
+
+---
+
 ## Session526 — private Termux recovery archive inspection (16 December 2026)
 
 - PR #35 is OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting HEAD `63bd670a9e61bdc28be7a1610e987dd6a392d85d`. Its base remains PR #32 exact HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED.

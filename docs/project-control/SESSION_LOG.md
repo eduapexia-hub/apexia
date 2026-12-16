@@ -1,3 +1,16 @@
+# Senior Session 527 — owner-delegated CF-M5-07 reconstruction boundary
+
+**Date:** 17 December 2026 · **Work ID:** `M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527`
+
+- Starting PR #35 HEAD `b176b6a9fa675162b3e17af0e628bc52ba42053d`; PR #35 OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Owner delegated evidence-led reconstruction/proposal responsibility to senior because the source-bearing register/exact 13+2 formal list is not in owner's possession. Decision D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527 records limits.
+- G0 remains OPEN. No formal identities, row-specific values, adjudications or canonical mappings invented. The 19/7 comparison populations, M5-FA-002/-013 and M5-FA-023 remain separate.
+- Session526 archive and Session522 nine source pins reused; no repeat of exhausted searches. No code/tests/CI, production or PR lifecycle changes.
+- Next: pure offline WBMSC parser/test proposal from the pinned M5-FA-051 capture; no attachment fetch or source retry.
+- R2/B2/CF-M5-07 OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 # Senior Session 526 — private Termux recovery archive inspection
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526`

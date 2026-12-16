@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 527)
+
+| [Session 527 — owner-delegated CF-M5-07 reconstruction boundary](SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md) | Senior / `M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527` | Records the owner's delegation to senior-led evidence assessment; preserves the distinction between a reconstruction mandate and the still-missing historical 13+2 formal row identities. G0 remains OPEN. |
+
+---
+
 ## New report — 16 December 2026 (Session 526)
 
 | [Session 526 — private Termux recovery archive inspection](SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md) | Senior / `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526` | Independently verifies the Library archive SHA-256 and inventories its tar, embedded Git metadata, nested recovery ZIPs and M5/project-control records. Historical 214 source present; modern formal 13+2 crosswalk/register absent. G0 remains open. |
