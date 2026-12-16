@@ -549,7 +549,7 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 
 ## Session523 continuation checkpoint — 16 December 2026
 
-- PR #35 is OPEN / DRAFT / UNMERGED at `c6977dcefc1689912d331c935ee6599a1c6f9ca6`, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. The Library manual mirror was found at v3.0; this repository manual v3.6 remains canonical.
+- PR #35 session start was `c6977dcefc1689912d331c935ee6599a1c6f9ca6`; final Session523 publication HEAD is `4c63e1f5461c95aebd182bbfdd73dcf63b55641f`. PR #35 remains OPEN / DRAFT / UNMERGED, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. The Library manual mirror was found at v3.0; this repository manual v3.6 remains canonical.
 - Session523 independently revalidated the Session522 intake structure (15 unique proposal-local slots; 13 family / 2 listing; no formal IDs or proposed values) and all nine pinned source blob hashes (9/9). G0 remains OPEN; no row adjudication or formal crosswalk is created.
 - PR #36 remains OPEN / DRAFT / UNMERGED but its recorded base is 25 commits behind current PR #35; its own head diverges at 8 unique commits ahead / 25 behind. Its Actions run 49771917375 passed. PR #37 remains a sibling on PR #32, 24 commits ahead / 0 behind; Actions run 49773939068 passed. No PR stack operation was performed.
 - PR #35 remains documentation/control-only relative to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` (66 commits ahead / 0 behind); no fresh CI is claimed.

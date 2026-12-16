@@ -44,3 +44,10 @@ R2 / B2 / CF-M5-07 remain OPEN. F9.3-007 / F9.3-011 remain OPEN; F9.3-010 remain
 Recover the source-bearing original formal issue list (13 family + two listing IDs) with provenance, or obtain a separate owner decision that enumerates the exact formal 15-row replacement scope. Do not assign IDs from the 19 parser/family rows, seven public-label rows or the two listing candidates. Once G0 is genuinely satisfied, proceed row-by-row through evidence and owner disposition; keep canonical application behind its distinct gate.
 
 Do not alter PR #36's base relationship until a separate, explicit stack-operation decision and full impact check exist.
+
+
+## Publication and fetch-back
+
+- Starting PR #35 HEAD: `c6977dcefc1689912d331c935ee6599a1c6f9ca6`. Session523 grouped documentation/control commit: `4c63e1f5461c95aebd182bbfdd73dcf63b55641f`.
+- Final branch ref and PR #35 metadata were re-fetched and agree at `4c63e1f5461c95aebd182bbfdd73dcf63b55641f`; PR #35 remains OPEN / DRAFT / UNMERGED and base PR #32 SHA remains `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Exact compare: 1 commit ahead / 0 behind; seven changed paths, all control/manual/report files. The report, current state, session log, evidence index, project README, report index and canonical manual were fetched back successfully.

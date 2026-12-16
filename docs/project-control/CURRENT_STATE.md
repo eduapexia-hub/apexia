@@ -1,6 +1,6 @@
 ## Session523 — current state (16 December 2026)
 
-- PR #35 was re-fetched at `c6977dcefc1689912d331c935ee6599a1c6f9ca6`: OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain OPEN / DRAFT / UNMERGED.
+- PR #35 session start HEAD was `c6977dcefc1689912d331c935ee6599a1c6f9ca6`: OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain OPEN / DRAFT / UNMERGED.
 - Session523 independently validated the Session522 intake: 15 unique proposal-local slots (13 family, two listing), all formal IDs / old values / proposed values null, every row held. All nine pinned source blobs matched the current PR #35 tree (9/9).
 - G0 remains OPEN. Exact 13 family and two formal listing issue IDs remain unrecovered; M5-FA-002/-013 are candidates only. The 19 parser/family and seven public-label sets remain separate; M5-FA-023 / Conflict001 remains separate. G1 hash pins remain verified; G2/G3 evidence and owner disposition not started; G4/G5 formal sidecar work and G6 canonical application not started / not authorised.
 - PR #35 is 66 commits ahead / 0 behind tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, with documentation/control-only paths; no new CI or application test is claimed.
@@ -8,6 +8,7 @@
 - PR #37 remains sibling on PR #32, 24 commits ahead / 0 behind; Actions 49773939068 SUCCESS; preview bot success is not production verification. No PR operation performed.
 - Library manual mirror is v3.0; repository manual v3.6 is canonical. No Library mirror mutation.
 - No code/test/workflow/fixture/canonical-data/source-capture/database/schema/migration/production/secret/deployment/billing changes; no CI dispatched. R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Session523 final publication HEAD: `4c63e1f5461c95aebd182bbfdd73dcf63b55641f` (one docs/control commit ahead of the recorded start; 0 behind). PR #35 base PR #32 SHA remains unchanged. Report and control files were fetched back at that final head.
 - Next: recover the formal source-bearing IDs or separately record an exact owner-approved formal 15-row replacement scope. Do not infer from unrelated comparison populations.
 
 ---

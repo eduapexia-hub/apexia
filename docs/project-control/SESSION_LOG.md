@@ -2,7 +2,7 @@
 
 **Date:** 16 December 2026 · **Work ID:** `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523`
 
-- Verified live PR #35 at `c6977dcefc1689912d331c935ee6599a1c6f9ca6` on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32, #35, #36 and #37 remain OPEN / DRAFT / UNMERGED.
+- Verified live PR #35 session start at `c6977dcefc1689912d331c935ee6599a1c6f9ca6` on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32, #35, #36 and #37 remain OPEN / DRAFT / UNMERGED.
 - Revalidated the Session522 JSON intake shell: 15 unique proposal-local placeholders; 13 family + 2 listing; all formal IDs, old values and proposed values null; all held. Re-fetched nine manifest source paths from the live PR #35 tree; all nine blob SHAs match.
 - G0 remains OPEN. Exact 13 family and two formal listing IDs were not recovered. M5-FA-002/-013 remain listing candidates only; Session517's 19 parser/family rows, Session518's seven public-label rows and M5-FA-023 / Conflict001 remain separate. No ID inference or row adjudication.
 - PR #35 is 66 commits ahead / zero behind tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; changed paths are control/documentation only. No new tests or CI dispatched.
