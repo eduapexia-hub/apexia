@@ -1,6 +1,6 @@
 # CF-M5-07 — Proposed reversible replacement-crosswalk plan
 
-**Status:** DRAFT — OWNER REVIEW REQUIRED — NOT APPROVED FOR ADJUDICATION OR CANONICAL USE  
+**Status:** OWNER-APPROVED METHOD — REVERSIBLE SIDECAR PREPARATION ONLY — G0 FORMAL ISSUE-ID GATE OPEN — NO ROW ADJUDICATION OR CANONICAL USE  
 **Date:** 16 December 2026 (Asia/Kolkata)  
 **Work ID:** M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521  
 **Prepared on:** PR #35 documentation branch; starting HEAD 34d51ded6c30281a1ad16ab116f8235c16ccf9b1  
@@ -13,12 +13,14 @@ CF-M5-07 needs a provenance-backed relationship among the historical 214-authori
 This document defines a reversible method for preparing a separately labelled proposal if the original artifacts cannot be recovered. It is a plan, not a replacement crosswalk, not an adjudication, not an instruction to change canonical data, and not proof that any row has passed M5.
 
 **Approval state**
-- Preparation of this plan: authorised by the owner’s current handoff.
-- Adoption of this method for later row-level adjudication: PENDING.
-- Approval of any row-specific proposed value: NOT GRANTED.
+- Preparation of this plan: completed under the owner's previous handoff.
+- Adoption of the Session521 method for a separately labelled reversible sidecar: **OWNER-APPROVED in Session522**; see `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522` in `docs/project-control/DECISIONS.md`.
+- A non-adjudicative 15-slot intake shell using proposal-local placeholders FAM-01…FAM-13 and LIST-01…LIST-02: **AUTHORISED AND STAGED in Session522**. These placeholders do not identify the formal dispute rows.
+- Approval of any row-specific proposed value or adjudication: NOT GRANTED.
 - Approval to apply any proposed mapping or route to canonical records: NOT GRANTED.
 - Approval for new public-source acquisition: NOT GRANTED.
 - Production/schema/ACL/RPC/migration change: NOT IN SCOPE.
+- G0 formal issue-ID/provenance gate: **OPEN**; the exact 13 family dispute IDs and both formal listing dispute IDs remain unrecovered/unconfirmed.
 
 ## 2. Frozen evidence inputs
 
@@ -142,3 +144,8 @@ Owner-review governance remains controlling. Do not claim a second reviewer wher
 This plan does not resolve CF-M5-07, B2, G-02, source identity, route, parser family, the two listing URLs or the 13 family disputes. It does not change any reader, profile, fixture, parser, app, generated data, database, schema, migration, production ACL/RPC, secret, deployment or external source.
 
 **Disposition:** Plan prepared for owner review. Formal family IDs remain unidentified; formal listing issue identity remains unconfirmed; all 13 family and two listing adjudications remain OPEN. R2/B2/CF-M5-07 remain OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session522 owner-approval addendum (16 December 2026)
+
+The owner approved adoption of this plan's method for separately labelled reversible sidecar preparation. Session522 implements only a non-adjudicative intake shell. The 15 proposal-local placeholders are not formal dispute IDs. G0 remains OPEN; row-level evidence/adjudication and all proposed values are withheld until the exact formal issue IDs are recovered with provenance or the owner separately records the exact formal replacement row list. No canonical or production action is authorised by the method approval.

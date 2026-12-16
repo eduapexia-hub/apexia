@@ -1,0 +1,481 @@
+{
+  "artifact": "CF-M5-07 replacement-crosswalk intake shell",
+  "schema_version": "1.0",
+  "work_id": "M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522",
+  "session": 522,
+  "date": "2026-12-16",
+  "status": "INTAKE_SHELL_ONLY — NOT A FORMAL CROSSWALK — NOT AN ADJUDICATION",
+  "owner_decision": "D-M5-R2-CF-M5-07-SIDECAR-METHOD-522",
+  "method_approval_scope": "Adopts the Session521 reversible sidecar method and permits non-adjudicative intake preparation only.",
+  "slot_policy": "FAM-01…FAM-13 and LIST-01…LIST-02 are proposal-local staging keys, not formal dispute IDs, assignment IDs or canonical identifiers.",
+  "formal_scope_gate": {
+    "gate": "G0",
+    "status": "OPEN",
+    "missing_family_issue_ids": 13,
+    "listing_issue_ids_confirmed": 0,
+    "required_next": "Recover exact formal IDs with provenance or record a separate exact owner-approved formal row list."
+  },
+  "source_manifest": [
+    {
+      "key": "historical_214_authorities",
+      "path": "docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/authorities.json",
+      "blob_sha": "91f5f60ccd178c09152a90f330538e9d2006ce29",
+      "verified_current_branch": true
+    },
+    {
+      "key": "historical_p4_parse",
+      "path": "docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/p4_parse.json",
+      "blob_sha": "9ac89ce78bbbecbc86c27119bf9a2319eb2f67e7",
+      "verified_current_branch": true
+    },
+    {
+      "key": "p4_readiness",
+      "path": "docs/m5/evidence/register_source/P4_PARSE_READINESS.md",
+      "blob_sha": "779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f",
+      "verified_current_branch": true
+    },
+    {
+      "key": "current_268_authorities",
+      "path": "public/data/jobs/authorities.json",
+      "blob_sha": "49b08381ec2af26409c3714860d9a094c4295b2d",
+      "verified_current_branch": true
+    },
+    {
+      "key": "reconstructed_62_assignments",
+      "path": "docs/m5/M5_FAMILY_ASSIGNMENTS.csv",
+      "blob_sha": "2aaeb9702e14429ed59f6ecdbd9350867e99b9f7",
+      "verified_current_branch": true
+    },
+    {
+      "key": "reader_evidence_overlay",
+      "path": "docs/m5/evidence/register_source/M5_ASSIGNMENT_OVERLAYS.json",
+      "blob_sha": "a0113ddaa52de15caf28c667dbf02627b753634c",
+      "verified_current_branch": true
+    },
+    {
+      "key": "m5_decisions",
+      "path": "docs/m5/M5_DECISIONS.md",
+      "blob_sha": "a5412e4afbd2c0b4a14536d5a586c2b41de77818",
+      "verified_current_branch": true
+    },
+    {
+      "key": "original_crosswalk_recovery_audit",
+      "path": "docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md",
+      "blob_sha": "22f12044f209a8afe41382b3464183a15cd9ab32",
+      "verified_current_branch": true
+    },
+    {
+      "key": "session520_report",
+      "path": "docs/project-control/session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md",
+      "blob_sha": "1c7c5055bde79d90a0fb3dc9aebca5047b57b454",
+      "verified_current_branch": true
+    }
+  ],
+  "rows": [
+    {
+      "proposal_local_id": "FAM-01",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-02",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-03",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-04",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-05",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-06",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-07",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-08",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-09",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-10",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-11",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-12",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "FAM-13",
+      "issue_class": "FAMILY",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": null,
+      "m5_assignment": null,
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Formal family dispute ID and row-specific provenance have not been recovered.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_G0_FORMAL_ISSUE_ID_NOT_IDENTIFIED"
+    },
+    {
+      "proposal_local_id": "LIST-01",
+      "issue_class": "LISTING_ROUTE",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [
+        "M5-FA-002"
+      ],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": {
+        "candidate_reference": "M5-FA-002",
+        "source_path": "docs/m5/evidence/register_source/P4_PARSE_READINESS.md",
+        "source_blob_sha": "779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f",
+        "full_source_string_preserved_in_p4": true
+      },
+      "m5_assignment": {
+        "candidate_assignment_id": "M5-FA-002",
+        "effective_listing_url": null,
+        "reconstructed_raw_field_truncated": true,
+        "route_state": "ROBOTS_UNAVAILABLE / FAIL-CLOSED"
+      },
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Candidate URL truncation does not prove this is a formal listing dispute ID or validate a listing route.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_FORMAL_LISTING_ISSUE_ID_UNCONFIRMED"
+    },
+    {
+      "proposal_local_id": "LIST-02",
+      "issue_class": "LISTING_ROUTE",
+      "formal_issue_id": null,
+      "candidate_assignment_refs": [
+        "M5-FA-013"
+      ],
+      "historical_identity": null,
+      "current_identity": null,
+      "p4_observation": {
+        "candidate_reference": "M5-FA-013",
+        "source_path": "docs/m5/evidence/register_source/P4_PARSE_READINESS.md",
+        "source_blob_sha": "779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f",
+        "full_source_string_preserved_in_p4": true
+      },
+      "m5_assignment": {
+        "candidate_assignment_id": "M5-FA-013",
+        "effective_listing_url": null,
+        "reconstructed_raw_field_truncated": true,
+        "route_state": "NOT_ASSESSED"
+      },
+      "adjudication": {
+        "old_value": null,
+        "proposed_value": null,
+        "rationale": null,
+        "evidence_references": [],
+        "uncertainty": "Candidate URL truncation does not prove this is a formal listing dispute ID or validate a listing route.",
+        "confidence": "NOT_ASSESSED",
+        "decision_owner": null,
+        "decision_date": null,
+        "approval_status": "NOT_REQUESTED",
+        "reversal_instruction": "No canonical value is changed; revise or remove only this proposal-local intake slot by a new sidecar revision."
+      },
+      "relationship_semantics": "UNRESOLVED",
+      "status": "HOLD_FORMAL_LISTING_ISSUE_ID_UNCONFIRMED"
+    }
+  ],
+  "validation": {
+    "expected_slots": 15,
+    "actual_slots": 15,
+    "family_slots": 13,
+    "listing_slots": 2,
+    "proposal_local_ids_unique": true,
+    "all_formal_issue_ids_null": true,
+    "all_old_and_proposed_values_null": true,
+    "canonical_data_mutation": false,
+    "new_source_acquisition": false
+  },
+  "prohibitions": {
+    "row_adjudication_authorised": false,
+    "canonical_application_authorised": false,
+    "external_acquisition_authorised": false,
+    "production_change_authorised": false,
+    "merge_or_retarget_authorised": false,
+    "m5_acceptance": false,
+    "m6_start": false
+  },
+  "rollback": "Revert the Session522 intake-shell and associated control-document commit(s). No canonical source requires restoration."
+}

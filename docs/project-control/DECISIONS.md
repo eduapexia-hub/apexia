@@ -1,3 +1,21 @@
+## D-M5-R2-CF-M5-07-SIDECAR-METHOD-522 — Owner approves the reversible replacement-crosswalk method (16 December 2026)
+
+**Approver:** Project owner, in the current continuation instruction responding to the explicit request to approve Session521's replacement-crosswalk method.
+
+**Decision:** The owner approves adoption of the Session521 method for a separately labelled, reversible CF-M5-07 sidecar and authorises continued preparation work using that method. This is a method/preparation approval only.
+
+**Approved scope:** Preserve the independent historical, P4, current-catalogue, assignment, reader, identity and route dimensions; pin inputs by Git blob SHA; keep proposed values nullable; label relationships and uncertainty explicitly; preserve a reversible sidecar; and use the formal gates in the Session521 plan. Session522 may create a non-adjudicative intake shell with proposal-local placeholders FAM-01…FAM-13 and LIST-01…LIST-02. These are staging keys only, not recovered formal dispute IDs, M5 assignment IDs or canonical identifiers.
+
+**Not approved by this decision:** Any row-level adjudication or proposed mapping value; identifying the missing 13 family issues by inference; treating M5-FA-002/-013 as proven formal listing issue IDs; changing effective listing routes; applying any sidecar value to canonical authority/assignment/reader data; new public-source acquisition; production/database/schema/ACL/RPC/migration changes; deployment/secrets/billing; PR merge, retarget, rebase, close or ready transition; M5 acceptance; or M6 activation.
+
+**Outstanding gate:** G0 remains OPEN. The original 13 family issue IDs and formal two listing issue IDs must be recovered with provenance, or a separate exact owner-approved formal row list must be recorded before actual row-level crosswalk generation. The 15 proposal-local placeholders do not satisfy that identity/provenance gate. M5-FA-023 / Conflict001 remains separate.
+
+**Effect:** Method adopted; intake scaffolding authorised. CF-M5-07 / R2 / B2 remain OPEN. No finding is resolved and no acceptance criterion is passed. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE. The owner remains the sole reviewer under D-B2G-037.
+
+**Reversal:** Revert the Session522 intake-shell and associated control-document commit(s). No source or canonical data needs rollback because none is changed.
+
+---
+
 ## D-M5-R10-OWNER-CRITERIA-502 — Owner adopts M5 exit criteria O1–O7 verbatim (16 December 2026)
 
 **Approver:** Project owner. The current owner instruction reaffirms the prior-session handoff's explicit disposition: **“CONFIRM O1–O7 AS WRITTEN under CF-M5-13, without amendments.”**
