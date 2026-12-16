@@ -105,3 +105,12 @@
 - Terminal pagination evidence absent: parser state PARTIAL; pagination_complete false; shared family_reader gate returns `READER_STATE_NOT_COMPLETE` and zero Stage 1. Parser is not registered; no source request, PDF fetch or canonical assignment mutation.
 - Actions run 49657096014 SUCCESS 6/6 at exact SHA `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`. M5 Python job 152945463443 SUCCESS: 304 tests / 0 failures. Anonymous Data API, PostgreSQL 17 migration contract, B2G-7.3 synthetic, mail-lifecycle and web-regression all SUCCESS.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Senior Session 514 — M5 WBMSC exact-head CI revalidation (16 December 2026)
+
+- Work ID M5-R7-WBMSC-EXACT-HEAD-REVALIDATION-514; PR #36 head 7a0b4e6f2735ff30001c13c84355a13d3dc70be9; base PR #35 f5a6f6798116539b9b554a17dbf44d255c71cc95; OPEN/DRAFT/UNMERGED.
+- Actions run #365 (https://github.com/eduapexia-hub/apexia/actions/runs/49657762892) SUCCESS 6/6 at exact PR #36 head. M5 Python 304/304; WBMSC test module 10/10.
+- Compared earlier parser test SHA 7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46 to current head: documentation/report/control-only paths; parser source and tests unchanged.
+- Capture still has no terminal-pagination evidence. Parser remains PARTIAL, pagination_complete false, not registered/dispatched; shared family_reader returns zero Stage 1. M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; no PDF/source requests.
+- M5 NOT ACCEPTED; R7/CF-M5-12 PARTIAL/OPEN; B2/CF-M5-07 OPEN; M6 CLOSED. Report: docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md.

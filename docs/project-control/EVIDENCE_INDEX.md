@@ -3378,3 +3378,11 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - The capture supplies no terminal-pagination evidence. Candidate remains PARTIAL / pagination_complete false; shared `family_reader.build_cards` returns `READER_STATE_NOT_COMPLETE` and zero Stage 1. Not registered or dispatched; PDFs not fetched.
 - Actions run 49657096014 SUCCESS 6/6 at code SHA `7ed5fb0c06d5dc2c8ca1b48381fb037acbf57d46`; M5 Python job 152945463443 SUCCESS 304 tests / 0 failures. Data API, PostgreSQL 17 migration contract, B2G-7.3 synthetic, mail-lifecycle and web-regression also SUCCESS.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-16-508-senior-M5-R7-WBMSC-offline-parser-candidate.md`. No assignment, canonical, production or app dispatch mutation.
+
+
+## Session 514 — WBMSC current-head validation
+
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-R7-WBMSC-exact-head-revalidation.md.
+- PR #36 exact head 7a0b4e6f2735ff30001c13c84355a13d3dc70be9; Actions run #365 (https://github.com/eduapexia-hub/apexia/actions/runs/49657762892) SUCCESS 6/6.
+- M5 Python readers/offline contracts 304/304, including WBMSC parser 10/10.
+- Capture-bound parser still PARTIAL, zero Stage 1, unregistered; M5-FA-051 NOT_ASSESSED. No PDF fetch or canonical data change.
