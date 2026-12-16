@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 539)
+
+- [Session 539 — M5 O2 WordPress row-source provenance regression](SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md) — added an offline row-complete source URL/field-consistency regression over 39 items across four pinned WordPress profiles. Exact M5 Python job passed 307/307 at `dc56035406227201e4eef6f051dcff9f25e2267e`; integrated Actions 49911766397 passed 6/6. O2 remains PARTIAL / OPEN; no independent ground-truth or full-denominator claim.
+
+---
+
 ## New report — 17 December 2026 (Session 538)
 
 - [Session 538 — M5 custom-reader UNRECOGNISED negative controls and exact-head CI](SESSION-2026-12-17-538-senior-M5-unrecognised-reader-negative-controls-and-exact-head-CI.md) — two offline negative controls added to WBCSC/WBMSC custom ASP/JSP reader tests; exact candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80` passed integrated Actions 49909507698, 6/6. O1 remains PARTIAL / OPEN; no real EMPTY evidence added.

@@ -1,3 +1,9 @@
+## Session539 — M5 O2 WordPress row-source regression (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session539 added one offline source-field/URL consistency regression to `test_wp_html.py` across 39 items in four pinned verified WordPress profiles (8 SCERTWB, 4 WBTIDCL, 26 Warehousing Corporation, 1 Calcutta Tramways). Exact test commit `dc56035406227201e4eef6f051dcff9f25e2267e`; Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) passed 6/6, including 307/307 M5 Python tests and the new regression. O2 remains PARTIAL / OPEN; no independent ground-truth or full-denominator claim. Full report: [Session539](session-reports/SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md).
+
+---
+
 ## Session538 — exact M5 candidate and control update (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; exact test candidate is `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) completed SUCCESS on that exact pull_request event head, 6/6 jobs.

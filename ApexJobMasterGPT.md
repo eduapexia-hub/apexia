@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.20 · **Issued:** 17 December 2026  
+**Version:** 3.21 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -811,3 +811,14 @@ CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not reco
 - O1 remains PARTIAL / OPEN: no real source-backed EMPTY case added or full reader-family denominator closed. O2/O3 partial; O4 frozen P4 enumeration only; O5 partial/blocked; O6 open/not implemented; O7 automated pass only, manual/device/deployed/privacy NOT RUN / UNVERIFIED.
 - CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Next: continue only bounded, source-bound, already-approved offline M5 work from R10. Do not use synthetic tests to fill real-source denominators. Keep WP-M5.7, CF-M5-07 adjudication/canonical mutation, and production persistence gated by prerequisites.
+
+
+### Session539 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session539 started from PR HEAD `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; test-only commit / exact test HEAD `dc56035406227201e4eef6f051dcff9f25e2267e`.
+- Added one source-bound offline regression to `test_wp_html.py` over four pinned WordPress HTML profiles: SCERTWB 8 rows, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1 (39 items total). It checks URL/listing/origin and title/description/date-field consistency with retained parser source fields. This is not an independent second parser or external ground-truth corpus.
+- M5 Python reader/offline job in Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) passed **307 tests, 0 failures/errors** on exact `dc56035406227201e4eef6f051dcff9f25e2267e`; the new test is explicitly PASS. Integrated run completed SUCCESS, 6/6 (anonymous Data API, mail lifecycle, disposable PostgreSQL17, B2G-7.3, web regression/build and M5 Python).
+- O2 remains PARTIAL / OPEN: four WordPress profiles/39 captured ITEMS are an incremental consistency check only; other reader families, the 62-row reconstructed population, 50 NOT_ASSESSED source dispositions, broader description/date cases and independent ground truth remain unresolved. O1 PARTIAL; O3 PARTIAL; O4 frozen P4 enumeration only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. O7 automated exact-candidate CI PASS; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No external source acquisition, production DB/schema/ACL/RPC/migration, secrets, deployment, mail/push, billing, paid resource or PR lifecycle/stack action. Next senior: continue only the existing approved M5 residual queue from Session539 and the control centre.
+

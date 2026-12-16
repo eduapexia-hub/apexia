@@ -1,3 +1,11 @@
+## Session539 — M5 O2 WordPress row-source regression (17 December 2026)
+
+- Test commit / exact pull_request head: `dc56035406227201e4eef6f051dcff9f25e2267e`; single changed file `app/jobs/_tests/m5/test_wp_html.py`.
+- Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397): COMPLETED / SUCCESS, 6/6. M5 Python readers/offline contracts PASS, 307 tests, 0 failures/errors; the new `test_all_verified_wordpress_profiles_preserve_each_items_source_fields_and_url` explicitly PASS. Anonymous Data API, mail lifecycle, PostgreSQL17 contract, B2G-7.3 and web regression/build PASS.
+- Incremental O2 check covers four pinned WordPress profile fixtures: 8 + 4 + 26 + 1 = 39 items. It checks URL/origin and retained source-field consistency, not an independent oracle or whole-source denominator.
+- O2 PARTIAL / OPEN; O1/O3 PARTIAL; O4 frozen P4 snapshot only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. O7 automated exact-candidate CI PASS; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- Report: [Session539](session-reports/SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md).
+
 ## Session538 — exact-head automated evidence (17 December 2026)
 
 - Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698), pull_request event, exact `head_sha=214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`, COMPLETED / SUCCESS, 6/6.

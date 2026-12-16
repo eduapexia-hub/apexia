@@ -1,3 +1,14 @@
+## Session539 — M5 O2 WordPress source-field regression (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with unchanged PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; source/test commit `dc56035406227201e4eef6f051dcff9f25e2267e`.
+- Added one offline source-bound test to `app/jobs/_tests/m5/test_wp_html.py`, checking all 39 items across four pinned WordPress HTML profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1). No reader/profile/source/canonical data changed.
+- Exact pull_request Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) at `dc56035406227201e4eef6f051dcff9f25e2267e`: **SUCCESS 6/6**. M5 Python PASS 307/307; anonymous Data API, mail lifecycle, disposable PostgreSQL17, B2G-7.3 and web regression/build all PASS.
+- O2 remains PARTIAL / OPEN; this is parser/source-field consistency, not an independent ground-truth test or full 62-host coverage. O1/O3 PARTIAL; O4 frozen snapshot only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; manual/device/deployed/privacy QA NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER for production DDL/ACL/RPC/migration; B2G-8.3 OPEN; B2-F G-11 DEFERRED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** continue only recorded M5 residuals with existing approved evidence. Do not repeat the prior source/holdout/fixture audits without a new evidence trigger.
+
+---
+
 ## Session538 — exact M5 candidate and control update (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; exact test candidate is `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) completed SUCCESS on that exact pull_request event head, 6/6 jobs.

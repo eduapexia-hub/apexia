@@ -1,3 +1,14 @@
+## Senior Session539 — M5 O2 WordPress row-source regression (17 December 2026)
+
+- Work ID `M5-R7-O2-WORDPRESS-ROW-SOURCE-PROVENANCE-539`; PR #35 existing branch; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; exact test commit `dc56035406227201e4eef6f051dcff9f25e2267e`.
+- Added one offline source-bound test to `app/jobs/_tests/m5/test_wp_html.py` over 39 items from four pinned WordPress profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1). It checks URL/origin/listing consistency and title/description/date-field correspondence. This is parser-to-retained-source-field consistency, not independent second-parser ground truth.
+- Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) at exact head `dc56035406227201e4eef6f051dcff9f25e2267e`: **COMPLETED / SUCCESS 6/6**. M5 Python 307/307 PASS and named regression PASS; anonymous Data API, mail, PostgreSQL17, B2G-7.3 and web regression/build PASS.
+- O2 remains PARTIAL / OPEN; no full 62-host/source-population coverage. O1/O3 partial; O4 frozen-state only; O5 partial/blocked; O6 open/not implemented; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN; B2-F G-11 deferred. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No source acquisition, canonical/production/database/secrets/deployment/paid-resource/email/push or PR lifecycle changes. Next: continue only recorded M5 residuals with already-approved evidence.
+- Report: [Session539](session-reports/SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md).
+
+---
 ## Senior Session538 — O1 UNRECOGNISED negative controls and exact-head CI (17 December 2026)
 
 - Work ID `M5-R7-O1-UNRECOGNISED-READER-NEGATIVE-CONTROLS-538`; PR #35 existing branch, PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.

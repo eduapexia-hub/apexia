@@ -1,3 +1,15 @@
+## Session539 addendum — O2 source-field consistency across existing WordPress captures (17 December 2026)
+
+A new test-only regression at `dc56035406227201e4eef6f051dcff9f25e2267e` exercises four existing verified WordPress HTML profiles against pinned captures: SCERTWB (8 items), WBTIDCL (4), Warehousing Corporation (26) and Calcutta Tramways (1). For all 39 parsed items it checks source URL presence, listing URL, profile-allowed origin and title/description/date-field consistency with retained parser source fields. Publication labels remain distinct from application-window dates; invalid/reversed labels are retained raw and are not promoted to valid date values.
+
+The all-row loop is a parser/source-field consistency contract, not an independent second parser or adjudicated source-ground-truth corpus. Existing fixture hash and selected literal assertions remain the independent anchors. No reader/profile/fixture/source/canonical assignment changed.
+
+Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) on exact pull_request head `dc56035406227201e4eef6f051dcff9f25e2267e`: COMPLETED / SUCCESS, 6/6; M5 Python readers/offline contracts PASS (307/307; new regression explicitly PASS), anonymous Data API, mail lifecycle, disposable PostgreSQL17, B2G-7.3 and web regression/build PASS.
+
+**O2 remains PARTIAL / OPEN.** The four profiles/39 existing ITEMS do not close the reconstructed 62-assignment denominator, other source families, the 50 NOT_ASSESSED source dispositions or independent expected-value coverage. O1/O3/O5/O6 and existing R10 blockers retain prior states. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session538 addendum — O1 negative controls and O7 exact candidate (17 December 2026)
 
 **O1 / CF-M5-11 remains PARTIAL / OPEN.** Exact candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80` adds two offline tests to pinned WBCSC and WBMSC source-fixture suites. Unrelated markup is asserted UNRECOGNISED (not EMPTY), with no items, no complete pagination and no Stage 1 cards. This strengthens only the fail-closed negative path. No real EMPTY listing was captured; WBCSC/WBMSC remain partial and emit zero Stage 1. Existing WordPress generic EMPTY tests are synthetic and do not count as real-host EMPTY evidence.
