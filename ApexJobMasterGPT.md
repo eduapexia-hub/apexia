@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.9 · **Issued:** 17 December 2026  
+**Version:** 3.10 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -595,3 +595,16 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Preserve duplicate PDF target observations (rows 37 and 63); displayed dates are not application dates; pagination remains unproven; state PARTIAL; Stage 1 cards zero.
 - M5 Python readers and offline contracts job passed at exact commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80` in Actions run `49879783744`; compile step passed; 304 tests, 0 failures/errors. Integrated run 49879783744 ended CANCELLED: five of six jobs succeeded; web-regression was cancelled during its production-build step. The M5 reader job itself passed 304/304. Do not claim full integrated workflow pass.
 - Next: assess the cancelled web-regression job and use an approved test trigger if a rerun is available. R7 PARTIAL/OPEN; M5 not accepted; M6 closed/not eligible.
+
+
+### Session529 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529`. Read the Session529 report and current-state checkpoint before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; live head at handoff `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`; base PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Do not merge, close, rebase, retarget, force-push or alter PR stack.
+- Session528 code commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; Session528 docs-only final commit `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`. No code changes after the tested SHA.
+- Actions run `49879783744`, attempt 2: **SUCCESS, 6/6 jobs**. Web-regression rerun job `153714456272` passed; other passing jobs: mail-lifecycle `153714458507`, clean PostgreSQL 17 migration contract `153714533832`, M5 Python readers/offline contracts `153714550718`, read-only anonymous Data API `153714553949`, B2G-7.3 network-disabled synthetic adapter `153714566046`. M5 Python reader suite compile PASS; 304 tests, 0 failures/errors. This is exact-candidate CI evidence, not M5 acceptance.
+- WBMSC reader preserves 68 rows and duplicate PDF href observations (rows 37/63); no PDF fetch; displayed dates are metadata; pagination remains unproven; PARTIAL; zero Stage 1 cards; M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING. Do not repeat Session507/528 review absent a concrete trigger.
+- CF-M5-07 G0 remains OPEN. Session527 delegation authorises evidence-backed reconstruction/proposal preparation, not historical-ID invention or automatic row adjudication/canonical application. Reuse Session526 archive and Session522 source pins; do not repeat exhausted searches. Keep 13+2 distinct from 19 parser/family comparisons, seven public-label differences, M5-FA-002/-013 candidates and M5-FA-023/Conflict001.
+- Next: continue the CF-M5-07 reversible sidecar proposal under the Session527 delegation, with per-row provenance and uncertainty; no adjudication or canonical application until exact gates are met. If blocked, take the next independent open M5 blocker from current acceptance/control registers.
+- R7 / CF-M5-12 PARTIAL/OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.

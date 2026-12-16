@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 529)
+
+| [Session 529 — exact-head integrated CI rerun and handoff](SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md) | Senior / `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529` | Closes the previously cancelled web-regression job by rerunning it successfully; all six integrated jobs pass on exact code SHA b1e1123. Records the new continuation point and remaining M5 gates. |
+
+---
+
 ## New report — 17 December 2026 (Session 528)
 
 | [Session 528 — WBMSC offline reader proposal](SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md) | Senior / `M5-R7-WBMSC-OFFLINE-READER-528` | Adds a pure offline parser and source-bound tests for the pinned 68-row WBMSC capture; pagination remains unproven and Stage 1 cards remain zero. Repository tests are not yet run. |

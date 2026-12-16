@@ -6,7 +6,9 @@
 **Repository:** `eduapexia-hub/apexia`  
 **Branch / PR:** `senior/m5-r10-current-head-reconciliation-2026-12-15` / PR #35 (OPEN / DRAFT / UNMERGED)  
 **PR base:** PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`  
-**Starting HEAD:** `b8bcae41700bda9542a7182392c201b4a4a580c3`
+**Starting HEAD:** `b8bcae41700bda9542a7182392c201b4a4a580c3`  
+**Code commit:** `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`  
+**Final Session528 documentation head before Session529:** `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`
 
 ## 1. Frozen scope
 
@@ -27,14 +29,14 @@ Tests cover capture SHA, all 68 rows and serial order, five-field parity against
 - Python syntax compilation of reader source: PASS.
 - Synthetic 68-row parser exercise: PASS (rows retained, duplicate target retained, PARTIAL state, zero cards, malformed row flagged).
 - Actions run [49879783744](https://github.com/eduapexia-hub/apexia/actions/runs/49879783744), exact candidate SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`: M5 Python readers and offline contracts job **PASS**; compile step PASS; **304 tests, 0 failures, 0 errors**.
-- Overall run 49879783744 ended **CANCELLED**: five of six jobs completed SUCCESS; web-regression was cancelled during its production-build step. The M5 Python readers job independently passed 304/304. No full-workflow pass is claimed. Session507 source/fixture meta-check is reused, not re-audited.
+- First attempt of run 49879783744 was cancelled in `web-regression`; the M5 Python job passed. The cancelled `web-regression` job was rerun as attempt 2 (job `153714456272`) and **PASS**. Latest attempt's six jobs all completed SUCCESS: `web-regression` (`153714456272`), `mail-lifecycle` (`153714458507`), `clean-PostgreSQL-17-migration-contract` (`153714533832`), `M5 Python readers and offline contracts` (`153714550718`), `read-only-anonymous-Data-API` (`153714553949`), and `B2G-7.3 network-disabled synthetic adapter tests` (`153714566046`). Workflow run conclusion is **SUCCESS** at exact code SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; M5 reader suite: 304 tests, 0 failures, 0 errors; compile PASS. The rerun changed no code. Session507 source/fixture meta-check is reused, not re-audited.
 
 ## 5. Acceptance truth and non-actions
 
-**OFFLINE PARSER IMPLEMENTED; SOURCE-BOUND TESTS ADDED; M5 PYTHON READER JOB AUTOMATED-PASS (304/304) AT THE EXACT COMMIT; INTEGRATED WORKFLOW CANCELLED WITH WEB-REGRESSION INCOMPLETE.** M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING; pagination NOT_ASSESSED; zero Stage 1 cards. This does not verify the live reader profile, terminal completeness, PDF content, vacancy status or P4 family/authority mapping. R7 / CF-M5-12 remains PARTIAL / OPEN; CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+**OFFLINE PARSER IMPLEMENTED; SOURCE-BOUND TESTS ADDED; M5 PYTHON READER JOB PASS (304/304); INTEGRATED WORKFLOW PASS (6/6 JOBS) ON RERUN ATTEMPT 2 AT THE EXACT CODE SHA.** M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING; pagination NOT_ASSESSED; zero Stage 1 cards. This does not verify the live reader profile, terminal completeness, PDF content, vacancy status or P4 family/authority mapping. R7 / CF-M5-12 remains PARTIAL / OPEN; CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
 No source/network acquisition, PDF fetch, canonical data, production, database, schema, migration, secret, deployment, billing or PR lifecycle change. No merge, close, rebase, retarget or force-push.
 
 ## 6. Next action
 
-Run the new source-bound test module and full M5 reader suite on the committed candidate in an approved repository test environment. Fix only evidence-backed mismatches. Do not promote the profile or emit Stage 1 cards without positive terminal-pagination evidence and all other publication gates.
+Continue with the remaining M5 acceptance blockers. Do not repeat the WBMSC parity/source review or the completed CI run absent a code change or concrete regression. Keep pagination unproven and Stage 1 cards at zero; no profile promotion without positive terminal-pagination evidence and all publication gates.

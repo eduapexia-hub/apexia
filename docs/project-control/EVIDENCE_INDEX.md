@@ -3514,3 +3514,12 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 ## Session518 PR-stack re-fetch requirement
 
 PR #36 remains untouched and reports base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` against a base ref naming the PR #35 branch. As PR #35 received sequential documentation-only relay commits, the numerical compare distance is snapshot-sensitive. Always re-fetch the PRs, branch ref and compare immediately before any stack operation; no rebase/retarget was approved.
+
+
+## Session529 — exact-head integrated CI rerun (17 December 2026)
+
+- Actions run [49879783744](https://github.com/eduapexia-hub/apexia/actions/runs/49879783744), attempt 2, exact tested code SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`: workflow conclusion SUCCESS; six of six jobs PASS.
+- Previously cancelled `web-regression` rerun job `153714456272` passed. Other jobs: mail-lifecycle `153714458507`; clean PostgreSQL 17 migration contract `153714533832`; M5 Python readers/offline contracts `153714550718`; read-only anonymous Data API `153714553949`; B2G-7.3 network-disabled synthetic adapter `153714566046`.
+- M5 Python compile step PASS; 304 tests, zero failures/errors. This is exact-candidate automated evidence only, not milestone acceptance.
+- Session528 reader/capture invariants unchanged: 68 source rows; duplicate attachment observation retained; no PDF/network fetch; displayed dates remain metadata; pagination unproven; PARTIAL; zero Stage 1 cards.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.

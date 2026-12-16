@@ -295,3 +295,12 @@ The Session518 branch received documentation-only control-sync commits after the
 - No app/build/test/CI; no canonical/source/reader/app/DB/production/secret/deployment/billing/source-acquisition/PR lifecycle changes. Existing Actions evidence stays bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
 - R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN; B2-F G-11 deferred; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Next: recover original formal issue IDs with provenance or separately record the owner's exact replacement row list. No row proposals or canonical change before G0 passes.
+
+
+## Senior Session529 — exact-head integrated CI rerun and handoff (17 December 2026)
+
+- Work ID: `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529`; report `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.
+- Verified Actions run 49879783744 attempt 2 completed SUCCESS. All six jobs passed; web-regression rerun job 153714456272 passed after attempt 1 was cancelled. Exact tested code SHA: b1e1123b0dc7b398027d8ebe99f1a14052d45c80. M5 Python reader suite compile PASS, 304 tests, zero failures/errors.
+- This rerun changed no code. No new source acquisition, PDF fetch, canonical, production, database, schema, migration, secret, deployment, billing or PR lifecycle action.
+- PR #35 remains OPEN/DRAFT/UNMERGED; live head f8d34fe06e4420ae85a281b6ed3ff303f603a26c; base PR #32 exact SHA 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Next: continue CF-M5-07 under Session527 evidence-reconstruction delegation using reversible sidecar only. G0 remains OPEN; do not invent historical 13+2 IDs or substitute other comparison populations. R7 remains PARTIAL/OPEN; M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
