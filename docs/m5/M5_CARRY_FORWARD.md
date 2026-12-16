@@ -88,3 +88,11 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - Unblocking requires recovery of the original artifact with provenance, or a separate explicit owner decision authorising a reversible, separately labelled replacement-crosswalk plan. General permission to continue does not satisfy that specific decision.
 - M5-FA-023 / Conflict001 remains separately OPEN; Session506's five-URL attempt is exhausted and must not be repeated from the same runtime.
 
+### 2026-12-16 — CF-M5-07 reversible replacement-crosswalk plan preparation (Session521)
+
+- A separately labelled reversible plan was prepared at docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md; status DRAFT / OWNER REVIEW REQUIRED / NOT APPROVED FOR ADJUDICATION OR CANONICAL USE.
+- The owner handoff authorised preparation of the plan only. It did not authorise method adoption, row decisions, canonical family/route changes, source acquisition, production changes or M5/M6 transitions.
+- The historical 214 authority snapshot, P4 parse/readiness sources, current 268 catalogue and reconstructed 62-row assignment are pinned by blob SHA in the plan and EVIDENCE_INDEX.
+- The 13 formal family dispute IDs remain unidentified in accessible source evidence; do not infer them from Session517's separate 19-row historical-parser/current-family comparison.
+- M5-FA-002 and M5-FA-013 remain observed listing URL truncation candidates only. Full original strings survive in the pinned P4 readiness source; effective listing URLs remain blank and formal issue identity is unconfirmed.
+- Session518's seven public-label comparisons and M5-FA-023 / Conflict001 remain separate. No source, assignment, reader, canonical, production or PR relationship changed. CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
