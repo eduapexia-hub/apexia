@@ -3420,3 +3420,8 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - PR #35 final branch/metadata head `b7ea91f8706f30dd20c1291d45d51094879659a0`, unchanged base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
 - PR #36 base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is five documentation-only commits behind final PR #35. PR #36 remains open/draft/unmerged and untouched; do not rebase or retarget without owner decision.
 - No explicit owner/architecture decision authorising semantic migration was located; Session518 is classification only and no canonical field change is approved.
+
+
+## Session518 PR-stack re-fetch requirement
+
+PR #36 remains untouched and reports base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` against a base ref naming the PR #35 branch. As PR #35 received sequential documentation-only relay commits, the numerical compare distance is snapshot-sensitive. Always re-fetch the PRs, branch ref and compare immediately before any stack operation; no rebase/retarget was approved.

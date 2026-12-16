@@ -76,4 +76,9 @@ The historical/current field-model explanation above is a source/code observatio
 
 The final Session518 documentation-control alignment commit is `b7ea91f8706f30dd20c1291d45d51094879659a0` (parent `6f636662338799d94d1237b532c7564976de045c`). PR #35's branch ref and PR metadata agree at this SHA. PR #35 remains OPEN / DRAFT / UNMERGED on the unchanged PR #32 base.
 
-At this final head, PR #36's unchanged recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is five commits behind PR #35; the compare reports 5 ahead / 0 behind and documentation/project-control paths only. This is a stack snapshot discrepancy, not an instruction to alter PR #36.
+At the post-publication checkpoints, PR #36's unchanged recorded base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` was compared with successive PR #35 heads. The observed comparisons showed only documentation/project-control paths. The exact ahead/behind distance is snapshot-sensitive because the active branch has received sequential relay-control commits. Always re-fetch the live PR #36 base SHA, PR #35 branch/PR head and compare before any stack action. This is a stack snapshot discrepancy, not an instruction to alter PR #36.
+
+
+## 9. Relay re-fetch instruction
+
+The current branch/PR head is not hard-coded into this continuing work item because the report and project-control files are themselves updated through documentation-only commits. Incoming seniors must begin with a live fetch of the PR #35 head and branch ref, PR #36 base/head metadata, and a fresh compare from PR #36's recorded base SHA. Treat the recorded base relationship as a stale-snapshot observation, not a code conflict. No rebase, retarget or PR lifecycle change is authorised by Session518.

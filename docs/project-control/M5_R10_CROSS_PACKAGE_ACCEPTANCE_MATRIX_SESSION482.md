@@ -315,3 +315,8 @@ PR #36 remains OPEN / DRAFT / UNMERGED and was not changed. It targets the PR #3
 ### Final Session518 stack fetch-back
 
 Final PR #35 head is `b7ea91f8706f30dd20c1291d45d51094879659a0`. PR #36 still reports base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` (unchanged); it is five commits behind final PR #35 head / zero ahead, all intervening changes documentation/project-control. PR #36 remains untouched; no rebase/retarget is authorised here.
+
+
+### Final Session518 PR-stack handling rule
+
+PR #36 remains OPEN / DRAFT / UNMERGED and was not changed; its stored base SHA is `f5a6f6798116539b9b554a17f44d255c71cc95`, while its base ref names the PR #35 branch. The numerical ahead/behind distance is snapshot-sensitive because PR #35 received sequential documentation-only relay commits. Re-fetch the live PR #36 base SHA, PR #35 head SHA and compare before any operation. No rebase or retarget is authorised here.
