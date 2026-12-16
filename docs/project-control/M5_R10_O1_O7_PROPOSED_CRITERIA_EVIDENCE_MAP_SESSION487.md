@@ -2,12 +2,12 @@
 
 **Date:** 12 December 2026 (Asia/Kolkata)  
 **Work ID:** M5-R10-O1-O7-MAP-487  
-**Status:** EVIDENCE MAPPED — O1–O7 REMAIN [ENG] PROPOSALS / OWNER CONFIRMATION PENDING  
+**Status:** EVIDENCE MAP MAINTAINED — O1–O7 OWNER-APPROVED UNDER D-M5-R10-OWNER-CRITERIA-502; INDIVIDUAL EVIDENCE GAPS REMAIN  
 **Repository / branch:** eduapexia-hub/apexia / senior/b2g93-alert-runtime-truthfulness-2026-12-10  
 **PR #32 at bootstrap:** OPEN / DRAFT / UNMERGED  
 **Starting PR #32 HEAD:** c5c94a6ecc4225013d0b197e8b76167a37015f85  
-**Latest tested application candidate:** 8722e9f050851005c2b1db7ea7c75d58338e0393  
-**Latest integrated Actions:** 48984222318 — 5/6 jobs PASS at that exact candidate
+**Latest exact tested candidate (Session533):** 750d6a44fbfb1599efec6e9b2ee0af1670b6464c  
+**Integrated Actions:** 49887746048 — SUCCESS, 6/6 jobs at that exact candidate
 
 ## 1. Purpose and authority boundary
 
@@ -96,3 +96,11 @@ The existing WBCSC and WBMSC source-capture readers are now covered by stronger 
 - WBMSC's 68 items continue to match the pinned capture-derived fixture for title, serial, recruitment number, displayed date and raw attachment href. Every row is additionally asserted to carry the exact listing/source URL and to leave description/start/end raw/parsed fields null where the captured source exposes no such values.
 
 **Disposition remains O2 PARTIAL / OPEN.** This extends source-bound test coverage for two captured custom ASP/JSP candidates; it does not cover all 62 reconstructed assignment rows, the 50 NOT_ASSESSED source dispositions, or resolve the family identity crosswalk. Both real source results remain PARTIAL and zero Stage 1 because pagination is not proven. The exact changed-test SHA must pass the integrated workflow before any automated-pass wording is used.
+
+
+## Session533 addendum — exact-candidate CI and O4 status enumeration (17 December 2026)
+
+- **O2 PARTIAL / OPEN:** Session532 WBCSC (15 captured rows) and WBMSC (68 rows) source URL/null-field assertions passed in the complete M5 offline reader job on exact candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`, Actions 49887746048. Only two partial custom ASP/JSP captures are covered; this does not close the 62-host or verbatim-field denominator.
+- **O4 PASS — FROZEN P4 READINESS SNAPSHOT ONLY:** exact P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` has 145 unique hosts with 145 explicit states: 62 LIST-PARSEABLE plus 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. Exact assignment blob `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7` has 62 unique hosts matching the 62 parseable P4 hosts, zero unmatched. The pass concerns the frozen snapshot's explicit-state coverage only, not freshness, reader functionality, source eligibility, identity or the 50 NOT_ASSESSED dispositions.
+- **O7 AUTOMATED CURRENT-CANDIDATE PASS; FINAL M5 CLOSEOUT OPEN:** Actions 49887746048 completed SUCCESS with six of six jobs, including web regression, read-only anonymous Data API, mail lifecycle, disposable PostgreSQL 17, M5 Python readers/offline contracts and B2G-7.3 isolated adapter tests. This is exact source/test/workflow candidate evidence, not production certification or owner acceptance.
+- O1 remains PARTIAL; O3 remains PARTIAL / accuracy OPEN; O5 remains PARTIAL / production persistence blocked; O6 remains OPEN / NOT IMPLEMENTED. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
