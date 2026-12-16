@@ -1,3 +1,8 @@
+## Session536 — exact-head integrated CI verified 6/6; M5 remains open (17 December 2026)
+
+Exact source/test/workflow candidate `4b99b0d108deb4836885f88d9b038ca63e82b472` passed all six integrated jobs in Actions [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385). PostgreSQL17.12 disposable synthetic migration/concurrency contract and B2G-7.3 isolated test execution both passed; Data API, M5 Python, mail lifecycle and web regression also passed. O7 automated current-candidate CI evidence is PASS. Manual/device/deployed/privacy QA remains open/not run. No M5 acceptance is inferred. O1/O2/O3/O5 remain partial/open/blocked; O4 frozen-state-only; O6 host scope and archive-reader contract not approved. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
 ## Session533 — M5 exact-candidate CI / O4 frozen-readiness state verification (17 December 2026)
 
 The Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048), SUCCESS 6/6 jobs, including the complete M5 Python reader/offline-contract job. This replaces the CI-pending wording in the original Session532 checkpoint. O2 stays PARTIAL / OPEN because only WBCSC (15 partial first-page rows) and WBMSC (68 partial rows) are covered; neither capture proves pagination terminality or closes the 62-host/notice-field denominator.

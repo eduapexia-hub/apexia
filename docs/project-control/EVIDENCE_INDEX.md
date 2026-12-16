@@ -1,3 +1,11 @@
+## Session536 — exact-head integrated CI success (17 December 2026)
+
+- Tested source/test/workflow HEAD: `4b99b0d108deb4836885f88d9b038ca63e82b472`.
+- Integrated PR run [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) — COMPLETED / SUCCESS, all 6/6 jobs: PostgreSQL17 migration/concurrency; M5 Python readers/offline contracts; B2G-7.3 network-disabled synthetic adapters; web regression; anonymous Data API; mail lifecycle.
+- PostgreSQL job confirms synthetic exact B2G-9.3 candidate SQL and ACL, UTC reservation, throttle rollover, concurrent-cap contracts passed on disposable PostgreSQL 17.12. The log explicitly excludes authoritative production schema baseline/rollout approval.
+- Runner-native fix: official PGDG package installation + `17/main` cluster creation/start + dynamically discovered cluster port; B2G-7.3 exact host Node22.23.5 in isolated network namespace with no default routes and read-only repo mount.
+- O7 adopted automated current-candidate CI evidence PASS. Manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 ## Session536 — runner-native CI implementation and validation evidence (17 December 2026)
 
 - Source/workflow commit [09d16d5](https://github.com/eduapexia-hub/apexia/commit/09d16d5b9c6330540d0d13ae585848da6afacfed) modifies only `.github/workflows/b2g93-mail-lifecycle.yml` and `scripts/security/b2g93-postgres-migration-contract.sh`; current prompt-correction commit [58be503](https://github.com/eduapexia-hub/apexia/commit/58be50394edee97f4cd64fbe961bd3b6c70603d8) changes the PGDG helper invocation.

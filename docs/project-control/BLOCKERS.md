@@ -1,3 +1,12 @@
+## Session536 — O7 automated CI blocker resolved on exact candidate; QA residuals retained (17 December 2026)
+
+- The former Docker Hub image-pull infrastructure blocker is resolved for the current PR candidate: [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) completed SUCCESS 6/6 on exact code SHA `4b99b0d108deb4836885f88d9b038ca63e82b472`.
+- PostgreSQL 17 migration/concurrency job PASS on disposable PostgreSQL 17.12; B2G-7.3 network-disabled/read-only synthetic adapter job PASS. Data API, mail lifecycle, M5 Python readers and web regression also PASS.
+- O7 automated current-candidate CI evidence is PASS. Final M5 QA closeout remains OPEN for manual/device/deployed/privacy items NOT RUN / UNVERIFIED. This is not production schema validation or rollout authorization.
+- Remaining M5 blockers are unchanged: O1/O2 partial coverage; O3 adjudicated ground truth/accuracy; O5 approved immutable persistence and production schema/recovery evidence; O6 exact archive/browser-only host scope. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
 ## Session534 — current-head CI and configuration reclassification (17 December 2026)
 - Actions 49890196999 passes all 6/6 integrated jobs on PR #35 event head `ae35134b490a7e2e80350632edbebac55e4855c9` (merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`); O7 automation evidence is current-head evidence.
 - The anonymous Data API job log shows both public Actions variables present, nine no-row route/projection responses HTTP 200 and the negative-control route HTTP 401. This is reachability only, not a security pass.

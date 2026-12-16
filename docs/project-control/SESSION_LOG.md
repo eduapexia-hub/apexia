@@ -412,3 +412,14 @@ Actions 49897895349 attempt 2 completed FAILURE. PostgreSQL 17 and B2G-7.3 jobs 
 - Added runner-native PostgreSQL17 and B2G-7.3 isolation changes. B2G job passed on intermediate candidate `09d16d5...`; PG helper stopped at its interactive Enter prompt. A non-interactive correction is committed at `58be503...`, but no workflow run on that exact head had been returned. O7 remains open / infrastructure-incomplete; no 6/6 claim.
 - No source acquisition, M5 reader/parser/test/fixture/canonical change, production/database/credential/deployment/paid-resource action or PR lifecycle change.
 - Full report: [Session536](session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md).
+
+## Session536 final exact-head result — 17 December 2026
+
+- Exact code/test/workflow SHA `4b99b0d108deb4836885f88d9b038ca63e82b472`; Actions [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) COMPLETED / SUCCESS 6/6.
+- All six integrated jobs PASS: PostgreSQL17 migration/concurrency synthetic contract; M5 Python readers/offline contracts; B2G-7.3 network-disabled adapters; web regression; anonymous Data API; mail lifecycle.
+- PostgreSQL17.12 disposable-runner contract passed ACL, UTC reservation, throttle rollover and concurrent-cap synthetic assertions. No production schema/rollout inference.
+- O7 automated current-candidate CI evidence PASS; residual final M5 QA manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED. O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 snapshot-state-only pass; O6 open/not implemented.
+- PR #35 remains OPEN / DRAFT / UNMERGED on the existing branch and PR #32 base. No PR lifecycle, production, credential, deployment, paid-resource or source-acquisition mutation.
+- WP-M5.7 exact host-scope decision remains open. CF-M5-07 G0 open; F9.3-007/011 open; F9.3-010 hard blocker; B2G-8.3 open/not sealed; B2-F G-11 deferred/open/not sealed. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Full Session536 report: [Session536](session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md).
+

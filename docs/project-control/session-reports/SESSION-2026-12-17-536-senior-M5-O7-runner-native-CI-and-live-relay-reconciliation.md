@@ -70,3 +70,17 @@ CF-M5-07 G0 remains OPEN; no formal historical 13+2 identities or row adjudicati
 3. Keep WP-M5.7 implementation gated on an explicit exact host-scope decision and historical-record contract. General permission to continue M5 does not convert Session535's proposal into approved scope.
 
 **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Only the owner may accept M5 and separately authorize M6.
+
+## Final exact-head verification addendum — 17 December 2026
+
+**This addendum supersedes the interim Session536 CI status above.**
+
+Final tested code candidate: `4b99b0d108deb4836885f88d9b038ca63e82b472`. Integrated pull-request run [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) completed **SUCCESS, 6/6** on that exact head. The six passing jobs were: clean PostgreSQL 17 migration/concurrency contract; M5 Python readers and offline contracts; B2G-7.3 network-disabled synthetic adapters; web regression; read-only anonymous Data API; mail lifecycle.
+
+The PostgreSQL job installed PostgreSQL 17.12 from the official PGDG APT repository on the hosted Ubuntu 26.04 runner, created/started cluster `17/main`, discovered that it was assigned port 5433, created the disposable `apexia_test` database on that port, and ran the existing migration/concurrency contract successfully. The job log ends: `PASS: exact B2G-9.3 candidate SQL executed on disposable PostgreSQL 17; ACL, UTC reservation, throttle rollover and concurrent cap contracts passed.` The log also explicitly states that the fixture is synthetic and does not establish the authoritative production schema baseline or rollout approval.
+
+The B2G-7.3 job passed the exact host Node 22.23.5 test path in the network namespace with no default routes, a read-only repository mount and temporary `/tmp`. The runner-native implementation is in `.github/workflows/b2g93-mail-lifecycle.yml` and `scripts/security/b2g93-postgres-migration-contract.sh`; the final tested source/workflow SHA is `4b99b0d...`.
+
+**O7:** adopted automated exact-current-candidate CI evidence is now PASS. The final M5 QA closeout remains OPEN for manual/device/deployed/privacy checks that are NOT RUN / UNVERIFIED. O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 remains pass only for frozen P4 state enumeration and the 62/62 structural join; O6 remains OPEN / NOT IMPLEMENTED pending exact host scope and archive-reader contract. CF-M5-07 G0 remains OPEN; no 13+2 identity/adjudication invention. F9.3-007/011 remain OPEN, F9.3-010 remains the production DDL/ACL/RPC/migration blocker, B2G-8.3 OPEN / NOT SEALED, B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+PR #35 remains OPEN / DRAFT / UNMERGED on the existing branch with the original PR #32 base. No production/database/schema/credential/deployment/billing/paid-resource, external-source acquisition or PR lifecycle changes were made. The only follow-on publication is a documentation/control-record update; exact CI result remains bound to the tested code/test/workflow SHA `4b99b0d...`.

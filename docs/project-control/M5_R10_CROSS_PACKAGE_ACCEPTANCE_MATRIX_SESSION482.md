@@ -1,3 +1,53 @@
+## Session536 final exact-head CI closeout — 17 December 2026
+
+**Verified source/test/workflow candidate:** `4b99b0d108deb4836885f88d9b038ca63e82b472`  
+**Integrated pull-request run:** [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) — COMPLETED / SUCCESS, **6/6 jobs**.  
+**PR state:** PR #35 OPEN / DRAFT / UNMERGED; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+| Integrated job | Exact-head result |
+|---|---|
+| clean-PostgreSQL-17-migration-contract | PASS |
+| M5 Python readers and offline contracts | PASS |
+| B2G-7.3 network-disabled synthetic adapter tests | PASS |
+| web-regression | PASS |
+| read-only-anonymous-Data-API | PASS |
+| mail-lifecycle | PASS |
+
+PostgreSQL job log confirms the exact B2G-9.3 candidate SQL ran against a disposable PostgreSQL 17.12 cluster and passed the synthetic ACL, UTC reservation, throttle rollover and concurrent-cap contracts. The log explicitly limits this evidence to synthetic fixtures; it is not an authoritative production schema baseline, production rollout approval or deployment.
+
+**O7 disposition:** adopted O7 exact-current-candidate automated CI evidence is PASS on the exact tested head/run above. The final M5 QA closeout remains OPEN for manual/device/deployed/privacy checks that are still NOT RUN / UNVERIFIED. This does not waive any owner criterion.
+
+**Other M5 acceptance truth remains:** O1 PARTIAL / OPEN; O2 PARTIAL / OPEN; O3 classifier implementation/contracts present but representative adjudicated ground truth and per-class accuracy evidence OPEN; O4 PASS only for frozen P4 state enumeration and 62/62 structural join; O5 PARTIAL / BLOCKED on approved immutable persistence and production schema/recovery evidence; O6 OPEN / NOT IMPLEMENTED pending exact host-scope and historical-record contract.
+
+WP-M5.7 / O6 scope remains proposal-only. Frozen P4 has 16 NEEDS-BROWSER candidates, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 62 LIST-PARSEABLE; do not collapse the distinct categories or treat the 16 as live-verified browser-only hosts. M5-FA-033 remains historical archive only; M5-FA-049 remains a document compendium, not a recruitment feed. Do not implement browser automation/archive-reader scope until exact scope is decided.
+
+CF-M5-07 G0 remains OPEN; the formal historical 13 family + 2 listing identities/adjudications have not been fabricated. F9.3-007 and F9.3-011 remain OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration blocker. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+**M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** M5 acceptance and M6 start remain owner-only decisions.
+
+### Exact CI remediation chronology
+
+- Starting HEAD `055de73c307dc995b3c84be3051187f40c3ed690`, run [49902146466](https://github.com/eduapexia-hub/apexia/actions/runs/49902146466) was 4/6 because Docker Hub rate limiting stopped the two container-dependent test jobs before their tests.
+- `09d16d5b9c6330540d0d13ae585848da6afacfed` moved the PG17 contract to a runner-native PostgreSQL install and B2G-7.3 to exact host Node 22.23.5 inside a network namespace with no default route, read-only checkout and temporary `/tmp`. The first trial proved the B2G isolation job; subsequent PG setup iterations exposed and fixed the PGDG prompt, package/cluster creation and existing-cluster port collision.
+- `4b99b0d108deb4836885f88d9b038ca63e82b472` is the tested final CI code candidate. It installs PostgreSQL 17, creates/starts `17/main` if absent/down, discovers its actual port (the runner selected 5433), passes `PGPORT` to database creation/readiness and the local `psql` helper, and preserves the explicit `PG_CONTAINER_ID` docker mode for local callers.
+- [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) ran on exact source/test/workflow HEAD `4b99b0d108deb4836885f88d9b038ca63e82b472`; all six jobs passed. Intermediate/cancelled runs are historical diagnostics only and are superseded by this exact-head 6/6 result.
+
+### Changes and safety boundary
+
+CI implementation changes are limited to `.github/workflows/b2g93-mail-lifecycle.yml` and `scripts/security/b2g93-postgres-migration-contract.sh`. No M5 reader, parser, source capture, fixture, classifier, canonical assignment or product application source changed in this CI remediation. The follow-up relay publication changes control documents only.
+
+No production database/schema/migration/ACL/RPC/live data, credentials/secrets, deployment, paid resource, external source acquisition, mail/push sends, or PR lifecycle mutation was made. The PR remains open/draft/unmerged and retains its PR #32 base.
+
+### Next bounded work
+
+1. Continue the existing frozen M5 queue without reopening already completed source recovery, WBMSC proposal, holdout search or fixture-family audit absent new evidence.
+2. Resolve O1/O2/O3/O5/O6 with source-bound evidence and explicit residuals; do not let the 6/6 CI result substitute for acceptance evidence.
+3. Keep WP-M5.7 implementation blocked until exact host scope and historical-record contract are settled.
+4. Keep final manual/device/deployed/privacy QA explicitly NOT RUN / UNVERIFIED until actually performed.
+
+
+---
+
 # M5 R10 — cross-package acceptance matrix, working revision 1.3
 
 **Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Sessions517–518 preserve 19 parser/family and seven public-label structural classifications without canonical adjudication. Session533 records O4 PASS only for the frozen P4 readiness-state enumeration; O1/O2/O3/O5/O6 remain partial/open/blocked and O7 is an exact-candidate automated CI pass, not final milestone acceptance. The 53 joins remain traceability only; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

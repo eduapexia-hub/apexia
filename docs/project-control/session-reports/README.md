@@ -1,3 +1,7 @@
+## New report — 17 December 2026 (Session 536 final closeout)
+
+- [Session536 — M5 O7 runner-native CI remediation and live relay reconciliation](SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md) — exact PR code/test/workflow candidate `4b99b0d...` passed integrated CI 6/6; O7 automated CI evidence PASS; remaining M5 acceptance and manual QA gaps retained.
+
 ## New report — 17 December 2026 (Session 534)
 
 | Report | Agent / task | Summary |
