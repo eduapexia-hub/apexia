@@ -305,3 +305,14 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Governance blocker: historical F1/RL1 says 27 UNTRACED posts internal-only; later R9 restored 348 by AGENT DECISION and its cited AD-FX17-2 record is absent. Current relations metadata confirms all 348 are public. No data change made; owner disposition required before offline review of those records or composites.
 - Run #377 6/6 jobs; M5 Python 294/294; B2G-8.3 worker+policy 27/27; CSV parity 5/5. Inventory 795, zero admitted. No trust-root, HTTP/device, Android/deployment proof.
 - Next: deterministic unsigned/read-only lineage manifest; keep zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+
+## Senior Session 513 — B2G-8.3 unsigned source/output lineage manifest (16 December 2026)
+
+- Work ID B2G83-LINEAGE-MANIFEST-513; PR #37 tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf; base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added scripts/b2g83/lineage-manifest.mjs, four negative/contract tests, npm lineage:b2g83 command and integrated CI step. Manifest binds 30 current artifacts, 6 source snapshots and 4 producer workstreams, recording Git blob SHA-1, SHA-256, byte length and JSON shape.
+- Legacy public/data/jobs/search-index.json is retained as 1 unmapped artifact (no active client/producer found in inspected chain). Manifest includes 1 owner disposition observation for RL1/R9 27-post disagreement and keeps DB snapshot/source-system revision null.
+- Manifest digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10; unsigned, not a trust root, not consumed by worker, zero cache admission.
+- Actions run #381 SUCCESS 6/6; B2G-8.3 worker+policy+lineage tests 31/31; M5 Python 294/294; CSV parity 5/5. Run: https://github.com/eduapexia-hub/apexia/actions/runs/49769810787.
+- No source data, database, runtime, cache, secret, signing key, deployment or PR lifecycle change. Trust root, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open.
+- Next: owner disposition of 27 UNTRACED posts; legacy index lifecycle classification; controlled non-production HTTP/device/lifecycle test plan while keeping zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.

@@ -2467,3 +2467,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md](SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md) | Sole Senior — B2G-8.3 producer and generation-lineage matrix | Mapped JSON/CSV, feeds, search and Life catalogue producers; added read-only CI byte-parity check (5/5). No common generation ID exists; recorded unresolved RL1/R9 owner decision for 27 untraced public posts. Run #377 6/6; zero cache admission. |
+
+
+## New report — 16 December 2026 (Session 513)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md](SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md) | Sole Senior — B2G-8.3 unsigned source/output lineage manifest | Added read-only manifest covering 30 artifacts, 6 source snapshots and 4 workstreams; CI run #381 passed 6/6, B2G-8.3 31/31, M5 Python 294/294 and CSV parity 5/5. Manifest is unsigned/non-authoritative with zero cache admission; 27-post owner decision and other trust/runtime gates remain open. |

@@ -3323,3 +3323,13 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - M5 Python: 294/294; B2G-8.3 worker+policy: 27/27; static CSV parity: 5/5 byte-identical.
 - Inventory digest 2cb7da8b0f93be770a3ef849d16dc6d3063eb4ec478276eb122b1e2c29ef7a89; policy digest 1074f5ab9b2806093f0c91aeddc170a9064a8a1efdfb5ebb5e552dd9285cfe2a. 795 entries, zero admitted.
 - Owner decision blocker: 27 untraced posts remain publicly exposed by later R9 agent decision conflicting with historical RL1; no data altered.
+
+
+## Session 513 — unsigned lineage manifest evidence
+
+- Technical record: docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION513_2026-12-16.md.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md.
+- [Actions run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787): PR #37 code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf, SUCCESS 6/6.
+- M5 Python 294/294; B2G-8.3 worker+policy+lineage 31/31; static CSV parity 5/5.
+- Manifest: 30 artifacts / 6 source snapshots / 4 workstreams / 1 unmapped legacy search index / 1 owner disposition item; digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. Trust false; cache admission zero.
+- Inventory: 795 entries; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Policy dispositions: 58 review-required, 4 network-only, 726 route responses network-only, 6 control-only, 1 excluded.

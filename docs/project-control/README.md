@@ -1118,3 +1118,8 @@ Added a B2G-8.3 resource-specific policy overlay on PR #37. It explicitly maps n
 ## Current checkpoint — Senior Session 512 (16 December 2026)
 
 PR #37 integrated run #377 passed 6/6 jobs. M5 Python 294/294, B2G-8.3 worker+policy 27/27, and read-only Jobs CSV parity 5/5. The 795-entry inventory admits zero resources. Session512 mapped dataset/feed/search/Life producers and found no common generation ID. An owner decision remains: 27 UNTRACED posts were restored publicly under an R9 AGENT DECISION contrary to historical RL1; its cited approval record is absent from repo/history. No data change was made; explicit owner disposition is required before offline review of these records/composites. See Session512 report and technical matrix.
+
+
+## Current checkpoint — Senior Session 513 (16 December 2026)
+
+PR #37 latest tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf passed Actions run #381, 6/6. The new unsigned lineage manifest binds 30 files across 6 source snapshots and 4 workstreams, while identifying 1 legacy unmapped search-index artifact and 1 owner-disposition observation. B2G-8.3 tests 31/31; M5 Python 294/294; CSV parity 5/5. Cache admission remains zero. The RL1/R9 dispute for 27 UNTRACED public posts and independent trust/HTTP/device/atomic/browser lifecycle gates remain open. See Session513 report and technical note.
