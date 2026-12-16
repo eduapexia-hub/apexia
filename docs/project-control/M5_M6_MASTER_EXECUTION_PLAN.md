@@ -1,3 +1,13 @@
+## Session533 — M5 exact-candidate CI / O4 frozen-readiness state verification (17 December 2026)
+
+The Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048), SUCCESS 6/6 jobs, including the complete M5 Python reader/offline-contract job. This replaces the CI-pending wording in the original Session532 checkpoint. O2 stays PARTIAL / OPEN because only WBCSC (15 partial first-page rows) and WBMSC (68 partial rows) are covered; neither capture proves pagination terminality or closes the 62-host/notice-field denominator.
+
+A deterministic offline check confirms O4 **PASS for the frozen P4 readiness snapshot only**: 145 unique hosts have 145 explicit states (62 LIST-PARSEABLE; 46 NO-ANSWER-HERE; 21 LIST-NOT-FOUND; 16 NEEDS-BROWSER), and the 62 unique parseable P4 hosts match the 62-row assignment overlay with zero unmatched. This does not establish freshness, live readiness, family identity, operational reader correctness or resolution of 50 NOT_ASSESSED source dispositions.
+
+R10 matrix is revision 1.3. O1/O2/O3/O5/O6 remain partial/open/blocked; O7 is exact-candidate automated CI evidence with final M5 closeout open. CF-M5-07 G0, CF-M5-11 and CF-M5-12 remain open; CF-M5-15/F9.3-010 remains blocked; F9.3-007/011 remain open; O6/WP-M5.7 remains open; B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See Session533 report.
+
+---
+
 ## Session520 — M5 R2 / R10 original crosswalk checkpoint (16 December 2026)
 
 
