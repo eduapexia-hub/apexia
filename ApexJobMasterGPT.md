@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.1 · **Issued:** 16 December 2026  
+**Version:** 3.2 · **Issued:** 16 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -472,3 +472,15 @@ Nineteen historical-parser/current implementation-family differences remain visi
 The tested app/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA. Compare to Session516 starting head showed 41 commits / 26 paths, all documentation/control; no new test or CI run. Session516 changed documentation/control records only. See `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
 
 O1–O7 remain owner-approved exit tests, not passed. R2/B2/CF-M5-07 remain OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. The protected 27-post owner decision is unchanged. The Library mirror has not been mutated in this session.
+
+
+## 16. Latest continuation checkpoint — Senior Session517 (16 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on \`senior/m5-r10-current-head-reconciliation-2026-12-15\`; Session517 verified starting HEAD \`b8e4adbedbba5cac3c86cd5795d1eba22476ccfa\`. Its base is exactly PR #32 head \`0dcd939d3db6d1c286cfcd75b111690963c330db\`; PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain untouched; preserve their recorded base snapshots and do not rebase/retarget them.
+- The tested app/workflow candidate remains \`ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7\` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS, both exact-SHA-bound. Compare to Session517 start: 42 commits ahead / 0 behind / 29 changed paths, all documentation/project-control. Session517 added no CI/test run.
+- Session517 classified all 19 historical \`parser\` / current implementation \`family\` differences using existing evidence: 4 verified WordPress HTML fallback profiles; 3 captured but non-verified profiles/exclusions; 1 robots-blocked with no body; 11 P4-only NOT_ASSESSED. The historic \`parser\`, P4 \`family_p4\` and current \`family\` fields are distinct; P4-to-implementation mapping remains 62/62. This work is not a canonical family/identity adjudication.
+- M5-FA-023 remains unresolved; the seven historical/current public-label differences are a separate next task. Do not repeat Session506's finite five-URL acquisition or fetch source attachments without a new exact, policy-compliant finite approval.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. O1–O7 approved exit tests are not passes. The protected 27-post decision is unchanged.
+- **Next action:** compare the seven public-label differences using existing repository evidence only; do not edit canonical labels or authority data absent a dated, reversible, evidence-backed adjudication.
+
+The Library copy remains the older mirror; this session updates only the canonical repository manual. Incoming seniors must follow this Section 16 checkpoint and the current control centre.

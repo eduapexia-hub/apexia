@@ -1,4 +1,10 @@
-## New report — 16 December 2026 (Session 516)
+## New report — 16 December 2026 (Session 517)
+
+| [Session 517 — M5 R2 / R10 legacy parser-family row reconciliation](SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md) | Senior / `M5-R2-R10-FAMILY-DIFF-ROW-RECON-517` | Individually classifies all 19 historic parser/current-family differences using existing evidence: 4 verified HTML fallback profiles, 3 captured non-profiles, 1 robots-blocked and 11 P4-only unassessed. No canonical/app/production change; M5 not accepted; M6 closed. |
+
+---
+
+## Previous report — 16 December 2026 (Session 516)
 
 | [Session 516 — M5 R2 / R10 authority and reader-family structural reconciliation](SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md) | Senior / `M5-R2-R10-AUTHORITY-FAMILY-STRUCTURAL-JOIN-516` | Offline source meta-check joins 214 historical authorities, 268 current authority rows, 145 P4 hosts and 62 M5 assignments; preserves seven public-label and 19 legacy-family differences with row-level evidence status. No canonical/app/production change; R2/B2 OPEN; M5 not accepted; M6 closed. |
 
