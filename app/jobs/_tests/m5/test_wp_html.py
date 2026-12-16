@@ -2,7 +2,8 @@
 import hashlib, pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
-from wp_html import read_listing, discover_listing, build_stage1_cards
+from wp_html import read_listing, discover_listing, build_stage1_cards, origin_key_for_table
+from wp_profiles import get_verified_html_profile
 from contract import verify_stage1, build_stage2
 
 FIX = pathlib.Path(__file__).with_name("fixtures")
@@ -404,5 +405,81 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         self.assertEqual(result["state"], "ITEMS")
         self.assertEqual(result["items"][0]["attachments"], [])
         self.assertIn("off-origin", result["items"][0]["limitations"][0])
+
+
+    def test_all_verified_wordpress_profiles_preserve_each_items_source_fields_and_url(self):
+        cases = (
+            ("scertwb.org", self.scert_html, 8),
+            ("wbtidcl.com", self.wbtidcl_html, 4),
+            ("warehousingwb.com", self.wbswc_html, 26),
+            ("calcuttatramways.com", self.ctc_html, 1),
+        )
+
+        for host, html, expected_count in cases:
+            with self.subTest(host=host):
+                verified = get_verified_html_profile(host)
+                self.assertIsNotNone(verified)
+                self.assertEqual(verified["profile_state"], "VERIFIED")
+                listing_url = verified["evidence"]["listing_url"]
+                options = verified["reader_options"]
+
+                if "table_profile" in options:
+                    profile = options["table_profile"]
+                    result = discover_listing(
+                        listing_url, lambda url: (200, html), table_profile=profile
+                    )
+                else:
+                    profile = options["link_group_profile"]
+                    result = discover_listing(
+                        listing_url, lambda url: (200, html), link_group_profile=profile
+                    )
+
+                self.assertEqual(result["state"], "ITEMS")
+                self.assertTrue(result["pagination_complete"])
+                self.assertEqual(len(result["items"]), expected_count)
+
+                allowed_origins = {origin_key_for_table(listing_url)}
+                allowed_origins.update(
+                    origin_key_for_table(value)
+                    for value in profile.get("allowed_link_origins", [])
+                )
+
+                for item in result["items"]:
+                    self.assertTrue(item.get("source_url"), item)
+                    self.assertEqual(item.get("listing_url"), listing_url)
+                    self.assertIn(
+                        origin_key_for_table(item["source_url"]), allowed_origins
+                    )
+
+                    if "table_profile" in options:
+                        source = item["source_fields"]["wordpress_html_table"]
+                        raw_cells = source["raw_cell_values"]
+                        aliases = profile["header_aliases"]
+
+                        self.assertEqual(item["title"], raw_cells[aliases["title"][0]])
+                        if "description" in aliases:
+                            self.assertEqual(
+                                item["description"], raw_cells[aliases["description"][0]]
+                            )
+                        else:
+                            self.assertEqual(item["description"], "")
+
+                        if "published_date" in aliases:
+                            expected_date = raw_cells[aliases["published_date"][0]] or None
+                            self.assertEqual(source["published_date_display_raw"], expected_date)
+                            self.assertIsNone(item["start_raw"])
+                            self.assertIsNone(item["end_raw"])
+
+                        if "start_date" in aliases:
+                            expected_start = raw_cells[aliases["start_date"][0]] or None
+                            expected_end = raw_cells[aliases["end_date"][0]] or None
+                            self.assertEqual(item["start_raw"], expected_start)
+                            self.assertEqual(item["end_raw"], expected_end)
+                    else:
+                        source = item["source_fields"]["wordpress_html_link_group"]
+                        self.assertEqual(item["description"], source["container_text"])
+                        self.assertIn(item["title"], source["container_text"])
+                        self.assertIsNone(item["start_raw"])
+                        self.assertIsNone(item["end_raw"])
 
 if __name__ == "__main__": unittest.main(verbosity=2)
