@@ -1,3 +1,13 @@
+## Session540 — M5 O2 independent WordPress raw-source parity (17 December 2026)
+
+PR #35 test candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed integrated pull_request Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503), exact event head, **COMPLETED / SUCCESS 6/6**. The M5 Python readers/offline suite passed **308/308**. The regression covers 39 existing records across four pinned verified WordPress profiles (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1). A test-only independent `HTMLParser` extracts expected title/description/date text directly from pinned HTML rather than the production reader's `source_fields` sidecar. Source URL presence, listing URL, allowed origin and date-null rules are asserted. No production reader/profile/fixture/source/canonical assignment changed.
+
+This strengthens O2 evidence but is not an adjudicated holdout, external source validation or full-denominator closeout. **O2 remains PARTIAL / OPEN**. O1/O3 remain PARTIAL / OPEN; O4 is frozen P4 enumeration/structural-join scope only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. O7 automated exact-candidate CI PASS only; manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED. CF-M5-07 G0, F9.3-007/011, F9.3-010 production hard blocker, B2G-8.3 and B2-F G-11 dispositions are unchanged. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+Full report: [Session540](session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md).
+
+---
+
 ## Session539 — M5 O2 WordPress row-source regression (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session539 added one offline source-field/URL consistency regression to `test_wp_html.py` across 39 items in four pinned verified WordPress profiles (8 SCERTWB, 4 WBTIDCL, 26 Warehousing Corporation, 1 Calcutta Tramways). Exact test commit `dc56035406227201e4eef6f051dcff9f25e2267e`; Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) passed 6/6, including 307/307 M5 Python tests and the new regression. O2 remains PARTIAL / OPEN; no independent ground-truth or full-denominator claim. Full report: [Session539](session-reports/SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md).
