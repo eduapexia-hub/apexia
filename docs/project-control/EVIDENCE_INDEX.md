@@ -3406,3 +3406,10 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Historical generator `gen_authorities.py` blob: `6319ee01cbdcc5083c66a5f644957b1299aaa662`; historical `PUBLIC_LABEL` is derived from `status`. Current profile helper blob `e3a2cfc2a36b13b5be8720414c80522b72fedca7` renders `public_label` as “Corpus designation” and lifecycle `status` separately; current authority profile contract blob `5b5b8dafcfa4702031423c39ad9d6f82a13a5c05` prohibits treating a URL alone as proof of current domain ownership/activity.
 - Existing row evidence: WBBPE domain/portal audit Session129 blob `f44c880b9a751d2e9ae833cfa9cfc5ba459fe01e`; PSC primary-source recheck Session92 blob `a9f2be9ae996fb6dbfe9825a59e251bc8d585a8d`; WBSSC identity/cycle reconciliation Session402 blob `7d398ceb86abd92e6c38e22589b309b695885155`. These references are existing repository evidence; no source was newly fetched.
 - Seven field differences classified; six legacy and one merger-pending states remain represented. `wbbeprimary-org` remains an explicit unsupported-Official evidence hold. No canonical change or test/CI claim.
+
+
+## Session518 post-publication qualifications
+
+- PR #35 final branch and PR head: `6f636662338799d94d1237b532c7564976de045c`; PR #32 base unchanged.
+- PR #36 remains open/draft/unmerged and untouched; its recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is four documentation-only commits behind current PR #35 head. See Session518 report §7; do not rebase/retarget without explicit owner decision.
+- No explicit owner/architecture decision authorising the Session518 semantic field migration was found; classification is evidence-only and no canonical field change is approved.

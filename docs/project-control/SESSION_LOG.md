@@ -145,3 +145,10 @@
 - Classified all seven differences: historical `publicLabel` was generated from lifecycle status; the current schema separates `public_label` (corpus designation) from `status`. Six `legacy` and one `merger-pending` states are preserved. Row-by-row findings and source-quality limits are in the Session518 report.
 - `wbbeprimary-org` remains an evidence hold because existing Session129 evidence does not confirm the host as official. No canonical data, app, fixtures, tests, workflow, database or production changes; no tests/CI run.
 - M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next: continue remaining R2/B2/CF-M5-07 identity/alias/route issues; no canonical label change or new acquisition without a dated, reversible and approved basis.
+
+
+## Session518 post-publication stack/control qualification
+
+- Post-publication fetch-back verified PR #35 branch ref and PR metadata both at `6f636662338799d94d1237b532c7564976de045c`; it remains OPEN/DRAFT/UNMERGED on PR #32 exact base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- PR #36 remains OPEN/DRAFT/UNMERGED, head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; its base ref is PR #35 branch but the recorded base SHA remains `f5a6f6798116539b9b554a17dbf44d255c71cc95`, which compares as four commits behind current PR #35 head. The four intervening commits are documentation/project-control only. PR #36 was untouched; do not rebase or retarget without explicit owner decision.
+- Qualification: the Session518 public-label explanation is structural repository analysis; no explicit owner/architecture decision authorising semantic migration was located. No canonical change is approved.

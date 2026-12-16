@@ -1,6 +1,6 @@
-# M5 R10 — cross-package acceptance matrix, working revision 1.1
+# M5 R10 — cross-package acceptance matrix, working revision 1.2
 
-**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session517 classifies all 19 legacy parser/current family differences; Session518 classifies all seven historical/current public-label field differences as a status-to-designation model change. One wbbeprimary-org official-host evidence hold remains; no canonical label or family/identity decision is applied. The 53 joins remain traceability only; underlying criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 are owner-approved, not passed; M5 NOT ACCEPTED.
+**Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Session517 classifies all 19 legacy parser/current family differences; Session518 classifies all seven historical/current public-label field differences as a structural status-to-designation model difference. This is not an owner-approved semantic migration decision; one wbbeprimary-org official-host evidence hold remains; no canonical label or family/identity decision is applied. The 53 joins remain traceability only; underlying criteria remain PARTIAL/OPEN/FAIL/BLOCKED/DEFERRED; O1–O7 are owner-approved, not passed; M5 NOT ACCEPTED.
 **Session:** 518 — 16 December 2026 (Sessions485–487 evidence joins retained; Session501 candidate QA; Session502 owner criteria adoption; Sessions503–507 source/evidence work; Session516 authority/family structural meta-check; Session517 parser-family row reconciliation; Session518 public-label semantic reconciliation).  
 **Working branch:** `senior/m5-r10-current-head-reconciliation-2026-12-15` (docs-only child of PR #32; PR #35 OPEN / DRAFT / UNMERGED).  
 **Live stack at Session518 start:** PR #35 base is PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 and #35 OPEN / DRAFT / UNMERGED. Starting branch/PR #35 HEAD `167206b16831c0dcad6f694c9f0a8beb6d7777db`.  
@@ -303,3 +303,10 @@ Session518 compared the historical 214-row catalogue, the current 268-row author
 | `hmcgov-in` | Corpus identifies it as an older/alternate Howrah site and `myhmc.in` as current; no first-party retirement date/active status confirmed in this review. |
 
 No canonical `public_label`, `status`, authority, host, role, relation or alias was changed. No fresh source retrieval, test, build or CI was performed. R2/B2/CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See [Session518 report](session-reports/SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md).
+
+
+### Session518 qualification — owner decision and PR stack
+
+The seven-row explanation is based on the historical generator and current profile/schema semantics. No separate owner/architecture decision authorising the semantic migration was located in the reviewed records; no canonical label/status change is approved.
+
+PR #36 remains OPEN / DRAFT / UNMERGED and was not changed. It targets the PR #35 branch name but reports base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`, while current PR #35 head is `6f636662338799d94d1237b532c7564976de045c`. The intervening compare is four commits ahead / zero behind, all documentation/project-control. Do not rebase or retarget PR #36 without explicit owner approval.

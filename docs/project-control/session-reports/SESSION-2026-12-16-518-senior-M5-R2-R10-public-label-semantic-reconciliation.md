@@ -26,7 +26,7 @@ The recovered historical generator `apexia_kit/tools/gen_authorities.py` express
 
 The current profile contract and renderer separate these dimensions. The current profile displays `public_label` as **“Corpus designation”**, qualified with “as recorded in the source data”; it separately displays record status and warns that legacy records are retained for historical reference, not as current recruitment destinations. The profile contract also prohibits treating a recorded URL alone as proof of current domain ownership, availability or recruitment activity.
 
-**Reconciliation:** the historical/current values reflect a field-model change from a status-derived public label to a separate corpus designation plus lifecycle status. The seven differences do not, by themselves, establish seven changed authority identities, hosts or roles. All six `legacy` statuses and the single `merger-pending` status remain preserved in the current catalogue. This does not validate every `Official` designation; the row evidence below still applies.
+**Reconciliation:** the repository evidence shows a field-model difference between the historical generator (status-derived public label) and the current schema/profile (separate corpus designation plus lifecycle status). This is a structural explanation of the seven values, not proof that an owner-approved semantic migration decision was made. No explicit owner/architecture decision authorising the semantic migration was located in the reviewed control records. Therefore this report classifies the differences only; it does not approve changing either field or any canonical record. All six `legacy` statuses and the single `merger-pending` status remain preserved in the current catalogue. This does not validate every `Official` designation; the row evidence below still applies.
 
 ## 3. Seven-row disposition
 
@@ -61,3 +61,12 @@ The starting comparison from that tested candidate to Session518 start was 44 co
 - **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** No sub-milestone or package is sealed by this report.
 
 **Relay:** read this report after the Session517 report. The final commit SHA is the post-publication PR #35 branch head recorded by the live GitHub ref; the report and control-sync changes are documentation-only.
+
+
+## 7. Post-publication PR-stack recheck
+
+After the Session518 commit, PR #35 and its branch ref agree at `6f636662338799d94d1237b532c7564976de045c`, OPEN / DRAFT / UNMERGED, still based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`. Its base ref is the PR #35 branch, but its reported base SHA is still `f5a6f6798116539b9b554a17dbf44d255c71cc95`, while PR #35's branch head is `6f636662338799d94d1237b532c7564976de045c`. The compare from the recorded PR #36 base SHA to current PR #35 head is 4 commits ahead / 0 behind; all changed paths are documentation/project-control, including Sessions516–518. PR #36 was not modified. **Do not rebase, retarget or rewrite PR #36 without an explicit owner decision.** Re-fetch both PRs and branch refs before any later stack operation.
+
+The historical/current field-model explanation above is a source/code observation only. No separate owner-approved semantic-migration decision was identified in the reviewed decision/control records; no canonical change is authorised by this report.
