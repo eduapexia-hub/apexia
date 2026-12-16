@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 540)
+
+- [Session 540 — M5 O2 independent WordPress raw-source parity](SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md) — adds a test-only independent HTML extraction comparison for 39 already-pinned WordPress records; exact candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed integrated Actions 49914247503, 6/6 (M5 Python 308/308). O2 remains PARTIAL / OPEN; no live acquisition or full-denominator claim.
+
+---
+
 ## New report — 17 December 2026 (Session 539)
 
 - [Session 539 — M5 O2 WordPress row-source provenance regression](SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md) — added an offline row-complete source URL/field-consistency regression over 39 items across four pinned WordPress profiles. Exact M5 Python job passed 307/307 at `dc56035406227201e4eef6f051dcff9f25e2267e`; integrated Actions 49911766397 passed 6/6. O2 remains PARTIAL / OPEN; no independent ground-truth or full-denominator claim.
