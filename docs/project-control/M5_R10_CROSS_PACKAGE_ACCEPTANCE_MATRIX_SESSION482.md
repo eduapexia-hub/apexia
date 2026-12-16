@@ -310,3 +310,8 @@ No canonical `public_label`, `status`, authority, host, role, relation or alias 
 The seven-row explanation is based on the historical generator and current profile/schema semantics. No separate owner/architecture decision authorising the semantic migration was located in the reviewed records; no canonical label/status change is approved.
 
 PR #36 remains OPEN / DRAFT / UNMERGED and was not changed. It targets the PR #35 branch name but reports base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`, while current PR #35 head is `6f636662338799d94d1237b532c7564976de045c`. The intervening compare is four commits ahead / zero behind, all documentation/project-control. Do not rebase or retarget PR #36 without explicit owner approval.
+
+
+### Final Session518 stack fetch-back
+
+Final PR #35 head is `b7ea91f8706f30dd20c1291d45d51094879659a0`. PR #36 still reports base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` (unchanged); it is five commits behind final PR #35 head / zero ahead, all intervening changes documentation/project-control. PR #36 remains untouched; no rebase/retarget is authorised here.

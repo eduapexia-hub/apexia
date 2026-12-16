@@ -67,6 +67,13 @@ The starting comparison from that tested candidate to Session518 start was 44 co
 
 After the Session518 commit, PR #35 and its branch ref agree at `6f636662338799d94d1237b532c7564976de045c`, OPEN / DRAFT / UNMERGED, still based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`.
 
-PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`. Its base ref is the PR #35 branch, but its reported base SHA is still `f5a6f6798116539b9b554a17dbf44d255c71cc95`, while PR #35's branch head is `6f636662338799d94d1237b532c7564976de045c`. The compare from the recorded PR #36 base SHA to current PR #35 head is 4 commits ahead / 0 behind; all changed paths are documentation/project-control, including Sessions516–518. PR #36 was not modified. **Do not rebase, retarget or rewrite PR #36 without an explicit owner decision.** Re-fetch both PRs and branch refs before any later stack operation.
+PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`. Its base ref is the PR #35 branch, but its reported base SHA is still `f5a6f6798116539b9b554a17dbf44d255c71cc95`, while PR #35's branch head is `6f636662338799d94d1237b532c7564976de045c`. The initial post-publication comparison from the recorded PR #36 base SHA to PR #35 head `6f636662338799d94d1237b532c7564976de045c` was 4 commits ahead / 0 behind, all documentation/project-control. A subsequent control-sync commit moved PR #35 to final HEAD `b7ea91f8706f30dd20c1291d45d51094879659a0`; the final comparison is now 5 commits ahead / 0 behind, with all changed paths still documentation/project-control. PR #36 was not modified. **Do not rebase, retarget or rewrite PR #36 without an explicit owner decision.** Re-fetch both PRs and branch refs before any later stack operation.
 
 The historical/current field-model explanation above is a source/code observation only. No separate owner-approved semantic-migration decision was identified in the reviewed decision/control records; no canonical change is authorised by this report.
+
+
+## 8. Final relay head after control-record alignment
+
+The final Session518 documentation-control alignment commit is `b7ea91f8706f30dd20c1291d45d51094879659a0` (parent `6f636662338799d94d1237b532c7564976de045c`). PR #35's branch ref and PR metadata agree at this SHA. PR #35 remains OPEN / DRAFT / UNMERGED on the unchanged PR #32 base.
+
+At this final head, PR #36's unchanged recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is five commits behind PR #35; the compare reports 5 ahead / 0 behind and documentation/project-control paths only. This is a stack snapshot discrepancy, not an instruction to alter PR #36.

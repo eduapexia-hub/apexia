@@ -150,5 +150,11 @@
 ## Session518 post-publication stack/control qualification
 
 - Post-publication fetch-back verified PR #35 branch ref and PR metadata both at `6f636662338799d94d1237b532c7564976de045c`; it remains OPEN/DRAFT/UNMERGED on PR #32 exact base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
-- PR #36 remains OPEN/DRAFT/UNMERGED, head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; its base ref is PR #35 branch but the recorded base SHA remains `f5a6f6798116539b9b554a17dbf44d255c71cc95`, which compares as four commits behind current PR #35 head. The four intervening commits are documentation/project-control only. PR #36 was untouched; do not rebase or retarget without explicit owner decision.
+- PR #36 remains OPEN/DRAFT/UNMERGED, head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; its base ref is PR #35 branch but the recorded base SHA remains `f5a6f6798116539b9b554a17dbf44d255c71cc95`. It compared four commits behind the intermediate PR #35 head `6f636662338799d94d1237b532c7564976de045c`; after one further documentation-only control-sync commit, the final PR #35 head is `b7ea91f8706f30dd20c1291d45d51094879659a0`, and the final compare is five commits ahead / zero behind. All intervening paths are documentation/project-control. PR #36 was untouched; do not rebase or retarget without explicit owner decision.
 - Qualification: the Session518 public-label explanation is structural repository analysis; no explicit owner/architecture decision authorising semantic migration was located. No canonical change is approved.
+
+
+## Session518 final head confirmation
+
+- Final PR #35 branch / metadata head: `b7ea91f8706f30dd20c1291d45d51094879659a0`; branch ref and PR metadata agree, base still PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- PR #36's base SHA remains `f5a6f6798116539b9b554a17dbf44d255c71cc95`; compared with final PR #35 head it is 5 commits behind / 0 ahead, with docs/project-control paths only. PR #36 remains untouched. Do not rebase or retarget it absent explicit owner approval.
