@@ -1,3 +1,8 @@
+## Current project checkpoint — Senior Session536 (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting code head `055de73c...`; latest code candidate `58be50394edee97f4cd64fbe961bd3b6c70603d8`. Session536 replaced the PG17 and B2G-7.3 Docker Hub dependencies with runner-native isolated contracts. The B2G-7.3 job passed on intermediate code candidate `09d16d5...`; PostgreSQL setup stopped at an interactive PGDG confirmation prompt, so its SQL contract did not run. Prompt handling was corrected at `58be503...`, but no pull_request run for that exact head had been returned at final check. **O7 remains infrastructure-incomplete and exact-head verification pending. O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 remains frozen-snapshot-only PASS; O6 remains OPEN/NOT IMPLEMENTED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session536 report](session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md).
+
+---
 ## Current project checkpoint — Senior Session534 (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Current PR-head at Session534 bootstrap: `ae35134b490a7e2e80350632edbebac55e4855c9`. GitHub Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) is COMPLETED / SUCCESS at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; all six integrated jobs passed. The PR merge ref checked out by the jobs was `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.

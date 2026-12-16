@@ -1,3 +1,18 @@
+## Session536 — O7 runner-native CI remediation status (17 December 2026)
+
+| Gate | Current truth |
+|---|---|
+| O1 / CF-M5-11 | PARTIAL / OPEN |
+| O2 | PARTIAL / OPEN; WBCSC and WBMSC partial captures only |
+| O3 / CF-M5-12 | PARTIAL / accuracy evidence OPEN |
+| O4 | PASS only for frozen 145-host P4 state enumeration and 62/62 join |
+| O5 / CF-M5-15 | PARTIAL / BLOCKED; production persistence/schema gate unresolved |
+| O6 / WP-M5.7 | OPEN / NOT IMPLEMENTED; Session535 candidate inventory is not approved browser-only or archive-reader scope |
+| O7 | PARTIAL / infrastructure-incomplete; B2G isolation passed on intermediate 09d16d5 candidate; PostgreSQL PGDG prompt correction at 58be503 awaits exact-head CI |
+
+Run 49903503423 on candidate 09d16d5 passed B2G-7.3, Data API, mail lifecycle and M5 Python; PostgreSQL failed during PGDG repo setup before SQL tests; web regression was cancelled after branch advance. No exact-head workflow run for 58be503 was returned at final check. No gate or M5 acceptance is inferred. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
 ## Session534 — current PR-head CI and read-only API configuration evidence (17 December 2026)
 - Current PR #35 head `ae35134b490a7e2e80350632edbebac55e4855c9`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR remains OPEN / DRAFT / UNMERGED.
 - Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) completed SUCCESS, 6/6 integrated jobs. PR event head is `ae35134b490a7e2e80350632edbebac55e4855c9`; job checkout used merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.

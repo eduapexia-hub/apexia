@@ -353,3 +353,13 @@ O4 remains PASS for frozen P4 state enumeration and 62-host structural join only
 - ECR Public registry alternative assessed and not applied: anonymous shared-IP transfer limits can themselves cause 429 failures on hosted runners; no owner-controlled authenticated path exists. No workflow change, credential, paid service or retry.
 - O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 pass remains snapshot-only; O7 4/6 infra-incomplete. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md`. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session536 — M5 runner-native CI remediation and exact-head status (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `055de73c307dc995b3c84be3051187f40c3ed690`; current code candidate `58be50394edee97f4cd64fbe961bd3b6c70603d8`.
+- Actions [49902146466](https://github.com/eduapexia-hub/apexia/actions/runs/49902146466) on starting head 055de73 completed 4/6; Docker Hub 429 blocked the PG17 and B2G-7.3 suites before tests.
+- Runner-native CI change `09d16d5b9c6330540d0d13ae585848da6afacfed` moved PostgreSQL17 to disposable runner-local PGDG installation and B2G-7.3 to exact host Node22.23.5 inside a network namespace/read-only checkout. Run [49903503423](https://github.com/eduapexia-hub/apexia/actions/runs/49903503423) on that candidate: B2G-7.3, Data API, mail lifecycle and M5 Python PASS; PG setup stopped at the PGDG helper's Enter confirmation, so SQL contract NOT RUN; web regression CANCELLED when PR head advanced.
+- Prompt handling was corrected at HEAD `58be50394edee97f4cd64fbe961bd3b6c70603d8` using `echo | sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh`. No `pull_request` Actions run for this exact head was returned at final check. The correction remains UNVERIFIED; O7 is not a pass.
+- No production/credential/database/canonical data/deployment/billing/paid-resource change; no manual workflow dispatch; no PR lifecycle change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+Report: `session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md`.

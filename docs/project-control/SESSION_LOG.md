@@ -405,3 +405,10 @@ Actions 49897895349 attempt 2 completed FAILURE. PostgreSQL 17 and B2G-7.3 jobs 
 - Prepared evidence-only WP-M5.7/O6 host-scope packet. Keep 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 62 LIST-PARSEABLE P4 populations distinct. Historical SHG is server-fetchable and not browser-only; WBLLROA is a document archive, not a recruitment feed. No reader implemented; explicit owner scope decision still required.
 - No production, database, canonical, source acquisition, code, test, fixture, workflow, credential, deployment, billing or PR lifecycle changes. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: [Session535](session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md).
+
+## Session536 — 17 December 2026
+
+- Starting PR #35 HEAD `055de73c307dc995b3c84be3051187f40c3ed690`; current code candidate `58be50394edee97f4cd64fbe961bd3b6c70603d8`. PR remains OPEN / DRAFT / UNMERGED on original PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Added runner-native PostgreSQL17 and B2G-7.3 isolation changes. B2G job passed on intermediate candidate `09d16d5...`; PG helper stopped at its interactive Enter prompt. A non-interactive correction is committed at `58be503...`, but no workflow run on that exact head had been returned. O7 remains open / infrastructure-incomplete; no 6/6 claim.
+- No source acquisition, M5 reader/parser/test/fixture/canonical change, production/database/credential/deployment/paid-resource action or PR lifecycle change.
+- Full report: [Session536](session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md).

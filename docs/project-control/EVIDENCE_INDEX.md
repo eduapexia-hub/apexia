@@ -1,3 +1,10 @@
+## Session536 — runner-native CI implementation and validation evidence (17 December 2026)
+
+- Source/workflow commit [09d16d5](https://github.com/eduapexia-hub/apexia/commit/09d16d5b9c6330540d0d13ae585848da6afacfed) modifies only `.github/workflows/b2g93-mail-lifecycle.yml` and `scripts/security/b2g93-postgres-migration-contract.sh`; current prompt-correction commit [58be503](https://github.com/eduapexia-hub/apexia/commit/58be50394edee97f4cd64fbe961bd3b6c70603d8) changes the PGDG helper invocation.
+- Actions [49903503423](https://github.com/eduapexia-hub/apexia/actions/runs/49903503423) on candidate 09d16d5: B2G-7.3, Data API, mail lifecycle and M5 Python passed; PG setup failed at interactive Enter prompt, SQL contract skipped; web regression cancelled after branch moved.
+- No Actions run was returned for exact candidate 58be503 at final check. Prompt correction is not verified; O7 remains open.
+- Earlier exact-head 055de73 run [49902146466](https://github.com/eduapexia-hub/apexia/actions/runs/49902146466) failed 4/6 due Docker Hub rate limiting before the two container-dependent suites.
+- No production/database/credential change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 ## Session534 — current PR-head evidence
 - PR #35 event head: `ae35134b490a7e2e80350632edbebac55e4855c9`; base PR #32: `0dcd939d3db6d1c286cfcd75b111690963c330db`; merge ref checked by workflow jobs: `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
 - Integrated Actions run [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) — COMPLETED / SUCCESS, six of six jobs.
