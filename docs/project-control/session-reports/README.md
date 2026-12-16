@@ -2460,3 +2460,10 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md](SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md) | Sole Senior — B2G-8.3 resource-specific provenance/freshness/schema policy | Added deterministic per-path review-only mapping for core datasets, search indexes, Life catalogue, static assets, route HTML, controls and unknown resources; notices/vacancies remain network-only. Ten local tests pass; exact integrated CI pending at initial publication; zero cache admissions. |
+
+
+## New report — 16 December 2026 (Session 512)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md](SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md) | Sole Senior — B2G-8.3 producer and generation-lineage matrix | Mapped JSON/CSV, feeds, search and Life catalogue producers; added read-only CI byte-parity check (5/5). No common generation ID exists; recorded unresolved RL1/R9 owner decision for 27 untraced public posts. Run #377 6/6; zero cache admission. |

@@ -3313,3 +3313,13 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 - Technical contract: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
 - Exact report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md.
 - Local Node fixture tests: 10/10 PASS. Integrated exact-head Actions result pending at initial publication. Policy review is unsigned/non-authenticating, not a service-worker allowlist, and reports zero admitted resources.
+
+
+## Session 512 — producer-lineage and CSV evidence
+
+- Technical matrix: docs/b2g/B2G-8.3_RESOURCE_PRODUCER_LINEAGE_SESSION512_2026-12-16.md.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md.
+- [Integrated GitHub Actions run #377](https://github.com/eduapexia-hub/apexia/actions/runs/49768098124), exact tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb, SUCCESS 6/6 jobs.
+- M5 Python: 294/294; B2G-8.3 worker+policy: 27/27; static CSV parity: 5/5 byte-identical.
+- Inventory digest 2cb7da8b0f93be770a3ef849d16dc6d3063eb4ec478276eb122b1e2c29ef7a89; policy digest 1074f5ab9b2806093f0c91aeddc170a9064a8a1efdfb5ebb5e552dd9285cfe2a. 795 entries, zero admitted.
+- Owner decision blocker: 27 untraced posts remain publicly exposed by later R9 agent decision conflicting with historical RL1; no data altered.

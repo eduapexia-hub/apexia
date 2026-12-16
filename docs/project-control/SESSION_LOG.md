@@ -294,3 +294,14 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - Local focused tests 10/10 PASS. Exact integrated CI for candidate f9ebda4d84abb92f92a24d044a008c877d3b2119 is pending at initial publication; no CI success claim yet.
 - No service-worker/runtime/public data/database/Auth/RLS/secret/signing-key/Cache Storage/deployment change. All resources remain non-admitted; trust root, producer/schema/freshness validation, HTTP/device budgets, atomic recovery/rollback/quota and browser/Android validation remain open.
 - Report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md. Technical note: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
+
+
+## Senior Session 512 — B2G-8.3 producer lineage and CSV parity (16 December 2026)
+
+- Work ID B2G83-PRODUCER-LINEAGE-512; PR #37 CI-tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb; base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added read-only package command check:jobs-static-csv and integrated workflow step. Run #377 passed 5/5 byte-identical projections: authorities, exams, posts, notices and registers CSV. No write or data regeneration used.
+- Mapped source snapshots and producers: JSON → five CSV projections; relations+authorities → vacancies/RSS; authorities/exams/posts/registers/relations+M2 aliases → current search outputs; Jobs exams/authorities + M3 rules/coverage/windows/patterns + F1 syllabus → Life catalogue.
+- Recorded exact source blob SHAs, current row shapes, producer paths, 658 legacy versus 662 active search output discrepancy, and absence of shared generation ID in docs/b2g/B2G-8.3_RESOURCE_PRODUCER_LINEAGE_SESSION512_2026-12-16.md.
+- Governance blocker: historical F1/RL1 says 27 UNTRACED posts internal-only; later R9 restored 348 by AGENT DECISION and its cited AD-FX17-2 record is absent. Current relations metadata confirms all 348 are public. No data change made; owner disposition required before offline review of those records or composites.
+- Run #377 6/6 jobs; M5 Python 294/294; B2G-8.3 worker+policy 27/27; CSV parity 5/5. Inventory 795, zero admitted. No trust-root, HTTP/device, Android/deployment proof.
+- Next: deterministic unsigned/read-only lineage manifest; keep zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
