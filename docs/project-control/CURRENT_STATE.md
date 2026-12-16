@@ -1,3 +1,17 @@
+## Current project checkpoint — Senior Session534 (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Current PR-head at Session534 bootstrap: `ae35134b490a7e2e80350632edbebac55e4855c9`. GitHub Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) is COMPLETED / SUCCESS at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; all six integrated jobs passed. The PR merge ref checked out by the jobs was `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
+
+The compare from tested candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` to current PR head is 22 commits ahead / 0 behind / 16 changed paths, all project-control/continuity documentation; no application, reader, test, fixture, source-capture, workflow or runtime paths changed. The full PR diff against its base remains 49 files, including earlier code/test paths.
+
+The read-only anonymous Data API job had both public Supabase Actions variables present (values masked), observed nine routes/projections HTTP 200 without retrieving relation rows, and a negative-control route HTTP 401. This confirms reachability, not a security pass. `M5-SUPABASE-CONFIG-483` is PARTIAL rather than wholly blocked: GitHub Actions configuration works; Cloudflare Pages and Supabase Edge Function secret configuration remain unverified. F9.3-007/011 stay OPEN; F9.3-010 stays the production DDL/ACL/RPC/migration HARD BLOCKER.
+
+O4 remains PASS for frozen P4 state enumeration and 62-host structural join only. O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; O7 current PR-head integrated CI PASS, final M5 closeout open. CF-M5-07 G0 and other blockers remain open; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. R10 53/53 joins remain traceability only.
+
+**M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session534 report](session-reports/SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md).
+
+---
+
 ## Session533 — exact-candidate CI and O4 frozen-readiness verification (17 December 2026)
 
 - PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting head `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #35 remains OPEN / DRAFT / UNMERGED.

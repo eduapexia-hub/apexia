@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.14 · **Issued:** 17 December 2026  
+**Version:** 3.15 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -663,3 +663,16 @@ The Library copy remains a mirror. Synchronize it to canonical v3.5 after the re
 - Session533 updates are project-control/documentation-only; no new CI dispatch, application/test/fixture/workflow changes, production/database/canonical/secret/deployment/billing/paid-resource actions or PR lifecycle changes. Final pre-closeout fetch-back checked PR #35 head `5ceddf1a4330dec519185a45a775cf52b1025591`: 19 commits ahead / 0 behind from tested SHA `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`, all 16 changed paths were documentation/control (no code/test/fixture/workflow path). The closing report/manual appends are also documentation-only; always re-fetch live PR #35 head before the next write.
 - **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
 
+
+
+## Session534 continuation checkpoint — 17 December 2026
+
+Canonical manual v3.15. Repository root is authoritative; the Library mirror is version 3.0 and stale.
+
+- Live PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session534 starting PR head: `ae35134b490a7e2e80350632edbebac55e4855c9`.
+- Integrated Actions 49890196999 SUCCESS 6/6 at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; workflow jobs checked out merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`. Compare from tested source/test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` is 22 commits ahead / 0 behind / 16 changed paths, all control/documentation; no app/reader/test/fixture/workflow/runtime changes.
+- Read-only anonymous Data API job had masked `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` values present. Nine no-row routes/projections HTTP 200; negative control HTTP 401. Reachability only, not security acceptance.
+- `M5-SUPABASE-CONFIG-483` is PARTIAL: GitHub Actions public variables verified; Cloudflare Pages and Supabase Edge Function settings unverified. F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER.
+- O4 PASS remains limited to frozen P4 state enumeration/62-host structural join. O1/O2/O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; O7 current PR-head automation pass.
+- CF-M5-07 G0 remains OPEN; no formal 13+2 identities may be invented. Session528's WBMSC offline parser/test proposal is already complete; do not repeat it. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Continue ordered R10 residual reconciliation; do not request M5 acceptance until every mandatory gate has evidence and explicit owner acceptance. Do not start M6.

@@ -330,3 +330,15 @@ O4's owner-approved requirement is host-state enumeration for 62 parseable and 8
 **O4: PASS — frozen P4 readiness-snapshot state enumeration only.** This does not assert snapshot freshness, live host state, recruitment-feed relevance, operational reader correctness, pagination, family/authority identity or resolution of the 50 NOT_ASSESSED source dispositions. CF-M5-07, CF-M5-11, CF-M5-12, CF-M5-15 and the remaining M5 acceptance gates retain their prior statuses.
 
 The 53/53 first-pass R10 joins remain traceability only. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
+## Session534 addendum — current PR-head CI and anonymous API configuration (17 December 2026)
+
+- Exact PR #35 event head `ae35134b490a7e2e80350632edbebac55e4855c9`, base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`; workflow [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) SUCCESS 6/6, jobs checked out merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
+- The descendant from previously tested candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` is 22 commits ahead / 0 behind / 16 paths; all 16 are documentation/control files. No reader/test/fixture/workflow/runtime source changed.
+- R9/O7: current PR-head integrated automation PASS only. Manual/device/accessibility/privacy/deployed checks and final owner M5 acceptance remain open.
+- Data API probe: nine no-row anonymous routes/projections HTTP 200; negative control HTTP 401. Configuration variables present in Actions (masked). Reachability, not security acceptance.
+- O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O4 frozen-snapshot PASS only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; O7 current-head automated pass. `M5-SUPABASE-CONFIG-483` PARTIAL; F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER.
+- CF-M5-07 G0 OPEN; CF-M5-11/O1, CF-M5-12/O3, CF-M5-15/O5, WP-M5.7/O6 and B2G-8.3 retain their open/partial/blocked states; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- 53/53 first-pass joins remain traceability only. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**

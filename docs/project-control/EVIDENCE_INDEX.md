@@ -1,3 +1,12 @@
+## Session534 — current PR-head evidence
+- PR #35 event head: `ae35134b490a7e2e80350632edbebac55e4855c9`; base PR #32: `0dcd939d3db6d1c286cfcd75b111690963c330db`; merge ref checked by workflow jobs: `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
+- Integrated Actions run [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) — COMPLETED / SUCCESS, six of six jobs.
+- Data API log job ID `153749004633`: masked `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` environment entries present; nine anonymous routes/projections HTTP 200 with no relation rows; negative control HTTP 401. Reachability only.
+- Compare `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` → `ae35134b490a7e2e80350632edbebac55e4855c9`: 22 ahead / 0 behind / 16 control/documentation-only paths. Reuse Session533 O4 pinned artifacts `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` and `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7`; do not infer freshness or reader correctness.
+- `M5-SUPABASE-CONFIG-483` PARTIAL only. F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report: `docs/project-control/session-reports/SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md`.
+
+---
+
 ## Session533 — exact CI and O4 frozen readiness-state evidence (17 December 2026)
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.

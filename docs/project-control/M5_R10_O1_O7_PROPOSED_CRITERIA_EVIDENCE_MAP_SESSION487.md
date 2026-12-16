@@ -104,3 +104,11 @@ The existing WBCSC and WBMSC source-capture readers are now covered by stronger 
 - **O4 PASS — FROZEN P4 READINESS SNAPSHOT ONLY:** exact P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` has 145 unique hosts with 145 explicit states: 62 LIST-PARSEABLE plus 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. Exact assignment blob `2aaeb9702e14429ed59f6ecdbd9350867e99b9f7` has 62 unique hosts matching the 62 parseable P4 hosts, zero unmatched. The pass concerns the frozen snapshot's explicit-state coverage only, not freshness, reader functionality, source eligibility, identity or the 50 NOT_ASSESSED dispositions.
 - **O7 AUTOMATED CURRENT-CANDIDATE PASS; FINAL M5 CLOSEOUT OPEN:** Actions 49887746048 completed SUCCESS with six of six jobs, including web regression, read-only anonymous Data API, mail lifecycle, disposable PostgreSQL 17, M5 Python readers/offline contracts and B2G-7.3 isolated adapter tests. This is exact source/test/workflow candidate evidence, not production certification or owner acceptance.
 - O1 remains PARTIAL; O3 remains PARTIAL / accuracy OPEN; O5 remains PARTIAL / production persistence blocked; O6 remains OPEN / NOT IMPLEMENTED. M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session534 addendum — current PR-head O7 and API configuration evidence (17 December 2026)
+
+O7 now has exact current PR-head integrated workflow evidence: run 49890196999, PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`, merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`, six of six jobs SUCCESS. This is automated CI only; manual/device/accessibility/deployed/privacy checks and M5 acceptance remain open.
+
+O4 continues to PASS only for the unchanged frozen P4 state snapshot and 62-host structural join. O1 PARTIAL; O2 PARTIAL; O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. The read-only anonymous probe reached nine no-row routes/projections with HTTP 200; negative control HTTP 401. This is not an F9.3-007/011 security pass. F9.3-010 remains a production-change HARD BLOCKER. See Session534 report.

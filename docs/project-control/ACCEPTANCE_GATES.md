@@ -1,3 +1,13 @@
+## Session534 — current PR-head CI and read-only API configuration evidence (17 December 2026)
+- Current PR #35 head `ae35134b490a7e2e80350632edbebac55e4855c9`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR remains OPEN / DRAFT / UNMERGED.
+- Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) completed SUCCESS, 6/6 integrated jobs. PR event head is `ae35134b490a7e2e80350632edbebac55e4855c9`; job checkout used merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
+- Data API job confirms both GitHub Actions public Supabase variables are available (values masked). Nine no-row anonymous routes/projections returned HTTP 200; the negative-control route returned HTTP 401. **Reachability only; not a security pass.**
+- `M5-SUPABASE-CONFIG-483` is PARTIAL: Actions variables verified; Cloudflare Pages and Supabase Edge Function configuration not verified. F9.3-007/011 remain OPEN; F9.3-010 remains the production-change HARD BLOCKER.
+- O7 current PR-head integrated automated CI is PASS; O1/O2/O3/O5/O6 retain their prior PARTIAL/OPEN/BLOCKED states. O4 PASS remains limited to the frozen P4 readiness snapshot. No other blocker is cleared.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report.
+
+---
+
 ## Session533 — exact-candidate CI and O4 frozen-readiness verification (17 December 2026)
 
 - PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting head `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #35 remains OPEN / DRAFT / UNMERGED.
@@ -49,4 +59,3 @@
 - R10's 53/53 joins remain traceability only. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 
 ---
-

@@ -1,3 +1,12 @@
+## Session534 — current-head CI and configuration reclassification (17 December 2026)
+- Actions 49890196999 passes all 6/6 integrated jobs on PR #35 event head `ae35134b490a7e2e80350632edbebac55e4855c9` (merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`); O7 automation evidence is current-head evidence.
+- The anonymous Data API job log shows both public Actions variables present, nine no-row route/projection responses HTTP 200 and the negative-control route HTTP 401. This is reachability only, not a security pass.
+- Update `M5-SUPABASE-CONFIG-483`: PARTIAL, not wholly blocked; Actions public configuration works. Cloudflare Pages configuration and Supabase Edge Function secrets are not verified. F9.3-007/011 remain OPEN; F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER.
+- No other blocker is cleared. CF-M5-07/G0, CF-M5-11/O1, CF-M5-12/O3, CF-M5-15/O5, O6/WP-M5.7 and B2G-8.3 remain open/partial/blocked; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report.
+
+---
+
 ## Session533 — exact CI and O4 state enumeration update (17 December 2026)
 
 - Session532 exact test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions 49887746048, six of six jobs. O2 remains PARTIAL / OPEN because only two captured sources have the additional assertions and both are partial / zero Stage 1.

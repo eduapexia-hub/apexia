@@ -1,3 +1,12 @@
+## Session534 — M5 live-head CI and R10 continuation (17 December 2026)
+
+PR #35's current event head `ae35134b490a7e2e80350632edbebac55e4855c9` passed integrated Actions [49890196999](https://github.com/eduapexia-hub/apexia/actions/runs/49890196999) SUCCESS 6/6; jobs used merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`. The 22-commit / 16-path descendant from tested candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` is control/documentation-only, so application/test/workflow evidence remains reusable. The anonymous Data API job confirms GitHub Actions public Supabase variables are present and the no-row probe reaches nine routes (HTTP 200) while its negative control is denied (HTTP 401); this is not a security pass.
+
+O7 current PR-head automation passes. O4's narrow frozen-state pass is unchanged. O1/O2/O3/O5/O6 remain PARTIAL/OPEN/BLOCKED. `M5-SUPABASE-CONFIG-483` is PARTIAL (Actions configured; Cloudflare/Edge Function not verified). CF-M5-07/G0, F9.3-007/011, F9.3-010, B2G-8.3 and deferred G-11 retain their prior states. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report.
+
+
+---
+
 ## Session533 — M5 exact-candidate CI / O4 frozen-readiness state verification (17 December 2026)
 
 The Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048), SUCCESS 6/6 jobs, including the complete M5 Python reader/offline-contract job. This replaces the CI-pending wording in the original Session532 checkpoint. O2 stays PARTIAL / OPEN because only WBCSC (15 partial first-page rows) and WBMSC (68 partial rows) are covered; neither capture proves pagination terminality or closes the 62-host/notice-field denominator.

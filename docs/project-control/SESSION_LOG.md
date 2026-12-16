@@ -1,3 +1,17 @@
+## Senior Session534 — live PR-head CI and configuration reconciliation (17 December 2026)
+
+- Work ID: `M5-R10-CURRENT-HEAD-CI-AND-API-PROBE-534`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35.
+- Starting PR head `ae35134b490a7e2e80350632edbebac55e4855c9`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR OPEN / DRAFT / UNMERGED.
+- Actions 49890196999 SUCCESS 6/6 at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; jobs checked out PR merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`.
+- Compare from tested source/test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` to the head: 22 commits ahead / 0 behind / 16 documentation/control-only paths.
+- Read-only Data API job had masked GitHub Actions public Supabase variables present. Nine no-row anonymous routes/projections HTTP 200; negative control HTTP 401. Reachability only, not security acceptance.
+- M5-SUPABASE-CONFIG-483 reclassified PARTIAL (Actions variables verified; Cloudflare/Edge Function not verified); F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER.
+- O4 frozen P4 snapshot PASS only. O1/O2/O3/O5 partial/open/blocked; O6 open; O7 current-head automation pass. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No code/test/fixture/workflow/production/credential/deployment/billing/PR lifecycle change. No new Actions dispatch.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md`.
+
+---
+
 ## Senior Session533 — exact-candidate CI verification and O4 frozen-readiness reconciliation (17 December 2026)
 
 - Work ID: `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533`; starting PR #35 head `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
