@@ -58,3 +58,12 @@ No reader/application source, source fixture, capture manifest, workflow, depend
 **Next:** verify the exact integrated Actions result for the new test commit; tie the result to the precise SHA and update this handoff. Do not promote O2 to PASS.
 
 **Publication:** documentation/control and two-test-only commit from `d660b9058f1ee8aeac7028a167eabeeda2e422de`; record end SHA after fetch-back.
+
+
+## Session533 post-report verification addendum — exact candidate CI result (17 December 2026)
+
+The pending CI statement above reflects the state when Session532 was written and is superseded by the subsequent exact-SHA check. GitHub Actions run [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048) on exact source/test/workflow SHA `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` completed SUCCESS. The six latest-attempt jobs were individually fetched and all concluded success: web-regression, read-only anonymous Data API, mail-lifecycle, clean PostgreSQL 17 migration contract, M5 Python readers/offline contracts, and B2G-7.3 network-disabled synthetic adapters.
+
+The Session532 assertions therefore have exact-candidate automated CI evidence. **O2 remains PARTIAL / OPEN**, because the assertions cover only two source-captured custom ASP/JSP candidates, both still PARTIAL / zero Stage 1; all-family and 62-host coverage is not established. This verification does not imply production, deployed, manual, device, privacy or M5 acceptance.
+
+See Session533 report for the O4 frozen P4 readiness-state check and refreshed R10 matrix revision 1.3.
