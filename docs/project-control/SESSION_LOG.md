@@ -384,3 +384,9 @@ The Session518 branch received documentation-only control-sync commits after the
 Final documentation/control correction published as `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`; PR #35 current HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`; PR remains OPEN / DRAFT / UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Commit is control/continuity docs only; no app/reader/test/fixture/workflow source changed.
 
 Latest available integrated run remains [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) on immediately preceding docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, completed FAILURE 4/6: API/web/M5 Python/mail passed; PG17 and B2G-7.3 jobs failed before tests because Docker Hub returned HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`. Treat both suites as NOT RUN. GitHub returned no newer pull_request workflow run for final HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` at final verification. Prior run 49890196999 was 6/6 on earlier parent docs head ae35134, not current exact head. O7 final-tip closeout remains infra-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session534 CI retry state (17 December 2026)
+
+GitHub accepted rerun of failed jobs only for Actions 49897895349, attempt 2. At last poll it was PENDING with no new job records; it remains bound to parent docs/code head e6a0d2fafdfb6d3761680d4c66921dd0c22f393a. No pass is inferred. Next senior should poll existing run 49897895349 attempt 2; don't start another retry before it completes.
