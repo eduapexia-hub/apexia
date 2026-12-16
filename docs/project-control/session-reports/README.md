@@ -1,3 +1,11 @@
+## New report — 17 December 2026 (Session 533)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 533 — exact CI and O4 frozen readiness-state reconciliation](SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md) | Senior / `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533` | Verifies Session532 exact-head Actions 49887746048 SUCCESS 6/6 on SHA 750d6a44; proves O4 host-state enumeration for the frozen P4 snapshot only, and refreshes R10 to revision 1.3. O1/O2/O3/O5/O6 remain open or blocked; M5 is not accepted. |
+
+---
+
 ## New report — 17 December 2026 (Session 532)
 
 | Report | Agent / task | Summary |
