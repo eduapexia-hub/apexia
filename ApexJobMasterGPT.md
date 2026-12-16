@@ -360,3 +360,13 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - Remediation is source/CI verified, not deployed/runtime verified. B2G-8.3 remains IN PROGRESS / NOT SEALED pending trusted release root/key custody decision, semantic allowlist/freshness/schema, real transfer/device budgets, staged commit/recovery/quota/update/rollback and browser/Android validation. D-B2G-033 authorizes implementation; separate approval remains required for production activation/deployment.
 - M5 remains NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE. No production deploy/cache activation, database/schema/Auth/RLS, secret/key, billing, data mutation, merge, close, retarget or PR lifecycle action.
 - **Next:** continue resource-specific eligibility/provenance/freshness/schema and trust-root design using Session509's measured inventory as the baseline; keep every cache resource NOT_ADMITTED until all B2G-8.2 conditions are evidenced. Do not repeat the source audits absent a reopen trigger.
+
+
+## 30. Latest continuation — Senior Session 511 (16 December 2026)
+
+- Continue PR #37 from starting head 6135886fe2bdfcfdfcb6934c2ee89b146858955f, branch senior/m5-b2g83-release-inventory-2026-12-16; preserve base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db. Keep PR #32/#35/#36 and all stack relationships unchanged.
+- Session511 adds scripts/b2g83/resource-policy.mjs, ten tests, npm policy:b2g83 and an integrated CI summary for exact per-resource policy. Read docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md and the Session511 report before further work.
+- Notices/vacancies/RSS are network-only with no stale fallback. Composite search indexes and nine corpus exports remain review-only pending source/input/generation/schema/identity/parity evidence. Life catalogue remains review-only. Brand/code assets retain 8.1 versioning rules but current unversioned URLs are not admitted. Generated HTML route responses are not content-cache entries; controls are control-only; blueprint stays excluded; unknown resources fail closed.
+- The policy module does not feed the service worker and rejects any inventory with an admitted entry. No cache resource is admitted. Local focused tests 10/10 PASS; integrated exact-head CI pending at initial publication.
+- No signing key, secret, trust-root exception, cache activation, production deployment, DB/schema/Auth/RLS/data change, PR lifecycle mutation or M6 start. D-B2G-033 still governs implementation only.
+- M5 NOT ACCEPTED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M6 CLOSED / NOT ELIGIBLE. Next: exact producer/source-input/generation-lineage matrix for corpus, search and Life catalogue while preserving zero cache admission.
