@@ -113,3 +113,9 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - Exact Actions 50044910308 on PR #35 head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6: SUCCESS 6/6; M5 Python 313/313. The two source/test paths alone changed in this code step.
 - This is pinned-capture parser/test evidence only. WBMSC M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; it is not registered/admitted, pagination terminality remains unproven, all 68 visible rows remain PARTIAL and Stage 1 remains zero. PDFs were not fetched.
 - O1/O2 remain PARTIAL / OPEN; O7 automatic exact-head CI PASS only. This does not close R7, CF-M5-12 or CF-M5-07; M5 NOT ACCEPTED.
+
+
+### Session545 addendum — WP-M5.7 / O6 frozen P4 scope proposal (17 December 2026)
+
+The frozen P4 145-row host snapshot reconciles to 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. A separate proposal at `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md` enumerates the 16 NEEDS-BROWSER hosts as review candidates only (zero P4 sample items), and keeps the other 67 non-parseable hosts outside the archive-reader implementation set pending evidence. It does not assert any host is browser-only or a validated recruitment feed. O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; an explicit owner scope/capture-mode disposition is required before implementation. No P4 state or host assignment was changed.
+
