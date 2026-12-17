@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.22 · **Issued:** 17 December 2026  
+**Version:** 3.23 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -836,3 +836,15 @@ CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not reco
 - **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Owner-only acceptance/start boundary unchanged.
 
 Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md`.
+
+
+### Session541 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-O2-CUSTOM-ASP-JSP-INDEPENDENT-RAW-SOURCE-PARITY-541`. PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session541 starting HEAD `e5b13f1dd7b84ad11ddfafe6482112e7f0087dad`; exact test candidate/head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`.
+- Added independent test-side HTMLParser extraction to exactly two test files: WBCSC's pinned ASP.NET ListView capture (15 items) and WBMSC's pinned recruitment-table capture (68 rows). Both compare raw serial/title/date/link fields and normalized attachment URLs to production reader output. Existing capture SHA checks, partial-pagination guards and zero-Stage1 behavior remain.
+- Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) completed SUCCESS 6/6 on exact pull_request head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`. M5 Python readers/offline contracts PASS 310/310; both new tests explicitly PASS. Anonymous Data API, mail lifecycle, disposable PG17, web regression/build and B2G-7.3 network-disabled adapters all PASS.
+- The code/test commit changes exactly `test_custom_wbcsc_reader.py` and `test_custom_wbmsc_reader.py`; no reader, source capture, fixture, canonical assignment, workflow, runtime, production, credential or PR lifecycle change. This is source-bound automated test evidence only.
+- O2 improves by 83 custom captured item observations (15 + 68), in addition to Session540's 39 WordPress observations; O2 remains PARTIAL / OPEN because the 62-host assignment denominator, 50 NOT_ASSESSED dispositions, live-source currentness and adjudicated classifier ground truth remain open. WBCSC and WBMSC remain PARTIAL with pagination unproven and zero Stage 1.
+- O1 / CF-M5-11 PARTIAL / OPEN; O3 / CF-M5-12 PARTIAL / OPEN; O4 frozen P4 state/structural-join pass only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate PASS only, manual/device/deployed/privacy NOT RUN / UNVERIFIED. CF-M5-07 G0 remains OPEN with the 13 family + two listing adjudications unresolved. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Next:** continue only an actionable M5 residual that uses pinned/approved material without repeating Sessions530/531/539/540. Source acquisition, independent classifier adjudication, WP-M5.7 scope, production persistence and CF-M5-07 row adjudication remain gated by their exact prerequisites. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md`.

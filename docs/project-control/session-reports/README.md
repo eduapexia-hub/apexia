@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 541)
+
+- [Session 541 — M5 O2 independent custom ASP/JSP raw-source parity](SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md) — adds test-only independent raw-HTML extraction over 15 WBCSC and 68 WBMSC pinned source rows; exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` passed integrated Actions 50016061962, 6/6 (M5 Python 310/310). O2 remains PARTIAL / OPEN; pagination and full denominator remain incomplete.
+
+---
+
 ## New report — 17 December 2026 (Session 540)
 
 - [Session 540 — M5 O2 independent WordPress raw-source parity](SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md) — adds a test-only independent HTML extraction comparison for 39 already-pinned WordPress records; exact candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed integrated Actions 49914247503, 6/6 (M5 Python 308/308). O2 remains PARTIAL / OPEN; no live acquisition or full-denominator claim.

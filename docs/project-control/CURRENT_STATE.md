@@ -1,3 +1,22 @@
+## Session541 — current state (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; its exact PR #32 base remains `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session541 started from `e5b13f1dd7b84ad11ddfafe6482112e7f0087dad`; exact test commit and PR event head is `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`.
+- The test-only change modifies exactly `app/jobs/_tests/m5/test_custom_wbcsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py`. Independent test-side raw HTML extraction compares 15 WBCSC ListView rows and 68 WBMSC table rows with reader output. The captures remain pinned to their existing SHA-256 evidence. No reader, capture, fixture, assignment, workflow or runtime file changed.
+- Integrated Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) COMPLETED / SUCCESS **6/6** on exact SHA `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`. M5 Python readers/offline contracts PASS **310/310**; both new custom raw-source tests explicitly PASS. Anonymous Data API, mail lifecycle, disposable PG17 contract, web regression/build and B2G-7.3 isolated adapters all PASS.
+- O2 strengthened with 83 more existing custom-source item observations (15 WBCSC + 68 WBMSC); together with Session540's 39 WordPress records this is 122 item-level pinned parity observations, not full host coverage. O2 remains PARTIAL / OPEN; 50/62 source dispositions remain NOT_ASSESSED and the reconstructed 62-host assignment denominator remains unresolved.
+- O1 / CF-M5-11 PARTIAL / OPEN; WBCSC and WBMSC remain PARTIAL / zero Stage 1 due pagination boundaries; real WordPress EMPTY and NIC/custom-HTML reader coverage remain outstanding. O3 / CF-M5-12 PARTIAL / OPEN; Session530 found no defensible existing-capture holdout, and the 139-row classifier fixture remains fixed-sample regression only.
+- O4 PASS only for frozen P4 145-state enumeration and the 62/62 structural join; no freshness, reader or identity pass. O5 PARTIAL / BLOCKED; F9.3-010 remains HARD BLOCKER for production DDL/ACL/RPC/migration. O6 / WP-M5.7 OPEN / NOT IMPLEMENTED. O7 automated exact-candidate CI PASS; manual/device/deployed/privacy remains NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; formal 13 family + two listing adjudications unresolved. Keep separate from 19 parser/family, seven public-label comparisons and M5-FA-023/Conflict001. F9.3-007/011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production, database, credential, deployment, source-acquisition, mail/push-send, billing, PR lifecycle or M6 action.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- **Next:** continue only a bounded, already-approved residual that uses pinned evidence; do not repeat completed captures, fixture/holdout audits or prior custom/WordPress parity. Obtain exact owner/source prerequisites before broader O1/O2/O3, WP-M5.7, persistence or CF-M5-07 adjudication.
+- Full report: `docs/project-control/session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md`.
+
+---
+
+
+---
+
 ## Session540 — exact-candidate O2 independent WordPress raw-source parity (17 December 2026)
 
 - PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with unchanged PR #32 base SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`; exact test candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`.

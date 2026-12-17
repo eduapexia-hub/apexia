@@ -1,3 +1,16 @@
+## Session541 — O2 independent custom-source parity and exact automated evidence (17 December 2026)
+
+- Exact test commit / pull_request head: `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`; exactly two changed paths: `app/jobs/_tests/m5/test_custom_wbcsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py`.
+- Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962): COMPLETED / SUCCESS 6/6 on exact `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`. M5 Python readers/offline contracts PASS **310/310**; `test_all_fifteen_items_match_independent_raw_html_extraction` and `test_all_sixty_eight_items_match_independent_raw_html_table_extraction` explicitly PASS. All five other integrated jobs PASS.
+- WBCSC test independently extracts 15 pinned ASP.NET ListView records; WBMSC test independently extracts 68 pinned recruitment-table records. Raw captures and SHA-256 provenance were reused; no source acquisition, reader, capture, fixture, canonical assignment, workflow or runtime change.
+- O2 gains 83 custom captured-item observations; combined with Session540's 39 WordPress observations, there are 122 item-level pinned parity observations across these scoped sources. O2 remains PARTIAL / OPEN; not 62-host coverage, live-currentness or adjudicated classifier accuracy. WBCSC/WBMSC pagination remains partial and Stage1 output remains zero.
+- Session report: `session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md`.
+
+---
+
+
+---
+
 ## Session540 — O2 independent raw-source parity and exact automated evidence (17 December 2026)
 
 - Exact test commit / pull_request head: `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`; single changed code/test path `app/jobs/_tests/m5/test_wp_html.py` (224 additions, 0 deletions relative to the Session539 docs tip).

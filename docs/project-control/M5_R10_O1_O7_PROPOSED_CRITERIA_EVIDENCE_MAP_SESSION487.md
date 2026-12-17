@@ -1,3 +1,16 @@
+## Session541 addendum — O2 independent custom ASP/JSP raw-source extraction (17 December 2026)
+
+Test commit `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` adds independent test-side standard-library HTMLParser extraction over two existing pinned custom ASP/JSP captures. WBCSC raw ASP.NET ListView extraction compares 15 rows (serial, displayed-date label, title, raw attachment href and normalized attachment URL); WBMSC raw table extraction compares 68 rows (serial, title, recruitment number, displayed-date label, raw attachment href and normalized attachment URL). This is independent of the production reader parsers.
+
+Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) completed **SUCCESS 6/6** on exact pull_request head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`; M5 Python readers/offline contracts passed **310/310** with both new tests explicitly PASS. The test-only commit changes exactly the two test modules; no reader, fixture, capture, profile, canonical assignment or workflow changed.
+
+**O2 remains PARTIAL / OPEN:** 83 custom-source item observations are now independently checked, in addition to Session540's 39 WordPress records. This is not full 62-assignment/host coverage, does not resolve the 50 NOT_ASSESSED source dispositions, does not prove current live-source truth, and is not human-adjudicated classifier ground truth. WBCSC and WBMSC remain PARTIAL with pagination unproven and zero Stage 1 cards. O1/O3/O5/O6 and all cross-package blockers retain their prior statuses. O7 is exact-candidate automated CI PASS only; manual/device/deployed/privacy remains NOT RUN / UNVERIFIED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+
+---
+
 ## Session540 addendum — O2 independent raw-HTML extraction (17 December 2026)
 
 Test commit `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` adds a separate test-side standard-library HTMLParser extraction over existing pinned WordPress captures. It reads source table text for SCERTWB (8), WBTIDCL (4), Warehousing Corporation (26), and the CTC descriptive div (1), then compares expected text directly against production reader output for all 39 items. URL presence, listing URL, allowed origin and date-null semantics are also asserted. This removes the Session539 same-parser-sidecar dependency for expected text values.

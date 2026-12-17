@@ -1,3 +1,17 @@
+## Senior Session541 — M5 O2 independent custom ASP/JSP raw-source parity (17 December 2026)
+
+- Work ID `M5-R7-O2-CUSTOM-ASP-JSP-INDEPENDENT-RAW-SOURCE-PARITY-541`; PR #35 existing branch; unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `e5b13f1dd7b84ad11ddfafe6482112e7f0087dad`; exact test commit/head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`.
+- Added independent test-side HTMLParser extraction to exactly two test modules: WBCSC raw ListView extraction for 15 records and WBMSC raw table extraction for 68 rows. Both compare source serial/title/date/link fields and normalized attachment URL with parsed reader output. Existing capture SHA checks and partial-pagination/zero-Stage1 guards remain active.
+- Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) exact pull_request head: **COMPLETED / SUCCESS 6/6**. M5 Python suite **310/310**; both new tests pass. Anonymous Data API, mail, PG17, web regression/build and B2G-7.3 jobs pass.
+- O2 PARTIAL / OPEN; 83 extra custom item observations over pinned captures (15 + 68) do not close the 62-host denominator, 50 NOT_ASSESSED dispositions, live currentness or ground-truth accuracy. O1/O3 partial, O4 snapshot-only, O5 blocked, O6 not implemented, O7 automated CI pass only.
+- No reader/source/fixture/canonical/workflow/production/credential/deployment/billing/source-acquisition or PR lifecycle change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: [Session541](session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md).
+
+---
+
+
+---
+
 ## Senior Session540 — M5 O2 independent WordPress raw-source parity (17 December 2026)
 
 - Work ID `M5-R7-O2-WORDPRESS-INDEPENDENT-RAW-SOURCE-PARITY-540`; PR #35 existing branch; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`; exact test commit `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`.
