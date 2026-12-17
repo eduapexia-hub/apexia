@@ -481,3 +481,12 @@ Actions 49897895349 attempt 2 completed FAILURE. PostgreSQL 17 and B2G-7.3 jobs 
 - WP-M5.7 exact host-scope decision remains open. CF-M5-07 G0 open; F9.3-007/011 open; F9.3-010 hard blocker; B2G-8.3 open/not sealed; B2-F G-11 deferred/open/not sealed. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Full Session536 report: [Session536](session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md).
 
+## Senior Session542 — O7 final-tip CI and PR-stack reconciliation (17 December 2026)
+
+- Work ID: `M5-R10-O7-FINAL-PR-HEAD-CI-CLOSEOUT-542`. Starting PR #35 HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`; unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Verified previously pending Actions run 50017133002 is COMPLETED / SUCCESS 6/6 on exact pull_request event head f56ca821. M5 Python log explicitly reports 310 tests / OK and both Session541 custom raw HTML parity tests PASS; all five other integrated jobs passed.
+- Compare from Session541 test/code candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final head is 3 ahead / 0 behind / 11 documentation/manual/control paths. Reused Actions 50016061962 remains bound to exact test SHA 046e7d1a.
+- PR #32/#35/#36/#37 remain OPEN/DRAFT/UNMERGED. PR #36 remains untouched; GitHub reports mergeable=false and its recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` compares 102 commits behind PR #35 current head, including app/test/workflow paths. Do not alter its base without owner decision.
+- O7 AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS; manual/device/deployed/privacy remain NOT RUN / UNVERIFIED. O1/O2/O3/O5/O6 gaps remain. No additional code/source task is unblocked by the currently approved pinned evidence; resume only when the exact owner/source/persistence prerequisite is supplied. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No application/test/fixture/workflow/canonical/source/production/credential/deployment/billing/PR lifecycle change; no tests dispatched during this session.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md`.

@@ -1,3 +1,9 @@
+## Session542 — O7 exact final PR-head CI verified (17 December 2026)
+
+Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 event HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. M5 Python readers/offline contracts: 310/310; both Session541 independent raw HTML tests explicitly PASS. The other five integrated jobs also PASS. Compare from Session541 test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final tip: 3 ahead / 0 behind / 11 changed paths, all docs/manual/project-control. O7 is now automated exact-current-PR-head CI PASS. Manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED. O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 remains frozen-snapshot/structural-join scope; O6 OPEN / NOT IMPLEMENTED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session541 — O2 custom ASP/JSP parity update (17 December 2026)
 
 Exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) SUCCESS 6/6; M5 Python 310/310. Independent raw HTML extraction now compares 15 WBCSC and 68 WBMSC source items to reader output. This is test-only over pinned captures; both readers retain PARTIAL pagination and zero Stage 1. O2 remains PARTIAL / OPEN and no criterion is passed by this test-only delta. O1/O3 partial; O5 blocked; O6 not implemented; O7 automated CI pass only with manual/device/deployed/privacy QA outstanding. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

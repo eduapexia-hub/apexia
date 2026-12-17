@@ -1,3 +1,11 @@
+## Session542 addendum — O7 exact final PR-head CI verified (17 December 2026)
+
+Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 event HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. The M5 Python reader/offline-contract log reports 310/310 and both independent WBCSC/WBMSC raw-HTML parity tests as `ok`. The other five integrated jobs also passed. Compare from Session541's exact test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to this final tip is 3 commits ahead / 0 behind / 11 changed paths, all docs/manual/project-control. O7 is therefore AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS.
+
+This does not advance O1/O2/O3/O5/O6 or change O4's frozen-snapshot-only scope. O1/O2/O3 remain PARTIAL / OPEN; O4 remains PASS only for frozen P4 state enumeration and 62/62 structural join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. Manual/device/deployed/privacy QA remains NOT RUN / UNVERIFIED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session541 addendum — O2 independent custom ASP/JSP raw-source extraction (17 December 2026)
 
 Test commit `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` adds independent test-side standard-library HTMLParser extraction over two existing pinned custom ASP/JSP captures. WBCSC raw ASP.NET ListView extraction compares 15 rows (serial, displayed-date label, title, raw attachment href and normalized attachment URL); WBMSC raw table extraction compares 68 rows (serial, title, recruitment number, displayed-date label, raw attachment href and normalized attachment URL). This is independent of the production reader parsers.

@@ -1,3 +1,13 @@
+## Session542 — O7 exact current PR-head CI; residual queue unchanged (17 December 2026)
+
+PR #35 final pre-publication HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`, based on PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`, passed Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) COMPLETED / SUCCESS 6/6 at that exact pull_request head. M5 Python 310/310, including both Session541 independent raw-source parity tests. Compare from test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` is 3 ahead / 0 behind / 11 docs/manual/control paths; no executable input changed. O7 automated current-head CI PASS; manual/device/deployed/privacy remain NOT RUN / UNVERIFIED.
+
+PR #36 remains open/draft/unmerged and untouched, but its base snapshot is stale: mergeable=false; recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`; current compare to PR #35 is 102 ahead / 0 behind and includes app/test/workflow paths. Preserve it; no rebase/retarget absent explicit owner decision.
+
+O1/O2/O3 remain PARTIAL / OPEN, O4 frozen-snapshot/structural-only PASS, O5 PARTIAL / BLOCKED, O6 OPEN / NOT IMPLEMENTED. The remaining required inputs are: source-approved captures for unresolved real reader states/denominators; independently adjudicated classifier holdout; owner-approved WP-M5.7 host/history scope; formal CF-M5-07 issue scope and row evidence; and authoritative read-only production schema/migration evidence plus approved immutable persistence contract. No further implementation task is presently unblocked by the recorded pinned evidence. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session541 — O2 custom ASP/JSP parity update (17 December 2026)
 
 Exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) SUCCESS 6/6; M5 Python 310/310. Independent raw HTML extraction now compares 15 WBCSC and 68 WBMSC source items to reader output. This is test-only over pinned captures; both readers retain PARTIAL pagination and zero Stage 1. O2 remains PARTIAL / OPEN and no criterion is passed by this test-only delta. O1/O3 partial; O5 blocked; O6 not implemented; O7 automated CI pass only with manual/device/deployed/privacy QA outstanding. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

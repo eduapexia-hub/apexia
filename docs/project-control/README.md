@@ -1,3 +1,13 @@
+## Session542 — O7 final-tip CI and M5 residual gate reconciliation (17 December 2026)
+
+PR #35 final verified pre-publication HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5` remains OPEN / DRAFT / UNMERGED on the unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) is now COMPLETED / SUCCESS **6/6** on that exact final PR event head. M5 Python readers/offline contracts passed **310/310**; both Session541 independent raw-HTML parity tests explicitly passed. The other five integrated jobs (mail lifecycle, B2G-7.3 isolated adapters, clean PostgreSQL17 contract, web regression/build, read-only anonymous Data API) also passed. The compare from Session541 test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final-tip `f56ca821...` is 3 commits ahead / 0 behind / 11 changed paths, all manual/project-control/session documentation; no executable input changed. The final-tip run independently confirms O7 automated current-head evidence.
+
+PR #32, #35, #36 and #37 remain OPEN / DRAFT / UNMERGED. PR #36 remains untouched but GitHub reports `mergeable=false`; its recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` is stale against current PR #35 head. The compare is 102 ahead / 0 behind and includes application, test and workflow paths as well as documentation. Do not infer the conflict cause or change its base without explicit owner decision.
+
+O7 is AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS. O1/O2/O3 remain PARTIAL / OPEN; O4 remains a bounded frozen-P4-state / 62-of-62 structural pass only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. O1–O6 evidence gaps and all source/owner/production prerequisites remain. No further code/source task is presently unblocked by the recorded approvals and pinned evidence. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session542 report.
+
+---
+
 ## Session541 — M5 O2 independent custom ASP/JSP raw-source parity (17 December 2026)
 
 PR #35 test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` passed pull_request Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962), exact event head, **COMPLETED / SUCCESS 6/6**. The M5 Python readers/offline suite passed **310/310**. Two test-only independent extractors compare the pinned WBCSC ASP.NET ListView capture (15 items) and WBMSC recruitment-table capture (68 rows) directly from raw HTML with production reader output. Both new tests explicitly passed. No production reader/profile/fixture/source/canonical assignment changed.

@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 542)
+
+- [Session 542 — M5 O7 final-tip CI and PR-stack reconciliation](SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md) — verifies Actions 50017133002 COMPLETED / SUCCESS 6/6 on exact PR #35 final pre-publication HEAD `f56ca821...`; M5 Python 310/310 with both Session541 independent raw-source tests passing. Documents PR #36's stale base and `mergeable=false` without altering the stack. O7 automated current-head pass only; other M5 criteria and M5 acceptance remain open.
+
+---
+
 ## New report — 17 December 2026 (Session 541)
 
 - [Session 541 — M5 O2 independent custom ASP/JSP raw-source parity](SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md) — adds test-only independent raw-HTML extraction over 15 WBCSC and 68 WBMSC pinned source rows; exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` passed integrated Actions 50016061962, 6/6 (M5 Python 310/310). O2 remains PARTIAL / OPEN; pagination and full denominator remain incomplete.

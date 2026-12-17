@@ -3636,3 +3636,13 @@ PR #36 remains untouched and reports base SHA `f5a6f6798116539b9b554a17f44d255c7
 - M5 Python compile step PASS; 304 tests, zero failures/errors. This is exact-candidate automated evidence only, not milestone acceptance.
 - Session528 reader/capture invariants unchanged: 68 source rows; duplicate attachment observation retained; no PDF/network fetch; displayed dates remain metadata; pagination unproven; PARTIAL; zero Stage 1 cards.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.
+
+## Session542 — O7 exact final PR-head integrated CI
+
+- Final pre-publication PR #35 HEAD: `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`; unchanged PR #32 base: `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Pull-request Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002): COMPLETED / SUCCESS, exact event head `f56ca821...`, all 6 jobs passed. Job IDs: M5 Python 154181102051; mail lifecycle 154181102500; B2G-7.3 isolated synthetic adapters 154181102545; clean PostgreSQL17 contract 154181102598; web regression 154181102742; read-only anonymous Data API 154181102774.
+- M5 Python job log: `Ran 310 tests`, `OK`; Session541 independent tests `test_all_fifteen_items_match_independent_raw_html_extraction` and `test_all_sixty_eight_items_match_independent_raw_html_table_extraction` both explicitly `ok`.
+- Session541 test/code candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`; Actions 50016061962 completed SUCCESS 6/6 at that exact SHA. Compare to final PR head `f56ca821...`: 3 commits ahead / 0 behind / 11 changed paths, all manual/project-control/session documentation.
+- O7 automated exact-current-PR-head CI PASS; manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED. This is not production schema, security, deployment or M5 acceptance evidence.
+- PR-stack note: PR #36 remains OPEN / DRAFT / UNMERGED and untouched; GitHub reports mergeable=false. Its stored base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` compares 102 commits behind current PR #35 head and the compare includes app/test/workflow paths. Do not retarget/rebase/merge without owner decision.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md`.

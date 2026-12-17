@@ -1,3 +1,15 @@
+## Session542 addendum — O7 final PR-head automated evidence (17 December 2026)
+
+The matrix advances to **working revision 1.4** for O7 evidence only; the 53/53 joins remain traceability, not criterion passes. Pull-request Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. M5 Python readers/offline contracts passed 310/310 with both Session541 independent custom raw-source parity tests explicitly successful. Compare from exact test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final tip: 3 commits ahead / 0 behind / 11 documentation/manual/control paths. O7 is AUTOMATED CURRENT-HEAD CI PASS.
+
+O1/O2/O3 remain PARTIAL / OPEN; O4 remains PASS only for the frozen P4 readiness-state enumeration and 62/62 structural join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. Manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED. No production or M5 acceptance is inferred.
+
+PR #36 remains OPEN / DRAFT / UNMERGED, untouched and mergeable=false. Its recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` compares 102 commits behind PR #35 current HEAD; paths include code, tests and workflow. Preserve the PR and do not rebase/retarget without owner decision.
+
+**M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
 ## Session540 — O2 independent WordPress raw-source parity (17 December 2026)
 
 Exact test candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503), COMPLETED / SUCCESS, 6/6. The M5 Python suite passed 308/308. A test-side independent HTMLParser compares 39 pinned WordPress records (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1) to raw HTML-extracted expected text, rather than using only the production parser's retained `source_fields` sidecar. This is an incremental O2 evidence improvement, not a holdout or source-population closeout.
@@ -46,7 +58,7 @@ CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not reco
 
 ### R10 traceability status
 
-The matrix remains revision 1.3 with 53/53 first-pass traceability joins. These are evidence-index joins, not 53 passing criteria. O1/O2/O3/O5/O6 remain PARTIAL / OPEN / BLOCKED as individually recorded; O4 remains a bounded frozen-snapshot pass; O7 is automated exact-current-head CI pass only. No owner M5 acceptance is recorded.
+The matrix remains revision 1.4 with 53/53 first-pass traceability joins. These are evidence-index joins, not 53 passing criteria. O1/O2/O3/O5/O6 remain PARTIAL / OPEN / BLOCKED as individually recorded; O4 remains a bounded frozen-snapshot pass; O7 is automated exact-current-head CI pass only. No owner M5 acceptance is recorded.
 
 ---
 
@@ -100,7 +112,7 @@ No production database/schema/migration/ACL/RPC/live data, credentials/secrets, 
 
 ---
 
-# M5 R10 — cross-package acceptance matrix, working revision 1.3
+# M5 R10 — cross-package acceptance matrix, working revision 1.4
 
 **Status:** IN PROGRESS — A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G-5…9 5/5 parent rows; G-01…G-13 13/13 first-pass traceability joins. Sessions517–518 preserve 19 parser/family and seven public-label structural classifications without canonical adjudication. Session533 records O4 PASS only for the frozen P4 readiness-state enumeration; O1/O2/O3/O5/O6 remain partial/open/blocked and O7 is an exact-candidate automated CI pass, not final milestone acceptance. The 53 joins remain traceability only; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 **Latest reconciliation:** Session533 — 17 December 2026 (Sessions485–532 evidence retained; Session533 verifies exact-head CI and the frozen P4 O4 state enumeration).  

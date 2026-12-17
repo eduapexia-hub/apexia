@@ -1,3 +1,13 @@
+## Session542 — exact final-tip O7 CI confirmed; no milestone transition (17 December 2026)
+
+Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. The M5 Python job ran 310 tests / OK; both Session541 independent WBCSC/WBMSC raw-source parity tests passed. The compare from test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final tip is 3 ahead / 0 behind / 11 docs-only paths. O7 automated current-head CI PASS; no other criterion is promoted.
+
+PR #36 is untouched and remains OPEN / DRAFT / UNMERGED but GitHub reports mergeable=false due to a stale base snapshot; its stored base SHA compares 102 commits behind PR #35 and includes executable paths. Do not rebase or retarget absent an owner decision.
+
+O1/O2/O3/O5/O6 residuals and all production/manual gates remain. No further implementation is currently unblocked by the recorded pinned evidence. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session536 — exact-head integrated CI verified 6/6; M5 remains open (17 December 2026)
 
 Exact source/test/workflow candidate `4b99b0d108deb4836885f88d9b038ca63e82b472` passed all six integrated jobs in Actions [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385). PostgreSQL17.12 disposable synthetic migration/concurrency contract and B2G-7.3 isolated test execution both passed; Data API, M5 Python, mail lifecycle and web regression also passed. O7 automated current-candidate CI evidence is PASS. Manual/device/deployed/privacy QA remains open/not run. No M5 acceptance is inferred. O1/O2/O3/O5 remain partial/open/blocked; O4 frozen-state-only; O6 host scope and archive-reader contract not approved. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

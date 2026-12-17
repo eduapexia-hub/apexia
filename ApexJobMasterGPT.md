@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.23 · **Issued:** 17 December 2026  
+**Version:** 3.24 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -848,3 +848,13 @@ Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-sen
 - O1 / CF-M5-11 PARTIAL / OPEN; O3 / CF-M5-12 PARTIAL / OPEN; O4 frozen P4 state/structural-join pass only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate PASS only, manual/device/deployed/privacy NOT RUN / UNVERIFIED. CF-M5-07 G0 remains OPEN with the 13 family + two listing adjudications unresolved. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - **Next:** continue only an actionable M5 residual that uses pinned/approved material without repeating Sessions530/531/539/540. Source acquisition, independent classifier adjudication, WP-M5.7 scope, production persistence and CF-M5-07 row adjudication remain gated by their exact prerequisites. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md`.
+
+
+## 18. Latest continuation checkpoint — Senior Session542 (17 December 2026)
+
+- Read `docs/project-control/session-reports/SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md`, current state and master execution plan before new work. Session542 starting PR #35 HEAD was `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`; PR #35 remains OPEN / DRAFT / UNMERGED on its existing branch and exact PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- The previously pending final-tip run [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) is COMPLETED / SUCCESS, **6/6**, on exact pull_request event head `f56ca821...`. M5 Python readers/offline contracts: 310/310; both Session541 WBCSC/WBMSC independent raw-HTML tests explicitly `ok`. The remaining five integrated jobs passed. Session541's code/test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` also has Actions 50016061962 SUCCESS 6/6. Compare to final tip: 3 commits ahead / 0 behind / 11 paths, all manual/project-control/session docs. Reuse this exact evidence; do not rerun tests on docs-only descendants unless executable inputs or a required gate change.
+- O7 is AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED. O1/O2/O3 PARTIAL / OPEN; O4 PASS only for frozen P4 enumeration/62-of-62 structural join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. CF-M5-07 G0, F9.3-007/011, F9.3-010, B2G-8.3 and B2-F G-11 retain their open/blocked/deferred statuses. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- PR #32/#35/#36/#37 remain OPEN / DRAFT / UNMERGED. PR #36 remains untouched but GitHub reports `mergeable=false`; it points to the PR #35 branch with stale recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`. Compare to PR #35 current head is 102 commits ahead / 0 behind and includes application, test and workflow paths as well as docs. Do not rebase, retarget, merge or rewrite PR #36 without an explicit owner decision; re-fetch exact refs first.
+- No further code/source task is presently unblocked by the recorded pinned evidence. Resume implementation only after the exact prerequisite: an approved finite source scope/capture; an independently adjudicated classifier holdout; owner-approved WP-M5.7 scope; formal CF-M5-07 issue scope/row evidence; or authoritative read-only production schema/migration evidence plus an approved persistence contract. Do not repeat Sessions538–541 or earlier completed source/holdout/recovery audits absent a new trigger.
+- No application, reader, test, fixture, workflow, canonical data, production DB/schema/ACL/RPC/migration, credential/secret, deployment, provider, billing or PR lifecycle changes were made in Session542. M5 acceptance and M6 start remain owner-only decisions.
