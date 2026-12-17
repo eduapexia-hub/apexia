@@ -52,7 +52,7 @@ Session541's exact test/code candidate remains `046e7d1a4e2bc917a5a0497f6fd41ab0
 | #36 | OPEN / DRAFT / UNMERGED | `af16511daa5ffd93e8bcb157da2534de5d43a67f` | PR #35 branch; recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95` | **No** |
 | #37 | OPEN / DRAFT / UNMERGED | `6b545a3f3aa69c551a7a369b84869368a11cc422` | PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db` | Yes |
 
-PR #36 was not edited. Its recorded base SHA is stale relative to PR #35's current branch head. The current compare from that recorded base SHA to PR #35 HEAD is 102 commits ahead / 0 behind, and the changed-path set includes application reader code, test files and workflow paths as well as documentation. This is not a documentation-only delta and is not silently treated as a harmless docs drift. GitHub currently reports PR #36 `mergeable=false`. No conflict cause was inferred. **Do not rebase, retarget, merge, close or otherwise alter PR #36 without an explicit owner decision.** Re-fetch live metadata and compare again immediately before any future stack action.
+PR #36 was not edited. Its recorded base SHA is stale relative to PR #35's branch. At Session542 bootstrap, the compare from that recorded base SHA to the PR #35 starting HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5` was 102 commits ahead / 0 behind, and the changed-path set included application reader code, test files and workflow paths as well as documentation. The Session542 relay commit itself advances PR #35 one additional documentation-only commit; do not reuse the bootstrap distance as a current count. This is not a documentation-only delta and is not silently treated as a harmless docs drift. GitHub currently reports PR #36 `mergeable=false`. No conflict cause was inferred. **Do not rebase, retarget, merge, close or otherwise alter PR #36 without an explicit owner decision.** Re-fetch live metadata and compare again immediately before any future stack action.
 
 No PR relationship changed in this session.
 
@@ -79,3 +79,8 @@ The current pinned evidence has been used for Sessions538–541's negative-contr
 This session changes only the project-control/manual/session records to close the final-tip CI and stack metadata gap. No application, reader, test, fixture, source capture, classifier, canonical authority/assignment, workflow, database/schema/SQL/ACL/RPC/migration/live data, credentials/secrets, provider, deployment, email/push, billing or paid-service changes. No test suite was dispatched by this session; the evidence cited above comes from already completed Actions runs. No PR merge, close, ready-for-review, retarget, rebase, branch rewrite or force push was performed.
 
 **Milestone truth:** M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE. Only the project owner can accept M5 and separately authorise M6.
+
+
+### Final relay fetch-back — numeric base distance is snapshot-relative
+
+After Session542 publication, PR #35 and its branch ref agree at `cc09fb6ae89b747ea41b127b103808e2cad51a0b`. The final one-commit comparison from Session542's verified starting HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5` contains only the 13 intended documentation/control paths. PR #36's base-to-head distance must be recomputed from its stored SHA against the live PR #35 head after this publication; do not treat the bootstrap 102-commit count above as the current value. PR #36 remains untouched and mergeable=false.
