@@ -11,10 +11,35 @@ ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from custom_wbmsc_reader import (  # noqa: E402
     CAPTURE_SHA256, EVIDENCE_PATH, FIXTURE_PATH, LISTING_URL, PROFILE_ID,
-    build_stage1_cards, read_listing,
+    read_listing,
 )
+from family_reader import build_cards  # noqa: E402
+
 CAPTURE = ROOT / EVIDENCE_PATH
 GROUND_TRUTH = ROOT / FIXTURE_PATH
+
+
+def publication_result(result, *, authority_slug, host, origin, capture):
+    """Run the shared family-reader publication gate for this captured source."""
+    return build_cards(
+        result,
+        authority_slug=authority_slug,
+        host=host,
+        capture=capture,
+        origin=origin,
+        reader_family="custom-html",
+    )
+
+
+def build_stage1_cards(result, *, authority_slug, host, origin, capture):
+    """Convenience assertion over the real shared publication gate."""
+    return publication_result(
+        result,
+        authority_slug=authority_slug,
+        host=host,
+        origin=origin,
+        capture=capture,
+    )["stage1_cards"]
 
 class WBMSCSourceFixtureTests(unittest.TestCase):
     @classmethod
@@ -28,6 +53,7 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
 
     def test_exact_route_and_profile_identity(self):
         self.assertEqual(self.result["profile_id"], PROFILE_ID)
+        self.assertEqual(self.result["parser_id"], "WBMSC-RECRUITMENT-TABLE-CAPTURE-CANDIDATE-2026-11-25")
         self.assertEqual(self.result["listing_url"], LISTING_URL)
         self.assertEqual(self.result["pages_read"], 1)
 
@@ -46,7 +72,9 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
             fields = item["source_fields"]["wbmsc_recruitment_table"]
             self.assertEqual(item["title"], fixture["title"])
             self.assertEqual(fields["serial_text_raw"], fixture["source_row_number"])
+            self.assertEqual(fields["source_serial_raw"], fixture["source_row_number"])
             self.assertEqual(fields["recruitment_number_raw"], fixture["source_recruitment_number"])
+            self.assertEqual(fields["recruitment_reference_raw"], fixture["source_recruitment_number"])
             self.assertEqual(fields["display_date_raw"], fixture["source_display_date"])
             self.assertEqual(fields["attachment_href_raw"], fixture["source_attachment_href"])
             self.assertEqual(fixture["source_capture_sha256"], CAPTURE_SHA256)
@@ -83,10 +111,12 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
         self.assertEqual(self.result["state"], "PARTIAL")
         self.assertFalse(self.result["pagination_observed"])
         self.assertFalse(self.result["pagination_complete"])
-        self.assertEqual(self.result["stop_reason"], "PAGINATION_NOT_PROVEN")
-        self.assertEqual(build_stage1_cards(self.result, authority_slug="wbmsc-gov-in",
+        self.assertEqual(self.result["stop_reason"], "PAGINATION_TERMINAL_EVIDENCE_ABSENT")
+        gate = publication_result(self.result, authority_slug="wbmsc-gov-in",
             host="wbmsc.gov.in", origin="reconstructed-p4",
-            capture={"http_status": 200, "body_sha256": CAPTURE_SHA256}), [])
+            capture={"http_status": 200, "body_sha256": CAPTURE_SHA256})
+        self.assertEqual(gate["reason_code"], "READER_STATE_NOT_COMPLETE")
+        self.assertEqual(gate["stage1_cards"], [])
 
     def test_unrecognised_layout_is_not_empty_or_published(self):
         html = "<html><body><main>Unrelated page content</main></body></html>"
@@ -99,18 +129,23 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
             host="wbcsc.org.in", origin="reconstructed-p4",
             capture={"http_status": 200, "body_sha256": "a" * 64}), [])
 
-    def test_wrong_origin_is_rejected_before_parsing(self):
-        result = read_listing(self.html, "https://example.net/recruitment-notice.php")
-        self.assertEqual(result["state"], "PARTIAL")
-        self.assertEqual(result["stop_reason"], "LISTING_ORIGIN_MISMATCH")
-        self.assertEqual(result["items"], [])
+    def test_wrong_origin_and_same_origin_wrong_route_are_rejected(self):
+        wrong_origin = read_listing(self.html, "https://example.net/recruitment-notice.php")
+        self.assertEqual(wrong_origin["state"], "PARTIAL")
+        self.assertEqual(wrong_origin["stop_reason"], "LISTING_URL_MISMATCH")
+        self.assertEqual(wrong_origin["items"], [])
+
+        wrong_path = read_listing(self.html, "https://wbmsc.gov.in/another-recruitment-route.php")
+        self.assertEqual(wrong_path["state"], "PARTIAL")
+        self.assertEqual(wrong_path["stop_reason"], "LISTING_URL_MISMATCH")
+        self.assertEqual(wrong_path["items"], [])
 
     def test_missing_table_cell_is_recorded_not_silently_dropped(self):
         broken = self.html.replace("<td >1965</td>", "", 1)
         result = read_listing(broken, LISTING_URL)
         self.assertEqual(len(result["items"]), 67)
         reasons = [row["reason"] for row in result["row_errors"]]
-        self.assertIn("EXPECTED_FOUR_TABLE_CELLS", reasons)
+        self.assertIn("SOURCE_ROW_CELL_COUNT_MISMATCH", reasons)
         self.assertIn("CAPTURED_PROFILE_ROW_COUNT_MISMATCH", reasons)
         self.assertEqual(result["state"], "PARTIAL")
 
@@ -119,9 +154,43 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
                                    'href="https://example.net/away.pdf"', 1)
         result = read_listing(broken, LISTING_URL)
         self.assertEqual(len(result["items"]), 67)
-        self.assertEqual(result["row_errors"][0]["reason"], "OFF_ORIGIN_ATTACHMENT_REJECTED")
+        self.assertEqual(result["row_errors"][0]["reason"], "ATTACHMENT_NOT_SAME_ORIGIN_PDF")
         self.assertEqual(result["state"], "PARTIAL")
+        self.assertEqual(build_stage1_cards(result, authority_slug="wbmsc-gov-in",
+            host="wbmsc.gov.in", origin="reconstructed-p4",
+            capture={"http_status": 200, "body_sha256": CAPTURE_SHA256}), [])
 
+
+    def test_same_origin_non_pdf_attachment_is_rejected(self):
+        marker = 'href="./recruitment/wbmsc-recruitment-2112.pdf"'
+        mutated = self.html.replace(marker, 'href="./recruitment/not-a-pdf.txt"', 1)
+        self.assertNotEqual(mutated, self.html)
+        result = read_listing(mutated, LISTING_URL)
+        self.assertEqual(result["state"], "PARTIAL")
+        self.assertIn("ATTACHMENT_NOT_SAME_ORIGIN_PDF", [row["reason"] for row in result["row_errors"]])
+        self.assertEqual(build_stage1_cards(result, authority_slug="wbmsc-gov-in",
+            host="wbmsc.gov.in", origin="reconstructed-p4",
+            capture={"http_status": 200, "body_sha256": CAPTURE_SHA256}), [])
+
+    def test_pagination_marker_is_observed_but_never_terminal(self):
+        result = read_listing(self.html + '<div class="pager">Next</div>', LISTING_URL)
+        self.assertTrue(result["pagination_observed"])
+        self.assertFalse(result["pagination_complete"])
+        self.assertFalse(result["pagination"]["terminal_evidence"])
+        self.assertEqual(result["state"], "PARTIAL")
+        self.assertEqual(result["stop_reason"], "PAGINATION_TERMINAL_EVIDENCE_ABSENT")
+        self.assertEqual(build_stage1_cards(result, authority_slug="wbmsc-gov-in",
+            host="wbmsc.gov.in", origin="reconstructed-p4",
+            capture={"http_status": 200, "body_sha256": CAPTURE_SHA256}), [])
+
+    def test_exact_header_contract_is_required(self):
+        marker = '<td scope="col">RECRUITMENT NO</td>'
+        mutated = self.html.replace(marker, '<td scope="col">RECRUITMENT CODE</td>', 1)
+        self.assertNotEqual(mutated, self.html)
+        result = read_listing(mutated, LISTING_URL)
+        self.assertEqual(result["state"], "UNRECOGNISED")
+        self.assertEqual(result["stop_reason"], "TABLE_HEADER_MISMATCH")
+        self.assertEqual(result["items"], [])
 
 
 class _IndependentWBMSCTableExtractor(HTMLParser):
@@ -243,7 +312,7 @@ class WBMSCIndependentRawSourceParityTests(unittest.TestCase):
         # The independent extractor must not weaken the reader's incomplete-page guard.
         self.assertEqual(self.result["state"], "PARTIAL")
         self.assertFalse(self.result["pagination_complete"])
-        self.assertEqual(self.result["stop_reason"], "PAGINATION_NOT_PROVEN")
+        self.assertEqual(self.result["stop_reason"], "PAGINATION_TERMINAL_EVIDENCE_ABSENT")
         self.assertEqual(
             build_stage1_cards(
                 self.result,
