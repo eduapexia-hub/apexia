@@ -1,3 +1,7 @@
+## New report — 17 December 2026 (Session546)
+
+| [Session546 — WP-M5.7 P4-to-catalogue metadata crosswalk](SESSION-2026-12-17-546-senior-M5-WP-M5-7-catalogue-crosswalk.md) | Senior / `M5-R7-WP-M5-7-CATALOGUE-CROSSWALK-546` | Exact-host join matched all 16 P4 NEEDS-BROWSER hosts to current catalogue rows; role/status differences are triage flags only. O6 remains OPEN / NOT IMPLEMENTED. |
+
 ## New report — 17 December 2026 (Session545)
 
 | [Session545 — WP-M5.7 / O6 frozen P4 host-scope assessment](SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md) | Senior / `M5-R7-WP-M5-7-SCOPE-ASSESSMENT-545` | Reconciled P4's 145-host state split; proposed 16 browser-review candidates and kept 67 other non-parseable rows outside implementation pending evidence. O6 remains not implemented; owner scope/capture decision required. |
