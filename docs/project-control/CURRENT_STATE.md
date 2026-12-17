@@ -1,3 +1,13 @@
+## Session546 — WP-M5.7 P4-to-catalogue metadata crosswalk (17 December 2026)
+
+- Re-fetched PR #35; it remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, retaining PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Joined the 16 P4 NEEDS-BROWSER hosts to the current 268-authority catalogue by exact host string: 16/16 matches; all P4 sample_items=0. P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`; catalogue blob `49b08381ec2af26409c3714860d9a094c4295b2d`.
+- Added `docs/m5/WP_M5_7_SCOPE_CATALOGUE_CROSSWALK_SESSION546.md` and report `session-reports/SESSION-2026-12-17-546-senior-M5-WP-M5-7-catalogue-crosswalk.md`. Catalogue roles/statuses are review flags, not recruitment-source or family adjudication.
+- O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; no capture or reader implementation. 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND remain separate from the 16 candidate hosts.
+- CF-M5-07 G0 remains OPEN. B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session545 — WP-M5.7 / O6 frozen P4 scope assessment (17 December 2026)
 
 - Starting PR #35 HEAD `6b7a8c046c5b1dca969cf44e957acf071ae8012e`; OPEN / DRAFT / UNMERGED, unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.

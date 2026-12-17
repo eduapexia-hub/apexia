@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.27 · **Issued:** 17 December 2026  
+**Version:** 3.28 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -894,3 +894,10 @@ Full report: `docs/project-control/session-reports/SESSION-2026-12-17-543-senior
 - CF-M5-07 G0 remains OPEN. Session527 delegates evidence-based reconstruction/proposal preparation, not invented IDs, row adjudication or canonical changes; do not repeat Sessions523–526 recovery searches.
 - **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.**
 
+## Latest continuation checkpoint — Senior Session546 (17 December 2026)
+
+- PR #35 was re-fetched at Session546 start SHA `4033468450d023772fba00e5cbba3cbbe2c25b87`; preserve its PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch exact refs before any next write.
+- Session544 exact tested code candidate `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`, Actions `50044910308` SUCCESS 6/6, M5 Python 313/313. Sessions545–546 are documentation/evidence-only descendants; no app/test/workflow input changed. Do not rerun CI without executable input changes.
+- Session545 prepared a finite 16-host O6 review-candidate scope from frozen P4. Session546 joined all 16/16 to current authority catalogue by exact host. Catalogue roles/statuses and P4 routes are retained separately; no recruitment-feed, browser-only or family adjudication is inferred. See `docs/m5/WP_M5_7_SCOPE_CATALOGUE_CROSSWALK_SESSION546.md`.
+- O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; no source capture or reader code. Owner disposition of scope/capture mode is still required before acquisition or implementation.
+- CF-M5-07 G0 remains OPEN; no formal 13+2 identities invented. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

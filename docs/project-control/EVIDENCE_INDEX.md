@@ -1,3 +1,13 @@
+## Session546 — WP-M5.7 P4-to-catalogue metadata crosswalk (17 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-17-546-senior-M5-WP-M5-7-catalogue-crosswalk.md`.
+- Addendum: `../m5/WP_M5_7_SCOPE_CATALOGUE_CROSSWALK_SESSION546.md`.
+- P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`; current catalogue blob `49b08381ec2af26409c3714860d9a094c4295b2d`.
+- All 16 P4 NEEDS-BROWSER host rows join exactly by host string to the current authority catalogue (16/16); all have zero P4 sample_items. Catalogue role/status are review flags, not identity/family/recruitment-route adjudication.
+- O6 remains OPEN / NOT IMPLEMENTED. No live fetch or implementation. B2-F G-11 deferred; M5 not accepted; M6 closed/ineligible.
+
+---
+
 ## Session545 — WP-M5.7 / O6 host-scope proposal (17 December 2026)
 
 - Report: `session-reports/SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md`.
