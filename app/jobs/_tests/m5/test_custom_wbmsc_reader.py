@@ -122,7 +122,7 @@ class WBMSCSourceFixtureTests(unittest.TestCase):
         html = "<html><body><main>Unrelated page content</main></body></html>"
         result = read_listing(html, LISTING_URL)
         self.assertEqual(result["state"], "UNRECOGNISED")
-        self.assertEqual(result["stop_reason"], "UNRECOGNISED_LAYOUT")
+        self.assertEqual(result["stop_reason"], "TARGET_TABLE_MISSING_OR_AMBIGUOUS")
         self.assertEqual(result["items"], [])
         self.assertFalse(result["pagination_complete"])
         self.assertEqual(build_stage1_cards(result, authority_slug="wbcsc-org-in",
