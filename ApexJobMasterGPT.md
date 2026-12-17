@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.26 · **Issued:** 17 December 2026  
+**Version:** 3.27 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -884,4 +884,13 @@ Full report: `docs/project-control/session-reports/SESSION-2026-12-17-543-senior
 - PR #32 / #35 / #36 / #37 remain open/draft/unmerged; re-fetch refs before future stack operation. PR #35 code validation is bound to 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; later docs-only relay commits do not rerun CI absent code change.
 - B2G-8.3 remains OPEN/NOT SEALED; B2G-8.4/8.5/8.6 qualified seals preserved. B2-F G-11 remains DEFERRED/OPEN/NOT SEALED. F9.3-010 remains production DDL/ACL/RPC/migration hard blocker. M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
 - Report: docs/project-control/session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+
+## Latest continuation checkpoint — Senior Session545 (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; re-fetch exact refs before any write. Session545 began at `6b7a8c046c5b1dca969cf44e957acf071ae8012e`, retained PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`, and published control-only checkpoints. Latest observed PR head at manual update is `ef686d73da58bf11c13263d62403361bc5636abf`.
+- Session544 exact tested application/test/workflow candidate `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6` / Actions `50044910308` remains COMPLETED / SUCCESS 6/6, with M5 Python 313/313. All commits from that tested candidate to the Session545 tip are documentation/control-only; reuse evidence, no CI rerun required unless executable inputs change.
+- Session545 prepared `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md` from frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. The 16 NEEDS-BROWSER hosts are review candidates only (all P4 sample_items=0); the other 67 non-parseable rows remain held outside implementation. No host is asserted browser-only.
+- O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; Session545 is a scope proposal, not a browser capture, implementation, or criterion pass. A precise owner decision on the proposed candidate scope/capture mode is required before acquisition or implementation.
+- CF-M5-07 G0 remains OPEN. Session527 delegates evidence-based reconstruction/proposal preparation, not invented IDs, row adjudication or canonical changes; do not repeat Sessions523–526 recovery searches.
+- **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.**
 

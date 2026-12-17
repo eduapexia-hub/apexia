@@ -485,3 +485,11 @@ The 53/53 first-pass R10 joins remain traceability only. **M5 NOT ACCEPTED; M6 C
 - **O7 current exact PR event head:** `4648e2040b288ec0a00a45a856a0dfeed16d017f`, Actions `49899650614`, 4/6. Anonymous API, M5 Python, web regression and mail lifecycle passed; PostgreSQL 17 and B2G-7.3 container image pulls failed before tests (auth/429). Mark both suites NOT RUN, not test assertion failures. Exact full-pass source/test/workflow candidate `750d6a44...` / run `49887746048` remains separate and cannot be promoted to current-head 6/6.
 - Compare from `750d6a44...` to Session535 start: 27 ahead / 0 behind / 17 documentation/control paths. No code/test/fixture/workflow changes in that interval. ECR Public anonymous mirror is not a demonstrated safe fix because of shared source-IP 500GB/month limits and hosted-runner 429 experience; no registry, credential or paid-resource change.
 - The 53/53 joins remain traceability only; no gate promotion. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session545 addendum — O6 / WP-M5.7 frozen P4 scope proposal (17 December 2026)
+
+The matrix records **working revision 1.6** for O6 scope evidence only; no criterion is passed by this proposal. The frozen P4 source blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` reconciles 145 hosts: 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. Session545 enumerates the 16 NEEDS-BROWSER rows as review candidates only, all with zero P4 sample items; the other 67 non-parseable rows remain held outside the implementation set. No host is adjudicated browser-only and no external capture is authorised.
+
+Proposal: `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`. **O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED** pending explicit owner disposition of the candidate scope and capture mode. O1/O2/O3 remain PARTIAL / OPEN; O4 retains its bounded frozen-state/structural-only pass; O5 remains PARTIAL / BLOCKED; O7 remains automated exact-candidate CI PASS at `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`, Actions `50044910308`, 6/6. CF-M5-07 G0 remains OPEN. B2G-8.3 OPEN / NOT SEALED. **B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---

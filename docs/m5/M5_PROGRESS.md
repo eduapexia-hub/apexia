@@ -228,3 +228,6 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Updated R10 matrix to revision 1.3 and project-control relay records. No Session533 code/test/fixture/workflow change or new CI run. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
 - Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
 
+## Session545 — WP-M5.7 / O6 host-scope proposal (17 December 2026)
+
+A source-meta-check of frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` reconciled 145 hosts into 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. The 16 NEEDS-BROWSER rows are review candidates only (all have zero P4 sample items); the other 67 non-parseable rows remain held outside the archive-reader implementation set. No host is adjudicated browser-only. Proposal: `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`. O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED pending explicit owner disposition of exact scope/capture mode. No live capture, new source acquisition, reader implementation, CI dispatch or production change.
