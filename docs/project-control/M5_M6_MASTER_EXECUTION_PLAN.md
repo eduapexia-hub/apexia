@@ -1,3 +1,8 @@
+## Session541 — O2 custom ASP/JSP parity update (17 December 2026)
+
+Exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) SUCCESS 6/6; M5 Python 310/310. Independent raw HTML extraction now compares 15 WBCSC and 68 WBMSC source items to reader output. This is test-only over pinned captures; both readers retain PARTIAL pagination and zero Stage 1. O2 remains PARTIAL / OPEN and no criterion is passed by this test-only delta. O1/O3 partial; O5 blocked; O6 not implemented; O7 automated CI pass only with manual/device/deployed/privacy QA outstanding. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
 ## Session538 — exact M5 candidate and control update (17 December 2026)
 
 PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`; exact test candidate is `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) completed SUCCESS on that exact pull_request event head, 6/6 jobs.
