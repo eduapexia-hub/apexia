@@ -3528,5 +3528,27 @@ Owner confirms associates regularly check the proposed inbox in owner's absence.
 | Production migration registry (F9.3-010) | BLOCKED / NO REGISTRY | supabase_migrations schema/table absent; do not replay snapshot or validation-only migrations. |
 | Overall B2G-9.3 | IN PROGRESS / NOT ACCEPTED / NOT SEALED | Production security correction requires live baseline, isolated validation and explicit approval. |
 
+## Session 514 — B2G-8.3 lineage artifact verified; acceptance gates remain open
 
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Exact-release source/output lineage metadata | **IMPLEMENTED / CI VERIFIED** | Actions #386 6/6; B2G-8.3 32/32; 43 Git objects, 6 snapshots, 4 producer workstreams; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e independently recomputed. Metadata only; no blob contents read. |
+| Independent source/publisher trust root | **OPEN** | Manifest is unsigned and not a trust root. Require separately anchored verifier and owner risk decision. |
+| RL1/R9 27-post disposition | **OWNER DECISION REQUIRED** | Do not semantically review the 27 posts or composites until explicit disposition. |
+| Legacy search-index lifecycle | **OPEN** | Identify producer/consumer/owner before retention or deletion. |
+| HTTP/device/atomic/deployed lifecycle | **OPEN** | Obtain exact HTTP headers/redirect evidence, real transfer and device storage measurements, atomic recovery/rollback/quota/concurrency and browser/Android tests. |
+| Offline cache admission | **NOT AUTHORIZED** | 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Service worker cannot consume the manifest. |
+| Overall M5 acceptance / M6 eligibility | **M5 NOT ACCEPTED / M6 CLOSED** | All cross-package R10 and owner gates must close before M5 acceptance. |
 
+## Session 515 — B2G-8.3 sitemap lineage evidence update
+
+| Gate | Status | Evidence / next action |
+|---|---|---|
+| Feeds and sitemap producer lineage | **IMPLEMENTED / CI VERIFIED** | Actions #391; schema v3; 46 file blobs, 1 directory tree and 1 absence assertion; allowlist/robots/tree/root sitemap mapped; retired Jobs-only sitemap absent; P4 sitemap 31/31; 688 URLs, zero missing, zero failed responses. |
+| Exact-release metadata-only lineage | **IMPLEMENTED / CI VERIFIED** | B2G-8.3 suite 34/34; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed; no blob/tree contents read. |
+| Independent source/publisher trust root | **OPEN** | Manifest is unsigned and not a trust root. Require separately anchored verifier and owner risk decision. |
+| RL1/R9 27-post disposition | **OWNER DECISION REQUIRED** | Do not semantically review the 27 posts or composites until explicit disposition. |
+| Legacy search-index lifecycle | **OPEN** | Identify producer/consumer/owner before retention or deletion. |
+| HTTP/device/atomic/deployed lifecycle | **OPEN** | Obtain exact HTTP headers/redirect evidence, real transfer and device storage measurements, atomic recovery/rollback/quota/concurrency and browser/Android tests. |
+| Offline cache admission | **NOT AUTHORIZED** | 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Service worker cannot consume the manifest. |
+| Overall M5 acceptance / M6 eligibility | **M5 NOT ACCEPTED / M6 CLOSED** | All cross-package R10 and owner gates must close before M5 acceptance. |

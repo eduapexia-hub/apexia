@@ -2439,3 +2439,42 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-16 (Session 509)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md](SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md) | Sole Senior — B2G-8.3 resource inventory | Added read-only deterministic public-resource inventory and eight tests. Exact Actions run 49658748160 passed 6/6; B2G-8.3 tests 14/14. Build inventory: 795 resources / 44,058,197 raw bytes / 6,724,728 synthetic gzip estimate; zero admitted. Trust, actual HTTP/device measurements and runtime cache validation remain open. |
+
+
+## New report — 16 December 2026 (Session 510)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md](SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md) | Sole Senior — B2G-8.3 nested Life worker retirement | Found and retired the second `/jobs/life/` caching worker, aligned Life with root PWA worker, added cleanup/failure tests and corrected inventory classification. Exact integrated Actions 49662184232 SUCCESS 6/6; B2G-8.3 17/17, M5 Python 294/294, M3 Life 189/189. Zero cache resources admitted; B2G-8.3 remains open pending trust, resource admission, budgets and browser/Android gates. |
+
+
+## New report — 16 December 2026 (Session 511)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md](SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md) | Sole Senior — B2G-8.3 resource-specific provenance/freshness/schema policy | Added deterministic per-path review-only mapping for core datasets, search indexes, Life catalogue, static assets, route HTML, controls and unknown resources; notices/vacancies remain network-only. Ten local tests pass; exact integrated CI pending at initial publication; zero cache admissions. |
+
+
+## New report — 16 December 2026 (Session 512)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md](SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md) | Sole Senior — B2G-8.3 producer and generation-lineage matrix | Mapped JSON/CSV, feeds, search and Life catalogue producers; added read-only CI byte-parity check (5/5). No common generation ID exists; recorded unresolved RL1/R9 owner decision for 27 untraced public posts. Run #377 6/6; zero cache admission. |
+
+
+## New report — 16 December 2026 (Session 513)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md](SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md) | Sole Senior — B2G-8.3 unsigned source/output lineage manifest | Added read-only manifest covering 30 artifacts, 6 source snapshots and 4 workstreams; CI run #381 passed 6/6, B2G-8.3 31/31, M5 Python 294/294 and CSV parity 5/5. Manifest is unsigned/non-authoritative with zero cache admission; 27-post owner decision and other trust/runtime gates remain open. |
+
+| 514 | 16 Dec 2026 | B2G-8.3 metadata-only lineage hardening | Replaced Session513 content-reading manifest with exact-release Git tree/blob metadata only. Actions #386 6/6; B2G-8.3 32/32; M5 Python 294/294; Life 189/189; CSV parity 5/5. Full 43-object artifact retained; unsigned, zero cache admission; owner and trust/runtime gates remain open. |
+
+| 515 | 16 Dec 2026 | B2G-8.3 sitemap and route-tree lineage | Expanded schema v3 to map root sitemap, allowlist, robots.txt, exact public/jobs tree SHA and retired sitemap absence. Actions #391 6/6; B2G-8.3 34/34; P4 sitemap 31/31; M5 Python 294/294; Life 189/189; CSV parity 5/5. 688 Jobs URLs; zero missing/failed. Metadata only; unsigned; zero cache admission. |

@@ -419,7 +419,18 @@ async function start() {
   status("");
 }
 start().catch(() => status("The Life Engine could not start. Your saved profile is unchanged."));
-// Offline: the service worker (same-origin, scoped to /jobs/life/) precaches this section after one visit.
-if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-  navigator.serviceWorker.register("/jobs/life/sw.js", { scope: "/jobs/life/" }).catch(() => {});
+// The Life Engine shares the single origin-root PWA worker. Existing installations
+// may still have the retired /jobs/life/ registration; request its update so the
+// compatibility shim can remove only its own cache namespace and unregister itself.
+async function registerSharedPwaWorker() {
+  if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
+  try {
+    await navigator.serviceWorker.register("/sw.js", { scope: "/" });
+    const legacyScope = new URL("/jobs/life/", location.origin).href;
+    const legacy = await navigator.serviceWorker.getRegistration(legacyScope);
+    if (legacy && legacy.scope === legacyScope) await legacy.update();
+  } catch {
+    // Service-worker support is optional; Life Engine remains network-first.
+  }
 }
+registerSharedPwaWorker();

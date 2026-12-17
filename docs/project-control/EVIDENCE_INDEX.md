@@ -3287,3 +3287,66 @@ Sessions 349–351 are read-only source/metadata investigations and project-cont
 
 
 - Session 483 addendum: A–P definitions recovered from `docs/m5/M5_BASELINE.md` and mapped in R10 v0.2; exact evidence joins remain open. CF-M5-13 keeps O1–O7 owner confirmation pending.
+
+
+## Session 509 — B2G-8.3 deterministic public-resource inventory
+
+- Technical note: `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`; session report: `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; work ID `B2G83-RESOURCE-INVENTORY-509`.
+- Candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`, PR #37; run [49658748160](https://github.com/eduapexia-hub/apexia/actions/runs/49658748160) SUCCESS 6/6; B2G-8.3 command 14/14 PASS.
+- Inventory on workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 public entries, 44,058,197 raw bytes, 6,724,728 synthetic gzip estimate, 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Class counts: CONTROL_OR_NAVIGATION 4; GENERATED_JOBS_PAGE_REVIEW 726; OTHER_PUBLIC_FILE_REVIEW 39; OVERSIZED_BLUEPRINT 1; PUBLIC_DATASET_REVIEW 16; STATIC_ASSET_CANDIDATE_REVIEW 9.
+- Inventory SHA is unsigned and does not authenticate publisher/origin. Synthetic gzip is not actual HTTP/CDN transfer or device storage. No cache writes/resource admission; worker remains network-only; no key/secret/production change.
+
+
+## Session 510 — B2G-8.3 Life worker retirement and inventory correction
+
+- Report: `session-reports/SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md`; work ID `B2G83-LIFE-SW-RETIRE-510`; finding `B2G83-F-LIFE-SW-001`.
+- PR #37 code/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; exact Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6. B2G-8.3 tests 17/17, M5 Python 294/294, M3 Life 189/189.
+- Legacy nested Life worker replaced by a bounded retirement shim; only positively owned `apexia-life-*` cache namespaces are deleted; cleanup is awaited before unregister. Life client now joins the root PWA worker. Inventory path classified CONTROL_OR_NAVIGATION, NOT_ADMITTED.
+- Refreshed inventory on workflow release identity `778c5ba61f550df1cafea1adb964a7d4821f2b30`: 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`.
+- No deployed/browser/Android cache lifecycle verification; trust root, real transfer/device measurement, per-class eligibility/freshness/schema, atomic recovery/rollback/quota gates remain open. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED. No production changes.
+
+
+## Session 511 — B2G-8.3 resource policy evidence
+
+- Implementation: scripts/b2g83/resource-policy.mjs; tests: tests/b2g83/resource-policy.test.mjs; command: npm run policy:b2g83; integrated workflow includes a read-only policy summary after inventory generation.
+- Technical contract: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
+- Exact report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md.
+- Local Node fixture tests: 10/10 PASS. Integrated exact-head Actions result pending at initial publication. Policy review is unsigned/non-authenticating, not a service-worker allowlist, and reports zero admitted resources.
+
+
+## Session 512 — producer-lineage and CSV evidence
+
+- Technical matrix: docs/b2g/B2G-8.3_RESOURCE_PRODUCER_LINEAGE_SESSION512_2026-12-16.md.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-16-512-senior-M5-B2G8-3-producer-lineage.md.
+- [Integrated GitHub Actions run #377](https://github.com/eduapexia-hub/apexia/actions/runs/49768098124), exact tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb, SUCCESS 6/6 jobs.
+- M5 Python: 294/294; B2G-8.3 worker+policy: 27/27; static CSV parity: 5/5 byte-identical.
+- Inventory digest 2cb7da8b0f93be770a3ef849d16dc6d3063eb4ec478276eb122b1e2c29ef7a89; policy digest 1074f5ab9b2806093f0c91aeddc170a9064a8a1efdfb5ebb5e552dd9285cfe2a. 795 entries, zero admitted.
+- Owner decision blocker: 27 untraced posts remain publicly exposed by later R9 agent decision conflicting with historical RL1; no data altered.
+
+
+## Session 513 — unsigned lineage manifest evidence
+
+- Technical record: docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION513_2026-12-16.md.
+- Session report: docs/project-control/session-reports/SESSION-2026-12-16-513-senior-M5-B2G8-3-lineage-manifest.md.
+- [Actions run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787): PR #37 code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf, SUCCESS 6/6.
+- M5 Python 294/294; B2G-8.3 worker+policy+lineage 31/31; static CSV parity 5/5.
+- Manifest: 30 artifacts / 6 source snapshots / 4 workstreams / 1 unmapped legacy search index / 1 owner disposition item; digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. Trust false; cache admission zero.
+- Inventory: 795 entries; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. Policy dispositions: 58 review-required, 4 network-only, 726 route responses network-only, 6 control-only, 1 excluded.
+
+## Session 514 — metadata-only lineage artifact
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-514-senior-M5-B2G8-3-metadata-only-lineage-hardening.md`.
+- Technical record: `docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION514_2026-12-16.md`.
+- [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227): PR #37 head 395bbf4d6965fa4539b1cedbc2e781dec5cf9400, SUCCESS 6/6; B2G-8.3 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5.
+- Artifact ID 16986485535; 43 Git objects / 6 snapshots / 4 workstreams / 1 unmapped legacy index / 1 owner gate; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e (independently recomputed).
+- Git metadata only; no dataset content read/parsed; unsigned, no trust-root status, zero cache admission. 795 resources, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.
+
+## Session 515 — sitemap-inclusive lineage artifact
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-515-senior-M5-B2G8-3-sitemap-tree-lineage.md`.
+- Technical record: `docs/b2g/B2G-8.3_LINEAGE_MANIFEST_SESSION515_2026-12-16.md`.
+- [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588): PR #37 tested head 64058843299662b190f83616a4d1695cbccf287e, SUCCESS 6/6; B2G-8.3 34/34; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5.
+- Artifact ID 16986257156; name `b2g83-resource-lineage-62d3c2aa1389b76106093faea13eb1740af59a2c`; 46 file blobs, 1 directory tree, 1 absent path; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed.
+- Sitemap producer maps allowlist, robots.txt, `public/jobs` tree SHA, `public/sitemap.xml` output and absent retired `public/jobs/sitemap.xml`; 688 URLs, zero missing, zero failed responses.
+- Metadata only; no blob/tree contents read/parsed; unsigned, no trust-root status, zero cache admission. 795 resources, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.

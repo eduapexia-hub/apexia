@@ -1092,3 +1092,42 @@ The active production database has no supabase_migrations schema or schema_migra
 ## Session 463 addendum — mail_log ACL nuance
 
 has_table_privilege confirms anon/auth have all seven privileges on public.mail_log, including TRUNCATE and REFERENCES. RLS does not protect those whole-table operations. No direct HTTP exploit path was demonstrated, but F9.3-011 is recorded as P1 least-privilege exposure. No production change was made.
+
+
+## Current project checkpoint — Senior Session 509 (16 December 2026)
+
+- B2G-8.3 deterministic public-resource inventory generator implemented under owner-authorised D-B2G-033. PR #37 OPEN/DRAFT/UNMERGED, based directly on PR #32 exact head.
+- Exact integrated Actions run 49658748160 SUCCESS 6/6 on PR head `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; B2G-8.3 test command 14/14 PASS. Resource inventory generated for workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 files / 44,058,197 raw bytes / 6,724,728 synthetic gzip estimate; 794 NOT_ADMITTED, 1 EXCLUDED, zero cache eligible; digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Inventory is unsigned and review-only; gzip is not HTTP transfer/device budget; no resource admitted and service worker remains network-only. Trusted root, freshness/schema, real transfer/device, atomic snapshot and browser/Android runtime gates remain open. B2G-8.3 IN PROGRESS / NOT SEALED.
+- PR #35/#36 are parallel M5 R10/WBMSC branches (Sessions507/508); PR #37 is B2G-8.3; PR #32 is parent. All OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical record `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.
+
+
+## Current project checkpoint — Senior Session 510 (16 December 2026)
+
+B2G-8.3 PR #37 received a bounded correction for the legacy Life Engine second service worker. It previously precached the Life section and cached same-origin GETs, which the root-worker-only Session347 review had missed. The generator/browser client now converge on the root PWA worker; the nested path is a one-time cache-retirement shim that removes only `apexia-life-*` caches after activation and unregisters only after cleanup succeeds. The inventory classifies the path as control/navigation. No content is admitted to Cache Storage.
+
+Exact Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6 on source/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; B2G-8.3 tests 17/17, M5 Python 294/294 and M3 Life Engine 189/189 PASS. Refreshed inventory: 795 entries, 44,057,110 decoded bytes, 6,724,520 synthetic gzip estimate, 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`. Actual HTTP transfer/device budget and browser/Android cache lifecycle remain unverified. B2G-8.3 IN PROGRESS / NOT SEALED. PR #37 remains OPEN/DRAFT/UNMERGED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session510 report and technical addendum.
+
+
+## Current project checkpoint — Senior Session 511 (16 December 2026)
+
+Added a B2G-8.3 resource-specific policy overlay on PR #37. It explicitly maps notices/vacancies/RSS to network-only with no stale fallback; search-index files to composite review; nine corpus exports to review-only with no freshness mapping; Life catalogue to review-only; versioned brand/code contracts without admitting current unversioned URLs; generated HTML to network-only route response; controls to control-only; unknown files to review-required; and the oversized blueprint remains excluded. Ten focused local tests pass. Integrated exact-head Actions are pending at initial publication. No cache resource is admitted and the policy is not used by the service worker. B2G-8.3 remains open/not sealed; M5 not accepted; M6 closed. See Session511 report and technical policy record.
+
+
+## Current checkpoint — Senior Session 512 (16 December 2026)
+
+PR #37 integrated run #377 passed 6/6 jobs. M5 Python 294/294, B2G-8.3 worker+policy 27/27, and read-only Jobs CSV parity 5/5. The 795-entry inventory admits zero resources. Session512 mapped dataset/feed/search/Life producers and found no common generation ID. An owner decision remains: 27 UNTRACED posts were restored publicly under an R9 AGENT DECISION contrary to historical RL1; its cited approval record is absent from repo/history. No data change was made; explicit owner disposition is required before offline review of these records/composites. See Session512 report and technical matrix.
+
+
+## Current checkpoint — Senior Session 513 (16 December 2026)
+
+PR #37 latest tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf passed Actions run #381, 6/6. The new unsigned lineage manifest binds 30 files across 6 source snapshots and 4 workstreams, while identifying 1 legacy unmapped search-index artifact and 1 owner-disposition observation. B2G-8.3 tests 31/31; M5 Python 294/294; CSV parity 5/5. Cache admission remains zero. The RL1/R9 dispute for 27 UNTRACED public posts and independent trust/HTTP/device/atomic/browser lifecycle gates remain open. See Session513 report and technical note.
+
+## Current checkpoint — Senior Session 514 (16 December 2026)
+
+Session514 hardened the B2G-8.3 lineage generator to read exact-release Git tree/blob metadata only. Actions run #386 passed 6/6; B2G-8.3 32/32, M5 Python 294/294, Life Engine 189/189 and CSV parity 5/5. Full artifact: 43 Git objects, 6 snapshots, 4 workstreams, 1 unmapped legacy search-index and 1 owner-disposition gate; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e (independently recomputed). No blob contents were read; cache admission remains zero. See Session514 report and technical note. [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227).
+
+## Current checkpoint — Senior Session 515 (16 December 2026)
+
+Session515 completed the feeds sitemap lineage: allowlist, robots.txt, root sitemap output, exact `public/jobs` tree SHA and explicit absence of the retired Jobs-only sitemap. Actions #391 passed 6/6; B2G-8.3 34/34; sitemap/P4 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. The metadata-only manifest has 46 file blobs, 1 tree object and 1 absence assertion; digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed. No contents read; zero cache admission. [Actions run #391](https://github.com/eduapexia-hub/apexia/actions/runs/49773055588).

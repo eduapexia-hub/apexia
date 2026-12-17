@@ -263,3 +263,74 @@ The full A–P headings and criteria have been found in `docs/m5/M5_BASELINE.md`
 - F9.3-011 remains OPEN; F9.3-010 remains OPEN / HARD BLOCKER; F9.3-007 remains OPEN. B2G-9.3 stays owner-accepted with qualifications for development progression only; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - Report: session-reports/SESSION-2026-12-15-496-senior-b2g93-extension-schema-and-execution-consumer-crosscheck.md; caller-map addendum: POSTGRES_EXTENSION_SQL_CALLERS_SESSION494_2026-12-15.md.
 - Next: obtain owner-authorized managed Data API settings (enabled state, Exposed Schemas, per-function toggles) and external-consumer confirmation; configure the current publishable key and URL as GitHub Actions Variables before rerunning the existing API probe. No production privilege or API setting change without exact separate approval and authoritative baseline.
+
+
+## Senior Session 509 — B2G-8.3 deterministic public-resource inventory (16 December 2026)
+
+- Work ID `B2G83-RESOURCE-INVENTORY-509`; starting parent `0dcd939d3db6d1c286cfcd75b111690963c330db`; tested candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; PR #37 OPEN/DRAFT/UNMERGED based on PR #32 branch.
+- Added deterministic offline inventory generator `scripts/b2g83/resource-inventory.mjs`, eight tests, `inventory:b2g83` package command and integrated workflow summary. Exact run 49658748160 SUCCESS 6/6; B2G-8.3 tests 14/14 PASS.
+- Workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc`: 795 files; 44,058,197 raw bytes; 6,724,728 synthetic gzip estimate; class counts 4/726/39/1/16/9; dispositions 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted; inventory digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`.
+- Inventory is unsigned/review-only; SHA-256 is not publisher authenticity; gzip is not real HTTP/device measurement. Worker remains network-only; no signing keys, secrets, database, production cache, deployment, paid resource or PR lifecycle action.
+- B2G-8.3 overall remains IN PROGRESS / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Report `docs/project-control/session-reports/SESSION-2026-12-16-509-senior-M5-B2G8-3-deterministic-resource-inventory.md`; technical note `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md`.
+
+
+## Senior Session 510 — B2G-8.3 nested Life worker retirement (16 December 2026)
+
+- Work ID `B2G83-LIFE-SW-RETIRE-510`; finding `B2G83-F-LIFE-SW-001`. Continued PR #37 after Session509; starting source head `afcba3806eeef57cd7577261ed4d52867077d3a4`; parent/base remains PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Source review found `public/jobs/assets/life.js` registering a second worker at `/jobs/life/sw.js`, with its own precache, fetch interception and cache writes. The worker included profile/calendar/exam pages and catalogue. This contradicted B2G-8.1's single-worker rule and showed Session347's root-worker-only network-only statement did not describe the complete application.
+- Corrected PR #37: generator emits a one-time legacy worker retirement shim; maintained and generated Life clients match and register the root worker, requesting update of any legacy scoped registration; nested path deletes only `apexia-life-*` caches after activation and unregisters only after awaited deletion; added cleanup-failure and shared-worker tests; resource inventory marks the nested worker CONTROL_OR_NAVIGATION / NOT_ADMITTED; replaced the obsolete offline-playwright contract with a network-required probe.
+- Exact source/test candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f`; PR #37 OPEN/DRAFT/UNMERGED. Integrated Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6. Exact run: M5 Python 294/294; M3 Life Engine 189/189; B2G-8.3 17/17; TypeScript/build/client and full web regressions, B2G-7.3, clean PG17, read-only Jobs API, B2G-8.4/8.5/8.6 and mail-lifecycle jobs all SUCCESS.
+- Workflow inventory identity `778c5ba61f550df1cafea1adb964a7d4821f2b30`; digest `70512ec85b36f4140dea31432bdb4a2ed024092c38488cb3e1acbfbdc5a23e56`; 795 public entries; 44,057,110 decoded bytes; 6,724,520 synthetic gzip estimate; class counts CONTROL_OR_NAVIGATION 5, GENERATED_JOBS_PAGE_REVIEW 726, OTHER_PUBLIC_FILE_REVIEW 38, OVERSIZED_BLUEPRINT 1, PUBLIC_DATASET_REVIEW 16, STATIC_ASSET_CANDIDATE_REVIEW 9; 794 NOT_ADMITTED, 1 EXCLUDED, zero admitted.
+- Source/code and CI are verified; browser/Android legacy migration, actual HTTP transfer/device budgets, trusted release root/key custody, semantic allowlist/freshness/schema, staged snapshot recovery/quota/rollback, and production deployment remain OPEN / NOT RUN. Synthetic gzip is not actual transfer/device evidence. B2G-8.3 remains IN PROGRESS / NOT SEALED.
+- D-B2G-033 is the existing authority for development. No production cache activation/deployment, DB/schema/Auth/RLS, secrets/key custody, billing, data mutation, merge, PR close/retarget or other lifecycle action. M5 NOT ACCEPTED; B2-F G-11 DEFERRED; M6 CLOSED / NOT ELIGIBLE.
+- Next: continue bounded resource-specific provenance/freshness/schema and trust-root design using the updated inventory; keep every resource NOT_ADMITTED until B2G-8.2 evidence is complete. Report: `session-reports/SESSION-2026-12-16-510-senior-M5-B2G8-3-life-worker-retirement.md`.
+
+
+## Senior Session 511 — B2G-8.3 resource provenance/freshness/schema policy (16 December 2026)
+
+- Work ID B2G83-RESOURCE-POLICY-MAP-511; PR #37 starting head 6135886fe2bdfcfdfcb6934c2ee89b146858955f, branch senior/m5-b2g83-release-inventory-2026-12-16, base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added deterministic review-only policy module scripts/b2g83/resource-policy.mjs, ten focused tests, npm policy:b2g83 command and integrated CI summary. Existing test:b2g83-sw wildcard includes the new tests.
+- Exact-path mapping: notices/vacancies/RSS network-only; composite search indexes review-only with strictest constituent freshness; nine corpus JSON/CSV exports review-only with no assigned freshness pending schema/producer/generation/parity; Life catalogue review-only; versioned brand/code assets mapped to B2G-8.1 limits but current unversioned URLs remain not admitted; whole generated HTML route responses network-only; controls control-only; blueprint excluded; unknown paths fail closed.
+- Local focused tests 10/10 PASS. Exact integrated CI for candidate f9ebda4d84abb92f92a24d044a008c877d3b2119 is pending at initial publication; no CI success claim yet.
+- No service-worker/runtime/public data/database/Auth/RLS/secret/signing-key/Cache Storage/deployment change. All resources remain non-admitted; trust root, producer/schema/freshness validation, HTTP/device budgets, atomic recovery/rollback/quota and browser/Android validation remain open.
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-511-senior-M5-B2G8-3-resource-policy-review.md. Technical note: docs/b2g/B2G-8.3_RESOURCE_POLICY_REVIEW_SESSION511_2026-12-16.md.
+
+
+## Senior Session 512 — B2G-8.3 producer lineage and CSV parity (16 December 2026)
+
+- Work ID B2G83-PRODUCER-LINEAGE-512; PR #37 CI-tested head 11c97abd7abaeb383e575fbcc74f1a39e7f819fb; base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added read-only package command check:jobs-static-csv and integrated workflow step. Run #377 passed 5/5 byte-identical projections: authorities, exams, posts, notices and registers CSV. No write or data regeneration used.
+- Mapped source snapshots and producers: JSON → five CSV projections; relations+authorities → vacancies/RSS; authorities/exams/posts/registers/relations+M2 aliases → current search outputs; Jobs exams/authorities + M3 rules/coverage/windows/patterns + F1 syllabus → Life catalogue.
+- Recorded exact source blob SHAs, current row shapes, producer paths, 658 legacy versus 662 active search output discrepancy, and absence of shared generation ID in docs/b2g/B2G-8.3_RESOURCE_PRODUCER_LINEAGE_SESSION512_2026-12-16.md.
+- Governance blocker: historical F1/RL1 says 27 UNTRACED posts internal-only; later R9 restored 348 by AGENT DECISION and its cited AD-FX17-2 record is absent. Current relations metadata confirms all 348 are public. No data change made; owner disposition required before offline review of those records or composites.
+- Run #377 6/6 jobs; M5 Python 294/294; B2G-8.3 worker+policy 27/27; CSV parity 5/5. Inventory 795, zero admitted. No trust-root, HTTP/device, Android/deployment proof.
+- Next: deterministic unsigned/read-only lineage manifest; keep zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+
+## Senior Session 513 — B2G-8.3 unsigned source/output lineage manifest (16 December 2026)
+
+- Work ID B2G83-LINEAGE-MANIFEST-513; PR #37 tested code head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf; base PR #32 head 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Added scripts/b2g83/lineage-manifest.mjs, four negative/contract tests, npm lineage:b2g83 command and integrated CI step. Manifest binds 30 current artifacts, 6 source snapshots and 4 producer workstreams, recording Git blob SHA-1, SHA-256, byte length and JSON shape.
+- Legacy public/data/jobs/search-index.json is retained as 1 unmapped artifact (no active client/producer found in inspected chain). Manifest includes 1 owner disposition observation for RL1/R9 27-post disagreement and keeps DB snapshot/source-system revision null.
+- Manifest digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10; unsigned, not a trust root, not consumed by worker, zero cache admission.
+- Actions run #381 SUCCESS 6/6; B2G-8.3 worker+policy+lineage tests 31/31; M5 Python 294/294; CSV parity 5/5. Run: https://github.com/eduapexia-hub/apexia/actions/runs/49769810787.
+- No source data, database, runtime, cache, secret, signing key, deployment or PR lifecycle change. Trust root, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open.
+- Next: owner disposition of 27 UNTRACED posts; legacy index lifecycle classification; controlled non-production HTTP/device/lifecycle test plan while keeping zero admission. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Senior Session 514 — B2G-8.3 metadata-only lineage hardening (16 December 2026)
+
+- Work ID B2G83-LINEAGE-METADATA-514; PR #37 branch head `395bbf4d6965fa4539b1cedbc2e781dec5cf9400`; exact PR merge/test tree `2e05530f7d1e2c2800a75c9a900f7052fd9b0724`.
+- Replaced Session513 content-reading JSON-shape/content-hash manifest with exact-release Git tree/blob metadata only. The generator does not open source, output, generator or consumer contents; it validates full commit SHA, exact paths, regular blobs and sizes.
+- Actions run #386 SUCCESS 6/6; B2G-8.3 32/32; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Inventory 795, 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted.
+- Uploaded full artifact ID 16986485535; 43 Git objects, 6 snapshots, 4 workstreams, 1 unmapped legacy search-index, 1 owner gate. Digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e independently recomputed.
+- First #385 attempt failed one unsafe-path test fixture ordering assertion; corrected fixture and exact-head #386 passed. Session513 manifest digest is superseded.
+- No dataset contents, canonical data, DB, schema, secrets, deployment or PR lifecycle changed. No resource admitted. M5 NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED.
+
+## Senior Session 515 — B2G-8.3 sitemap and route-tree lineage (16 December 2026)
+
+- Work ID B2G83-SITEMAP-LINEAGE-515; PR #37 tested head `64058843299662b190f83616a4d1695cbccf287e`; merge/test tree `62d3c2aa1389b76106093faea13eb1740af59a2c`.
+- Expanded metadata-only lineage schema to v3: vacancy/RSS/sitemap producer now records allowlist, robots.txt, `public/jobs` tree SHA, root sitemap output and retired Jobs-only sitemap absence.
+- Actions #391 SUCCESS 6/6; B2G-8.3 34/34; service worker 28/28; resource policy 10/10; deletion 16/16; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. Sitemap 688 Jobs URLs, zero missing and zero failed responses.
+- Full artifact ID 16986257156; 46 file blobs, 1 directory tree, 1 absent-path assertion; 6 source snapshots, 4 workstreams, 1 unmapped legacy index, 1 owner gate. Digest 0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0 independently recomputed.
+- No blob/tree contents read or parsed. Inventory 795; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. No trust root or cache authorization.
+- Session515 supersedes Session513/514 manifest scope/digests. No canonical data, DB, schema, secrets, deployment or PR lifecycle changed. M5 NOT ACCEPTED; M6 CLOSED.

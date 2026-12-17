@@ -302,3 +302,30 @@ A milestone changes only when its frozen criteria and owner gates are met. Quali
 ## Session 475 addendum — B2G-9.3 least-privilege evidence (12 December 2026)
 
 F9.3-011 now has exact read-only object-level evidence for 104 non-owner MAINTAIN tuples plus target-schema default ACL groupings. Existing postgres-owned public defaults grant client privileges for future public objects and require a tested least-privilege redesign. Provider-owned defaults are kept outside application writes. See Session 475 report and updated Jobs Data API design. F9.3-010 remains a hard production-DDL blocker because the CLI-generated schema-only baseline and migration provenance are still absent. No production changes; B2G-9.3 remains open and 9.4 remains unstarted.
+
+
+## Session 509 addendum — B2G-8.3 deterministic public-resource inventory
+
+- Under D-B2G-033, added an offline deterministic generator and CI summary; PR #37 OPEN/DRAFT/UNMERGED. Candidate `dd435620281bdb52e48d4a4f7740a3ddf4b81c1a`; Actions 49658748160 SUCCESS 6/6, B2G-8.3 tests 14/14 PASS.
+- The exact workflow checkout SHA `0776457af7a36176b7ed9b2c7673d25265c561cc` inventoried 795 public resources (44,058,197 raw bytes, 6,724,728 synthetic gzip estimate); 794 NOT_ADMITTED, one oversized blueprint EXCLUDED, zero admitted. This is not actual HTTP transfer or device storage measurement.
+- Inventory digest `06d3e9498bb4f5bdc14c42a938be5c0013e28c0e80e2c95212fd632e638d18b3`. The inventory is unsigned and review-only; it does not resolve origin trust/authenticity. Worker remains network-only.
+- B2G-8.3 remains IN PROGRESS / NOT SEALED pending trust-root, exact resource admission/freshness/schema, staged atomicity, device/browser and owner acceptance gates. See `docs/b2g/B2G-8.3_RESOURCE_INVENTORY_GENERATOR_SESSION509_2026-12-16.md` and Session509 report.
+
+
+## Session 513 continuation — B2G-8.3 source lineage evidence
+
+The unsigned, review-only source/output lineage manifest is implemented at scripts/b2g83/lineage-manifest.mjs and integrated in CI. Exact tested PR #37 head 0b494c0dd2d1d344a3425456d86a2528a1aa8bdf passed [Actions run #381](https://github.com/eduapexia-hub/apexia/actions/runs/49769810787), 6/6. B2G-8.3 tests 31/31; M5 Python 294/294; CSV projection check 5/5. The manifest binds 30 artifacts from 6 snapshots / 4 workstreams; digest abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. It is unsigned, not a trust root and does not authorize cache use.
+
+No common source DB snapshot ID or atomic generation is proven. Owner disposition of the 27 UNTRACED public posts remains needed; legacy search-index lifecycle remains unknown. The independent trust, exact HTTP/device budget, staged rollback/quota/concurrency and deployed browser/Android gates remain open. M5 remains NOT ACCEPTED; B2G-8.3 NOT SEALED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 514 continuation — B2G-8.3 metadata-only lineage evidence
+
+The Session513 content-reading manifest was replaced with an exact-release Git tree/blob metadata-only manifest. [Actions run #386](https://github.com/eduapexia-hub/apexia/actions/runs/49771326227) passed 6/6; B2G-8.3 32/32, M5 Python 294/294, Life Engine 189/189 and CSV parity 5/5. The full artifact has 43 Git objects, 6 source snapshots, 4 producer workstreams, one legacy search-index with unknown producer and one RL1/R9 owner-disposition gate. Digest `fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e` was independently recomputed. No dataset contents were read; manifest unsigned/not a trust root; cache admission zero.
+
+This does not seal B2G-8.3 or accept M5. Owner disposition for 27 UNTRACED posts, legacy index lifecycle, source DB snapshot/common generation, independent trust, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. Preserve PR #35/#36/#37 stack relationships; do not start M6.
+
+## Session 515 continuation — sitemap and route-tree lineage mapped
+
+The metadata-only lineage manifest now maps the complete feeds producer: vacancies CSV, RSS and root sitemap; inputs include relations, authorities, sitemap allowlist and robots.txt; the exact `public/jobs` Git tree SHA is bound; retired `public/jobs/sitemap.xml` is asserted absent. Actions #391 passed 6/6; B2G-8.3 34/34; P4 sitemap 31/31; M5 Python 294/294; Life Engine 189/189; CSV parity 5/5. The manifest has 46 file blobs, 1 directory tree and 1 absent-path assertion; digest `0fae784a4dda0a67c2a7ec1472dbb385e324378e8e7eab82d38ca2822ebd43f0` independently recomputed. No blob/tree contents were read; unsigned/not a trust root; cache admission zero.
+
+This closes the sitemap-lineage omission, not the wider B2G-8.3 gate. Owner disposition for 27 UNTRACED posts, legacy index lifecycle, source DB snapshot/common generation, independent trust, HTTP/device budget, atomic recovery/rollback/quota/concurrency and deployed browser/Android lifecycle remain open. Preserve PR #35/#36/#37 stack relationships; do not start M6.

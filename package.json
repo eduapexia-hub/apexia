@@ -15,14 +15,18 @@
     "test:b2g2-layout": "node --test app/jobs/_tests/b2g2/shared-layout.test.mjs",
     "test:b2g2-domain": "node --test app/jobs/_tests/b2g2/domain-components.test.mjs",
     "test:b2g2-accessibility": "node --test app/jobs/_tests/b2g2/accessibility-responsive.test.mjs",
-    "test:b2g83-sw": "node --test tests/b2g83/service-worker-safety.test.mjs",
+    "test:b2g83-sw": "node --test tests/b2g83/*.test.mjs",
     "test:b2g84-network-ux": "node --test tests/b2g84/network-ux-source.test.mjs",
     "test:b2g84-admin-editors": "node --test tests/b2g84/admin-editors-safety.test.mjs",
     "test:b2g85-installability": "node --test tests/b2g85/installability-accessibility-source.test.mjs",
     "audit:b2g86-static": "node scripts/b2g86-static-artifact-audit.mjs",
     "test:b2g86-audit": "node --test tests/b2g86/static-artifact-audit.test.mjs",
     "check:b2g92-truthfulness": "node scripts/assert-b2g92-truthfulness.mjs",
-    "test:b2g93-mail-lifecycle": "deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts"
+    "test:b2g93-mail-lifecycle": "deno test supabase/functions/mail-lifeline/lifecycle.test.ts supabase/functions/mail-lifeline/mail-log.test.ts supabase/functions/mail-lifeline/mail-log.supabase.test.ts",
+    "inventory:b2g83": "node scripts/b2g83/resource-inventory.mjs public \"$GITHUB_SHA\" --summary",
+    "policy:b2g83": "node scripts/b2g83/resource-policy.mjs public \"$GITHUB_SHA\" --summary",
+    "lineage:b2g83": "node scripts/b2g83/lineage-manifest.mjs . \"$GITHUB_SHA\" --summary",
+    "check:jobs-static-csv": "node app/jobs/_gen/static-csv.mjs --check"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

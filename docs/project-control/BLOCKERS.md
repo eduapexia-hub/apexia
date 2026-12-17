@@ -3274,3 +3274,57 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
 - **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
 - Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.
+
+
+## B2G-8.3 — Session 510 nested Life service-worker finding
+
+- **Finding B2G83-F-LIFE-SW-001 — SOURCE REMEDIATION COMMITTED / EXACT-HEAD CI PASS; DEPLOYED RUNTIME UNVERIFIED.** The prior root-worker-only safety review missed the separate `/jobs/life/sw.js` registration. Exact source showed that it precached Life profile/calendar/exam pages and catalogue, intercepted same-origin GETs and wrote successful responses to Cache Storage. This was inconsistent with B2G-8.1's single-worker rule and the Session347 statement that the application was network-only.
+- PR #37 candidate `6e973aa5cae453e6f4b3a1bda2cd46c1c7a02d2f` retires the second worker through a generated migration shim, unifies the Life client with root `/sw.js`, requests an update of old scoped registrations, and deletes only positively owned `apexia-life-*` cache namespaces after activation. Unregister is awaited behind successful cleanup; cleanup failure leaves the worker registered. New automated tests cover both paths.
+- Exact integrated Actions [49662184232](https://github.com/eduapexia-hub/apexia/actions/runs/49662184232) SUCCESS 6/6; B2G-8.3 17/17, M5 Python 294/294, M3 Life 189/189. Inventory now classifies nested worker CONTROL_OR_NAVIGATION; all 795 entries remain ineligible or excluded (794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted).
+- **Remaining qualification:** no live deployment, browser/Android migration, persistent Cache Storage cleanup or actual offline/device test has been run. This source correction is not deployed proof. B2G-8.3 remains IN PROGRESS / NOT SEALED while trust-root, cache admission, freshness/schema, HTTP/device budgets, atomic recovery/quota/update/rollback gates remain open. No production cache activation or deployment.
+
+
+## Session 511 — B2G-8.3 resource-specific policy gates
+
+- Work item B2G83-RESOURCE-POLICY-MAP-511 adds an executable review-only policy map on PR #37. No entry can be admitted by this module and the service worker does not consume it.
+- The three official notice/vacancy exports and RSS feed are explicitly network-only/no stale fallback. The nine core corpus exports remain review-required with no assigned freshness; exact producer/source IDs, generation ID, schema/identity, row-count/duplicate/relations validation and CSV/JSON parity remain open. Composite search indexes require all inputs bound to one generation and cannot inherit a permissive freshness rule.
+- Life catalogue provenance/rule-source/exam-cycle binding remains open. Brand and code assets remain review-required because current URLs are not content-addressed and trusted manifest/real response measurements are missing. Generated HTML route responses and controls are not content-cache entries; unknown paths fail closed. The oversized blueprint remains excluded.
+- Local focused policy tests 10/10 PASS; integrated CI pending at initial publication. No signing key, trust exception, cache activation, deployment or production change. B2G-8.3 remains NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED.
+- Owner intervention is not required for this bounded source-level policy overlay. A separate decision is still needed before independently anchored trust/key custody, residual-risk exception, production cache activation or deployment.
+
+
+## Session 512 — M5 provenance / B2G-8.3 lineage blockers
+
+1. **Owner disposition for 27 UNTRACED public posts.** Historical F1/RL1 DATA_FREEZE says internal-only (321 public posts). M4 R9 commit 66fe80a restored all 348 under an AGENT DECISION; M4_EXIT_REPORT says its cited AD-FX17-2 record is absent from repository/history and conflicts with RL1. Current relations metadata confirms all 348 are public, including untraced records whose provenance fields are not published. No data was changed. Owner must explicitly settle public exposure/provenance requirements before these records or composites containing them are considered for offline review.
+2. **No shared generation identity.** JSON source snapshots, CSV projections, vacancies/RSS, active search outputs and Life catalogue have separate producers and commits. No manifest binds exact input/output blob SHAs, source DB snapshot and producer revision into one generation. Next task: deterministic read-only manifest, explicitly unsigned and not a trust root.
+3. **Legacy search-index lifecycle.** public/data/jobs/search-index.json contains 658 rows; the active search client uses public/jobs/search.json (662) and search-terms.json. No active consumer or producer was found for the legacy path in the inspected build/client chain. Keep it review-required until owner/maintainer classifies its lifecycle; do not delete by inference.
+4. **Remaining B2G-8.3 trust/runtime gates.** Separately anchored release authenticity, actual HTTP transfer and device storage, atomic staging/commit/rollback/quota/concurrency, and deployed browser/Android lifecycle evidence remain open.
+
+CI run #377: 6/6 jobs; M5 Python 294/294; B2G-8.3 27/27; CSV parity 5/5. Inventory 795, cache admission zero. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session 513 — B2G-8.3 lineage/trust and owner gates
+
+- The read-only lineage generator now binds exact Git blob SHA-1 and SHA-256, byte length and JSON shape for 30 current repo artifacts across six source snapshots and four workstreams. Run #381 passed 6/6; B2G-8.3 suite 31/31; M5 Python 294/294; CSV projection parity 5/5.
+- Manifest digest: abd7be3f98455510bc8019c9622093cbe37277a1f8bffecc32714469af2ffe10. It is unsigned, not a trust root, not consumed by the service worker; zero cache admission.
+- **Owner decision:** RL1 historically classed 27 untraced posts internal-only; R9 later restored them under an AGENT DECISION whose cited AD-FX17-2 approval record is absent from repository/history. Current dataset publishes all 348. Preserve current data, but these rows and composite outputs stay blocked from offline review until owner decides.
+- **Legacy search index:** 658-entry public/data/jobs/search-index.json has no active consumer identified in inspected client path and no identified current producer. Lifecycle/ownership requires maintainer/owner disposition; do not remove by inference.
+- **Trust/runtime:** independently anchored verifier and residual-risk decision; source DB snapshot identity; actual HTTP origin/status/MIME/cache-control/Vary/Set-Cookie/redirect captures; actual compressed transfer/device storage; staged atomic commit/recovery/quota/rollback/concurrency; browser/Android lifecycle validation; independent review and owner acceptance remain open.
+- B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 514 — B2G-8.3 lineage evidence and residual blockers
+
+- The exact-head metadata-only lineage artifact is retained and verified (Actions #386, 6/6; 43 Git objects; digest fc340f99947e6dce3a6c6ed594e64c9b9fb2268d5aa5c5478ae55ce5719b002e). It reads Git tree/blob metadata only; it is unsigned, not a trust root and does not authorize cache use.
+- Owner decision remains required before semantic review of the 27 posts historically marked UNTRACED/internal-only under RL1 and later restored under R9 without the cited approval record in repository/history.
+- Legacy `public/data/jobs/search-index.json` remains producer/consumer-unmapped; no deletion or retention decision by inference.
+- Source DB snapshot/common atomic generation ID absent. Independent trust anchor, exact HTTP evidence, real transfer/device storage budget, atomic staging/recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
+- 795 inventory resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+## Session 515 — sitemap lineage closed; remaining B2G-8.3 blockers
+
+- The feeds producer lineage now covers vacancies CSV, RSS and canonical root sitemap; its allowlist, robots.txt and exact `public/jobs` tree SHA are bound. The retired `public/jobs/sitemap.xml` is asserted absent. Actions #391 SUCCESS 6/6; P4 sitemap 31/31; 688 Jobs URLs, zero missing, zero failed responses.
+- Manifest remains unsigned/review-only and not a trust root. It authorizes no cache use.
+- Owner decision remains required before semantic review of the 27 RL1/R9-disputed posts or composites.
+- Legacy `public/data/jobs/search-index.json` remains producer/consumer-unmapped; no deletion or retention decision by inference.
+- Source DB snapshot/common atomic generation ID absent. Independent trust anchor, exact HTTP evidence, real transfer/device storage budget, atomic staging/recovery/quota/rollback/concurrency and deployed browser/Android lifecycle remain open.
+- 795 resources; 794 NOT_ADMITTED, 1 EXCLUDED, 0 admitted. B2G-8.3 NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED.

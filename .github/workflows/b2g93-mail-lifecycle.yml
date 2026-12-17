@@ -137,6 +137,8 @@ jobs:
           if p["expected_routes"] != p["generated_routes"]:
               raise SystemExit("Expected/generated route counts differ")
           PY
+      - name: Check committed Jobs CSV projections (read-only)
+        run: npm run check:jobs-static-csv
       - name: Reconfirm protected canonical data and snapshot
         run: |
           git diff --exit-code -- public/data/jobs docs/NUMBERS.json docs/m3/rules docs/f1/syllabus_completeness.csv
@@ -144,6 +146,21 @@ jobs:
           git diff --check
       - name: Run B2G-8.3 service-worker regression
         run: npm run test:b2g83-sw
+      - name: Generate read-only B2G-8.3 public-resource inventory summary
+        run: npm run inventory:b2g83
+      - name: Generate read-only B2G-8.3 resource-policy review summary
+        run: npm run policy:b2g83
+      - name: Generate full unsigned B2G-8.3 producer-lineage manifest
+        run: node scripts/b2g83/lineage-manifest.mjs . "$GITHUB_SHA" > "$RUNNER_TEMP/b2g83-resource-lineage.json"
+      - name: Summarize B2G-8.3 producer-lineage manifest
+        run: npm run lineage:b2g83
+      - name: Upload B2G-8.3 lineage evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2g83-resource-lineage-${{ github.sha }}
+          path: ${{ runner.temp }}/b2g83-resource-lineage.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Run B2G-8.4 network UX regression
         run: npm run test:b2g84-network-ux
       - name: Run B2G-8.4 admin editor regression
