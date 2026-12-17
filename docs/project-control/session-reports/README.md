@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 543)
+
+- [Session 543 — M5 takeover and B2G-8.3 current-head reconciliation](SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md) — resolves the earlier PR #20-only handoff against Session353 owner acceptance and the later PR #29 implementation/Session484 hardening; verifies PR #29 exact-head Actions 48986698214 and M5 PR #35 current-head Actions 50019414277 (6/6, M5 Python 310/310). Corrects the stale B2G8-PWA-274 work-register pointer. B2G-8.3 remains OPEN / NOT SEALED; M5 remains NOT ACCEPTED.
+
+---
+
 ## New report — 17 December 2026 (Session 542)
 
 - [Session 542 — M5 O7 final-tip CI and PR-stack reconciliation](SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md) — verifies Actions 50017133002 COMPLETED / SUCCESS 6/6 on exact PR #35 final pre-publication HEAD `f56ca821...`; M5 Python 310/310 with both Session541 independent raw-source tests passing. Documents PR #36's stale base and `mergeable=false` without altering the stack. O7 automated current-head pass only; other M5 criteria and M5 acceptance remain open.

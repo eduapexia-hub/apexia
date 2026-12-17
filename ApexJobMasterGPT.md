@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.24 · **Issued:** 17 December 2026  
+**Version:** 3.25 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -858,3 +858,16 @@ Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-sen
 - PR #32/#35/#36/#37 remain OPEN / DRAFT / UNMERGED. PR #36 remains untouched but GitHub reports `mergeable=false`; it points to the PR #35 branch with stale recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`. At Session542 bootstrap its stored base compared 102 commits behind / 0 ahead of PR #35 and included application, test and workflow paths as well as docs. The numerical distance changes whenever PR #35 receives another relay commit; re-fetch exact refs and compare before any stack operation. Do not rebase, retarget, merge or rewrite PR #36 without an explicit owner decision.
 - No further code/source task is presently unblocked by the recorded pinned evidence. Resume implementation only after the exact prerequisite: an approved finite source scope/capture; an independently adjudicated classifier holdout; owner-approved WP-M5.7 scope; formal CF-M5-07 issue scope/row evidence; or authoritative read-only production schema/migration evidence plus an approved persistence contract. Do not repeat Sessions538–541 or earlier completed source/holdout/recovery audits absent a new trigger.
 - No application, reader, test, fixture, workflow, canonical data, production DB/schema/ACL/RPC/migration, credential/secret, deployment, provider, billing or PR lifecycle changes were made in Session542. M5 acceptance and M6 start remain owner-only decisions.
+
+
+### Session543 continuation checkpoint — 17 December 2026
+
+- Canonical repository manual advanced to v3.25. Session543 reconciles the earlier PR #20-only B2G-8.3 handoff against Sessions352–354, owner acceptance D-B2G-027, and the later PR #29 full implementation under D-B2G-033.
+- PR #20's owner-accepted boundary is safety-interlock/containment CLOSED WITH QUALIFICATIONS only. Offline-cache delivery remained NOT COMPLETE; this is not an overall B2G-8.3 seal.
+- PR #29 remains OPEN / DRAFT / UNMERGED at exact head `dce3809140a7c990ffa41402282fbc29d9b529a1`; exact-head Actions 48986698214 SUCCESS. Session484 code candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a` and runs 48986265778/48986272018 evidence the atomic release-state pointer, body/marker read-back and bounded owned-cache LRU/eviction. Production signing key/cache activation, supported-device/browser quota/lifecycle validation, storage measurements, and release-wide all-resource transaction remain unresolved. B2G-8.3 OPEN / NOT SEALED; 8.4–8.6 qualified seals preserved.
+- PR #35 current starting head `b34223bffd1298fd0b24f8f20595aa869e60ff86` remains OPEN / DRAFT / UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Exact pull_request Actions 50019414277 SUCCESS 6/6; M5 Python 310/310. Compare from Session542 tested head is 2 commits ahead / 0 behind with documentation/control-only paths; automated O7 evidence remains current.
+- Corrected the stale duplicate `B2G8-PWA-274` work-register row to point at PR #29 Session484 and exact-head evidence. The R10 matrix, Session485 evidence ledger and M5 execution-plan K row already contained the latest B2G-8.3 evidence and were reused.
+- M5 O1/O2/O3 PARTIAL / OPEN; O4 frozen P4-state / 62-host structural-only PASS; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-current-head CI PASS only. CF-M5-07 G0 and F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER. **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- No unblocked source/code task currently exists without the exact missing source, independent adjudication, owner-scope or production-baseline prerequisites. No production, database, credential, deployment, billing, source-acquisition, PR lifecycle or merge action was taken.
+
+Full report: `docs/project-control/session-reports/SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md`.

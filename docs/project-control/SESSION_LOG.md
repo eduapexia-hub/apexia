@@ -1,3 +1,15 @@
+## Senior Session543 — M5 takeover and B2G-8.3 current-head reconciliation (17 December 2026)
+
+- Starting PR #35 HEAD `b34223bffd1298fd0b24f8f20595aa869e60ff86`; PR #35 remains OPEN / DRAFT / UNMERGED on unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Exact pull_request Actions [50019414277](https://github.com/eduapexia-hub/apexia/actions/runs/50019414277) completed SUCCESS 6/6 on `b34223bffd1298fd0b24f8f20595aa869e60ff86`; M5 Python readers/offline contracts PASS 310/310. Compare from Session542 tested head `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`: 2 ahead / 0 behind / 13 paths, all documentation/control-only.
+- PR #20 Sessions352–354 recovered. Session353/D-B2G-027 owner-accepted the safety-interlock baseline only; offline-cache delivery remained incomplete and B2G-8.3 overall was not sealed.
+- PR #29 is the later full implementation branch, OPEN / DRAFT / UNMERGED at `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions [48986698214](https://github.com/eduapexia-hub/apexia/actions/runs/48986698214) SUCCESS on exact head. Session484 code candidate `e098ad2...` added atomic pointer read-back, per-resource body/marker read-back and bounded owned-cache LRU/eviction. Still no production signing key/cache activation, real supported-device/browser validation or proven release-wide all-resource transaction. B2G-8.3 OPEN / NOT SEALED; B2G-8.4–8.6 qualified seals preserved.
+- Corrected stale `B2G8-PWA-274` work-register evidence pointer to PR #29 / Session484 / run48986698214. R10 matrix, Session485 ledger and execution-plan K already current; reused.
+- M5 O1/O2/O3 PARTIAL / OPEN; O4 frozen P4 state/structural-only PASS; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-current-head PASS. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER. B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No unblocked code/source task under existing pinned evidence. No source acquisition, production/DB/secret/deployment/billing, workflow dispatch or PR lifecycle action. Full report: `session-reports/SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md`.
+
+---
+
 ## Senior Session541 — M5 O2 independent custom ASP/JSP raw-source parity (17 December 2026)
 
 - Work ID `M5-R7-O2-CUSTOM-ASP-JSP-INDEPENDENT-RAW-SOURCE-PARITY-541`; PR #35 existing branch; unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting HEAD `e5b13f1dd7b84ad11ddfafe6482112e7f0087dad`; exact test commit/head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`.

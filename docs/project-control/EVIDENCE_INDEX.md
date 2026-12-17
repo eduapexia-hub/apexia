@@ -1,3 +1,12 @@
+## Session543 — exact M5 head and B2G-8.3 cross-stream evidence (17 December 2026)
+
+- **M5 exact current PR head:** `b34223bffd1298fd0b24f8f20595aa869e60ff86`; PR #35 pull_request Actions [50019414277](https://github.com/eduapexia-hub/apexia/actions/runs/50019414277) SUCCESS 6/6; M5 Python readers/offline contracts 310/310. Compare from Session542 tested head `f56ca821...`: 2 commits / 13 paths, documentation/control only. O7 automated exact-head CI pass; manual/deployed/privacy QA remains NOT RUN / UNVERIFIED.
+- **B2G-8.3 safety decision:** Session353 / D-B2G-027 accepts only the fail-closed safety interlock; it does not accept offline-cache delivery.
+- **B2G-8.3 implementation:** PR #29 head `dce3809140a7c990ffa41402282fbc29d9b529a1`; Actions [48986698214](https://github.com/eduapexia-hub/apexia/actions/runs/48986698214) exact-head SUCCESS. Session484 code candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a`, runs 48986265778/48986272018: 21/21 offline integration, 7/7 worker safety; atomic release-state pointer and body/marker read-back; bounded owned-cache LRU/eviction. Production signing, device/browser quota/lifecycle, compressed-size/storage and full release transaction gates remain open. Status OPEN / NOT SEALED.
+- **B2-F G-11:** DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session541 — O2 independent custom-source parity and exact automated evidence (17 December 2026)
 
 - Exact test commit / pull_request head: `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`; exactly two changed paths: `app/jobs/_tests/m5/test_custom_wbcsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py`.
