@@ -47,3 +47,20 @@ The official-source GET capture is stored at `docs/m5/evidence/custom_host_captu
 
 The capture contains 68 table records with Description, Recruitment No and Date columns. Session490 uses it only as title-level classifier evidence (including nine real Call Letter titles); the 68 relative PDF hrefs are preserved as source metadata and **were not fetched**. The listing was captured on 25-Nov-2026 and is not evidence that any vacancy remains current. WBMSC remains P4-reconstructed under `M5-FA-051`; its reader profile and pagination are NOT ASSESSED, and no Stage 1 cards were emitted. This capture does not settle family/authority identity or approve a parser.
 
+
+
+## Session531 — current family fixture coverage cross-reference (17 December 2026)
+
+The earlier carry-forward summary saying that no WordPress or custom fixtures existed is superseded by the source-bound evidence now in the tree. The following is a coverage inventory, **not** a declaration that all reader families or O1 have passed.
+
+| Reconstructed P4 family label | Current committed source evidence | Important limit |
+|---|---|---|
+| S3WaaS (25 assignments) | Alipurduar EMPTY; Bankura ITEMS; Bankura page-2 EMPTY fixtures above | Two hosts only; Bankura's page-1 declared 42 pages are not reconciled by the empty page-2 response. |
+| WordPress (7 assignments) | Four HTML fallback fixtures: SCERTWB, WBTIDCL, WBSWC and Calcutta Tramways; tests are in `app/jobs/_tests/m5/test_wp_html.py` | The other three are explicitly disposed as robots-blocked, P4-route scope mismatch, or document archive. Generic EMPTY/UNRECOGNISED fixtures are synthetic, not additional real-host listings. |
+| Custom ASP/JSP (14 assignments) | WBCSC source capture + `test_custom_wbcsc_reader.py`; WBMSC source capture + `test_custom_wbmsc_reader.py` | Both real source results remain PARTIAL; WBCSC has enabled Next/Last postback controls and WBMSC has no positive terminal-page evidence. Both emit zero Stage 1 cards. |
+| Custom HTML (14 assignments) | SHG (M5-FA-033) historical recruitment-page capture | Historical-only 2015–2020 notices; no verified current feed reader. The other 13 assignment rows are NOT_ASSESSED. |
+| NIC portal (2 assignments) | No source capture/fixture/reader evidence in the current M5 tree | Both assignment rows remain NOT_ASSESSED. |
+
+**Family-label caveat:** these five denominators derive from the reconstructed P4/M5 assignment overlay. They are useful for engineering coverage inventory only; they are not an owner-approved family/identity adjudication and must not be conflated with the 13+2 formal CF-M5-07 dispute set.
+
+**Custom source-test locations:** WBCSC capture `docs/m5/evidence/custom_host_captures/run-45569485098/wbcsc-org-in/route-01.html` (manifest `run-45569485098/manifest.json`); WBMSC capture `docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html` (manifest `run-45691273691/manifest.json`). Source-bound reader tests validate retained rows and fail-closed behavior; the real captures do not establish pagination completion or publication eligibility.

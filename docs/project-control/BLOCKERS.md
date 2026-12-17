@@ -1,3 +1,119 @@
+## Session537 — O7 current-head infrastructure issue resolved; product blockers retained (17 December 2026)
+
+The exact current PR #35 event head `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` passed Actions [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175), SUCCESS 6/6. The former Docker Hub image-pull failure is no longer the current O7 infrastructure blocker. This closes only automated O7 CI evidence, not the final M5 QA gate. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED.
+
+Remaining M5 blockers are unchanged: O1/O2 source-reader/state/field coverage partial; O3 representative adjudicated classifier ground truth and per-class accuracy open; O5 approved immutable persistence plus authoritative production schema/migration/recovery evidence blocked (F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER); O6 exact archive/browser-only host scope and historical-record contract unresolved. CF-M5-07 G0 remains OPEN; F9.3-007/011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. A green integrated workflow does not close a gate it did not directly establish.
+
+**M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+
+---
+
+## Session536 — O7 automated CI blocker resolved on exact candidate; QA residuals retained (17 December 2026)
+
+- The former Docker Hub image-pull infrastructure blocker is resolved for the current PR candidate: [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) completed SUCCESS 6/6 on exact code SHA `4b99b0d108deb4836885f88d9b038ca63e82b472`.
+- PostgreSQL 17 migration/concurrency job PASS on disposable PostgreSQL 17.12; B2G-7.3 network-disabled/read-only synthetic adapter job PASS. Data API, mail lifecycle, M5 Python readers and web regression also PASS.
+- O7 automated current-candidate CI evidence is PASS. Final M5 QA closeout remains OPEN for manual/device/deployed/privacy items NOT RUN / UNVERIFIED. This is not production schema validation or rollout authorization.
+- Remaining M5 blockers are unchanged: O1/O2 partial coverage; O3 adjudicated ground truth/accuracy; O5 approved immutable persistence and production schema/recovery evidence; O6 exact archive/browser-only host scope. CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+## Session534 — current-head CI and configuration reclassification (17 December 2026)
+- Actions 49890196999 passes all 6/6 integrated jobs on PR #35 event head `ae35134b490a7e2e80350632edbebac55e4855c9` (merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`); O7 automation evidence is current-head evidence.
+- The anonymous Data API job log shows both public Actions variables present, nine no-row route/projection responses HTTP 200 and the negative-control route HTTP 401. This is reachability only, not a security pass.
+- Update `M5-SUPABASE-CONFIG-483`: PARTIAL, not wholly blocked; Actions public configuration works. Cloudflare Pages configuration and Supabase Edge Function secrets are not verified. F9.3-007/011 remain OPEN; F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER.
+- No other blocker is cleared. CF-M5-07/G0, CF-M5-11/O1, CF-M5-12/O3, CF-M5-15/O5, O6/WP-M5.7 and B2G-8.3 remain open/partial/blocked; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session534 report.
+
+---
+
+## Session533 — exact CI and O4 state enumeration update (17 December 2026)
+
+- Session532 exact test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions 49887746048, six of six jobs. O2 remains PARTIAL / OPEN because only two captured sources have the additional assertions and both are partial / zero Stage 1.
+- O4 passes only for the frozen P4 readiness snapshot: 145/145 hosts have an explicit state and all 62 parseable P4 hosts join to the 62-row assignment overlay. This does not resolve the 50 NOT_ASSESSED source rows or any freshness, reader, identity or route blocker.
+- No existing blocker is cleared by the scoped O4 pass. CF-M5-07/G0, CF-M5-11/O1, CF-M5-12/O3, CF-M5-15/O5, F9.3-007/010/011, O6/WP-M5.7, B2G-8.3 and deferred B2-F G-11 remain in their recorded open/blocked/deferred states.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session533 report.
+
+---
+
+## Session531 — CF-M5-11 updated evidence / O1 remains open (17 December 2026)
+
+- The CF-M5-11 description was stale: current committed M5 evidence contains four source-bound WordPress HTML fallback fixtures/profiles plus two custom ASP/JSP source-capture readers/tests, in addition to S3WaaS.
+- Residual coverage is material: both custom ASP/JSP sources remain PARTIAL / zero Stage 1; custom HTML has only a historical-only SHG capture/no verified reader and 13 NOT_ASSESSED assignments; both NIC assignments are NOT_ASSESSED with no source capture/reader.
+- Four WordPress profiles are HTML fallback only; three additional WordPress-labelled rows have explicit blocked/out-of-scope/archive dispositions. Real WordPress EMPTY evidence is absent; existing EMPTY/UNRECOGNISED examples are synthetic.
+- CF-M5-11 remains PARTIAL / OPEN and O1 remains PARTIAL / NOT PASSED. The P4 family labels are reconstructed pending CF-M5-07.
+- Do not repeat this fixture inventory absent a change trigger. Do not acquire sources or create profiles from missing evidence without a finite approved scope.
+
+---
+
+## Session530 — O3 holdout evidence disposition (17 December 2026)
+
+- Current 139-row classifier fixture is a fixed regression corpus, not an independent accuracy holdout. Nine WBMSC admit-card/call-letter examples were used in subsequent classifier rule work; do not label them as held out.
+- Review of 114 committed route-HTML captures and registered source dispositions found no defensible new independent holdout. Remaining candidates are duplicate/repeat snapshots, blocked routes, historical-only archives, non-recruitment content, or insufficiently small samples.
+- O3 / CF-M5-12 remains PARTIAL / OPEN. To advance, a future session needs separately authorised source evidence and an independently adjudicated, provenance-pinned holdout, frozen before tuning.
+- CF-M5-07 G0, F9.3-007/011, F9.3-010, B2G-8.3, O6 and B2-F G-11 retain their recorded open/blocked/deferred states. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session525 — additional CF-M5-07 recovery-source lead (16 December 2026)
+
+- Supabase read-only schema and Storage filename checks did not identify a formal crosswalk/adjudication source.
+- All 84 retained Actions artifacts were enumerated; no matching recovery/register artifact was found.
+- A draft/unpublished GitHub release, `B2G-4.1 Recovery Archive`, contains a 340,708,326-byte `apexia-termux-recovery.tar.gz` asset with GitHub-reported SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`. Only metadata is readable in the current connected session. The archive's contents are NOT INSPECTED; do not state that it contains the crosswalk and do not make the draft release public.
+- **Disposition:** new recovery lead / retrieval blocked; G0 remains OPEN. Continue only after an owner-authorised private read path is available. The 19 parser/family rows and seven public-label rows remain distinct from the formal 13+2.
+
+---
+
+## Session505 — M5-FA-023 raw-capture blocker revalidated (16 December 2026)
+
+- Repeated a robots.txt-only preflight from the current runtime for `msduniv.ac.in` and `murshidabaduniversity.ac.in`. Both failed DNS resolution before HTTP (curl exit 6). The rendered retrieval service also did not return either robots.txt body.
+- No robots/access policy, origin status, response headers, redirect chain, raw Results/General route body or SHA-256 was obtained. Do not infer host outage, robots permission or domain alias from this failure; do not bypass access controls.
+- Official rendered pages and Gazette evidence remain SOURCE REVIEWED only. Domain relationship remains unproven. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN.
+- Next: use a network-enabled approved environment to check site policy and perform the bounded raw capture; then document a reversible adjudication. B2 / CF-M5-07 / Conflict001 OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+
+---
+
+## Session 504 — B2 / M5-FA-023 route evidence strengthened; raw custody remains blocked (16 December 2026)
+
+- Current rendered Results Notice corroborates results/review/marksheet-only route scope. Separate General Notice includes current Guest Teacher selection/interview notices, supported by a linked Registrar selection notification dated 15-Dec-2026. General Notice is a recruitment-bearing mixed-purpose candidate, not a validated reader.
+- A 04-Sep-2024 Murshidabad University Registrar notice hosted at msduniv.ac.in supports institutional continuity before the 2026 legal rename. WBSCHE still lists murshidabaduniversity.ac.in; no redirect, alias or domain-transfer proof was found.
+- Raw robots.txt preflight on both domains failed at DNS resolution before HTTP (curl exit 6). No headers/body/status/redirect/hash or robots policy was obtained. This is an environment blocker, not proof the sites are unavailable.
+- Keep M5-FA-023 unchanged at NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Do not edit authorities.json, M5_FAMILY_ASSIGNMENTS.csv or host profiles until raw custody and dated reversible adjudication are recorded. Conflict001 / B2 / CF-M5-07 OPEN.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production or PR lifecycle change.
+---
+
+## Session 503 — B2 evidence advanced; adjudication still open (16 December 2026)
+
+- Conflict001 / M5-FA-023 now has Gazette-backed legal-name evidence and direct rendered-page route-scope review. The historical P4 Results Notice route is a results/marksheet surface; General Notice is a distinct mixed-purpose recruitment-bearing candidate.
+- Domain relationship between msduniv.ac.in and murshidabaduniversity.ac.in remains unresolved. No raw response body, HTTP status/headers, SHA-256 or pagination test was obtained, so formal capture/reader disposition is still outstanding.
+- Do not change authorities.json, M5_FAMILY_ASSIGNMENTS.csv, family assignments or host profiles yet. The row remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; Conflict001, B2 and CF-M5-07 remain OPEN.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production or PR lifecycle change.
+
+---
+
+## Session 502 — CF-M5-13 decision dependency resolved; evidence blockers retained (16 December 2026)
+
+The owner confirmed O1–O7 exactly as written under CF-M5-13. D-M5-R10-OWNER-CRITERIA-502 records the decision; **CF-M5-13 is CLOSED as an owner-decision dependency only**. This does not close O1–O7 or the wider M5 gates.
+
+- O1/O2 remain PARTIAL; reader family/host denominator and source-bound fixture coverage remain incomplete.
+- O3 has rule-contract implementation/tests, but representative classifier accuracy, adjudicated ground truth and per-class metrics remain OPEN.
+- O4 is a bounded state-label meta-check, not complete host/family identity or reader verification.
+- O5 remains PARTIAL; CF-M5-15 / WP-M5.6 / R8 still lack an approved immutable Stage 1/Stage 2 contract and real database/recovery validation. F9.3-010 continues to block production DDL/ACL/RPC/migrations.
+- O6 remains OPEN / NOT IMPLEMENTED; no archive-reader module/test is evidenced.
+- O7 has current-candidate automated 6/6 evidence at `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; final M5 test inventory and unavailable manual/device/deployed/privacy checks still require explicit reporting.
+- F9.3-007 and F9.3-011 remain OPEN for API hostile-path/security and least-privilege/caller disposition. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. No production change or PR lifecycle action was authorised/performed.
+
+---
+
+
+
+---
+
+## Session 501 — current-candidate CI blocker narrowed; acceptance blockers remain (16 December 2026)
+
+The pre-request configuration issue is resolved on candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6 and standalone [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. The underlying gates are not resolved: F9.3-007 hostile-path/API security and object coverage remain open; F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations; F9.3-011 requires owner API-contract and object/caller/least-privilege disposition. R1–R8, CF-M5-13, CF-M5-15, B2G-8.3, manual/device/accessibility/data-rights and G-11 retain open/partial/blocked/deferred statuses. M5 NOT ACCEPTED; M6 CLOSED. No production change. See Session501 report and R10 revision 0.6.
+
+---
 ## Session 500 — current-head API reachability verified; security findings remain open (15 December 2026)
 
 - Fixed the workflow configuration using Variables-first / existing Repository Secrets fallback in both standalone and integrated probe jobs. No credential values were read or changed.
@@ -3274,3 +3390,24 @@ Install prompt sizing follow-up bounds its content height/max-height and enables
 - **F9.3-011 — P1 / OPEN:** read-only has_table_privilege checks confirm anon and authenticated have SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES and TRIGGER on public.mail_log. RLS is enabled with no policies, which default-denies normal row operations; PostgreSQL explicitly states TRUNCATE and REFERENCES are not subject to RLS. A direct PostgREST/HTTP TRUNCATE path was not demonstrated, but the grants are excessive and leave a table-level operation outside RLS protection.
 - **Required correction:** revoke all mail_log privileges from anon and authenticated, then grant only the minimum required to service_role and any separately reviewed owner-only view/RPC. Verify ACLs after the change. Do not rely on RLS alone to constrain TRUNCATE/REFERENCES.
 - Production changes remain blocked by F9.3-010 (no migration registry), project-specific review, isolated validation and explicit approval. No grant/policy/schema change was made.
+
+
+## M5 B2 / CF-M5-07 — Session 506 five-URL acquisition result (16 December 2026)
+
+- Owner-approved exact five-URL read-only attempt executed once per URL. Raw HTTP requests all failed DNS resolution before HTTP; no response status/headers/body/redirect/hash or robots decision exists. Rendered retrieval could display only Results Notice and General Notice; robots files and legacy-domain root remained inaccessible.
+- Disposition: RAW CAPTURE BLOCKED BY CURRENT RUNTIME DNS; route scope SOURCE REVIEWED only. This is not evidence of origin outage or permission to bypass access controls.
+- Required next: same exact raw captures from a network-enabled approved environment after policy check, plus first-party evidence of the two domains' formal relationship. No retries from this runtime, no proxy/bypass, no canonical mutation.
+- M5-FA-023, Conflict001, B2 and CF-M5-07 remain OPEN. See Session506 report.
+
+
+## Session518 addendum — CF-M5-07 public-label field reconciliation (16 December 2026)
+
+The seven historic/current public-label field differences are classified in the Session518 report and R10 matrix revision 1.1. The historic generator derived `publicLabel` from lifecycle status; current `public_label` is a separate corpus designation while `status` preserves lifecycle. Six legacy and one merger-pending states remain intact. This is not a canonical-data correction and does not close CF-M5-07. The `wbbeprimary-org` Official designation remains unsupported under the existing WBBPE Session129 first-party evidence review and is held for a dated reversible owner adjudication. The remaining family/listing and M5-FA-023 identity issues keep CF-M5-07 / R-002 OPEN.
+
+---
+
+## Session534 final-tip CI infrastructure blocker (17 December 2026)
+- Latest PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`; Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE, with four jobs SUCCESS and two pre-test failures.
+- Docker Hub returned HTTP 429 while pulling `postgres:17` (clean PostgreSQL 17 contract job) and `node:22.23.5-bookworm-slim` (B2G-7.3 adapter job). Both test suites are NOT RUN on this head. No assertion failure observed.
+- Previous parent docs head ae35134 had a 6/6 integrated pass; application/test/workflow source paths remain unchanged. Do not transfer previous run's job conclusions to the current run.
+- O7 current-tip CI closeout remains infrastructure-incomplete. No retry or workflow modification was initiated. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

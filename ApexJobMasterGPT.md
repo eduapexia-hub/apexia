@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.0 · **Issued:** 10 December 2026  
+**Version:** 3.28 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -337,3 +337,567 @@ End with fetched-back records, exact ending SHA, acceptance truth, approvals sti
 - **Milestone truth:** B2G-9.3 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS — DEVELOPMENT PROGRESSION ONLY under D-B2G-036; B2G-9.4 complete; B2G-9.5 owner-accepted with qualifications; B2G-9.6 technically complete with qualifications. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
 - **Non-actions:** no production SQL/DDL/DML/grants/RLS/Data API setting/migration/deployment/provider call/data access/secret retrieval or mutation/GitHub secret or variable write/paid resource/merge/close/ready transition/branch rewrite/M5 acceptance/M6 start.
 - **Session report:** `docs/project-control/session-reports/SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md`. See also Session500 control centre and least-privilege design addendum. Reuse Sessions491–499; do not rerun catalog/source scans without a changed baseline or a concrete reopen trigger.
+
+
+## 17. Latest continuation checkpoint — Session 501 (16 December 2026)
+
+- M5 R10 continues on `senior/m5-r10-current-head-reconciliation-2026-12-15`; starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Parent PR #32 remains OPEN / DRAFT / UNMERGED.
+- Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) passed. Compare to starting HEAD shows 24 documentation-only commits; no fresh test run this session.
+- R10 matrix revision 0.6 retains 53 first-pass traceability joins: A–P 16/16; R0–R9 10/10; B0–B8 9/9; B2G 5/5 parent rows; G 13/13. These are not criteria passes.
+- R1–R8 and other G/B2G residuals remain open/partial/blocked/deferred. O1–O7 remain [ENG] proposals pending CF-M5-13 owner decision.
+- F9.3-007 OPEN (reachability only; 3/8 flagged views and 1/7 functions tested); F9.3-010 OPEN / HARD BLOCKER for production DDL/ACL/RPC/migration; F9.3-011 OPEN. No production mutation.
+- B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: record explicit owner CF-M5-13 decision (confirm/amend/decline O1–O7); keep Jobs API contract and F9.3-010/011 separate. See Session501 report.
+
+
+## 18. Latest continuation checkpoint — Session 502 (16 December 2026)
+
+- **Owner decision:** D-M5-R10-OWNER-CRITERIA-502 records the owner's confirmation to **CONFIRM O1–O7 AS WRITTEN under CF-M5-13, without amendments**. The exact wording in `docs/m5/M5_BASELINE.md` §O is unchanged. CF-M5-13 is CLOSED as an owner-decision dependency only; no criterion is thereby passed.
+- **Live R10 stack at Session502 start:** PR #35 OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, base PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; starting HEAD `896175b723e61fa4153e7c1d80ac582f59071b7b`. Preserve stack and draft state. No PR lifecycle action.
+- **O7 current automated evidence:** application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, integrated Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6; standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) SUCCESS. The six jobs are web regression, clean synthetic PG17 migration contract, read-only anonymous Data API probe, B2G-7.3 synthetic adapters, M5 Python readers/offline contracts and mail lifecycle. This is not production security or M5 acceptance.
+- **Delta check:** GitHub compare from the tested candidate to Session502 starting HEAD reports 25 commits and documentation-only paths. Session502 is docs-only; no code/test/workflow/fixture/dependency/schema/runtime change or new CI run is claimed.
+- **Post-commit fetch-back:** primary documentation commit `065f137efded7f12f4b6fd119f6547aec69f4a21` was verified against the tested candidate: 26 commits ahead, 0 behind, 21 changed paths, all documentation/control files. PR #35 remains OPEN/DRAFT/UNMERGED, still based on PR #32's exact head. No new CI run.
+- **O1–O7 status:** O1 PARTIAL; O2 PARTIAL; O3 implementation/automated contract evidence present but representative accuracy open; O4 bounded source meta-check only; O5 partial with real DB and persistence recovery unverified/blocked; O6 open/not implemented; O7 current-candidate automated CI 6/6, with final M5 QA inventory and all unavailable manual/device/deployed/privacy checks still to report as NOT RUN / UNVERIFIED.
+- **R10:** revision 0.7 retains 53 first-pass traceability joins only (A–P 16/16, R0–R9 10/10, B0–B8 9/9, B2G-5…9 5/5 parent rows, G-01…G-13 13/13). R1–R8 and underlying G/B2G residuals retain their recorded dispositions.
+- **Separate blockers:** F9.3-007 OPEN; F9.3-010 OPEN / HARD BLOCKER for production DDL/SQL/migration/ACL/RPC; F9.3-011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Milestone truth:** M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Owner remains sole reviewer under D-B2G-037.
+- **Next action:** B2 / CF-M5-07 host-to-family identity and denominator reconciliation, prerequisite to complete O1 family-reader claims. Keep 214 historic authorities, 268 current authorities, 145 P4 hosts and 62 parseable assignments distinct.
+- **Non-actions:** no production mutation, secret/provider/deployment/payment change, workflow dispatch, PR merge/close/retarget/rebase/ready transition or M6 start.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md`.
+
+
+## 19. Session 502 continuation — B2 / CF-M5-07 identity conflict evidence delta (16 December 2026)
+
+- **Register integrity:** M5_FAMILY_ASSIGNMENTS.csv contains 62 rows: P4 families = 25 S3WaaS, 14 custom-ASP/JSP, 14 custom HTML, 7 WordPress, 2 NIC. The implementation-family field groups these separately as 25 S3WaaS, 28 custom, 7 WordPress REST, 2 NIC. Do not conflate fields. 50 source dispositions are NOT_ASSESSED; 58 profile IDs are UNRESOLVED; four have named/verified profiles but still have assignment reconciliation open.
+- **Denominators:** P4_PARSE_READINESS remains 145 hosts: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER. Historical 214-authority recovery and current 268-authority JSON are separate populations. No denominator is silently substituted for another.
+- **Conflict001 result:** official-source recheck strongly establishes that `msduniv.ac.in` belongs to the Murshidabad University institution (current 19 November 2026 Registrar notice labels it Murshidabad Maharaja Krishnath University) and is not MAKAUT's official domain. WBSCHE's current directory lists MAKAUT at `makautwb.ac.in` and Murshidabad University at `murshidabaduniversity.ac.in`; the Department of Higher Education listing and Murshidabad Registrar PDFs also identify `msduniv.ac.in` with Murshidabad. Exact relationship between the two Murshidabad domains remains unresolved.
+- **MAKAUT:** official first-party Career page is https://www.makautwb.ac.in/page.php?id=211; use as source/issuer evidence, not as proof that its current vacancy notices are still open. The TPO notice deadline displayed there (04 December 2026) has passed as of this checkpoint.
+- **P4 reader boundary:** the register's `https://msduniv.ac.in/Results-notice.aspx` remains un-fetched/unverified as a recruitment listing. Do not assign a reader profile or accept the P4 custom-ASP/JSP label as a live measured technology finding from this identity recheck.
+- **Canonical change restriction:** the explicit Conflict001 control remains in force. No edit to `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles or app code. Conflict001 and B2 remain OPEN. See the dated evidence addendum for official source URLs and the confidence boundary.
+- **Next action:** establish the Government/university domain relationship and capture `/Results-notice.aspx`; then prepare the reversible B2 authority mapping decision. Continue remaining family/identity conflicts and row-level crosswalk without treating this one finding as CF-M5-07 completion.
+
+
+
+## 20. Library mirror freshness note — Session 502 (16 December 2026)
+
+The canonical repository-root `ApexJobMasterGPT.md` is version 3.0 and is the controlling source of truth. The Library mirror listed as `/ApexJobMasterGPT.md` was inspected during Session 502 and is an older version-2 file (20,719 bytes), while the canonical repository file at the Session502 checkpoint is materially newer (about 59 KB) and contains the latest relay sections. Do not treat the Library mirror as the latest checkpoint or let it override repository records. A safe byte-preserving Library replacement was not completed in this session; do not upload a partial reconstruction over the mirror. The incoming senior should continue to follow this canonical repository-root file and, if the supported file materialization/upload path is available, synchronize the Library mirror from the exact canonical bytes and verify the resulting version.
+
+
+
+## 21. Session 502 follow-up — M5-FA-023 route-scope index check (16 December 2026)
+
+- Exact P4 URL `https://msduniv.ac.in/Results-notice.aspx` is indexed as **Results Notice**; sample indexed entries are exam results and marksheet distribution, not recruitment notices. The direct HTML page could not be opened for capture, so this is search-index scope evidence only, not a completed reader test.
+- Separate `https://msduniv.ac.in/General-notice.aspx` is indexed as General Notice and includes recent Guest Teacher engagement notices / selection lists. It is a candidate mixed-purpose recruitment-bearing surface, not yet a directly captured or validated reader.
+- Conflict001 addendum §6.6 records both URLs and exact findings. Direct captures, pagination/coverage, formal domain-alias resolution and authority mapping remain open. Do not alter M5-FA-023 or canonical authority/family records.
+
+
+## 22. Session 502 final route-refinement checkpoint (16 December 2026)
+
+- Live R10 branch checkpoint before final relay-only documentation correction: `10f02df09ef408b4b875b1c1cf216d82d411af09`.
+- Compared with tested application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`: 30 commits ahead, 0 behind, 22 changed paths, all documentation/control files. No application/tests/workflows/fixtures/package/dependencies/schema/runtime changed; no new CI run.
+- PR #35 remained OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remained OPEN / DRAFT / UNMERGED.
+- Owner decision O1–O7 adopted under D-M5-R10-OWNER-CRITERIA-502; CF-M5-13 decision dependency closed only. O1/O2 partial, O3 accuracy open, O4 bounded, O5 partial/blocked, O6 not implemented, O7 automated candidate 6/6 only. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- B2 Conflict001: high-confidence identity mismatch for M5-FA-023; `msduniv.ac.in` relates to Murshidabad institution, not MAKAUT. Exact P4 Results Notice route is indexed with result/marksheet rows, not recruitment; General Notice has indexed Guest Teacher engagement notices. Direct captures, domain alias relationship and canonical mapping remain open. No canonical record change. See Conflict001 §6.6.
+- The Library mirror `/ApexJobMasterGPT.md` remains older version 2; repository-root v3.0 is canonical. No partial/unsafe Library overwrite performed.
+- Next action: obtain direct, policy-compliant captures for the exact P4 Results Notice and General Notice routes, establish the two Murshidabad domains' formal relationship, then prepare a reversible B2 mapping decision. Continue the other unresolved rows/conflicts; do not claim CF-M5-07 or B2 complete.
+
+## 23. Latest continuation checkpoint — Senior Session 503 (16 December 2026)
+
+- Active M5 work remains R10 cross-package reconciliation on `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED at the Session503 ending SHA, stacked on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED. No PR lifecycle action.
+- Session503 work ID: `M5-B2-CF-M5-07-MSDUNIV-ROUTE-SCOPE-503`. Read Session503 report and Conflict001 §6.7. Do not restart the 214/268/145/62 source audit.
+- New official legal evidence: West Bengal Act VI of 2026 (01 April 2026) renames Murshidabad University to Murshidabad Maharaja Krishnanath University, effective at once. Department of Higher Education lists the renamed university at `msduniv.ac.in`; WBSCHE still lists “Murshidabad University” at `murshidabaduniversity.ac.in`. The legal name is established; domain alias/transfer remains unresolved.
+- Exact P4 `/Results-notice.aspx` and separate `/General-notice.aspx` have been directly reviewed via rendered page retrieval. Results Notice shows exam/review results and marksheet-distribution items, not recruitment. General Notice includes Guest Teacher selection/interview notices among a mixed university notice stream and is a candidate reader surface only.
+- **Evidence limitation:** this is SOURCE REVIEWED, not raw-body capture or reader verification. No HTTP response status/headers, response bytes, SHA-256, redirect chain or pagination interaction test was obtained. Do not describe this as byte-captured or a verified ITEMS/EMPTY reader.
+- Do not edit canonical `authorities.json`, `M5_FAMILY_ASSIGNMENTS.csv`, family assignments or host profiles until a dated reversible M5-FA-023 adjudication is recorded. Current row remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. B2 and Conflict001 remain OPEN.
+- Reuse O7 candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` and Actions 49611328100 (6/6) / 49611328116 (SUCCESS); no new test run because Session503 is documentation-only. Any docs-only candidate reuse must be checked by exact compare.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. O1/O2 PARTIAL; O3 accuracy OPEN; O4 bounded meta-check; O5 PARTIAL / real DB blocked; O6 not implemented; O7 automated candidate evidence only. F9.3-007/011 OPEN, F9.3-010 HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 OPEN; B2-F G-11 deferred/open/not sealed.
+- **Single next action:** obtain policy-compliant raw captures of both exact routes with timestamp, status/redirect chain, headers and SHA-256, plus official evidence for the two Murshidabad domains' relationship; then prepare reversible M5-FA-023 identity/route adjudication and continue other B2 conflicts.
+
+## 24. Latest continuation checkpoint — Senior Session 504 (16 December 2026)
+
+- Active M5 work remains R10 cross-package reconciliation on `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 OPEN / DRAFT / UNMERGED, based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session504 starting PR #35 HEAD: `bac47fb51627c9f1a6eb52329877435f19eb2369`. No PR lifecycle action.
+- Session504 work ID: `M5-B2-CF-M5-07-MSDUNIV-ROUTE-EVIDENCE-504`. Read the Session504 report and Conflict001 §6.8; do not restart the 214/268/145/62 source audit.
+- Exact P4 Results Notice route `/Results-notice.aspx` has results/review/marksheet entries, not recruitment. Separate `/General-notice.aspx` includes Guest Teacher selection/interview notices; linked Registrar PDF dated 15-Dec-2026 evidences recruitment-bearing content. It is a completed selection list, not an open-vacancy proof or reader test.
+- A Registrar notice dated 04-Sep-2024 hosted at `msduniv.ac.in` already identifies Murshidabad University and that website. West Bengal Act VI of 2026 renamed the institution immediately; DHE lists the renamed institution at `msduniv.ac.in`; WBSCHE still lists `murshidabaduniversity.ac.in`. Institutional continuity is supported; the older domain's alias/redirect/transfer relationship remains unproven.
+- Raw robots.txt preflight for both domains failed DNS (curl exit 6) before HTTP. No status, headers, robots body, raw HTML, redirect chain or SHA-256. This is an environment limitation, not proof of host availability or robots permission.
+- M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Do not change canonical authority, assignment, family or host-profile files before a dated reversible adjudication and reversal path. Conflict001 / B2 / CF-M5-07 remain OPEN.
+- Exact application/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions 49611328100 completed SUCCESS across all six jobs and standalone 49611328116 completed SUCCESS. Candidate-to-starting-head compare: 34 ahead, 0 behind, docs/control only. This session is documentation-only and claims no new CI.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. O1/O2 PARTIAL; O3 representative accuracy OPEN; O4 bounded source meta-check; O5 PARTIAL / real DB blocked; O6 not implemented; O7 automated candidate evidence only. F9.3-007/011 OPEN, F9.3-010 HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Single next action:** obtain policy-compliant raw captures of both exact routes in a network-enabled approved environment after checking access policy, plus formal first-party evidence of the two Murshidabad domains' relationship. Then prepare a reversible M5-FA-023 adjudication. No canonical change before that decision.
+
+
+## 25. Latest continuation checkpoint — Senior Session 505 (16 December 2026)
+
+- Work ID: `M5-R10-CONTROL-STATE-RECONCILIATION-505`. Read `docs/project-control/session-reports/SESSION-2026-12-16-505-senior-M5-R10-B2-control-state-reconciliation.md` and the current control centre. Do not restart the historical 214/268/145/62 source audit.
+- The canonical repository-root v3.0 manual controls; the Library mirror is still older v2. At takeover, PR #35 and its branch ref agreed at `f819884941c949441c7916afbfcaea57a5cbfeb8`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 remains OPEN / DRAFT / UNMERGED.
+- Reused exact application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`, Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS. The compare to Session505 start is 37 commits ahead / 0 behind / 25 docs/control paths. No new CI run.
+- Owner decision D-M5-R10-OWNER-CRITERIA-502 confirms O1–O7 exactly; CF-M5-13 is closed as decision dependency only. O1/O2 PARTIAL; O3 accuracy OPEN; O4 bounded; O5 PARTIAL / real DB blocked; O6 NOT IMPLEMENTED; O7 automated candidate evidence only. No criterion is passed by adopting the criteria.
+- Fresh source recheck keeps the statutory rename and DHE listing of Murshidabad Maharaja Krishnanath University at `msduniv.ac.in`, WBSCHE's legacy `murshidabaduniversity.ac.in` listing, and MAKAUT's separate `makautwb.ac.in` listing distinct. Results Notice remains results/review/marksheet content; General Notice remains mixed and recruitment-bearing, not a validated reader.
+- Repeated robots.txt-only preflight still fails DNS before HTTP (curl exit 6) for both Murshidabad domains. No robots decision, response status/headers, body, redirect chain or SHA-256 exists. Domain alias/redirect/transfer relationship remains unresolved; do not bypass.
+- M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. No canonical authority, family, assignment, profile, app or production change. Conflict001 / B2 / CF-M5-07 remain OPEN.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 remains HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Next:** obtain policy-compliant raw captures of both exact notice routes in a network-enabled approved environment after site access policy can be verified, and first-party proof of the two Murshidabad domains' relationship. Then prepare the dated reversible M5-FA-023 adjudication. Do not change canonical rows before the decision/reversal path is recorded.
+
+
+
+## 26. Latest continuation checkpoint — Senior Session 506 (16 December 2026)
+
+- Work ID: `M5-B2-CF-M5-07-MSDUNIV-BOUNDED-ACQUISITION-506`. Owner approved exactly five read-only URLs: the two Murshidabad domains' `/robots.txt`, `msduniv.ac.in/Results-notice.aspx`, `msduniv.ac.in/General-notice.aspx`, and the legacy-domain root. No other URL was attempted.
+- One raw HTTP attempt per URL from this runtime failed before HTTP with DNS resolution error `[Errno -3] Temporary failure in name resolution`; no status, headers, redirect chain, body or SHA-256 was obtained. No retry or bypass.
+- Rendered retrieval succeeded for Results Notice (results/review/marksheet entries) and General Notice (mixed notices including Guest Teacher recruitment-related notices); both robots files and legacy-domain root were inaccessible through rendered retrieval. This is SOURCE REVIEWED only, not raw capture or reader verification.
+- The raw-capture objective remains BLOCKED by runtime DNS. Domain alias/redirect/transfer relationship remains unresolved. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN; no canonical change. Conflict001 / B2 / CF-M5-07 OPEN.
+- Session506 report: `docs/project-control/session-reports/SESSION-2026-12-16-506-senior-M5-FA-023-five-URL-read-only-acquisition-attempt.md`.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Next: obtain same exact raw captures in a network-enabled approved environment after checking site policy; establish formal domain relationship; then prepare dated reversible adjudication. Do not retry here or bypass access controls.
+
+
+## 27. Latest continuation checkpoint — Senior Session 507 (16 December 2026)
+
+- Continue from the Session507 report and evidence commit `1979d4bc4923e09277a589fb304ae6d8f6b44470` on `senior/m5-r10-current-head-reconciliation-2026-12-15`; PR #35 remains OPEN/DRAFT/UNMERGED, stacked on PR #32. The session's starting HEAD was `38297e14871da536b706da467d2ada26e3da5c97`.
+- Session507 completed only an offline WBMSC (`M5-FA-051`) structural and fixture-parity review. The saved 68-row source listing exactly matches 68 WBMSC classifier fixture entries across serial/title/recruitment reference/displayed date/PDF href. 68 PDF hrefs contain 67 distinct targets; source rows 37 and 63 share one href. A dated review corrects the prior earliest-date note to 30-Jul-2014 (not 06-Aug-2014); the historic JSON disposition is preserved.
+- No pager or terminal marker is observed in the saved capture. Pagination completeness remains UNVERIFIED; the WBMSC profile remains NOT_ASSESSED / no parser promotion / zero Stage 1; all 68 PDF attachments remain unfetched. No source retry, canonical assignment/overlay/authority change, code, production or database change occurred.
+- Existing M5 Python job 152530557715 in Actions run 49541201476 passed 294 tests at `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`. The overall integrated workflow failed at the separate anonymous Data API job. Session507 dispatched no CI; descendant compares showed no M5 reader/test/fixture changes. Do not describe the whole workflow as passing or claim current-head CI.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. R7 / CF-M5-12 PARTIAL / OPEN; B2 / CF-M5-07 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED; F9.3-007 / 010 / 011 OPEN, with F9.3-010 a production-change hard blocker.
+- **Next action:** prepare a bounded, offline WBMSC parser/test proposal on the pinned capture. It must preserve every source row, keep repeated hrefs attached to both observations, and return incomplete/no Stage 1 until positive terminal-page evidence exists. No network or PDF retrieval without exact owner approval.
+
+
+## 15. Latest continuation checkpoint — Senior Session516 (16 December 2026)
+
+The live R10 branch is `senior/m5-r10-current-head-reconciliation-2026-12-15`, PR #35 OPEN / DRAFT / UNMERGED, based exactly on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session516 started from verified PR #35 HEAD `f5a6f6798116539b9b554a17dbf44d255c71cc95`; an incoming senior must re-fetch the live PR #35 head and branch ref before editing. PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain separate and untouched.
+
+Session516's bounded, offline source meta-check joined four repository snapshots: historical authorities (214), current authorities (268), P4 readiness hosts (145) and M5 family assignments (62). All 214 historical slugs persist in the current catalogue; 54 current-only slugs remain distinct; no common-slug host/name/role differences were found; seven public-label differences remain. The 62 parseable P4 hosts match the 62 M5 assignments and current catalogue slug/host/name values; P4-to-implementation-family taxonomy mapping matches 62/62.
+
+Nineteen historical-parser/current implementation-family differences remain visible: four with verified HTML-profile captures (assignment reconciliation still open), three capture-backed but not admitted as verified profiles, one ROBOTS_UNAVAILABLE and eleven P4-only / NOT_ASSESSED. No canonical identity or family decision is made. M5-FA-023 remains unresolved; do not repeat the one-time Session506 five-URL attempt. Any new network acquisition requires a new exact finite policy-compliant approval.
+
+The tested app/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS at that exact SHA. Compare to Session516 starting head showed 41 commits / 26 paths, all documentation/control; no new test or CI run. Session516 changed documentation/control records only. See `docs/project-control/session-reports/SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md`.
+
+O1–O7 remain owner-approved exit tests, not passed. R2/B2/CF-M5-07 remain OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. The protected 27-post owner decision is unchanged. The Library mirror has not been mutated in this session.
+
+
+## 16. Latest continuation checkpoint — Senior Session517 (16 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session517 verified starting HEAD `b8e4adbedbba5cac3c86cd5795d1eba22476ccfa`. Its base is exactly PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`; PR #32 remains OPEN / DRAFT / UNMERGED. PR #36 and #37 remain untouched; preserve their recorded base snapshots and do not rebase/retarget them.
+- The tested app/workflow candidate remains `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` with Actions 49611328100 SUCCESS 6/6 and standalone 49611328116 SUCCESS, both exact-SHA-bound. Compare to Session517 start: 42 commits ahead / 0 behind / 29 changed paths, all documentation/project-control. Session517 added no CI/test run.
+- Session517 classified all 19 historical `parser` / current implementation `family` differences using existing evidence: 4 verified WordPress HTML fallback profiles; 3 captured but non-verified profiles/exclusions; 1 robots-blocked with no body; 11 P4-only NOT_ASSESSED. The historic `parser`, P4 `family_p4` and current `family` fields are distinct; P4-to-implementation mapping remains 62/62. This work is not a canonical family/identity adjudication.
+- M5-FA-023 remains unresolved; the seven historical/current public-label differences are a separate next task. Do not repeat Session506's finite five-URL acquisition or fetch source attachments without a new exact, policy-compliant finite approval.
+- M5 remains NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. O1–O7 approved exit tests are not passes. The protected 27-post decision is unchanged.
+- **Next action:** compare the seven public-label differences using existing repository evidence only; do not edit canonical labels or authority data absent a dated, reversible, evidence-backed adjudication.
+
+The Library copy remains the older mirror; this session updates only the canonical repository manual. Incoming seniors must follow this Section 16 checkpoint and the current control centre.
+
+
+## 17. Latest continuation checkpoint — Senior Session518 (16 December 2026)
+
+- Work ID: `M5-R2-R10-PUBLIC-LABEL-SEMANTIC-RECON-518`. Read the Session518 report and current control centre before continuing. PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; its base remains PR #32 exact head `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session518 started at branch HEAD `167206b16831c0dcad6f694c9f0a8beb6d7777db`. Re-fetch the live branch and PR before any further write.
+- Session518 classified seven historical/current authority public-label field differences. The historical `gen_authorities.py` generated `publicLabel` from status (legacy → “Retired domain”; merger-pending → “Successor named in notice”). The current profile contract uses `public_label` as a separate “Corpus designation” and `status` as lifecycle state. Current catalogue distribution is 268 Official designations, with 6 legacy and 1 merger-pending statuses among the seven affected rows. This is a structural explanation only; no separate owner/architecture decision authorising semantic migration was found, and no canonical field change is approved.
+- The affected slugs are `wbpsc-gov-in`, `wbbeprimary-org`, `wbbpe-org`, `wbbprimaryeducation-org`, `old-westbengalssc-com`, `wbmsc-com` and `hmcgov-in`. The current status values are preserved. `wbbeprimary-org` remains an evidence hold: existing Session129 does not confirm it as an official WBBPE host. Do not call it an official retired domain, assert fraud, delete it or change its canonical designation without an explicit owner decision.
+- PSC and the two named WBBPE predecessor domains have first-party migration evidence; the old WB Central School Service Commission host has only bounded cycle-specific official-notice evidence; Howrah old-host and Madrasah merger conclusions retain corpus-quality qualifications. No source fetch, canonical data/status/label change, authority/host/role/reader change or generated profile change occurred.
+- Session517's 19 parser/family rows remain classified; P4-to-implementation mapping remains 62/62. M5-FA-023 remains unresolved. The protected 27-post decision is unchanged.
+- Existing integrated Actions 49611328100 (6/6) and standalone 49611328116 remain attached only to tested candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Session518 ran no tests/build/Actions. The Session518 comparison began 44 commits ahead / 0 behind / 30 docs/control paths from that candidate.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. R2/B2/CF-M5-07 remains OPEN; F9.3-010 remains a production-change HARD BLOCKER; B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+- **Next:** continue remaining R2/B2/CF-M5-07 identity, alias, route and reader-family work. Keep the `wbbeprimary-org` evidence hold; no canonical label changes or new source acquisition absent an exact, dated and approved basis.
+- PR #36 remains OPEN / DRAFT / UNMERGED with head `af16511daa5ffd93e8bcb157da2534de5d43a67f`; its base ref is this PR #35 branch but its recorded base SHA remains `f5a6f6798116539b9b554a17f44d255c71cc95`. The ahead/behind distance is snapshot-sensitive; observed intervening commits are documentation/project-control only. PR #36 was not touched. Do not rebase/retarget/rewrite it without an explicit owner decision; re-fetch live refs first.
+- The Library mirror inspected at takeover was v3.0 and was not modified. This canonical repository manual v3.3 controls; incoming seniors must follow it and the current control centre.
+
+
+## 18. Latest continuation checkpoint — Senior Session520 (16 December 2026)
+
+- Work ID: `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520`. Read the Session520 report, current state, CF-M5-07 carry-forward and B0 recovery audit before further work. Session519's owner-supplied checkpoint was independently verified at PR #35 start HEAD `b97fa6cff2df3ed96623a951fff6cd3810233337`.
+- Canonical repo manual at takeover was v3.3. This Section18 update makes it v3.4. The Library mirror was v3.0 at takeover; synchronize it to the canonical file after the repo update.
+- PR #35 remains OPEN/DRAFT/UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; its base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. PR #32 is OPEN/DRAFT/UNMERGED. PR #36 is OPEN/DRAFT/UNMERGED with recorded base SHA `f5a6f6798116539b9b554a17f44d255c71cc95` (behind current PR #35); PR #37 is an OPEN/DRAFT/UNMERGED sibling on PR #32. No PR lifecycle operation, rebase or retarget was performed. Re-fetch all refs before any later stack operation.
+- The 214-row historical authority recovery exists with qualifications. The original provenance-verifiable P4-to-M5 family/route crosswalk and row-level adjudication register were not located in repo or accessible Library. The 62-row M5 assignment file remains a reconstructed P4-derived overlay.
+- Offline joins show 62/62 host-key correspondences to historical authority/P4 parse records and 62/62 P4 `family` to assignment `family_p4` label equality. These are syntactic structural checks only, not real-world identity or operational reader proof. Two listing URL strings in M5-FA-002 / M5-FA-013 are truncated to 90-character raw prefixes in the reconstruction; effective listing URLs remain blank. This observation does not close or necessarily identify the formal two listing adjudications.
+- Keep historical `parser`, P4 `family_p4` and implementation `family` distinct. Reuse Session517's 19-row classification and Session518's seven public-label classification without reopening them absent a concrete evidence trigger. They are distinct from the 13 family + 2 listing disputes; all 13 + 2 remain OPEN.
+- M5-FA-023 / Conflict001 remains separately unresolved. Do not repeat Session506's finite five-URL attempt or bypass access policy.
+- **Next prerequisite:** (A) recover the original crosswalk/source artifact with provenance-verifiable lineage, or (B) obtain separate explicit owner approval for a separately labelled replacement-crosswalk plan with row IDs, preserved old/proposed values, evidence, uncertainty, decision owner and reversible rollback path. General continue approval is not that specific decision. Do not create a replacement or edit canonical family/route records until this prerequisite and its approved method are recorded.
+- Last tested code candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; integrated run 49611328100 (6/6) and standalone 49611328116 SUCCESS apply only to that exact SHA. Compare to PR #35 starting HEAD: 49 ahead / 0 behind / 30 changed paths, all docs/control. Session520 is docs-only and has no new test/CI result.
+- R2/B2/CF-M5-07 OPEN; F9.3-007/011 OPEN; F9.3-010 remains production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md`.
+
+
+
+## 19. Latest continuation checkpoint — Senior Session521 (16 December 2026)
+
+- Work ID: M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521. Read the Session521 report and proposed CF-M5-07 replacement-crosswalk plan before continuing.
+- PR #35 task start HEAD 34d51ded6c30281a1ad16ab116f8235c16ccf9b1; branch senior/m5-r10-current-head-reconciliation-2026-12-15; base remains exact PR #32 HEAD 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #35 remains OPEN / DRAFT / UNMERGED. PR #32, #36 and #37 remain OPEN / DRAFT / UNMERGED. PR #36's existing base ref/snapshot and PR #37's sibling relationship are preserved; re-fetch live refs before any future stack operation.
+- Session521 prepared a separate reversible proposal plan only. The owner handoff authorised plan preparation, not adoption of the method, row adjudication, canonical application, new source acquisition, production change, PR lifecycle operation or M5/M6 transition. Plan state: DRAFT / OWNER REVIEW REQUIRED / NOT APPROVED FOR ADJUDICATION OR CANONICAL USE.
+- Historical 214-authority source, P4 parse/readiness files, current 268-authority catalogue and 62-row reconstructed assignment inputs were re-fetched; exact blob SHAs are recorded in the plan. Historical source recovery is present with qualifications; the original P4-to-M5 crosswalk and row-level adjudication register remain missing.
+- Exact IDs for the 13 formal family disputes were not found. Do not infer them from Session517's 19 parser/current-family differences or Session518's seven public-label differences. The two URL truncation candidates are M5-FA-002 and M5-FA-013; full source strings remain in the pinned P4 source, while reconstructed effective routes remain blank. Their identity as the formal two listing issues is not proven.
+- M5-FA-023 / Conflict001 remains separately unresolved. Do not repeat Session506's exhausted five-URL acquisition attempt.
+- No tests/build/CI were run. Existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested SHA ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7; do not transfer those results to this docs-only update.
+- No canonical data, reader, app, schema, database, migration, production, secret, deployment or external-source change. R2/B2/CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: docs/project-control/session-reports/SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md. Plan: docs/project-control/evidence/CF-M5-07/CF-M5-07_REPLACEMENT_CROSSWALK_PLAN_SESSION521.md.
+
+The Library copy remains a mirror. Synchronize it to canonical v3.5 after the repository control update and verify that it matches; never let the Library copy override a newer repository manual.
+
+
+**Session521 Library mirror sync status:** the Library entry `/ApexJobMasterGPT.md` was listed as version ID `3`, 16,384 bytes, with Editor role. The canonical repository v3.5 file is 89,126 characters. The file was materialized for inspection, but this runtime could not retrieve the exact repository bytes into the container (network name resolution failed). No Library overwrite was attempted. Do not upload a partial reconstruction. The repository-root manual remains authoritative; synchronize the Library mirror only from the exact canonical bytes and verify the fetched-back version.
+
+
+## 20. Latest continuation checkpoint — Senior Session522 (16 December 2026)
+
+- Work ID: `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522`. Read the Session522 report, owner decision and intake-shell JSON before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, with exact base PR #32 HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session522 start HEAD was `f8a47544fb49f5b6229e6384f7e42a6cd7db7c30`; the primary decision/plan/intake/report publication commit is `2f99c9e79c3c2f3567f9cb033bfa9b8a1b19c8a8`. Re-fetch the live refs before any future write. Preserve PR #36/#37 stack/sibling relationships.
+- The owner explicitly approved the Session521 replacement-crosswalk **method** for a separately labelled reversible sidecar and continued preparation. Decision: `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522`.
+- Session522 created a 15-slot intake shell only: proposal-local placeholders FAM-01…FAM-13 and LIST-01…LIST-02. These are not formal dispute IDs, assignment IDs or canonical identifiers. The 13 formal family issue IDs remain unidentified; M5-FA-002/-013 remain candidate listing references only.
+- Nine pinned source blob SHAs were re-fetched and matched 9/9. The shell contains no formal issue IDs, old values or proposed values. G0 remains OPEN; no formal row-level crosswalk is generated until issue scope/provenance is established.
+- M5-FA-023 / Conflict001 remains separate. Do not repeat Session506's finite five-URL attempt. No new source acquisition.
+- No canonical/source/assignment/reader/app/test/fixture/workflow/DB/schema/migration/production/secret/deployment/billing change. No CI or tests dispatched; existing Actions evidence remains bound only to `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`.
+- R2 / B2 / CF-M5-07 remain OPEN; F9.3-007/011 OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Next action: recover the exact original 13 family and two listing issue IDs with provenance, or obtain a separately recorded exact owner-approved formal row list. Populate only the sidecar after that gate; never infer IDs from the 19 parser/family or seven public-label comparison sets.
+
+
+## Session523 continuation checkpoint — 16 December 2026
+
+- PR #35 session start was `c6977dcefc1689912d331c935ee6599a1c6f9ca6`; final Session523 publication HEAD is `4c63e1f5461c95aebd182bbfdd73dcf63b55641f`. PR #35 remains OPEN / DRAFT / UNMERGED, based on PR #32 head `0dcd939d3db6d1c286cfcd75b111690963c330db`. The Library manual mirror was found at v3.0; this repository manual v3.6 remains canonical.
+- Session523 independently revalidated the Session522 intake structure (15 unique proposal-local slots; 13 family / 2 listing; no formal IDs or proposed values) and all nine pinned source blob hashes (9/9). G0 remains OPEN; no row adjudication or formal crosswalk is created.
+- PR #36 remains OPEN / DRAFT / UNMERGED but its recorded base is 25 commits behind current PR #35; its own head diverges at 8 unique commits ahead / 25 behind. Its Actions run 49771917375 passed. PR #37 remains a sibling on PR #32, 24 commits ahead / 0 behind; Actions run 49773939068 passed. No PR stack operation was performed.
+- PR #35 remains documentation/control-only relative to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` (66 commits ahead / 0 behind); no fresh CI is claimed.
+- Next action: recover the source-bearing exact 13 family + two listing formal IDs, or obtain a separate owner decision enumerating the exact 15-row replacement scope. Do not infer IDs from the separate 19-row, seven-row or candidate-listing sets. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+## Session524 continuation checkpoint — 16 December 2026
+
+- Session524 completed a bounded source-identity recovery sweep from PR #35 starting HEAD `55d7d6e3ebfcdd80a6773eb95b9a7881d1aa1434`. GitHub issue searches (six exact/near queries) returned zero matches; code search returned no matching records; crosswalk branch search returned none; commit search did not surface a source-bearing formal list. The recursive current PR tree and Library search surfaced only known control/reconstruction evidence, not the original adjudication register.
+- G0 remains OPEN. Do not infer the formal 13 family + two listing IDs from the 19 parser/family rows, seven public-label rows, M5-FA-002/-013 listing candidates, M5-FA-023/Conflict001, B1 candidate identity crosswalk or reconstructed 62-row assignment file.
+- Smallest owner input: (a) original source-bearing crosswalk/adjudication register or sanitised Git object bundle with provenance, or (b) explicit exact 15-row owner-approved list with stable formal IDs and classes (13 family, two listing). General permission or method approval is not row-list approval.
+- No external-source acquisition or project mutation beyond this control checkpoint. Do not repeat the completed searches or Session506 finite source attempt. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md`.
+
+
+## 21. Latest continuation checkpoint — Senior Session526 (16 December 2026)
+
+- Work ID: `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526`. Read Session526's report and the current project-control checkpoint before resuming.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session526 starting HEAD was `63bd670a9e61bdc28be7a1610e987dd6a392d85d`. Its base remains PR #32 exact HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any future write.
+- The Library file `/apexia-termux-recovery.tar.gz` was privately inspected. Its 340,708,326-byte size and independently calculated SHA-256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2` match the GitHub asset metadata exactly. Inventory: 13,688 tar entries / 610,976,032 uncompressed regular-file bytes.
+- The embedded Git repository, refs/reflogs/unreachable commits, nested B0/research ZIPs and 576 targeted M5/project-control text files were inspected. The already-recovered historical 214-authority parser source is present; the modern CF-M5-07 source-bearing crosswalk/adjudication register and exact formal 13+2 issue list are not present in the inspected archive evidence.
+- The two unreachable Git commits are historical B2G-1 WIP/index commits, not missing M5 source. Do not treat the archive's historical 214-authority snapshot as the missing modern P4-to-M5 crosswalk.
+- G0 remains OPEN. Decision `D-M5-R2-CF-M5-07-SIDECAR-METHOD-522` approves the reversible method and non-adjudicative intake only; it does not approve formal row IDs, row adjudication, proposed values or canonical application. FAM-01…13 / LIST-01…02 remain proposal-local placeholders.
+- Keep the formal 13+2 separate from Session517's 19 parser/family comparisons, Session518's seven public-label differences, M5-FA-002/-013 listing candidates and M5-FA-023 / Conflict001. Do not infer or substitute IDs.
+- No full archive extraction, release publication, public sharing, external acquisition, canonical/app/production/DB/schema/migration/secret/deployment/billing change, workflow dispatch, CI or PR lifecycle/stack operation. Existing Actions 49611328100 (6/6) and 49611328116 (PASS) apply only to tested app/workflow SHA `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; no new CI is claimed.
+- **Next:** resume CF-M5-07 only when the original source-bearing register/Git bundle with provenance or a separately recorded exact owner-approved list of 15 stable formal IDs (13 family, two listing) is available. General approval or method approval is not exact row-list approval. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md`.
+
+
+### Session 527 continuation checkpoint — 17 December 2026
+
+- Owner delegated senior-led evidence reconstruction/proposal preparation for the missing CF-M5-07 formal 13-family + 2-listing scope because the original register/exact list is not in the owner's possession. See D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527.
+- This mandate does not recover historical IDs or constitute an exact owner-approved 15-row list. Do not infer from Session517's 19 comparisons, Session518's seven label differences, M5-FA-002/-013, or M5-FA-023/Conflict001. G0 remains OPEN; no row adjudication or canonical application.
+- Session526 archive and Session522 nine source pins are reused; do not repeat exhausted searches.
+- Next bounded independent M5 task: prepare the pure offline WBMSC parser/test proposal against the pinned M5-FA-051 capture; preserve all 68 rows, duplicate target, pagination unknown and zero Stage 1 cards. No PDF fetch/source retry without separate approval.
+- PR #35 remains OPEN / DRAFT / UNMERGED on the PR #32 exact base; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+### Session 528 continuation checkpoint — 17 December 2026
+
+- Added `app/jobs/_watch/custom_wbmsc_reader.py` and `app/jobs/_tests/m5/test_custom_wbmsc_reader.py` for the pinned M5-FA-051 capture.
+- Reuse Session507's exact 68-row / five-field source-fixture baseline; no re-audit, live fetch or PDF fetch.
+- Preserve duplicate PDF target observations (rows 37 and 63); displayed dates are not application dates; pagination remains unproven; state PARTIAL; Stage 1 cards zero.
+- M5 Python readers and offline contracts job passed at exact commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80` in Actions run `49879783744`; compile step passed; 304 tests, 0 failures/errors. Integrated run 49879783744 ended CANCELLED: five of six jobs succeeded; web-regression was cancelled during its production-build step. The M5 reader job itself passed 304/304. Do not claim full integrated workflow pass.
+- Next: assess the cancelled web-regression job and use an approved test trigger if a rerun is available. R7 PARTIAL/OPEN; M5 not accepted; M6 closed/not eligible.
+
+
+### Session529 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529`. Read the Session529 report and current-state checkpoint before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session529 starting HEAD `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`; base PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Do not merge, close, rebase, retarget, force-push or alter PR stack.
+- Session528 code commit `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; Session528 docs-only final commit `f8d34fe06e4420ae85a281b6ed3ff303f603a26c`. No code changes after the tested SHA.
+- Actions run `49879783744`, attempt 2: **SUCCESS, 6/6 jobs**. Web-regression rerun job `153714456272` passed; other passing jobs: mail-lifecycle `153714458507`, clean PostgreSQL 17 migration contract `153714533832`, M5 Python readers/offline contracts `153714550718`, read-only anonymous Data API `153714553949`, B2G-7.3 network-disabled synthetic adapter `153714566046`. M5 Python reader suite compile PASS; 304 tests, 0 failures/errors. This is exact-candidate CI evidence, not M5 acceptance.
+- WBMSC reader preserves 68 rows and duplicate PDF href observations (rows 37/63); no PDF fetch; displayed dates are metadata; pagination remains unproven; PARTIAL; zero Stage 1 cards; M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING. Do not repeat Session507/528 review absent a concrete trigger.
+- CF-M5-07 G0 remains OPEN. Session527 delegation authorises evidence-backed reconstruction/proposal preparation, not historical-ID invention or automatic row adjudication/canonical application. Reuse Session526 archive and Session522 source pins; do not repeat exhausted searches. Keep 13+2 distinct from 19 parser/family comparisons, seven public-label differences, M5-FA-002/-013 candidates and M5-FA-023/Conflict001.
+- Next: continue the CF-M5-07 reversible sidecar proposal under the Session527 delegation, with per-row provenance and uncertainty; no adjudication or canonical application until exact gates are met. If blocked, take the next independent open M5 blocker from current acceptance/control registers.
+- R7 / CF-M5-12 PARTIAL/OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN/NOT SEALED; B2-F G-11 DEFERRED/OPEN/NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md`.
+
+
+### Session530 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530`. Read the Session530 report, current-state entry and acceptance/blocker entries before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; session start HEAD `c877aeec3727c4c1e7924b64d46c3bddd1c8fca4`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any further write. Do not merge, close, rebase, retarget, force-push, ready-for-review or alter the PR stack.
+- The current captured-title fixture has 139 rows across seven hosts; the current fixed-sample classifier test checks those labels. Nine WBMSC admit-card/call-letter examples were incorporated during subsequent rule work, so they are not an independent holdout. Do not call the 139-row fixture a representative accuracy estimate or an independent test set.
+- The bounded offline inventory of 114 committed route-HTML capture files and registered candidate source dispositions found no defensible unused independent holdout. O3 / R7 / CF-M5-12 remains PARTIAL / OPEN. No classifier, fixture, test, workflow or source file changed; no CI run was dispatched.
+- CF-M5-07 G0 remains OPEN. Session527 delegation is evidence-reconstruction/proposal authority only; exact formal 13+2 identities remain missing. Do not invent IDs, values or adjudications, promote Session522 placeholders, or merge the 19/7 comparison sets and M5-FA-002/-013/-023 candidates into the formal scope. No repeat of completed archive/issue sweeps.
+- Session529's exact-code integrated Actions 49879783744 attempt 2 remains SUCCESS 6/6 at code SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; this docs-only continuation adds no new test result.
+- F9.3-007/011 remain OPEN; F9.3-010 remains a HARD BLOCKER for production DDL/ACL/RPC/migrations; B2G-8.3 remains OPEN / NOT SEALED; O6 remains OPEN / NOT IMPLEMENTED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Preserve D-B2G-037 sole-owner-review policy.
+- No production/database/schema/migration/credential/deployment/billing/canonical-data/PR lifecycle change. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md`.
+
+
+
+### Session531 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-CF-M5-11-FIXTURE-FAMILY-COVERAGE-RECONCILIATION-531`. Read the Session531 report, carry-forward row, baseline addendum and fixture README before continuing.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; Session531 start HEAD `2ff71372e7f3b83d45b8743081a0fe1c430ed887`; base remains PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch live refs before any further write; do not merge, close, rebase, retarget, force-push or alter the PR stack.
+- CF-M5-11's old "no WordPress/custom fixture" description is stale and was corrected. Current evidence includes S3WaaS fixtures; four verified WordPress HTML fallback fixtures/profiles; source-bound WBCSC and WBMSC custom ASP/JSP reader/test pairs; a historical-only SHG custom-HTML capture; and zero NIC capture/reader evidence.
+- WBCSC and WBMSC real captures remain PARTIAL / zero Stage 1 (pagination not proven). Custom HTML has no verified reader; 13 other custom-HTML assignments remain NOT_ASSESSED. Both NIC assignments remain NOT_ASSESSED. Three WordPress-labelled hosts are explicitly blocked/out-of-scope/document-archive rather than verified profiles.
+- The 62-row 25/7/14/14/2 split is P4-derived reconstructed data, not final identity/family adjudication. CF-M5-07 G0 remains OPEN. Do not promote it or repeat Session517/518/520/526 searches.
+- **CF-M5-11 remains PARTIAL / OPEN; O1 remains PARTIAL / NOT PASSED.** The correction does not create a real WordPress EMPTY source sample, does not prove all reader states, and does not close WP-M5.3–5.5.
+- Session529 exact-code Actions 49879783744 remains SUCCESS 6/6 on app/workflow SHA `b1e1123b0dc7b398027d8ebe99f1a14052d45c80`; no code/test/fixture/workflow changes or CI run occurred in Session531.
+- CF-M5-12 / O3 remains PARTIAL; CF-M5-15 / O5 remains blocked on authoritative read-only production schema/migration evidence and approved Stage 1/2 contract; F9.3-010 remains a production DDL/ACL/RPC/migration HARD BLOCKER. O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production/database/canonical/secret/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md`.
+
+
+
+### Session532 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-O2-CUSTOM-READER-SOURCE-URL-ASSERTIONS-532`. Read Session532 report and O2 evidence-map addendum before further work.
+- PR #35 branch `senior/m5-r10-current-head-reconciliation-2026-12-15` starting HEAD `d660b9058f1ee8aeac7028a167eabeeda2e422de`; PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`; preserve OPEN / DRAFT / UNMERGED status. Re-fetch live refs before any further write.
+- Two source-bound test files now assert exact source/listing URL for every item (15 WBCSC, 68 WBMSC), and null description/application-window fields where those sources expose none. WBMSC retains full title/serial/recruitment-number/display-date/raw-href comparison with the pinned CSV fixture. No reader implementation, capture, expected fixture or workflow changed.
+- The new exact-candidate integrated CI result is PENDING. Do not claim a test pass or update O7 until the Actions run is fetched and checked against the precise new head. O2 remains PARTIAL / OPEN; two captured hosts do not close the 62-row reconstructed denominator or the 50 NOT_ASSESSED source rows.
+- O1 / CF-M5-11 remains PARTIAL / OPEN; CF-M5-07 G0 remains OPEN; O3 / CF-M5-12 PARTIAL; O5 / CF-M5-15 remains blocked; F9.3-010 production write hard block; O6 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No production/database/canonical/credential/deployment/billing/paid-resource action. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md`.
+
+
+
+### Session533 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533`. Read Session533 report, R10 matrix revision 1.3, O1–O7 evidence map, current-state, acceptance-gates and work-register Session533 entries first.
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session533 started at `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`; re-fetch live refs before any further write. Preserve PR/base/status; no merge, close, rebase, retarget, force-push or ready-for-review transition.
+- Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed Actions 49887746048 SUCCESS 6/6, including M5 Python readers/offline contracts. Exact result supersedes pending-at-report-time wording. Use exact SHA/run pair; later docs-only control commits do not create a new code/test result.
+- O4 is PASS **for the frozen P4 readiness-snapshot state enumeration only**: 145 unique hosts / 145 explicit states = 62 parseable + 83 non-parseable (46 no-answer, 21 not-found, 16 needs-browser); P4 parseable set matches assignment overlay 62/62. Not a freshness, reader, source eligibility or family identity pass; 50 NOT_ASSESSED source dispositions remain.
+- O2 remains PARTIAL / OPEN: Session532 source URL/null-field assertions cover 15 WBCSC and 68 WBMSC partial rows only. Both captures remain PARTIAL / zero Stage 1 due unproven pagination. O1 remains PARTIAL / NOT PASSED; O3 remains PARTIAL / accuracy OPEN; O5 remains PARTIAL / production persistence blocked; O6 OPEN / NOT IMPLEMENTED; O7 exact-candidate CI pass, final M5 closeout open.
+- CF-M5-07 G0 remains OPEN; do not infer formal 13+2 IDs or substitute 19/7 comparison groups / M5-FA-002/-013/-023. Do not repeat exhausted recovery sweeps, Session530 holdout inventory or Session531 fixture audit absent new evidence.
+- F9.3-010 remains production DDL/ACL/RPC/migration HARD BLOCKER; F9.3-007/011 OPEN; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Keep sole-owner-review policy D-B2G-037.
+- Session533 updates are project-control/documentation-only; no new CI dispatch, application/test/fixture/workflow changes, production/database/canonical/secret/deployment/billing/paid-resource actions or PR lifecycle changes. Final pre-closeout fetch-back checked PR #35 head `5ceddf1a4330dec519185a45a775cf52b1025591`: 19 commits ahead / 0 behind from tested SHA `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`, all 16 changed paths were documentation/control (no code/test/fixture/workflow path). The closing report/manual appends are also documentation-only; always re-fetch live PR #35 head before the next write.
+- **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
+
+
+
+## Session534 continuation checkpoint — 17 December 2026
+
+Canonical manual v3.15. Repository root is authoritative; the Library mirror is version 3.0 and stale.
+
+- Live PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session534 starting PR head: `ae35134b490a7e2e80350632edbebac55e4855c9`.
+- Integrated Actions 49890196999 SUCCESS 6/6 at PR event head `ae35134b490a7e2e80350632edbebac55e4855c9`; workflow jobs checked out merge ref `a1eef10472d7fee2000a4a8f7c7a4af1da147c46`. Compare from tested source/test candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` is 22 commits ahead / 0 behind / 16 changed paths, all control/documentation; no app/reader/test/fixture/workflow/runtime changes.
+- Read-only anonymous Data API job had masked `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` values present. Nine no-row routes/projections HTTP 200; negative control HTTP 401. Reachability only, not security acceptance.
+- `M5-SUPABASE-CONFIG-483` is PARTIAL: GitHub Actions public variables verified; Cloudflare Pages and Supabase Edge Function settings unverified. F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER.
+- O4 PASS remains limited to frozen P4 state enumeration/62-host structural join. O1/O2/O3 PARTIAL; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED; O7 current PR-head automation pass.
+- CF-M5-07 G0 remains OPEN; no formal 13+2 identities may be invented. Session528's WBMSC offline parser/test proposal is already complete; do not repeat it. B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. Continue ordered R10 residual reconciliation; do not request M5 acceptance until every mandatory gate has evidence and explicit owner acceptance. Do not start M6.
+
+---
+
+## Session534 final-tip CI clarification — 17 December 2026
+
+Canonical repository manual v3.16. Current PR #35 HEAD `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, OPEN / DRAFT / UNMERGED; base PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+Latest Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) completed FAILURE at this exact head: four jobs succeeded (anonymous API, web regression, M5 Python readers/offline contracts, mail lifecycle); the PostgreSQL 17 migration-contract and B2G-7.3 jobs failed before tests due Docker Hub HTTP 429 pulling `postgres:17` and `node:22.23.5-bookworm-slim`. Treat those two suites as NOT RUN on current head. No assertion failure was observed. Prior parent docs head `ae35134b490a7e2e80350632edbebac55e4855c9` passed 6/6 in run 49890196999; app/test/workflow paths remained unchanged in the documentation-only descendant. Do not describe current head as 6/6. O7 current-tip integrated closeout remains infrastructure-incomplete.
+
+M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session534 final publication-head note — 17 December 2026
+
+After the final-tip CI clarification was recorded, this documentation/control correction was published as commit `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`, advancing PR #35 from `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` to current HEAD `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` by fast-forward. PR #35 remains OPEN / DRAFT / UNMERGED on the same PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+The correction commit is project-control/continuity documentation only; no application, reader, test, fixture or workflow source changed. The latest available integrated run remains [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349), targeted at parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, and completed FAILURE 4/6: four jobs passed; PG17 and B2G-7.3 jobs failed before test start on Docker Hub HTTP 429. GitHub returned no newer pull_request workflow run associated with `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6` at final verification. The prior full 6/6 remains run `49890196999` on earlier parent docs head ae35134; do not call either prior run an exact test of `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`.
+
+Latest exact HEAD: `16f13fd55d57e93fdcb6fc5b3b01f0f32084ecb6`. Latest observed automated state: run `49897895349` on parent docs tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a`, 4/6, with two infrastructure-blocked suites NOT RUN. O7 current final-tip closeout remains infrastructure-incomplete. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session534 failed-job retry final result — 17 December 2026
+
+The targeted failed-job retry (Actions run `49897895349`, attempt 2) completed FAILURE. The same two container jobs failed before test start:
+- PostgreSQL 17 service pull `postgres:17`: repeated Docker response **authentication required — incorrect username or password**.
+- B2G-7.3 explicit pull `node:22.23.5-bookworm-slim`: Docker response **authentication required — incorrect username or password**.
+
+All other four jobs stayed SUCCESS: read-only anonymous Data API, web regression, M5 Python readers/offline contracts and mail lifecycle. The PostgreSQL and B2G-7.3 suites remain NOT RUN. Attempt 1 had Docker Hub HTTP 429; attempt 2 changed to auth-required errors. The workflow source `.github/workflows/b2g93-mail-lifecycle.yml` declares the public PostgreSQL service image at lines 175–187 and directly pulls the public Node image at lines 200–221. Neither job has a Docker login step or repo-supplied Docker credential. Do not infer a bad repository secret; no Docker credentials were exposed or changed. This is a Docker Hub/hosted-runner pull/authentication blocker until independently resolved.
+
+No further retries were initiated. Do not alter workflow images or add credentials without a verified registry approach and safe credential source. Current source/test/workflow files remain unchanged. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+---
+
+## Session535 continuation checkpoint — 17 December 2026
+
+- Canonical repository manual v3.19. Library copy v3.0 remains a stale mirror; repository root is authoritative.
+- Re-fetch live PR #35, branch, base and HEAD before every write. Session535 starting HEAD is `4648e2040b288ec0a00a45a856a0dfeed16d017f`; PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Exact current-head Actions run `49899650614` completed 4/6: Data API, M5 Python, web regression and mail lifecycle passed; PostgreSQL 17 and B2G-7.3 image pulls failed before tests (Docker Hub auth / 429). The two suites are NOT RUN, not assertion failures. Full-pass source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` remains bound to run `49887746048` 6/6; docs-only compare to Session535 starting HEAD is 27 ahead / 0 behind / 17 documentation/control paths.
+- Do not change Docker image registries or add credentials based only on a public mirror. ECR Public has a shared-source-IP 500 GB/month anonymous allowance with a documented hosted-CI 429 failure mode. No safe, owner-controlled authenticated registry path is currently established; no retry/image change/credential action was made.
+- WP-M5.7/O6 scope packet is in Session535 report. The 16 frozen P4 NEEDS-BROWSER hosts are candidate scope only; the 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND hosts remain separate. M5-FA-033 is a server-fetchable historical archive, not a browser-only source; M5-FA-049 is a non-recruitment document compendium. O6 remains OPEN / NOT IMPLEMENTED; the proposed boundary is not owner-approved.
+- Do not implement browser automation or an archive publication path until the exact host scope and historical-record contract are explicitly approved. No formal CF-M5-07 13+2 IDs or adjudications have been invented. Do not repeat Session528 WBMSC proposal, Session526 archive recovery, Session530 holdout inventory or Session531 fixture audit absent new evidence.
+- O1/O2/O3/O5 remain PARTIAL/OPEN/BLOCKED; O4 PASS only for the frozen P4 snapshot state enumeration; O6 OPEN; O7 current-head 4/6 infrastructure-incomplete. F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER; B2G-8.3 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- No application/test/fixture/workflow/canonical/production/database/credential/deployment/billing/paid-resource action or PR lifecycle change in Session535. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Read Session535 report and WP-M5.7 scope proposal before the next implementation decision: `docs/project-control/session-reports/SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md`.
+
+## Session536 — M5 runner-native CI remediation and exact-head status (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Starting head `055de73c307dc995b3c84be3051187f40c3ed690`; current code candidate `58be50394edee97f4cd64fbe961bd3b6c70603d8`.
+- Actions [49902146466](https://github.com/eduapexia-hub/apexia/actions/runs/49902146466) on starting head 055de73 completed 4/6; Docker Hub 429 blocked the PG17 and B2G-7.3 suites before tests.
+- Runner-native CI change `09d16d5b9c6330540d0d13ae585848da6afacfed` moved PostgreSQL17 to disposable runner-local PGDG installation and B2G-7.3 to exact host Node22.23.5 inside a network namespace/read-only checkout. Run [49903503423](https://github.com/eduapexia-hub/apexia/actions/runs/49903503423) on that candidate: B2G-7.3, Data API, mail lifecycle and M5 Python PASS; PG setup stopped at the PGDG helper's Enter confirmation, so SQL contract NOT RUN; web regression CANCELLED when PR head advanced.
+- Prompt handling was corrected at HEAD `58be50394edee97f4cd64fbe961bd3b6c70603d8` using `echo | sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh`. No `pull_request` Actions run for this exact head was returned at final check. The correction remains UNVERIFIED; O7 is not a pass.
+- No production/credential/database/canonical data/deployment/billing/paid-resource change; no manual workflow dispatch; no PR lifecycle change. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+Report: `session-reports/SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md`.
+
+## Session536 final exact-head CI closeout — 17 December 2026
+
+**Verified source/test/workflow candidate:** `4b99b0d108deb4836885f88d9b038ca63e82b472`  
+**Integrated pull-request run:** [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) — COMPLETED / SUCCESS, **6/6 jobs**.  
+**PR state:** PR #35 OPEN / DRAFT / UNMERGED; branch `senior/m5-r10-current-head-reconciliation-2026-12-15`; base PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+
+| Integrated job | Exact-head result |
+|---|---|
+| clean-PostgreSQL-17-migration-contract | PASS |
+| M5 Python readers and offline contracts | PASS |
+| B2G-7.3 network-disabled synthetic adapter tests | PASS |
+| web-regression | PASS |
+| read-only-anonymous-Data-API | PASS |
+| mail-lifecycle | PASS |
+
+PostgreSQL job log confirms the exact B2G-9.3 candidate SQL ran against a disposable PostgreSQL 17.12 cluster and passed the synthetic ACL, UTC reservation, throttle rollover and concurrent-cap contracts. The log explicitly limits this evidence to synthetic fixtures; it is not an authoritative production schema baseline, production rollout approval or deployment.
+
+**O7 disposition:** adopted O7 exact-current-candidate automated CI evidence is PASS on the exact tested head/run above. The final M5 QA closeout remains OPEN for manual/device/deployed/privacy checks that are still NOT RUN / UNVERIFIED. This does not waive any owner criterion.
+
+**Other M5 acceptance truth remains:** O1 PARTIAL / OPEN; O2 PARTIAL / OPEN; O3 classifier implementation/contracts present but representative adjudicated ground truth and per-class accuracy evidence OPEN; O4 PASS only for frozen P4 state enumeration and 62/62 structural join; O5 PARTIAL / BLOCKED on approved immutable persistence and production schema/recovery evidence; O6 OPEN / NOT IMPLEMENTED pending exact host-scope and historical-record contract.
+
+WP-M5.7 / O6 scope remains proposal-only. Frozen P4 has 16 NEEDS-BROWSER candidates, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 62 LIST-PARSEABLE; do not collapse the distinct categories or treat the 16 as live-verified browser-only hosts. M5-FA-033 remains historical archive only; M5-FA-049 remains a document compendium, not a recruitment feed. Do not implement browser automation/archive-reader scope until exact scope is decided.
+
+CF-M5-07 G0 remains OPEN; the formal historical 13 family + 2 listing identities/adjudications have not been fabricated. F9.3-007 and F9.3-011 remain OPEN; F9.3-010 remains the production DDL/ACL/RPC/migration blocker. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+**M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** M5 acceptance and M6 start remain owner-only decisions.
+
+### Exact CI remediation chronology
+
+- Starting HEAD `055de73c307dc995b3c84be3051187f40c3ed690`, run [49902146466](https://github.com/eduapexia-hub/apexia/actions/runs/49902146466) was 4/6 because Docker Hub rate limiting stopped the two container-dependent test jobs before their tests.
+- `09d16d5b9c6330540d0d13ae585848da6afacfed` moved the PG17 contract to a runner-native PostgreSQL install and B2G-7.3 to exact host Node 22.23.5 inside a network namespace with no default route, read-only checkout and temporary `/tmp`. The first trial proved the B2G isolation job; subsequent PG setup iterations exposed and fixed the PGDG prompt, package/cluster creation and existing-cluster port collision.
+- `4b99b0d108deb4836885f88d9b038ca63e82b472` is the tested final CI code candidate. It installs PostgreSQL 17, creates/starts `17/main` if absent/down, discovers its actual port (the runner selected 5433), passes `PGPORT` to database creation/readiness and the local `psql` helper, and preserves the explicit `PG_CONTAINER_ID` docker mode for local callers.
+- [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385) ran on exact source/test/workflow HEAD `4b99b0d108deb4836885f88d9b038ca63e82b472`; all six jobs passed. Intermediate/cancelled runs are historical diagnostics only and are superseded by this exact-head 6/6 result.
+
+### Changes and safety boundary
+
+CI implementation changes are limited to `.github/workflows/b2g93-mail-lifecycle.yml` and `scripts/security/b2g93-postgres-migration-contract.sh`. No M5 reader, parser, source capture, fixture, classifier, canonical assignment or product application source changed in this CI remediation. The follow-up relay publication changes control documents only.
+
+No production database/schema/migration/ACL/RPC/live data, credentials/secrets, deployment, paid resource, external source acquisition, mail/push sends, or PR lifecycle mutation was made. The PR remains open/draft/unmerged and retains its PR #32 base.
+
+### Next bounded work
+
+1. Continue the existing frozen M5 queue without reopening already completed source recovery, WBMSC proposal, holdout search or fixture-family audit absent new evidence.
+2. Resolve O1/O2/O3/O5/O6 with source-bound evidence and explicit residuals; do not let the 6/6 CI result substitute for acceptance evidence.
+3. Keep WP-M5.7 implementation blocked until exact host scope and historical-record contract are settled.
+4. Keep final manual/device/deployed/privacy QA explicitly NOT RUN / UNVERIFIED until actually performed.
+
+## Session537 — exact PR-head CI and R10 continuity reconciliation (17 December 2026)
+
+PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Verified starting PR head: `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`. Pull-request Actions run [49906038175](https://github.com/eduapexia-hub/apexia/actions/runs/49906038175) completed SUCCESS on that exact event HEAD, with all six integrated jobs successful: web regression/build, disposable PostgreSQL 17 migration/concurrency contract, M5 Python readers/offline contracts, B2G-7.3 network-disabled synthetic adapters, read-only anonymous Data API probe, and mail lifecycle.
+
+Compare `4b99b0d108deb4836885f88d9b038ca63e82b472` → `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63` is **1 commit ahead / 0 behind**, with 13 changed paths, all project-control/manual/session documentation; no application, reader, test, fixture, workflow, or runtime path changed. This confirms O7 automated current-PR-head evidence. It does not establish production database/schema approval, production deployment, API security acceptance, manual/device/deployed/privacy QA, or M5 acceptance. The current session reuses the exact evidence and performs documentation/control-only relay maintenance; no CI dispatch or application re-test is needed.
+
+Current owner-approved M5 criterion dispositions are unchanged:
+- O1 PARTIAL / OPEN; CF-M5-11 reader-state coverage incomplete.
+- O2 PARTIAL / OPEN; source-bound assertions cover two partial captures only; pagination and broader denominator remain unresolved.
+- O3 PARTIAL / OPEN; representative independently adjudicated ground truth and per-class accuracy remain absent.
+- O4 PASS only for the frozen 145-row P4 state enumeration and 62/62 structural parseable-host join; not live freshness, reader coverage or resolution of 50 NOT_ASSESSED dispositions.
+- O5 PARTIAL / BLOCKED; immutable persistence contract and authoritative production schema/migration/recovery evidence unresolved. F9.3-010 blocks production DDL/ACL/RPC/migration activity.
+- O6 OPEN / NOT IMPLEMENTED; WP-M5.7 host scope and historical-record contract remain undecided.
+- O7 AUTOMATED CURRENT-HEAD CI PASS (run 49906038175, exact HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`); final manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED.
+
+CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities are not recovered and must not be invented. F9.3-007 and F9.3-011 remain OPEN. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. Frozen P4 counts remain 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER; keep these states distinct. The 16 candidates are not approved browser-only sources. M5-FA-033 remains historical-archive-only; M5-FA-049 remains a non-recruitment document compendium.
+
+**M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** M5 acceptance and M6 start remain owner-only decisions. No production database/schema/migration/ACL/RPC/live-data, credentials/secrets, external source acquisition, deployment, billing/paid resource, email/push send, or PR lifecycle/merge action occurred in this session.
+
+**Next bounded action:** continue only source-bound, already-approved offline M5 evidence work that does not depend on new source acquisition or unresolved owner scope. Keep WP-M5.7, CF-M5-07 row adjudication/canonical mutation and production persistence work blocked until their recorded prerequisites are met. Do not repeat completed Sessions 526/528/530/531/535/536 work absent a specific new trigger.
+
+
+### Session538 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session538 starting HEAD was `8a8ef8747f62fa69d95cd77d308b0d41dc881c1c`.
+- Two offline negative controls were added to `test_custom_wbcsc_reader.py` and `test_custom_wbmsc_reader.py`, exact tested candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80`. Unrelated markup is asserted UNRECOGNISED (not EMPTY), with no items, no complete pagination and no Stage 1 output.
+- Actions [49909507698](https://github.com/eduapexia-hub/apexia/actions/runs/49909507698) passed 6/6 on that exact test candidate. Compare from Session538 start is 1 ahead / 0 behind, exactly two test-only paths. Later docs-only descendants may inherit this evidence only after an exact compare confirms no app, reader, test, fixture, workflow or runtime input changed.
+- O1 remains PARTIAL / OPEN: no real source-backed EMPTY case added or full reader-family denominator closed. O2/O3 partial; O4 frozen P4 enumeration only; O5 partial/blocked; O6 open/not implemented; O7 automated pass only, manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production hard blocker; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Next: continue only bounded, source-bound, already-approved offline M5 work from R10. Do not use synthetic tests to fill real-source denominators. Keep WP-M5.7, CF-M5-07 adjudication/canonical mutation, and production persistence gated by prerequisites.
+
+
+### Session539 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session539 started from PR HEAD `806900f9d028f9b26bfa0ad5bc1c7595d29511a9`; test-only commit / exact test HEAD `dc56035406227201e4eef6f051dcff9f25e2267e`.
+- Added one source-bound offline regression to `test_wp_html.py` over four pinned WordPress HTML profiles: SCERTWB 8 rows, WBTIDCL 4, Warehousing Corporation 26, Calcutta Tramways 1 (39 items total). It checks URL/listing/origin and title/description/date-field consistency with retained parser source fields. This is not an independent second parser or external ground-truth corpus.
+- M5 Python reader/offline job in Actions [49911766397](https://github.com/eduapexia-hub/apexia/actions/runs/49911766397) passed **307 tests, 0 failures/errors** on exact `dc56035406227201e4eef6f051dcff9f25e2267e`; the new test is explicitly PASS. Integrated run completed SUCCESS, 6/6 (anonymous Data API, mail lifecycle, disposable PostgreSQL17, B2G-7.3, web regression/build and M5 Python).
+- O2 remains PARTIAL / OPEN: four WordPress profiles/39 captured ITEMS are an incremental consistency check only; other reader families, the 62-row reconstructed population, 50 NOT_ASSESSED source dispositions, broader description/date cases and independent ground truth remain unresolved. O1 PARTIAL; O3 PARTIAL; O4 frozen P4 enumeration only; O5 PARTIAL/BLOCKED; O6 OPEN/NOT IMPLEMENTED. O7 automated exact-candidate CI PASS; manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 OPEN; F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- No external source acquisition, production DB/schema/ACL/RPC/migration, secrets, deployment, mail/push, billing, paid resource or PR lifecycle/stack action. Next senior: continue only the existing approved M5 residual queue from Session539 and the control centre.
+
+
+
+### Session540 continuation checkpoint — 17 December 2026
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on the unchanged PR #32 SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session540 began at PR HEAD `ee8d3987150e1b0592510b4bd633ceebcdf0b5e7`.
+- Test-only commit / exact candidate: `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. Only `app/jobs/_tests/m5/test_wp_html.py` changed (224 additions, no deletions). The independent test-side HTMLParser extracts expected source text from four already-pinned WordPress captures and compares 39 records (SCERTWB 8, WBTIDCL 4, Warehousing Corporation 26, CTC 1). No source acquisition, reader/profile/fixture/canonical/runtime/workflow change.
+- Integrated pull_request Actions [49914247503](https://github.com/eduapexia-hub/apexia/actions/runs/49914247503) completed **SUCCESS 6/6** at exact `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7`. M5 Python readers/offline suite PASS **308/308**, including the independent raw-source comparison and prior Session539 consistency test. All integrated jobs passed: web regression/build, PG17 migration contract, M5 Python, anonymous Data API, mail lifecycle and B2G-7.3 isolated adapters.
+- O2 improved but remains PARTIAL / OPEN: independent extraction from saved HTML is not adjudicated classifier ground truth, live-source verification or full 62-assignment coverage. O1/O3 PARTIAL; O4 frozen P4 state/structural join only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate CI PASS only, manual/device/deployed/privacy NOT RUN / UNVERIFIED.
+- CF-M5-07 G0 remains OPEN; historic 13 family + 2 listing identities remain unresolved and must not be invented. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED. Preserve the 145-row P4 states: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER.
+- No production DB/schema/SQL/ACL/RPC/migration/live-data, canonical identity/family assignment, secret/provider, deployment, email/push, billing/paid resource, external acquisition, workflow dispatch/retry, PR lifecycle or M6 action.
+- Next senior: continue only an actionable, already-approved M5 evidence task from the work register and existing approved material. Do not repeat completed source/fixture/holdout audits absent a concrete trigger. Keep CF-M5-07 adjudication/canonical mutation, WP-M5.7 implementation and production persistence behind their exact prerequisites. Stop and report the owner/source prerequisite if no bounded action remains.
+- **M5 NOT ACCEPTED. M6 CLOSED / NOT ELIGIBLE.** Owner-only acceptance/start boundary unchanged.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md`.
+
+
+### Session541 continuation checkpoint — 17 December 2026
+
+- Work ID: `M5-R7-O2-CUSTOM-ASP-JSP-INDEPENDENT-RAW-SOURCE-PARITY-541`. PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`, based on PR #32 exact SHA `0dcd939d3db6d1c286cfcd75b111690963c330db`. Session541 starting HEAD `e5b13f1dd7b84ad11ddfafe6482112e7f0087dad`; exact test candidate/head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`.
+- Added independent test-side HTMLParser extraction to exactly two test files: WBCSC's pinned ASP.NET ListView capture (15 items) and WBMSC's pinned recruitment-table capture (68 rows). Both compare raw serial/title/date/link fields and normalized attachment URLs to production reader output. Existing capture SHA checks, partial-pagination guards and zero-Stage1 behavior remain.
+- Actions [50016061962](https://github.com/eduapexia-hub/apexia/actions/runs/50016061962) completed SUCCESS 6/6 on exact pull_request head `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8`. M5 Python readers/offline contracts PASS 310/310; both new tests explicitly PASS. Anonymous Data API, mail lifecycle, disposable PG17, web regression/build and B2G-7.3 network-disabled adapters all PASS.
+- The code/test commit changes exactly `test_custom_wbcsc_reader.py` and `test_custom_wbmsc_reader.py`; no reader, source capture, fixture, canonical assignment, workflow, runtime, production, credential or PR lifecycle change. This is source-bound automated test evidence only.
+- O2 improves by 83 custom captured item observations (15 + 68), in addition to Session540's 39 WordPress observations; O2 remains PARTIAL / OPEN because the 62-host assignment denominator, 50 NOT_ASSESSED dispositions, live-source currentness and adjudicated classifier ground truth remain open. WBCSC and WBMSC remain PARTIAL with pagination unproven and zero Stage 1.
+- O1 / CF-M5-11 PARTIAL / OPEN; O3 / CF-M5-12 PARTIAL / OPEN; O4 frozen P4 state/structural-join pass only; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-candidate PASS only, manual/device/deployed/privacy NOT RUN / UNVERIFIED. CF-M5-07 G0 remains OPEN with the 13 family + two listing adjudications unresolved. F9.3-007/011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER; B2G-8.3 OPEN / NOT SEALED; B2-F G-11 DEFERRED / OPEN / NOT SEALED.
+- **Next:** continue only an actionable M5 residual that uses pinned/approved material without repeating Sessions530/531/539/540. Source acquisition, independent classifier adjudication, WP-M5.7 scope, production persistence and CF-M5-07 row adjudication remain gated by their exact prerequisites. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md`.
+
+
+## 18. Latest continuation checkpoint — Senior Session542 (17 December 2026)
+
+- Read `docs/project-control/session-reports/SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md`, current state and master execution plan before new work. Session542 starting PR #35 HEAD was `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`; PR #35 remains OPEN / DRAFT / UNMERGED on its existing branch and exact PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- The previously pending final-tip run [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) is COMPLETED / SUCCESS, **6/6**, on exact pull_request event head `f56ca821...`. M5 Python readers/offline contracts: 310/310; both Session541 WBCSC/WBMSC independent raw-HTML tests explicitly `ok`. The remaining five integrated jobs passed. Session541's code/test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` also has Actions 50016061962 SUCCESS 6/6. Compare to final tip: 3 commits ahead / 0 behind / 11 paths, all manual/project-control/session docs. Reuse this exact evidence; do not rerun tests on docs-only descendants unless executable inputs or a required gate change.
+- O7 is AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS. Manual/device/deployed/privacy checks remain NOT RUN / UNVERIFIED. O1/O2/O3 PARTIAL / OPEN; O4 PASS only for frozen P4 enumeration/62-of-62 structural join; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. CF-M5-07 G0, F9.3-007/011, F9.3-010, B2G-8.3 and B2-F G-11 retain their open/blocked/deferred statuses. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- PR #32/#35/#36/#37 remain OPEN / DRAFT / UNMERGED. PR #36 remains untouched but GitHub reports `mergeable=false`; it points to the PR #35 branch with stale recorded base SHA `f5a6f6798116539b9b554a17dbf44d255c71cc95`. At Session542 bootstrap its stored base compared 102 commits behind / 0 ahead of PR #35 and included application, test and workflow paths as well as docs. The numerical distance changes whenever PR #35 receives another relay commit; re-fetch exact refs and compare before any stack operation. Do not rebase, retarget, merge or rewrite PR #36 without an explicit owner decision.
+- No further code/source task is presently unblocked by the recorded pinned evidence. Resume implementation only after the exact prerequisite: an approved finite source scope/capture; an independently adjudicated classifier holdout; owner-approved WP-M5.7 scope; formal CF-M5-07 issue scope/row evidence; or authoritative read-only production schema/migration evidence plus an approved persistence contract. Do not repeat Sessions538–541 or earlier completed source/holdout/recovery audits absent a new trigger.
+- No application, reader, test, fixture, workflow, canonical data, production DB/schema/ACL/RPC/migration, credential/secret, deployment, provider, billing or PR lifecycle changes were made in Session542. M5 acceptance and M6 start remain owner-only decisions.
+
+
+### Session543 continuation checkpoint — 17 December 2026
+
+- Canonical repository manual advanced to v3.25. Session543 reconciles the earlier PR #20-only B2G-8.3 handoff against Sessions352–354, owner acceptance D-B2G-027, and the later PR #29 full implementation under D-B2G-033.
+- PR #20's owner-accepted boundary is safety-interlock/containment CLOSED WITH QUALIFICATIONS only. Offline-cache delivery remained NOT COMPLETE; this is not an overall B2G-8.3 seal.
+- PR #29 remains OPEN / DRAFT / UNMERGED at exact head `dce3809140a7c990ffa41402282fbc29d9b529a1`; exact-head Actions 48986698214 SUCCESS. Session484 code candidate `e098ad2dd7d70ff6e03edf07d646ec84ea7b4a7a` and runs 48986265778/48986272018 evidence the atomic release-state pointer, body/marker read-back and bounded owned-cache LRU/eviction. Production signing key/cache activation, supported-device/browser quota/lifecycle validation, storage measurements, and release-wide all-resource transaction remain unresolved. B2G-8.3 OPEN / NOT SEALED; 8.4–8.6 qualified seals preserved.
+- PR #35 current starting head `b34223bffd1298fd0b24f8f20595aa869e60ff86` remains OPEN / DRAFT / UNMERGED on PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Exact pull_request Actions 50019414277 SUCCESS 6/6; M5 Python 310/310. Compare from Session542 tested head is 2 commits ahead / 0 behind with documentation/control-only paths; automated O7 evidence remains current.
+- Corrected the stale duplicate `B2G8-PWA-274` work-register row to point at PR #29 Session484 and exact-head evidence. The R10 matrix, Session485 evidence ledger and M5 execution-plan K row already contained the latest B2G-8.3 evidence and were reused.
+- M5 O1/O2/O3 PARTIAL / OPEN; O4 frozen P4-state / 62-host structural-only PASS; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED; O7 automated exact-current-head CI PASS only. CF-M5-07 G0 and F9.3-007/011 OPEN; F9.3-010 HARD BLOCKER. **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- No unblocked source/code task currently exists without the exact missing source, independent adjudication, owner-scope or production-baseline prerequisites. No production, database, credential, deployment, billing, source-acquisition, PR lifecycle or merge action was taken.
+
+Full report: `docs/project-control/session-reports/SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md`.
+
+
+## 20. Latest continuation checkpoint — Senior Session544 (17 December 2026)
+
+- Work ID: M5-R7-WBMSC-STRICT-READER-HARDENING-544. Read Session544 report, CURRENT_STATE and WORK_REGISTER before continuing. PR #35 exact tested code head is 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 on senior/m5-r10-current-head-reconciliation-2026-12-15; PR #35 remains OPEN/DRAFT/UNMERGED on PR #32 exact base 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Session544 reviewed the separate PR #36 WBMSC reader candidate and consolidated its stricter exact pinned route/table/header/row/link/same-origin-PDF checks into PR #35 while retaining Session541's independent raw-HTML parity test. No change to PR #36; it remains OPEN/DRAFT/UNMERGED with stale recorded base f5a6f6798116539b9b554a17f44d255c71cc95 and mergeable=false. Do not rebase/retarget/close without a specific stack decision.
+- Reader blob: a60776cdc99d9a976caa2e731519348c81d231fe; tests blob: d12d62ec9c5828000973aa6159c60c355f4c0541. Only app/jobs/_watch/custom_wbmsc_reader.py and app/jobs/_tests/m5/test_custom_wbmsc_reader.py changed in the two-commit code correction.
+- Exact Actions run 50044910308 on 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 completed SUCCESS 6/6. M5 Python offline suite: 313 tests / 0 failures / 0 errors. Includes shared family_reader.build_cards gate, exact source route/table/header, same-origin PDF, 68-row profile count, raw HTML parity, duplicate-row preservation, strict date, non-terminal pagination and zero Stage 1.
+- No reader registration/promotion, source acquisition, PDF fetch, canonical assignment/family/host/role update, database/production action, secret, provider, deployment, billing, merge or PR lifecycle action. M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED / not admitted; page PARTIAL, pagination unproven, Stage 1 zero.
+- Keep O1/O2/R7 partial/open, O3 partial/open, O4 frozen P4 structural-only PASS, O5 partial/blocked, O6 WP-M5.7 open/not implemented, O7 automatic CI pass only with manual/device/deployed/privacy QA unrun. CF-M5-07 G0 remains open. Formal 13 family + 2 listing IDs remain unrecovered; do not invent/swap IDs or repeat Sessions523–526 archive recovery.
+- PR #32 / #35 / #36 / #37 remain open/draft/unmerged; re-fetch refs before future stack operation. PR #35 code validation is bound to 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; later docs-only relay commits do not rerun CI absent code change.
+- B2G-8.3 remains OPEN/NOT SEALED; B2G-8.4/8.5/8.6 qualified seals preserved. B2-F G-11 remains DEFERRED/OPEN/NOT SEALED. F9.3-010 remains production DDL/ACL/RPC/migration hard blocker. M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
+- Report: docs/project-control/session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+
+## Latest continuation checkpoint — Senior Session545 (17 December 2026)
+
+- PR #35 remains OPEN / DRAFT / UNMERGED on `senior/m5-r10-current-head-reconciliation-2026-12-15`; re-fetch exact refs before any write. Session545 began at `6b7a8c046c5b1dca969cf44e957acf071ae8012e`, retained PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`, and published control-only checkpoints. Latest observed PR head at manual update is `ef686d73da58bf11c13263d62403361bc5636abf`.
+- Session544 exact tested application/test/workflow candidate `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6` / Actions `50044910308` remains COMPLETED / SUCCESS 6/6, with M5 Python 313/313. All commits from that tested candidate to the Session545 tip are documentation/control-only; reuse evidence, no CI rerun required unless executable inputs change.
+- Session545 prepared `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md` from frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. The 16 NEEDS-BROWSER hosts are review candidates only (all P4 sample_items=0); the other 67 non-parseable rows remain held outside implementation. No host is asserted browser-only.
+- O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; Session545 is a scope proposal, not a browser capture, implementation, or criterion pass. A precise owner decision on the proposed candidate scope/capture mode is required before acquisition or implementation.
+- CF-M5-07 G0 remains OPEN. Session527 delegates evidence-based reconstruction/proposal preparation, not invented IDs, row adjudication or canonical changes; do not repeat Sessions523–526 recovery searches.
+- **B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.**
+
+## Latest continuation checkpoint — Senior Session546 (17 December 2026)
+
+- PR #35 was re-fetched at Session546 start SHA `4033468450d023772fba00e5cbba3cbbe2c25b87`; preserve its PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Re-fetch exact refs before any next write.
+- Session544 exact tested code candidate `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`, Actions `50044910308` SUCCESS 6/6, M5 Python 313/313. Sessions545–546 are documentation/evidence-only descendants; no app/test/workflow input changed. Do not rerun CI without executable input changes.
+- Session545 prepared a finite 16-host O6 review-candidate scope from frozen P4. Session546 joined all 16/16 to current authority catalogue by exact host. Catalogue roles/statuses and P4 routes are retained separately; no recruitment-feed, browser-only or family adjudication is inferred. See `docs/m5/WP_M5_7_SCOPE_CATALOGUE_CROSSWALK_SESSION546.md`.
+- O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED; no source capture or reader code. Owner disposition of scope/capture mode is still required before acquisition or implementation.
+- CF-M5-07 G0 remains OPEN; no formal 13+2 identities invented. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.

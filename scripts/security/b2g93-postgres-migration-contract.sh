@@ -1,15 +1,26 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-: "${PG_CONTAINER_ID:?GitHub Actions PostgreSQL service container id is required}"
+# CI uses a disposable runner-local PostgreSQL 17 cluster to avoid external
+# container-registry availability. Keep the container mode for local callers
+# that explicitly provide PG_CONTAINER_ID.
+if [[ -n "${PG_CONTAINER_ID:-}" ]]; then
+  psql_file() {
+    docker exec -i "$PG_CONTAINER_ID" psql -U postgres -d apexia_test -X -v ON_ERROR_STOP=1 -f -
+  }
 
-psql_file() {
-  docker exec -i "$PG_CONTAINER_ID" psql -U postgres -d apexia_test -X -v ON_ERROR_STOP=1 -f -
-}
+  psql_value() {
+    docker exec "$PG_CONTAINER_ID" psql -U postgres -d apexia_test -X -A -t -q -v ON_ERROR_STOP=1 -c "$1"
+  }
+else
+  psql_file() {
+    sudo -u postgres psql -p "${PGPORT:-5432}" -d apexia_test -X -v ON_ERROR_STOP=1 -f -
+  }
 
-psql_value() {
-  docker exec "$PG_CONTAINER_ID" psql -U postgres -d apexia_test -X -A -t -q -v ON_ERROR_STOP=1 -c "$1"
-}
+  psql_value() {
+    sudo -u postgres psql -p "${PGPORT:-5432}" -d apexia_test -X -A -t -q -v ON_ERROR_STOP=1 -c "$1"
+  }
+fi
 
 server_version="$(psql_value 'SHOW server_version_num')"
 if [[ "$server_version" -lt 170000 || "$server_version" -ge 180000 ]]; then

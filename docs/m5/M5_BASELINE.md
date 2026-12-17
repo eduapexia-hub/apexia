@@ -77,9 +77,9 @@ No personal data. No login. No account requiring a government ID, card or person
 |---|---|---|---|
 | WP-M5.1 | Listing reader for the table layout (title, description, dates, attachment) with explicit EMPTY/UNRECOGNISED states, plus rule-based kind classifier. Tested on two recorded listings. | — | **DONE in this run** (17/17 tests; see NEXT_RUN) |
 | WP-M5.2 | Listing discovery and pagination for the table layout (`/page/N/`, feed link as an alternative source). | WP-M5.1 | Next |
-| WP-M5.3 | WordPress reader via `wp-json` (7 hosts). Fixture per host, or an explicit host-level state. | WP-M5.1 fixtures | Planned |
-| WP-M5.4 | Custom HTML and ASP/JSP readers (28 hosts). One reader per proven layout; no speculative parsers. | Fixtures (CF-M5-13) | Planned |
-| WP-M5.5 | NIC portal reader (2 hosts). | Fixtures | Planned |
+| WP-M5.3 | WordPress REST-first reader/dispatcher with verified HTML fallback profiles and explicit host-level source dispositions (7 P4-labelled hosts). | WP-M5.1 fixtures | **PARTIAL** — four source-bound HTML fallback profiles/tests; all seven source dispositions recorded; REST/HTML and host-family coverage are not complete. CF-M5-07 remains open. |
+| WP-M5.4 | Custom HTML and ASP/JSP readers (28 P4-labelled hosts). One reader per proven layout; no speculative parsers. | Fixtures (CF-M5-11 / CF-M5-07) | **PARTIAL** — source-bound WBCSC and WBMSC ASP/JSP readers/tests exist, but both source captures remain PARTIAL and emit zero Stage 1 cards; custom-HTML has no verified reader. Family labels remain reconstructed. |
+| WP-M5.5 | NIC portal reader (2 P4-labelled hosts). | Fixtures | **NOT STARTED / OPEN** — both NIC-labelled assignments remain NOT_ASSESSED; no captured source fixture or NIC reader/test is present. |
 | WP-M5.6 | Two-stage publish model: store the verbatim card first, then the second stage. Requires the `job_notices` schema. | WP-M5.1–5.5; CF-M5-07 | Planned |
 | WP-M5.7 | Archive reader for hosts no server-side client can reach. Includes the NEEDS-BROWSER and NO-ANSWER-HERE hosts as a scope question. | WP-M5.6 | Planned |
 | WP-M5.8 | M5 acceptance run: fixture coverage per family, host-state reconciliation, counts reconciled across documents. | All above | Planned |
@@ -92,7 +92,7 @@ No personal data. No login. No account requiring a government ID, card or person
 - Counts must reconcile across documents; a mismatch fails the check.
 
 ## O. Acceptance criteria
-[BLUEPRINT] gives no exit tests for M5. The criteria below are **[ENG] proposed**, pending owner confirmation:
+[BLUEPRINT] gives no exit tests for M5. The following seven criteria are **OWNER-APPROVED M5 EXIT TESTS**, adopted verbatim by the project owner under CF-M5-13 via D-M5-R10-OWNER-CRITERIA-502 (16 December 2026). Approval adopts the criteria only; it does not pass them or waive their evidence requirements:
 1. Every family reader reads at least one recorded real listing in each state it claims to handle (ITEMS and EMPTY), and returns UNRECOGNISED for anything else.
 2. Every notice keeps its title, description and dates verbatim. No item lacks a source URL.
 3. Kind classification is rule-based, explainable, and returns `unclassified` when no rule matches.
@@ -125,3 +125,17 @@ A first custom-host candidate (WBCSC M5-FA-038) now has a source-bound ASP.NET L
 
 ### WP-M5.4 evidence addendum — M5-FA-005 (2026-11-25)
 The single-host capture of Bidhannagar Municipal Corporation M5-FA-005 returned HTTP 200 for the reconstructed P4 route, but the captured page is a single civic/property-tax notice article, not a recruitment listing. The exact P4 route is recorded as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`, with no effective listing URL, no reader profile and zero Stage 1 cards. The separate navigation link `/index.php/important-links/notice` is an unverified route lead only. The custom-host evidence ledger and assignment register contain the raw capture hash. This brings source dispositions to five of the 28 reconstructed custom assignments; it does not verify a custom-family reader or resolve CF-M5-07.
+
+
+### Session531 addendum — CF-M5-11 fixture-family coverage reconciliation (17 December 2026)
+
+The earlier CF-M5-11 statement that there were only two S3WaaS listings and no WordPress/custom fixtures is stale. This addendum corrects the current evidence position without claiming full reader-family or O1 acceptance.
+
+- **S3WaaS:** the fixture README records Alipurduar EMPTY, Bankura ITEMS and Bankura page 2 EMPTY. These are two hosts plus a second Bankura page; the page-2 response has no pagination block and does not prove the site's declared 42-page count.
+- **WordPress:** four source-bound HTML fallback profiles and fixtures/tests exist for SCERTWB, WBTIDCL, WBSWC and Calcutta Tramways. The seven P4-labelled host dispositions are separately recorded: four verified HTML fallback profiles, one robots-blocked host, one P4-route content-scope mismatch and one government-document archive. This does not resolve the reconstructed family/authority crosswalk or prove every WordPress host has an eligible reader.
+- **Custom ASP/JSP:** WBCSC (M5-FA-038) has a source-bound parser/test for the captured first page (15 visible rows); enabled Next/Last postback controls keep the source result PARTIAL and Stage 1 cards at zero. WBMSC (M5-FA-051) has a source-bound parser/test retaining 68 captured rows; terminal pagination remains unproven and Stage 1 cards remain zero. The WBMSC PDF links remain metadata only.
+- **Custom HTML:** the only captured candidate in the disposition ledger is SHG (M5-FA-033), whose visible recruitment records are historical (2015–2020); it is not approved as a current recruitment feed or reader profile. Thirteen other custom-HTML-labelled assignments remain NOT_ASSESSED.
+- **NIC portal:** both NIC-labelled assignments remain NOT_ASSESSED; no source capture, fixture or NIC reader/test was found in the current M5 tree.
+- The 62-row family split (25 S3WaaS, 7 WordPress, 14 custom-ASP/JSP, 14 custom-HTML, 2 NIC) is a P4-derived reconstructed denominator. It remains non-authoritative for family identity until CF-M5-07 is resolved.
+
+**Disposition:** CF-M5-11 remains PARTIAL / OPEN and continues to block the relevant reader/fixture acceptance work. O1 remains PARTIAL: current source fixtures do not demonstrate every applicable reader state using real source pages; WordPress EMPTY evidence is synthetic in the existing generic HTML tests, and the custom/NIC gaps above remain. This correction is evidence reconciliation only; no new source was acquired, no family or assignment was adjudicated, and no reader, fixture, test or workflow was changed.

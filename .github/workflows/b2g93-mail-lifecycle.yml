@@ -174,55 +174,95 @@ jobs:
 
   postgres-migration-contract:
     name: clean-PostgreSQL-17-migration-contract
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    services:
-      postgres:
-        image: postgres:17
-        env:
-          POSTGRES_USER: postgres
-          POSTGRES_PASSWORD: postgres
-          POSTGRES_DB: apexia_test
-        options: >-
-          --health-cmd "pg_isready -U postgres -d apexia_test"
-          --health-interval 5s
-          --health-timeout 5s
-          --health-retries 12
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
     steps:
       - name: Check out exact candidate
         uses: actions/checkout@v4
-      - name: Execute migration and concurrency contracts on disposable PostgreSQL 17
+      - name: Install PostgreSQL 17 from the official PostgreSQL APT repository
         env:
-          PG_CONTAINER_ID: ${{ job.services.postgres.id }}
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql-common
+          echo | sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh
+          sudo apt-get update
+          sudo apt-get install -y postgresql-17
+          if ! sudo pg_lsclusters --no-header | awk '$1 == "17" && $2 == "main" { found = 1 } END { exit !found }'; then
+            sudo pg_createcluster 17 main --start
+          else
+            cluster_status="$(sudo pg_lsclusters --no-header | awk '$1 == "17" && $2 == "main" { print $4 }')"
+            if [ "$cluster_status" != "online" ]; then
+              sudo pg_ctlcluster 17 main start
+            fi
+          fi
+          cluster_port="$(sudo pg_lsclusters --no-header | awk '$1 == "17" && $2 == "main" { print $3 }')"
+          if [[ ! "$cluster_port" =~ ^[0-9]+$ ]]; then
+            echo "Could not determine the PostgreSQL 17 cluster port." >&2
+            exit 1
+          fi
+          echo "PGPORT=$cluster_port" >> "$GITHUB_ENV"
+          sudo -u postgres createdb -p "$cluster_port" apexia_test
+          pg_isready --host /var/run/postgresql --port "$cluster_port" --username postgres --dbname apexia_test
+      - name: Execute migration and concurrency contracts on disposable PostgreSQL 17
         run: bash scripts/security/b2g93-postgres-migration-contract.sh
 
   b2g73-isolated-synthetic:
     name: B2G-7.3 network-disabled synthetic adapter tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - name: Checkout exact candidate
         uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Set up Node 22
+      - name: Set up exact Node 22 runtime
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
-      - name: Pull pinned Node 22 test image
-        run: docker pull node:22.23.5-bookworm-slim
-      - name: Run isolated suite with no network and read-only repository
+          node-version: "22.23.5"
+      - name: Run tests in a network namespace with a read-only repository mount
         shell: bash
         run: |
-          docker run --rm --network=none --read-only \
-            --tmpfs /tmp:rw,nosuid,nodev,size=256m \
-            --volume "$GITHUB_WORKSPACE:/workspace:ro" \
-            --workdir /workspace \
-            node:22.23.5-bookworm-slim sh -ec '
-              test "$(node --version)" = "v22.23.5"
-              node --test tests/b2g73/*.test.mjs
-              node app/jobs/_gen/static-csv.mjs --check
-            '
+          set -euo pipefail
+          runner_user="$(id -un)"
+          runner_home="$HOME"
+          sudo env \
+            PATH="$PATH" \
+            RUNNER_USER="$runner_user" \
+            RUNNER_HOME="$runner_home" \
+            GITHUB_WORKSPACE="$GITHUB_WORKSPACE" \
+            unshare --net --mount --fork bash -euo pipefail <<'ISOLATED'
+          set -euo pipefail
+          mount --make-rprivate /
+          mount --bind "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE"
+          mount -o remount,ro,bind "$GITHUB_WORKSPACE"
+          mount -t tmpfs -o nosuid,nodev,size=256m tmpfs /tmp
+
+          if ip -4 route show default | grep -q . || ip -6 route show default | grep -q .; then
+            echo "Network isolation failed: default route remains present." >&2
+            exit 1
+          fi
+
+          write_probe="$GITHUB_WORKSPACE/.b2g73-readonly-probe"
+          if touch "$write_probe" 2>/dev/null; then
+            rm -f "$write_probe"
+            echo "Read-only checkout isolation failed: workspace is writable." >&2
+            exit 1
+          fi
+
+          runuser -u "$RUNNER_USER" -- env \
+            "PATH=$PATH" \
+            "HOME=$RUNNER_HOME" \
+            "TMPDIR=/tmp" \
+            "GITHUB_WORKSPACE=$GITHUB_WORKSPACE" \
+            bash -euo pipefail <<'AS_RUNNER'
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          test "$(node --version)" = "v22.23.5"
+          node --test tests/b2g73/*.test.mjs
+          node app/jobs/_gen/static-csv.mjs --check
+          AS_RUNNER
+          ISOLATED
 
   m5-python-readers:
     name: M5 Python readers and offline contracts

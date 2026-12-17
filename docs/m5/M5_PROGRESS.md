@@ -1,3 +1,11 @@
+
+
+## Session544 — WBMSC strict reader candidate (17 December 2026)
+
+A bounded parser-hardening change was committed on PR #35: exact pinned URL, exact single table/header, strict four-cell and matching-link checks, same-origin PDF-only attachment URLs, fixed 68-row/serial contract, strict weekday round-trip date parsing, and a permanently incomplete pagination state for the one-page saved capture. Tests now call the shared family_reader.build_cards publication gate and preserve Session541's independent extraction of all 68 raw HTML rows. Duplicate target PDF rows 37 and 63 remain two distinct source observations.
+
+Exact PR #35 head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 passed integrated Actions 50044910308 (6/6); M5 Python/offline suite passed 313/313. No PDF/source network access, reader registration, family assignment, canonical data change or Stage 1 publication. WBMSC remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; PARTIAL / pagination unproven / zero Stage 1. O1/O2 remain partial/open; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 # M5 progress log (append-only)
 
 Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d5449327` (verified via `git ls-remote` and clone; `origin/main` == base).
@@ -201,3 +209,25 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - GitHub Actions run **45579528522** completed SUCCESS: Python 3.13 compileall passed; complete offline M5 suite **211 tests, 0 failures, 0 errors, 0 skips**.
 - The new FA-005 regression verifies the captured route SHA-256 and rejects any attempt to restore the P4 civic-notice URL as an effective reader route.
 - The targeted capture workflow run **45579037204** completed SUCCESS and saved the robots and route bytes. The evidence audit records a route-content mismatch, not a verified reader.
+
+
+## 2026-12-16 — WBMSC saved-capture structural and fixture parity review (Session 507)
+- Reviewed only the exact captured WBMSC HTML at `run-45691273691`; no network request, PDF retrieval or source retry.
+- Verified 68 sequential rows; all 68 match existing WBMSC classifier fixture rows across serial/title/recruitment reference/displayed date/attachment href (zero mismatches). The 68 hrefs resolve to 67 distinct relative PDF targets; source rows 37 and 63 share one target and both remain separate source rows.
+- Page has no visible form or pager/next marker. Pagination terminal completeness remains unproven; no parser profile, reader promotion or Stage 1 output. All 68 PDFs uninspected.
+- Dated correction: captured row 68 is 30-Jul-2014, not 06-Aug-2014 as stated in the prior disposition summary; correct visible date span is 30-Jul-2014 to 13-Mar-2026. Historical disposition JSON retained unchanged.
+- Existing M5 offline Actions job: 294 tests passed on `640263b809f94c42f9eb5bc0ee4c9afd8a9abb9f`; overall integrated run failed only at the separate anonymous Data API job. This session did not dispatch CI.
+- Work ID `M5-R7-WBMSC-CAPTURE-FIXTURE-PARITY-507`; report at `docs/project-control/session-reports/SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md`.
+
+
+## 2026-12-17 — Session533: exact candidate CI and O4 state enumeration
+
+- Verified Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c`: Actions run 49887746048 completed SUCCESS, all six jobs including the complete M5 Python reader/offline-contract suite.
+- WBCSC/WBMSC source URL/null-field test assertions have exact-candidate CI evidence; O2 remains PARTIAL / OPEN because only two partial captures are covered and both remain zero Stage 1.
+- O4 passes for frozen P4 readiness-state enumeration only: 145 unique P4 hosts with 145 explicit states (62 parseable, 83 non-parseable); the 62 parseable P4 hosts match the 62-row M5 assignment overlay exactly. No freshness, reader, recruitment-source, family identity or source-assessment conclusion is implied.
+- Updated R10 matrix to revision 1.3 and project-control relay records. No Session533 code/test/fixture/workflow change or new CI run. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md`.
+
+## Session545 — WP-M5.7 / O6 host-scope proposal (17 December 2026)
+
+A source-meta-check of frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f` reconciled 145 hosts into 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE and 21 LIST-NOT-FOUND. The 16 NEEDS-BROWSER rows are review candidates only (all have zero P4 sample items); the other 67 non-parseable rows remain held outside the archive-reader implementation set. No host is adjudicated browser-only. Proposal: `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`. O6 / WP-M5.7 remains OPEN / NOT IMPLEMENTED pending explicit owner disposition of exact scope/capture mode. No live capture, new source acquisition, reader implementation, CI dispatch or production change.

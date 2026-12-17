@@ -1,3 +1,68 @@
+## D-M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527 — Owner delegates senior-led evidence reconstruction (17 December 2026)
+
+**Approver:** Project owner, in the current continuation instruction: the owner does not possess the original source-bearing crosswalk/adjudication register or the exact formal 13-family + 2-listing row list and directs the senior developer to take care of the recovery/reconstruction on the owner's behalf.
+
+**Decision:** The senior developer is authorised and accountable to lead further evidence-based investigation of the missing CF-M5-07 formal scope and prepare a separately labelled replacement proposal wherever surviving repository evidence supports one. The senior must not ask the owner to repeat the exhausted recovery search or manually reconstruct information the owner does not possess. Any new proposal-local identifiers must be clearly distinguished from historical formal IDs; unknown identities remain explicitly unresolved.
+
+**Explicit limits:**
+- This is a mandate to investigate and prepare a defensible proposal, **not** recovery of the historical register and **not** an exact owner-approved list of 15 formal row IDs.
+- Do not select 13 rows from Session517's separate 19 parser/family comparison population, infer formal listing IDs from M5-FA-002/-013, or absorb M5-FA-023 / Conflict001.
+- Do not invent historical IDs, provenance, old values, proposed values, confidence or row-specific adjudications.
+- The Session522 reversible sidecar method and non-adjudicative intake remain the only previously approved CF-M5-07 preparation method. This decision does not expand authority to row adjudication, canonical application, new external-source acquisition, production/database/schema/migration/ACL/RPC changes, deployment, secrets, billing or PR lifecycle operations.
+- G0 remains OPEN until the formal row scope is evidenced or a separately explicit exact list is approved. G1 source pins may be reused; G2/G3/G4/G5/G6 remain gated as previously recorded.
+
+**Reason:** The owner has delegated responsibility for the work, but the evidence inventory does not contain the missing formal identities. Senior accountability cannot replace provenance or justify fabricated scope.
+
+**Evidence:** Current owner instruction; Session526 archive-inspection report; Session522 method decision and intake shell; Session517/518/520 reports.
+
+**Affected records:** root manual; CURRENT_STATE; WORK_REGISTER; EVIDENCE_INDEX; SESSION_LOG; project-control README; session-report index; Session527 report.
+
+**Acceptance:** This decision authorises senior-led evidence assessment only. It does not pass CF-M5-07, R2, R10 or M5. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE.
+
+---
+
+## D-M5-R2-CF-M5-07-SIDECAR-METHOD-522 — Owner approves the reversible replacement-crosswalk method (16 December 2026)
+
+**Approver:** Project owner, in the current continuation instruction responding to the explicit request to approve Session521's replacement-crosswalk method.
+
+**Decision:** The owner approves adoption of the Session521 method for a separately labelled, reversible CF-M5-07 sidecar and authorises continued preparation work using that method. This is a method/preparation approval only.
+
+**Approved scope:** Preserve the independent historical, P4, current-catalogue, assignment, reader, identity and route dimensions; pin inputs by Git blob SHA; keep proposed values nullable; label relationships and uncertainty explicitly; preserve a reversible sidecar; and use the formal gates in the Session521 plan. Session522 may create a non-adjudicative intake shell with proposal-local placeholders FAM-01…FAM-13 and LIST-01…LIST-02. These are staging keys only, not recovered formal dispute IDs, M5 assignment IDs or canonical identifiers.
+
+**Not approved by this decision:** Any row-level adjudication or proposed mapping value; identifying the missing 13 family issues by inference; treating M5-FA-002/-013 as proven formal listing issue IDs; changing effective listing routes; applying any sidecar value to canonical authority/assignment/reader data; new public-source acquisition; production/database/schema/ACL/RPC/migration changes; deployment/secrets/billing; PR merge, retarget, rebase, close or ready transition; M5 acceptance; or M6 activation.
+
+**Outstanding gate:** G0 remains OPEN. The original 13 family issue IDs and formal two listing issue IDs must be recovered with provenance, or a separate exact owner-approved formal row list must be recorded before actual row-level crosswalk generation. The 15 proposal-local placeholders do not satisfy that identity/provenance gate. M5-FA-023 / Conflict001 remains separate.
+
+**Effect:** Method adopted; intake scaffolding authorised. CF-M5-07 / R2 / B2 remain OPEN. No finding is resolved and no acceptance criterion is passed. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE. The owner remains the sole reviewer under D-B2G-037.
+
+**Reversal:** Revert the Session522 intake-shell and associated control-document commit(s). No source or canonical data needs rollback because none is changed.
+
+---
+
+## D-M5-R10-OWNER-CRITERIA-502 — Owner adopts M5 exit criteria O1–O7 verbatim (16 December 2026)
+
+**Approver:** Project owner. The current owner instruction reaffirms the prior-session handoff's explicit disposition: **“CONFIRM O1–O7 AS WRITTEN under CF-M5-13, without amendments.”**
+
+**Decision:** Adopt the seven O1–O7 M5 acceptance criteria exactly as written in `docs/m5/M5_BASELINE.md`, Section O. No wording is amended. This resolves the owner-decision dependency in CF-M5-13. The criteria are now **OWNER-APPROVED M5 EXIT TESTS**, not engineering proposals awaiting approval.
+
+**Scope and acceptance effect:** This is a criteria-selection decision only, as CF-M5-13 specifies. It does not expand M5 scope, change the blueprint denominator, reclassify historical populations, or relax any pre-existing acceptance evidence. O1–O7 each retain their current evidence disposition and must still be proven independently:
+- O1 PARTIAL — real ITEMS/EMPTY and UNRECOGNISED coverage is incomplete across adopted reader families.
+- O2 PARTIAL — selected source-bound verbatim checks exist; coverage of the full in-scope notice/host population is incomplete.
+- O3 IMPLEMENTATION / AUTOMATED CONTRACT EVIDENCE PRESENT — representative classifier accuracy, adjudicated ground truth and per-class metrics remain OPEN.
+- O4 BOUNDED SOURCE META-CHECK — readiness and assignment state labels exist, but source identity/family and denominator reconciliation remain incomplete.
+- O5 PARTIAL — source order and mocked/in-memory contracts are tested; real database behavior, recovery and the approved immutable persistence contract remain unverified/blocked.
+- O6 OPEN / NOT IMPLEMENTED — no archive-reader module or archive-reader test is evidenced.
+- O7 AUTOMATED CURRENT-CANDIDATE CI EVIDENCE PASS — exact application/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), 6/6, with standalone row-free probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) PASS. Final M5 QA closeout remains OPEN; unavailable manual/device/deployed/privacy checks must remain explicitly NOT RUN / UNVERIFIED.
+
+**Not waived or authorised:** This decision does not convert any PARTIAL / OPEN / BLOCKED / NOT RUN item to PASS; does not waive CF-M5-07, CF-M5-12, CF-M5-15, F9.3-007, F9.3-010 or F9.3-011; does not authorise production SQL/DDL/migrations/grants/RLS/API settings, credentials/secrets, deployment, provider sends, paid services, merge/close/retarget, M5 acceptance or M6 kickoff. The owner remains the sole reviewer under D-B2G-037.
+
+**Acceptance truth:** CF-M5-13's owner-decision dependency is RESOLVED. The seven adopted criteria remain IN PROGRESS against their evidence. M5 remains NOT ACCEPTED; M6 remains CLOSED / NOT ELIGIBLE; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+**Affected records:** `M5_BASELINE.md`, `M5_CARRY_FORWARD.md`, R10 matrix and O1–O7 evidence map, CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER, EVIDENCE_INDEX, SESSION_LOG, report index and `ApexJobMasterGPT.md`.
+
+
+---
+
 ## D-B2G-038 — Owner accepts B2G-9.5 with explicit qualifications and authorizes 9.6/R10 progression (12 December 2026)
 
 **Approver:** Project owner, explicit instruction after review of the B2G-9.5 packet, Session 480 and prior repository reviews.

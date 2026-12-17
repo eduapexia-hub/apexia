@@ -1,3 +1,203 @@
+## New report — 17 December 2026 (Session546)
+
+| [Session546 — WP-M5.7 P4-to-catalogue metadata crosswalk](SESSION-2026-12-17-546-senior-M5-WP-M5-7-catalogue-crosswalk.md) | Senior / `M5-R7-WP-M5-7-CATALOGUE-CROSSWALK-546` | Exact-host join matched all 16 P4 NEEDS-BROWSER hosts to current catalogue rows; role/status differences are triage flags only. O6 remains OPEN / NOT IMPLEMENTED. |
+
+## New report — 17 December 2026 (Session545)
+
+| [Session545 — WP-M5.7 / O6 frozen P4 host-scope assessment](SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md) | Senior / `M5-R7-WP-M5-7-SCOPE-ASSESSMENT-545` | Reconciled P4's 145-host state split; proposed 16 browser-review candidates and kept 67 other non-parseable rows outside implementation pending evidence. O6 remains not implemented; owner scope/capture decision required. |
+
+## New report — 17 December 2026 (Session 544)
+
+| [Session 544 — WBMSC strict captured-reader hardening and exact-head CI](SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md) | Senior / M5-R7-WBMSC-STRICT-READER-HARDENING-544 | Consolidates stricter exact-route/table/header/same-origin-PDF/68-row checks with Session541 independent raw-HTML parity and the shared publication gate. Actions 50044910308 completed SUCCESS 6/6 on exact head 45e21bb; M5 Python 313/313. WBMSC remains partial/unadmitted/zero Stage1; M5 not accepted. |
+
+---
+
+## New report — 17 December 2026 (Session 543)
+
+- [Session 543 — M5 takeover and B2G-8.3 current-head reconciliation](SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md) — resolves the earlier PR #20-only handoff against Session353 owner acceptance and the later PR #29 implementation/Session484 hardening; verifies PR #29 exact-head Actions 48986698214 and M5 PR #35 current-head Actions 50019414277 (6/6, M5 Python 310/310). Corrects the stale B2G8-PWA-274 work-register pointer. B2G-8.3 remains OPEN / NOT SEALED; M5 remains NOT ACCEPTED.
+
+---
+
+## New report — 17 December 2026 (Session 542)
+
+- [Session 542 — M5 O7 final-tip CI and PR-stack reconciliation](SESSION-2026-12-17-542-senior-M5-O7-final-tip-CI-and-pr-stack-reconciliation.md) — verifies Actions 50017133002 COMPLETED / SUCCESS 6/6 on exact PR #35 final pre-publication HEAD `f56ca821...`; M5 Python 310/310 with both Session541 independent raw-source tests passing. Documents PR #36's stale base and `mergeable=false` without altering the stack. O7 automated current-head pass only; other M5 criteria and M5 acceptance remain open.
+
+---
+
+## New report — 17 December 2026 (Session 541)
+
+- [Session 541 — M5 O2 independent custom ASP/JSP raw-source parity](SESSION-2026-12-17-541-senior-M5-R7-O2-custom-asp-jsp-independent-raw-source-parity.md) — adds test-only independent raw-HTML extraction over 15 WBCSC and 68 WBMSC pinned source rows; exact candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` passed integrated Actions 50016061962, 6/6 (M5 Python 310/310). O2 remains PARTIAL / OPEN; pagination and full denominator remain incomplete.
+
+---
+
+## New report — 17 December 2026 (Session 540)
+
+- [Session 540 — M5 O2 independent WordPress raw-source parity](SESSION-2026-12-17-540-senior-M5-O2-independent-wordpress-raw-source-parity.md) — adds a test-only independent HTML extraction comparison for 39 already-pinned WordPress records; exact candidate `21db5619f7a01a2af18bfdc5b3b8c596535dd4e7` passed integrated Actions 49914247503, 6/6 (M5 Python 308/308). O2 remains PARTIAL / OPEN; no live acquisition or full-denominator claim.
+
+---
+
+## New report — 17 December 2026 (Session 539)
+
+- [Session 539 — M5 O2 WordPress row-source provenance regression](SESSION-2026-12-17-539-senior-M5-O2-wordpress-row-source-provenance.md) — added an offline row-complete source URL/field-consistency regression over 39 items across four pinned WordPress profiles. Exact M5 Python job passed 307/307 at `dc56035406227201e4eef6f051dcff9f25e2267e`; integrated Actions 49911766397 passed 6/6. O2 remains PARTIAL / OPEN; no independent ground-truth or full-denominator claim.
+
+---
+
+## New report — 17 December 2026 (Session 538)
+
+- [Session 538 — M5 custom-reader UNRECOGNISED negative controls and exact-head CI](SESSION-2026-12-17-538-senior-M5-unrecognised-reader-negative-controls-and-exact-head-CI.md) — two offline negative controls added to WBCSC/WBMSC custom ASP/JSP reader tests; exact candidate `214bdc8653a83ea7bbc5f0e0e0ab72cb54b95d80` passed integrated Actions 49909507698, 6/6. O1 remains PARTIAL / OPEN; no real EMPTY evidence added.
+
+---
+
+## New report — 17 December 2026 (Session 537)
+
+- [Session 537 — M5 exact current-head CI and control reconciliation](SESSION-2026-12-17-537-senior-M5-exact-current-head-CI-and-control-reconciliation.md) — verifies pull_request run 49906038175 as SUCCESS 6/6 on exact PR #35 HEAD `f6791b0cbd188f7927e7b7f09e9f33f5a94c4d63`; corrects the stale R10 work-register CI state and retains all O1/O2/O3/O5/O6, manual-QA and M5 owner-acceptance gates.
+
+---
+
+## New report — 17 December 2026 (Session 536 final closeout)
+
+- [Session536 — M5 O7 runner-native CI remediation and live relay reconciliation](SESSION-2026-12-17-536-senior-M5-O7-runner-native-CI-and-live-relay-reconciliation.md) — exact PR code/test/workflow candidate `4b99b0d...` passed integrated CI 6/6; O7 automated CI evidence PASS; remaining M5 acceptance and manual QA gaps retained.
+
+## New report — 17 December 2026 (Session 534)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 534 — live PR-head CI and configuration reconciliation](SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md) | Senior / `M5-R10-CURRENT-HEAD-CI-AND-API-PROBE-534` | Verifies current PR #35 head Actions 49890196999 SUCCESS 6/6; checks the anonymous Data API probe, downgrades the stale missing-Actions-variable blocker to PARTIAL, and retains all open M5 acceptance gates. |
+
+---
+
+## New report — 17 December 2026 (Session 533)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 533 — exact CI and O4 frozen readiness-state reconciliation](SESSION-2026-12-17-533-senior-M5-exact-ci-and-O4-state-coverage-reconciliation.md) | Senior / `M5-R10-CROSS-PACKAGE-EVIDENCE-RECONCILIATION-533` | Verifies Session532 exact-head Actions 49887746048 SUCCESS 6/6 on SHA 750d6a44; proves O4 host-state enumeration for the frozen P4 snapshot only, and refreshes R10 to revision 1.3. O1/O2/O3/O5/O6 remain open or blocked; M5 is not accepted. |
+
+---
+
+## New report — 17 December 2026 (Session 532)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 532 — M5 O2 source URL and verbatim-field assertions](SESSION-2026-12-17-532-senior-M5-O2-source-url-and-verbatim-field-assertions.md) | Senior / `M5-R7-O2-CUSTOM-READER-SOURCE-URL-ASSERTIONS-532` | Adds source-bound exact listing/source URL and null source-field assertions across 15 WBCSC and 68 WBMSC captured items. Reader code/captures unchanged; O2 remains PARTIAL / OPEN pending exact-SHA CI and broader denominator coverage. |
+
+---
+
+## New report — 17 December 2026 (Session 531)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 531 — M5 CF-M5-11 fixture-family coverage reconciliation](SESSION-2026-12-17-531-senior-M5-CF-M5-11-fixture-family-coverage-reconciliation.md) | Senior / `M5-R7-CF-M5-11-FIXTURE-FAMILY-COVERAGE-RECONCILIATION-531` | Corrects stale CF-M5-11 fixture summary. Records four WordPress HTML fallback profiles and two custom ASP/JSP partial reader/test pairs, while retaining custom-HTML and NIC gaps. CF-M5-11 and O1 remain PARTIAL / OPEN; documentation-only. |
+
+---
+
+## New report — 17 December 2026 (Session 530)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [Session 530 — M5 O3 existing-capture holdout scope review](SESSION-2026-12-17-530-senior-M5-O3-existing-capture-holdout-scope-review.md) | Senior / `M5-R7-CLASSIFIER-HOLDOUT-SCOPE-REVIEW-530` | Reviews the current 139-row classifier corpus and 114 committed route-HTML captures. Finds no defensible independent holdout; WBMSC admit-card rows are already used in rule work. O3 / CF-M5-12 stays PARTIAL / OPEN; no code or CI change. |
+
+---
+
+## New report — 17 December 2026 (Session 529)
+
+| [Session 529 — exact-head integrated CI rerun and handoff](SESSION-2026-12-17-529-senior-M5-exact-head-CI-rerun-and-handoff.md) | Senior / `M5-R10-EXACT-HEAD-CI-RERUN-AND-HANDOFF-529` | Closes the previously cancelled web-regression job by rerunning it successfully; all six integrated jobs pass on exact code SHA b1e1123. Records the new continuation point and remaining M5 gates. |
+
+---
+
+## New report — 17 December 2026 (Session 528)
+
+| [Session 528 — WBMSC offline reader proposal](SESSION-2026-12-17-528-senior-M5-R7-WBMSC-offline-reader-proposal.md) | Senior / `M5-R7-WBMSC-OFFLINE-READER-528` | Adds a pure offline parser and source-bound tests for the pinned 68-row WBMSC capture; pagination remains unproven and Stage 1 cards remain zero. Repository tests are not yet run. |
+
+---
+
+## New report — 17 December 2026 (Session 527)
+
+| [Session 527 — owner-delegated CF-M5-07 reconstruction boundary](SESSION-2026-12-17-527-senior-M5-owner-delegated-CF-M5-07-reconstruction-boundary.md) | Senior / `M5-R2-CF-M5-07-OWNER-DELEGATED-RECONSTRUCTION-527` | Records the owner's delegation to senior-led evidence assessment; preserves the distinction between a reconstruction mandate and the still-missing historical 13+2 formal row identities. G0 remains OPEN. |
+
+---
+
+## New report — 16 December 2026 (Session 526)
+
+| [Session 526 — private Termux recovery archive inspection](SESSION-2026-12-16-526-senior-M5-R2-CF-M5-07-Termux-recovery-archive-inspection.md) | Senior / `M5-R2-CF-M5-07-TERMUX-ARCHIVE-INSPECTION-526` | Independently verifies the Library archive SHA-256 and inventories its tar, embedded Git metadata, nested recovery ZIPs and M5/project-control records. Historical 214 source present; modern formal 13+2 crosswalk/register absent. G0 remains open. |
+
+---
+
+## New report — 16 December 2026 (Session 525)
+
+| [Session 525 — supplementary GitHub/Supabase recovery-source sweep](SESSION-2026-12-16-525-senior-M5-R2-CF-M5-07-GitHub-Supabase-backup-recovery-audit.md) | Senior / `M5-R2-CF-M5-07-GITHUB-SUPABASE-RECOVERY-525` | Supabase and Actions metadata searches did not find the register; a draft recovery archive is identified but its binary contents are not accessible in the current session. G0 remains open. | 
+
+## New report — 16 December 2026 (Session 524)
+
+| [Session 524 — CF-M5-07 formal identity recovery sweep](SESSION-2026-12-16-524-senior-M5-R2-CF-M5-07-formal-identity-recovery-sweep.md) | Senior / `M5-R2-CF-M5-07-G0-FORMAL-IDENTITY-RECOVERY-524` | Bounded GitHub issue/code/branch/commit, recursive tree and Library sweep did not recover the source-bearing formal 13+2 dispute list. G0 remains open; exact owner input required. No inferred IDs or external acquisition. |
+
+---
+
+## New report — 16 December 2026 (Session 523)
+
+| [Session 523 — CF-M5-07 G0 and PR-stack revalidation](SESSION-2026-12-16-523-senior-M5-R2-CF-M5-07-G0-and-stack-revalidation.md) | Senior / `M5-R2-CF-M5-07-G0-CONTINUITY-AND-STACK-REVALIDATION-523` | Revalidates the 15-slot intake and 9/9 source hashes. G0 remains open with formal 13 + 2 IDs unresolved. Records PR #36's 25-behind / 8-ahead divergence without rebase; PR36/37 CI successes remain non-acceptance evidence. |
+
+---
+
+## New report — 16 December 2026 (Session 522)
+
+| [Session 522 — CF-M5-07 method approval and intake-shell preparation](SESSION-2026-12-16-522-senior-M5-R2-CF-M5-07-method-approval-and-intake-shell.md) | Senior / `M5-R2-CF-M5-07-SIDECAR-METHOD-APPROVAL-AND-INTAKE-SHELL-522` | Records owner approval of the reversible Session521 method and creates a 15-slot non-adjudicative intake shell. Nine source hashes match; formal issue IDs remain unresolved; no row values or canonical changes. |
+
+---
+
+## New report — 16 December 2026 (Session 521)
+
+| [Session 521 — M5 R2 / CF-M5-07 reversible replacement-crosswalk plan](SESSION-2026-12-16-521-senior-M5-R2-CF-M5-07-replacement-crosswalk-plan.md) | Senior / M5-R2-CF-M5-07-REPLACEMENT-CROSSWALK-PLAN-521 | Prepares a separately labelled reversible method for the 13 family / two listing disputes. Exact 13 family issue IDs remain unidentified; M5-FA-002 and -013 are candidate listing truncations only. Plan is DRAFT / OWNER REVIEW REQUIRED; no adjudication or canonical/production change. |
+
+---
+
+## New report — 16 December 2026 (Session 520)
+
+| [Session 520 — M5 R2 / R10 original crosswalk and adjudication readiness](SESSION-2026-12-16-520-senior-M5-R2-R10-original-crosswalk-adjudication-readiness.md) | Senior / `M5-R2-R10-ORIGINAL-CROSSWALK-READINESS-520` | Confirms 62/62 structural host-key joins and P4 family-label parity only; documents two truncated listing URL fields; the provenance-verifiable original P4-to-M5 crosswalk remains missing and formal 13 family + 2 listing decisions stay OPEN. No canonical data/test/CI changes; M5 unaccepted. |
+
+---
+
+## New report — 16 December 2026 (Session 517)
+
+| [Session 517 — M5 R2 / R10 legacy parser-family row reconciliation](SESSION-2026-12-16-517-senior-M5-R2-R10-legacy-parser-family-row-reconciliation.md) | Senior / `M5-R2-R10-FAMILY-DIFF-ROW-RECON-517` | Individually classifies all 19 historic parser/current-family differences using existing evidence: 4 verified HTML fallback profiles, 3 captured non-profiles, 1 robots-blocked and 11 P4-only unassessed. No canonical/app/production change; M5 not accepted; M6 closed. |
+
+---
+
+## Previous report — 16 December 2026 (Session 516)
+
+| [Session 516 — M5 R2 / R10 authority and reader-family structural reconciliation](SESSION-2026-12-16-516-senior-M5-R2-R10-authority-family-structural-reconciliation.md) | Senior / `M5-R2-R10-AUTHORITY-FAMILY-STRUCTURAL-JOIN-516` | Offline source meta-check joins 214 historical authorities, 268 current authority rows, 145 P4 hosts and 62 M5 assignments; preserves seven public-label and 19 legacy-family differences with row-level evidence status. No canonical/app/production change; R2/B2 OPEN; M5 not accepted; M6 closed. |
+
+---
+
+## Session505 — M5 R10 / B2 takeover and control-state reconciliation (16 December 2026)
+
+Reverified the PR #35 / PR #32 stack and current R10 candidate lineage; corrected stale current summaries that still described O1–O7 as awaiting owner confirmation, using D-M5-R10-OWNER-CRITERIA-502. O1–O7 are approved criteria, not passes. Rechecked the Gazette/DHE/WBSCHE identity and current notice routes. Raw robots.txt preflight remains DNS-blocked for both Murshidabad domains before HTTP; M5-FA-023 remains unresolved and no canonical records changed. See [Session505 report](SESSION-2026-12-16-505-senior-M5-R10-B2-control-state-reconciliation.md).
+
+---
+
+## Session 504 — M5 B2 / CF-M5-07 current route corroboration and raw-capture boundary (16 December 2026)
+
+[Session504 report](SESSION-2026-12-16-504-senior-M5-B2-MSDUNIV-current-route-corroboration-and-capture-boundary.md) — validates the distinct route scope of P4 Results Notice and mixed-purpose recruitment-bearing General Notice, including its linked Registrar selection notice dated 15-Dec-2026. A 2024 Registrar notice supports institutional continuity for msduniv.ac.in; the relation to murshidabaduniversity.ac.in remains unresolved. Raw-capture preflight failed DNS before HTTP. No canonical change; B2 OPEN; M5 not accepted; M6 closed.
+
+---
+
+## Session 503 — M5 B2 / CF-M5-07 direct route-scope and legal-identity evidence (16 December 2026)
+
+[Session503 report](SESSION-2026-12-16-503-senior-M5-B2-MSDUNIV-route-scope-and-identity-evidence.md) — advances Conflict001 / M5-FA-023 with the Murshidabad statutory rename, current Government directory linkage to msduniv.ac.in and direct rendered-page source review. P4 Results Notice is a results surface; General Notice is a distinct mixed-purpose recruitment candidate. Raw response custody, hash, pagination, domain-alias proof and canonical adjudication remain open. No canonical data or application changes; B2 remains OPEN.
+
+---
+
+## New report — 16 December 2026 (Session 502)
+
+| [Session 502 — M5 R10 owner criteria adoption and O7 evidence refresh](SESSION-2026-12-16-502-senior-M5-R10-owner-criteria-adoption-and-O7-refresh.md) | Senior / `M5-R10-CF-M5-13-OWNER-DISPOSITION-502` | Records owner confirmation of O1–O7 verbatim under CF-M5-13; refreshes O7 with exact-candidate Actions 49611328100 SUCCESS 6/6 and standalone probe 49611328116 SUCCESS. O1–O6 evidence gaps remain; M5 not accepted; no production or PR lifecycle changes. |
+
+
+
+---
+
+## New report — 16 December 2026 (Session 501)
+
+| [Session 501 — M5 R10 cross-package current-head reconciliation](SESSION-2026-12-16-501-senior-M5-R10-current-head-reconciliation.md) | Senior / `M5-R10-CURRENT-HEAD-RECONCILIATION-501` | Refreshes R10 crosswalk revision 0.6 with Session500 exact-candidate CI 6/6; retains 53 traceability joins and every open/partial/blocked/deferred criterion. O1–O7 pending owner disposition; M5 not accepted; no production changes. |
+
 ## New report — 15 December 2026 (Session 500)
 
 | [Session 500 — GitHub Actions configuration and exact-head Jobs API probe](SESSION-2026-12-15-500-senior-b2g93-probe-config-and-exposure-reconciliation.md) | Senior / `B2G9-3-DATA-API-CONFIG-SECURITY-499` | Corrects Variables/Secrets workflow wiring in both probe jobs and records exact-candidate integrated CI 6/6 plus row-free Jobs API reachability. F9.3-007/010/011 remain open; no production changes. |
@@ -2439,3 +2639,26 @@ LessonsEditor subject, chapter and lesson load failures now have independent sta
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md](SESSION-2026-12-10-463-senior-B2G9-3-production-mail-and-retry-cap-reconciliation.md) | Sole Senior — B2G-9.3 current-head mail lifecycle and production review | Recovered the live PR and exact-head CI; independently checked production mail-log grants/RLS/RPC and deployed function version. Identifies P1 F9.3-009: prior-day failed retries preserve old created_at and are omitted from subsequent current-day quota counts. Exact-head full CI 48504464082 passed. No production mutation; B2G-9.3 remains open. |
+
+
+## New report — 2026-12-16 (Session 507)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md](SESSION-2026-12-16-507-senior-M5-R7-WBMSC-capture-fixture-parity-review.md) | Sole Senior — M5 WBMSC source capture / classifier-fixture parity | Offline structural review of the saved 68-row WBMSC listing: 68/68 exact parity with classifier fixture across serial/title/recruitment reference/date/PDF href; 67 distinct href targets, duplicate retained for rows 37/63; date-range note corrected to 30-Jul-2014 through 13-Mar-2026. Pagination terminality remains unproven, PDF attachments remain unfetched, profile NOT_ASSESSED and zero Stage 1 cards. Existing M5 Python job 294/294 passed at SHA 640263b; integrated workflow overall failed on separate anonymous Data API job. No new CI or source/canonical changes. |
+
+
+## New report — 2026-12-16 (Session 518)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md](SESSION-2026-12-16-518-senior-M5-R2-R10-public-label-semantic-reconciliation.md) | Sole Senior — M5 R2/R10 historical/current authority public-label semantic reconciliation | Classifies all seven historical/current public-label field differences. The historical label was status-derived; the current model separates corpus designation from lifecycle status. Six legacy and one merger-pending states are preserved. The wbbeprimary.org “Official” designation remains unsupported by the existing WBBPE first-party evidence review and is held. No canonical changes, source acquisition, tests or CI. M5 remains unaccepted. |
+
+---
+
+## Session534 final-tip CI correction (17 December 2026)
+
+The current PR #35 tip `e6a0d2fafdfb6d3761680d4c66921dd0c22f393a` Actions [49897895349](https://github.com/eduapexia-hub/apexia/actions/runs/49897895349) finished 4/6 SUCCESS, with PostgreSQL 17 and B2G-7.3 jobs failing before tests due Docker Hub HTTP 429. Both test suites are NOT RUN on this head. Previous parent head ae35134 was 6/6 with source/test/workflow paths unchanged. O7 current-tip closeout remains infrastructure-incomplete. Full addendum: [Session534 report](SESSION-2026-12-17-534-senior-M5-live-head-ci-and-configuration-reconciliation.md).
+
+
+- [Session535 — WP-M5.7 scope and exact-head CI reconciliation (17 December 2026)](SESSION-2026-12-17-535-senior-M5-WP-M5-7-scope-and-exact-head-CI-reconciliation.md) — exact PR-head 4/6 recheck; O6 archive/browser-only scope packet; no reader implementation or owner scope decision.

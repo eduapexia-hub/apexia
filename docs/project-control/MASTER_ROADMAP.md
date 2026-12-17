@@ -1,3 +1,56 @@
+## Session542 — exact final-tip O7 CI confirmed; no milestone transition (17 December 2026)
+
+Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. The M5 Python job ran 310 tests / OK; both Session541 independent WBCSC/WBMSC raw-source parity tests passed. The compare from test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final tip is 3 ahead / 0 behind / 11 docs-only paths. O7 automated current-head CI PASS; no other criterion is promoted.
+
+PR #36 is untouched and remains OPEN / DRAFT / UNMERGED but GitHub reports mergeable=false due to a stale base snapshot; its stored base SHA compares 102 commits behind PR #35 and includes executable paths. Do not rebase or retarget absent an owner decision.
+
+O1/O2/O3/O5/O6 residuals and all production/manual gates remain. No further implementation is currently unblocked by the recorded pinned evidence. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
+## Session536 — exact-head integrated CI verified 6/6; M5 remains open (17 December 2026)
+
+Exact source/test/workflow candidate `4b99b0d108deb4836885f88d9b038ca63e82b472` passed all six integrated jobs in Actions [49905292385](https://github.com/eduapexia-hub/apexia/actions/runs/49905292385). PostgreSQL17.12 disposable synthetic migration/concurrency contract and B2G-7.3 isolated test execution both passed; Data API, M5 Python, mail lifecycle and web regression also passed. O7 automated current-candidate CI evidence is PASS. Manual/device/deployed/privacy QA remains open/not run. No M5 acceptance is inferred. O1/O2/O3/O5 remain partial/open/blocked; O4 frozen-state-only; O6 host scope and archive-reader contract not approved. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+## Session533 — M5 exact-candidate CI / O4 frozen-readiness state verification (17 December 2026)
+
+The Session532 exact source/test/workflow candidate `750d6a44fbfb1599efec6e9b2ee0af1670b6464c` passed integrated Actions [49887746048](https://github.com/eduapexia-hub/apexia/actions/runs/49887746048), SUCCESS 6/6 jobs, including the complete M5 Python reader/offline-contract job. This replaces the CI-pending wording in the original Session532 checkpoint. O2 stays PARTIAL / OPEN because only WBCSC (15 partial first-page rows) and WBMSC (68 partial rows) are covered; neither capture proves pagination terminality or closes the 62-host/notice-field denominator.
+
+A deterministic offline check confirms O4 **PASS for the frozen P4 readiness snapshot only**: 145 unique hosts have 145 explicit states (62 LIST-PARSEABLE; 46 NO-ANSWER-HERE; 21 LIST-NOT-FOUND; 16 NEEDS-BROWSER), and the 62 unique parseable P4 hosts match the 62-row assignment overlay with zero unmatched. This does not establish freshness, live readiness, family identity, operational reader correctness or resolution of 50 NOT_ASSESSED source dispositions.
+
+R10 matrix is revision 1.3. O1/O2/O3/O5/O6 remain partial/open/blocked; O7 is exact-candidate automated CI evidence with final M5 closeout open. CF-M5-07 G0, CF-M5-11 and CF-M5-12 remain open; CF-M5-15/F9.3-010 remains blocked; F9.3-007/011 remain open; O6/WP-M5.7 remains open; B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See Session533 report.
+
+---
+
+## Session518 — M5 R2/R10 authority public-label and continuation update (16 December 2026)
+
+Session518 classified all seven historical/current public-label field differences from existing repository evidence. The historical generator derives publicLabel from lifecycle status; the current authority profile separates public_label (“Corpus designation”) from status. The six legacy and one merger-pending lifecycle states remain intact. This is a structural repository/code observation, not an owner-approved semantic migration decision. No canonical label/status change is authorised. The exact wbbeprimary-org WBBPE host remains an evidence hold because the existing first-party audit does not authenticate it as official.
+
+The 19 historical-parser/current-family rows remain classified by Session517. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Session506's five-URL read-only attempt is exhausted and did not produce raw capture/custody; do not repeat it or bypass site policy from this runtime. Further acquisition requires an exact finite scope and policy-compliant approved environment. Next unblocked R2 work is a specific remaining CF-M5-07 family/listing row mismatch or evidence contradiction using existing repository records only; do not restart broad source/site research.
+
+PR #35 remains OPEN / DRAFT / UNMERGED on its existing branch and original PR #32 base. PR #36 remains untouched; its base ref names the PR #35 branch but its recorded base SHA has lagged the documentation-only relay commits. Re-fetch exact refs and compare before stack operations. No rebase, retarget, merge, or production change.
+
+Exact tested application/workflow candidate remains ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7, Actions 49611328100 6/6 and standalone Actions 49611328116 pass at that exact SHA only. Session518 docs/control changes are not a new test candidate. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See the Session518 report and current control centre.
+
+---
+
+## Session505 — R10 current-state and B2 blocker reconciliation (16 December 2026)
+
+Live PR #35 remains OPEN / DRAFT / UNMERGED as a child of PR #32, which also remains OPEN / DRAFT / UNMERGED. The branch ref and PR metadata agreed at starting HEAD `f819884941c949441c7916afbfcaea57a5cbfeb8`. Candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` remains the exact tested application/workflow SHA (Actions 49611328100 6/6; standalone 49611328116 PASS); the 37-commit / 25-path descendant comparison is documentation/control-only. No new CI run.
+
+Owner decision D-M5-R10-OWNER-CRITERIA-502 confirms O1–O7 verbatim. CF-M5-13 is closed as a decision dependency only. O1/O2 remain PARTIAL; O3 representative accuracy OPEN; O4 bounded; O5 PARTIAL / real database recovery blocked; O6 NOT IMPLEMENTED; O7 automated candidate evidence only. R10's 53/53 joins remain traceability, not acceptance. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+B2 / CF-M5-07 remains the immediate M5 identity/family reconciliation workstream. Current official evidence associates `msduniv.ac.in` with Murshidabad Maharaja Krishnanath University and keeps MAKAUT separately listed at `makautwb.ac.in`; WBSCHE still lists the older Murshidabad domain. Results Notice is results/marksheet scope; General Notice is mixed and recruitment-bearing. Fresh robots.txt-only preflight still fails DNS before HTTP for both Murshidabad domains; no raw body, response metadata, redirects or hashes exist. M5-FA-023 remains NOT_ASSESSED / UNRESOLVED / RECONSTRUCTED_PROFILE_OPEN. Do not alter canonical data before a reversible adjudication. See Session505 report and Conflict001 §6.8.
+
+---
+
+## Session 501 — R10 current-head evidence reconciliation (16 December 2026)
+
+R10 matrix revision 0.6 carries forward 53/53 traceability joins and refreshes R9/G-10/O7 with candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7`; Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100) SUCCESS 6/6. The 24 commits to Session501 starting HEAD `0dcd939d3db6d1c286cfcd75b111690963c330db` were docs-only; no fresh test run is claimed. O1–O7 remain [ENG] proposals pending CF-M5-13. R1–R8 and specific G/B2G residuals remain open/partial/blocked/deferred. F9.3-007/010/011 remain open; M5 NOT ACCEPTED; M6 CLOSED; G-11 deferred. No production changes. See Session501 report.
+
+---
+
 ## Session 500 addendum — current Jobs API reachability evidence and M5 continuation (15 December 2026)
 
 B2G-9.3 remains owner-accepted/sealed with qualifications for development progression only under D-B2G-036; Session500 does not change or widen that seal. The owner screenshot showed the two public Supabase configuration names under Repository Secrets, and both probe workflows now use Repository Variables first with existing Repository Secrets as fallback. Exact PR #32 code/workflow candidate `ca8ba7ec08af6ef6a0e194a5d00630b71aac08c7` passed integrated PR Actions [49611328100](https://github.com/eduapexia-hub/apexia/actions/runs/49611328100), SUCCESS 6/6; standalone probe [49611328116](https://github.com/eduapexia-hub/apexia/actions/runs/49611328116) also passed. Nine anonymous Jobs routes/projections were reachable (HTTP 200), with a denied negative control (HTTP 401) and no relation rows read. This confirms reachability only; F9.3-007 and F9.3-011 security disposition remains open. F9.3-010 remains a hard blocker for production DDL/ACL/RPC/migrations. No production change.
