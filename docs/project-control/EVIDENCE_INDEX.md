@@ -1,3 +1,15 @@
+## Session545 — WP-M5.7 / O6 host-scope proposal (17 December 2026)
+
+- Report: `session-reports/SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md`.
+- Proposal: `../m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`.
+- Reconciled frozen P4 blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 62 LIST-PARSEABLE, 16 NEEDS-BROWSER, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND; total 145.
+- The 16 NEEDS-BROWSER rows are review candidates only (all P4 sample_items = 0); the other 67 non-parseable rows are outside implementation pending evidence. No host is adjudicated browser-only.
+- O6 remains OPEN / NOT IMPLEMENTED; exact host scope and capture mode are proposed for owner disposition. No live source acquisition or implementation.
+- Session544 exact test SHA `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6` / Actions `50044910308` remains inherited; five later commits are documentation/control-only.
+- B2-F G-11 remains deferred. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session544 — WBMSC strict captured-reader hardening (17 December 2026)
 
 - Report: session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.

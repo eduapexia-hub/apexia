@@ -1,3 +1,14 @@
+## Session545 — WP-M5.7 / O6 frozen P4 scope assessment (17 December 2026)
+
+- Starting PR #35 HEAD `6b7a8c046c5b1dca969cf44e957acf071ae8012e`; OPEN / DRAFT / UNMERGED, unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Reused Session544 exact tested code SHA `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`, Actions 50044910308 SUCCESS 6/6, M5 Python 313/313. Five subsequent commits are docs/control-only; no rerun.
+- Frozen P4 source blob `779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f`: 62 LIST-PARSEABLE / 16 NEEDS-BROWSER / 46 NO-ANSWER-HERE / 21 LIST-NOT-FOUND = 145. Prepared a 16-host review-candidate list; all 16 have zero P4 sample items. The other 67 non-parseable rows are held outside implementation. No browser-only conclusion.
+- Proposal `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`; O6 remains OPEN / NOT IMPLEMENTED pending owner scope/capture-mode decision. No live requests, source capture, code/test/fixture/workflow or production changes.
+- CF-M5-07 G0 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report: `session-reports/SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md`.
+
+---
+
 ## Session544 — current state (17 December 2026)
 
 - PR #35 remains OPEN / DRAFT / UNMERGED on active branch senior/m5-r10-current-head-reconciliation-2026-12-15; base remains PR #32 exact SHA 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #32 remains OPEN/DRAFT/UNMERGED. The exact tested code head is 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; its integrated Actions run 50044910308 completed 6/6. All descendants after that code/test commit are documentation/manual/project-control only (13 paths; no application, test, fixture or workflow path changed). Before any subsequent write, re-fetch the live PR #35 metadata and branch ref; never rely on a handover's old tip SHA. No CI rerun is needed for docs-only descendants.

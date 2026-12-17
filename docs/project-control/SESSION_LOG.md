@@ -1,3 +1,16 @@
+# Senior Session545 — WP-M5.7 / O6 frozen P4 host-scope assessment
+
+**Date:** 17 December 2026 · **Work ID:** `M5-R7-WP-M5-7-SCOPE-ASSESSMENT-545`
+
+- Starting PR #35 HEAD `6b7a8c046c5b1dca969cf44e957acf071ae8012e`; OPEN / DRAFT / UNMERGED, unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.
+- Reused Session544 exact tested code SHA `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`, Actions 50044910308 SUCCESS 6/6, M5 Python 313/313. Five subsequent commits are docs/control-only; no rerun.
+- Frozen P4 source blob 779ec5c75ddd9d6d7c8d3a71555db78fdfa4860f: 62 LIST-PARSEABLE / 16 NEEDS-BROWSER / 46 NO-ANSWER-HERE / 21 LIST-NOT-FOUND = 145. The 16 browser-review candidates all have zero P4 sample items; other 67 non-parseable rows held outside implementation. No browser-only conclusion.
+- Proposal `docs/m5/WP_M5_7_SCOPE_ASSESSMENT_SESSION545.md`; O6 remains OPEN / NOT IMPLEMENTED pending owner scope/capture-mode decision. No live requests, source capture, code/test/fixture/workflow or production changes.
+- CF-M5-07 G0 OPEN; B2-F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+- Report `session-reports/SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md`.
+
+---
+
 # Senior Session 544 — WBMSC strict captured-reader hardening and exact-head CI
 
 **Date:** 17 December 2026 · **Work ID:** M5-R7-WBMSC-STRICT-READER-HARDENING-544

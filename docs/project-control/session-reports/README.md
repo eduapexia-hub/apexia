@@ -1,3 +1,7 @@
+## New report — 17 December 2026 (Session545)
+
+| [Session545 — WP-M5.7 / O6 frozen P4 host-scope assessment](SESSION-2026-12-17-545-senior-M5-WP-M5-7-host-scope-assessment.md) | Senior / `M5-R7-WP-M5-7-SCOPE-ASSESSMENT-545` | Reconciled P4's 145-host state split; proposed 16 browser-review candidates and kept 67 other non-parseable rows outside implementation pending evidence. O6 remains not implemented; owner scope/capture decision required. |
+
 ## New report — 17 December 2026 (Session 544)
 
 | [Session 544 — WBMSC strict captured-reader hardening and exact-head CI](SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md) | Senior / M5-R7-WBMSC-STRICT-READER-HARDENING-544 | Consolidates stricter exact-route/table/header/same-origin-PDF/68-row checks with Session541 independent raw-HTML parity and the shared publication gate. Actions 50044910308 completed SUCCESS 6/6 on exact head 45e21bb; M5 Python 313/313. WBMSC remains partial/unadmitted/zero Stage1; M5 not accepted. |
