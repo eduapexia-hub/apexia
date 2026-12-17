@@ -1,3 +1,9 @@
+## New report — 17 December 2026 (Session 544)
+
+| [Session 544 — WBMSC strict captured-reader hardening and exact-head CI](SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md) | Senior / M5-R7-WBMSC-STRICT-READER-HARDENING-544 | Consolidates stricter exact-route/table/header/same-origin-PDF/68-row checks with Session541 independent raw-HTML parity and the shared publication gate. Actions 50044910308 completed SUCCESS 6/6 on exact head 45e21bb; M5 Python 313/313. WBMSC remains partial/unadmitted/zero Stage1; M5 not accepted. |
+
+---
+
 ## New report — 17 December 2026 (Session 543)
 
 - [Session 543 — M5 takeover and B2G-8.3 current-head reconciliation](SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md) — resolves the earlier PR #20-only handoff against Session353 owner acceptance and the later PR #29 implementation/Session484 hardening; verifies PR #29 exact-head Actions 48986698214 and M5 PR #35 current-head Actions 50019414277 (6/6, M5 Python 310/310). Corrects the stale B2G8-PWA-274 work-register pointer. B2G-8.3 remains OPEN / NOT SEALED; M5 remains NOT ACCEPTED.

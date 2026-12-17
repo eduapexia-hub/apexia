@@ -1,3 +1,13 @@
+## Session544 — WBMSC strict captured-reader hardening (17 December 2026)
+
+**Result:** exact-head integrated CI PASS; reader remains unadmitted and source pagination remains PARTIAL.
+
+The strict WBMSC parser candidate on PR #35 now matches the pinned route exactly, recognizes exactly one configured table and four headers, validates row/link shape and same-origin PDF paths, enforces the captured 68-row serial profile, and retains date/field provenance without inferring application windows. The independent raw HTML parity test is preserved. Tests exercise the shared family-reader publication gate. Current exact SHA 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 passed Actions 50044910308 (6/6), including M5 Python 313/313.
+
+No profile registration, source fetch, attachment fetch, canonical authority/family/assignment mutation or Stage 1 publication. M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED, PARTIAL / pagination unproven / zero Stage 1. O1/O2/R7 remain partial/open; O7 automated pass only. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. See Session544 report.
+
+---
+
 ## Session542 — O7 exact current PR-head CI; residual queue unchanged (17 December 2026)
 
 PR #35 final pre-publication HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`, based on PR #32 `0dcd939d3db6d1c286cfcd75b111690963c330db`, passed Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) COMPLETED / SUCCESS 6/6 at that exact pull_request head. M5 Python 310/310, including both Session541 independent raw-source parity tests. Compare from test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` is 3 ahead / 0 behind / 11 docs/manual/control paths; no executable input changed. O7 automated current-head CI PASS; manual/device/deployed/privacy remain NOT RUN / UNVERIFIED.

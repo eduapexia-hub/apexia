@@ -1,3 +1,15 @@
+## Session544 — WBMSC strict captured-reader hardening (17 December 2026)
+
+- Report: session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+- Exact tested PR #35 head: 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; Actions run 50044910308 COMPLETED / SUCCESS 6/6; M5 Python readers/offline contracts 313 tests / 0 failures / 0 errors.
+- Source capture: docs/m5/evidence/custom_host_captures/run-45691273691/wbmsc-gov-in/route-01.html; SHA-256 1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449.
+- Reader blob a60776cdc99d9a976caa2e731519348c81d231fe; test blob d12d62ec9c5828000973aa6159c60c355f4c0541.
+- Strict exact-route/table/header, row, same-origin PDF, fixed 68-row, date, pagination fail-closed and shared publication-gate assertions pass. Existing independent raw HTML parity for 68 captured items remains passing.
+- WBMSC remains PARTIAL / terminal pagination unproven / zero Stage 1; profile not admitted; M5-FA-051 SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED. No canonical/production change.
+- First attempt badf04b83f89a9a0569129027db1c075ef705d1f failed one stale test assertion only; final corrected head and run are authoritative.
+
+---
+
 ## Session543 — exact M5 head and B2G-8.3 cross-stream evidence (17 December 2026)
 
 - **M5 exact current PR head:** `b34223bffd1298fd0b24f8f20595aa869e60ff86`; PR #35 pull_request Actions [50019414277](https://github.com/eduapexia-hub/apexia/actions/runs/50019414277) SUCCESS 6/6; M5 Python readers/offline contracts 310/310. Compare from Session542 tested head `f56ca821...`: 2 commits / 13 paths, documentation/control only. O7 automated exact-head CI pass; manual/deployed/privacy QA remains NOT RUN / UNVERIFIED.

@@ -1,3 +1,11 @@
+## Current project checkpoint — Senior Session 544 (17 December 2026)
+
+Session544 hardened the pinned-capture WBMSC reader on PR #35 by consolidating PR #36's stricter exact-route/table/header/PDF/68-row checks while preserving the independent raw-HTML parity test already on PR #35. Tests now exercise the shared family_reader.build_cards gate. At exact PR #35 head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6, integrated Actions run 50044910308 completed SUCCESS 6/6; M5 Python/offline contracts passed 313/313. The capture remains PARTIAL / pagination unproven / zero Stage 1; M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING and the candidate is not registered as an admitted profile. No source, PDF, canonical assignment, production or database operation occurred.
+
+PR #35 remains OPEN / DRAFT / UNMERGED on the exact PR #32 base. PR #36 remains a separate OPEN / DRAFT / UNMERGED, mergeable=false branch with stale recorded base; it was not rewritten. CF-M5-07 formal 13+2 scope remains G0 OPEN. B2G-8.3 remains OPEN / NOT SEALED. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. **M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.** See [Session544 report](session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md).
+
+---
+
 ## Session543 — M5 takeover and B2G-8.3 evidence reconciliation (17 December 2026)
 
 PR #35 exact starting HEAD `b34223bffd1298fd0b24f8f20595aa869e60ff86` is OPEN / DRAFT / UNMERGED on unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Exact pull_request Actions [50019414277](https://github.com/eduapexia-hub/apexia/actions/runs/50019414277) completed SUCCESS 6/6 on that SHA; M5 Python readers/offline contracts passed 310/310. Compare from Session542 tested head `f56ca821...` is 2 commits ahead / 0 behind, all 13 changed paths documentation/control only.

@@ -105,3 +105,11 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - The nine pinned Session521 source blobs were re-fetched and matched 9/9. This freezes provenance references only; it does not prove issue identity or row adjudication.
 - G0 remains OPEN until exact formal IDs are recovered or a separate owner-approved formal row list is recorded. M5-FA-002 and M5-FA-013 remain candidate listing references only; effective routes remain blank. Session517's 19 parser/family rows, Session518's seven public-label rows and M5-FA-023 / Conflict001 remain separate.
 - No row-level proposed value, source acquisition, reader/profile/assignment/canonical change, production change, test/CI or PR relationship change. CF-M5-07 remains OPEN; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+
+### Session544 addendum — WBMSC strict offline reader candidate (17 December 2026)
+
+- Consolidated the stricter exact-route/table/header/row/link/same-origin-PDF/68-row/date constraints into the active PR #35 candidate, retaining the independent 68-row raw-HTML parity test from Session541 and adding use of the shared family_reader.build_cards publication gate.
+- Exact Actions 50044910308 on PR #35 head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6: SUCCESS 6/6; M5 Python 313/313. The two source/test paths alone changed in this code step.
+- This is pinned-capture parser/test evidence only. WBMSC M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; it is not registered/admitted, pagination terminality remains unproven, all 68 visible rows remain PARTIAL and Stage 1 remains zero. PDFs were not fetched.
+- O1/O2 remain PARTIAL / OPEN; O7 automatic exact-head CI PASS only. This does not close R7, CF-M5-12 or CF-M5-07; M5 NOT ACCEPTED.

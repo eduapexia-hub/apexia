@@ -1,3 +1,17 @@
+# Senior Session 544 — WBMSC strict captured-reader hardening and exact-head CI
+
+**Date:** 17 December 2026 · **Work ID:** M5-R7-WBMSC-STRICT-READER-HARDENING-544
+
+- Start PR #35 HEAD 45fafeb229abea6aebdc16f08d75f433048802be; final exact tested HEAD 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; PR #35 remains OPEN/DRAFT/UNMERGED on PR #32 exact base 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Consolidated strict PR #36 parser invariants into PR #35 reader, retaining Session541's independent raw-HTML parity test. Exact route/table/header; strict four-cell/link contract; same-origin PDF; 68-row/serial count; exact weekday/date round-trip; fixed PARTIAL / no terminal pagination; compatibility source-field aliases. Tests use shared family_reader.build_cards.
+- Changed only reader and its test module. No parser registration, source fetch, PDF fetch, fixture/capture, canonical authority/family/assignment, Stage 1, DB/production, secret/deployment/billing or PR lifecycle change.
+- M5 Actions run 50044910308 completed SUCCESS 6/6 on exact head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; M5 Python 313/313. First attempt run 50044786151 caught one stale test assertion and was superseded by a focused assertion correction; do not cite it as a successful run.
+- WBMSC M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED, no admitted profile, PARTIAL / pagination unproven / zero Stage1. R7/O1 and O2 remain partial/open. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE; B2-F G-11 deferred/open/not sealed.
+- PR #36 left untouched; remains stale-base / mergeable=false. PR #37 remains independent.
+- See session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+
+---
+
 ## Senior Session543 — M5 takeover and B2G-8.3 current-head reconciliation (17 December 2026)
 
 - Starting PR #35 HEAD `b34223bffd1298fd0b24f8f20595aa869e60ff86`; PR #35 remains OPEN / DRAFT / UNMERGED on unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`.

@@ -1,3 +1,11 @@
+
+
+## Session544 — WBMSC strict reader candidate (17 December 2026)
+
+A bounded parser-hardening change was committed on PR #35: exact pinned URL, exact single table/header, strict four-cell and matching-link checks, same-origin PDF-only attachment URLs, fixed 68-row/serial contract, strict weekday round-trip date parsing, and a permanently incomplete pagination state for the one-page saved capture. Tests now call the shared family_reader.build_cards publication gate and preserve Session541's independent extraction of all 68 raw HTML rows. Duplicate target PDF rows 37 and 63 remain two distinct source observations.
+
+Exact PR #35 head 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 passed integrated Actions 50044910308 (6/6); M5 Python/offline suite passed 313/313. No PDF/source network access, reader registration, family assignment, canonical data change or Stage 1 publication. WBMSC remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED; PARTIAL / pagination unproven / zero Stage 1. O1/O2 remain partial/open; M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
 # M5 progress log (append-only)
 
 Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d5449327` (verified via `git ls-remote` and clone; `origin/main` == base).

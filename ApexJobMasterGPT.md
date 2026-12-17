@@ -1,7 +1,7 @@
 # APEXIA JOBS — MASTER DEVELOPMENT, GOVERNANCE & CONTINUITY MANUAL
 
 **Canonical file:** repository-root `ApexJobMasterGPT.md`  
-**Version:** 3.25 · **Issued:** 17 December 2026  
+**Version:** 3.26 · **Issued:** 17 December 2026  
 **Purpose:** mandatory first-stop instruction manual for every incoming senior developer or agent.
 
 > Resume from recorded facts. Do not make the owner repeat known information. Do not restart completed work without a concrete trigger. Finish a frozen scope before proposing more scope. Quality means meeting every approved acceptance criterion with evidence—not claiming literal perfection or endlessly auditing for hypothetical defects.
@@ -871,3 +871,17 @@ Session report: `docs/project-control/session-reports/SESSION-2026-12-17-540-sen
 - No unblocked source/code task currently exists without the exact missing source, independent adjudication, owner-scope or production-baseline prerequisites. No production, database, credential, deployment, billing, source-acquisition, PR lifecycle or merge action was taken.
 
 Full report: `docs/project-control/session-reports/SESSION-2026-12-17-543-senior-M5-takeover-and-B2G83-current-head-reconciliation.md`.
+
+
+## 20. Latest continuation checkpoint — Senior Session544 (17 December 2026)
+
+- Work ID: M5-R7-WBMSC-STRICT-READER-HARDENING-544. Read Session544 report, CURRENT_STATE and WORK_REGISTER before continuing. PR #35 exact tested code head is 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 on senior/m5-r10-current-head-reconciliation-2026-12-15; PR #35 remains OPEN/DRAFT/UNMERGED on PR #32 exact base 0dcd939d3db6d1c286cfcd75b111690963c330db.
+- Session544 reviewed the separate PR #36 WBMSC reader candidate and consolidated its stricter exact pinned route/table/header/row/link/same-origin-PDF checks into PR #35 while retaining Session541's independent raw-HTML parity test. No change to PR #36; it remains OPEN/DRAFT/UNMERGED with stale recorded base f5a6f6798116539b9b554a17f44d255c71cc95 and mergeable=false. Do not rebase/retarget/close without a specific stack decision.
+- Reader blob: a60776cdc99d9a976caa2e731519348c81d231fe; tests blob: d12d62ec9c5828000973aa6159c60c355f4c0541. Only app/jobs/_watch/custom_wbmsc_reader.py and app/jobs/_tests/m5/test_custom_wbmsc_reader.py changed in the two-commit code correction.
+- Exact Actions run 50044910308 on 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6 completed SUCCESS 6/6. M5 Python offline suite: 313 tests / 0 failures / 0 errors. Includes shared family_reader.build_cards gate, exact source route/table/header, same-origin PDF, 68-row profile count, raw HTML parity, duplicate-row preservation, strict date, non-terminal pagination and zero Stage 1.
+- No reader registration/promotion, source acquisition, PDF fetch, canonical assignment/family/host/role update, database/production action, secret, provider, deployment, billing, merge or PR lifecycle action. M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED / not admitted; page PARTIAL, pagination unproven, Stage 1 zero.
+- Keep O1/O2/R7 partial/open, O3 partial/open, O4 frozen P4 structural-only PASS, O5 partial/blocked, O6 WP-M5.7 open/not implemented, O7 automatic CI pass only with manual/device/deployed/privacy QA unrun. CF-M5-07 G0 remains open. Formal 13 family + 2 listing IDs remain unrecovered; do not invent/swap IDs or repeat Sessions523–526 archive recovery.
+- PR #32 / #35 / #36 / #37 remain open/draft/unmerged; re-fetch refs before future stack operation. PR #35 code validation is bound to 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; later docs-only relay commits do not rerun CI absent code change.
+- B2G-8.3 remains OPEN/NOT SEALED; B2G-8.4/8.5/8.6 qualified seals preserved. B2-F G-11 remains DEFERRED/OPEN/NOT SEALED. F9.3-010 remains production DDL/ACL/RPC/migration hard blocker. M5 NOT ACCEPTED; M6 CLOSED/NOT ELIGIBLE.
+- Report: docs/project-control/session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+

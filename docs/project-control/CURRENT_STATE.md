@@ -1,3 +1,18 @@
+## Session544 — current state (17 December 2026)
+
+- PR #35 branch/ref/head verified at 45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6; OPEN / DRAFT / UNMERGED; base remains PR #32 exact SHA 0dcd939d3db6d1c286cfcd75b111690963c330db. PR #32 remains OPEN/DRAFT/UNMERGED.
+- Session544 made two commits after start 45fafeb229abea6aebdc16f08d75f433048802be, changing exactly two paths: app/jobs/_watch/custom_wbmsc_reader.py and app/jobs/_tests/m5/test_custom_wbmsc_reader.py. The final exact-head Actions run 50044910308 completed SUCCESS 6/6; M5 Python suite 313/313.
+- WBMSC reader hardening now requires exact pinned listing URL, exactly one tender-tabl table, exact four headers, four fields per row, one matching link, same-origin PDF attachments and fixed 68-row/serial contract. Dates are retained as displayed page metadata only. Tests use the shared family_reader.build_cards publication gate.
+- Independent 68-row raw-HTML parity, capture digest, row 37/63 duplicate-target preservation and fixture parity remain tested. Pagination terminality remains unproven; a page marker is not treated as terminal. Output is PARTIAL, zero Stage 1. The candidate has not been registered/promoted; M5-FA-051 remains SOURCE_CAPTURED_REVIEW_PENDING / NOT_ASSESSED.
+- First test attempt run 50044786151 on badf04b83f89a9a0569129027db1c075ef705d1f caught one stale test reason-code expectation; that run's web regression was cancelled when its corrective successor superseded it. The corrected exact-head run 50044910308 is authoritative: SUCCESS 6/6; 313 tests / 0 failures / 0 errors.
+- PR #36 remains OPEN/DRAFT/UNMERGED, head af16511daa5ffd93e8bcb157da2534de5d43a67f, recorded base SHA f5a6f6798116539b9b554a17f44d255c71cc95, mergeable=false. It was not edited/rebased/retargeted/closed. PR #37 remains OPEN/DRAFT/UNMERGED on PR #32. Re-fetch refs before any stack operation.
+- O1 / CF-M5-11 remains PARTIAL/OPEN; O2 remains PARTIAL/OPEN; O3 remains PARTIAL/OPEN; O4 remains frozen P4 state/structural-only PASS; O5 PARTIAL/BLOCKED; O6 / WP-M5.7 OPEN/NOT IMPLEMENTED; O7 automated exact-head CI PASS, manual/device/deployed/privacy NOT RUN/UNVERIFIED.
+- CF-M5-07 G0 remains OPEN; formal 13 family + 2 listing IDs were not recovered/adjudicated. Keep separate from 19 parser/family classifications, seven public-label classifications, M5-FA-002/-013 candidates and M5-FA-023 / Conflict001. Do not repeat Sessions523–526 archive recovery.
+- F9.3-007 / 011 OPEN; F9.3-010 production DDL/ACL/RPC/migration HARD BLOCKER. B2G-8.3 OPEN / NOT SEALED. **B2-F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.**
+- Report: session-reports/SESSION-2026-12-17-544-senior-M5-R7-WBMSC-strict-captured-reader-hardening.md.
+
+---
+
 ## Session543 — M5 takeover and B2G-8.3 evidence reconciliation (17 December 2026)
 
 PR #35 exact starting HEAD `b34223bffd1298fd0b24f8f20595aa869e60ff86` is OPEN / DRAFT / UNMERGED on unchanged PR #32 base `0dcd939d3db6d1c286cfcd75b111690963c330db`. Exact pull_request Actions [50019414277](https://github.com/eduapexia-hub/apexia/actions/runs/50019414277) completed SUCCESS 6/6 on that SHA; M5 Python readers/offline contracts passed 310/310. Compare from Session542 tested head `f56ca821...` is 2 commits ahead / 0 behind, all 13 changed paths documentation/control only.
