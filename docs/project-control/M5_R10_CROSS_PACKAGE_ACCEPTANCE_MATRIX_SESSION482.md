@@ -1,3 +1,13 @@
+## Session544 addendum — O7 exact current-head integrated CI (17 December 2026)
+
+The matrix advances to **working revision 1.5** for automated O7 evidence only. Actions [50044910308](https://github.com/eduapexia-hub/apexia/actions/runs/50044910308) completed **SUCCESS 6/6** on the exact PR #35 event head `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`. The M5 Python reader/offline-contract job passed **313/313 tests**. The other five jobs passed: mail lifecycle; disposable PostgreSQL 17 migration/concurrency contract; web regression/build; read-only anonymous Data API probe; and B2G-7.3 network-disabled synthetic adapter tests.
+
+The two code commits after `45fafeb229abea6aebdc16f08d75f433048802be` changed only the WBMSC reader and its test module. The first attempt at `badf04b83f89a9a0569129027db1c075ef705d1f` exposed one stale test reason-code assertion; the corrected final candidate and run above are authoritative. PR #35 remains OPEN / DRAFT / UNMERGED on PR #32's exact base. PR #36 remains untouched, OPEN / DRAFT / UNMERGED, mergeable=false, with its stale recorded base SHA.
+
+**O7 is AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS.** This does not close manual/device/deployed/privacy QA or accept M5. O1/O2/O3 remain PARTIAL / OPEN; O4 remains a bounded frozen-P4 state/structural pass; O5 remains PARTIAL / BLOCKED; O6 remains OPEN / NOT IMPLEMENTED. CF-M5-07 G0 remains OPEN; B2G-8.3 remains OPEN / NOT SEALED; B2-F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE.
+
+---
+
 ## Session542 addendum — O7 final PR-head automated evidence (17 December 2026)
 
 The matrix advances to **working revision 1.4** for O7 evidence only; the 53/53 joins remain traceability, not criterion passes. Pull-request Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. M5 Python readers/offline contracts passed 310/310 with both Session541 independent custom raw-source parity tests explicitly successful. Compare from exact test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to final tip: 3 commits ahead / 0 behind / 11 documentation/manual/control paths. O7 is AUTOMATED CURRENT-HEAD CI PASS.

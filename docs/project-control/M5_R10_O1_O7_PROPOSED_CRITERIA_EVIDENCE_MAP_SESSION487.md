@@ -1,3 +1,15 @@
+## Session544 addendum — O7 exact current PR #35 head (17 December 2026)
+
+Actions [50044910308](https://github.com/eduapexia-hub/apexia/actions/runs/50044910308) completed SUCCESS 6/6 on exact PR event head `45e21bbcbdaab034ca8a8bc336b3aa3eda4078f6`. M5 Python reader/offline-contract suite: **313 tests / 0 failures / 0 errors**. This refreshes the automated O7 evidence after Session542; the run belongs to this exact source/test head, not to its later documentation-only descendants.
+
+WBMSC strict-reader tests now include the source-bound 68-row independent raw-HTML parity, exact route/table/header, strict row/link, same-origin PDF, 68-row cardinality, displayed-date-only, duplicate target, page-marker-not-terminal and shared family-reader publication-gate assertions. The capture remains PARTIAL / pagination unproven / zero Stage 1; M5-FA-051 is not admitted/promoted. This is stronger O2 source-bound regression, not complete 62-assignment coverage, a live-source check or classifier ground truth.
+
+Other jobs passed: mail lifecycle, disposable PostgreSQL 17 migration/concurrency contract, web regression, read-only anonymous Data API probe and B2G-7.3 network-disabled synthetic adapter tests. PostgreSQL evidence is disposable-runner synthetic contract evidence, not production permission.
+
+**O7 automated exact-current-head evidence PASS only.** O1/O2/O3 remain PARTIAL / OPEN; O4 remains frozen-P4 state/structural-only PASS; O5 PARTIAL / BLOCKED; O6 OPEN / NOT IMPLEMENTED. Manual/device/deployed/privacy closeout remains NOT RUN / UNVERIFIED. M5 NOT ACCEPTED; M6 CLOSED / NOT ELIGIBLE. B2-F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+---
+
 ## Session542 addendum — O7 exact final PR-head CI verified (17 December 2026)
 
 Actions [50017133002](https://github.com/eduapexia-hub/apexia/actions/runs/50017133002) completed SUCCESS 6/6 on exact PR #35 event HEAD `f56ca82112c4f7c7d02ee3d0baea86b9d7d8d2a5`. The M5 Python reader/offline-contract log reports 310/310 and both independent WBCSC/WBMSC raw-HTML parity tests as `ok`. The other five integrated jobs also passed. Compare from Session541's exact test candidate `046e7d1a4e2bc917a5a0497f6fd41ab08febcbe8` to this final tip is 3 commits ahead / 0 behind / 11 changed paths, all docs/manual/project-control. O7 is therefore AUTOMATED EXACT-CURRENT-PR-HEAD CI PASS.
